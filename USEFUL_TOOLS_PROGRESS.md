@@ -1778,3 +1778,14 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Exact /21 QP/MS/insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w22_qp_21.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w22_ms_21.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w22_in_21.pdf
 - Exact /22 QP/MS/insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w22_qp_22.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w22_ms_22.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w22_in_22.pdf
 - Exact /23 QP/MS/insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w22_qp_23.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w22_ms_23.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w22_in_23.pdf
+
+
+### 2022 CS Paper 2 O/N validation — 6 December 2026
+
+- Mapping commit: `2152df44d74714e53e4507b48cd67e9547dd2821` (`feat: map 2022 CS Paper 2 October November variants`).
+- Full Useful Tools regression workflow `47580348156` completed successfully; GitHub Pages deployment `47580346919` also completed successfully for the same commit.
+- Data regression, 965-record paper catalogue regression, topical-map/catalogue validation, Workload Manager browser acceptance, Topical Navigator browser acceptance and Study Timer browser acceptance all passed. Calculator UI integration remains intentionally skipped by workflow configuration.
+- Added 23 topic-level references across 9618/21 (8), /22 (8) and /23 (7) O/N/22. Exact QP/MS/insert pairs were checked and linked in the 2022 audit. Regression assertions cover all question numbers, exact QP sources and representative array/ADT/file mappings; browser checks confirm all 23 results and linked-list/stack/queue ADT filtering.
+- Live Useful Tools landing page read confirms **1086 mapped question references**.
+- 2022 CS O/N now has P1 (29) + P2 (23) = **52 question references**. Current totals: **1086** — Physics 560, Maths 187, Computer Science 339.
+- Current catalogue manifest also lists 2021 CS M/J and O/N, and 2022 CS O/N. Next: audit the remaining 2021 CS variants /11-/13 and /21-/23 against exact QP/MS/insert sources; do not assume unlisted sessions or components.
