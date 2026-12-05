@@ -1,0 +1,235 @@
+# StudyHub — Governing Development Plan & Live Progress
+
+**Last updated:** 5 December 2026 (PKT)  
+**Repository:** `jalal2431/StudyHub`  
+**Production branch:** `main`  
+**Production site:** https://jalal2431.github.io/StudyHub/  
+**Current main commit at checkpoint:** `4e120dd8032c090015797d90329f7e06c845fcdd`
+
+> This document is the authoritative continuation checkpoint for the **Useful Tools** project. It incorporates the user's supplied “Useful Tools — complete development plan” and the accompanying agreement to develop the tools in sequence, publish each completed milestone to `main`, and keep this progress document updated. It supersedes the mistaken CS-focused direction in the previous continuation.
+
+## 1. Non-negotiable project direction
+
+StudyHub is extending its existing site with a unified **Useful Tools** section. We are not starting separate projects and trying to merge them at the end.
+
+The development order is fixed:
+
+1. Useful Tools shared interface and design foundation.
+2. Grade & Component Calculator.
+3. Workload Manager + Mistake Bank (one connected tool).
+4. Topical Past Paper Navigator.
+5. Study Timer.
+
+**Current active feature: Grade & Component Calculator.** The shared Useful Tools design foundation already exists on `main`; the calculator is the first functional tool and needs completion/validation. Do not jump to Computer Science notes, Paper 1/Paper 2, pseudocode workshop, or other unrelated subject development unless the user explicitly changes the priority.
+
+### Working rules
+
+- Work in the existing `jalal2431/StudyHub` repository.
+- Develop directly against the production project and publish each genuinely complete milestone to `main` before starting the next one. Use short-lived branches only where technically necessary; do not accumulate separate feature projects for a giant merge later.
+- Do not merge unfinished work or describe a design preview as a working tool.
+- Preserve the current Maths and Physics learning areas. Do not edit them unless an approved Useful Tools integration specifically requires it and the change is documented.
+- Complete one feature fully, including source verification and automated tests, before moving on.
+- Check desktop and mobile layouts, navigation, persistence, printing, calculations and accessibility as relevant to each feature.
+- Keep the user informed with detailed, durable checkpoints in this file and in the ChatGPT handover. Update after meaningful work, before context becomes tight, and at every handoff.
+- Avoid asking the user to review routine intermediate implementation details. Escalate only genuine decisions or blockers.
+- The active collaboration workflow is ChatGPT + Claude independently. Cursor/AlphaCode automation is not part of the active workflow.
+
+## 2. Roadmap and completion criteria
+
+### Milestone 1 — Useful Tools interface and shared design foundation
+
+**Status: Implemented on `main`; needs final acceptance/QA sign-off.**
+
+Existing implementation discovered on main:
+- `useful-tools/index.html`: dedicated landing page and navigation entry.
+- `useful-tools/tools.css`: shared Useful Tools design system.
+- Dedicated workspaces exist for Grade Calculator, Workload Manager + Mistake Bank, Topical Navigator and Study Timer.
+- Each tool has its own visual identity while sharing navigation, typography and layout conventions.
+- The landing page clearly states the intended implementation sequence.
+
+Remaining acceptance checks:
+- Verify navigation from the StudyHub home page and between all tool workspaces.
+- Check responsive layouts on desktop and mobile.
+- Ensure “Design foundation” labels remain on preview-only tools until their functionality is actually implemented.
+- Confirm no placeholder/demo percentages, illustrative question references or sample timer values can be mistaken for live data.
+
+### Milestone 2 — Grade & Component Calculator
+
+**Status: Functional foundation exists; not complete. This is the active milestone.**
+
+Existing files:
+- `useful-tools/grade-calculator/index.html`
+- `useful-tools/grade-calculator/grade-data.js`
+- `useful-tools/grade-calculator/calculator.js`
+- `useful-tools/grade-calculator/app.js`
+- `useful-tools/grade-calculator/calculator-tests.js`
+
+Implemented in the current main snapshot:
+- Subject selection for Cambridge Mathematics 9709, Physics 9702 and Computer Science 9618.
+- Examination-series and component-route selection.
+- Raw component mark entry and component weighting.
+- Weighted syllabus totals and grade-threshold comparison.
+- Calculate-grade and target-grade modes.
+- Validation of whole-number marks and component limits.
+- Published threshold datasets for June 2026 and November 2025 across all three subjects, plus March 2026 Mathematics and Physics routes. March 2026 Computer Science is intentionally unavailable because the corresponding threshold table was not published.
+- June 2026 A Level route data is present in the data file, but full A Level support is not yet validated.
+
+Known validation blocker:
+- Dedicated grade calculator workflow **47546232897** passed on main.
+- Full regression workflow **47546232931** failed in the grade calculator test `all advertised series have valid maxima and descending thresholds`: the June 2026 Mathematics A Level route `a-9709-ax` has a 250 weighted-mark maximum, while the test incorrectly compares it with the subject's 125-mark AS maximum.
+- A later attempted fix on a separate branch changed the maximum assertion to be route-specific, but the subsequent regression run **47547124644** still failed: the test assumes lowercase AS grade keys `a`–`e`, while A Level routes use the A* / A / B / C / D / E grade scale. Therefore the calculator is **not yet regression-clean**.
+- The branch also received an unverified Mathematics component-69 metadata insertion during that attempt. Audit it against official component data before reusing it; do not assume it is correct.
+- The calculator's engine currently uses lowercase `a`–`e` grade ordering. A Level support needs a deliberately modelled grade scale and target-grade UI, not just extra route rows.
+- The standalone calculator workflow passing does not override the failing full regression workflow.
+
+Next tasks, in order:
+1. Audit every series/route schema: component list, raw maxima, weighting factors, route-specific weighted maximum, threshold keys and grade scale.
+2. Separate AS and full A Level grade scales explicitly. Ensure A* is represented and ordered correctly for A Level only; do not silently map it to AS grades.
+3. Make validation route-aware: each route must be checked against the maximum derived from its own components and factors.
+4. Validate all advertised thresholds as finite integers, descending in the correct grade order, and sourced from the exact published Cambridge threshold table for that series/route.
+5. Audit the added June 2026 component metadata (including component 69) against official evidence.
+6. Test calculation, target-grade planning, missing marks, edge cases, rounding (.5 rounds up), and unavailable combinations.
+7. Make the UI label raw marks, weighted marks, percentage of weighted maximum and PUM distinctly. Do not call weighted-total percentage “PUM”.
+8. Add/verify historical series coverage only when the exact thresholds and component routes are grounded in official data. Clearly label estimates for future series; never present estimates as official.
+9. Complete desktop/mobile and keyboard/accessibility checks.
+10. Re-run both the dedicated calculator workflow and the full StudyHub regression workflow. Only mark complete when both pass.
+
+Required user-facing calculator features from the plan:
+- Subject, year and examination-series selection.
+- Exact component-combination selection.
+- Raw mark entry for each component.
+- Weighted marks and grade calculation using the exact published thresholds.
+- Clear grade-boundary visualisation.
+- Distinguish raw marks, weighted marks and PUM.
+- Target-grade mode showing required marks in remaining components.
+- AS and full A Level combinations wherever official data supports them.
+- Historical data with unavailable combinations clearly identified.
+- Future estimates explicitly labelled as estimates.
+- Playful, colourful and polished presentation without sacrificing accuracy.
+
+### Milestone 3 — Workload Manager + Mistake Bank
+
+**Status: Design preview only; not implemented as a live tracker.**
+
+Existing page: `useful-tools/workload-manager/index.html`.
+
+The Workload Manager and Mistake Bank are **one connected tool**, not separate applications.
+
+Required structure:
+- Subject → paper → chapter → individual syllabus topic/subtopic.
+- Use the actual Cambridge syllabus structure. Do not stop at broad chapter names or invent arbitrary subdivisions.
+- Expand/collapse chapters and topics.
+- Cover the selected syllabuses/papers for Mathematics 9709, Physics 9702 and Computer Science 9618. The actual hierarchy and option/paper combinations must be checked against the relevant syllabus before implementation.
+- Each individual topic must have four independent checkboxes:
+  1. Syllabus coverage — learned and understood.
+  2. Revision — revised the topic.
+  3. Topicals — first attempt.
+  4. Topicals — second attempt.
+- These four states must remain independent. Completing one must not automatically complete another.
+
+Progress dashboard:
+- Syllabus coverage percentage.
+- Revision completion percentage.
+- First topical attempt percentage.
+- Second topical attempt percentage.
+- Overall preparation progress.
+- Roll up from subtopics to chapters, papers and subjects.
+- Weight/count individual syllabus subtopics, not just the number of broad chapters. Show transparent denominators and calculation logic.
+- Do not use sample percentages as live progress.
+
+Integrated Mistake Bank:
+- Create a mistake from the topic it belongs to.
+- Categories: **Silly mistake** (careless signs, calculations, units, misreading, skipped steps) and **Real mistake** (understanding gap, unable to start, wrong method or failed application).
+- Store question reference, what went wrong, explanation/correct approach and retest status.
+- Status flow: New → Reviewed → Successfully retested.
+- Link each mistake to its topic.
+- Repeated conceptual mistakes should flag the topic for revision.
+- Integrate with topical question references later.
+
+Persistence and export:
+- Signed-in account persistence with safe local fallback and synchronisation.
+- Progress must survive device changes and avoid sync data loss/conflicts.
+- Print the complete hierarchy over as many A4 pages as needed, automatically expanded, with checkboxes, progress figures and space for handwritten notes.
+- Validate print page breaks and ensure no topic is omitted.
+
+### Milestone 4 — Topical Past Paper Navigator
+
+**Status: Design preview only; no verified catalogue is claimed.**
+
+Existing page: `useful-tools/topical-navigator/index.html`.
+
+Required navigation:
+- Subject → Paper → Chapter → Topic → Questions.
+- Every result must show year/session, component/paper, question number and available subparts.
+- Provide direct links to the original question paper PDF and corresponding marking-scheme PDF.
+- Verify every question reference against the actual paper. Never invent a question number, session, component or PDF URL.
+- Do not reproduce copyrighted Cambridge papers or marking schemes; link to legitimate source PDFs and keep original question content out of the site's own database unless permission allows it.
+- Build and verify catalogue progressively by subject/paper/session. A large catalogue target is not permission to fabricate coverage.
+- Integrate with Workload Manager so completed topical sets can update first/second attempt status.
+- Allow a question-related mistake to be sent to the linked Mistake Bank topic.
+
+### Milestone 5 — Study Timer
+
+**Status: Design preview only; no working timer yet.**
+
+Existing page: `useful-tools/study-timer/index.html`.
+
+Required functionality:
+- Custom countdown of any chosen duration.
+- Stopwatch.
+- Past-paper mode with subject/paper selection and verified examination duration.
+- Year/session presets only where the paper format and duration have been verified.
+- Pause, resume, reset and restart.
+- Optional end notification.
+- Cozy theme: warm lighting and soft colours.
+- Cool theme: dark blue/purple gradients and minimal visuals.
+- Responsive, readable and distraction-free during longer sessions.
+- Session history may be a later enhancement, not a launch requirement.
+
+## 3. Current repository state and release discipline
+
+- Production branch: `main`.
+- Current canonical Pages URL: https://jalal2431.github.io/StudyHub/
+- Main snapshot checked for this checkpoint: `4e120dd8032c090015797d90329f7e06c845fcdd`.
+- The Useful Tools landing page and all four tool areas are already present on main.
+- The Workload Manager, Topical Navigator and Study Timer are explanatory design previews; their pages explicitly say their live functionality is not active.
+- The Grade Calculator is the only functional tool in the roadmap at this point, and it is the active development priority.
+- No production feature from the accidental CS Paper 2 checklist work was merged.
+- Do not change or merge subject-learning areas as part of this roadmap without a clearly documented requirement.
+
+### Quarantined accidental work — do not merge
+
+A previous continuation mistakenly switched to Computer Science Paper 2 and created per-section learning outcome checklists. This was outside the user's active Useful Tools plan.
+
+- The accidental branch was `gpt/studyhub-topic-progress-checkpoint`.
+- It contains a mix of attempted grade-calculator changes, checkpoint documentation and unrelated CS Paper 2 files.
+- Its pull request **#24** was closed unmerged on 5 December 2026: https://github.com/jalal2431/StudyHub/pull/24
+- The branch is quarantined as a record of that attempt. Do not merge it, cherry-pick its CS work, or treat its grade-calculator fix as validated.
+- The branch's attempted regression fix still failed the full regression run. Reimplement a clean, scoped fix from main after auditing the schema and official data.
+
+## 4. Immediate next work session
+
+Resume at **Milestone 2 — Grade & Component Calculator**.
+
+1. Start from the current main branch, not the quarantined branch or PR #24.
+2. Audit the current grade data and engine before editing.
+3. Fix the A Level grade-scale and route-maximum model in a clean, focused change.
+4. Verify the questionable component-69 insertion against official data before including it.
+5. Run the calculator's dedicated tests and full StudyHub regression tests.
+6. Finish the calculator UI and responsive/accessibility checks.
+7. Update this document with exact files changed, commits, tests and remaining blockers.
+8. Publish the completed calculator milestone to main before beginning the Workload Manager.
+
+## 5. Checkpoint update template
+
+Every meaningful checkpoint must record:
+- Date/time and branch/commit.
+- Active milestone and current subtask.
+- Files changed and why.
+- What is implemented versus design-only.
+- Tests run, exact workflow IDs and pass/fail details.
+- Manual desktop/mobile/account/print checks completed or still pending.
+- Remaining blockers and next concrete action.
+- Any work explicitly out of scope or quarantined.
+
+**Never write “complete” without evidence. Never silently change the roadmap.**
