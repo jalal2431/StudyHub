@@ -1569,3 +1569,14 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Exact /13 QP/MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w24_qp_13.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w24_ms_13.pdf
 - Updated the Useful Tools landing badge to **923 mapped question references**.
 - CI and Pages deployment for this batch are pending verification.
+
+
+### 2024 CS Paper 1 O/N /11, /12 and /13 validation — 6 December 2026
+
+- Full Useful Tools regression workflow run `47577750078` completed successfully for commit `53c0dd978d416e483fdd4320fdbdace8bcbb110f`.
+- The map test reported **923 verified references** (Physics 560, Maths 187, Computer Science 176); all direct QP/MS references passed. The 965-record paper catalogue regression passed. Workload Manager browser tests passed 22 checks, Topical Navigator browser tests passed 94 checks, and Study Timer browser tests passed 35 checks.
+- GitHub Pages deployment run `47577749230` completed successfully for the same commit.
+- A live Browserless read confirms the Useful Tools landing card displays **923 mapped question references**.
+- 2024 CS Paper 1 O/N coverage is now /11 (8), /12 (9), /13 (9) = **26 questions**. Combined with M/J/24, all six 2024 Paper 1 variants now have 49 mapped questions.
+- Current totals: **923** — Physics 560, Maths 187, Computer Science 176.
+- Remaining 2024 gaps are Paper 2 O/N variants /21, /22 and /23. Verify exact QP, matching MS and companion inserts before adding mappings.
