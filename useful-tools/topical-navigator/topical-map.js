@@ -81,6 +81,18 @@ addTopics("maths","p1","9709","25","m","12","https://paperstreak.com/past/9709_m
  {question:10,topicIds:["9709-p1-1.8"]},
  {question:11,topicIds:["9709-p1-1.2"]}
 ]);
+addTopics("maths","p1","9709","25","w","12","https://paperstreak.com/past/9709_w25_12",[
+ {question:1,topicIds:["9709-p1-1.1"]},
+ {question:2,topicIds:["9709-p1-1.6"]},
+ {question:3,topicIds:["9709-p1-1.2"]},
+ {question:4,topicIds:["9709-p1-1.7","9709-p1-1.8"]},
+ {question:5,topicIds:["9709-p1-1.7","9709-p1-1.8"]},
+ {question:6,topicIds:["9709-p1-1.5"]},
+ {question:7,topicIds:["9709-p1-1.3"]},
+ {question:8,topicIds:["9709-p1-1.6"]},
+ {question:9,topicIds:["9709-p1-1.7","9709-p1-1.2"]},
+ {question:10,topicIds:["9709-p1-1.3","9709-p1-1.4"]}
+]);
 addTopics("maths","p1","9709","24","s","12","https://paperstreak.com/past/9709_s24_12",[
  {question:1,topicIds:["9709-p1-1.6"]},
  {question:2,topicIds:["9709-p1-1.2"]},
@@ -114,6 +126,16 @@ addTopics("cs","p1","9618","25","s","12","https://paperstreak.com/past/9618_s25_
  {question:5,topicIds:["9618-p1-8.1","9618-p1-8.2","9618-p1-8.3"]},
  {question:6,topicIds:["9618-p1-2.1"]},
  {question:7,topicIds:["9618-p1-4.2","9618-p1-4.3"]}
+]);
+addTopics("cs","p1","9618","24","s","12","https://paperstreak.com/past/9618_s24_12",[
+ {question:1,topicIds:["9618-p1-3.2"]},
+ {question:2,topicIds:["9618-p1-3.1","9618-p1-1.2a","9618-p1-1.2b","9618-p1-1.3"]},
+ {question:3,topicIds:["9618-p1-6.1","9618-p1-2.1"]},
+ {question:4,topicIds:["9618-p1-8.1","9618-p1-8.3"]},
+ {question:5,topicIds:["9618-p1-4.2"]},
+ {question:6,topicIds:["9618-p1-5.1"]},
+ {question:7,topicIds:["9618-p1-1.1"]},
+ {question:8,topicIds:["9618-p1-5.2","9618-p1-5.1"]}
 ]);
 addTopics("cs","p1","9618","23","s","12","https://paperstreak.com/past/9618_s23_12",[
  {question:1,topicIds:["9618-p1-2.1"]},
