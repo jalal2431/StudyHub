@@ -377,3 +377,39 @@ Current work remains in draft PR #34, branch `vault/2025-yearly-expansion`; do n
 ### Do not repeat completed work
 - Maths P1 all listed 2025 components are complete.
 - Maths P4 9709/42 F/M/25 and M/J/25 are complete. Do not append duplicates; update existing entries if corrections are needed.
+
+
+## Question Vault checkpoint — 6 December 2026 (Maths P4 May/June completed)
+
+Current PR #34 remains draft and unmerged: https://github.com/jalal2431/StudyHub/pull/34.
+
+### Verified Maths P4 / Mechanics 2025 coverage
+- F/M 2025: 9709/42 — 7 questions mapped; exact QP/MS covers checked.
+- M/J 2025:
+  - 9709/41 — 7 questions newly mapped.
+  - 9709/42 — 7 questions re-audited in place; Q2 now includes momentum and energy/work/power.
+  - 9709/43 — 7 questions newly mapped.
+  - 9709/45 — 7 questions newly mapped.
+  - Aggregate: 28 questions across all four listed May/June variants.
+- For each listed component above, exact QP and matching MS PDFs were opened and both covers checked. Exact QP source URLs and per-question topic classifications are in `question-vault/2025-audit.md`.
+- Mechanics topic IDs:
+  - 4.1 Forces and equilibrium
+  - 4.2 Kinematics of motion in a straight line
+  - 4.3 Momentum
+  - 4.4 Newton's laws of motion
+  - 4.5 Energy, work and power
+
+### Current code/test totals
+- Question map: 413 records total — Physics 217, Maths 159, CS 37.
+- Maths P1 2025 remains complete: all listed variants mapped (see earlier checkpoint).
+- Maths P4 2025 currently mapped for F/M /42 and M/J /41, /42, /43, /45.
+- Map tests assert seven question numbers and exact QP URL for the newly mapped /41, /43, /45 M/J components, as well as /42 F/M and /42 M/J.
+- Browser test expects 28 M/J Mechanics results and separately switches to F/M /42, expecting seven results.
+- Latest branch HEAD at this checkpoint: `7bc55e91d59f372886542fe9316d3ef6ad93f2e1`; latest code commit: `d72cfa698db5d11427cad8afa81695476b4a8418`.
+- Workflow run `47566883980` was triggered for code commit `d72cfa698db5d11427cad8afa81695476b4a8418`; at the time of this note its job log showed checkout only and subsequent test steps had not run yet. Check final status before claiming validation.
+
+### Exact resume point
+1. Re-check workflow run `47566883980`; if cancelled, use the latest run for branch HEAD and wait for a complete result.
+2. Continue Maths P4 O/N/25 variants 9709/41, /42, /43, /45. Verify exact QP/MS and all question numbers, then add map/test/audit entries.
+3. Once Maths P4 is complete, continue Physics P1/P2/P3 and Computer Science P1/P2. Do not begin 2024 until all 2025 work is reconciled.
+4. Keep updating this file and the audit after each verified batch. Do not redo any Maths P1 2025 mappings or the Mechanics F/M /42 and M/J /41, /42, /43, /45 mappings.
