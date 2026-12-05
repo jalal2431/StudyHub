@@ -97,6 +97,105 @@ conversionGuide:"https://www.cambridgeinternational.org/Images/206374-guide-to-c
 thresholdsIndex:"https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-advanced/cambridge-international-as-and-a-levels/grade-threshold-tables/"
 }
 };
+
+/* June 2026 full A Level option combinations. Thresholds are from Cambridge's published A Level tables. */
+(function(){
+var june=data.series.find(function(s){return s.id==="2026-june";});
+var fullGrades=["A*","A","B","C","D","E"];
+function add(subject,code,name,rawMax,factor){
+ data.subjects[subject].components[code]={name:name,rawMax:rawMax,factor:factor==null?1:factor};
+}
+function route(id,label,components,thresholds,assessment){
+ return {id:id,label:label,components:components,thresholds:thresholds,grades:fullGrades.slice(),level:"a",assessment:assessment};
+}
+[
+["maths","31","Pure Mathematics 3 · component 31",75,1],["maths","32","Pure Mathematics 3 · component 32",75,1],
+["maths","33","Pure Mathematics 3 · component 33",75,1],["maths","35","Pure Mathematics 3 · component 35",75,1],
+["maths","59","Component 59",75,1],["maths","60","Component 60",75,1],["maths","61","Statistics option · component 61",50,1],
+["maths","62","Statistics option · component 62",50,1],["maths","63","Statistics option · component 63",50,1],["maths","65","Statistics option · component 65",50,1],
+["maths","75","Further option · component 75",125,1],["maths","78","Further option · component 78",125,1],
+["maths","82","Further option · component 82",125,1],["maths","83","Further option · component 83",125,1],
+["maths","84","Further option · component 84",125,1],["maths","85","Further option · component 85",125,1],
+["maths","86","Further option · component 86",125,1],["maths","87","Further option · component 87",125,1],
+["maths","88","Further option · component 88",125,1],["maths","89","Further option · component 89",125,1],
+["maths","94","Further option · component 94",125,1],["maths","95","Further option · component 95",125,1],
+["maths","96","Further option · component 96",125,1],["maths","97","Further option · component 97",125,1],
+["maths","98","Further option · component 98",125,1],["maths","99","Further option · component 99",125,1]
+].forEach(function(x){add.apply(null,x);});
+[
+route("a-9709-ax","Linear · option AX · 11 + 31 + 41 + 51",["11","31","41","51"],{"A*":223,A:197,B:163,C:128,D:94,E:60},"linear"),
+route("a-9709-cx","Linear · option CX · 11 + 31 + 51 + 61",["11","31","51","61"],{"A*":222,A:194,B:163,C:129,D:95,E:62},"linear"),
+route("a-9709-ay","Linear · option AY · 12 + 32 + 42 + 52",["12","32","42","52"],{"A*":222,A:194,B:161,C:124,D:88,E:52},"linear"),
+route("a-9709-cy","Linear · option CY · 12 + 32 + 52 + 62",["12","32","52","62"],{"A*":223,A:196,B:166,C:131,D:96,E:61},"linear"),
+route("a-9709-az","Linear · option AZ · 13 + 33 + 43 + 53",["13","33","43","53"],{"A*":231,A:212,B:186,C:149,D:113,E:77},"linear"),
+route("a-9709-cz","Linear · option CZ · 13 + 33 + 53 + 63",["13","33","53","63"],{"A*":234,A:218,B:194,C:155,D:116,E:77},"linear"),
+route("a-9709-ac","Linear · option AC · 15 + 35 + 45 + 55",["15","35","45","55"],{"A*":226,A:202,B:175,C:136,D:98,E:60},"linear"),
+route("a-9709-cc","Linear · option CC · 15 + 35 + 55 + 65",["15","35","55","65"],{"A*":227,A:204,B:178,C:138,D:98,E:58},"linear"),
+route("a-9709-59-60","Linear · components 59 + 60",["59","60"],{"A*":136,A:126,B:108,C:87,D:66,E:46},"linear"),
+route("a-9709-59-69","Linear · components 59 + 69",["59","69"],{"A*":136,A:126,B:108,C:87,D:66,E:46},"linear")
+].forEach(function(r){june.subjects.maths.routes.push(r);});
+[
+["physics","41","Advanced structured · component 41",100,1],["physics","42","Advanced structured · component 42",100,1],
+["physics","43","Advanced structured · component 43",100,1],["physics","44","Advanced structured · component 44",100,1],
+["physics","50","Component 50",75,1],["physics","51","Advanced practical · component 51",30,1],
+["physics","52","Advanced practical · component 52",30,1],["physics","53","Advanced practical · component 53",30,1],
+["physics","54","Advanced practical · component 54",30,1],["physics","60","Component 60",75,1],
+["physics","75","Advanced component 75",130,1],["physics","80","Advanced component 80",100,.75],
+["physics","84","Advanced component 84",130,1],["physics","85","Advanced component 85",130,1],
+["physics","86","Advanced component 86",130,1],["physics","87","Advanced component 87",130,1],
+["physics","88","Advanced component 88",130,1],["physics","94","Advanced component 94",130,1],
+["physics","95","Advanced component 95",130,1],["physics","96","Advanced component 96",130,1],
+["physics","98","Advanced component 98",130,1],["physics","99","Advanced component 99",130,1]
+].forEach(function(x){add.apply(null,x);});
+[
+route("a-9702-lin-11","Linear · 11 + 21 + 31 + 41 + 51",["11","21","31","41","51"],{"A*":198,A:177,B:156,C:132,D:108,E:84},"linear"),
+route("a-9702-lin-11b","Linear · 11 + 21 + 32 + 41 + 51",["11","21","32","41","51"],{"A*":196,A:176,B:156,C:132,D:108,E:84},"linear"),
+route("a-9702-lin-12","Linear · 12 + 22 + 33 + 42 + 52",["12","22","33","42","52"],{"A*":203,A:177,B:151,C:126,D:101,E:76},"linear"),
+route("a-9702-lin-12b","Linear · 12 + 22 + 34 + 42 + 52",["12","22","34","42","52"],{"A*":202,A:176,B:150,C:125,D:100,E:76},"linear"),
+route("a-9702-lin-13","Linear · 13 + 23 + 35 + 43 + 53",["13","23","35","43","53"],{"A*":196,A:174,B:152,C:127,D:103,E:79},"linear"),
+route("a-9702-lin-14","Linear · 14 + 24 + 37 + 44 + 54",["14","24","37","44","54"],{"A*":210,A:186,B:162,C:136,D:110,E:84},"linear"),
+route("a-9702-lin-14b","Linear · 14 + 24 + 38 + 44 + 54",["14","24","38","44","54"],{"A*":209,A:185,B:161,C:135,D:109,E:84},"linear"),
+route("a-9702-lin-50","Linear · components 50 + 60",["50","60"],{"A*":124,A:114,B:104,C:84,D:64,E:45},"linear"),
+route("a-9702-stg-41-84","Staged · 41 + 51 + 84",["41","51","84"],{"A*":193,A:174,B:155,C:130,D:106,E:82},"staged"),
+route("a-9702-stg-41-87","Staged · 41 + 51 + 87",["41","51","87"],{"A*":195,A:174,B:153,C:129,D:105,E:81},"staged"),
+route("a-9702-stg-41-94","Staged · 41 + 51 + 94",["41","51","94"],{"A*":199,A:177,B:155,C:130,D:105,E:80},"staged"),
+route("a-9702-stg-41-95","Staged · 41 + 51 + 95",["41","51","95"],{"A*":200,A:178,B:156,C:130,D:104,E:78},"staged"),
+route("a-9702-stg-41-98","Staged · 41 + 51 + 98",["41","51","98"],{"A*":200,A:178,B:156,C:130,D:105,E:80},"staged"),
+route("a-9702-stg-42-85","Staged · 42 + 52 + 85",["42","52","85"],{"A*":205,A:179,B:153,C:127,D:101,E:75},"staged"),
+route("a-9702-stg-42-88","Staged · 42 + 52 + 88",["42","52","88"],{"A*":205,A:178,B:151,C:125,D:99,E:74},"staged"),
+route("a-9702-stg-42-95","Staged · 42 + 52 + 95",["42","52","95"],{"A*":206,A:180,B:154,C:128,D:102,E:76},"staged"),
+route("a-9702-stg-42-96","Staged · 42 + 52 + 96",["42","52","96"],{"A*":205,A:178,B:151,C:126,D:101,E:76},"staged"),
+route("a-9702-stg-42-98","Staged · 42 + 52 + 98",["42","52","98"],{"A*":206,A:180,B:154,C:128,D:103,E:78},"staged"),
+route("a-9702-stg-42-99","Staged · 42 + 52 + 99",["42","52","99"],{"A*":205,A:178,B:151,C:126,D:101,E:76},"staged"),
+route("a-9702-stg-43-86","Staged · 43 + 53 + 86",["43","53","86"],{"A*":197,A:175,B:153,C:127,D:102,E:77},"staged"),
+route("a-9702-stg-43-94","Staged · 43 + 53 + 94",["43","53","94"],{"A*":199,A:177,B:155,C:130,D:105,E:80},"staged")
+].forEach(function(r){june.subjects.physics.routes.push(r);});
+[
+["cs","31","Advanced paper · component 31",75,1],["cs","32","Advanced paper · component 32",75,1],["cs","33","Advanced paper · component 33",75,1],
+["cs","41","Advanced paper · component 41",75,1],["cs","42","Advanced paper · component 42",75,1],["cs","43","Advanced paper · component 43",75,1],
+["cs","50","Component 50",75,1],["cs","60","Component 60",75,1],["cs","80","Component 80",100,.75],
+["cs","87","Advanced option · component 87",150,1],["cs","88","Advanced option · component 88",150,1],
+["cs","89","Advanced option · component 89",150,1],["cs","95","Advanced option · component 95",150,1],
+["cs","97","Advanced option · component 97",150,1],["cs","98","Advanced option · component 98",150,1],["cs","99","Advanced option · component 99",150,1]
+].forEach(function(x){add.apply(null,x);});
+[
+route("a-9618-lin-11","Linear · 11 + 21 + 31 + 41",["11","21","31","41"],{"A*":240,A:206,B:172,C:142,D:112,E:83},"linear"),
+route("a-9618-lin-12","Linear · 12 + 22 + 32 + 42",["12","22","32","42"],{"A*":240,A:206,B:172,C:142,D:112,E:83},"linear"),
+route("a-9618-lin-13","Linear · 13 + 23 + 33 + 43",["13","23","33","43"],{"A*":250,A:216,B:182,C:153,D:124,E:96},"linear"),
+route("a-9618-stg-31-87","Staged · 31 + 41 + 87",["31","41","87"],{"A*":239,A:206,B:173,C:142,D:112,E:82},"staged"),
+route("a-9618-stg-31-97","Staged · 31 + 41 + 97",["31","41","97"],{"A*":239,A:202,B:165,C:134,D:103,E:73},"staged"),
+route("a-9618-stg-31-99","Staged · 31 + 41 + 99",["31","41","99"],{"A*":239,A:202,B:165,C:136,D:107,E:78},"staged"),
+route("a-9618-stg-32-88","Staged · 32 + 42 + 88",["32","42","88"],{"A*":239,A:207,B:175,C:144,D:113,E:82},"staged"),
+route("a-9618-stg-32-97","Staged · 32 + 42 + 97",["32","42","97"],{"A*":239,A:202,B:165,C:134,D:103,E:73},"staged"),
+route("a-9618-stg-32-98","Staged · 32 + 42 + 98",["32","42","98"],{"A*":239,A:202,B:165,C:136,D:107,E:78},"staged"),
+route("a-9618-stg-33-89","Staged · 33 + 43 + 89",["33","43","89"],{"A*":251,A:222,B:193,C:162,D:131,E:101},"staged"),
+route("a-9618-stg-33-95","Staged · 33 + 43 + 95",["33","43","95"],{"A*":239,A:202,B:165,C:135,D:105,E:75},"staged"),
+route("a-9618-stg-33-98","Staged · 33 + 43 + 98",["33","43","98"],{"A*":239,A:202,B:165,C:136,D:107,E:78},"staged"),
+route("a-9618-stg-33-99","Staged · 33 + 43 + 99",["33","43","99"],{"A*":239,A:202,B:165,C:136,D:107,E:78},"staged"),
+route("a-9618-stg-60-80","Staged · components 60 + 80",["60","80"],{"A*":132,A:119,B:105,C:89,D:73,E:57},"staged")
+].forEach(function(r){june.subjects.cs.routes.push(r);});
+})();
+
 root.STUDYHUB_GRADE_DATA=data;
 if(typeof module!=="undefined"&&module.exports)module.exports=data;
 })(typeof globalThis!=="undefined"?globalThis:this);
