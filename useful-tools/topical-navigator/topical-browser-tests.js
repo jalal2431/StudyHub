@@ -35,7 +35,7 @@ const server=http.createServer((req,res)=>{
   check(await page.locator("#tn-subject option").count()===3,"all three subjects are available");
   check(await page.locator("#tn-component").count()===0,"component filter is removed");
   check(await page.locator("#tn-paper option").count()===2,"Maths P1 and Mechanics routes are available");
-  console.log("DEBUG Maths P1", {chapterOptions:await page.locator("#tn-chapter option").count(),topicHidden:await page.locator("#tn-topic").isHidden(),chapterFirst:await page.locator("#tn-chapter").locator("option").nth(1).textContent(),topicFieldHidden:await page.locator("#tn-topic").closest(".tn-field").getAttribute("hidden")});
+  console.log("DEBUG Maths P1", {chapterOptions:await page.locator("#tn-chapter option").count(),topicHidden:await page.locator("#tn-topic").isHidden(),chapterFirst:await page.locator("#tn-chapter").locator("option").nth(1).textContent(),topicFieldHidden:await page.locator("#tn-topic").evaluate(el=>el.closest(".tn-field").hidden)});
   check(await page.locator("#tn-chapter option").count()===9&&await page.locator("#tn-topic").isHidden()&&await page.locator("#tn-chapter").locator("option").nth(1).textContent().then(t=>t.includes("Quadratics")),"Maths P1 exposes its eight syllabus areas directly as chapter choices without a duplicate topic selector");
   await page.selectOption("#tn-paper","p4");
   check(await page.locator("#tn-chapter option").count()===2&&await page.locator("#tn-topic option").count()===6,"Maths Mechanics exposes its chapter and five individual topics");
