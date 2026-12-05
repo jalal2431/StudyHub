@@ -27,7 +27,7 @@ function fillPapers(){
 function isMathsPure(){return selected.subject==="maths"&&selected.paper==="p1";}
 function fillChapters(){
  var chapters=subjectTopics();
- var chapterOptions=isMathsPure()?chapters[0].topics.map(function(t){return {id:t.id,code:t.code,title:t.title};}):chapters;
+ var chapterOptions=isMathsPure()?chapters[0].topics.map(function(t){return {id:t.id,value:t.id,code:t.code,title:t.title};}):chapters;
  if(selected.chapter!=="all"&&!chapterOptions.some(function(c){return c.id===selected.chapter;}))selected.chapter="all";
  var chapterLabel=isMathsPure()?"All syllabus topics":"All chapters";
  var list=[{value:"all",label:chapterLabel}].concat(chapterOptions.map(function(c){return {value:c.id,label:c.code+" · "+c.title};}));
