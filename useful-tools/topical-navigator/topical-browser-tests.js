@@ -41,7 +41,7 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-paper","p1");
   check((await page.locator("#tn-syllabus-count").textContent()).includes("8 syllabus topics"),"selected syllabus coverage count is visible");
   check(await page.locator(".tn-archive-card").count()>0,"ten-year paper catalogue populates full-paper archive");
-  check(await page.locator(".tn-result").count()===106,"default Maths P1 shows all mapped questions across the audited 2023–2025 sessions, including the newly mapped O/N variant 13");
+  check(await page.locator(".tn-result").count()===117,"default Maths P1 shows all mapped questions across the audited 2023–2025 sessions, including the completed O/N variant 15");
 
   await page.selectOption("#tn-subject","physics");
   check(await page.locator("#tn-paper option").count()===3,"Physics offers Paper 1, Paper 2 and Paper 3 directly in the Paper selector");
@@ -107,7 +107,7 @@ const server=http.createServer((req,res)=>{
   check(await page.locator(".tn-result").count()===42&&["9709/11/M/J/25","9709/12/M/J/25","9709/13/M/J/25","9709/15/M/J/25"].every(code=>mj2025Text.includes(code)),"Maths M/J 2025 shows all 42 mapped P1 questions across components 11, 12, 13 and 15");
   await page.selectOption("#tn-session","w");
   const on2025Text=await page.locator("#tn-question-results").textContent();
-  check(await page.locator(".tn-result").count()===32&&on2025Text.includes("9709/11/O/N/25 Q1")&&on2025Text.includes("9709/12/O/N/25 Q1")&&on2025Text.includes("9709/13/O/N/25 Q1"),"Maths October/November 2025 shows all 32 mapped questions across variants 11, 12 and 13");
+  check(await page.locator(".tn-result").count()===43&&on2025Text.includes("9709/11/O/N/25 Q1")&&on2025Text.includes("9709/12/O/N/25 Q1")&&on2025Text.includes("9709/13/O/N/25 Q1")&&on2025Text.includes("9709/15/O/N/25 Q1"),"Maths October/November 2025 shows all 43 mapped questions across variants 11, 12, 13 and 15");
   await page.selectOption("#tn-session","s");
   check((await page.locator("#tn-question-results").textContent()).includes("9709/12/M/J/25 Q1"),"Maths question reference uses the correct paper code");
   check(await page.locator(".tn-result").count()===42,"Maths M/J 2025 retains all 42 mapped P1 references after session reselection");
