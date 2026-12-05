@@ -1152,3 +1152,36 @@ Current PR #34 remains draft, unmerged and undeployed.
 - Maths P1/P4 2025 complete.
 - Physics P1/P2 2025 complete.
 - Physics P3 F/M /33, M/J /31–/35,/37,/38 and O/N /31 complete; do not duplicate.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P3 O/N variant 33 added)
+
+Current PR #34 remains draft, unmerged and undeployed.
+
+### Physics P3 verified components
+- F/M /33: Q1/Q2 mapped.
+- M/J /31, /32, /33, /34, /35, /37, /38: Q1/Q2 mapped.
+- O/N /31 and /33: Q1/Q2 mapped.
+- Exact QP/MS covers checked for all ten completed components.
+- O/N /33 Q1 pendulum-on-board uses measurement, repeated data, table, graph and graph analysis. Q2 LED/LDR uses apparatus, measurement, data recording, conclusions and uncertainty; no unsupported evaluation tag.
+- All P3 records use the existing practical-skill tree, with no theory chapter labels.
+
+### Current code/test totals
+- Question map: 774 records — Physics 550, Maths 187, CS 37.
+- Map tests assert exact Q1/Q2 counts, direct QP URLs and selected P3 skill classifications for O/N /33.
+- Browser test checks graph construction across O/N /31 and /33 and the M/J variants.
+- Latest branch HEAD: `295f29c3e7c76cd4fadde2a7efeac03258ec5725`.
+- Latest code/test commit: `2fea9176b237e6ba5bfc3637e41a6b9e48f09093`.
+- Workflow run `47569762330` is in progress on the latest code/test commit. Previous runs were cancelled by later commits, not failures. Inspect this run's full logs before claiming success.
+
+### Exact next actions
+1. Check run `47569762330` and inspect map/browser logs.
+2. Map Physics P3 O/N/25 variants 34, 35, 36, 37 and 38.
+3. Complete CS P1/P2 2025 after Physics P3.
+4. Do not start 2024 until all 2025 subjects, papers, sessions and variants are reconciled.
+5. Update this file and the audit after each batch with exact SHA, CI state, totals and next component.
+
+### Do not repeat completed work
+- Maths P1/P4 2025 complete.
+- Physics P1/P2 2025 complete.
+- Physics P3 F/M /33, all listed M/J variants, and O/N /31,/33 complete; do not duplicate.
