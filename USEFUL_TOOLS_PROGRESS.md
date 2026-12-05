@@ -1396,3 +1396,12 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Exact MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_ms_22.pdf
 - Exact insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_in_22.pdf
 - CI and Pages deployment for this /22 batch are pending verification; do not call it validated/live until both finish.
+
+
+### CS Paper 2 /22 M/J/25 validation and live-card correction — 6 December 2026
+
+- Full Useful Tools regression workflow run `47575929623` completed successfully for commit `8df1c243f3938919e1d6269881670bfe02fcd05a`. The map test reported **835 verified references** (Physics 560, Maths 187, CS 88); the 965-record paper catalogue regression passed; Workload Manager browser tests passed 22 checks; Topical Navigator browser tests passed 91 checks; Study Timer browser tests passed 35 checks.
+- GitHub Pages deployment run `47575928648` completed successfully for the same commit.
+- Live page inspection found the Useful Tools landing-card badge still said 802 after the map grew to 835. Updated that static badge to **835 mapped question references** in this follow-up commit. The Topical Navigator live page is serving the current page shell; its default Mathematics P1 view continues to show 117 verified question references. Browser acceptance validates the new CS P2 /22 behavior, but this browserless live read did not interact with the CS selectors.
+- Current mapped total remains **835** (Physics 560, Maths 187, CS 88). The badge-only correction does not change map data.
+- Next audit priority: CS Paper 2 remaining May/June /23 and October/November /21–/23 components. Verify exact QP, matching MS and any companion insert before mapping.
