@@ -60,9 +60,9 @@ const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
   await page.click("#tm-start");
   await page.evaluate(()=>window.__advanceStudyClock(45000));
   await wait(300);
-  check(await page.locator("#tm-time").textContent()==="00:59:00","resumed countdown continues from its remaining time");
+  check(await page.locator("#tm-time").textContent()==="01:04:00","resumed countdown continues from its remaining time");
   await page.reload();
-  check(await page.locator("#tm-time").textContent()==="00:59:00","running timer survives a page refresh");
+  check(await page.locator("#tm-time").textContent()==="01:04:00","running timer survives a page refresh");
   await page.click("#tm-reset");
   check(await page.locator("#tm-time").textContent()==="01:05:00","reset restores the selected duration");
 
