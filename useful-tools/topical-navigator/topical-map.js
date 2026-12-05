@@ -680,6 +680,18 @@ addTopics("cs","p1","9618","25","w","12","https://pastpapers.papacambridge.com/d
  {question:11,topicIds:["9618-p1-3.1"]}
 ]);
 
+
+addTopics("cs","p1","9618","25","w","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_qp_13.pdf",[
+ {question:1,topicIds:["9618-p1-1.1","9618-p1-1.2b"]},
+ {question:2,topicIds:["9618-p1-1.1","9618-p1-1.2a","9618-p1-1.2b"]},
+ {question:3,topicIds:["9618-p1-3.2"]},
+ {question:4,topicIds:["9618-p1-2.1","9618-p1-3.1"]},
+ {question:5,topicIds:["9618-p1-8.1","9618-p1-8.2","9618-p1-8.3","9618-p1-6.1"]},
+ {question:6,topicIds:["9618-p1-4.1","9618-p1-4.2","9618-p1-4.3"]},
+ {question:7,topicIds:["9618-p1-1.1","9618-p1-1.2a","9618-p1-6.1","9618-p1-6.2","9618-p1-7.1"]},
+ {question:8,topicIds:["9618-p1-5.1","9618-p1-5.2","9618-p1-7.1"]}
+]);
+
 var api={version:1,records:records};
 root.StudyHubTopicalQuestionMap=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;

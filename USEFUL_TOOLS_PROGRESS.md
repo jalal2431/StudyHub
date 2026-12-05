@@ -1371,3 +1371,13 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 
 
 - CI follow-up for CS /12 O/N/25: after the aggregate assertion was corrected, map/catalogue validation passed at 820 total (Physics 560, Maths 187, CS 73). The run then stopped at the JavaScript syntax check because the browser-test assertion used `await` inside a non-async `.every()` callback. Rewrote it to read the results text once into a local variable before checking both question references. No mapping data changed. Rerun full CI.
+
+
+### CS Paper 1 /13 O/N/25 mapping batch — 6 December 2026
+
+- Opened and checked the exact 9618/13 October/November 2025 question paper and matching mark scheme. Both covers confirm Paper 1 Theory Fundamentals and 75 marks. Inspected all eight numbered questions and cross-checked topic coverage against the MS.
+- Added eight topic-level question references using existing 9618 Paper 1 syllabus IDs. Topics include sound/character representation, binary and multimedia data, logic circuits, LAN and ROM, relational databases/SQL/DBMS security, CPU/assembly, AI ethics/video/data integrity/validation/storage, and translators/libraries/licensing/OS management.
+- Updated 2025 audit coverage, map regression assertions and Topical Navigator browser expectations. New expected total: **828 references** — Physics 560, Maths 187, Computer Science 81. CS P1 O/N/25 now covers /11 (10), /12 (11), /13 (8) = **29 questions**.
+- Exact QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_qp_13.pdf
+- Exact MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_ms_13.pdf
+- Previous CS /12 batch full CI and Pages deployment succeeded (run `47575385773` and `47575384693`). This /13 batch is committed separately; its CI and Pages deployment still need checking.

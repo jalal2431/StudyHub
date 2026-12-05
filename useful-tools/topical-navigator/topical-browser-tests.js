@@ -225,7 +225,7 @@ const server=http.createServer((req,res)=>{
   check(await page.locator(".tn-result").count()===22&&(await page.locator("#tn-question-results").textContent()).includes("9618/13/M/J/25 Q7"),"CS Paper 1 M/J 2025 shows eight /11, seven /12 and seven /13 questions");
   await page.selectOption("#tn-session","w");
   const onCsP1Text=await page.locator("#tn-question-results").textContent();
-  check(await page.locator(".tn-result").count()===21&&["9618/11/O/N/25 Q10","9618/12/O/N/25 Q11"].every(code=>onCsP1Text.includes(code)),"CS Paper 1 O/N 2025 shows all 21 audited questions across /11 and /12");
+  check(await page.locator(".tn-result").count()===29&&["9618/11/O/N/25 Q10","9618/12/O/N/25 Q11","9618/13/O/N/25 Q8"].every(code=>onCsP1Text.includes(code)),"CS Paper 1 O/N 2025 shows all 29 audited questions across /11, /12 and /13");
 
 
   await page.selectOption("#tn-year","18");
