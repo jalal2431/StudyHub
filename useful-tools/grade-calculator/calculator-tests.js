@@ -16,7 +16,7 @@ test("every advertised route has complete component metadata, route maximum and 
   assert.equal(max,r.maxWeightedMark||s.subjects[key].maxWeightedMark,s.id+" "+r.id);
   const thresholds=prepared.grades.map(g=>r.thresholds[g]);
   thresholds.forEach((v,i)=>{assert.ok(Number.isInteger(v),s.id+" "+r.id+" missing "+prepared.grades[i]);if(i)assert.ok(thresholds[i-1]>=v,s.id+" "+r.id+" threshold order");});
- }));
+ })));
 });
 test("June 2026 Mathematics AS P1 plus Mechanics 1 calculates the published grade",()=>{
  const o=calc.calculateGrade(route("2026-june","maths","9709-12-42"),{"12":60,"42":39});
