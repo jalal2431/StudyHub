@@ -39,6 +39,8 @@ const server=http.createServer((req,res)=>{
 
   await page.selectOption("#tn-subject","physics");
   await page.selectOption("#tn-paper","p1-p2");
+  check(await page.locator("#tn-question-type").isVisible(),"Physics combined theory route exposes a question-type filter");
+  check(await page.locator("#tn-question-type option").count()===3,"Physics question-type filter offers all, MCQ and structured practice");
   check(await page.locator("#tn-chapter option").count()===12,"Physics AS theory exposes all eleven syllabus chapters");
   check(await page.locator("#tn-topic option").count()===32,"Physics AS theory exposes all 31 individual syllabus topics");
   check((await page.locator("#tn-syllabus-count").textContent()).includes("31 individual topics"),"Physics syllabus coverage count is visible");
@@ -59,6 +61,12 @@ const server=http.createServer((req,res)=>{
   check(mistakeHref.includes("questionRef="),"mistake link carries the exact question reference");
 
   check(await page.locator(".tn-result").count()===5,"Physics chapter selection returns all matching P1 and P2 questions without a component filter");
+  await page.selectOption("#tn-question-type","mcq");
+  check(await page.locator(".tn-result").count()>0&&(await page.locator("#tn-question-results").textContent()).includes("/12/")&&!((await page.locator("#tn-question-results").textContent()).includes("/22/")),"MCQ filter returns Paper 1 matches only");
+  await page.selectOption("#tn-question-type","structured");
+  check(await page.locator(".tn-result").count()>0&&!((await page.locator("#tn-question-results").textContent()).includes("/12/")),"structured filter excludes Paper 1 MCQs");
+  await page.selectOption("#tn-question-type","all");
+  check(await page.locator(".tn-result").count()===5,"All question types restores combined P1 and P2 results");
   check((await page.locator("#tn-question-results").textContent()).includes("9702/12/M/J/25 Q1"),"Paper 1 question numbering and component are correct");
   const p1qp=await page.locator('.tn-result a:has-text("Open question paper")').first().getAttribute("href");
   check(p1qp==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_12.pdf","Paper 1 opens its own matching question paper PDF");
@@ -70,6 +78,7 @@ const server=http.createServer((req,res)=>{
   check(await page.locator(".tn-result").count()===0,"year filter removes out-of-session mapped questions");
 
   await page.selectOption("#tn-subject","maths");
+  check(await page.locator("#tn-question-type").isHidden(),"question-type filter is hidden for non-Physics subjects");
   await page.selectOption("#tn-paper","p1");
   await page.selectOption("#tn-year","25");
   await page.selectOption("#tn-session","s");
