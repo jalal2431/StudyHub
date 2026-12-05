@@ -111,7 +111,7 @@ const server=http.createServer((req,res)=>{
   check(await page.locator(".tn-result").count()===15&&["9608/21/O/N/20 Q5","9608/22/O/N/20 Q5","9608/23/O/N/20 Q5"].every(code=>cs9608P2Text.includes(code)),"legacy 9608 Paper 2 shows all 15 audited questions across /21, /22 and /23");
   await page.selectOption("#tn-topic","9608-p2-2.2.3");
   const cs9608FilesText=await page.locator("#tn-question-results").textContent();
-  check(await page.locator(".tn-result").count()===2&&["9608/21/O/N/20 Q3","9608/22/O/N/20 Q5"].every(code=>cs9608FilesText.includes(code)),"legacy 9608 file-handling filter finds both file-processing questions");
+  check(await page.locator(".tn-result").count()===3&&["9608/21/O/N/20 Q3","9608/22/O/N/20 Q1","9608/22/O/N/20 Q5"].every(code=>cs9608FilesText.includes(code)),"legacy 9608 file-handling filter finds all three mapped file-processing questions");
   await page.selectOption("#tn-topic","all");
   await page.selectOption("#tn-subject","physics");
   await page.selectOption("#tn-paper","p3");
