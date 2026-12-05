@@ -342,3 +342,38 @@ All listed variants for Maths P1 in the 2025 audit inventory now have a question
 - /12 F/M was pre-existing. The old mapping had Q1 incorrectly assigned to coordinate geometry and Q10 missing differentiation; both were corrected. Its source now points to the exact QP PDF.
 - /12 M/J and /12 O/N were pre-existing. Their 11- and 10-question maps were checked against the printed QPs and matching MS covers; exact direct QP source URLs replaced the generic paperstreak links.
 - The temporary duplicate /12 F/M block introduced during work was removed; the duplicate-key regression passed in the subsequent map validation.
+
+
+## Question Vault checkpoint — 6 December 2026 (Maths P4 started)
+
+Current work remains in draft PR #34, branch `vault/2025-yearly-expansion`; do not merge or deploy.
+
+### Maths P4 / Mechanics 2025 — completed first batch
+- 9709/42 F/M/25: all 7 questions mapped after opening exact QP and matching MS; both covers confirm the February/March 2025 component.
+- 9709/42 M/J/25: all 7 existing questions re-audited after opening exact QP and matching MS; both covers confirm the May/June 2025 component. Updated Q2 to include both momentum and energy/work/power, and replaced generic source with exact direct QP URL.
+- Mechanics topic IDs from the syllabus:
+  - 4.1 Forces and equilibrium
+  - 4.2 Kinematics of motion in a straight line
+  - 4.3 Momentum
+  - 4.4 Newton's laws of motion
+  - 4.5 Energy, work and power
+- Exact component evidence and topic classifications are in `question-vault/2025-audit.md`.
+
+### Current code/test totals
+- Question map: 392 records total — Physics 217, Maths 138, CS 37.
+- Maths P1 2025 is fully mapped for all listed variants (see prior checkpoint).
+- Maths P4 now has question-level mappings for 9709/42 F/M and M/J 2025; all other 2025 variants remain to be audited/mapped.
+- Exact map tests assert 7 question numbers and direct QP source for both /42 variants. Browser test now switches the Mechanics selector to F/M/25 and checks the 7 results.
+- Latest branch HEAD: `a76da7d5408bfa929cd96bdba6ff36ece08665cb`; latest code commit: `85a3b65e7dfc785b1be5991b0767659bd93c3d33`.
+- Workflow run `47566779117` is in progress for code commit `85a3b65e7dfc785b1be5991b0767659bd93c3d33`; subsequent audit-only commit does not alter tested code. Inspect the run before declaring validation passed.
+
+### Exact next actions
+1. Check run `47566779117` and inspect the Topical Navigator browser tests. Fix any failure before adding more Mechanics mappings.
+2. Continue Maths P4: M/J variants 9709/41, /43, /45; O/N variants /41, /42, /43, /45. The current inventory is in `question-vault/2025-audit.md`.
+3. For every variant, open exact QP and matching MS, verify printed component/session, count all numbered questions, map to one or more of the five Mechanics topic IDs, and add exact question-sequence/source assertions. Re-audit any existing map blocks in place.
+4. Complete Physics P1/P2/P3 and CS P1/P2 only after Maths P4 2025 is reconciled. Do not start 2024 before the full 2025 scope is complete.
+5. Update this progress file and the audit after each verified batch with commit SHA, counts, CI status and exact next variant.
+
+### Do not repeat completed work
+- Maths P1 all listed 2025 components are complete.
+- Maths P4 9709/42 F/M/25 and M/J/25 are complete. Do not append duplicates; update existing entries if corrections are needed.
