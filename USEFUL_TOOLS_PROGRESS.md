@@ -1663,3 +1663,16 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Exact /13 QP/MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_qp_13.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_ms_13.pdf
 - Updated the Useful Tools landing badge to **986 mapped question references**.
 - CI and Pages deployment for this batch are pending verification.
+
+
+### 2023 CS Paper 2 /21 O/N source audit and mapping — 6 December 2026
+
+- The 2023 CS Paper 1 O/N batch landed in commit `74672b406d4c60bbe20295907ec49e121e4fb018`; regression workflow `47578803039` and Pages deployment `47578802065` both succeeded. Workload Manager, Topical Navigator and Study Timer browser acceptance steps all completed successfully.
+- Verified exact 9618/21 O/N/23 question paper, matching mark scheme and enclosed insert. QP/MS covers confirm Paper 2 Fundamental Problem-solving and Programming Skills, 75 marks; insert cover confirms matching component/session. Inspected all eight numbered questions against the mark scheme.
+- Added eight topic-level mappings: CASE/data types/array indexing; stepwise refinement and constructs; stack ADT; arrays/functions/loops; debugging/input handling/testing; procedures/string concatenation/scope; state-transition diagrams; text files/EOF/modular message handling/string parsing.
+- Added data regression assertions for all eight question numbers, exact QP source and representative ADT/array/file topics. Added browser acceptance checks for the 2023 O/N Paper 2 /21 total and ADT topic filter.
+- Updated `question-vault/2023-audit.md` with QP/MS/insert links and detailed coverage. Updated landing badge to **994 mapped question references**.
+- New expected totals: **994** — Physics 560, Maths 187, Computer Science 247. 2023 CS P1 remains 46 references; 2023 CS P2 O/N /21 adds 8. CI and Pages for this batch are pending verification.
+- Exact QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_qp_21.pdf
+- Exact MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_ms_21.pdf
+- Exact insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_in_21.pdf

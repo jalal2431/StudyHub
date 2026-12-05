@@ -1,6 +1,6 @@
 # 9618 Computer Science — 2023 component audit
 
-Scope: existing 2023 Computer Science topical mapping in StudyHub. This is a partial audit, not a claim that every 2023 session/variant is mapped.
+Scope: verified 2023 Computer Science topical mapping in StudyHub. This remains a partial audit; only components listed in the table have completed exact-source review.
 
 ## Verified component
 
@@ -12,6 +12,7 @@ Scope: existing 2023 Computer Science topical mapping in StudyHub. This is a par
 | 9618/11 Paper 1 | October/November 2023 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_qp_11.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_ms_11.pdf) | Not required |
 | 9618/12 Paper 1 | October/November 2023 | 9 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_qp_12.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_ms_12.pdf) | Not required |
 | 9618/13 Paper 1 | October/November 2023 | 9 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_qp_13.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_ms_13.pdf) | Not required |
+| 9618/21 Paper 2 | October/November 2023 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_qp_21.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_ms_21.pdf) | [Insert](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_in_21.pdf) |
 
 ### 9618/12 M/J/23 — Paper 1
 
@@ -30,10 +31,9 @@ Scope: existing 2023 Computer Science topical mapping in StudyHub. This is a par
 
 ## Remaining 2023 coverage to investigate
 
-The current map contains only the May/June 2023 Paper 1 /12 component. The following component families are not currently represented by a 2023 CS entry in `topical-map.js`; confirm each paper exists in the catalogue before adding it:
+The current map includes all six 2023 Paper 1 variants and the October/November 2023 Paper 2 /21 component. Remaining components to verify are:
 
-- Paper 1: all M/J and O/N variants /11, /12 and /13 have now been mapped.
-- Paper 2: M/J variants /21, /22 and /23; O/N variants /21, /22 and /23.
+- Paper 2: M/J variants /21, /22 and /23; O/N variants /22 and /23.
 
 Do not infer availability from numbering alone. For each candidate, inspect the exact QP and matching MS, plus a companion insert for Paper 2 where supplied.
 
@@ -76,3 +76,22 @@ The current May/June 2023 Paper 1 coverage is now /11 (6), /12 (7), /13 (7) = **
 - Added nine topic-level mappings with exact QP source. No question wording or mark-scheme answers copied.
 
 The 2023 CS Paper 1 O/N coverage is now /11 (8), /12 (9), /13 (9) = **26 questions**. Together with M/J/23, all six 2023 Paper 1 variants now have **46 question references**.
+
+
+## 9618/21 October/November 2023 — Paper 2
+
+- Checked exact QP cover: Computer Science 9618/21, Paper 2 Fundamental Problem-solving and Programming Skills, October/November 2023, 75 marks; it specifies the enclosed insert.
+- Checked matching MS cover: 9618/21, October/November 2023, maximum mark 75.
+- Checked matching insert cover: 9618/21, October/November 2023. Insert supplies pseudocode string/numeric/date/file functions and operators.
+- Inspected all eight numbered questions and corresponding mark-scheme sections.
+- Topic-level classification:
+  - Q1: CASE selection, expression evaluation, data types and array indexing
+  - Q2: stepwise refinement, algorithm design, sequence/selection/iteration
+  - Q3: stack abstract data type, array implementation and push operation
+  - Q4: array traversal, functions, parameters, loops and selection
+  - Q5: debugging operators, numeric input handling, algorithm testing and edge cases
+  - Q6: procedures, string concatenation, Boolean control and global/local scope
+  - Q7: state-transition diagrams and algorithm representation
+  - Q8: text-file processing, EOF, modular procedures, message fields and string parsing
+- Added eight topic-level question references with the exact QP PDF as the classification source. The QP, MS and insert are linked from the audit; no question wording or mark-scheme answers are reproduced.
+- The verified 2023 CS Paper 2 O/N /21 slice now contains **8 questions**. The other five 2023 Paper 2 variants remain pending exact-source review.

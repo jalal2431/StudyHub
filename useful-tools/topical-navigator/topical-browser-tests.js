@@ -202,6 +202,15 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-topic","all");
   const csP2ON24Text=await page.locator("#tn-question-results").textContent();
   check(await page.locator(".tn-result").count()===24&&["9618/21/O/N/24 Q8","9618/22/O/N/24 Q8","9618/23/O/N/24 Q8"].every(code=>csP2ON24Text.includes(code)),"CS Paper 2 October/November 2024 shows all 24 questions across /21, /22 and /23");
+  await page.selectOption("#tn-year","23");
+  const csP2ON23Text=await page.locator("#tn-question-results").textContent();
+  check(await page.locator(".tn-result").count()===8&&csP2ON23Text.includes("9618/21/O/N/23 Q8"),"CS Paper 2 October/November 2023 shows all eight audited /21 questions");
+  await page.selectOption("#tn-topic","9618-p2-10.4");
+  const csP2ON23Adt=await page.locator("#tn-question-results").textContent();
+  check(csP2ON23Adt.includes("9618/21/O/N/23 Q3"),"CS Paper 2 O/N 2023 ADT filter finds the stack implementation question");
+  await page.selectOption("#tn-year","24");
+  await page.selectOption("#tn-topic","all");
+
   await page.selectOption("#tn-topic","9618-p2-10.4");
   const csP2ON24Adt=await page.locator("#tn-question-results").textContent();
   check(["9618/22/O/N/24 Q3","9618/23/O/N/24 Q3"].every(code=>csP2ON24Adt.includes(code)),"CS Paper 2 O/N 2024 ADT filter finds both stack and linked-list implementations");
