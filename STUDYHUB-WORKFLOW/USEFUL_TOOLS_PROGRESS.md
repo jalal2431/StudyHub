@@ -344,7 +344,7 @@ Continue Milestone 2 only. Resolve the browser-preview limitation or arrange an 
 
 - **Active branch:** `feature/grade-calculator-june-2026-final`
 - **Active PR:** #26 — https://github.com/jalal2431/StudyHub/pull/26
-- **Latest head:** `acb8583ed5c9a0c0673c22f2420574410a1cf7c5`
+- **Latest head:** `64ebcfe72829a827c628cc9baf39e45750833bf2`
 - **PR #26 remains open and mergeable.** PR #25 is closed unmerged.
 - No calculator code has been merged or published.
 
@@ -381,8 +381,9 @@ The official November 2025 and March 2026 PDFs contain A Level routes, so the li
 
 ### Latest validation on PR #26
 
-- Dedicated Useful Tools workflow **47549876165**: passed.
-- Full StudyHub regression workflow **47549876085**: passed.
+- Dedicated Useful Tools workflow **47550027019**: passed.
+- Full StudyHub regression workflow **47550027017**: passed.
+- The workflow configuration is now identical on `main` and the feature branch; the live integration test runs on pull requests, avoiding a false failure against the not-yet-updated production code on direct main pushes.
 - Live calculator integration suite: **32 checks completed**.
 - Secondary `data.json` / `engine.js` suite: **18/18 passed**.
 - Wider regression checks, including the 343-check Paper 1 source audit, passed.
