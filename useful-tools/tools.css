@@ -30,7 +30,7 @@ body.wt:after{opacity:.2;background-size:48px 48px}
 .wticon{width:47px;height:47px;display:grid;place-items:center;border-radius:15px;color:var(--ac);background:color-mix(in srgb,var(--ac) 12%,#0c1223);border:1px solid color-mix(in srgb,var(--ac) 26%,transparent)}
 .wticon svg{width:25px;height:25px}
 .wtstatus{font:700 .6rem 'JetBrains Mono',monospace;letter-spacing:.05em;text-transform:uppercase;border:1px solid #ffffff20;border-radius:99px;padding:.32rem .55rem;color:#c8d2e9}
-.wtstatus.next{color:#c9b9ff;border-color:#695aa6;background:#4c367a22}.wtstatus.design{color:#a8ede0;border-color:#397c72;background:#174a4322}.wtstatus.later{color:#f5d2a3;border-color:#80613b;background:#583a1822}
+.wtstatus.available{color:#a8f0d9;border-color:#397c72;background:#174a4322}.wtstatus.next{color:#c9b9ff;border-color:#695aa6;background:#4c367a22}.wtstatus.design{color:#a8ede0;border-color:#397c72;background:#174a4322}.wtstatus.later{color:#f5d2a3;border-color:#80613b;background:#583a1822}
 .wtcard h3{font:700 1.32rem 'Space Grotesk',sans-serif;letter-spacing:-.025em}
 .wtcard p{color:#a8b4d0;font-size:.88rem;line-height:1.55;margin:0}
 .wttags{display:flex;gap:.35rem;flex-wrap:wrap;margin-top:auto}.wttags span{border:1px solid #ffffff18;border-radius:999px;padding:.22rem .48rem;color:#c1cbe2;font-size:.66rem}

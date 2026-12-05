@@ -110,7 +110,7 @@ Status: Initial implementation committed; static route checks passed; visual bro
 - All tool subpages are design previews only. No grade calculation, syllabus tracking, mistake persistence, topical index or timer interaction is active yet.
 
 ### Milestone 2 — Grade & Component Calculator
-Status: Functional implementation prepared for first publication; automated tests and deployment verification pending.
+Status: Functional calculator published with two official series; regression suite passes; live visual verification remains pending.
 - Data set: June 2026 official threshold PDFs for 9709, 9702 and 9618, plus the official component-weighting document.
 - Imported 20 Mathematics routes, 14 Physics routes and 6 Computer Science routes, including AS and linear full A-level combinations.
 - Physics practical components 31–35, 37 and 38 use the published 0.75 weighting (40 raw marks become 30 weighted marks). Included Maths and CS routes use their official factors.
@@ -119,7 +119,9 @@ Status: Functional implementation prepared for first publication; automated test
 - Target planner uses unrounded partial weighted marks until all components are considered; suggested component marks are illustrative, evenly spread and conservative.
 - PUM is explicitly not generated. Cambridge reports it separately; it cannot be derived from the raw marks or threshold table.
 - This release imports June 2026 only. Historical series and staged A-level carry-forward routes remain future work.
-- Includes Node regression tests and a dedicated GitHub Actions workflow; record final run and commit SHA after publication.
+- Includes Node regression tests and a dedicated GitHub Actions workflow. Initial commit 070e3631de9ffcc4ac19d464ecc27171d8dcd6b5; run 47540778283 succeeded: 12/12 tests passed and both JS syntax checks passed.
+- Extended the calculator to June 2026 and November 2025, with series-aware selection and direct source-PDF links. June/November route counts: Mathematics 20/20; Physics 14/11; Computer Science 6/6. The route catalogue is selected, not exhaustive of every Cambridge option.
+- November 2025 regression cases cover P1+M1 Mathematics, Physics practical variant 36 and Computer Science AS. Live visual/deployment verification remains pending.
 
 
 ### Milestone 3 — Workload Manager + Mistake Bank

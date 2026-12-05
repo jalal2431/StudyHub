@@ -1,12 +1,13 @@
 (function(){
 "use strict";
-var data=null,subjectKey="maths",level="AS",routeId="as-12-42",mode="calculate";
+var data=null,subjectKey="maths",seriesId="2026-06",level="AS",routeId="as-12-42",mode="calculate";
 var $=function(id){return document.getElementById(id);};
-var subjectSelect=$("gc-subject"),levelSelect=$("gc-level"),routeSelect=$("gc-route"),componentBox=$("gc-components"),resultBox=$("gc-result"),thresholdBox=$("gc-thresholds"),targetSelect=$("gc-target-grade"),dataStatus=$("gc-data-status");
+var subjectSelect=$("gc-subject"),seriesSelect=$("gc-series"),levelSelect=$("gc-level"),routeSelect=$("gc-route"),componentBox=$("gc-components"),resultBox=$("gc-result"),thresholdBox=$("gc-thresholds"),targetSelect=$("gc-target-grade"),dataStatus=$("gc-data-status");
 var calcTab=$("gc-mode-calculate"),targetTab=$("gc-mode-target"),targetControl=$("gc-target-control"),modeHelp=$("gc-mode-help");
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
 function fmt(n){return n==null?"—":String(Math.round(n*100)/100);}
-function subject(){return data.subjects[subjectKey];}
+function selectedSeries(){return data.series.find(function(s){return s.id===seriesId;});}
+function subject(){var base=data.subjects[subjectKey],series=base.series[seriesId];return {name:base.name,code:base.code,components:base.components,routes:series.routes,source:series.source};}
 function route(){return subject().routes.find(function(r){return r.id===routeId;});}
 function componentName(id){
  var group=id.charAt(0);
@@ -79,7 +80,8 @@ function renderTarget(r){
 }
 function renderResult(){
  if(!data||!route())return;
- dataStatus.textContent="Published threshold data · "+data.series.label;
+ dataStatus.textContent="Published threshold data · "+selectedSeries().label;
+ $("gc-series-source").href=subject().source;$("gc-series-source").textContent="Official "+selectedSeries().label+" "+subject().code+" threshold PDF ↗";
  var r=route();
  if(mode==="target"){renderTarget(r);return;}
  var result=window.StudyHubGradeEngine.evaluate(subject(),r,marks());
@@ -95,6 +97,9 @@ function setMode(next){
 }
 function start(){
  subjectSelect.value=subjectKey;
+ seriesSelect.innerHTML=data.series.map(function(s){return '<option value="'+esc(s.id)+'">'+esc(s.label)+' · published</option>';}).join("");
+ seriesSelect.value=seriesId;
+ seriesSelect.addEventListener("change",function(){seriesId=seriesSelect.value;renderLevels("AS");});
  subjectSelect.addEventListener("change",function(){subjectKey=subjectSelect.value;renderLevels("AS");});
  levelSelect.addEventListener("change",function(){level=levelSelect.value;renderRoutes();});
  routeSelect.addEventListener("change",function(){routeId=routeSelect.value;renderComponents();});
