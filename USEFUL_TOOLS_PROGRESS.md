@@ -1815,3 +1815,14 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Live Useful Tools landing page read confirms **1110 mapped question references**.
 - 2021 M/J CS P1 now covers /11, /12, /13 (8 questions each) = **24 references**. Current totals: **1110** — Physics 560, Maths 187, Computer Science 363.
 - Next: 2021 O/N Paper 1 /11-/13 and 2021 M/J + O/N Paper 2 /21-/23, all checked against exact QP/MS/insert sources.
+
+
+### 2021 CS Paper 1 /11, /12 and /13 O/N mapping batch — 6 December 2026
+
+- Previous checkpoint: 2021 CS P1 M/J /11-/13 (8 questions each) passed CI `47580682889` and Pages `47580681972`; valid-topic correction was committed and the live landing page confirmed 1110 mapped references.
+- Verified exact 9618/11, /12 and /13 O/N/21 QP and matching MS. All covers confirm Paper 1 Theory Fundamentals, October/November 2021, maximum mark 75. Inspected all eight numbered questions in each component against the corresponding MS.
+- Added 24 topic-level mappings: /11 and /13 cover binary units/overflow/hex, data security/integrity/validation/malware, logic circuits, professional ethics/translators, relational databases/DDL/DML/data dictionaries, F-E registers/assembly/bitwise operations, sound sampling/compression and LAN/WAN hardware; /12 covers security/integrity, logic gates, microphone and router/WAP networking, binary arithmetic, vector/bitmap graphics and compression, relational databases/SQL, OS interrupts/file management/utility programs and Von Neumann registers/assembly.
+- Added data regression assertions for all question numbers, exact QP sources and representative topic assignments. Added browser acceptance for all 24 O/N/21 P1 results and instruction-set filtering across all three variants.
+- Updated `question-vault/2021-audit.md` with exact QP/MS links and question-level coverage. Updated landing badge to **1134 mapped question references**.
+- New expected totals: **1134** — Physics 560, Maths 187, Computer Science 387. 2021 CS P1 now covers both sessions, 48 question references. CI and Pages for this batch are pending verification.
+- Exact QP/MS pairs: /11 https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w21_qp_11.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w21_ms_11.pdf ; /12 https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w21_qp_12.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w21_ms_12.pdf ; /13 https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w21_qp_13.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w21_ms_13.pdf.

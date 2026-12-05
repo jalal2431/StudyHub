@@ -212,6 +212,15 @@ const server=http.createServer((req,res)=>{
   check(["9618/11/M/J/21 Q3","9618/12/M/J/21 Q4","9618/13/M/J/21 Q3"].every(code=>csP1MJ21Cpu.includes(code)),"CS Paper 1 M/J 2021 instruction-set filter finds all three variants");
   await page.selectOption("#tn-topic","all");
   await page.selectOption("#tn-chapter","all");
+  await page.selectOption("#tn-year","21");
+  await page.selectOption("#tn-session","w");
+  const csP1ON21Text=await page.locator("#tn-question-results").textContent();
+  check(await page.locator(".tn-result").count()===24&&["9618/11/O/N/21 Q8","9618/12/O/N/21 Q8","9618/13/O/N/21 Q8"].every(code=>csP1ON21Text.includes(code)),"CS Paper 1 October/November 2021 shows all 24 questions across /11, /12 and /13");
+  await page.selectOption("#tn-topic","9618-p1-4.3");
+  const csP1ON21Cpu=await page.locator("#tn-question-results").textContent();
+  check(["9618/11/O/N/21 Q6","9618/12/O/N/21 Q8","9618/13/O/N/21 Q6"].every(code=>csP1ON21Cpu.includes(code)),"CS Paper 1 O/N 2021 instruction-set filter finds all three variants");
+  await page.selectOption("#tn-topic","all");
+  await page.selectOption("#tn-chapter","all");
   await page.selectOption("#tn-year","24");
   await page.selectOption("#tn-session","w");
   await page.selectOption("#tn-paper","p2");
