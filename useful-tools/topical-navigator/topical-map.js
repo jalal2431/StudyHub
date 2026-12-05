@@ -146,6 +146,16 @@ addTopics("cs","p1","9618","23","s","12","https://paperstreak.com/past/9618_s23_
  {question:6,topicIds:["9618-p1-3.2"]},
  {question:7,topicIds:["9618-p1-5.1","9618-p1-5.2","9618-p1-7.1"]}
 ]);
+addTopics("cs","p2","9618","24","s","22","https://paperstreak.com/past/9618_s24_22",[
+ {question:1,topicIds:["9618-p2-9.2","9618-p2-11.1"]},
+ {question:2,topicIds:["9618-p2-9.2","9618-p2-11.1"]},
+ {question:3,topicIds:["9618-p2-10.1","9618-p2-10.2"]},
+ {question:4,topicIds:["9618-p2-11.3"]},
+ {question:5,topicIds:["9618-p2-12.3"]},
+ {question:6,topicIds:["9618-p2-11.1","9618-p2-10.3"]},
+ {question:7,topicIds:["9618-p2-9.1","9618-p2-12.2"]},
+ {question:8,topicIds:["9618-p2-9.1","9618-p2-11.1","9618-p2-10.3"]}
+]);
 addTopics("cs","p2","9618","25","s","21","https://paperstreak.com/past/9618_s25_21",[
  {question:1,topicIds:["9618-p2-10.1","9618-p2-9.2","9618-p2-9.1"]},
  {question:2,topicIds:["9618-p2-12.3","9618-p2-11.1"]},
