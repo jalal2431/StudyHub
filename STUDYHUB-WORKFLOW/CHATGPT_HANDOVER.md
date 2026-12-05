@@ -1418,3 +1418,22 @@ These are separate unfinished workstreams and should remain until separately rev
 - Browser suites: 22 Workload Manager checks and 36 Topical Navigator checks; merge logic 8 scenarios. Catalogue tests check 965 records.
 - Public Pages visual QA and real-account sign-in remain unverified; Workload browser suite uses mocked Supabase. Do not claim full live acceptance.
 - Next: finish CI, merge PR #29, verify Pages if possible, then Milestone 5 Study Timer.
+
+
+## Latest handover — Topical Navigator merged; Study Timer PR #30
+
+- Topical Navigator PR #29 is merged to main in commit `b099ac46a82b096313890d167c0c0172acb314ed`.
+- Post-merge full regression workflow `47557202742` passed.
+- Post-merge Useful Tools workflow `47557202824` passed, including topical map tests and browser suites.
+- Topical Navigator release has 965 direct QP/MS catalogue records and 225 verified question references across Maths, Physics and CS. Exact coverage limitations are documented in section 13 of the progress file.
+- Next milestone Study Timer is active:
+  - Branch `feature/study-timer`
+  - Draft PR #30: https://github.com/jalal2431/StudyHub/pull/30
+  - Three modes: Focus, Past Paper and Stopwatch.
+  - Seven official AS paper durations from Cambridge syllabuses; source links in `timer-presets.js`.
+  - Local persistence for active timer, session history and daily totals; optional browser notification; Cozy/Cool themes.
+  - No cloud sync claimed for Timer.
+- Timer PR CI run `47557609496`: calculator, workload data, sync merge tests, catalogue tests, topical map tests, timer duration data tests and JS syntax had passed; Playwright installation was in progress at last check.
+- Wait for all browser suites (Workload Manager, Topical Navigator, Study Timer), fix failures, then merge only after checks pass.
+- Public Pages visual smoke test and real-account auth acceptance remain unverified due browser/network restrictions.
+- After Timer merges, perform a final Useful Tools end-to-end audit; do not drift into Computer Science learning-area changes.
