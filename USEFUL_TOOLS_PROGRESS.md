@@ -259,3 +259,51 @@ Current PR: #34, draft, branch `vault/2025-yearly-expansion`, base `main`: https
 - 9709/12 F/M/25 MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m25_ms_12.pdf
 - 9709/11 O/N/25 QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_11.pdf
 - 9709/11 O/N/25 MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_ms_11.pdf
+
+
+## Question Vault checkpoint — 6 December 2026 (latest handover)
+
+Current work remains in draft PR #34 on `vault/2025-yearly-expansion`: https://github.com/jalal2431/StudyHub/pull/34. It is not merged or deployed. User explicitly asked that this file be kept current so a fresh context can resume without repeating completed work.
+
+### Verified Maths P1 2025 coverage so far
+- May/June:
+  - 9709/11: 10/10 questions newly mapped.
+  - 9709/12: 11/11 existing questions re-audited; exact source URL replaced with direct QP PDF.
+  - 9709/13: 11/11 questions newly mapped.
+  - 9709/15: 10/10 questions newly mapped.
+  - Aggregate: 42 mapped questions across all four listed variants.
+- February/March:
+  - 9709/12: 11/11 existing questions re-audited; corrected Q1 topic from coordinate geometry to quadratics and Q10 to include differentiation plus integration; exact source URL replaced with direct QP PDF. Do not add a duplicate mapping block.
+- October/November:
+  - 9709/11: 11/11 questions newly mapped.
+  - 9709/12: 10/10 existing questions re-audited; exact source URL replaced with direct QP PDF.
+  - 9709/13: 11/11 questions newly mapped.
+  - Aggregate: 32 mapped questions across variants 11, 12 and 13.
+  - 9709/15 remains the next outstanding Maths P1 component.
+
+### Exact PDF evidence
+For all newly mapped or re-audited Maths P1 components listed above, the exact QP and matching MS PDFs were opened; both covers confirmed the matching 9709 component and exam session. The printed QP question counts were checked. The audit document records exact QP/MS links and topic classifications:
+- `question-vault/2025-audit.md`
+- Exact paper links are recorded there for /11, /12, /13, /15 M/J; /12 F/M; /11, /12, /13 O/N.
+- Never treat an external index or generated catalogue URL as proof that an exact PDF was opened.
+
+### Current code and regression totals
+- Current expected question-map total: 374 (Physics 217, Maths 120, CS 37).
+- Default Maths P1 browser expected result count: 106 across mapped sessions/years.
+- M/J 2025 Maths P1 browser result count: 42.
+- O/N 2025 Maths P1 browser result count: 32 across /11, /12 and /13.
+- Exact map tests exist for the newly mapped/re-audited variants: F/M /12, M/J /11, /12, /13, /15, O/N /11, /12, /13. These assert complete question-number sequences and direct QP source URLs.
+- Latest branch HEAD at this checkpoint: `db96d14c2600707335a2ae0a4bb8f11692d42476`.
+- Workflow run `47566542113` is currently in progress on code commit `72580b0bbf9210b0bad406006a69dc4fd71fc84e`, immediately before the latest audit-doc-only commit. Wait for its result and inspect logs. If a new workflow run is not triggered for the doc-only commit, the code validation still applies to the same code files; do not overstate the exact tested HEAD.
+
+### Immediate resume point
+1. Finish checking run `47566542113` and fix any remaining test failures before adding further map records.
+2. Complete 9709/15 O/N/25: open exact QP and matching MS, check covers and all printed questions, add topic-level records, exact map assertions, and update browser counts. This should bring O/N Maths P1 to 43 results and default Maths P1 to 117.
+3. Then complete Maths P4 / Mechanics 1 for F/M, M/J and O/N 2025, all inventory variants. After that continue Physics P1/P2/P3 and CS P1/P2.
+4. Keep 2025 as the active year until all subjects/components/sessions/variants and endpoint checks are reconciled. Do not begin 2024 yet.
+5. Update this file and the audit after each meaningful verified batch. Include the new commit SHA, current map counts, latest workflow status, and exact next paper.
+
+### Important deduplication guard
+- F/M /12 and M/J /12 and O/N /12 were already present before this expansion. Their existing records have been audited and corrected in place; do not append new blocks for them.
+- A duplicate F/M /12 block was briefly introduced and then removed after the duplicate-map test caught it. The current map has one record per question key.
+- Do not repeat the completed /11, /13 or /15 M/J mappings, or /11 O/N and /13 O/N mappings.
