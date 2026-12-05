@@ -99,7 +99,7 @@ This is a baseline read from `useful-tools/topical-navigator/topical-map.js`, no
 | Physics P1 | F/M 12; M/J 11, 12, 13, 14; O/N 11, 12, 13, 14 | F/M /12; M/J /11, /13, /14; O/N /11 newly mapped; existing /12 maps and remaining variants need audit |
 | Physics P2 | M/J 22, 23; O/N 21, 24 | Remaining variants and F/M |
 | Physics P3 | No question-level topical map | Needs a practical-skills classification model; do not force practical tasks into theory chapters |
-| Computer Science P1 | M/J 11, 12, 13; O/N 11 | O/N 12, 13 |
+| Computer Science P1 | M/J 11, 12, 13; O/N 11, 12 | O/N 13 |
 | Computer Science P2 | M/J 21 | Remaining M/J and O/N variants |
 
 ## 2025 execution checklist
@@ -726,3 +726,13 @@ The existing catalogue generates deterministic PapaCambridge PDF filenames. Exis
 - The paper has seven numbered questions. Mapped Q1 to data representation, bitmap graphics and sound representation; Q2 to hardware/peripherals and CPU architecture; Q3 to networks, language translators, data security and professional ethics; Q4 to logic gates/circuits; Q5 to assembly language and bit manipulation; Q6 to database concepts, DBMS and SQL; Q7 to binary data representation and arithmetic.
 - Added seven question-level references using existing 9618 Paper 1 syllabus topic IDs. Matching MS content was checked against the question topics; no question or mark-scheme text was copied into StudyHub.
 - Regression assertions check all seven question numbers and the exact QP source. Browser acceptance expectations updated for the new graphics, CPU, and May/June Paper 1 result counts.
+
+
+### Computer Science Paper 1 — 9618/12 O/N/25
+
+- Opened the exact question paper: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_qp_12.pdf. Its printed cover confirms Computer Science 9618/12, Paper 1 Theory Fundamentals, October/November 2025, 75 marks.
+- Opened the exact matching mark scheme: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_ms_12.pdf. Its cover confirms 9618/12, October/November 2025, maximum mark 75.
+- Inspected all eleven numbered questions and cross-checked their assessed areas against the matching mark scheme.
+- Added eleven topic-level references using the existing Paper 1 syllabus IDs: Q1 data integrity/verification; Q2 ethics and ownership; Q3 CPU architecture and assembly addressing; Q4 database concepts, DBMS and SQL; Q5 networks and security; Q6 data representation, sound, graphics, compression and integrity; Q7 binary/character representation; Q8 cloud networking, touchscreen hardware and utility software; Q9 logic circuits; Q10 language translators, software ownership and digital signatures/security; Q11 input/output hardware in an automated control context.
+- No question wording or mark-scheme answers were copied into StudyHub.
+- Regression tests assert all eleven question numbers, exact source URL, selected topic classifications and the aggregate map distribution. Browser acceptance now expects 21 O/N Paper 1 results across /11 and /12.

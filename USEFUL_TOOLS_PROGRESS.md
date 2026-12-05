@@ -1355,3 +1355,13 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - The /13 mapping batch is therefore CI-validated and deployment workflow completed. A fresh interactive live UI verification of the newly added /13 filters was not performed; do not claim that specific browser interaction was observed.
 - Current map totals: **809** records — Physics 560, Maths 187, Computer Science 62. CS P1 M/J/25 includes /11 (8), /12 (7), /13 (7) = 22 question references.
 - Next: reconcile the remaining 2025 Computer Science P1/P2 components from the audit. Open each exact QP and matching MS, inspect every numbered question, then update map/tests/audit/progress in one small batch. Do not start 2024 until 2025 is reconciled.
+
+
+### CS Paper 1 /12 O/N/25 mapping batch — 6 December 2026
+
+- Verified exact QP and matching MS covers for 9618/12 October/November 2025 (Paper 1 Theory Fundamentals, 75 marks) and inspected all eleven numbered questions against the matching mark scheme.
+- Added eleven question-level topic mappings using existing 9618 Paper 1 syllabus IDs. Coverage includes verification/data integrity, ethics and ownership, CPU/assembly, databases/SQL, networks/security, data representation and multimedia, cloud/touchscreen/utility software, logic circuits, translators/digital signatures, and hardware in a control-system context.
+- Updated the 2025 audit, map regression tests and Topical Navigator browser acceptance. Expected map total: **820** references — Physics 560, Maths 187, Computer Science 73. CS P1 O/N/25 now has 21 question references across /11 (10) and /12 (11); /13 remains to be audited.
+- This batch is committed to main as one coherent source/data/test/audit checkpoint. CI and Pages deployment must be checked before calling it validated or live.
+- Exact QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_qp_12.pdf
+- Exact MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_ms_12.pdf

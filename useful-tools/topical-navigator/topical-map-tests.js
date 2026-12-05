@@ -42,15 +42,25 @@ for(const rec of map){
  }
 }
 assert.deepEqual(missingPapers,[],"all mapped paper variants exist in the ten-year catalogue: "+missingPapers.join(", "));
-assert.equal(map.length,809,"question map contains expanded verified Physics, Maths and CS slices");
+assert.equal(map.length,820,"question map contains expanded verified Physics, Maths and CS slices");
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2").every(r=>r.mappingLevel==="chapter"),"Physics P1/P2 references are chapter-level AS theory mappings");
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p3").every(r=>r.mappingLevel==="topic"),"Physics P3 references use the existing practical-skill topic tree");
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"Maths P1 topic-level mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"CS P1 topic-level mappings are present");
 const countsBySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
-assert.deepEqual(countsBySubject,{physics:560,maths:187,cs:62},"expanded question references are distributed across all three subjects");
+assert.deepEqual(countsBySubject,{physics:560,maths:187,cs:73},"expanded question references are distributed across all three subjects");
 assert.ok(map.some(r=>r.subject==="maths"&&r.year==="23"&&r.component==="12"),"Maths 2023 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.year==="23"&&r.component==="12"),"CS 2023 Paper 12 topic mappings are present");
+
+
+const csON12=map.filter(r=>r.subject==="cs"&&r.paperId==="p1"&&r.year==="25"&&r.session==="w"&&r.component==="12");
+assert.equal(csON12.length,11,"9618/12/O/N/25 has eleven mapped questions");
+assert.deepEqual(csON12.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),Array.from({length:11},(_,i)=>String(i+1)),"all eleven printed CS /12 O/N questions are mapped exactly once");
+assert.ok(csON12.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_qp_12.pdf"),"CS /12 O/N mappings use topic-level classification and the exact QP source");
+assert.ok(csON12.find(r=>r.question==="1").topicIds.includes("9618-p1-6.2"),"CS /12 O/N Q1 covers data integrity and verification");
+assert.ok(csON12.find(r=>r.question==="4").topicIds.includes("9618-p1-8.3"),"CS /12 O/N Q4 covers database language and SQL");
+assert.ok(csON12.find(r=>r.question==="9").topicIds.includes("9618-p1-3.2"),"CS /12 O/N Q9 covers logic circuits");
+assert.ok(csON12.find(r=>r.question==="11").topicIds.includes("9618-p1-3.1"),"CS /12 O/N Q11 covers hardware input/output and control devices");
 
 const csMJU25V3=map.filter(r=>r.subject==="cs"&&r.paperId==="p1"&&r.year==="25"&&r.session==="s"&&r.component==="13");
 assert.equal(csMJU25V3.length,7,"9618/13/M/J/25 has seven mapped questions");
