@@ -431,3 +431,39 @@ The June 2025 fixture was inspected and its stored route thresholds were checked
 ### Next exact action
 
 Stay on Milestone 2 until a real browser acceptance pass can be completed. Verify the published calculator at desktop and mobile widths, route/series changes, AS and A Level grade displays, target planning, clear/reset behavior, keyboard focus and PDF source links. Once that is accepted, begin Milestone 3 (Workload Manager + Mistake Bank). Do not drift into CS learning-area work.
+
+
+## 10. Workload Manager + Mistake Bank — first implementation slice
+
+The user instructed ChatGPT to merge the Grade Calculator to main and continue. Work has therefore started on the next Useful Tools workstream while preserving the browser-acceptance gap from the calculator as a documented follow-up.
+
+- Draft PR: https://github.com/jalal2431/StudyHub/pull/27
+- Branch: `feature/workload-manager-mistake-bank`
+- Latest known branch head: `b9f23e08d03685214c3900bcdeeae2c90a827eab`
+- PR is intentionally **draft** and must not be merged yet.
+
+### Implemented on the draft branch
+- Replaced the illustrative Workload Manager preview with an interactive topic tracker.
+- Added a source-mapped AS syllabus hierarchy with **85 individual topics**:
+  - Mathematics 9709, syllabus 2026–2027: Paper 1 Pure Mathematics 1 and Paper 4 Mechanics (13 topics).
+  - Physics 9702, syllabus 2025–2027: shared AS theory topics for Papers 1 and 2, plus Paper 3 Advanced Practical Skills (42 topics).
+  - Computer Science 9618, syllabus 2027–2029: AS Paper 1 sections 1–8 and Paper 2 sections 9–12; Graphics and Sound are separate Multimedia items (30 topics).
+- Four independent progress stages per topic: learned, revised, first topical attempt, second topical attempt.
+- Mistake Bank supports silly/execution vs conceptual/method mistakes, question references, issue/correction notes, reviewed/retested states, and a derived flag after repeated unresolved conceptual mistakes on a topic.
+- Local browser storage, JSON backup export and print-friendly checklist.
+- Useful Tools CI updated to test the syllabus data structure and JavaScript syntax.
+
+### Validation and known gaps
+- Initial PR CI run `47552227065` passed the grade calculator regression/integration suites, the workload hierarchy test at the earlier 84-topic revision, and syntax checks.
+- After that run, the catalogue was refined to 85 topics and the overall dashboard was changed to aggregate all subjects. The latest head has **not** yet received a fresh CI run; do not claim current-head CI passed.
+- No cloud sync is implemented yet. The page explicitly says progress is currently stored on this browser only.
+- Mistake Bank is currently local-only as well.
+- Browser acceptance remains outstanding. Browser Use could not launch due insufficient project credits; local Chromium also could not navigate to the public Pages URL because the environment returned `ERR_BLOCKED_BY_ADMINISTRATOR`.
+- The initial syllabus topic map uses official Cambridge AS syllabus sources. A further pass is still needed to verify every nested learning outcome against the source documents and refine the practical-skill checklist.
+
+### Next exact actions
+1. Run fresh CI on the latest PR #27 head and resolve any failures.
+2. Finish cloud persistence and guest-to-account import using a new owner-scoped schema; do not alter existing Physics, Maths, CS tables or shared auth/profile structures.
+3. Add browser-level interaction tests for checkboxes, subject/paper filters, mistake creation/status transitions, backup export and print behavior.
+4. Complete browser acceptance when a browser environment is available.
+5. Only then mark PR #27 ready and merge it.
