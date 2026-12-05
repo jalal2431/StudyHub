@@ -34,7 +34,7 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-paper","p1");
   check((await page.locator("#tn-syllabus-count").textContent()).includes("8 individual topics"),"selected syllabus coverage count is visible");
   check(await page.locator(".tn-archive-card").count()>0,"ten-year paper catalogue populates full-paper archive");
-  check(await page.locator(".tn-result").count()===32,"default Maths P1 shows all mapped questions across the three audited sessions");
+  check(await page.locator(".tn-result").count()===43,"default Maths P1 shows mapped questions across the three audited sessions, including Feb/Mar");
 
   await page.selectOption("#tn-subject","physics");
   await page.selectOption("#tn-paper","p1-p2");
@@ -75,8 +75,9 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-paper","p1");
   await page.selectOption("#tn-component","12");
   await page.selectOption("#tn-year","25");
+  await page.selectOption("#tn-session","s");
   check((await page.locator("#tn-archive-results").textContent()).includes("9709/12"),"Maths full-paper archive is available");
-  check(await page.locator(".tn-result").count()===11,"Maths 9709/12 shows all eleven audited 2025 question references");
+  check(await page.locator(".tn-result").count()===11,"Maths 9709/12 shows all eleven audited M/J 2025 question references");
   check((await page.locator("#tn-question-results").textContent()).includes("9709/12/M/J/25 Q1"),"Maths question reference uses the correct paper code");
   check(await page.locator(".tn-result").count()===11,"Maths 2025 Paper 12 includes all eleven question references");
   await page.selectOption("#tn-paper","p4");
@@ -89,6 +90,9 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-paper","p1");
   await page.selectOption("#tn-component","12");
   await page.selectOption("#tn-year","25");
+  await page.selectOption("#tn-session","m");
+  check(await page.locator(".tn-result").count()===11&&(await page.locator("#tn-question-results").textContent()).includes("9709/12/F/M/25 Q1"),"Maths February/March 2025 Paper 12 shows all eleven mapped questions");
+  await page.selectOption("#tn-session","s");
   await page.selectOption("#tn-chapter","maths-p1-1");
   await page.selectOption("#tn-topic","9709-p1-1.3");
   check(await page.locator(".tn-result").count()===1&&(await page.locator("#tn-question-results").textContent()).includes("9709/12/M/J/25 Q8"),"Maths coordinate geometry topic maps to its audited question");
