@@ -6,6 +6,7 @@ on:
       - "useful-tools/grade-calculator/**"
       - "useful-tools/workload-manager/**"
       - "useful-tools/topical-navigator/**"
+      - "useful-tools/study-timer/**"
       - "past-papers/catalogue.js"
       - "past-papers/catalogue-tests.js"
       - ".github/workflows/useful-tools-tests.yml"
@@ -42,6 +43,8 @@ jobs:
         run: node past-papers/catalogue-tests.js
       - name: Validate topical question map against paper catalogue
         run: node useful-tools/topical-navigator/topical-map-tests.js
+      - name: Validate Study Timer paper duration presets
+        run: node useful-tools/study-timer/timer-data-tests.js
       - name: Check Workload Manager JavaScript syntax
         run: |
           node --check useful-tools/workload-manager/workload-data.js
@@ -53,6 +56,9 @@ jobs:
           node --check useful-tools/topical-navigator/topical-map.js
           node --check useful-tools/topical-navigator/topical-navigator.js
           node --check useful-tools/topical-navigator/topical-browser-tests.js
+          node --check useful-tools/study-timer/timer-presets.js
+          node --check useful-tools/study-timer/timer.js
+          node --check useful-tools/study-timer/timer-browser-tests.js
       - name: Install Playwright for Workload Manager browser tests
         run: |
           npm install --no-save playwright@1.65.0
@@ -61,6 +67,8 @@ jobs:
         run: node useful-tools/workload-manager/workload-browser-tests.js
       - name: Run Topical Navigator browser acceptance tests
         run: node useful-tools/topical-navigator/topical-browser-tests.js
+      - name: Run Study Timer browser acceptance tests
+        run: node useful-tools/study-timer/timer-browser-tests.js
       - name: Check calculator JavaScript syntax
         run: |
           node --check useful-tools/grade-calculator/engine.js
