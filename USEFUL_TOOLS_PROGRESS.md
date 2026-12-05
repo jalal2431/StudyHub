@@ -1239,3 +1239,14 @@ After **every completed paper or coherent batch**, before starting another:
 
 ## Connection interruption note
 The earlier "connection interrupted" messages have no diagnostic detail available to me, so I cannot reliably attribute them to the user's network. Long multi-call work sequences can be interrupted at the session/tool layer. To reduce lost work, make small, independently committed batches and write this checkpoint immediately after each batch rather than doing a long uncheckpointed run.
+
+
+## Immediate follow-up — Paper 3 browser regression corrected (6 Dec 2026)
+
+- The first latest CI run `47569865248` failed at browser acceptance line 108, not in map-data validation. The stale assertion expected zero Paper 3 topical results, which ceased to be true once verified P3 question maps were added.
+- Updated the assertion to require at least one initial P3 result and verify that every displayed result is a 9702/3x/2025 question reference. This preserves the intent (do not show unrelated/unverified paper references) without rejecting the new verified mappings.
+- An intermediate edit used an incorrectly escaped regular expression; run `47570084224` failed on that intermediate commit. It has been replaced with a simpler string-based check to avoid regex escaping.
+- Latest browser-test fix commit / current branch HEAD at this checkpoint: `71d0adeaa0204e1af90d11dfe39cf08a7e8144c0`.
+- Latest observed run before that fix: `47570084224` (failure on prior commit `7ce00220a0ec6c0208573031184af58ed110c943`). A workflow for the current HEAD may still be queued; check Actions before claiming validation.
+- No question-map records were changed in this regression fix. Current asserted totals remain 776 (Physics 552, Maths 187, CS 37).
+- Resume by checking the workflow for `71d0adeaa0204e1af90d11dfe39cf08a7e8144c0`; inspect the full browser-test log. Then continue Physics P3 O/N inventory from /35, /36, /37, /38. Do not repeat O/N /31, /33 or /34, nor any M/J/F/M P3 variants listed in the authoritative checkpoint above.
