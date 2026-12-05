@@ -1,5 +1,15 @@
 # StudyHub — ChatGPT Handover
 
+## Latest GPT continuation checkpoint — 5 December 2026
+
+- Current isolated working branch: `gpt/studyhub-topic-progress-checkpoint`, based on main commit `4e120dd8032c090015797d90329f7e06c845fcdd`.
+- A new durable project checkpoint is stored at `STUDYHUB-WORKFLOW/PROJECT_PROGRESS.md`. It records the topic-tracker inventory, current work and immediate next actions.
+- Existing tracker inventory: Maths P1 34 outcomes across 8 chapters; Physics AS 58 outcomes across 5 syllabus topics; CS Paper 1 62 outcomes across 4 chapters; CS Paper 2 41 outcomes across Sections 9–12. These are StudyHub learning-outcome IDs/paraphrases, not Cambridge-issued sub-objective numbering.
+- Investigated the latest main regression failure (run `47546232931`): all steps passed except the grade-calculator assertion that incorrectly assumed June 2026 A Level routes shared the AS maximum. Added explicit route-specific weighted maxima to A Level routes and made the test route-aware.
+- Branch commits: `fd2965464d4336aab359e7bc7559e407cfba098b` and `081efee074035d3d45bd5cc534150abdb0d807fc`. A fresh complete CI run has not yet been observed; do not claim this fix passed.
+- No merge, deployment, Pages publication, Supabase mutation, migration, branch deletion or force update. Continue with the tracker consistency audit and fresh regression validation.
+
+
 **Last updated:** 4 December 2026  
 **Repository:** `jalal2431/StudyHub`  
 **Primary Paper 2 branch:** `cs/paper2-notes`  
