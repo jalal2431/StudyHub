@@ -117,6 +117,9 @@ const server=http.createServer((req,res)=>{
   check((await page.locator("#tn-question-results").textContent()).includes("9709/42/M/J/24 Q1"),"Mechanics question references use the correct component");
   await page.selectOption("#tn-year","25");
   check(await page.locator(".tn-result").count()===7,"Maths Mechanics 2025 has seven topic-mapped questions");
+  await page.selectOption("#tn-session","m");
+  check(await page.locator(".tn-result").count()===7&&(await page.locator("#tn-question-results").textContent()).includes("9709/42/F/M/25 Q1"),"Maths Mechanics February/March 2025 has seven mapped questions");
+  await page.selectOption("#tn-session","s");
   await page.selectOption("#tn-paper","p1");
   await page.selectOption("#tn-year","25");
   await page.selectOption("#tn-session","m");
