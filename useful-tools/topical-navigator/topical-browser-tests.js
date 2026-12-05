@@ -188,7 +188,7 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-year","23");
   await page.selectOption("#tn-session","s");
   const csP1MJ23Text=await page.locator("#tn-question-results").textContent();
-  check(await page.locator(".tn-result").count()===7&&csP1MJ23Text.includes("9618/12/M/J/23 Q7"),"CS Paper 1 May/June 2023 shows all seven audited /12 questions");
+  check(await page.locator(".tn-result").count()===20&&["9618/11/M/J/23 Q6","9618/12/M/J/23 Q7","9618/13/M/J/23 Q7"].every(code=>csP1MJ23Text.includes(code)),"CS Paper 1 May/June 2023 shows all 20 audited questions across /11, /12 and /13");
 
   await page.selectOption("#tn-year","24");
   await page.selectOption("#tn-session","w");

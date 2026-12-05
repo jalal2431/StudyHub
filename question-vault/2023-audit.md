@@ -6,7 +6,9 @@ Scope: existing 2023 Computer Science topical mapping in StudyHub. This is a par
 
 | Component | Session | Questions | QP | MS | Insert |
 |---|---|---:|---|---|---|
+| 9618/11 Paper 1 | May/June 2023 | 6 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_qp_11.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_ms_11.pdf) | Not required |
 | 9618/12 Paper 1 | May/June 2023 | 7 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_qp_12.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_ms_12.pdf) | Not required |
+| 9618/13 Paper 1 | May/June 2023 | 7 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_qp_13.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_ms_13.pdf) | Not required |
 
 ### 9618/12 M/J/23 — Paper 1
 
@@ -27,7 +29,24 @@ Scope: existing 2023 Computer Science topical mapping in StudyHub. This is a par
 
 The current map contains only the May/June 2023 Paper 1 /12 component. The following component families are not currently represented by a 2023 CS entry in `topical-map.js`; confirm each paper exists in the catalogue before adding it:
 
-- Paper 1: M/J variants /11 and /13; O/N variants /11, /12 and /13.
+- Paper 1: O/N variants /11, /12 and /13.
 - Paper 2: M/J variants /21, /22 and /23; O/N variants /21, /22 and /23.
 
 Do not infer availability from numbering alone. For each candidate, inspect the exact QP and matching MS, plus a companion insert for Paper 2 where supplied.
+
+
+## Additional May/June 2023 Paper 1 variants
+
+### 9618/11 M/J/23
+
+- Checked the exact QP cover: Computer Science 9618/11, Paper 1 Theory Fundamentals, May/June 2023, 75 marks; checked the matching MS cover and maximum mark 75.
+- Inspected all six numbered questions against the MS. Coverage: bitmap/vector image representation and RLE compression; DBMS/data dictionary/data integrity/normalisation/SQL; OS peripheral and utility management plus binary representation; CCTV sensors, AI, memory/storage, IP addressing and subnetting; logic gates; interrupt handling.
+- Added six topic-level mappings with exact QP source. No question wording or mark-scheme answers copied.
+
+### 9618/13 M/J/23
+
+- Checked the exact QP cover: Computer Science 9618/13, Paper 1 Theory Fundamentals, May/June 2023, 75 marks; checked the matching MS cover and maximum mark 75.
+- Inspected all seven numbered questions against the MS. Coverage: logic circuits; WAN/mesh/thin-client networks and subnetting; touchscreens, AI and sound sampling; relational database design/normalisation/validation/verification; translators and software licensing; digital signatures and network protection; binary representation and CPU/control-unit/F-E cycle.
+- Added seven topic-level mappings with exact QP source. No question wording or mark-scheme answers copied.
+
+The current May/June 2023 Paper 1 coverage is now /11 (6), /12 (7), /13 (7) = **20 question references**. Remaining 2023 gaps are October/November Paper 1 and all Paper 2 variants.
