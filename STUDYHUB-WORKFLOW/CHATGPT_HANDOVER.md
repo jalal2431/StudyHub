@@ -1367,3 +1367,20 @@ These are separate unfinished workstreams and should remain until separately rev
 - Browser acceptance is blocked: remote browser project has insufficient credits; local Chromium public navigation returns `ERR_BLOCKED_BY_ADMINISTRATOR`.
 - Next: fresh CI, add safe owner-scoped Supabase cloud sync without modifying existing subject tables/shared auth, then browser tests and acceptance. Keep the PR draft until complete.
 - Continue Useful Tools only; do not drift into CS learning-area notes.
+
+
+## Latest StudyHub handover — 5 December 2026, Workload Manager merged
+
+- Grade Calculator PR #26 remains merged.
+- Workload Manager + Mistake Bank PR #27 is now **merged**:
+  - PR: https://github.com/jalal2431/StudyHub/pull/27
+  - Merge commit: `ebf82cae0fd6e78a29757c03efcec918c72b2088`
+  - Merged source branch head: `f359c7e3faba02cd023e863cd266f60483a11673`
+- Main contains the interactive 85-topic AS syllabus tracker for Maths 9709, Physics 9702 and CS 9618, with four progress stages per topic, Mistake Bank, local backup/print and Supabase cloud sync.
+- Supabase live table: `public.workload_snapshots`, project `zdsxfiswxneufjhvpgug`. RLS owner policies, anon privilege revocation, authenticated CRUD and server updated_at trigger were applied and verified. Two SQL migration files are in `source/useful-tools/supabase/migrations/`. Existing subject tables were untouched.
+- Cloud merge design: guest progress merges with existing cloud progress; per-stage timestamps resolve checkbox edits; deletion tombstones prevent removed mistakes reappearing; account owner marker prevents previous account data being carried into another account.
+- CI run `47554725983` passed before merge. Workload tests: 85 topic structure, 8 merge scenarios, 23 Playwright checks. Grade calculator tests also passed.
+- Post-merge push workflow `47554821972` was in progress at last check.
+- Public Pages visual acceptance and real-account sign-in are still unverified: Browser Use lacks credits; web open and container network could not reach the Pages URL. Do not claim the public deployment has been visually tested.
+- Supabase security advisor has an existing warning that leaked-password protection is disabled. Not changed.
+- Next after post-merge checks: start Useful Tools Milestone 4 — Topical Navigator. Do not drift into CS learning-area redesign.
