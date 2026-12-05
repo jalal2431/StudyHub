@@ -186,6 +186,13 @@ assert.equal(physicsMJ25P2V1.length,7,"9702/21/M/J/25 has seven mapped structure
 assert.deepEqual(physicsMJ25P2V1.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7"],"all May/June Physics P2 variant 21 questions are mapped exactly once");
 assert.ok(physicsMJ25P2V1.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_21.pdf"),"May/June Physics P2 variant 21 maps to the exact source QP");
 
+const physicsMJ25P2V2=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="25"&&r.session==="s"&&r.component==="22");
+assert.equal(physicsMJ25P2V2.length,7,"9702/22/M/J/25 has seven mapped structured questions");
+assert.deepEqual(physicsMJ25P2V2.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7"],"all May/June Physics P2 variant 22 questions are mapped exactly once");
+assert.ok(physicsMJ25P2V2.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_22.pdf"),"May/June Physics P2 variant 22 maps to the exact source QP");
+assert.deepEqual(physicsMJ25P2V2.find(r=>r.question==="4").chapterIds,["physics-as-3","physics-as-5"],"May/June Physics P2 variant 22 collision question includes dynamics and energy");
+
+
 
 
 
