@@ -227,6 +227,11 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-session","w");
   const onCsP1Text=await page.locator("#tn-question-results").textContent();
   check(await page.locator(".tn-result").count()===29&&["9618/11/O/N/25 Q10","9618/12/O/N/25 Q11","9618/13/O/N/25 Q8"].every(code=>onCsP1Text.includes(code)),"CS Paper 1 O/N 2025 shows all 29 audited questions across /11, /12 and /13");
+  await page.selectOption("#tn-paper","p2");
+  await page.selectOption("#tn-topic","all");
+  const onCsP2Text=await page.locator("#tn-question-results").textContent();
+  check(await page.locator(".tn-result").count()===8&&onCsP2Text.includes("9618/21/O/N/25 Q8"),"CS Paper 2 O/N 2025 shows all eight audited /21 questions");
+
 
 
   await page.selectOption("#tn-year","18");

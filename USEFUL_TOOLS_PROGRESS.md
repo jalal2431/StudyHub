@@ -1427,3 +1427,16 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - The separate landing-card correction commit `a3639fa289004be3a5a8919cd4889a7cac49b788` deployed successfully via Pages run `47576070541`; a live Browserless read confirms the Useful Tools card now says **835 mapped question references**. The subsequent /23 deployment contains the 842 map data; the landing-card number was then stale again by seven after /23. Next follow-up should update it to **842** in the same batch as the next source mapping, rather than creating an extra badge-only commit.
 - CS P2 M/J/25 now has 21 topic-level question references across /21, /22 and /23 (7 each). Exact QP/MS/insert sources were checked for /22 and /23; the companion inserts were verified.
 - Next audit priority: CS Paper 2 O/N/25 variants /21, /22 and /23. Inspect each exact QP, matching MS and companion insert where supplied, then map and update tests/audit/progress.
+
+
+### CS Paper 2 /21 O/N/25 mapping batch — 6 December 2026
+
+- Previous CS P2 /23 M/J/25 batch passed full CI run `47576152147`: 842 verified references (Physics 560, Maths 187, CS 95), catalogue checks passed, Workload Manager browser 22/22, Topical Navigator browser 91/91 and Study Timer browser 35/35. Pages deployment run `47576151158` succeeded.
+- The Useful Tools landing badge had been corrected to 835 and verified live after the previous batch; this batch advances the map to 850, so the static badge is updated to **850 mapped question references** in the same commit.
+- Verified exact 9618/21 O/N/25 QP, matching MS and companion insert. All covers confirm Paper 2 Fundamental Problem-solving and Programming Skills, 75 marks. Inspected all eight numbered questions against the MS and insert.
+- Added eight topic-level mappings using existing Paper 2 syllabus IDs: expressions/data types, testing/IDE debugging, flowcharts, records and arrays, file handling, searching, check-digit algorithms, state-transition and structure charts, and library-loan record/program design.
+- Updated 2025 audit and Topical Navigator data/browser tests. New expected total: **850 references** — Physics 560, Maths 187, Computer Science 103. CS P2 O/N/25 /21 now has eight mapped questions.
+- Exact QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_qp_21.pdf
+- Exact MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_ms_21.pdf
+- Exact insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_in_21.pdf
+- CI and Pages deployment for this /21 batch are pending verification.
