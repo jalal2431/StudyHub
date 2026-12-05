@@ -19,7 +19,7 @@ Do not infer that every possible variant exists. Record only components confirme
 
 ## 2025 paper inventory
 
-The component lists below are the current StudyHub catalogue inventory. They are the starting checklist, not a claim that every PDF endpoint has already been individually opened and response-checked.
+The component lists below are the current StudyHub catalogue inventory, cross-checked against public session/component indexes. They are a starting checklist; individual PDF destinations still need endpoint-level checking.
 
 | Subject / paper | February–March 2025 | May–June 2025 | October–November 2025 |
 |---|---|---|---|
@@ -31,7 +31,19 @@ The component lists below are the current StudyHub catalogue inventory. They are
 | Computer Science P1 (9618) | No 2025 March sitting indexed | 11, 12, 13 | 11, 12, 13 |
 | Computer Science P2 (9618) | No 2025 March sitting indexed | 21, 22, 23 | 21, 22, 23 |
 
-**Variant note:** the final digit(s) in a component such as 12 or 43 identify the variant. Keep each component as its own paper record. A component absent from the catalogue must be investigated, not silently assumed to exist or not exist.
+**Variant note:** keep every component as its own paper record. A component absent from the current catalogue must be investigated, not silently assumed to exist or not exist.
+
+## Endpoint spot-checks completed
+
+These are confirmed direct PDF responses opened during this audit. This is a spot-check only, not completion of all 2025 endpoints.
+
+| Component | Question paper | Mark scheme | Cover/metadata match |
+|---|---|---|---|
+| 9709/12 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_12.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_ms_12.pdf) | Yes — Mathematics 9709/12, Paper 1 Pure Mathematics 1, May/June 2025 |
+| 9702/12 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_12.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_12.pdf) | Yes — Physics 9702/12, Paper 1 Multiple Choice, May/June 2025; QP has 40 questions |
+| 9618/12 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_qp_12.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_ms_12.pdf) | Yes — Computer Science 9618/12, Paper 1 Theory Fundamentals, May/June 2025; QP has 7 numbered questions |
+
+One attempted direct open of the catalogue URL for 9702/38 O/N/25 was not readable by the checker. That is **unresolved**, not evidence that the file is broken; the component appears in independent session inventories and must be checked through another source or method before being marked verified.
 
 ## Existing 2025 question-map coverage at the start of this phase
 
@@ -73,7 +85,7 @@ This is a baseline read from `useful-tools/topical-navigator/topical-map.js`, no
 
 ## Research sources used for the initial inventory
 
-These public indexes were consulted to cross-check session/component availability. They are discovery aids; the printed PDF remains the authority for a question reference.
+These public indexes are discovery aids; the printed question-paper PDF remains the authority for an individual question reference.
 
 - Physics 9702 May/June 2025 component listing: https://e2alearning.com/past-papers/caie/as-a-level/9702/2025/mj
 - Physics 9702 October/November 2025 component listing: https://www.askpapers.com/papers/9702/2025/October~November
@@ -85,4 +97,4 @@ These public indexes were consulted to cross-check session/component availabilit
 
 ## Important implementation note
 
-The existing catalogue uses deterministic PapaCambridge PDF filenames. Existing catalogue tests validate URL structure and filename shape, but that is not equivalent to opening every PDF. This phase must add endpoint-level validation before marking a paper link fully verified. Keep the question map and paper catalogue separate: the catalogue establishes which paper files exist; the topical map establishes which questions are mapped to syllabus areas.
+The existing catalogue generates deterministic PapaCambridge PDF filenames. Existing catalogue tests validate URL structure and filename shape; that is not equivalent to opening every PDF. This phase must add endpoint-level validation before marking a paper link fully verified. Keep the question map and paper catalogue separate: the catalogue establishes which paper files exist; the topical map establishes which questions are mapped to syllabus areas.
