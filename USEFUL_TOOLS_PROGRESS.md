@@ -1616,3 +1616,6 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Exact QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_qp_12.pdf
 - Exact MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_ms_12.pdf
 - CI and Pages deployment for this audit batch are pending verification.
+
+
+- CI correction for the 2023 CS source audit: run `47578224790` passed map/data validation and Workload Manager browser tests, then the Topical Navigator browser test failed because the new 2023 M/J check left the year selector at 2023 before switching only the session to O/N/2024. The test was therefore querying O/N/2023 while expecting O/N/2024. Reset the year selector to 2024 before switching session to `w`; no map data or expected counts changed. Rerun full CI.
