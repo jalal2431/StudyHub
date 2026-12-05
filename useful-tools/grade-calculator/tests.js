@@ -5,7 +5,7 @@ const Engine=require("./engine.js");
 const results=[];
 function test(name,fn){try{fn();results.push({name:name,pass:true});}catch(error){results.push({name:name,pass:false,error:error.message});}}
 function subject(key){return data.subjects[key];}
-function route(key,id){return subject(key).routes.find(function(r){return r.id===id;});}
+function route(key,id){return subject(key).series["2026-06"].routes.find(function(r){return r.id===id;});}
 test("Official data contains two published series and all three subjects",function(){assert.deepEqual(Object.keys(data.subjects).sort(),["cs","maths","physics"]);assert.equal(data.series[0].label,"June 2026");assert.equal(data.series[1].label,"November 2025");});
 test("November 2025 Mathematics AS P1 plus Mechanics 1 uses its own threshold",function(){var s=subject("maths"),rt=s.series["2025-11"].routes.find(function(x){return x.id==="as-12-42";});var r=Engine.evaluate(s,rt,{"12":60,"42":35});assert.equal(r.total,95);assert.equal(r.grade,"A");});
 test("November 2025 Physics includes practical variant 36 at 0.75 weighting",function(){var s=subject("physics"),rt=s.series["2025-11"].routes.find(function(x){return x.id==="as-13-23-36";});assert.equal(s.components["36"].weight,.75);var r=Engine.evaluate(s,rt,{"13":40,"23":50,"36":8});assert.equal(r.total,96);assert.equal(r.grade,"A");});
