@@ -91,6 +91,14 @@ const server=http.createServer((req,res)=>{
   check((await page.locator("#tn-question-results").textContent()).includes("9702/21/M/J/25 Q1"),"Physics Paper 2 May/June 2025 variant 21 is mapped under kinematics");
   await page.selectOption("#tn-chapter","physics-as-1");
   await page.selectOption("#tn-topic","9702-as-1.1");
+  await page.selectOption("#tn-session","w");
+  await page.selectOption("#tn-chapter","physics-as-2");
+  await page.selectOption("#tn-topic","9702-as-2.1");
+  const onP2Text=await page.locator("#tn-question-results").textContent();
+  check(await page.locator(".tn-result").count()===2&&onP2Text.includes("9702/21/O/N/25 Q1")&&onP2Text.includes("9702/24/O/N/25 Q1"),"Physics Paper 2 October/November existing variants 21 and 24 both return their mapped kinematics questions");
+  await page.selectOption("#tn-session","s");
+  await page.selectOption("#tn-chapter","physics-as-1");
+  await page.selectOption("#tn-topic","9702-as-1.1");
   const p2qp=await p2Card.locator('a:has-text("Open question paper")').getAttribute("href");
   check(p2qp==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_22.pdf","Paper 2 opens its own matching question paper PDF");
   await page.selectOption("#tn-paper","p3");
