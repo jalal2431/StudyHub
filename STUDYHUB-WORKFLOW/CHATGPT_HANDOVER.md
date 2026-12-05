@@ -1336,3 +1336,17 @@ These are separate unfinished workstreams and should remain until separately rev
 - All other shared paths outside the Maths folders are also identical. The only tree differences are 14 Maths files where the candidate deliberately preserves the newer current-main Maths Chapter 4 work and its source/data/tests.
 - Repository inventory at this checkpoint: **29 branches**, **one open PR (#21)**. PRs #1–#20 are closed; #1–#9 and #11–#19 merged, #10 and #20 closed without merge.
 - The post-release cleanup plan leaves main plus three unrelated unfinished branches (`ai-team/operating-handbook`, `ai-team/phase-0-foundation`, `chapter-6-wip`). Merged/superseded/no-diff branches are queued for deletion after the approved release, not before it.
+
+
+## StudyHub continuation — post-merge checkpoint (5 December 2026)
+
+- User instructed: merge the current Grade & Component Calculator PR to main and continue.
+- PR #26 merged successfully by squash merge.
+- Merge commit on main: `0d9a5662cc9596a618b3435bca90aa14ef90c918`.
+- Pre-merge checks passed: Useful Tools `47550027019`; full regression `47550027017`.
+- Post-merge push checks passed: Useful Tools `47551683225`; full regression `47551683208`.
+- Calculator code is now merged; do not say it remains only on a feature branch.
+- June 2025 dataset decision: keep `data.json` as a secondary test/audit fixture for now. It is not loaded by the live page; live catalogue remains `grade-data.js`. June 2025 fixture has 18 Mathematics, 13 Physics and 6 Computer Science routes; the stored route rows were checked against the official June 2025 Cambridge PDFs.
+- Browser acceptance remains outstanding. Browser Use could not launch because its project has insufficient credits. No desktop/mobile visual or interactive browser pass has been completed or claimed.
+- Next: complete a real published-page browser acceptance pass (desktop/mobile, series/route selection, AS/A Level grade options, calculation, target planning, clear, keyboard focus and source links). Then start Milestone 3 — Workload Manager + Mistake Bank.
+- Keep work scoped to Useful Tools. Do not switch to CS notes or learning-area tasks.
