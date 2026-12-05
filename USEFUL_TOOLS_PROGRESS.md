@@ -121,7 +121,8 @@ Status: Functional calculator published with two official series; regression sui
 - This release imports June 2026 only. Historical series and staged A-level carry-forward routes remain future work.
 - Includes Node regression tests and a dedicated GitHub Actions workflow. Initial commit 070e3631de9ffcc4ac19d464ecc27171d8dcd6b5; run 47540778283 succeeded: 12/12 tests passed and both JS syntax checks passed.
 - Extended the calculator to June 2026 and November 2025, with series-aware selection and direct source-PDF links. June/November route counts: Mathematics 20/20; Physics 14/11; Computer Science 6/6. The route catalogue is selected, not exhaustive of every Cambridge option.
-- November 2025 regression cases cover P1+M1 Mathematics, Physics practical variant 36 and Computer Science AS. Live visual/deployment verification remains pending.
+- November 2025 regression cases cover P1+M1 Mathematics, Physics practical variant 36 and Computer Science AS. A post-push review caught and fixed one remaining old single-series label reference before final CI verification.
+- Live visual/deployment verification remains pending.
 
 
 ### Milestone 3 — Workload Manager + Mistake Bank
