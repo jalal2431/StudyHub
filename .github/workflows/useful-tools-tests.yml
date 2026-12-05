@@ -5,6 +5,9 @@ on:
     paths:
       - "useful-tools/grade-calculator/**"
       - "useful-tools/workload-manager/**"
+      - "useful-tools/topical-navigator/**"
+      - "past-papers/catalogue.js"
+      - "past-papers/catalogue-tests.js"
       - ".github/workflows/useful-tools-tests.yml"
   pull_request:
     branches: [main]
@@ -35,6 +38,10 @@ jobs:
         run: node useful-tools/workload-manager/workload-data-tests.js
       - name: Test Workload Manager cloud merge behaviour
         run: node useful-tools/workload-manager/workload-sync-tests.js
+      - name: Run existing ten-year paper catalogue regression tests
+        run: node past-papers/catalogue-tests.js
+      - name: Validate topical question map against paper catalogue
+        run: node useful-tools/topical-navigator/topical-map-tests.js
       - name: Check Workload Manager JavaScript syntax
         run: |
           node --check useful-tools/workload-manager/workload-data.js
@@ -42,12 +49,18 @@ jobs:
           node --check useful-tools/workload-manager/workload-sync-core.js
           node --check useful-tools/workload-manager/workload-sync.js
           node --check useful-tools/workload-manager/workload-browser-tests.js
+          node --check past-papers/catalogue.js
+          node --check useful-tools/topical-navigator/topical-map.js
+          node --check useful-tools/topical-navigator/topical-navigator.js
+          node --check useful-tools/topical-navigator/topical-browser-tests.js
       - name: Install Playwright for Workload Manager browser tests
         run: |
           npm install --no-save playwright@1.65.0
           npx playwright install --with-deps chromium
       - name: Run Workload Manager browser acceptance tests
         run: node useful-tools/workload-manager/workload-browser-tests.js
+      - name: Run Topical Navigator browser acceptance tests
+        run: node useful-tools/topical-navigator/topical-browser-tests.js
       - name: Check calculator JavaScript syntax
         run: |
           node --check useful-tools/grade-calculator/engine.js
