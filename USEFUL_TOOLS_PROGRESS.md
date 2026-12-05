@@ -110,20 +110,18 @@ Status: Initial implementation committed; static route checks passed; visual bro
 - All tool subpages are design previews only. No grade calculation, syllabus tracking, mistake persistence, topical index or timer interaction is active yet.
 
 ### Milestone 2 — Grade & Component Calculator
-Status: Functional calculator published with two official series; regression suite passes; live visual verification remains pending.
-- Data set: June 2026 official threshold PDFs for 9709, 9702 and 9618, plus the official component-weighting document.
-- Imported 20 Mathematics routes, 14 Physics routes and 6 Computer Science routes, including AS and linear full A-level combinations.
-- Physics practical components 31–35, 37 and 38 use the published 0.75 weighting (40 raw marks become 30 weighted marks). Included Maths and CS routes use their official factors.
-- Calculation engine validates whole-number raw marks, applies exact component weighting, totals the syllabus marks and applies Cambridge's .5-up final-total rule before selecting the exact-combination grade threshold.
-- UI supports subject, AS/full linear A-level, component-combination selection, component mark input, live threshold display, full-grade calculation and target-grade planning.
-- Target planner uses unrounded partial weighted marks until all components are considered; suggested component marks are illustrative, evenly spread and conservative.
-- PUM is explicitly not generated. Cambridge reports it separately; it cannot be derived from the raw marks or threshold table.
-- This release imports June 2026 only. Historical series and staged A-level carry-forward routes remain future work.
-- Includes Node regression tests and a dedicated GitHub Actions workflow. Initial commit 070e3631de9ffcc4ac19d464ecc27171d8dcd6b5; run 47540778283 succeeded: 12/12 tests passed and both JS syntax checks passed.
-- Extended the calculator to June 2026 and November 2025, with series-aware selection and direct source-PDF links. June/November route counts: Mathematics 20/20/18; Physics 14/11/13; Computer Science 6/6/6. The route catalogue is selected, not exhaustive of every Cambridge option.
-- November 2025 regression cases cover P1+M1 Mathematics, Physics practical variant 36 and Computer Science AS. A post-push review fixed one remaining old single-series label reference. Direct execution then exposed a legacy test helper still using the previous flat route structure; the helper has now been migrated to the June 2026 series node before rerunning all tests.
-- Live visual/deployment verification remains pending.
-
+Status: Functional release complete; three published series; 18/18 regression tests pass. Live visual verification remains pending.
+- Source set: official Cambridge June 2026, November 2025 and June 2025 grade-threshold PDFs for Mathematics 9709, Physics 9702 and Computer Science 9618; official component-weighting and conversion guidance.
+- Imported route counts by series (Mathematics / Physics / Computer Science): June 2026 20 / 14 / 6; November 2025 20 / 11 / 6; June 2025 18 / 13 / 6. Total: 114 supported route combinations. The catalogue is selected, not exhaustive of every Cambridge entry option.
+- Physics practical components use the published 0.75 factor (40 raw marks become 30 weighted marks); other components use the listed factor in the data model.
+- Calculation engine validates whole-number raw marks, applies exact component weighting, totals syllabus marks and applies the .5-up final-total rule before comparing with the threshold for the selected combination.
+- UI supports subject, published exam-series selector, AS/linear full A-level selector, exact component-combination selection, raw mark entry, live threshold display, grade calculation, target-grade planning and a direct link to the selected subject/series threshold PDF.
+- Target planner uses unrounded partial weighted marks until all components are considered; evenly spread suggestions are clearly illustrative and are not unique per-paper requirements.
+- PUM is not generated; Cambridge reports it separately and it cannot be derived from raw marks or threshold tables.
+- Staged AS carry-forward A-level routes are not included. Only combinations present in the source catalogue are selectable.
+- Initial single-series commit: 070e3631de9ffcc4ac19d464ecc27171d8dcd6b5. Multi-series commit: a17aad6c631edf97dbd28bd9c6c5ad32428226. Subsequent result label/test fixes: a1fd353a82f5c80984c6d89f7d6c0463709c24c5 and dddfb2c3aaafc8e366b8d8c7e5fc5735d2f4df5e. June 2025 series commit: 40e692821ba7074416ed3f36604ff594a6bee4b4.
+- GitHub Actions run 47541801182 completed successfully: 18/18 regression tests passed; Node syntax checks for engine.js and app.js passed.
+- Direct live Pages inspection was not available through current web retrieval; no visual browser test is claimed.
 
 ### Milestone 3 — Workload Manager + Mistake Bank
 Status: Not started.
