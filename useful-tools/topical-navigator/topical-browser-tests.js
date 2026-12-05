@@ -230,7 +230,10 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-paper","p2");
   await page.selectOption("#tn-topic","all");
   const onCsP2Text=await page.locator("#tn-question-results").textContent();
-  check(await page.locator(".tn-result").count()===16&&["9618/21/O/N/25 Q8","9618/22/O/N/25 Q8"].every(code=>onCsP2Text.includes(code)),"CS Paper 2 O/N 2025 shows all 16 audited questions across /21 and /22");
+  check(await page.locator(".tn-result").count()===24&&["9618/21/O/N/25 Q8","9618/22/O/N/25 Q8","9618/23/O/N/25 Q8"].every(code=>onCsP2Text.includes(code)),"CS Paper 2 O/N 2025 shows all 24 audited questions across /21, /22 and /23");
+  await page.selectOption("#tn-topic","9618-p2-10.4");
+  const csP2onAdtText=await page.locator("#tn-question-results").textContent();
+  check(csP2onAdtText.includes("9618/23/O/N/25 Q3"),"CS Paper 2 O/N ADT filter finds the stack implementation question");
 
 
 

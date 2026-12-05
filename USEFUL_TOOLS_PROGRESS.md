@@ -1462,3 +1462,16 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Exact MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_ms_22.pdf
 - Exact insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_in_22.pdf
 - CI and Pages deployment for this /22 batch are pending verification.
+
+
+### CS Paper 2 /23 O/N/25 mapping batch — 6 December 2026
+
+- Previous CS P2 /22 O/N/25 batch passed full regression workflow `47576585028` and Pages deployment `47576583848`; browser acceptance for Workload Manager, Topical Navigator and Study Timer succeeded. The 850-reference baseline and all prior P2 O/N /21 tests passed.
+- Verified exact 9618/23 O/N/25 QP and matching MS. Both covers confirm Paper 2 Fundamental Problem-solving and Programming Skills, 75 marks; inspected all eight numbered questions against the MS. The companion insert was confirmed via its indexed text page after direct PDF retrieval failed in the document viewer; this limitation is recorded in the audit.
+- Added eight topic-level mappings using existing Paper 2 syllabus IDs: subroutines/functions, file/array algorithms, stack ADT, delimited string parsing, CASE tracing, check-digit testing, state-transition and structure charts, library-loan records/search/archive.
+- Updated 2025 audit and Topical Navigator data/browser tests. New expected total: **866 references** — Physics 560, Maths 187, Computer Science 119. CS P2 O/N/25 now has 24 mapped questions across /21, /22 and /23 (8 each).
+- Exact QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_qp_23.pdf
+- Exact MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_ms_23.pdf
+- Companion insert text page: https://dynamicpapers.com/paper/2015/09/9618_w25_in_23/
+- The static Useful Tools landing-card badge is updated to **866 mapped question references** in this same commit.
+- CI and Pages deployment for this /23 batch are pending verification.

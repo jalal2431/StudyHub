@@ -100,7 +100,7 @@ This is a baseline read from `useful-tools/topical-navigator/topical-map.js`, no
 | Physics P2 | M/J 22, 23; O/N 21, 24 | Remaining variants and F/M |
 | Physics P3 | No question-level topical map | Needs a practical-skills classification model; do not force practical tasks into theory chapters |
 | Computer Science P1 | M/J 11, 12, 13; O/N 11, 12, 13 | — |
-| Computer Science P2 | M/J 21, 22, 23 | O/N 21, 22 | O/N 23 |
+| Computer Science P2 | M/J 21, 22, 23; O/N 21, 22, 23 | — |
 
 ## 2025 execution checklist
 
@@ -790,3 +790,14 @@ The existing catalogue generates deterministic PapaCambridge PDF filenames. Exis
 - Added eight topic-level references using existing 9618 Paper 2 syllabus IDs: Q1 selection/iteration/subroutines and data types; Q2 array flowchart and sentinel termination; Q3 file conversion, delimiters and variable-length data; Q4 valid-score arrays and nested loops; Q5 program life-cycle stages and acceptance testing; Q6 string comparison functions; Q7 structure charts and module design; Q8 library-loan records, arrays, files, loan management and program extension.
 - No question wording or mark-scheme answers were copied into StudyHub.
 - Regression tests assert all eight question numbers, exact QP source, representative topic assignments and updated map totals. Browser acceptance now expects 16 O/N Paper 2 questions across /21 and /22.
+
+
+### Computer Science Paper 2 — 9618/23 O/N/25
+
+- Opened the exact question paper: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_qp_23.pdf. Its cover confirms Computer Science 9618/23, Paper 2 Fundamental Problem-solving and Programming Skills, October/November 2025, 75 marks.
+- Opened the exact matching mark scheme: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_ms_23.pdf. Its cover confirms the same component/session and maximum mark 75.
+- Verified the companion insert through its indexed text page: https://dynamicpapers.com/paper/2015/09/9618_w25_in_23/. The direct PapaCambridge insert PDF request was inaccessible in the document viewer, so the alternate text page was used; it identifies the same 9618/23 O/N/25 insert and confirms the pseudocode functions/operators reference. The insert's identity and text were checked, but a direct PDF open was not possible.
+- Inspected all eight numbered questions and cross-checked their assessed areas against the matching mark scheme and insert text.
+- Added eight topic-level references using existing 9618 Paper 2 syllabus IDs: Q1 library routines, subroutines, function headers and expressions; Q2 stepwise refinement, arrays and text files; Q3 stack ADT and record return type; Q4 parsing delimited strings into arrays; Q5 CASE tracing and loop logic; Q6 check-digit testing and validation; Q7 state-transition diagrams and structure charts; Q8 library-loan records, searching, archiving and file design.
+- No question wording or mark-scheme answers were copied into StudyHub.
+- Regression tests assert all eight question numbers, exact QP source, representative topic assignments and updated map totals. Browser acceptance now expects all 24 O/N Paper 2 questions across /21, /22 and /23 and checks the stack ADT filter.
