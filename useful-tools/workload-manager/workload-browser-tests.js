@@ -113,12 +113,19 @@ async function until(fn,ms=7000){const start=Date.now();while(Date.now()-start<m
   await page.click("#wl-print");
   check(await page.evaluate(()=>window.__printCalled===true),"print checklist action invokes print");
 
+  await page.evaluate(()=>{
+   window.__workloadMock.rows["uid-first@example.com"]={
+    user_id:"uid-first@example.com",
+    payload:{version:1,progress:{"9709-p1-1.2":{coverage:true,revision:false,topical1:false,topical2:false,_updatedAt:{coverage:500,revision:0,topical1:0,topical2:0}}},mistakes:[],deletedMistakes:[]},
+    updated_at:new Date().toISOString()
+   };
+  });
   await page.locator("#wl-auth-email").fill("first@example.com");
   await page.locator("#wl-auth-password").fill("correct-horse-9");
   await page.locator("#wl-auth-login").click();
   check(await until(()=>page.locator("#wl-cloud-status").textContent().then(x=>x.includes("saved to your account"))),"sign-in imports guest data and confirms cloud save");
   check(await page.evaluate(()=>localStorage.getItem("studyhub-workload-owner"))==="uid-first@example.com","local snapshot is associated with the signed-in account");
-  check(await page.evaluate(()=>!!window.__workloadMock.rows["uid-first@example.com"]),"guest progress and mistake tombstone are uploaded");
+  check(await page.evaluate(()=>{const p=window.__workloadMock.rows["uid-first@example.com"].payload;return !!p.progress["9709-p1-1.1"]&&!!p.progress["9709-p1-1.2"]&&p.deletedMistakes.length===1;}),"guest progress merges with pre-existing cloud progress without losing either");
 
   await page.locator("#wl-auth-signout").click();
   check(await until(()=>page.locator("#wl-cloud-status").textContent().then(x=>x.includes("Signed out"))),"sign-out returns to guest mode");
