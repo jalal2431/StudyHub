@@ -1850,3 +1850,14 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Exact /21 QP/MS/insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_qp_21.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_ms_21.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_in_21.pdf
 - Exact /22 QP/MS/insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_qp_22.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_ms_22.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_in_22.pdf
 - Exact /23 QP/MS/insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_qp_23.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_ms_23.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_in_23.pdf
+
+
+### 2021 CS Paper 2 M/J validation — 6 December 2026
+
+- Mapping commit: `645ee76f95062c4739c22032d1fff89600902677` (`feat: map 2021 CS Paper 2 May June variants`).
+- Full Useful Tools regression workflow `47581152828` completed successfully; GitHub Pages deployment `47581151736` also completed successfully for the same commit.
+- Grade/workload regressions, 965-record paper catalogue regression, topical-map/catalogue validation, Workload Manager browser acceptance, Topical Navigator browser acceptance, Study Timer browser acceptance and calculator syntax checks all passed. Calculator UI integration remains intentionally skipped by workflow configuration.
+- Added 22 topic-level references across 9618/21 (7), /22 (8) and /23 (7) M/J/21. Exact QP/MS/insert pairs were checked and documented in the 2021 audit. Regression checks cover all question numbers and sources; browser checks confirm all 22 results and ADT filtering across linked-list/tree variants.
+- Live Useful Tools landing page read confirms **1156 mapped question references**.
+- All 2021 M/J CS Paper 1 and Paper 2 variants are now mapped: P1 (24) + P2 (22) = **46 references**. Current totals: **1156** — Physics 560, Maths 187, Computer Science 409.
+- Next: 2021 O/N Paper 2 /21-/23. After that, the 2021 CS O/N session will be complete.
