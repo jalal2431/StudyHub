@@ -47,7 +47,7 @@ test("target planner estimates a similar percentage across remaining papers",()=
  assert.equal(o.missing.length,1);assert.ok(o.estimatedPercentage>0&&o.estimatedPercentage<=100);assert.equal(o.projectedRows.length,1);assert.ok(o.projectedTotal>=o.targetThreshold);
 });
 test("target planner recognises a target already reached",()=>{
- const o=calc.planTarget(route("cs","9618-12-22"),{"12":75,"22":null},"b");assert.equal(o.alreadyReached,true);assert.equal(o.estimatedPercentage,0);
+ const o=calc.planTarget(route("cs","9618-12-22"),{"12":75,"22":null},"c");assert.equal(o.alreadyReached,true);assert.equal(o.estimatedPercentage,0);
 });
 test("target planner rejects invalid states and invalid grades",()=>{
  const r=route("maths","9709-12-42");
