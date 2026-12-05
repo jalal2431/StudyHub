@@ -1804,3 +1804,14 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 
 
 - CI correction for the 2021 CS P1 M/J mapping batch: run `47580591951` passed grade/workload and the 965-record paper-catalogue regression, then topical-map validation failed because the new /11 and /13 peer-to-peer/router questions were tagged with nonexistent topic ID `9618-p1-2.2`. Compared every mapped 9618 topic ID with the workload syllabus; this was the only invalid ID. Replaced it with the valid existing networking topic ID `9618-p1-2.1` in both variant mappings. No question references or totals changed. Rerun full CI.
+
+
+### 2021 CS Paper 1 M/J validation — 6 December 2026
+
+- Mapping commit: `6cc129974b05615b06b430928a1f390c190e03b9`; valid-topic-ID correction: `af48859b2c01b62e655ac03d3ff072509abcfa85`.
+- Full Useful Tools regression workflow `47580682889` completed successfully; GitHub Pages deployment `47580681972` also completed successfully for the corrected commit.
+- Initial run `47580591951` passed grade/workload and the 965-record paper-catalogue regression but found one invalid topic ID in the new /11 and /13 network questions. Compared all mapped 9618 topic IDs against the workload syllabus; `9618-p1-2.2` was the only invalid ID and was replaced by the valid networking topic `9618-p1-2.1`. No question references or totals changed.
+- Successful rerun passed data/catalogue/topical-map checks, Workload Manager browser acceptance, Topical Navigator browser acceptance and Study Timer browser acceptance. Calculator UI integration remains intentionally skipped by workflow configuration.
+- Live Useful Tools landing page read confirms **1110 mapped question references**.
+- 2021 M/J CS P1 now covers /11, /12, /13 (8 questions each) = **24 references**. Current totals: **1110** — Physics 560, Maths 187, Computer Science 363.
+- Next: 2021 O/N Paper 1 /11-/13 and 2021 M/J + O/N Paper 2 /21-/23, all checked against exact QP/MS/insert sources.
