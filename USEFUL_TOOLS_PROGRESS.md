@@ -520,3 +520,38 @@ Current PR #34 remains draft, unmerged and undeployed.
 - Maths P1/P4 2025 are complete for all listed variants.
 - Physics P1 F/M /12, M/J /11 and M/J /13 are complete.
 - Existing Physics M/J /12 and O/N /12 are still to be audited in place; do not append duplicates.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P1 May/June variants complete)
+
+Current PR #34 remains draft, unmerged and undeployed.
+
+### Verified Physics P1 2025 components
+- F/M /12: 40 questions.
+- M/J /11: 40 questions.
+- M/J /13: 40 questions.
+- M/J /14: 40 questions.
+- Exact QP and matching MS covers checked for each; every printed question mapped to the appropriate AS chapter.
+- The existing M/J /12 and O/N /12 map records have not yet been independently re-audited; do not append duplicate records for them.
+- Full per-paper chapter groupings and direct QP/MS URLs are in `question-vault/2025-audit.md`.
+
+### Current code/test totals
+- Question map: 601 records — Physics 377, Maths 187, CS 37.
+- Exact map tests assert Q1–Q40 and exact QP source for Physics P1 F/M /12, M/J /11, /13 and /14.
+- Browser checks the chapter-1 result sets for all four May/June variants and the February/March /12 paper.
+- Latest branch HEAD: `20b2596f96206787e6b0b9c692e1e55684374a96`.
+- Latest code commit: `72067f4458e714091981c8c3a3dc684852da08e3`.
+- Workflow run `47567446545` is in progress for the latest code commit. The subsequent audit-doc-only commit does not change tested code. Earlier runs were cancelled by later commits; inspect the current run before claiming success.
+
+### Exact next actions
+1. Check run `47567446545` and inspect full map/browser test logs.
+2. Re-audit existing 9702/12 M/J/25 and O/N/25 mappings against exact QP/MS covers, correct them in place and set direct QP source URLs.
+3. Complete Physics P1 O/N/25 variants 11, 12, 13 and 14; F/M /12 is already complete.
+4. Then complete Physics P2 across F/M, M/J and O/N. Physics P3 requires a practical-skill taxonomy (measurement, graphing, uncertainty, analysis, planning), not theory chapters.
+5. Finish CS P1/P2 2025 only after Physics. Do not start 2024 until all 2025 scope is reconciled.
+6. Update this file and the audit after each verified batch with commit SHA, test state, exact coverage and next paper.
+
+### Do not repeat completed work
+- Maths P1 and P4 2025 are complete for the inventory variants.
+- Physics P1 F/M /12 and M/J /11, /13, /14 are complete.
+- Existing Physics /12 M/J and O/N maps are to be audited in place, not duplicated.
