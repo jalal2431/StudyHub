@@ -57,6 +57,10 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-year","25");
   await page.selectOption("#tn-session","s");
   check(await page.locator(".tn-result").count()===4,"Physics Paper 1 selection returns only the four mapped MCQ matches for this chapter");
+  await page.selectOption("#tn-session","m");
+  const fmPhysicsP1Text=await page.locator("#tn-question-results").textContent();
+  check(await page.locator(".tn-result").count()===3&&fmPhysicsP1Text.includes("9702/12/F/M/25 Q1")&&fmPhysicsP1Text.includes("9702/12/F/M/25 Q2")&&fmPhysicsP1Text.includes("9702/12/F/M/25 Q12"),"Physics Paper 1 February/March 2025 maps the three measurement questions to the correct chapter");
+  await page.selectOption("#tn-session","s");
   check((await page.locator("#tn-question-results").textContent()).includes("/12/")&&!((await page.locator("#tn-question-results").textContent()).includes("/22/")),"Paper 1 results contain Paper 1 references only");
   check((await page.locator("#tn-subject-label").textContent()).includes("Paper 1 · Multiple Choice"),"results heading identifies Physics Paper 1 accurately");
   check((await page.locator("#tn-archive-results").textContent()).includes("9702/12")&&!((await page.locator("#tn-archive-results").textContent()).includes("9702/22")),"Paper 1 archive contains MCQ papers only");
