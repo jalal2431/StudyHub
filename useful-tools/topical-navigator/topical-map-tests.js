@@ -42,12 +42,12 @@ for(const rec of map){
  }
 }
 assert.deepEqual(missingPapers,[],"all mapped paper variants exist in the ten-year catalogue: "+missingPapers.join(", "));
-assert.equal(map.length,385,"question map contains expanded verified Physics, Maths and CS slices");
+assert.equal(map.length,392,"question map contains expanded verified Physics, Maths and CS slices");
 assert.ok(map.filter(r=>r.subject==="physics").every(r=>r.paperId==="p1-p2"&&r.mappingLevel==="chapter"),"Physics references are chapter-level AS theory mappings");
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"Maths P1 topic-level mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"CS P1 topic-level mappings are present");
 const countsBySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
-assert.deepEqual(countsBySubject,{physics:217,maths:131,cs:37},"expanded question references are distributed across all three subjects");
+assert.deepEqual(countsBySubject,{physics:217,maths:138,cs:37},"expanded question references are distributed across all three subjects");
 assert.ok(map.some(r=>r.subject==="maths"&&r.year==="23"&&r.component==="12"),"Maths 2023 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.year==="23"&&r.component==="12"),"CS 2023 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="physics"&&r.year==="25"&&r.session==="w"&&r.component==="24"),"Physics Oct/Nov 2025 Paper 24 chapter mappings are present");
@@ -101,6 +101,16 @@ assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p1"&&r.year==="24"&&r.sessi
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p2"&&r.year==="24"&&r.session==="s"&&r.component==="22"),"Computer Science May/June 2024 Paper 22 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p4"&&r.year==="24"&&r.component==="42"),"Maths Mechanics 2024 Paper 42 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p4"&&r.year==="25"&&r.component==="42"),"Maths Mechanics 2025 Paper 42 topic mappings are present");
+
+const mathsFM25P4V2=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.year==="25"&&r.session==="m"&&r.component==="42");
+assert.equal(mathsFM25P4V2.length,7,"9709/42/F/M/25 has seven mapped questions");
+assert.deepEqual(mathsFM25P4V2.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7"],"all February/March Mechanics questions are mapped exactly once");
+assert.ok(mathsFM25P4V2.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m25_qp_42.pdf"),"February/March Mechanics mappings point to the exact source QP");
+const mathsMJ25P4V2=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.year==="25"&&r.session==="s"&&r.component==="42");
+assert.equal(mathsMJ25P4V2.length,7,"9709/42/M/J/25 has seven mapped questions");
+assert.deepEqual(mathsMJ25P4V2.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7"],"all May/June Mechanics questions are mapped exactly once");
+assert.ok(mathsMJ25P4V2.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_42.pdf"),"May/June Mechanics mappings point to the exact source QP");
+
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p2"&&r.year==="25"&&r.component==="21"),"Computer Science Paper 2 2025 topic mappings are present");
 assert.deepEqual(Array.from(new Set(map.map(r=>r.year))).sort(),["21","23","24","25"],"question map includes only years with matching paper files in the existing catalogue");
 assert.ok(map.some(r=>r.component==="23")&&map.some(r=>r.component==="21")&&map.some(r=>r.component==="22"),"map includes all available Paper 2 variants");
