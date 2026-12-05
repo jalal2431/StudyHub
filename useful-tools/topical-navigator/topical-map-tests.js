@@ -41,10 +41,11 @@ for(const rec of map){
   const u=new URL(url);assert.equal(u.protocol,"https:");assert.equal(u.hostname,"pastpapers.papacambridge.com");assert.match(u.pathname,/\.pdf$/i);
  }
 }
-assert.equal(map.length,152,"verified chapter-level question map contains 2021–2025 Physics Paper 2 references");
+assert.equal(map.length,272,"verified chapter-level question map contains 2021–2025 Physics Paper 1 and Paper 2 references");
 assert.ok(map.every(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.mappingLevel==="chapter"),"all current records are explicitly chapter-level Physics AS Paper 2 references");
 assert.deepEqual(Array.from(new Set(map.map(r=>r.year))).sort(),["21","22","23","24","25"],"question map spans five recent examination years");
 assert.ok(map.some(r=>r.component==="23")&&map.some(r=>r.component==="21")&&map.some(r=>r.component==="22"),"map includes all available Paper 2 variants");
+assert.ok(map.some(r=>r.component==="12"&&r.year==="25"&&r.session==="s"),"map includes verified Paper 1 multiple-choice questions");
 assert.equal(Object.keys(paperIds).length,3,"component mapping covers all three subjects");
 for(const [sk,papersForSubject] of Object.entries(paperIds)){
  for(const [pid,components] of Object.entries(papersForSubject)){
