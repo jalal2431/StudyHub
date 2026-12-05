@@ -230,7 +230,7 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-paper","p2");
   await page.selectOption("#tn-topic","all");
   const onCsP2Text=await page.locator("#tn-question-results").textContent();
-  check(await page.locator(".tn-result").count()===8&&onCsP2Text.includes("9618/21/O/N/25 Q8"),"CS Paper 2 O/N 2025 shows all eight audited /21 questions");
+  check(await page.locator(".tn-result").count()===16&&["9618/21/O/N/25 Q8","9618/22/O/N/25 Q8"].every(code=>onCsP2Text.includes(code)),"CS Paper 2 O/N 2025 shows all 16 audited questions across /21 and /22");
 
 
 

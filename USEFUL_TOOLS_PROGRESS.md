@@ -1450,3 +1450,15 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - A live Browserless read confirms the Useful Tools landing card now displays **850 mapped question references**.
 - CS P2 O/N/25 variant /21 now has eight topic-level question references; the exact QP, matching MS and companion insert were checked.
 - Next audit priority: CS Paper 2 O/N/25 variants /22 and /23. Inspect each exact QP, matching MS and companion insert where supplied, then map and update tests/audit/progress.
+
+
+### CS Paper 2 /22 O/N/25 mapping batch — 6 December 2026
+
+- Previous CS P2 /21 O/N/25 batch passed full CI run `47576390635`: 850 verified references (Physics 560, Maths 187, CS 103), catalogue checks passed, Workload Manager browser 22/22, Topical Navigator browser 92/92 and Study Timer browser 35/35. Pages deployment run `47576389716` succeeded; the live landing card displayed 850.
+- Verified exact 9618/22 O/N/25 QP, matching MS and companion insert. All covers confirm Paper 2 Fundamental Problem-solving and Programming Skills, 75 marks. Inspected all eight numbered questions against the MS and insert.
+- Added eight topic-level mappings using existing Paper 2 syllabus IDs: data types and pseudocode constructs, arrays and flowcharts, text-file redesign, valid-score arrays, program life cycle and acceptance testing, string comparison functions, structure charts and module design, library-loan records and file/archive extensions.
+- Updated 2025 audit and Topical Navigator data/browser tests. New expected total: **858 references** — Physics 560, Maths 187, Computer Science 111. CS P2 O/N/25 now has 16 mapped questions across /21 and /22 (8 each).
+- Exact QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_qp_22.pdf
+- Exact MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_ms_22.pdf
+- Exact insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_in_22.pdf
+- CI and Pages deployment for this /22 batch are pending verification.
