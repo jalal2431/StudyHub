@@ -56,7 +56,7 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-topic","9702-as-1.1");
   await page.selectOption("#tn-year","25");
   await page.selectOption("#tn-session","s");
-  check(await page.locator(".tn-result").count()===8&&(await page.locator("#tn-question-results").textContent()).includes("9702/11/M/J/25 Q1")&&(await page.locator("#tn-question-results").textContent()).includes("9702/12/M/J/25 Q1"),"Physics Paper 1 selection returns both May/June variants 11 and 12 for this chapter");
+  check(await page.locator(".tn-result").count()===11&&["9702/11/M/J/25 Q1","9702/12/M/J/25 Q1","9702/13/M/J/25 Q1"].every(code=>(page.locator("#tn-question-results").textContent()).then(text=>text.includes(code))),"Physics Paper 1 selection returns May/June variants 11, 12 and 13 for this chapter");
   await page.selectOption("#tn-session","m");
   const fmPhysicsP1Text=await page.locator("#tn-question-results").textContent();
   check(await page.locator(".tn-result").count()===3&&fmPhysicsP1Text.includes("9702/12/F/M/25 Q1")&&fmPhysicsP1Text.includes("9702/12/F/M/25 Q2")&&fmPhysicsP1Text.includes("9702/12/F/M/25 Q12"),"Physics Paper 1 February/March 2025 maps the three measurement questions to the correct chapter");
@@ -64,7 +64,7 @@ const server=http.createServer((req,res)=>{
   check((await page.locator("#tn-question-results").textContent()).includes("/12/")&&!((await page.locator("#tn-question-results").textContent()).includes("/22/")),"Paper 1 results contain Paper 1 references only");
   check((await page.locator("#tn-subject-label").textContent()).includes("Paper 1 · Multiple Choice"),"results heading identifies Physics Paper 1 accurately");
   check((await page.locator("#tn-archive-results").textContent()).includes("9702/12")&&!((await page.locator("#tn-archive-results").textContent()).includes("9702/22")),"Paper 1 archive contains MCQ papers only");
-  check((await page.locator("#tn-question-results").textContent()).includes("9702/11/M/J/25 Q1")&&(await page.locator("#tn-question-results").textContent()).includes("9702/12/M/J/25 Q1"),"Paper 1 question numbering and both May/June variants are correct");
+  check((await page.locator("#tn-question-results").textContent()).includes("9702/11/M/J/25 Q1")&&(await page.locator("#tn-question-results").textContent()).includes("9702/12/M/J/25 Q1")&&(await page.locator("#tn-question-results").textContent()).includes("9702/13/M/J/25 Q1"),"Paper 1 question numbering and all mapped May/June variants are correct");
   const p1Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9702/12/M/J/25 Q1",exact:true})});
   check(await p1Card.count()===1,"Paper 1 question card is uniquely identified");
   const p1qp=await p1Card.locator('a:has-text("Open question paper")').getAttribute("href");
