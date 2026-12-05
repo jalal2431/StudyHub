@@ -100,7 +100,8 @@ function renderArchiveCard(p){
  return '<article class="tn-archive-card"><div class="tn-archive-head"><div><b>'+esc(ref)+'</b><span>'+esc(p.title)+'</span></div><span class="tn-tag">'+(legacy?"Legacy 9608":"Full paper")+'</span></div><div class="tn-actions"><a class="tn-link primary" href="'+esc(p.qp)+'" target="_blank" rel="noopener noreferrer">Open question paper ↗</a><a class="tn-link" href="'+esc(p.ms)+'" target="_blank" rel="noopener noreferrer">Open marking scheme ↗</a>'+(p.insert?'<a class="tn-link" href="'+esc(p.insert)+'" target="_blank" rel="noopener noreferrer">Open insert ↗</a>':"")+'</div></article>';
 }
 function render(){
- var matches=mapMatches(),archive=archiveMatches(),s=W.subjects[selected.subject],p=s.papers.find(function(x){return x.id===selected.paper;});
+ var matches=mapMatches(),archive=archiveMatches(),s=W.subjects[selected.subject],p=s.papers.find(function(x){return x.id===selected.paper;}),syllabusChapters=subjectTopics(),syllabusTopicCount=syllabusChapters.reduce(function(total,ch){return total+ch.topics.length;},0);
+ $("tn-syllabus-count").textContent=s.name+" · "+syllabusChapters.length+" syllabus chapters · "+syllabusTopicCount+" individual topics in this paper";
  $("tn-subject-label").textContent=s.name+" · "+p.label;
  $("tn-question-count").textContent=matches.length+" verified question reference"+(matches.length===1?"":"s");
  $("tn-archive-count").textContent=archive.length+" full paper"+(archive.length===1?"":"s")+" with direct QP/MS PDFs";
