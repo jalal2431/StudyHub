@@ -34,7 +34,7 @@ for(const rec of map){
  assert.ok(!seen.has(key),"no duplicate question mapping");
  seen.add(key);
  const sourcePaper=papers.find(p=>p.subject===rec.subject&&p.code===rec.code&&p.year===rec.year&&p.session===rec.session&&p.component===rec.component);
- assert.ok(sourcePaper,"mapped paper exists in the ten-year catalogue");
+ assert.ok(sourcePaper,"mapped paper exists in the ten-year catalogue: "+[rec.code,rec.year,rec.session,rec.component].join("/"));
  assert.ok(sourcePaper.qp&&sourcePaper.ms,"mapped paper has QP and MS");
  for(const url of [sourcePaper.qp,sourcePaper.ms]){
   const u=new URL(url);assert.equal(u.protocol,"https:");assert.equal(u.hostname,"pastpapers.papacambridge.com");assert.match(u.pathname,/\.pdf$/i);
