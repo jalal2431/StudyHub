@@ -2033,3 +2033,14 @@ The existing map contains 427 current-syllabus 9618 references across 54 compone
 1. Verify run 47584687557 against the latest branch head; repair any remaining test failures without changing unrelated mappings.
 2. Once CI is green, ask before merging if no explicit merge approval has been given in the current continuation.
 3. Resume the 9618 audit with the confirmed missing May/June 2022 AS session: add the six component catalogue records and map all printed questions only after QP/MS/insert matching is verified.
+
+
+## 9618 May/June 2022 catalogue batch — 6 December 2026
+
+- Created branch `cs/9618-mj22-as-catalogue` from the post-merge `main`.
+- Added six current-syllabus AS catalogue records: 9618/11, /12, /13, /21, /22 and /23 for May/June 2022.
+- Each record has a component-matched direct QP and MS PDF. Paper 2 /21, /22 and /23 also have the matching insert.
+- These six files use the AskZ direct-file host because those exact PDFs and the inserts were opened and confirmed as 2022 UCLES papers. Source index: https://askzbot.com/papers/cambridge/9618. Individual QP/MS/insert direct files were opened from the 2022 section.
+- The catalogue's provider handling and tests now explicitly recognise AskZ, while preserving PapaCambridge and the six separate Dynamic Papers legacy 9608 overrides. Existing records are unchanged.
+- The M/J 2022 AS question-topic map is not yet complete. Do not count these six catalogue records as mapped Question Bank entries until each printed question has been audited and mapped.
+- Independent index lists all 12 components for 2022 M/J (P1–P4, all three variants); current batch intentionally adds the six AS components only. A2 catalogue coverage remains a separate gap to reconcile later.
