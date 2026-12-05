@@ -29,7 +29,7 @@ const server=http.createServer((req,res)=>{
   check(await page.locator("#tn-subject option").count()===3,"all three subjects are available");
   check(await page.locator("#tn-paper option").count()===2,"Maths P1 and Mechanics routes are available");
   check(await page.locator(".tn-archive-card").count()>0,"ten-year paper catalogue populates full-paper archive");
-  check((await page.locator("#tn-question-results").textContent()).includes("No verified question-level matches"),"unmapped topics are not presented as verified question matches");
+  check(await page.locator(".tn-result").count()===7,"default Maths P1 shows only its seven audited question references");
 
   await page.selectOption("#tn-subject","physics");
   await page.selectOption("#tn-paper","p1-p2");
