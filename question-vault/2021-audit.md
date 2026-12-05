@@ -1,6 +1,6 @@
 # 9618 Computer Science — 2021 component audit
 
-Scope: verified May/June 2021 Computer Science Paper 1 components. The 2021 catalogue manifest includes M/J and O/N sessions. This audit now covers all six Paper 1 variants across both sessions; M/J Paper 2 /21-/23 has now been audited; O/N Paper 2 /21-/23 remains pending.
+Scope: verified May/June 2021 Computer Science Paper 1 components. The 2021 catalogue manifest includes M/J and O/N sessions. This audit now covers all six Paper 1 variants across both sessions; All 2021 CS Paper 1 and Paper 2 variants across M/J and O/N have now been audited.
 
 ## Verified components
 
@@ -15,6 +15,9 @@ Scope: verified May/June 2021 Computer Science Paper 1 components. The 2021 cata
 | 9618/21 Paper 2 | May/June 2021 | 7 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_qp_21.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_ms_21.pdf) | [Insert](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_in_21.pdf) |
 | 9618/22 Paper 2 | May/June 2021 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_qp_22.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_ms_22.pdf) | [Insert](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_in_22.pdf) |
 | 9618/23 Paper 2 | May/June 2021 | 7 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_qp_23.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_ms_23.pdf) | [Insert](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_in_23.pdf) |
+| 9618/21 Paper 2 | October/November 2021 | 6 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w21_qp_21.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w21_ms_21.pdf) | [Insert](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w21_in_21.pdf) |
+| 9618/22 Paper 2 | October/November 2021 | 6 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w21_qp_22.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w21_ms_22.pdf) | [Insert](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w21_in_22.pdf) |
+| 9618/23 Paper 2 | October/November 2021 | 6 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w21_qp_23.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w21_ms_23.pdf) | [Insert](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w21_in_23.pdf) |
 
 ## 9618/11 and /13 M/J/21 — Paper 1
 
@@ -68,3 +71,21 @@ The O/N/21 Paper 1 batch adds **24 question references**. Across both sessions, 
 - Added eight topic-level mappings with exact QP source. No question wording or mark-scheme answers copied.
 
 Total added in this batch: **22 question references** across the three M/J/21 Paper 2 variants. All 2021 M/J Paper 1 and Paper 2 components are now mapped; O/N Paper 2 remains.
+
+
+## 9618/21 and /23 O/N/21 — Paper 2
+
+- Checked exact QP covers: 9618/21 and 9618/23, Paper 2 Fundamental Problem-solving and Programming Skills, October/November 2021, 75 marks; checked each matching MS cover (maximum mark 75) and matching insert cover.
+- Inspected all six numbered questions in each component against the corresponding MS.
+- Topic-level classification: Q1 syntax/logic/runtime errors, data types and abstraction for an airline booking system; Q2 bubble-sort stepwise refinement; Q3 circular queue ADT and pointer handling; Q4 sensor validation, test plans and state-transition diagrams; Q5 student login records, arrays, concatenated strings and text-file logging; Q6 2D touchscreen arrays, centre-point search and modular row/column search.
+- The two variants share the same question/topic sequence in the reviewed source set, but each mapping is linked to its own exact component QP.
+- Added six topic-level mappings per component. No question wording or mark-scheme answers copied.
+
+## 9618/22 O/N/21 — Paper 2
+
+- Checked exact QP cover: 9618/22, Paper 2 Fundamental Problem-solving and Programming Skills, October/November 2021, 75 marks; checked matching MS cover (maximum mark 75) and matching insert cover.
+- Inspected all six numbered questions against the matching MS.
+- Topic-level classification: Q1 decomposition, array indexing, function/operator expressions and Boolean logic; Q2 sentinel-controlled positive/negative accumulation, flowcharts and program lifecycle/design; Q3 student club membership records and array-based GetIDs procedure; Q4 string scanning, numeric conversion and odd/even counting procedure; Q5 employee text-file filtering and MakeNewFile; Q6 touchscreen 2D arrays, search modules and algorithm efficiency.
+- Added six topic-level mappings with exact QP source. No question wording or mark-scheme answers copied.
+
+The O/N/21 Paper 2 batch adds **18 question references**. All six 2021 CS Paper 2 variants across M/J and O/N now have **40 question references** (M/J 22 + O/N 18). Combined with 2021 Paper 1 (48), all 2021 CS Paper 1 and Paper 2 components now total **88 question references**.

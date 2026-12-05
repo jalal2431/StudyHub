@@ -253,6 +253,15 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-topic","9618-p2-10.4");
   const csP2ON22Adt=await page.locator("#tn-question-results").textContent();
   check(["9618/21/O/N/22 Q4","9618/22/O/N/22 Q3","9618/23/O/N/22 Q4"].every(code=>csP2ON22Adt.includes(code)),"CS Paper 2 O/N 2022 ADT filter finds linked-list, stack and queue variants");
+  await page.selectOption("#tn-topic","all");
+  await page.selectOption("#tn-chapter","all");
+  await page.selectOption("#tn-year","21");
+  await page.selectOption("#tn-session","w");
+  const csP2ON21Text=await page.locator("#tn-question-results").textContent();
+  check(await page.locator(".tn-result").count()===18&&["9618/21/O/N/21 Q6","9618/22/O/N/21 Q6","9618/23/O/N/21 Q6"].every(code=>csP2ON21Text.includes(code)),"CS Paper 2 October/November 2021 shows all 18 audited questions across /21, /22 and /23");
+  await page.selectOption("#tn-topic","9618-p2-10.2");
+  const csP2ON21Arrays=await page.locator("#tn-question-results").textContent();
+  check(["9618/21/O/N/21 Q6","9618/22/O/N/21 Q6","9618/23/O/N/21 Q6"].every(code=>csP2ON21Arrays.includes(code)),"CS Paper 2 O/N 2021 2D-array filter finds all three touchscreen variants");
   await page.selectOption("#tn-year","24");
   await page.selectOption("#tn-topic","all");
   await page.selectOption("#tn-chapter","all");

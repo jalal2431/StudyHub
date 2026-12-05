@@ -1861,3 +1861,16 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Live Useful Tools landing page read confirms **1156 mapped question references**.
 - All 2021 M/J CS Paper 1 and Paper 2 variants are now mapped: P1 (24) + P2 (22) = **46 references**. Current totals: **1156** — Physics 560, Maths 187, Computer Science 409.
 - Next: 2021 O/N Paper 2 /21-/23. After that, the 2021 CS O/N session will be complete.
+
+
+### 2021 CS Paper 2 /21, /22 and /23 O/N mapping batch — 6 December 2026
+
+- Previous checkpoint: all 2021 M/J CS P1 and P2 variants passed CI `47581152828` and Pages `47581151736`; progress file records the 46 M/J question references and live badge 1156.
+- Verified exact 9618/21, /22 and /23 O/N/21 QP, matching MS and insert. All QP/MS covers confirm Paper 2 Problem-solving and Programming Skills, 75 marks; insert covers confirm matching component/session. Inspected all six numbered questions in each paper against the corresponding MS.
+- Added 18 topic-level mappings: /21 and /23 cover errors/data types/abstraction, bubble-sort refinement, circular queue ADT, sensor validation/state diagrams, student log arrays/text files and touchscreen 2D-array search; /22 covers decomposition/arrays/Boolean expressions, sentinel flowcharts/lifecycle design, club-membership arrays, string scanning and parity, employee file filtering and touchscreen search.
+- Added regression assertions for all 18 question numbers, exact QP sources and representative queue/file/array classifications. Added browser acceptance for all 18 O/N/21 results and the touchscreen 2D-array filter.
+- Updated `question-vault/2021-audit.md` with exact QP/MS/insert links and coverage notes. Updated landing badge to **1174 mapped question references**.
+- New expected totals: **1174** — Physics 560, Maths 187, Computer Science 427. 2021 CS O/N now has P1 (24) + P2 (18) = **42 references**; with M/J, 2021 CS P1+P2 totals 88 references. CI and Pages for this batch are pending verification.
+- Exact /21 QP/MS/insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w21_qp_21.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w21_ms_21.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w21_in_21.pdf
+- Exact /22 QP/MS/insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w21_qp_22.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w21_ms_22.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w21_in_22.pdf
+- Exact /23 QP/MS/insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w21_qp_23.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w21_ms_23.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w21_in_23.pdf
