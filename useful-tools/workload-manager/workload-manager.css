@@ -97,3 +97,10 @@
 }
 
 .wl-legend{display:flex;gap:8px;flex-wrap:wrap;margin:-4px 0 12px}.wl-legend span{border:1px solid #314b5c;border-radius:99px;padding:5px 9px;color:#a9bfca;font-size:.7rem;font-weight:700}.wl-legend span:nth-child(1){border-color:#3d7295}.wl-legend span:nth-child(2){border-color:#7964a4}.wl-legend span:nth-child(3){border-color:#9a7844}.wl-legend span:nth-child(4){border-color:#3d8276}
+
+.wl-account-panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,.85fr);gap:22px;align-items:center;margin:18px 0 22px;padding:22px;border:1px solid #2e5c58;border-radius:20px;background:linear-gradient(125deg,#112833,#163b3c)}
+.wl-account-copy h2{font:700 1.25rem "Space Grotesk",Inter,sans-serif;margin:6px 0}.wl-account-copy p{max-width:560px;color:#a9c1ca;font-size:.84rem;line-height:1.55;margin:0}
+.wl-auth-form{display:grid;grid-template-columns:1fr;gap:7px}.wl-auth-form label{font-size:.76rem;font-weight:700;color:#b9d1d5}.wl-auth-form input{width:100%;padding:10px 12px;border:1px solid #3a6065;border-radius:10px;background:#0c1d29;color:#edf7f6;font:500 .9rem Inter,system-ui}
+.wl-auth-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:8px}.wl-account-user p{color:#b8cbd1;font-size:.88rem}.wl-account-user strong{color:#e7f5f2}
+.wl-cloud-status{grid-column:1/-1;margin:0;padding-top:12px;border-top:1px solid #315153;color:#a9c0c9;font-size:.78rem;line-height:1.5}.wl-cloud-status.good{color:#8ee4c5}.wl-cloud-status.pending{color:#f2d08d}.wl-cloud-status.warn{color:#b9c8d2}.wl-cloud-status.error{color:#ffb4a9}
+@media(max-width:700px){.wl-account-panel{grid-template-columns:1fr;padding:17px}.wl-account-copy p{max-width:none}.wl-auth-actions>*{flex:1}}
