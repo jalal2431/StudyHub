@@ -105,7 +105,8 @@ const server=http.createServer((req,res)=>{
   check((await page.locator("#tn-subject-label").textContent()).includes("Paper 3 · Advanced Practical"),"results heading identifies Physics Paper 3 accurately");
   check(await page.locator("#tn-chapter option").count()===4,"Physics Paper 3 exposes its practical syllabus chapters");
   check((await page.locator("#tn-archive-results").textContent()).includes("9702/33")&&!((await page.locator("#tn-archive-results").textContent()).includes("9702/22")),"Paper 3 archive contains practical papers only");
-  check(await page.locator(".tn-result").count()===0,"no unverified Paper 3 question matches are invented");
+  const initialP3Matches=await page.locator(".tn-result").allTextContents();
+  check(initialP3Matches.length>0&&initialP3Matches.every(text=>/9702\\/3\\d\\/(?:F\\/M|M\\/J|O\\/N)\\/25 Q[12]/.test(text)),"Paper 3 initial matches contain only verified practical question references");
   await page.selectOption("#tn-paper","p2");
   await page.selectOption("#tn-chapter","physics-as-1");
   await page.selectOption("#tn-topic","9702-as-1.1");
