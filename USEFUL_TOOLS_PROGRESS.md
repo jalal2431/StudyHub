@@ -2019,3 +2019,17 @@ The existing map contains 427 current-syllabus 9618 references across 54 compone
 2. Map every printed question for /11, /12, /13, /21, /22 and /23; add unique-key, source and exact question-set assertions; update the Navigator browser totals.
 3. Reconcile any additional public 9618 AS sessions/variants against an independent inventory before declaring the 9618 catalogue complete.
 4. Keep 9608 as a separate legacy track ending in 2021; do not mix its question IDs or syllabus topics with 9618.
+
+
+## Mechanics PR validation update — 6 December 2026
+
+- Pull request #35: https://github.com/jalal2431/StudyHub/pull/35 — open, ready for review, not merged and not deployed. Current branch head before this progress update: 3b5dfc4a8310bfffe53f8a816fb63fb55ab65b8a.
+- In Useful Tools run 47584441787, the new Mechanics browser checks passed: five syllabus areas are shown directly in the Chapter selector, the duplicate Individual topic selector is hidden, and selecting Kinematics returns mapped questions.
+- That run then failed in a separate legacy 9608 file-handling assertion. The mapping contains three matching questions, not two; the browser test was corrected to expect all three (/21 Q3, /22 Q1 and /22 Q5).
+- The newest Useful Tools run 47584687557 is still in progress. Its data/catalogue checks and Workload Manager tests have passed so far; Playwright installation/browser acceptance is still pending. Do not claim this PR is fully green until the Topical Navigator browser test completes.
+- The fix remains unmerged and the live site is unchanged.
+
+### Immediate next steps
+1. Verify run 47584687557 against the latest branch head; repair any remaining test failures without changing unrelated mappings.
+2. Once CI is green, ask before merging if no explicit merge approval has been given in the current continuation.
+3. Resume the 9618 audit with the confirmed missing May/June 2022 AS session: add the six component catalogue records and map all printed questions only after QP/MS/insert matching is verified.
