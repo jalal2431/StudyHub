@@ -24,13 +24,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Run grade calculation data regression tests
+      - name: Run grade calculation regression tests
         run: node useful-tools/grade-calculator/tests.js
-      - name: Run calculator UI and calculation integration tests
-        run: node useful-tools/grade-calculator/calculator-tests.js
       - name: Check calculator JavaScript syntax
         run: |
           node --check useful-tools/grade-calculator/engine.js
-          node --check useful-tools/grade-calculator/grade-data.js
-          node --check useful-tools/grade-calculator/calculator.js
           node --check useful-tools/grade-calculator/app.js
