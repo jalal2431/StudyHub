@@ -17,14 +17,13 @@ async function writeMerged(uid,local){
   var remote=await readRemote(uid);
   var merged=merge(remote&&remote.payload||{},local);
   if(empty(merged)&&!remote)return merged;
-  var stamp=new Date(Date.now()+attempt+1).toISOString();
   if(!remote){
-   var ins=await client.from("workload_snapshots").insert({user_id:uid,payload:merged,updated_at:stamp}).select("updated_at").maybeSingle();
+   var ins=await client.from("workload_snapshots").insert({user_id:uid,payload:merged}).select("updated_at").maybeSingle();
    if(!ins.error)return merged;
    if(ins.error.code==="23505")continue;
    throw ins.error;
   }
-  var upd=await client.from("workload_snapshots").update({payload:merged,updated_at:stamp}).eq("user_id",uid).eq("updated_at",remote.updated_at).select("updated_at").maybeSingle();
+  var upd=await client.from("workload_snapshots").update({payload:merged}).eq("user_id",uid).eq("updated_at",remote.updated_at).select("updated_at").maybeSingle();
   if(upd.error)throw upd.error;
   if(upd.data)return merged;
  }
