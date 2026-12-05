@@ -1498,3 +1498,15 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Exact P1 QP/MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_qp_12.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_ms_12.pdf
 - Exact P2 QP/MS/insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_qp_22.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_ms_22.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_in_22.pdf
 - This audit batch is committed separately; CI and Pages deployment still need verification.
+
+
+### 2024 CS source audit validation — 6 December 2026
+
+- Full Useful Tools regression workflow run `47577016918` completed successfully for commit `11e92120614f01f0487dcac396bd50da70d3c53c`.
+- The map test remained at **866 verified references** (Physics 560, Maths 187, Computer Science 119); all direct QP/MS reference checks passed. The 965-record paper catalogue regression passed. Workload Manager browser tests passed 22 checks, Topical Navigator browser tests passed 93 checks, and Study Timer browser tests passed 35 checks.
+- GitHub Pages deployment run `47577016184` completed successfully for the same commit.
+- The 2024 audit corrected the two currently indexed 2024 CS components to exact QP PDF sources and refined topic assignments; it did not add or remove references. Added `question-vault/2024-audit.md` with the inspected QP/MS/insert sources and the remaining 2024 component gaps to investigate.
+- The 2025 CS P2 /22 O/N batch's earlier pending marker is resolved: CI `47576585028` and Pages `47576583848` succeeded; map total 858, Workload Manager browser 22, Topical Navigator browser 92, Study Timer browser 35.
+- The 2025 CS P2 /23 O/N batch's earlier pending marker is resolved: CI `47576764314` and Pages `47576763292` succeeded; map total 866, Workload Manager browser 22, Topical Navigator browser 93, Study Timer browser 35.
+- Current map totals remain **866** — Physics 560, Maths 187, Computer Science 119.
+- Next: verify the 2024 component gaps from actual QP/MS availability, beginning with the other 2024 M/J Paper 1 and Paper 2 variants. Do not infer a paper exists solely from variant numbering.
