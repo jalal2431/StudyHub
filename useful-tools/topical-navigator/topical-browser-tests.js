@@ -27,7 +27,7 @@ const server=http.createServer((req,res)=>{
   await page.goto("http://127.0.0.1:"+PORT+"/useful-tools/topical-navigator/index.html");
   check((await page.title()).includes("Topical Past Paper Navigator"),"navigator page loads");
   check(await page.locator("#tn-subject option").count()===3,"all three subjects are available");
-  check(await page.locator("#tn-paper option").count()===3,"Maths P1 and Mechanics routes are available");
+  check(await page.locator("#tn-paper option").count()===2,"Maths P1 and Mechanics routes are available");
   check(await page.locator(".tn-archive-card").count()>0,"ten-year paper catalogue populates full-paper archive");
   check((await page.locator("#tn-question-results").textContent()).includes("No verified question-level matches"),"unmapped topics are not presented as verified question matches");
 
@@ -49,6 +49,7 @@ const server=http.createServer((req,res)=>{
   check(mistakeHref.includes("subject=physics")&&mistakeHref.includes("paper=p1-p2")&&mistakeHref.includes("topic=9702-as-1.1")&&mistakeHref.includes("addMistake=1"),"mistake link carries the selected syllabus topic");
   check(mistakeHref.includes("questionRef="),"mistake link carries the exact question reference");
 
+  await page.selectOption("#tn-chapter","physics-as-4");
   await page.selectOption("#tn-topic","9702-as-4.1");
   check((await page.locator("#tn-question-results").textContent()).includes("Q2"),"changing topic updates the matching question");
   await page.selectOption("#tn-year","24");
