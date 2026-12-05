@@ -41,6 +41,13 @@ jobs:
           node --check useful-tools/workload-manager/workload-manager.js
           node --check useful-tools/workload-manager/workload-sync-core.js
           node --check useful-tools/workload-manager/workload-sync.js
+          node --check useful-tools/workload-manager/workload-browser-tests.js
+      - name: Install Playwright for Workload Manager browser tests
+        run: |
+          npm install --no-save playwright@1.56.1
+          npx playwright install --with-deps chromium
+      - name: Run Workload Manager browser acceptance tests
+        run: node useful-tools/workload-manager/workload-browser-tests.js
       - name: Check calculator JavaScript syntax
         run: |
           node --check useful-tools/grade-calculator/engine.js
