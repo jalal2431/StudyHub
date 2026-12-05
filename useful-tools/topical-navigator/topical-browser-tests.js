@@ -174,7 +174,7 @@ const server=http.createServer((req,res)=>{
   check(await page.locator(".tn-result").count()===7&&["9702/31/M/J/25 Q1","9702/32/M/J/25 Q1","9702/33/M/J/25 Q1","9702/34/M/J/25 Q1","9702/35/M/J/25 Q1","9702/37/M/J/25 Q1","9702/38/M/J/25 Q1"].every(code=>mjP3GraphText.includes(code)),"Physics Paper 3 May/June variants 31–35, 37 and 38 map Q1 to graph construction");
   await page.selectOption("#tn-session","w");
   const onP3GraphText=await page.locator("#tn-question-results").textContent();
-  check(await page.locator(".tn-result").count()===2&&onP3GraphText.includes("9702/31/O/N/25 Q1")&&onP3GraphText.includes("9702/33/O/N/25 Q1"),"Physics Paper 3 October/November variants 31 and 33 map Q1 to graph construction");
+  check(await page.locator(".tn-result").count()===3&&["9702/31/O/N/25 Q1","9702/33/O/N/25 Q1","9702/34/O/N/25 Q1"].every(code=>onP3GraphText.includes(code)),"Physics Paper 3 October/November variants 31, 33 and 34 map Q1 to graph construction");
 
   await page.selectOption("#tn-subject","cs");
   await page.selectOption("#tn-paper","p1");
