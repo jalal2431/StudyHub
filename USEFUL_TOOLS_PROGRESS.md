@@ -175,3 +175,9 @@ User feedback identified that a separate Physics Question Type selector was redu
 Papers 1 and 2 share the existing AS theory syllabus tree and Workload Manager route, but question matches and full-paper archive are independently filtered by the selected paper. Results context labels use the selected paper, so Paper 1 never displays the combined “Papers 1 & 2 · AS Theory” label. The standalone Question Type control and state have been removed. Maths and Computer Science paper routes remain unchanged.
 
 Validation required: browser tests for all three Physics paper choices, paper-specific result references, archive components, accurate result headings, and absence of a redundant control. Question-bank expansion remains explicitly on hold pending user approval.
+
+
+Validation result — 6 December 2026:
+- Latest Topical Navigator Playwright suite passed on code commit `36c600c66874aedc410d79ccc4175b5f808c3fef` (workflow run `47563958568`). It checks direct Physics Paper 1/2/3 selection, paper-specific verified question matches and full-paper archive, exact matching PDF URLs, correct results context labels, the shared AS syllabus routing for P1/P2, and that no Question Type control exists.
+- Full Useful Tools regression workflow completed successfully. Maths and Computer Science paper selection tests also passed; Workload Manager and Study Timer browser suites passed.
+- Paper 1 question mappings are retained where they exist; Paper 3 does not display fabricated question-level matches. The question-bank expansion is not started and remains pending user confirmation.
