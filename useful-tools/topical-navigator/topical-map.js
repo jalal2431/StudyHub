@@ -452,6 +452,15 @@ addChapterTopics("25","s","11","https://pastpapers.papacambridge.com/directories
  [8],[9],[9],[10],[10],[10],[10],[11],[11],[11]
 ]);
 
+
+/* May/June 2025 Physics Paper 1 variant 13 — 40 MCQs; exact QP/MS covers checked. */
+addChapterTopics("25","s","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_13.pdf",[
+ [1],[9],[1],[1],[2],[2],[2],[3],[3],[3],
+ [3],[4],[4],[4],[4],[5],[5],[5],[5],[6],
+ [6],[6],[6],[7],[7],[7],[7],[8],[8],[8],
+ [8],[9],[9],[9],[10],[10],[10],[11],[11],[11]
+]);
+
 var api={version:1,records:records};
 root.StudyHubTopicalQuestionMap=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
