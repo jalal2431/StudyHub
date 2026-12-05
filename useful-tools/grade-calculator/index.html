@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Grade &amp; Component Calculator | StudyHub Useful Tools</title>
-<meta name="description" content="Calculate Cambridge AS Level grades from weighted component marks and plan a target grade using published thresholds.">
+<meta name="description" content="Calculate Cambridge AS and A Level grades from weighted component marks and plan a target grade using published thresholds.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../platform/platform.css"><link rel="stylesheet" href="../tools.css">
@@ -23,7 +23,7 @@
 <div class="gc-actions"><button class="gc-primary" id="gc-run" type="button">Calculate my grade</button><button class="gc-secondary" id="gc-clear" type="button">Clear marks</button></div>
 <p class="gc-entry-hint">For target planning, leave a component blank if you have not sat that paper yet. Enter <b>0</b> for a paper you sat and scored zero.</p>
 </div>
-<aside class="gc-output-panel"><div class="gc-output-top"><span class="gc-kicker">YOUR RESULT</span><span class="gc-result-chip">CAMBRIDGE AS</span></div><div id="gc-result" aria-live="polite" aria-atomic="true"><div class="gc-empty"><span class="gc-empty-icon">✦</span><b>Ready when you are</b><p>Enter your component marks to see your result here.</p></div></div><div class="gc-footnote"><b>One important distinction</b><p>The displayed percentage is your share of the maximum weighted total. It is <b>not</b> a Percentage Uniform Mark (PUM).</p></div></aside>
+<aside class="gc-output-panel"><div class="gc-output-top"><span class="gc-kicker">YOUR RESULT</span><span class="gc-result-chip" id="gc-level-chip">CAMBRIDGE AS</span></div><div id="gc-result" aria-live="polite" aria-atomic="true"><div class="gc-empty"><span class="gc-empty-icon">✦</span><b>Ready when you are</b><p>Enter your component marks to see your result here.</p></div></div><div class="gc-footnote"><b>One important distinction</b><p>The displayed percentage is your share of the maximum weighted total. It is <b>not</b> a Percentage Uniform Mark (PUM).</p></div></aside>
 </section>
 <section class="gc-explainer"><div class="gc-explainer-copy"><span class="gc-kicker">HOW THE CALCULATION WORKS</span><h2>Marks first.<br>Then the grade.</h2><p>Cambridge does not calculate a syllabus grade by averaging grades from individual papers. Each raw component mark is multiplied by its weighting factor, the final marks are added, and the syllabus total is compared with the threshold for the exact component combination.</p><p>Cambridge's conversion guide says to round the syllabus total up when it ends in .5. The calculator applies that rule.</p></div><div class="gc-explainer-steps"><div><span>01</span><b>Enter raw marks</b><small>Use the marks you achieved on each component.</small></div><div><span>02</span><b>Apply component weights</b><small>Practical and written components can carry different weighting factors.</small></div><div><span>03</span><b>Compare the exact route</b><small>Each option has its own published overall grade thresholds.</small></div></div></section>
 <section class="gc-sources"><button id="gc-source-toggle" class="gc-source-toggle" type="button" aria-expanded="false"><span><b>Official sources and data coverage</b><small>See where the June 2026 thresholds and weighting factors come from.</small></span><span class="gc-source-plus">＋</span></button><div id="gc-sources" hidden class="gc-source-list">
@@ -31,7 +31,7 @@
 <div id="gc-source-links"></div>
 <div class="gc-data-note">PUM is not calculated here. Cambridge describes it as a separate reporting scale, not the raw mark or the percentage of a weighted total. Cambridge does not normally provide PUM in Pakistan.</div>
 </div></section>
-</main><footer class="wtfooter"><span>Grade &amp; Component Calculator · Initial AS release</span><a href="../index.html">← All Useful Tools</a></footer>
+</main><footer class="wtfooter"><span>Grade &amp; Component Calculator · AS &amp; A Level</span><a href="../index.html">← All Useful Tools</a></footer>
 </div>
-<script src="grade-data.js"></script><script src="calculator.js"></script><script src="app.js"></script>
+<script src="engine.js"></script><script src="grade-data.js"></script><script src="calculator.js"></script><script src="app.js"></script>
 </body></html>
