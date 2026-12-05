@@ -59,3 +59,14 @@
  .tn-hero p,.tn-section-head p,.tn-results-head p,.tn-map-note,.tn-archive-head span:not(.tn-tag){color:#333!important}
  .tn-link{color:#111!important;background:#fff!important;border:1px solid #888!important}.tn-actions{display:none}
 }
+
+.tn-syllabus-count{margin:10px 0 0;color:#9ed9cf;font-size:.76rem;font-weight:700;letter-spacing:.01em}
+
+.tn-bank-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tn-bank-card{display:flex;flex-direction:column;align-items:flex-start;gap:8px;min-width:0;padding:17px;border:1px solid #36546a;border-radius:14px;background:linear-gradient(145deg,#142b3b,#17283a)}
+.tn-bank-subject{color:#8ed6cb;font-size:.65rem;font-weight:800;letter-spacing:.12em}
+.tn-bank-card strong{color:#eef6f9;font:700 1.35rem "Space Grotesk",Inter,sans-serif}
+.tn-bank-card p{flex:1;margin:0;color:#a9bdc9;font-size:.76rem;line-height:1.5}
+.tn-bank-card a{color:#a7e2d6;font-size:.77rem;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+.tn-bank-note{margin:14px 0 0;color:#8fa8b8;font-size:.72rem;line-height:1.5}
+@media(max-width:850px){.tn-bank-grid{grid-template-columns:1fr}}

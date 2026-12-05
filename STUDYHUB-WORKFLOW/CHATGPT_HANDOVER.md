@@ -1449,3 +1449,45 @@ These are separate unfinished workstreams and should remain until separately rev
 - Topical Navigator: 965 direct QP/MS paper records and 225 verified question mappings (Physics 211, Maths 7, CS 7). It labels chapter-level mappings and unmapped topics honestly.
 - Public Pages visual QA remains unverified because the environment cannot access the Pages URL; Browser Use previously lacked credits and container networking is blocked. Real-account Supabase sign-in/cross-device sync also remains unverified.
 - Final Useful Tools implementation roadmap is complete. Next: final end-to-end QA when reachable and continue verified question mapping. Do not invent another phase or claim the live site was visually checked.
+
+
+## Latest handover — topical question bank expansion branch
+
+- Active branch: `feature/topical-question-bank-expansion`.
+- Latest checkpoint commit: `85fbd9ebd381fbaa3dd28ccc6c8c94ee3dc53107`.
+- Topical Navigator release PR #29 remains merged; production remains at 225 mapped question references until the expansion PR is merged.
+- New branch expands the internal map to 284 references: Physics 217 chapter-level, Maths 46 topic-level, CS 21 topic-level.
+- Added Maths P1 component 12 mappings for M/J 2023–2025, Maths Mechanics component 42 mappings for M/J 2024–2025, CS P1 component 12 mappings for M/J 2023 and 2025, CS P2 component 21 for M/J 2025, and Physics 9702/24/O/N/25.
+- Workload syllabus data contains Maths, Physics and CS topics. Visible syllabus coverage counts and Playwright tests have been added for Maths P1/Mechanics, Physics AS theory, CS P1/P2.
+- Added separately labelled external topical-bank links: Maths PrepWithTee (4,900), Physics Pastopic (2,372 total / 1,931 AS), CS PrepWithTee (2,385). These are not counted as StudyHub's own verified mappings.
+- CI path filters now include topical-navigator, study-timer and paper catalogue files on pull requests.
+- Browser Use cloud run cannot start due insufficient credits; Browserless search works, but direct Pastopic reads may hit its Vercel security checkpoint. Playwright CI is the current route for interaction tests.
+- Next: open draft PR, wait for CI, fix all failures, then review before merge. Do not publish this branch until checks pass. Keep public Pages visual QA and real Supabase sign-in/cross-device sync marked unverified.
+
+
+## Latest handover — 295-reference Topical Navigator expansion
+
+- Active draft PR #31: https://github.com/jalal2431/StudyHub/pull/31
+- Branch: `feature/topical-question-bank-expansion`; current head before docs checkpoint `eaa0f7113b4fe0843a9e1befb6d5a386186811cb`.
+- Main/production remains unchanged at the previous 225-reference map.
+- New internal map count is 295: Physics 217 chapter-level, Maths 57 topic-level, CS 21 topic-level.
+- Maths P1 component 12 covers M/J 2023–2025 and F/M 2025; Maths Mechanics component 42 covers M/J 2024–2025. CS P1 component 12 covers M/J 2023/2025; CS P2 component 21 covers M/J 2025. Physics 9702/24 O/N 2025 is added at chapter-level.
+- External bank cards: Maths PrepWithTee 4,900 across 9709, Physics Pastopic 2,372 total / 1,931 AS, CS PrepWithTee 2,385, plus Paperstreak 14,890 questions across 928 papers (2016–2025), including target subjects. External counts are not internal StudyHub mapping counts.
+- Syllabus selector counts are explicitly visible and Playwright tests cover Maths P1/Mechanics, Physics AS theory, CS P1/P2.
+- CI run 107 passed for commit a51f231; run 108 for the final Paperstreak copy/link follow-up is still running.
+- Browserless can read the live GitHub Pages page; Browser Use interactive automation lacks credits. Live production remains unchanged until PR #31 is merged.
+- Supabase read-only audit: 26/26 public tables have RLS; no anon table grants; workload_snapshots policies are owner-scoped and its updated_at trigger exists. Only security warning: leaked-password protection disabled; Supabase docs say Pro+; no Auth setting was changed. Real-user sign-in/cross-device sync remain unverified.
+- Next: finish run 108, then continue source-backed internal question mapping expansion. Do not merge/publish until the requested scope is ready and checks pass.
+
+
+## Latest handover — 6 December 2026, Topical Navigator UX corrections in progress
+
+- Active draft PR #31: https://github.com/jalal2431/StudyHub/pull/31
+- Branch: `feature/topical-question-bank-expansion`; latest verified code/docs head before this handover update: `739e14f8161ccbe2ccbe9ae061ab0e6e923bd81c`.
+- PR branch internal question map: **313 references** (Physics 217 chapter-level, Maths 67 topic-level, CS 29 topic-level); main remains at 225 until owner-approved merge.
+- Removed the Component filter from the Navigator. Results now combine all available components for the chosen subject/paper; Year and Session remain available.
+- Maths P1 selector now presents its eight official syllabus areas directly as choices in the Chapter selector; the duplicate individual-topic selector is hidden for Maths P1 because the current syllabus tree has no deeper topic layer. Mechanics, Physics and CS keep their relevant hierarchy.
+- Updated Playwright tests for these behaviours. GitHub Actions run **47559910067** on code head `739e14f` was pending at handover; inspect it before claiming test success.
+- Latest preceding successful run **47559305884** validates only the earlier head `d5443ce`, not the new UX changes.
+- Next: inspect CI, repair failures, then continue source-backed internal question mapping growth. External provider counts remain clearly separate from StudyHub's own verified mappings.
+- Do not merge PR #31 or deploy without the owner's explicit approval. Public Pages visual QA and real-account Supabase sign-in/cross-device sync remain unverified.
