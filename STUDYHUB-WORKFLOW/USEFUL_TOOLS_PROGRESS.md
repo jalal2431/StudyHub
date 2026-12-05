@@ -641,3 +641,38 @@ This supersedes the initial preview-only status in section 12.
 2. Mark PR #30 ready and merge only after all checks pass.
 3. Verify GitHub Pages when reachable.
 4. Useful Tools roadmap is then complete for the four tool pages; audit the shared landing page and perform a final end-to-end review before adding new features.
+
+
+## 15. Study Timer published; four-tool roadmap implementation complete
+
+This supersedes the draft status in section 14.
+
+- Study Timer PR #30 merged: https://github.com/jalal2431/StudyHub/pull/30
+- Main merge commit: `2acdce982ad7ed65383ede5d3edf8c66c36047c7`
+- Post-merge Useful Tools workflow `47557839214` passed.
+- Study Timer is marked Available on the Useful Tools dashboard.
+- All four Useful Tools cards now show Available:
+  1. Grade & Component Calculator
+  2. Workload Manager & Mistake Bank
+  3. Topical Past Paper Navigator
+  4. Study Timer
+
+### Study Timer validation
+- Seven official paper-duration presets validated.
+- Workload Manager browser suite: 22 checks.
+- Topical Navigator browser suite: 36 checks.
+- Study Timer browser suite: 35 checks.
+- Post-merge Useful Tools workflow also passed workload data/sync tests, 965-paper catalogue regression, 225-reference topical map validation and JavaScript syntax checks.
+
+### Final audit status
+- GitHub main contains all four tool pages and their script references.
+- Useful Tools landing page shows all four as Available.
+- Workload Manager cloud table/RLS and cloud merge logic are implemented; the test suite uses a mocked Supabase client. Real-user account sign-in and cross-device acceptance have not been completed.
+- Timer settings and session history are local-only by design.
+- Public GitHub Pages smoke test could not be completed: web open reports the published URLs are inaccessible, Browser Use previously lacked credits, and container networking is blocked. Do not claim that the live deployed UI has been visually checked.
+- The Topical Navigator has 965 direct QP/MS catalogue component records and 225 verified question mappings; it does not claim all 965 papers are individually mapped.
+
+### Next recommended work
+1. Perform a final end-to-end review when the public Pages site is reachable, including real account sign-in and cross-device Workload Manager sync.
+2. Continue expanding the topical question map in verified batches, especially Maths/CS and missing Physics variants.
+3. Do not start another Useful Tools feature merely to extend the roadmap; the four planned tool pages are now implemented and published. Prioritize QA and mapping completeness.
