@@ -1641,3 +1641,12 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Exact /13 QP/MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_qp_13.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_ms_13.pdf
 - Updated the Useful Tools landing badge to **960 mapped question references**.
 - CI and Pages deployment for this batch are pending verification.
+
+
+### 2023 CS Paper 1 /11 and /13 M/J validation — 6 December 2026
+
+- Full Useful Tools regression workflow run `47578514745` completed successfully for commit `04bce0da01018777ee9dbbb164063fd908e22ff2`; GitHub Pages deployment run `47578514032` also succeeded.
+- The map test reported **960 verified references** (Physics 560, Maths 187, Computer Science 213); the 965-record paper catalogue regression passed. Workload Manager browser tests passed 22 checks, Topical Navigator browser tests passed 97 checks, and Study Timer browser tests passed 35 checks.
+- 2023 CS P1 M/J coverage is now /11 (6), /12 (7), /13 (7) = **20 questions**. Exact QP/MS pairs were checked for /11 and /13; the existing /12 exact QP/MS source audit is recorded in the previous checkpoint.
+- Current totals: **960** — Physics 560, Maths 187, Computer Science 213.
+- Next: 2023 CS Paper 1 O/N variants /11, /12 and /13; then Paper 2 M/J and O/N variants /21, /22 and /23. Verify each exact QP/MS and insert before mapping.
