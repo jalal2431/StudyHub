@@ -51,7 +51,7 @@ This is a baseline read from `useful-tools/topical-navigator/topical-map.js`, no
 
 | Subject / paper | Existing 2025 mapped components | Baseline gap |
 |---|---|---|
-| Maths P1 | M/J 12, F/M 12, O/N 12 | Other P1 variants and any missing question-level records |
+| Maths P1 | M/J 11 and 12; F/M 12; O/N 12 | M/J 11 is newly mapped from the printed QP; remaining variants and any missing question-level records |
 | Maths P4 | M/J 42 | Other sessions and variants |
 | Physics P1 | M/J 12, O/N 12 | Remaining variants and F/M |
 | Physics P2 | M/J 22, 23; O/N 21, 24 | Remaining variants and F/M |
@@ -68,7 +68,8 @@ This is a baseline read from `useful-tools/topical-navigator/topical-map.js`, no
 - [ ] Record missing, withdrawn, unavailable or unconfirmed components explicitly.
 
 ### Question-level mapping
-- [ ] Maths P1 — February/March, May/June, October/November; all listed variants.
+- [x] Maths P1 — 9709/11 M/J/25: all 10 printed questions mapped to syllabus topic IDs after reading the original QP and checking its matching MS.
+- [ ] Maths P1 — remaining February/March, May/June and October/November variants.
 - [ ] Maths P4 — February/March, May/June, October/November; all listed variants.
 - [ ] Physics P1 — all listed sessions and variants.
 - [ ] Physics P2 — all listed sessions and variants.
@@ -94,6 +95,25 @@ These public indexes are discovery aids; the printed question-paper PDF remains 
 - Maths 9709 February/March 2025 component listing: https://www.grademax.org/past-papers/cambridge-a-level-mathematics/2025/feb-mar
 - Maths 9709 Pure Mathematics 1 session/variant index: https://cambridgepapers.net/cambridge-as-a-level-mathematics-9709-pure-mathematics-1-past-papers
 - Maths 9709 Mechanics session/variant index: https://cambridgepapers.net/cambridge-as-a-level-mathematics-9709-mechanics-past-papers
+
+## First completed question-mapping slice
+
+**9709/11/M/J/25 — Maths Paper 1, May/June 2025, Variant 1**
+
+- Direct QP and matching MS endpoints opened; the printed cover identifies the exact component and session.
+- The QP contains 10 numbered questions. All 10 now have topic-level records in `topical-map.js`.
+- Topic classification was made from the paper's actual question content:
+  - Q1 Trigonometry
+  - Q2 Differentiation and integration
+  - Q3 Series (geometric progression)
+  - Q4 Integration (area)
+  - Q5 Series (binomial expansion)
+  - Q6 Quadratics and coordinate geometry
+  - Q7 Differentiation
+  - Q8 Coordinate geometry
+  - Q9 Circular measure
+  - Q10 Functions
+- The map source points to the exact 9709/11 QP PDF. The catalogue separately resolves the QP and MS buttons to the matching 9709/11 files.
 
 ## Important implementation note
 
