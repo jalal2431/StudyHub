@@ -1475,3 +1475,14 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Companion insert text page: https://dynamicpapers.com/paper/2015/09/9618_w25_in_23/
 - The static Useful Tools landing-card badge is updated to **866 mapped question references** in this same commit.
 - CI and Pages deployment for this /23 batch are pending verification.
+
+
+### CS Paper 2 /23 O/N/25 validation and 866-count badge deployment — 6 December 2026
+
+- Full Useful Tools regression workflow run `47576764314` completed successfully for commit `384819c80b1cfb15ae1b95ac2f47b9d81004fa80`.
+- The map test reported **866 verified references** (Physics 560, Maths 187, Computer Science 119); the 965-record paper catalogue regression passed. Workload Manager browser tests passed 22 checks, Topical Navigator browser tests passed 93 checks, and Study Timer browser tests passed 35 checks.
+- GitHub Pages deployment run `47576763292` completed successfully for the same commit.
+- A live Browserless read confirms the Useful Tools landing card displays **866 mapped question references**.
+- CS P2 O/N/25 now has all 24 questions mapped across /21, /22 and /23 (8 each). The /23 companion insert was verified through its indexed text page after the direct PDF viewer request failed; this limitation is documented in the audit.
+- 2025 Computer Science Paper 2 mapping is now complete across M/J and O/N variants /21, /22 and /23. Current subject totals: Physics 560, Maths 187, CS 119.
+- Next audit phase: assess 2024 CS P1/P2 mapping quality and identify any 2024 components still represented only at chapter level. Continue exact QP/MS inspection before replacing any existing entries; update tests, audit and progress in the same small batch.
