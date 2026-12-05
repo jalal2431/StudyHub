@@ -167,6 +167,9 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-session","m");
   const fmP3Text=await page.locator("#tn-question-results").textContent();
   check(await page.locator(".tn-result").count()===2&&fmP3Text.includes("9702/33/F/M/25 Q1")&&fmP3Text.includes("9702/33/F/M/25 Q2"),"Physics Paper 3 February/March variant 33 maps both questions to measurement skills");
+  await page.selectOption("#tn-session","s");
+  await page.selectOption("#tn-topic","9702-p3-2.3");
+  check(await page.locator(".tn-result").count()===1&&(await page.locator("#tn-question-results").textContent()).includes("9702/31/M/J/25 Q1"),"Physics Paper 3 May/June variant 31 Q1 is mapped to graph construction");
 
   await page.selectOption("#tn-subject","cs");
   await page.selectOption("#tn-paper","p1");
