@@ -919,3 +919,40 @@ Current PR #34 remains draft, unmerged and undeployed.
 - Maths P1/P4 2025 complete for all listed variants.
 - Physics P1 2025 complete for all listed variants.
 - Physics P2 2025 complete for all listed variants; no duplicate records should be added.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P3 F/M variant 33 started)
+
+Current PR #34 remains draft, unmerged and undeployed.
+
+### P3 taxonomy and first component
+- Verified on the active branch: Physics P3 already has three Workload Manager chapters and eleven practical-skill topic IDs. Reuse these exact IDs; no new taxonomy or UI changes are required.
+  - P3.1 Manipulation, measurement and observation (four topics).
+  - P3.2 Presentation of data and observations (three topics).
+  - P3.3 Analysis, conclusions and evaluation (four topics).
+- Independent experiment planning is not a Paper 3 skill domain; use P3.3.4 evaluation/improvements instead.
+- 9702/33 F/M/25: exact QP and MS covers checked; two practical questions mapped at topic level.
+  - Q1 resistance-wire investigation: apparatus/instructions, measurement/data collection, data quality/range, tables, graph construction, graph analysis.
+  - Q2 thermal properties of plastic pipe: measurement/data collection, recording/calculations, uncertainty and data-supported conclusions.
+- The first CI attempt detected two identical Q1/Q2 blocks for this component. One duplicate block has been removed. The map should now contain exactly two records for 9702/33 F/M/25.
+
+### Current code/test totals
+- Expected question map total after duplicate removal: 756 records — Physics 532, Maths 187, CS 37.
+- Tests assert both P3 questions, exact QP source, topic-level mapping, graph/uncertainty/conclusion skills and all 11 existing P3 syllabus topics.
+- Browser test checks the F/M /33 Q1/Q2 results under the measurement topic.
+- Latest branch HEAD and code commit: `3bc7a36af6b0076cbf5c5eb5e090a17ef3d8e039`.
+- Latest completed run `47568876068` was on the preceding duplicate-containing commit `dcb7b38a97f456ff8cc05caa18ef4cb15e4e4c92` and failed at the duplicate-question assertion. The duplicate block was removed in the latest commit. Check for a new workflow run on HEAD before claiming validation passed.
+
+### Exact next actions
+1. Check Actions for a new run on `3bc7a36af6b0076cbf5c5eb5e090a17ef3d8e039`; inspect all map/browser tests.
+2. Continue Physics P3 M/J/25 variants 31, 32, 33, 34, 35, 37 and 38.
+3. Then Physics P3 O/N/25 variants 31, 33, 34, 35, 36, 37 and 38.
+4. Each paper has Q1/Q2; inspect its own QP and matching MS, and map each question to the existing P3 practical-skill topic IDs. Do not assume every Q2 needs graph skills.
+5. Complete CS P1/P2 2025 after Physics P3. Do not start 2024 until all 2025 sessions/components/variants are reconciled.
+6. Update this file and the audit after each batch with exact SHA, workflow status, counts and next variant.
+
+### Do not repeat completed work
+- Maths P1/P4 2025 complete.
+- Physics P1 2025 complete for all listed variants.
+- Physics P2 2025 complete for all listed variants.
+- Physics P3 F/M /33 has one Q1/Q2 mapping block only; do not duplicate it.
