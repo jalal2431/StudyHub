@@ -1953,3 +1953,83 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
   - /22: https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_qp_22.pdf ; https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_ms_22.pdf ; https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_pm_22.pdf?dl=1
   - /23: https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_qp_23.pdf ; https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_ms_23.pdf ; https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_pm_23.pdf
 - CI and Pages deployment for this batch are pending verification.
+
+
+## Priority override and checkpoint — 6 December 2026
+
+The user's latest instruction explicitly changes the active work priority. This supersedes older calculator-first / 9608-legacy continuation notes where they conflict.
+
+### Governing scope
+- Finish mapping the current 9618 Computer Science syllabus as comprehensively as possible, covering every available session and variant from the new-syllabus era. Do not continue expanding retired 9608 references. Existing 9608 references may remain separately labelled as legacy; do not delete them.
+- After the 9618 mapping audit is complete, continue expanding Mathematics 9709 and Physics 9702 references.
+- Fix the Maths Paper 4 Mechanics chapter selector: the five syllabus areas must appear as the main chapter choices, rather than one umbrella Mechanics chapter with the five areas in the secondary individual-topic selector.
+- Preserve existing mappings and audit history. Do not duplicate component/question keys.
+- Update this ledger after each meaningful batch and before every context handoff. Distinguish code totals from live/deployed totals and report exact CI/deployment evidence.
+
+### Repository state observed before this checkpoint
+- Latest inspected commit: 3243d8773478e2409edd75126a827d55cf20c625 — added 15 legacy 9608 Paper 2 O/N 2020 mappings.
+- Its general StudyHub regression workflow 47583417409 passed.
+- Its Useful Tools workflow 47583417327 failed in the Topical Navigator browser acceptance step. Data/catalogue checks and Workload Manager browser tests passed; this is not a fully green run.
+- Map totals at that commit: 1,211 references (Physics 560, Maths 187, CS 464). The 2020 legacy 9608 slice is 37 references; the remaining 427 are current 9618 references. Keep the legacy/current distinction explicit.
+- Treat 9608 as a separate legacy syllabus. The user's cutoff is 2021 (Cambridge confirms November 2021 was its final series); prioritise current 9618 first, and do not map any 9608 papers after 2021 or mix legacy IDs into 9618.
+
+### Mechanics selector correction in progress
+- Root cause: topical-navigator.js special-cased Maths P1 only. Maths P4 data contains one umbrella chapter named Mechanics with five actual syllabus areas stored as topics, so the UI displayed the umbrella as the only chapter.
+- Focused fix on branch fix/math-p4-chapter-selector: treat both Maths P1 and P4 as flat syllabus-topic selectors, expose the eight P1 areas / five Mechanics areas in the main Chapter selector, and hide the redundant Individual topic selector for both.
+- Browser acceptance now asserts all five Mechanics chapter choices and verifies that selecting Kinematics filters to mapped questions.
+- This branch is not merged or deployed. Run the dedicated Useful Tools workflow and general regression workflow against the exact branch head before considering release.
+
+### Next actions
+1. Finish and validate the Mechanics selector fix; update this checkpoint with exact commit and CI results.
+2. Audit the full current 9618 reference inventory by year/session/paper/component, compare the map with the ten-year catalogue, and record every missing variant. Verify exact QP/MS and every printed question before adding records.
+3. Do not start 9608 work again. Treat 9608 only as an isolated historical syllabus.
+4. Once 9618 coverage is reconciled, proceed with 9709 Maths and 9702 Physics, updating this ledger and the 2025 audit after each batch.
+
+
+## Current-syllabus CS coverage audit — 6 December 2026
+
+### 9618 AS Paper 1 and Paper 2 map inventory
+The existing map contains 427 current-syllabus 9618 references across 54 component batches. Every currently catalogued 9618 AS component from the sessions listed below has a mapping; this is not yet a complete historical inventory because the catalogue itself is missing May/June 2022.
+
+| Session | Paper 1 components / question counts | Paper 2 components / question counts |
+|---|---|---|
+| M/J 2021 | /11: 8; /12: 8; /13: 8 | /21: 7; /22: 8; /23: 7 |
+| O/N 2021 | /11: 8; /12: 8; /13: 8 | /21: 6; /22: 6; /23: 6 |
+| M/J 2022 | **Missing from StudyHub catalogue** | **Missing from StudyHub catalogue** |
+| O/N 2022 | /11: 9; /12: 10; /13: 10 | /21: 8; /22: 8; /23: 7 |
+| M/J 2023 | /11: 6; /12: 7; /13: 7 | /21: 8; /22: 8; /23: 8 |
+| O/N 2023 | /11: 8; /12: 9; /13: 9 | /21: 8; /22: 8; /23: 8 |
+| M/J 2024 | /11: 8; /12: 8; /13: 7 | /21: 8; /22: 8; /23: 8 |
+| O/N 2024 | /11: 8; /12: 9; /13: 9 | /21: 8; /22: 8; /23: 8 |
+| M/J 2025 | /11: 8; /12: 7; /13: 7 | /21: 7; /22: 7; /23: 7 |
+| O/N 2025 | /11: 10; /12: 11; /13: 8 | /21: 8; /22: 8; /23: 8 |
+
+### Confirmed missing 2022 session
+- Cambridge's official availability notice says 9618 first examined in June 2021, is available in June and November, and replaces 9608; 9608 was available only through 2021. Source: https://www.cambridgeinternational.org/Images/596760-2021-syllabus-legacy-notice.pdf
+- The May/June 2022 9618 archive has QP/MS for all six AS components: /11, /12, /13, /21, /22 and /23. Paper 2 variants also have inserts. Independent inventory: https://askzbot.com/papers/cambridge/9618 (May/June 2022 entries) and https://qualifiedquest.com/past-papers/a-level/computer-science-9618/2022/s22-11/.
+- Exact PDFs have been opened for 9618/11 QP and MS, and for the QP/MS of /12, /13, /21, /22 and /23 through the AskZ file index. The /11 covers confirm 9618/11 Theory Fundamentals, May/June 2022, 75 marks. Still needed: check all remaining covers, inspect every printed question, confirm P2 inserts, add the six variants to the StudyHub catalogue and map every question with exact tests.
+- Current catalogue has no 9618 M/J 2022 manifest. This is a real coverage gap, not an unmapped-question issue.
+
+### Release/embargo boundary
+- The AskZ 9618 inventory lists October/November 2025 files as public from 1 December 2026, matching the already mapped O/N 2025 batches.
+- May/June 2026 9618 files are listed as embargoed until 1 July 2027. Do not claim or add unavailable 2026 papers before they become public. Source: https://askzbot.com/papers/cambridge/9618.
+
+### Exact next CS work
+1. Complete the six 9618 M/J 2022 AS component catalogue entries and verify all QP/MS covers plus P2 inserts.
+2. Map every printed question for /11, /12, /13, /21, /22 and /23; add unique-key, source and exact question-set assertions; update the Navigator browser totals.
+3. Reconcile any additional public 9618 AS sessions/variants against an independent inventory before declaring the 9618 catalogue complete.
+4. Keep 9608 as a separate legacy track ending in 2021; do not mix its question IDs or syllabus topics with 9618.
+
+
+## Mechanics PR validation update — 6 December 2026
+
+- Pull request #35: https://github.com/jalal2431/StudyHub/pull/35 — open, ready for review, not merged and not deployed. Current branch head before this progress update: 3b5dfc4a8310bfffe53f8a816fb63fb55ab65b8a.
+- In Useful Tools run 47584441787, the new Mechanics browser checks passed: five syllabus areas are shown directly in the Chapter selector, the duplicate Individual topic selector is hidden, and selecting Kinematics returns mapped questions.
+- That run then failed in a separate legacy 9608 file-handling assertion. The mapping contains three matching questions, not two; the browser test was corrected to expect all three (/21 Q3, /22 Q1 and /22 Q5).
+- The newest Useful Tools run 47584687557 is still in progress. Its data/catalogue checks and Workload Manager tests have passed so far; Playwright installation/browser acceptance is still pending. Do not claim this PR is fully green until the Topical Navigator browser test completes.
+- The fix remains unmerged and the live site is unchanged.
+
+### Immediate next steps
+1. Verify run 47584687557 against the latest branch head; repair any remaining test failures without changing unrelated mappings.
+2. Once CI is green, ask before merging if no explicit merge approval has been given in the current continuation.
+3. Resume the 9618 audit with the confirmed missing May/June 2022 AS session: add the six component catalogue records and map all printed questions only after QP/MS/insert matching is verified.
