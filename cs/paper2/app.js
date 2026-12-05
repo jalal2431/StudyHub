@@ -6,56 +6,12 @@ const get=(key,fallback)=>{try{const v=JSON.parse(localStorage.getItem(key)||'nu
 const asArray=value=>Array.isArray(value)?value:[];
 const put=(key,value)=>{try{localStorage.setItem(key,JSON.stringify(value));}catch(e){}};
 const STATUS=[['none','Not started'],['learning','In progress'],['practised','Practised'],['done','Completed'],['revise','Needs revision']];
+const P2_OUTCOMES=window.STUDYHUB_P2_OUTCOMES||{};
 const SECTIONS=[
-{id:'p2s9',n:9,title:'Algorithm Design and Problem-solving',href:'section-9.html',anchor:'11-original-exam-style-practice',desc:'Analyse a problem, identify the essential information, design an algorithm and express it using structured English, flowcharts and pseudocode.',outcomes:[
-'Explain abstraction and create an abstract model for a stated purpose.',
-'Decompose a problem into manageable sub-problems.',
-'Explain what an algorithm is and describe a solution as ordered steps.',
-'Choose meaningful identifiers and construct identifier tables.',
-'Identify inputs, processing and outputs in a problem.',
-'Use sequence, selection and iteration in an algorithm.',
-'Document algorithms using structured English.',
-'Construct and interpret flowcharts, including decisions and loops.',
-'Write pseudocode and translate between representations.',
-'Use stepwise refinement to develop a detailed solution.',
-'Construct and interpret Boolean logic statements.'
-],tools:['flowchart-studio']},
-{id:'p2s10',n:10,title:'Data Types and Structures',href:'section-10.html',anchor:'13-original-exam-style-practice',desc:'Choose suitable data types, organise related information in records, process arrays, sort and search data, use text files and understand abstract data types.',outcomes:[
-'Select suitable scalar data types for a problem.',
-'Define records and access their fields, including arrays of records.',
-'Explain ARRAY and FILE terminology and the stated syntax boundaries.',
-'Explain array indexes, lower bounds, upper bounds and element counts.',
-'Declare, initialise, access and process one-dimensional and two-dimensional arrays.',
-'Trace and write a bubble sort, including paired data.',
-'Trace and write a linear search, including not-found cases.',
-'Explain and use text files, including READ, WRITE, APPEND and EOF.',
-'Explain stacks, queues and linked lists, their operations and array implementations.'
-],tools:['array-inspector','bubble-sort-stepper']},
-{id:'p2s11',n:11,title:'Programming',href:'section-11.html',anchor:'15-original-exam-style-practice',desc:'Write accurate Cambridge pseudocode using declarations, expressions, input/output, selection, iteration, procedures, functions and parameter passing.',outcomes:[
-'Declare variables and constants and use assignment statements.',
-'Construct and evaluate arithmetic, relational and logical expressions.',
-'Use INPUT and OUTPUT correctly.',
-'Read and apply built-in and examination Insert functions.',
-'Use IF, ELSE and nested IF selection.',
-'Use CASE selection, including OTHERWISE and ranges.',
-'Use FOR, REPEAT and WHILE loops correctly.',
-'Choose and justify an appropriate loop.',
-'Define and call procedures and functions.',
-'Explain parameters, arguments, return values, BYVAL and BYREF.',
-'Write clear, efficient and structured pseudocode.'
-],tools:['pseudocode-checker','pseudocode-workshop']},
-{id:'p2s12',n:12,title:'Software Development',href:'section-12.html',anchor:'12-original-exam-style-practice',desc:'Understand development life cycles, design models, structure charts, state-transition diagrams, testing, debugging and maintenance.',outcomes:[
-'Explain the purpose and stages of a program development life cycle.',
-'Compare Waterfall, Iterative and RAD models and select a suitable model.',
-'Interpret and construct structure charts, including parameters and repetition.',
-'Interpret and construct state-transition diagrams.',
-'Identify syntax, logic and run-time errors and explain debugging.',
-'Compare white-box, black-box, integration, alpha, beta and acceptance testing.',
-'Explain the purpose and contents of a test strategy and test plan.',
-'Choose normal, abnormal and extreme test data for stated validation rules.',
-'Explain corrective, adaptive and perfective maintenance and regression testing.',
-'Explain how test and debugging activities expose and help avoid faults.'
-],tools:['test-data-explorer','scenario-practice'],draft:true}
+{id:'p2s9',n:9,title:'Algorithm Design and Problem-solving',href:'section-9.html',anchor:'11-original-exam-style-practice',desc:'Analyse a problem, identify the essential information, design an algorithm and express it using structured English, flowcharts and pseudocode.',outcomes:P2_OUTCOMES.p2s9,tools:['flowchart-studio']},
+{id:'p2s10',n:10,title:'Data Types and Structures',href:'section-10.html',anchor:'13-original-exam-style-practice',desc:'Choose suitable data types, organise related information in records, process arrays, sort and search data, use text files and understand abstract data types.',outcomes:P2_OUTCOMES.p2s10,tools:['array-inspector','bubble-sort-stepper']},
+{id:'p2s11',n:11,title:'Programming',href:'section-11.html',anchor:'15-original-exam-style-practice',desc:'Write accurate Cambridge pseudocode using declarations, expressions, input/output, selection, iteration, procedures, functions and parameter passing.',outcomes:P2_OUTCOMES.p2s11,tools:['pseudocode-checker','pseudocode-workshop']},
+{id:'p2s12',n:12,title:'Software Development',href:'section-12.html',anchor:'12-original-exam-style-practice',desc:'Understand development life cycles, design models, structure charts, state-transition diagrams, testing, debugging and maintenance.',outcomes:P2_OUTCOMES.p2s12,tools:['test-data-explorer','scenario-practice'],draft:true}
 ];
 const TOOL_NAMES={'flowchart-studio':'Flowchart studio','array-inspector':'Array inspector','bubble-sort-stepper':'Bubble sort stepper','pseudocode-checker':'Pseudocode syntax checker','pseudocode-workshop':'Pseudocode workshop','test-data-explorer':'Test-data explorer','scenario-practice':'Scenario practice'};
 const REFERENCE=[
