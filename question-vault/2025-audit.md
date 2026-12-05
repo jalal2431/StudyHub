@@ -43,6 +43,8 @@ These are confirmed direct PDF responses opened during this audit. This is a spo
 | 9709/12 F/M/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m25_qp_12.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m25_ms_12.pdf) | Yes — Mathematics 9709/12, Paper 1 Pure Mathematics 1, February/March 2025 |
 | 9709/12 O/N/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_12.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_ms_12.pdf) | Yes — Mathematics 9709/12, Paper 1 Pure Mathematics 1, October/November 2025 |
 | 9709/13 O/N/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_13.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_ms_13.pdf) | Yes — Mathematics 9709/13, Paper 1 Pure Mathematics 1, October/November 2025 |
+| 9709/42 F/M/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m25_qp_42.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m25_ms_42.pdf) | Yes — Mathematics 9709/42, Paper 4 Mechanics, February/March 2025 |
+| 9709/42 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_42.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_ms_42.pdf) | Yes — Mathematics 9709/42, Paper 4 Mechanics, May/June 2025 |
 | 9709/15 O/N/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_15.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_ms_15.pdf) | Yes — Mathematics 9709/15, Paper 1 Pure Mathematics 1, October/November 2025 |
 | 9709/11 O/N/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_11.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_ms_11.pdf) | Yes — Mathematics 9709/11, Paper 1 Pure Mathematics 1, October/November 2025 |
 | 9702/12 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_12.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_12.pdf) | Yes — Physics 9702/12, Paper 1 Multiple Choice, May/June 2025; QP has 40 questions |
@@ -82,7 +84,9 @@ This is a baseline read from `useful-tools/topical-navigator/topical-map.js`, no
 - [x] Maths P1 — re-audit existing 9709/12 M/J/25 and O/N/25 mappings against their exact QP/MS PDFs; all printed questions are mapped and exact source links are recorded.
 - [x] Maths P1 — 9709/13 O/N/25: all 11 printed questions mapped; exact QP/MS covers checked.
 - [x] Maths P1 — 9709/15 O/N/25: all 11 printed questions mapped; exact QP/MS covers checked.
-- [ ] Maths P4 — February/March, May/June, October/November; all listed variants.
+- [x] Maths P4 — 9709/42 F/M/25: all seven printed questions mapped; exact QP/MS covers checked.
+- [x] Maths P4 — 9709/42 M/J/25: all seven printed questions mapped; existing map re-audited and exact source link corrected.
+- [ ] Maths P4 — remaining 9709/41, /43 and /45 variants for M/J; all listed O/N variants.
 - [ ] Physics P1 — all listed sessions and variants.
 - [ ] Physics P2 — all listed sessions and variants.
 - [ ] Physics P3 — all listed sessions and variants, using practical skill tags.
@@ -195,6 +199,19 @@ These public indexes are discovery aids; the printed question-paper PDF remains 
 - Exact matching MS opened: [9709_w25_ms_15.pdf](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_ms_15.pdf). Its cover confirms the same component/session.
 - All 11 questions mapped: Q1 coordinate geometry (circle); Q2 geometric progression; Q3 quadratics (completing the square); Q4 circular measure; Q5 quadratic equations in a transformed variable; Q6 trigonometry; Q7 differentiation (optimisation); Q8 integration (volume of revolution); Q9 binomial series; Q10 inverse functions; Q11 differentiation and integration (tangent and bounded area).
 - Map source points to the exact QP URL above.
+
+
+### First Mechanics batch — 9709/42 F/M/25 and M/J/25
+
+**9709/42/F/M/25 — February/March 2025**
+- Exact QP opened: [9709_m25_qp_42.pdf](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m25_qp_42.pdf). Cover confirms Mathematics 9709/42, Paper 4 Mechanics, February/March 2025; seven numbered questions.
+- Exact matching MS opened: [9709_m25_ms_42.pdf](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m25_ms_42.pdf). Cover confirms the same component/session.
+- All seven mapped: Q1 forces/equilibrium; Q2 kinematics; Q3 energy/work/power; Q4 kinematics and Newton's laws; Q5 kinematics and momentum; Q6 forces/equilibrium, kinematics and Newton's laws; Q7 kinematics.
+
+**9709/42/M/J/25 — May/June 2025**
+- Exact QP opened: [9709_s25_qp_42.pdf](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_42.pdf). Cover confirms Mathematics 9709/42, Paper 4 Mechanics, May/June 2025; seven numbered questions.
+- Exact matching MS opened: [9709_s25_ms_42.pdf](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_ms_42.pdf). Cover confirms the same component/session.
+- Existing seven-question map re-audited against the paper. Q2 covers momentum and kinetic energy loss, so the energy/work/power topic was added alongside momentum. Source changed from the generic Paperstreak page to the exact direct QP PDF.
 
 ## Important implementation note
 
