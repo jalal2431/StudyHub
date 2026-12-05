@@ -886,3 +886,36 @@ Current PR #34 remains draft, unmerged and undeployed.
 - Maths P1/P4 2025 complete.
 - Physics P1 2025 complete for all listed variants.
 - Physics P2 F/M /22, M/J /21–/24, O/N /21, /22 and /24 complete. Do not duplicate existing maps.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P2 2025 complete)
+
+Current PR #34 remains draft, unmerged and undeployed.
+
+### Physics P2 — all listed 2025 variants complete
+- F/M /22: 7 questions newly mapped.
+- M/J /21: 7 newly mapped; /22 (7) and /23 (8) re-audited in place; /24 (7) newly mapped.
+- O/N /21 (6) and /24 (6) re-audited in place; /22 (6) and /23 (6) newly mapped.
+- Exact QP and matching MS covers checked for all listed components. Existing /22, /23, /21, /24 records were updated in place where present; no duplicates. Exact QP URLs and chapter classifications are recorded in the audit.
+- Physics P2 is now complete for the listed 2025 inventory.
+
+### Current code/test totals
+- Question map: 754 records — Physics 530, Maths 187, CS 37.
+- Exact map tests assert full question-number sequences and exact QP sources for all newly added/re-audited Physics P2 variants.
+- Browser tests check M/J /21 and O/N /21, /23, /24 kinematics references.
+- Latest branch HEAD: `adb2c76b3faf73945bf1be61711b442fccf56464`.
+- Latest test commit: `37e0cb1b697d259602725f24a19b14ed2fd05c55`.
+- Workflow run `47568529773` is pending for the latest test commit. Earlier runs were cancelled by subsequent commits, not failures. Check this run's full logs before claiming validation success.
+
+### Exact next actions
+1. Check run `47568529773` and inspect all map/browser tests.
+2. Begin Physics P3 practical-skill mapping for F/M /33; M/J /31, /32, /33, /34, /35, /37, /38; O/N /31, /33, /34, /35, /36, /37, /38.
+3. Define/use an explicit practical-skill taxonomy (measurement, graphing, uncertainty, analysis, planning) only after confirming how the navigator schema and UI support it. Do not force P3 questions into theory chapter IDs.
+4. Complete CS P1/P2 2025 after Physics P3.
+5. Do not start 2024 until all 2025 sessions, components and variants are reconciled.
+6. Update this file and the audit after each batch with exact code SHA, workflow state, totals and next component.
+
+### Do not repeat completed work
+- Maths P1/P4 2025 complete for all listed variants.
+- Physics P1 2025 complete for all listed variants.
+- Physics P2 2025 complete for all listed variants; no duplicate records should be added.
