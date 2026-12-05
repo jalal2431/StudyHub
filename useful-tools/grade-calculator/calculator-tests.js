@@ -3,11 +3,13 @@ const assert=require("node:assert/strict"),data=require("./grade-data.js"),calc=
 let count=0;function test(name,fn){count++;try{fn();console.log("PASS "+name);}catch(e){console.error("FAIL "+name+": "+e.message);process.exitCode=1;}}
 function series(id){const s=data.series.find(x=>x.id===id);assert.ok(s,"series "+id);return s;}
 function route(seriesId,subjectKey,id){const s=series(seriesId).subjects[subjectKey],r=s&&s.routes.find(x=>x.id===id);assert.ok(r,"route "+id);return calc.prepareRoute(data.subjects[subjectKey],r);}
-test("all advertised series have valid maxima and descending thresholds",()=>{
+test("all advertised routes have route-specific maxima and descending grade thresholds",()=>{
  data.series.forEach(series=>Object.keys(series.subjects).forEach(key=>series.subjects[key].routes.forEach(r=>{
   const comps=data.subjects[key].components,max=r.components.reduce((n,c)=>n+comps[c].rawMax*comps[c].factor,0);
-  assert.equal(max,series.subjects[key].maxWeightedMark,series.id+" "+r.id);
-  const ts=["a","b","c","d","e"].map(g=>r.thresholds[g]);ts.forEach((v,i)=>{assert.ok(Number.isInteger(v));if(i)assert.ok(ts[i-1]>=v);});
+  assert.equal(max,r.maxWeightedMark||series.subjects[key].maxWeightedMark,series.id+" "+r.id);
+  const grades=Array.isArray(r.grades)&&r.grades.length?r.grades:["a","b","c","d","e"];
+  const ts=grades.map(g=>r.thresholds[g]);
+  ts.forEach((v,i)=>{assert.ok(Number.isInteger(v),series.id+" "+r.id+" missing threshold "+grades[i]);if(i)assert.ok(ts[i-1]>=v,series.id+" "+r.id+" threshold order");});
  })));
 });
 test("June 2026 Mathematics P1 12 + Mechanics 1 42 calculates",()=>{
@@ -40,6 +42,35 @@ test("March 2026 Mathematics exposes its three published AS routes",()=>{
 test("March 2026 Physics exposes its published 12 + 22 + 33 route",()=>{
  const s=series("2026-march");assert.equal(s.subjects.physics.routes.length,1);
  assert.equal(s.subjects.physics.routes[0].thresholds.a,102);assert.equal(s.subjects.cs,undefined);
+});
+test("June 2026 Mathematics A Level linear route calculates A* with a 250-mark maximum",()=>{
+ const r=route("2026-june","maths","a-9709-ax");
+ const o=calc.calculateGrade(r,{"11":75,"31":75,"41":50,"51":50});
+ assert.equal(o.weightedMaximum,250);assert.equal(o.grade,"A*");assert.equal(o.thresholds["A*"],223);
+});
+test("June 2026 Mathematics A Level component 69 route has verified metadata",()=>{
+ const r=route("2026-june","maths","a-9709-59-69");
+ const o=calc.calculateGrade(r,{"59":75,"69":75});
+ assert.equal(r.componentData["69"].rawMax,75);assert.equal(o.weightedMaximum,150);assert.equal(o.grade,"A*");
+});
+test("June 2026 Physics A Level route calculates A* with a 260-mark maximum",()=>{
+ const r=route("2026-june","physics","a-9702-lin-11");
+ const o=calc.calculateGrade(r,{"11":40,"21":60,"31":40,"41":100,"51":30});
+ assert.equal(o.weightedMaximum,260);assert.equal(o.grade,"A*");assert.equal(o.thresholds["A*"],198);
+});
+test("June 2026 Computer Science A Level route calculates A* with a 300-mark maximum",()=>{
+ const r=route("2026-june","cs","a-9618-lin-11");
+ const o=calc.calculateGrade(r,{"11":75,"21":75,"31":75,"41":75});
+ assert.equal(o.weightedMaximum,300);assert.equal(o.grade,"A*");assert.equal(o.thresholds["A*"],240);
+});
+test("A Level target planner accepts A* and uses its official threshold",()=>{
+ const r=route("2026-june","maths","a-9709-ax");
+ const o=calc.planTarget(r,{"11":75,"31":70,"41":null,"51":null},"A*");
+ assert.equal(o.targetGrade,"A*");assert.equal(o.targetThreshold,223);assert.ok(o.projectedTotal>=223);
+});
+test("AS target planner still rejects an A Level grade",()=>{
+ const r=route("2026-june","maths","9709-12-42");
+ assert.throws(()=>calc.planTarget(r,{"12":60,"42":null},"A*"),/target grade/);
 });
 test("syllabus total rounds .5 up",()=>{
  assert.equal(calc.roundSyllabusTotal(94.49),94);assert.equal(calc.roundSyllabusTotal(94.5),95);assert.equal(calc.roundSyllabusTotal(94.75),95);
