@@ -25,7 +25,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
       - name: Run grade calculation data regression tests
         run: node useful-tools/grade-calculator/tests.js
       - name: Run calculator UI and calculation integration tests
@@ -44,7 +44,7 @@ jobs:
           node --check useful-tools/workload-manager/workload-browser-tests.js
       - name: Install Playwright for Workload Manager browser tests
         run: |
-          npm install --no-save playwright@1.56.1
+          npm install --no-save playwright@1.65.0
           npx playwright install --with-deps chromium
       - name: Run Workload Manager browser acceptance tests
         run: node useful-tools/workload-manager/workload-browser-tests.js
