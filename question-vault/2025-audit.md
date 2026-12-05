@@ -100,7 +100,7 @@ This is a baseline read from `useful-tools/topical-navigator/topical-map.js`, no
 | Physics P2 | M/J 22, 23; O/N 21, 24 | Remaining variants and F/M |
 | Physics P3 | No question-level topical map | Needs a practical-skills classification model; do not force practical tasks into theory chapters |
 | Computer Science P1 | M/J 11, 12, 13; O/N 11, 12, 13 | — |
-| Computer Science P2 | M/J 21 | Remaining M/J and O/N variants |
+| Computer Science P2 | M/J 21, 22 | Remaining M/J 23 and O/N 21, 22, 23 |
 
 ## 2025 execution checklist
 
@@ -746,3 +746,14 @@ The existing catalogue generates deterministic PapaCambridge PDF filenames. Exis
 - Added eight topic-level references using existing Paper 1 syllabus IDs: Q1 sound sampling and ASCII/Unicode; Q2 numeric, address, colour and sound representation; Q3 logic circuits; Q4 LAN connectivity and ROM technologies; Q5 ER modelling, SQL/DDL/DML and DBMS security; Q6 processor registers, fetch-execute and assembly instruction groups; Q7 AI ethics, bitmap video size, data verification, storage media and validation; Q8 compilers, libraries, software licensing and OS management.
 - No question wording or mark-scheme answers were copied into StudyHub.
 - Regression tests assert all eight question numbers, exact QP source, representative topic assignments and updated subject totals. Browser acceptance now expects 29 O/N Paper 1 questions across /11, /12 and /13.
+
+
+### Computer Science Paper 2 — 9618/22 M/J/25
+
+- Opened the exact question paper: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_qp_22.pdf. Its cover confirms Computer Science 9618/22, Paper 2 Fundamental Problem-solving and Programming Skills, May/June 2025, 75 marks.
+- Opened the exact matching mark scheme: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_ms_22.pdf. Its cover confirms the same component/session and maximum mark 75. The mark scheme notes a series-specific issue: candidates were awarded full marks for Q1(a)(ii) and Q1(b)(ii); this was retained as an audit note and does not affect topic mapping.
+- Opened the exact companion insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_in_22.pdf. Its cover confirms 9618/22 M/J/25 and its pseudocode function/operator reference content.
+- Inspected all seven numbered questions and cross-checked their assessed areas against the matching mark scheme and insert.
+- Added seven topic-level references using existing 9618 Paper 2 syllabus IDs: Q1 program life cycles/maintenance, data types and arrays; Q2 stepwise refinement, testing and errors; Q3 random-number algorithm and selection/iteration; Q4 array input/output and reverse traversal; Q5 state-transition modelling and text-file processing; Q6 linked-list ADT and array/pointer implementation; Q7 search algorithms, arrays, data types, functions/procedures and structured programming.
+- No question wording or mark-scheme answers were copied into StudyHub.
+- Regression tests assert all seven question numbers, exact QP source, representative topic assignments and updated map totals. Browser acceptance now expects 14 CS Paper 2 M/J/25 questions across /21 and /22 and checks the ADT filter against both variants.

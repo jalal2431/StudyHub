@@ -188,9 +188,10 @@ const server=http.createServer((req,res)=>{
   check(await page.locator("#tn-chapter option").count()===5&&await page.locator("#tn-topic option").count()===13,"Computer Science Paper 2 exposes all four chapters and twelve individual topics");
   await page.selectOption("#tn-year","25");
   await page.selectOption("#tn-session","s");
-  check(await page.locator(".tn-result").count()===7,"Computer Science Paper 2 2025 has seven mapped questions");
+  check(await page.locator(".tn-result").count()===14,"Computer Science Paper 2 2025 has fourteen mapped questions across variants 21 and 22");
   await page.selectOption("#tn-topic","9618-p2-10.4");
-  check((await page.locator("#tn-question-results").textContent()).includes("9618/21/M/J/25 Q5"),"Computer Science Paper 2 topic filter finds the ADT question");
+  const csP2adtText=await page.locator("#tn-question-results").textContent();
+   check(["9618/21/M/J/25 Q5","9618/22/M/J/25 Q6"].every(code=>csP2adtText.includes(code)),"Computer Science Paper 2 ADT topic filter finds both mapped 2025 variants");
   await page.selectOption("#tn-topic","all");
   await page.selectOption("#tn-chapter","all");
   await page.selectOption("#tn-year","24");

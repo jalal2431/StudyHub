@@ -1384,3 +1384,15 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 
 
 - CI correction for CS /13 O/N/25: run `47575713514` confirmed the map total and per-subject distribution assertions at 828 total (Physics 560, Maths 187, CS 81), then failed at the duplicate final aggregate assertion, which still expected CS 73. Updated that final assertion to 81; no mapping data changed. Rerun the full workflow before considering this batch complete.
+
+
+### CS Paper 2 /22 M/J/25 mapping batch — 6 December 2026
+
+- Previous CS P1 /13 O/N/25 batch completed full regression and Pages workflows successfully: CI run `47575754041`, Pages run `47575753176`; browser acceptance tests passed.
+- Verified exact 9618/22 M/J/25 QP, matching MS and companion insert. QP/MS covers confirm Paper 2 Fundamental Problem-solving and Programming Skills, 75 marks. Insert cover confirms same component/session and contains pseudocode function/operator references. Inspected all seven numbered questions against the MS and insert.
+- Added seven topic-level mappings using existing Paper 2 syllabus IDs: program life cycles/maintenance, data types/arrays, design/testing, algorithms/selection/iteration, flowcharts and reverse array traversal, state transitions/files, linked-list ADT, searching and structured programming.
+- Updated 2025 audit and Topical Navigator data/browser tests. New expected total: **835 references** — Physics 560, Maths 187, Computer Science 88. CS P2 M/J/25 now has 14 mapped questions across /21 (7) and /22 (7).
+- Exact QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_qp_22.pdf
+- Exact MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_ms_22.pdf
+- Exact insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_in_22.pdf
+- CI and Pages deployment for this /22 batch are pending verification; do not call it validated/live until both finish.
