@@ -362,6 +362,67 @@ addTopics("maths","p4","9709","25","s","45","https://pastpapers.papacambridge.co
  {question:7,topicIds:["9709-p4-4.1","9709-p4-4.4","9709-p4-4.5"]}
 ]);
 
+
+/*
+ * Independently classified from the printed 9709/41/O/N/25 question paper.
+ * Matching QP/MS covers confirm the October/November 2025 Mechanics component;
+ * all eight printed questions are mapped at syllabus-topic level.
+ */
+addTopics("maths","p4","9709","25","w","41","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_41.pdf",[
+ {question:1,topicIds:["9709-p4-4.4","9709-p4-4.5"]},
+ {question:2,topicIds:["9709-p4-4.3","9709-p4-4.5"]},
+ {question:3,topicIds:["9709-p4-4.1"]},
+ {question:4,topicIds:["9709-p4-4.5"]},
+ {question:5,topicIds:["9709-p4-4.1"]},
+ {question:6,topicIds:["9709-p4-4.2","9709-p4-4.3"]},
+ {question:7,topicIds:["9709-p4-4.2"]},
+ {question:8,topicIds:["9709-p4-4.1","9709-p4-4.4"]}
+]);
+
+/*
+ * Independently classified from the printed 9709/42/O/N/25 question paper.
+ * Matching QP/MS covers confirm the October/November 2025 Mechanics component;
+ * all seven printed questions are mapped at syllabus-topic level.
+ */
+addTopics("maths","p4","9709","25","w","42","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_42.pdf",[
+ {question:1,topicIds:["9709-p4-4.2"]},
+ {question:2,topicIds:["9709-p4-4.4"]},
+ {question:3,topicIds:["9709-p4-4.4","9709-p4-4.5"]},
+ {question:4,topicIds:["9709-p4-4.2","9709-p4-4.3"]},
+ {question:5,topicIds:["9709-p4-4.1","9709-p4-4.5"]},
+ {question:6,topicIds:["9709-p4-4.2"]},
+ {question:7,topicIds:["9709-p4-4.1","9709-p4-4.4"]}
+]);
+
+/*
+ * Independently classified from the printed 9709/43/O/N/25 question paper.
+ * Matching QP/MS covers confirm the October/November 2025 Mechanics component;
+ * all seven printed questions are mapped at syllabus-topic level.
+ */
+addTopics("maths","p4","9709","25","w","43","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_43.pdf",[
+ {question:1,topicIds:["9709-p4-4.2"]},
+ {question:2,topicIds:["9709-p4-4.4","9709-p4-4.5"]},
+ {question:3,topicIds:["9709-p4-4.1","9709-p4-4.5"]},
+ {question:4,topicIds:["9709-p4-4.2"]},
+ {question:5,topicIds:["9709-p4-4.2","9709-p4-4.4"]},
+ {question:6,topicIds:["9709-p4-4.3"]},
+ {question:7,topicIds:["9709-p4-4.1"]}
+]);
+
+/*
+ * Independently classified from the printed 9709/45/O/N/25 question paper.
+ * Matching QP/MS covers confirm the October/November 2025 Mechanics component;
+ * all six printed questions are mapped at syllabus-topic level.
+ */
+addTopics("maths","p4","9709","25","w","45","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_45.pdf",[
+ {question:1,topicIds:["9709-p4-4.1"]},
+ {question:2,topicIds:["9709-p4-4.2"]},
+ {question:3,topicIds:["9709-p4-4.4","9709-p4-4.5"]},
+ {question:4,topicIds:["9709-p4-4.2"]},
+ {question:5,topicIds:["9709-p4-4.1","9709-p4-4.4"]},
+ {question:6,topicIds:["9709-p4-4.3","9709-p4-4.5"]}
+]);
+
 var api={version:1,records:records};
 root.StudyHubTopicalQuestionMap=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
