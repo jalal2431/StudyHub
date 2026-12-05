@@ -1,7 +1,7 @@
 (function(){
 "use strict";
 var CFG=window.ASP_CONFIG||{},KEY="studyhub-workload-v1",OWNER="studyhub-workload-owner";
-var client=null,user=null,busy=false,queued=false,timer=null,suppress=false;
+var client=null,user=null,busy=false,queued=false,timer=null,suppress=false,pendingUser=null;
 var $=function(id){return document.getElementById(id);};
 var status=function(message,kind){var el=$("wl-cloud-status");if(el){el.textContent=message;el.className="wl-cloud-status "+(kind||"");}};
 var localState=function(){return window.StudyHubWorkload?window.StudyHubWorkload.getState():{version:1,progress:{},mistakes:[],deletedMistakes:[]};};
@@ -36,6 +36,8 @@ function paintAccount(){
  $("wl-account-guest").hidden=logged;
  $("wl-account-user").hidden=!logged;
  if(logged){$("wl-account-email").textContent=user.email||"Signed in";status("Connected to your StudyHub account.","good");}
+ if($("wl-auth-signout"))$("wl-auth-signout").disabled=busy;
+ if($("wl-cloud-retry"))$("wl-cloud-retry").disabled=busy;
 }
 function friendly(e){
  var m=String(e&&e.message||e||"");
@@ -57,7 +59,8 @@ async function reconcile(uid,initial){
  return await writeMerged(uid,candidate);
 }
 async function syncAccount(u){
- if(!u||busy)return;
+ if(!u)return;
+ if(busy){pendingUser=u;return;}
  busy=true;user=u;paintAccount();status("Checking your saved progress…","pending");
  try{
   var owner=localStorage.getItem(OWNER),local=localState(),allowLocal=!owner||owner===u.id;
@@ -68,7 +71,7 @@ async function syncAccount(u){
   finally{suppress=false;}
   status("Synced. Your progress and Mistake Bank are saved to your account.","good");
  }catch(e){status("Cloud sync failed: "+friendly(e)+" Your browser copy is still safe.","error");}
- finally{busy=false;paintAccount();if(queued){queued=false;schedule();}}
+ finally{busy=false;paintAccount();if(pendingUser){var next=pendingUser;pendingUser=null;syncAccount(next);}else if(queued){queued=false;schedule();}}
 }
 async function persist(){
  if(!user||busy||suppress)return;
@@ -119,7 +122,7 @@ $("wl-auth-signup").addEventListener("click",async function(){
  if(!email||password.length<8){status("Enter your email and a password of at least 8 characters.","warn");return;}
  var btn=$("wl-auth-signup");btn.disabled=true;status("Creating account…","pending");
  try{
-  var r=await client.auth.signUp({email:email,password:password,options:{emailRedirectTo:location.origin+location.pathname}});
+  var r=await client.auth.signUp({email:email,password:password,options:{emailRedirectTo:new URL("../../index.html",location.href).href}});
   if(r.error)throw r.error;
   if(r.data.session&&r.data.session.user)await syncAccount(r.data.session.user);
   else status("Account created. Check your email to confirm it, then return here and log in.","good");
