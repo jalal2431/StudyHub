@@ -9,7 +9,9 @@ Scope: existing 2024 Computer Science Paper 1 and Paper 2 topical mappings in St
 | 9618/11 Paper 1 | May/June 2024 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_qp_11.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_ms_11.pdf) | Not required |
 | 9618/12 Paper 1 | May/June 2024 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_qp_12.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_ms_12.pdf) | Not required |
 | 9618/13 Paper 1 | May/June 2024 | 7 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_qp_13.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_ms_13.pdf) | Not required |
+| 9618/21 Paper 2 | May/June 2024 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_qp_21.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_ms_21.pdf) | [Insert](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_in_21.pdf) |
 | 9618/22 Paper 2 | May/June 2024 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_qp_22.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_ms_22.pdf) | [Insert](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_in_22.pdf) |
+| 9618/23 Paper 2 | May/June 2024 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_qp_23.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_ms_23.pdf) | [Insert](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_in_23.pdf) |
 
 ### 9618/12 M/J/24 — Paper 1
 
@@ -34,7 +36,7 @@ Scope: existing 2024 Computer Science Paper 1 and Paper 2 topical mappings in St
 The current map contains only the two May/June components listed above. The following component families are not currently represented by a 2024 CS entry in `topical-map.js`; verify that each paper exists in the official catalogue before adding it:
 
 - Paper 1: O/N variants /11, /12 and /13.
-- Paper 2: M/J variants /21 and /23; O/N variants /21, /22 and /23.
+- Paper 2: O/N variants /21, /22 and /23.
 
 Do not infer availability from the numbering pattern. For each candidate, locate and inspect its exact QP and matching MS, plus an insert for Paper 2 when one is supplied.
 
@@ -54,3 +56,22 @@ Do not infer availability from the numbering pattern. For each candidate, locate
 - Added seven topic-level mappings with exact QP source. No question wording or mark-scheme answers copied.
 
 The current May/June 2024 Paper 1 coverage is now /11 (8), /12 (8), /13 (7) = **23 question references**. The 2024 Paper 2 gaps remain under investigation.
+
+
+## Additional May/June 2024 Paper 2 variants
+
+### 9618/21 M/J/24
+
+- Checked the exact QP cover: Computer Science 9618/21, Paper 2 Fundamental Problem-solving and Programming Skills, May/June 2024, 75 marks; checked the matching MS cover and maximum mark 75.
+- Checked the exact companion insert cover and its pseudocode function/operator references.
+- Inspected all eight questions against the MS and insert. Coverage: data types/expressions and naming, flowcharts and sequence input, linked-list ADT implementation, array totals, string-array processing and error handling, right-angle function and precision testing, abstraction and structure charts, staged text-file/comment processing.
+- Added eight topic-level mappings with exact QP source. No question wording or mark-scheme answers copied.
+
+### 9618/23 M/J/24
+
+- Checked the exact QP cover: Computer Science 9618/23, Paper 2 Fundamental Problem-solving and Programming Skills, May/June 2024, 75 marks; checked the matching MS cover and maximum mark 75.
+- Checked the exact companion insert cover and its pseudocode function/operator references.
+- Inspected all eight questions against the MS and insert. Coverage: modularisation and expressions, text-file/array processing, record arrays and flowchart batch validation, sentinel-based numeric sequence processing, array initialisation and loop efficiency, progress-bar image files and module returns, module hierarchy and parameter passing, 2D-array module-header parsing.
+- Added eight topic-level mappings with exact QP source. No question wording or mark-scheme answers copied.
+
+The current May/June 2024 Paper 2 coverage is now /21 (8), /22 (8), /23 (8) = **24 question references**. The remaining 2024 gaps are October/November variants, which must be checked against actual QP/MS availability.

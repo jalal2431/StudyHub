@@ -196,9 +196,10 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-topic","all");
   await page.selectOption("#tn-chapter","all");
   await page.selectOption("#tn-year","24");
-  check(await page.locator(".tn-result").count()===8&&(await page.locator("#tn-question-results").textContent()).includes("9618/22/M/J/24 Q1"),"Computer Science Paper 2 May/June 2024 Paper 22 shows all eight mapped questions");
+  const csP2MJ24Text=await page.locator("#tn-question-results").textContent();
+   check(await page.locator(".tn-result").count()===24&&["9618/21/M/J/24 Q8","9618/22/M/J/24 Q8","9618/23/M/J/24 Q8"].every(code=>csP2MJ24Text.includes(code)),"Computer Science Paper 2 May/June 2024 shows all 24 questions across /21, /22 and /23");
   await page.selectOption("#tn-topic","9618-p2-10.2");
-  check((await page.locator("#tn-question-results").textContent()).includes("9618/22/M/J/24 Q3"),"Computer Science Paper 2 array topic finds its 2024 question");
+  check(["9618/21/M/J/24 Q3","9618/22/M/J/24 Q3","9618/23/M/J/24 Q3"].every(code=>csP2MJ24Text.includes(code)),"Computer Science Paper 2 array topic finds all three 2024 M/J variants");
   await page.selectOption("#tn-topic","all");
   await page.selectOption("#tn-chapter","all");
   await page.selectOption("#tn-year","25");
