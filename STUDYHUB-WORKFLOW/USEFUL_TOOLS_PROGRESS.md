@@ -805,3 +805,26 @@ Read-only audit of the connected StudyHub Supabase project:
 2. Continue expanding internal mappings with source-backed paper question lists, especially more Maths/Mechanics and CS sessions and additional Physics variants.
 3. Keep the external banks clearly separated from StudyHub-verified matches.
 4. Only after the user-requested scope is complete and final checks pass, merge/publish and then move to the next Useful Tools milestone.
+
+
+## 18. Latest checkpoint — component-filter removal and Maths syllabus hierarchy fix
+
+- Date: 6 December 2026 (PKT); active draft PR #31, branch `feature/topical-question-bank-expansion`.
+- Latest verified branch head: `739e14f8161ccbe2ccbe9ae061ab0e6e923bd81c`.
+- Internal map remains **313 references**: Physics 217 chapter-level, Maths 67 topic-level, CS 29 topic-level. This branch is not yet merged; production remains at 225.
+- User-requested UX corrections implemented on the PR branch:
+  - Removed the Component selector entirely. Question and full-paper results now include every available component for the selected subject/paper; the year and session filters remain.
+  - For Maths P1, the eight actual syllabus areas (Quadratics, Functions, Coordinate geometry, Circular measure, Trigonometry, Series, Differentiation and Integration) are presented directly in the main Chapter selector as syllabus-topic choices. The duplicate finer-topic selector is hidden because the current official taxonomy does not provide another subtopic level for these areas.
+  - Maths Mechanics retains its chapter plus five individual topics. Physics and CS retain their chapter/topic hierarchy.
+  - Maths P1 coverage text now reports eight syllabus topics available as chapter selections.
+- Changed files: `useful-tools/topical-navigator/index.html`, `topical-navigator.js`, `topical-browser-tests.js`.
+- Regression tests were updated to assert no component control, Maths P1's eight direct syllabus-area choices, and all-component question results. Current GitHub Actions run **47559910067** for head `739e14f` is pending; do not claim these changes passed CI until it completes.
+- Earlier run **47559305884** passed for the previous PR head `d5443ce`; it does not validate the new UX edits.
+- No merge, deployment, Supabase change, or production mutation. Browser Use remains credit-limited; real-account auth and public Pages visual QA remain unverified.
+
+### Next actions
+
+1. Inspect run 47559910067 and fix any failing browser assertions or syntax issues.
+2. Reconcile PR description and checkpoint docs after the final tests pass.
+3. Continue source-backed internal question mapping expansion, especially more Maths/Mechanics sessions, CS components and Physics variants. Keep external bank counts separate.
+4. Keep PR #31 draft and wait for the owner's explicit approval before merging; do not deploy independently.
