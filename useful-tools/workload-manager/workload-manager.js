@@ -10,20 +10,23 @@ var TOPICS=allTopics(),TOPIC_BY_ID=Object.create(null);
 TOPICS.forEach(function(x){TOPIC_BY_ID[x.topic.id]=x;});
 var state=loadState();
 var selectedSubject="maths",selectedPaper="all",formTopicId="";
-function fresh(){return {version:1,progress:{},mistakes:[]};}
-function loadState(){
- try{var v=JSON.parse(localStorage.getItem(KEY)||"null");if(!v||v.version!==1||!v.progress||!Array.isArray(v.mistakes))return fresh();
+function fresh(){return {version:1,progress:{},mistakes:[],deletedMistakes:[]};}
+function loadState(source){
+ try{var v=source?(typeof source==="string"?JSON.parse(source):source):JSON.parse(localStorage.getItem(KEY)||"null");if(!v||v.version!==1||!v.progress||!Array.isArray(v.mistakes))return fresh();
   var clean=fresh();
-  Object.keys(v.progress).forEach(function(id){if(!TOPIC_BY_ID[id])return;var p=v.progress[id]||{};clean.progress[id]={coverage:!!p.coverage,revision:!!p.revision,topical1:!!p.topical1,topical2:!!p.topical2};});
+  Object.keys(v.progress).forEach(function(id){if(!TOPIC_BY_ID[id])return;var p=v.progress[id]||{};clean.progress[id]={coverage:!!p.coverage,revision:!!p.revision,topical1:!!p.topical1,topical2:!!p.topical2,_updatedAt:{coverage:Number(p._updatedAt&&p._updatedAt.coverage)||0,revision:Number(p._updatedAt&&p._updatedAt.revision)||0,topical1:Number(p._updatedAt&&p._updatedAt.topical1)||0,topical2:Number(p._updatedAt&&p._updatedAt.topical2)||0}};});
   clean.mistakes=v.mistakes.filter(function(m){return m&&typeof m.id==="string"&&TOPIC_BY_ID[m.topicId]&&["silly","real"].includes(m.category)&&["new","reviewed","retested"].includes(m.status);}).map(function(m){return {id:m.id,topicId:m.topicId,category:m.category,questionRef:String(m.questionRef||"").slice(0,200),issue:String(m.issue||"").slice(0,3000),correction:String(m.correction||"").slice(0,5000),status:m.status,createdAt:Number(m.createdAt)||Date.now(),updatedAt:Number(m.updatedAt)||Date.now()};});
+  clean.deletedMistakes=Array.isArray(v.deletedMistakes)?v.deletedMistakes.filter(function(x){return x&&typeof x.id==="string"&&Number(x.deletedAt)>0;}).map(function(x){return {id:x.id,deletedAt:Number(x.deletedAt)};}):[];
+  var tombstones=Object.create(null);clean.deletedMistakes.forEach(function(x){tombstones[x.id]=Math.max(tombstones[x.id]||0,x.deletedAt);});
+  clean.mistakes=clean.mistakes.filter(function(m){return !tombstones[m.id]||tombstones[m.id]<m.updatedAt;});
   return clean;
  }catch(e){return fresh();}
 }
 function save(){
- try{localStorage.setItem(KEY,JSON.stringify(state));$("wl-save-status").textContent="Saved on this device";$("wl-save-status").className="wl-save good";}
+ try{localStorage.setItem(KEY,JSON.stringify(state));$("wl-save-status").textContent="Saved on this device";$("wl-save-status").className="wl-save good";window.dispatchEvent(new CustomEvent("studyhub-workload-local-change"));}
  catch(e){$("wl-save-status").textContent="Storage unavailable — export a backup";$("wl-save-status").className="wl-save warn";}
 }
-function progressFor(id){return state.progress[id]||(state.progress[id]={coverage:false,revision:false,topical1:false,topical2:false});}
+function progressFor(id){return state.progress[id]||(state.progress[id]={coverage:false,revision:false,topical1:false,topical2:false,_updatedAt:{coverage:0,revision:0,topical1:0,topical2:0}});}
 function getItems(subjectKey,paperId){
  var s=DATA.subjects[subjectKey],out=[];
  s.papers.filter(function(p){return paperId==="all"||p.id===paperId;}).forEach(function(p){p.chapters.forEach(function(ch){ch.topics.forEach(function(t){out.push({subjectKey:subjectKey,subject:s,paper:p,chapter:ch,topic:t});});});});
@@ -105,7 +108,7 @@ $("wl-paper").addEventListener("change",function(){selectedPaper=this.value;upda
 $("wl-subject-progress").addEventListener("click",function(e){var b=e.target.closest("[data-subject-card]");if(!b)return;selectedSubject=b.dataset.subjectCard;$("wl-subject").value=selectedSubject;selectedPaper="all";renderPaperOptions();updateAll();});
 $("wl-tracker").addEventListener("change",function(e){
  var input=e.target.closest("[data-topic][data-stage]");if(!input)return;
- var p=progressFor(input.dataset.topic);p[input.dataset.stage]=input.checked;save();renderDashboard();
+ var p=progressFor(input.dataset.topic);p[input.dataset.stage]=input.checked;p._updatedAt=p._updatedAt||{};p._updatedAt[input.dataset.stage]=Date.now();save();renderDashboard();
 });
 $("wl-tracker").addEventListener("click",function(e){var b=e.target.closest("[data-add-mistake]");if(b)openMistake(b.dataset.addMistake);});
 $("wl-mistake-cancel").addEventListener("click",closeMistake);
@@ -122,7 +125,7 @@ $("wl-mistakes").addEventListener("click",function(e){
  var status=e.target.closest("[data-mistake-status]");
  if(status){var m=state.mistakes.find(function(x){return x.id===status.dataset.mistakeStatus;});if(m){m.status=status.dataset.next;m.updatedAt=Date.now();save();updateAll();}return;}
  var del=e.target.closest("[data-delete-mistake]");
- if(del&&confirm("Delete this mistake record?")){state.mistakes=state.mistakes.filter(function(x){return x.id!==del.dataset.deleteMistake;});save();updateAll();}
+ if(del&&confirm("Delete this mistake record?")){var deletedId=del.dataset.deleteMistake;state.mistakes=state.mistakes.filter(function(x){return x.id!==deletedId;});state.deletedMistakes=state.deletedMistakes||[];state.deletedMistakes=state.deletedMistakes.filter(function(x){return x.id!==deletedId;});state.deletedMistakes.push({id:deletedId,deletedAt:Date.now()});save();updateAll();}
 });
 $("wl-print").addEventListener("click",function(){
  var nodes=Array.from(document.querySelectorAll(".wl-chapter")),old=nodes.map(function(n){return n.open;});
@@ -137,4 +140,5 @@ $("wl-export").addEventListener("click",function(){
 $("wl-mistake-topic").addEventListener("change",function(){formTopicId=this.value;});
 $("wl-subject").innerHTML=Object.keys(DATA.subjects).map(function(k){return '<option value="'+k+'">'+esc(DATA.subjects[k].name)+'</option>';}).join("");
 $("wl-subject").value=selectedSubject;renderPaperOptions();renderTopicSelect();updateAll();save();
+window.StudyHubWorkload={getState:function(){return JSON.parse(JSON.stringify(state));},replaceState:function(next){state=loadState(next);save();updateAll();},hasLocalData:function(){return Object.keys(state.progress).length>0||state.mistakes.length>0||(state.deletedMistakes||[]).length>0;},refresh:updateAll};
 })();
