@@ -1,6 +1,7 @@
 (function(root){
 "use strict";
 var ORDER=["a","b","c","d","e"];
+function gradeOrder(route){return route&&Array.isArray(route.grades)&&route.grades.length?route.grades:ORDER;}
 function roundSyllabusTotal(value){
  if(!Number.isFinite(value)||value<0)throw new TypeError("Syllabus total must be a non-negative finite number.");
  return Math.floor(value+.5);
@@ -13,12 +14,13 @@ function validateRawMark(component,value){
  return mark;
 }
 function gradeForTotal(route,total){
- for(var i=0;i<ORDER.length;i++){var g=ORDER[i];if(total>=route.thresholds[g])return g;}
+ var grades=gradeOrder(route);
+ for(var i=0;i<grades.length;i++){var g=grades[i];if(total>=route.thresholds[g])return g;}
  return "u";
 }
 function maxWeighted(component){return component.rawMax*component.factor;}
 function prepareRoute(subject,route){
- var prepared={id:route.id,label:route.label,components:route.components.slice(),thresholds:route.thresholds,componentData:{}};
+ var prepared={id:route.id,label:route.label,components:route.components.slice(),thresholds:route.thresholds,grades:gradeOrder(route).slice(),level:route.level||"as",assessment:route.assessment||null,maxWeightedMark:route.maxWeightedMark||null,componentData:{}};
  route.components.forEach(function(code){prepared.componentData[code]=subject.components[code];});
  return prepared;
 }
@@ -37,13 +39,16 @@ function summarize(route,marks,allowMissing){
 }
 function calculateGrade(route,marks){
  var s=summarize(route,marks,false),total=roundSyllabusTotal(s.weightedSum);
- return {rows:s.rows,rawSum:s.rawSum,rawMaximum:s.rawMaximum,weightedSum:s.weightedSum,weightedMaximum:s.weightedMaximum,syllabusTotal:total,grade:gradeForTotal(route,total),thresholds:route.thresholds};
+ return {rows:s.rows,rawSum:s.rawSum,rawMaximum:s.rawMaximum,weightedSum:s.weightedSum,weightedMaximum:s.weightedMaximum,syllabusTotal:total,grade:gradeForTotal(route,total),thresholds:route.thresholds,grades:gradeOrder(route).slice(),level:route.level,assessment:route.assessment};
 }
 function planTarget(route,marks,targetGrade){
- if(ORDER.indexOf(targetGrade)===-1)throw new RangeError("Choose a target grade from a to e.");
+ var grades=gradeOrder(route);
+ if(grades.indexOf(targetGrade)===-1)throw new RangeError("Choose a target grade from "+grades.join(", ")+".");
  var s=summarize(route,marks,true);
  if(!s.missing.length)throw new Error("Leave the marks for papers you have not taken blank to plan a target grade.");
- var threshold=route.thresholds[targetGrade],already=roundSyllabusTotal(s.weightedSum)>=threshold;
+ var threshold=route.thresholds[targetGrade];
+ if(!Number.isFinite(threshold))throw new RangeError("The selected route does not contain a valid threshold for "+targetGrade+".");
+ var already=roundSyllabusTotal(s.weightedSum)>=threshold;
  var ratio=0,projectedRows=[],projectedWeighted=0,projectedRaw=0;
  if(!already){
   var found=false;
@@ -63,7 +68,7 @@ function planTarget(route,marks,targetGrade){
  }else{
   s.rows.forEach(function(row){if(!row.complete){var c=route.componentData[row.code];projectedRows.push({code:row.code,name:c.name,rawMark:0,rawMaximum:c.rawMax,factor:c.factor,weightedMark:0,weightedMaximum:maxWeighted(c)});}});
  }
- return {targetGrade:targetGrade,targetThreshold:threshold,currentWeighted:s.weightedSum,currentRoundedTotal:roundSyllabusTotal(s.weightedSum),currentRaw:s.rawSum,remainingWeightedMaximum:s.rows.filter(function(row){return !row.complete;}).reduce(function(n,row){return n+row.weightedMaximum;},0),missing:s.missing,alreadyReached:already,estimatedPercentage:ratio*100,projectedRows:projectedRows,projectedWeighted:projectedWeighted,projectedRaw:projectedRaw,projectedTotal:roundSyllabusTotal(s.weightedSum+projectedWeighted)};
+ return {targetGrade:targetGrade,targetThreshold:threshold,grades:grades.slice(),level:route.level,assessment:route.assessment,currentWeighted:s.weightedSum,currentRoundedTotal:roundSyllabusTotal(s.weightedSum),currentRaw:s.rawSum,remainingWeightedMaximum:s.rows.filter(function(row){return !row.complete;}).reduce(function(n,row){return n+row.weightedMaximum;},0),missing:s.missing,alreadyReached:already,estimatedPercentage:ratio*100,projectedRows:projectedRows,projectedWeighted:projectedWeighted,projectedRaw:projectedRaw,projectedTotal:roundSyllabusTotal(s.weightedSum+projectedWeighted)};
 }
 var api={roundSyllabusTotal:roundSyllabusTotal,gradeForTotal:gradeForTotal,prepareRoute:prepareRoute,calculateGrade:calculateGrade,planTarget:planTarget,validateRawMark:validateRawMark};
 root.StudyHubGradeCalculator=api;
