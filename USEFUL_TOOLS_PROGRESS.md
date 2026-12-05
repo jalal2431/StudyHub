@@ -141,3 +141,33 @@ Next: implement/test a monotonic timer state machine; add custom countdown, stop
 3. Publish completed milestones directly to main only after checks.
 4. Check Actions/Pages deployment and distinguish commit, deployment and actual browser verification.
 5. Never leave the next session dependent on chat memory alone.
+
+
+## Question-bank expansion handover — 6 December 2026
+
+This section preserves the work state supplied in the previous session handover. The details below are recorded as reported progress; they must be checked against the branch contents and latest GitHub Actions runs before being treated as independently verified. Do not replace or delete the earlier Useful Tools history above.
+
+### Reported completed work
+- Cambridge question-paper research, syllabus-topic mapping, source checks, audit records, test expectations and progress checkpoints were updated throughout the session.
+- 2025 Mathematics 9709 Paper 1 mapping pass was reported complete for the listed sessions and variants. The pre-existing February/March 9709/12 mapping was audited rather than duplicated; the accidental duplicate was removed. May/June Mechanics variants were reported mapped.
+- Physics 9702 Paper 1 February/March 2025 variant 12 was reported mapped for all 40 questions, with its QP and MS checked.
+- Physics 9702 Paper 2 was reported complete across the listed 2025 variants.
+- Physics Paper 3 work reuses the existing practical-skills syllabus topic IDs. Evaluation and improvements belong in Paper 3; independent experiment planning is not a Paper 3 skill.
+- Multiple batches of Physics topical mappings, tests, audits, inventories, coverage metrics, browser assertions and CI checkpoints were reported updated.
+- The earlier checkpoint reported 776 question-map records (Physics 552, Mathematics 187, Computer Science 37). Treat these as a historical snapshot only; recalculate from the current branch before relying on them.
+
+### Reported outstanding work / next sequence
+1. Resume at October/November Mechanics mapping; audit existing entries before adding anything.
+2. Continue remaining Physics mapping and validation after checking current branch state.
+3. Continue Computer Science only after the Physics batch is reconciled.
+4. Resolve the browser-test failure involving an assertion for unverified Paper 3 matches. Do not weaken the test merely to obtain a green run; correct either the mapping data or the assertion based on intended product behaviour.
+5. Check the newest workflow run for the relevant commit. Earlier failed/cancelled runs may be stale and must not be reported as current without checking.
+
+### Branch / review status as reported
+- Working branch: `feature/topical-question-bank-expansion`.
+- A prior handover reported progress commit `f76d10d` and draft PR #34. These identifiers and the PR state must be confirmed against GitHub before further writes, review, merge or deployment.
+- No merge or deployment was authorized by the supplied handover. Keep the work unmerged until the user explicitly approves.
+- The previously mentioned CI failure was a browser-test failure; the next session must inspect the latest run and its job logs rather than infer status from an older run.
+
+### Mandatory batch protocol
+For every completed batch: (1) audit existing records before adding; (2) update mapping data; (3) update focused tests and audit/coverage records; (4) run relevant tests; (5) inspect the latest CI run and logs; (6) update this file with exact changed files, counts recalculated from repository data, commit SHA and remaining failures; then begin the next batch. Never duplicate an existing paper/component mapping. If the connection is interrupted, resume from this ledger and the actual branch diff, not from chat narration.
