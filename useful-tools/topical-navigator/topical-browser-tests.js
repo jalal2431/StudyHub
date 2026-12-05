@@ -34,7 +34,7 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-paper","p1");
   check((await page.locator("#tn-syllabus-count").textContent()).includes("8 individual topics"),"selected syllabus coverage count is visible");
   check(await page.locator(".tn-archive-card").count()>0,"ten-year paper catalogue populates full-paper archive");
-  check(await page.locator(".tn-result").count()===43,"default Maths P1 shows mapped questions across the three audited sessions, including Feb/Mar");
+  check(await page.locator(".tn-result").count()===53,"default Maths P1 shows mapped questions across all four audited 2023–2025 sessions");
 
   await page.selectOption("#tn-subject","physics");
   await page.selectOption("#tn-paper","p1-p2");
@@ -78,6 +78,9 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-session","s");
   check((await page.locator("#tn-archive-results").textContent()).includes("9709/12"),"Maths full-paper archive is available");
   check(await page.locator(".tn-result").count()===11,"Maths 9709/12 shows all eleven audited M/J 2025 question references");
+  await page.selectOption("#tn-session","w");
+  check(await page.locator(".tn-result").count()===10&&(await page.locator("#tn-question-results").textContent()).includes("9709/12/O/N/25 Q1"),"Maths October/November 2025 Paper 12 shows all ten mapped questions");
+  await page.selectOption("#tn-session","s");
   check((await page.locator("#tn-question-results").textContent()).includes("9709/12/M/J/25 Q1"),"Maths question reference uses the correct paper code");
   check(await page.locator(".tn-result").count()===11,"Maths 2025 Paper 12 includes all eleven question references");
   await page.selectOption("#tn-paper","p4");
@@ -101,6 +104,10 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-paper","p1");
   check(await page.locator("#tn-chapter option").count()===9,"Computer Science Paper 1 exposes all eight syllabus chapters");
   check(await page.locator("#tn-topic option").count()===19,"Computer Science Paper 1 exposes all 18 individual syllabus topics");
+  await page.selectOption("#tn-component","12");
+  await page.selectOption("#tn-year","24");
+  await page.selectOption("#tn-session","s");
+  check(await page.locator(".tn-result").count()===8&&(await page.locator("#tn-question-results").textContent()).includes("9618/12/M/J/24 Q1"),"CS May/June 2024 Paper 12 shows all eight mapped questions");
   await page.selectOption("#tn-paper","p2");
   check(await page.locator("#tn-chapter option").count()===5&&await page.locator("#tn-topic option").count()===13,"Computer Science Paper 2 exposes all four chapters and twelve individual topics");
   await page.selectOption("#tn-component","21");
