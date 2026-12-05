@@ -1166,6 +1166,36 @@ addTopics("cs","p2","9618","21","w","23","https://pastpapers.papacambridge.com/d
  {question:6,topicIds:["9618-p2-9.2","9618-p2-10.2","9618-p2-11.1","9618-p2-11.2","9618-p2-11.3","9618-p2-12.2"]}
 ]);
 
+
+addTopics("cs","p1","9608","20","w","11","https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_qp_11.pdf",[
+ {question:1,topicIds:["9608-p1-1.5.4"]},
+ {question:2,topicIds:["9608-p1-1.6.1","9608-p1-1.6.2","9608-p1-1.8.1","9608-p1-1.8.2","9608-p1-1.8.3"]},
+ {question:3,topicIds:["9608-p1-1.7.1","9608-p1-1.7.2"]},
+ {question:4,topicIds:["9608-p1-1.4.3","9608-p1-1.4.4"]},
+ {question:5,topicIds:["9608-p1-1.1.2","9608-p1-1.1.4","9608-p1-1.2.1"]},
+ {question:6,topicIds:["9608-p1-1.1.1"]},
+ {question:7,topicIds:["9608-p1-1.1.3"]},
+ {question:8,topicIds:["9608-p1-1.2.1","9608-p1-1.2.2"]}
+]);
+addTopics("cs","p1","9608","20","w","12","https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_qp_12.pdf",[
+ {question:1,topicIds:["9608-p1-1.1.1"]},
+ {question:2,topicIds:["9608-p1-1.1.5"]},
+ {question:3,topicIds:["9608-p1-1.4.1","9608-p1-1.4.2","9608-p1-1.4.3","9608-p1-1.4.4"]},
+ {question:4,topicIds:["9608-p1-1.3.3"]},
+ {question:5,topicIds:["9608-p1-1.6.1","9608-p1-1.6.2","9608-p1-1.8.1","9608-p1-1.8.2","9608-p1-1.8.3"]},
+ {question:6,topicIds:["9608-p1-1.7.1"]},
+ {question:7,topicIds:["9608-p1-1.2.1","9608-p1-1.2.2"]}
+]);
+addTopics("cs","p1","9608","20","w","13","https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_qp_13.pdf",[
+ {question:1,topicIds:["9608-p1-1.5.2"]},
+ {question:2,topicIds:["9608-p1-1.1.2","9608-p1-1.1.4"]},
+ {question:3,topicIds:["9608-p1-1.5.4"]},
+ {question:4,topicIds:["9608-p1-1.2.1","9608-p1-1.2.2","9608-p1-1.6.2"]},
+ {question:5,topicIds:["9608-p1-1.1.1","9608-p1-1.4.1","9608-p1-1.4.2","9608-p1-1.4.3","9608-p1-1.4.4"]},
+ {question:6,topicIds:["9608-p1-1.7.1","9608-p1-1.7.2"]},
+ {question:7,topicIds:["9608-p1-1.1.2","9608-p1-1.1.5"]}
+]);
+
 var api={version:1,records:records};
 root.StudyHubTopicalQuestionMap=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;

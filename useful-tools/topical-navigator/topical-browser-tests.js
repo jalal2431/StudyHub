@@ -345,8 +345,14 @@ const server=http.createServer((req,res)=>{
   check(await page.locator("#tn-paper option").count()===4,"legacy 9608 exposes its four distinct papers in the Paper selector");
   await page.selectOption("#tn-paper","p1");
   check(await page.locator("#tn-chapter option").count()===9&&await page.locator("#tn-topic option").count()===27&&await page.locator("#tn-topic option").nth(1).textContent().then(t=>t.includes("1.1.1")&&t.includes("Number representation")),"legacy 9608 Paper 1 displays its own eight chapters and 26 syllabus topics");
+  const cs9608P1Text=await page.locator("#tn-question-results").textContent();
+  check(await page.locator(".tn-result").count()===22&&["9608/11/O/N/20 Q8","9608/12/O/N/20 Q7","9608/13/O/N/20 Q7"].every(code=>cs9608P1Text.includes(code)),"legacy 9608 Paper 1 shows all 22 audited questions across /11, /12 and /13");
   await page.selectOption("#tn-topic","9608-p1-1.1.1");
-  check(await page.locator("#tn-topic").inputValue()==="9608-p1-1.1.1","legacy 9608 Paper 1 can select its own number-representation topic");
+  const cs9608NumberText=await page.locator("#tn-question-results").textContent();
+  check(await page.locator(".tn-result").count()===3&&["9608/11/O/N/20 Q6","9608/12/O/N/20 Q1","9608/13/O/N/20 Q5"].every(code=>cs9608NumberText.includes(code)),"legacy 9608 number-representation filter finds the three audited papers");
+  await page.selectOption("#tn-topic","9608-p1-1.1.5");
+  const cs9608CompressionText=await page.locator("#tn-question-results").textContent();
+  check(await page.locator(".tn-result").count()===2&&["9608/12/O/N/20 Q2","9608/13/O/N/20 Q7"].every(code=>cs9608CompressionText.includes(code)),"legacy 9608 compression filter finds the RLE and image-compression questions");
   await page.selectOption("#tn-paper","p2");
   check(await page.locator("#tn-chapter option").count()===5&&await page.locator("#tn-topic option").count()===17&&await page.locator("#tn-topic option").nth(1).textContent().then(t=>t.includes("2.1.1")&&t.includes("Algorithms")),"legacy 9608 Paper 2 displays its own four chapters and 16 syllabus topics");
   await page.selectOption("#tn-paper","p3");

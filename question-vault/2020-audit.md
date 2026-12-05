@@ -23,4 +23,45 @@ The StudyHub catalogue contains the November 2020 Cambridge AS & A Level Compute
 
 ## Mapping status
 
-No 2020 question references have been added in this setup batch. Each 9608 question paper and its matching mark scheme must be inspected before mapping. The next batch should begin with the November 2020 Paper 1 variants /11, /12 and /13, then Paper 2 /21, /22 and /23. Papers 3 and 4 can follow as separate A Level batches.
+## November 2020 Paper 1 mapping audit
+
+The following exact QP/MS pairs were checked. Each question was reviewed against its matching mark scheme and classified against the 2020 9608 syllabus tree. The original CAIE PDFs are hosted as direct files by Dynamic Papers; the catalogue uses these verified links for these six resources.
+
+| Component | Questions mapped | Question paper | Mark scheme |
+|---|---:|---|---|
+| 9608/11 O/N/20 | 8 | [QP](https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_qp_11.pdf) | [MS](https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_ms_11.pdf) |
+| 9608/12 O/N/20 | 7 | [QP](https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_qp_12.pdf) | [MS](https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_ms_12.pdf) |
+| 9608/13 O/N/20 | 7 | [QP](https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_qp_13.pdf) | [MS](https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_ms_13.pdf) |
+
+### 9608/11 O/N/20
+
+- Q1: language translators — 1.5.4
+- Q2: relational database design, normalisation, DDL/DML, validation and authentication — 1.6.1, 1.6.2, 1.8.1–1.8.3
+- Q3: professional ethics and software licensing — 1.7.1, 1.7.2
+- Q4: assembly instructions, instruction set and addressing modes — 1.4.3, 1.4.4
+- Q5: live streaming, video frames and video format — 1.1.2, 1.1.4, 1.2.1
+- Q6: binary, two's-complement, hexadecimal and BCD representation — 1.1.1
+- Q7: sound sampling — 1.1.3
+- Q8: private/public IP addressing and URL-to-IP resolution — 1.2.1, 1.2.2
+
+### 9608/12 O/N/20
+
+- Q1: numeric and ASCII character representation — 1.1.1
+- Q2: run-length encoding — 1.1.5
+- Q3: Von Neumann architecture, registers, fetch-execute and assembly-language tracing — 1.4.1–1.4.4
+- Q4: logic expression, truth table and logic gates — 1.3.3
+- Q5: relational database, DBMS, normalisation, SQL, validation, security and backup — 1.6.1, 1.6.2, 1.8.1–1.8.3
+- Q6: professional ethics — 1.7.1
+- Q7: IPv4/IPv6 and static/dynamic IP addressing — 1.2.1, 1.2.2
+
+### 9608/13 O/N/20
+
+- Q1: utility programs — 1.5.2
+- Q2: video frame rate, resolution and encoding — 1.1.2, 1.1.4
+- Q3: compiler/interpreter use — 1.5.4
+- Q4: internet connectivity, IP addressing and parity checks — 1.2.1, 1.2.2, 1.6.2
+- Q5: CPU registers, buses, fetch-execute cycle, assembly instructions and binary representation — 1.1.1, 1.4.1–1.4.4
+- Q6: professional ethics and software licences — 1.7.1, 1.7.2
+- Q7: vector graphics, image representation, resolution and lossy compression — 1.1.2, 1.1.5
+
+The 2020 legacy Paper 1 O/N slice now contains **22 topic-level question references** (8 + 7 + 7). Remaining 2020 legacy components: Paper 2 /21, /22, /23, Paper 3 /31, /32, /33, and Paper 4 /41, /42, /43. These require their own exact QP/MS and, for Papers 2 and 4, matching pre-release material review before mapping.

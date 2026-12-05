@@ -44,19 +44,39 @@ for(const rec of map){
  if(!sourcePaper){missingPapers.push([rec.code,rec.year,rec.session,rec.component].join("/"));continue;}
  assert.ok(sourcePaper.qp&&sourcePaper.ms,"mapped paper has QP and MS");
  for(const url of [sourcePaper.qp,sourcePaper.ms]){
-  const u=new URL(url);assert.equal(u.protocol,"https:");assert.equal(u.hostname,"pastpapers.papacambridge.com");assert.match(u.pathname,/\.pdf$/i);
+  const u=new URL(url);assert.equal(u.protocol,"https:");assert.ok(["pastpapers.papacambridge.com","dynamicpapers.com"].includes(u.hostname),"direct QP/MS link uses an approved verified catalogue host");assert.match(u.pathname,/\.pdf$/i);
  }
 }
 assert.deepEqual(missingPapers,[],"all mapped paper variants exist in the ten-year catalogue: "+missingPapers.join(", "));
-assert.equal(map.length,1174,"question map contains expanded verified Physics, Maths and CS slices");
+assert.equal(map.length,1196,"question map contains expanded verified Physics, Maths and CS slices");
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2").every(r=>r.mappingLevel==="chapter"),"Physics P1/P2 references are chapter-level AS theory mappings");
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p3").every(r=>r.mappingLevel==="topic"),"Physics P3 references use the existing practical-skill topic tree");
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"Maths P1 topic-level mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"CS P1 topic-level mappings are present");
 const countsBySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
-assert.deepEqual(countsBySubject,{physics:560,maths:187,cs:427},"expanded question references are distributed across all three subjects");
+assert.deepEqual(countsBySubject,{physics:560,maths:187,cs:449},"expanded question references are distributed across all three subjects");
 assert.ok(map.some(r=>r.subject==="maths"&&r.year==="23"&&r.component==="12"),"Maths 2023 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.year==="23"&&r.component==="12"),"CS 2023 Paper 12 topic mappings are present");
+
+const cs9608ON20P1V11=map.filter(r=>r.subject==="cs"&&r.code==="9608"&&r.paperId==="p1"&&r.year==="20"&&r.session==="w"&&r.component==="11");
+assert.equal(cs9608ON20P1V11.length,8,"9608/11/O/N/20 has eight mapped questions");
+assert.deepEqual(cs9608ON20P1V11.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7","8"],"all eight 9608/11 O/N/20 questions are mapped exactly once");
+assert.ok(cs9608ON20P1V11.every(r=>r.mappingLevel==="topic"&&r.source==="https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_qp_11.pdf"),"9608/11 O/N/20 uses topic-level mappings and exact QP source");
+assert.ok(cs9608ON20P1V11.find(r=>r.question==="2").topicIds.includes("9608-p1-1.8.3"),"9608/11 O/N/20 Q2 covers DDL/DML");
+assert.ok(cs9608ON20P1V11.find(r=>r.question==="8").topicIds.includes("9608-p1-1.2.2"),"9608/11 O/N/20 Q8 covers IP addressing");
+const cs9608ON20P1V12=map.filter(r=>r.subject==="cs"&&r.code==="9608"&&r.paperId==="p1"&&r.year==="20"&&r.session==="w"&&r.component==="12");
+assert.equal(cs9608ON20P1V12.length,7,"9608/12/O/N/20 has seven mapped questions");
+assert.deepEqual(cs9608ON20P1V12.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7"],"all seven 9608/12 O/N/20 questions are mapped exactly once");
+assert.ok(cs9608ON20P1V12.every(r=>r.mappingLevel==="topic"&&r.source==="https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_qp_12.pdf"),"9608/12 O/N/20 uses topic-level mappings and exact QP source");
+assert.ok(cs9608ON20P1V12.find(r=>r.question==="4").topicIds.includes("9608-p1-1.3.3"),"9608/12 O/N/20 Q4 covers logic circuits");
+assert.ok(cs9608ON20P1V12.find(r=>r.question==="5").topicIds.includes("9608-p1-1.8.3"),"9608/12 O/N/20 Q5 covers SQL");
+const cs9608ON20P1V13=map.filter(r=>r.subject==="cs"&&r.code==="9608"&&r.paperId==="p1"&&r.year==="20"&&r.session==="w"&&r.component==="13");
+assert.equal(cs9608ON20P1V13.length,7,"9608/13/O/N/20 has seven mapped questions");
+assert.deepEqual(cs9608ON20P1V13.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7"],"all seven 9608/13 O/N/20 questions are mapped exactly once");
+assert.ok(cs9608ON20P1V13.every(r=>r.mappingLevel==="topic"&&r.source==="https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_qp_13.pdf"),"9608/13 O/N/20 uses topic-level mappings and exact QP source");
+assert.ok(cs9608ON20P1V13.find(r=>r.question==="5").topicIds.includes("9608-p1-1.4.2"),"9608/13 O/N/20 Q5 covers the fetch-execute cycle");
+assert.ok(cs9608ON20P1V13.find(r=>r.question==="7").topicIds.includes("9608-p1-1.1.5"),"9608/13 O/N/20 Q7 covers image compression");
+
 
 const csMJ23P1V12=map.filter(r=>r.subject==="cs"&&r.paperId==="p1"&&r.year==="23"&&r.session==="s"&&r.component==="12");
 assert.equal(csMJ23P1V12.length,7,"9618/12/M/J/23 has seven mapped questions");
@@ -779,5 +799,5 @@ for(const [sk,papersForSubject] of Object.entries(paperIds)){
 const bySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
 assert.equal(bySubject.physics,560,"Physics map total is 560");
 assert.equal(bySubject.maths,187,"Maths map total is 187");
-assert.equal(bySubject.cs,427,"Computer Science map total is 427");
+assert.equal(bySubject.cs,449,"Computer Science map total is 449");
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");

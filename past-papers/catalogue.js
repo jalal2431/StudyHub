@@ -8,9 +8,10 @@ const SUBJECTS = {
  cs:{label:'Computer Science',code:'9618',components:[['11','Paper 1 · Theory Fundamentals'],['12','Paper 1 · Theory Fundamentals'],['13','Paper 1 · Theory Fundamentals'],['21','Paper 2 · Problem-solving and Programming'],['22','Paper 2 · Problem-solving and Programming'],['23','Paper 2 · Problem-solving and Programming'],['31','Paper 3 · Advanced Theory'],['32','Paper 3 · Advanced Theory'],['33','Paper 3 · Advanced Theory'],['41','Paper 4 · Practical'],['42','Paper 4 · Practical'],['43','Paper 4 · Practical']]}
 };
 if (typeof window !== 'undefined') window.StudyHubPaperSubjects = SUBJECTS;
-// PapaCambridge is the sole source. Every manifest below is based on its published
-// session file listings; the filename pattern is used only for those listed combinations.
+// PapaCambridge is the primary catalogue source. The six 2020 legacy 9608 Paper 1 files
+// below use separately verified Dynamic Papers direct PDFs because those legacy files are unavailable at the primary URL.
 const PAPACAMBRIDGE_BASE='https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/';
+const DIRECT_FILE_OVERRIDES={"9608_w20_qp_11.pdf":"https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_qp_11.pdf","9608_w20_ms_11.pdf":"https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_ms_11.pdf","9608_w20_qp_12.pdf":"https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_qp_12.pdf","9608_w20_ms_12.pdf":"https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_ms_12.pdf","9608_w20_qp_13.pdf":"https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_qp_13.pdf","9608_w20_ms_13.pdf":"https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_ms_13.pdf"};
 const MANIFESTS=[
  {subject:'maths',code:'9709',year:'24',session:'s',components:['11','12','13','21','22','23','31','32','33','41','42','43','51','52','53','61','62','63'],resources:['qp','ms']},
  {subject:'maths',code:'9709',year:'23',session:'s',components:['11','12','13','21','22','23','31','32','33','41','42','43','51','52','53','61','62','63'],resources:['qp','ms']},
@@ -100,7 +101,11 @@ for(const manifest of MANIFESTS){
  for(const component of manifest.components){
   const title=SUBJECTS[manifest.subject].components.find(([code])=>code===component)?.[1]||'Examination paper';
   const record={subject:manifest.subject,code:manifest.code,year:manifest.year,session:manifest.session,component,title,source:'PapaCambridge'};
-  for(const kind of manifest.resources)record[kind]=PAPACAMBRIDGE_BASE+manifest.code+'_'+manifest.session+manifest.year+'_'+kind+'_'+component+'.pdf';
+  for(const kind of manifest.resources){
+   const filename=manifest.code+'_'+manifest.session+manifest.year+'_'+kind+'_'+component+'.pdf';
+   record[kind]=DIRECT_FILE_OVERRIDES[filename]||PAPACAMBRIDGE_BASE+filename;
+   if(DIRECT_FILE_OVERRIDES[filename])record.source='Dynamic Papers';
+  }
   if(manifest.inserts?.includes(component))record.insert=PAPACAMBRIDGE_BASE+manifest.code+'_'+manifest.session+manifest.year+'_in_'+component+'.pdf';
   CATALOGUE.push(record);
  }
@@ -116,7 +121,7 @@ function search(e){if(e)e.preventDefault();const subject=$('subject').value,year
  const sessionLabel={s:'May / June',w:'October / November',m:'February / March',spec:'Specimen'}[session];
  $('result-summary').textContent=s.label+' · '+selectedCode+' · 20'+year+' · '+sessionLabel+' · '+(component==='all'?'All components':'Component '+component);
  const sessionCode={s:'M/J',w:'O/N',m:'F/M',spec:'Specimen'}[session];
- const officialCards=matches.map(p=>'<article class="pp-result" data-subject="'+p.subject+'"><div class="pp-result-top"><div><div class="pp-code">'+p.code+' / '+p.component+'</div><h3>'+p.title+'</h3></div><span class="pp-pill">'+sessionCode+' 20'+p.year+'</span></div><p>'+(p.source==='PapaCambridge'?'PapaCambridge · direct PDF files':'PapaCambridge · direct PDF files')+'</p><div class="pp-docs">'+resourceLinks(p)+'</div></article>').join('');
+ const officialCards=matches.map(p=>'<article class="pp-result" data-subject="'+p.subject+'"><div class="pp-result-top"><div><div class="pp-code">'+p.code+' / '+p.component+'</div><h3>'+p.title+'</h3></div><span class="pp-pill">'+sessionCode+' 20'+p.year+'</span></div><p>'+(p.source==='Dynamic Papers'?'Dynamic Papers · verified direct PDF files':'PapaCambridge · direct PDF files')+'</p><div class="pp-docs">'+resourceLinks(p)+'</div></article>').join('');
  const noDirect=matches.length?'':'<div class="pp-empty"><h3>No verified direct PDF for this selection yet</h3><p>StudyHub only lists a paper when it has a verified direct PDF URL. We will not send you to an archive page, folder, search result, sign-in screen or unverified redirect instead. Try another component or session, or check with your teacher for school-access resources.</p></div>';
  $('results').innerHTML=officialCards+noDirect+(subject==='cs'&&Number(year)<21?'<div class="pp-notice pp-legacy-note"><strong>Older syllabus notice:</strong> These Computer Science papers use the retired Cambridge 9608 syllabus (before 2021). They are provided for historical practice and may not match the current 9618 syllabus.</div>':'');
  $('result-summary').textContent+=' · '+matches.length+' component'+(matches.length===1?'':'s')+' with verified direct PDFs';

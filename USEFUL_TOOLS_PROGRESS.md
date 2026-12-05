@@ -1908,3 +1908,17 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - The 9608 topic tree is available only when a pre-2021 CS year is selected. 2021 onward remains on the current 9618 tree. Legacy 9608 records are filtered separately and do not create 9618 Workload Manager mistake-log links.
 - Mapped-reference total is unchanged at **1174**. No 9608 question mappings have been added yet.
 - Next work: inspect exact November 2020 9608 Paper 1 QP/MS pairs for /11, /12 and /13, map only after complete source review, then Paper 2 /21, /22 and /23. Keep Papers 3 and 4 as separate A Level work.
+
+
+### Legacy 9608 Paper 1 O/N 2020 mapping batch — 6 December 2026
+
+- Verified the exact 9608/11, /12 and /13 October/November 2020 question papers and matching mark schemes. All QP/MS covers confirm Paper 1 Theory Fundamentals and 75 marks.
+- The PapaCambridge legacy file URLs for these six files were not accessible. Replaced only these six 2020 Paper 1 links with verified Dynamic Papers direct PDF URLs; the rest of the catalogue remains on PapaCambridge. Updated catalogue tests to validate the two known hosts and provider labels.
+- Mapped all numbered questions against the 2020 9608 syllabus tree: /11 has 8 questions, /12 has 7, /13 has 7. Total added: **22 topic-level references**.
+- Updated the 2020 audit with exact QP/MS links and per-question syllabus coverage. Added regression tests for exact component totals, question numbers, QP source URLs and representative syllabus classifications. Added browser tests for the 2020 Paper 1 result set and number-representation/compression topic filters.
+- Updated Useful Tools badge to **1196 mapped question references**. New totals: **1196** — Physics 560, Maths 187, Computer Science 449.
+- Exact QP/MS URLs:
+  - /11: https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_qp_11.pdf ; https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_ms_11.pdf
+  - /12: https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_qp_12.pdf ; https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_ms_12.pdf
+  - /13: https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_qp_13.pdf ; https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_ms_13.pdf
+- CI and Pages deployment for this batch are pending verification.
