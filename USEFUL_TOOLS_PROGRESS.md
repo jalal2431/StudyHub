@@ -1185,3 +1185,57 @@ Current PR #34 remains draft, unmerged and undeployed.
 - Maths P1/P4 2025 complete.
 - Physics P1/P2 2025 complete.
 - Physics P3 F/M /33, all listed M/J variants, and O/N /31,/33 complete; do not duplicate.
+
+
+---
+
+# ACTIVE RESUME CHECKPOINT — 6 December 2026 (authoritative; read this first)
+
+This block supersedes older checkpoints above wherever they disagree. It was written after checking the current PR branch files, not from memory.
+
+## Repository state
+- Repository: `jalal2431/StudyHub`
+- Active branch: `vault/2025-yearly-expansion`
+- Draft PR #34: https://github.com/jalal2431/StudyHub/pull/34
+- PR is open, draft, unmerged and undeployed.
+- Branch HEAD at checkpoint: `38755ef402ace9b912a79d23b9c1f116e2114d0f`.
+- Latest Actions run at checkpoint: `47569865248`, on that HEAD, still in progress. Do not call it passed or failed until its final conclusion and logs have been inspected.
+
+## Question Vault status — exact current map state
+- Map has **776 records**: Physics **552**, Maths **187**, Computer Science **37**. These totals are asserted in `topical-map-tests.js`.
+- Maths P1 and P4 2025: marked complete in prior checkpoints; do not re-add those references.
+- Physics P1 and P2 2025: marked complete in prior checkpoints; do not re-add those references.
+- Physics P3 2025 currently has question-level practical-skill maps for:
+  - F/M: `33`
+  - M/J: `31, 32, 33, 34, 35, 37, 38`
+  - O/N: `31, 33, 34`
+- Each listed P3 component currently has Q1 and Q2 (22 question references total). All use the existing Workload Manager practical-skill topic tree. The matching map tests assert question counts, question numbers, QP URLs and selected skill tags. The audit contains detailed paper-by-paper notes and exact QP/MS links for these variants.
+- **Do not assume the remaining P3 variants exist or are missing solely from the catalogue pattern.** The next listed O/N inventory variants still requiring research/verification are `35, 36, 37, 38`; verify the session inventory and exact paper endpoints before adding.
+- CS P1/P2 2025 has not yet been expanded beyond its baseline records; it is the next subject after Physics P3 is fully reconciled.
+
+## Files to continue from
+1. `useful-tools/topical-navigator/topical-map.js` — actual records; inspect existing keys before every append.
+2. `useful-tools/topical-navigator/topical-map-tests.js` — expected total currently 776; expected subject counts Physics 552 / Maths 187 / CS 37. Update assertions with every addition.
+3. `useful-tools/topical-navigator/topical-browser-tests.js` — browser filtering coverage.
+4. `question-vault/2025-audit.md` — detailed paper evidence, endpoint links and per-component classifications.
+5. This file — authoritative resume checkpoint; update it immediately after each completed paper/batch and before moving to the next.
+
+## Exact next actions (resume here)
+1. Inspect Actions run `47569865248` and its map/browser test logs. If it was superseded/cancelled, inspect the newest run for the current HEAD.
+2. Finish the Physics P3 O/N/25 inventory reconciliation, starting with variants `35, 36, 37, 38`. For each, open the exact QP and matching MS, confirm cover/component/session, classify Q1 and Q2 against actual practical skills, then update map + data tests + browser test as relevant + audit + this progress file in the same batch.
+3. When Physics P3 is complete, expand CS P1 and P2 for all verified 2025 sessions/variants.
+4. Reconcile all of 2025 before beginning 2024.
+5. Keep PR #34 draft. Do not merge or deploy without the user's explicit go-ahead.
+
+## Mandatory checkpoint protocol
+After **every completed paper or coherent batch**, before starting another:
+1. Update `question-vault/2025-audit.md` with exact evidence and QP/MS URLs.
+2. Update `topical-map.js` and its exact count/coverage assertions.
+3. Run/trigger validation and record the actual run ID and current state.
+4. Update this file with completed variants, current totals, exact branch HEAD, CI status and the single next task.
+5. Re-fetch the branch HEAD before writing if other commits may have landed. Never append using stale file SHAs; always fetch the latest file and SHA first.
+6. Never overwrite/rebuild the map from a stale snapshot. Before adding, inspect existing composite keys `subject:paper:year:session:component:question` and skip keys already present.
+7. If the work session is interrupted, resume from this block and inspect current GitHub state first. Do not redo a listed completed component.
+
+## Connection interruption note
+The earlier "connection interrupted" messages have no diagnostic detail available to me, so I cannot reliably attribute them to the user's network. Long multi-call work sequences can be interrupted at the session/tool layer. To reduce lost work, make small, independently committed batches and write this checkpoint immediately after each batch rather than doing a long uncheckpointed run.
