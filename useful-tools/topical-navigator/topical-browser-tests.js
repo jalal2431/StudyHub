@@ -114,8 +114,7 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-session","m");
   check(await page.locator(".tn-result").count()===11&&(await page.locator("#tn-question-results").textContent()).includes("9709/12/F/M/25 Q1"),"Maths February/March 2025 Paper 12 shows all eleven mapped questions");
   await page.selectOption("#tn-session","s");
-  await page.selectOption("#tn-chapter","maths-p1-1");
-  await page.selectOption("#tn-topic","9709-p1-1.3");
+  await page.selectOption("#tn-chapter","9709-p1-1.3");
   check(await page.locator(".tn-result").count()===1&&(await page.locator("#tn-question-results").textContent()).includes("9709/12/M/J/25 Q8"),"Maths coordinate geometry topic maps to its audited question");
 
   await page.selectOption("#tn-subject","cs");
