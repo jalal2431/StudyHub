@@ -1278,3 +1278,12 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - New expected totals: 802 references — Physics 560, Maths 187, Computer Science 55. This batch adds 18 CS P1 references.
 - CI for this new batch has not yet run. The next action is inspect its run and resolve any failures before adding another CS component.
 - No merge or deployment performed.
+
+
+### CS P1 batch validation correction — 6 December 2026
+
+- CI run 47572530094 for code commit 6fa7e84561bdd6b03d684cfda96a9bdfd9b381a9 failed at topical-map-tests.js line 51.
+- The map itself had the expected 802 total and subject distribution Physics 560 / Maths 187 / CS 55. A second pre-existing hard-coded distribution assertion still expected CS 37, so the new 18 CS references were correctly counted but the old assertion was stale.
+- Updated that exact assertion from CS 37 to CS 55. No mapping records or topic assignments changed in this fix.
+- The run stopped before browser acceptance tests; full validation remains pending for the next commit.
+- Failure log: https://github.com/jalal2431/StudyHub/actions/runs/47572530094
