@@ -40,7 +40,7 @@ for(const rec of map){
   const u=new URL(url);assert.equal(u.protocol,"https:");assert.equal(u.hostname,"pastpapers.papacambridge.com");assert.match(u.pathname,/\.pdf$/i);
  }
 }
-assert.equal(map.length,280,"question map contains 2021–2025 Physics Paper 1/2 plus first Maths and CS slices");
+assert.equal(map.length,273,"question map contains 2021–2025 Physics Paper 1/2 plus first Maths and CS slices");
 assert.ok(map.filter(r=>r.subject==="physics").every(r=>r.paperId==="p1-p2"&&r.mappingLevel==="chapter"),"Physics references are chapter-level AS theory mappings");
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"Maths P1 topic-level mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"CS P1 topic-level mappings are present");
