@@ -29,6 +29,15 @@ add("2025","w","24","oct-nov",[[2],[4],[5,6],[7,8],[9,10],[11]]);
 add("2025","s","22","may-june",[[1,2,5],[4],[7,8],[3],[6],[9,10],[11]]);
 add("2025","s","23","may-june",[[2],[4,6],[5],[3,5],[7],[8],[9,10],[11]]);
 add("2025","w","21","oct-nov",[[2,5],[1,3,4],[6,9],[7,8],[10],[11]]);
+// February/March 2025 Physics Paper 1, component 12 (40 questions).
+// Exact QP/MS covers checked; chapter assignments follow the printed question topics.
+addChapterTopics("25","m","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m25_qp_12.pdf",[
+ [1],[1],[2,3],[2],[2],[3],[3],[3],[4],[4],
+ [4],[1],[4],[5],[5],[5],[5],[5],[6],[6],
+ [6],[7],[7],[7],[7],[7],[8],[8],[8],[9],
+ [9],[10],[9],[10],[10],[10],[11],[11],[11],[11]
+]);
+
 // 2024
 add("2024","s","21","may-june",[[1,3],[2],[3],[6],[7,8],[9,10],[11]]);
 add("2024","s","22","may-june",[[1,5,7],[2,3],[9],[5,6],[9,10],[7,8],[11]]);
@@ -50,6 +59,17 @@ add("2025","w","12","oct-nov",[[1],[1],[1],[2],[2],[2],[2],[3],[3],[3],[3],[3],[
 add("2024","s","12","may-june",[[1],[1],[3],[2],[2],[2],[3],[3],[3],[3],[4],[4],[4],[5],[5],[5],[5],[6],[6],[6],[7],[8],[8],[7],[7],[8],[8],[8],[9],[10],[9],[9],[9],[10],[10],[10],[11],[11],[11],[11]]);
 
 
+function addChapterTopics(year,session,component,source,questions){
+ questions.forEach(function(chapters,index){
+  if(!chapters)return;
+  records.push({
+   subject:"physics",paperId:"p1-p2",code:"9702",year:year,
+   session:session,component:String(component),question:String(index+1),
+   chapterIds:chapters.map(function(n){return chapterIds[n];}).filter(Boolean),
+   topicIds:[],mappingLevel:"chapter",source:source
+  });
+ });
+}
 function addTopics(subject,paperId,code,year,session,component,source,questions){
  questions.forEach(function(q){
   records.push({subject:subject,paperId:paperId,code:code,year:year,session:session,component:component,question:String(q.question),chapterIds:[],topicIds:q.topicIds,mappingLevel:"topic",source:source});
