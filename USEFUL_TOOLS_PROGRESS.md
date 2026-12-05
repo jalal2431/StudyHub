@@ -1255,3 +1255,15 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 ### Checkpoint metadata correction
 - The follow-up checkpoint itself was committed after the browser-test fix. Therefore the **current branch HEAD is now** `e590e948c2b9b3c67acbc79ecae85b33473c6a6f` (progress-document-only commit after browser-test fix `71d0adeaa0204e1af90d11dfe39cf08a7e8144c0`).
 - Workflow `47570112857` is validating code commit `71d0adeaa0204e1af90d11dfe39cf08a7e8144c0` and was in progress when checked. Check the latest run after this documentation-only commit as well.
+
+
+## Verified Physics P3 O/N 2025 batch — 6 December 2026
+
+- Audited the actual PR branch `vault/2025-yearly-expansion` (PR #34), not the similarly named feature branch.
+- Confirmed O/N Mechanics variants 41, 42, 43 and 45 were already complete; no duplicate mapping was added.
+- Opened the exact QP and matching MS PDFs for Physics 9702/35, /36, /37 and /38, O/N 2025. Mapped both printed questions for each component to the existing Paper 3 practical-skills syllabus IDs.
+- Updated `useful-tools/topical-navigator/topical-map.js`, `topical-map-tests.js`, `topical-browser-tests.js`, and `question-vault/2025-audit.md`.
+- Expected total: 784 question references (Physics 560, Maths 187, CS 37); eight new Physics P3 records.
+- Regression assertions now cover Q1/Q2 for all four components and the O/N P3 graph-match browser check expects seven variants (31, 33–38).
+- The previous P3 browser assertion fix is already validated by successful run 47570169548 on parent commit f76d10d. This new batch is not validated until its own CI run completes.
+- This batch is committed atomically with the source, focused tests, browser test and audit. The resulting commit SHA and CI run are recorded in the next checkpoint update. No merge or deployment performed.

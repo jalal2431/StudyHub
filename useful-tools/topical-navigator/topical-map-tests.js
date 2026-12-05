@@ -42,13 +42,13 @@ for(const rec of map){
  }
 }
 assert.deepEqual(missingPapers,[],"all mapped paper variants exist in the ten-year catalogue: "+missingPapers.join(", "));
-assert.equal(map.length,776,"question map contains expanded verified Physics, Maths and CS slices");
+assert.equal(map.length,784,"question map contains expanded verified Physics, Maths and CS slices");
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2").every(r=>r.mappingLevel==="chapter"),"Physics P1/P2 references are chapter-level AS theory mappings");
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p3").every(r=>r.mappingLevel==="topic"),"Physics P3 references use the existing practical-skill topic tree");
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"Maths P1 topic-level mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"CS P1 topic-level mappings are present");
 const countsBySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
-assert.deepEqual(countsBySubject,{physics:552,maths:187,cs:37},"expanded question references are distributed across all three subjects");
+assert.deepEqual(countsBySubject,{physics:560,maths:187,cs:37},"expanded question references are distributed across all three subjects");
 assert.ok(map.some(r=>r.subject==="maths"&&r.year==="23"&&r.component==="12"),"Maths 2023 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.year==="23"&&r.component==="12"),"CS 2023 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="physics"&&r.year==="25"&&r.session==="w"&&r.component==="24"),"Physics Oct/Nov 2025 Paper 24 chapter mappings are present");
@@ -331,6 +331,17 @@ assert.ok(physicsON25P3V34.find(r=>r.question==="2").topicIds.includes("9702-p3-
 
 
 
+
+
+// October/November 2025 Physics Paper 3 variants 35–38: both printed practical questions mapped.
+for(const component of ["35","36","37","38"]){
+ const records=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.year==="25"&&r.session==="w"&&r.component===component);
+ assert.equal(records.length,2,"9702/"+component+"/O/N/25 has two mapped practical questions");
+ assert.deepEqual(records.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2"],"9702/"+component+"/O/N/25 maps Q1 and Q2 exactly once");
+ assert.ok(records.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_"+component+".pdf"),"9702/"+component+"/O/N/25 uses topic-level mapping and exact QP source");
+ assert.ok(records.find(r=>r.question==="1").topicIds.includes("9702-p3-2.3")&&records.find(r=>r.question==="1").topicIds.includes("9702-p3-3.1"),"9702/"+component+"/O/N/25 Q1 includes graph construction and interpretation");
+ assert.ok(records.find(r=>r.question==="2").topicIds.includes("9702-p3-3.3")&&records.find(r=>r.question==="2").topicIds.includes("9702-p3-3.4"),"9702/"+component+"/O/N/25 Q2 includes uncertainty and evaluation");
+}
 
 assert.equal(Object.keys(paperIds).length,3,"component mapping covers all three subjects");
 for(const [sk,papersForSubject] of Object.entries(paperIds)){

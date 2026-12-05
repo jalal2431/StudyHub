@@ -86,7 +86,7 @@ These are confirmed direct PDF responses opened during this audit. This is a spo
 | 9702/12 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_12.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_12.pdf) | Yes — Physics 9702/12, Paper 1 Multiple Choice, May/June 2025; QP has 40 questions |
 | 9618/12 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_qp_12.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_ms_12.pdf) | Yes — Computer Science 9618/12, Paper 1 Theory Fundamentals, May/June 2025; QP has 7 numbered questions |
 
-One attempted direct open of the catalogue URL for 9702/38 O/N/25 was not readable by the checker. That is **unresolved**, not evidence that the file is broken; the component appears in independent session inventories and must be checked through another source or method before being marked verified.
+The earlier attempted open of 9702/38 O/N/25 was inconclusive. It was subsequently resolved: the exact QP and matching MS were opened and their covers confirm Physics 9702/38, Paper 3 Advanced Practical Skills 2, October/November 2025. Variants 35, 36, and 37 were verified in the same endpoint audit.
 
 ## Existing 2025 question-map coverage at the start of this phase
 
@@ -688,3 +688,18 @@ These public indexes are discovery aids; the printed question-paper PDF remains 
 ## Important implementation note
 
 The existing catalogue generates deterministic PapaCambridge PDF filenames. Existing catalogue tests validate URL structure and filename shape; that is not equivalent to opening every PDF. This phase must add endpoint-level validation before marking a paper link fully verified. Keep the question map and paper catalogue separate: the catalogue establishes which paper files exist; the topical map establishes which questions are mapped to syllabus areas.
+
+
+### Physics Paper 3 — October/November 2025 variants 35, 36, 37 and 38
+
+- Exact QP and matching MS PDFs opened for all four components; each cover confirms the correct 9702 component, Paper 3 Advanced Practical Skills, October/November 2025, and 40 marks.
+- Direct QP sources:
+  - 9702/35: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_35.pdf
+  - 9702/36: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_36.pdf
+  - 9702/37: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_37.pdf
+  - 9702/38: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_38.pdf
+- Matching MS sources use the same filenames with `_ms_` in place of `_qp_`; all four matching mark-scheme covers were opened and checked.
+- Variants 35 and 37 share the rod-equilibrium first experiment and rolling-bottle second experiment. Variants 36 and 38 share the coupled-oscillation first experiment and string-tension second experiment. Each printed paper contains two practical questions.
+- Added eight question-level references (Q1 and Q2 for each of /35, /36, /37, /38) using the existing P3 skill IDs only. Q1 maps measurement, repeat/data collection, tabulation, graph construction and graph interpretation. Q2 maps apparatus/measurement, recorded and calculated values, conclusions, uncertainty, limitations and improvements. No Paper 5 experiment-planning tag is introduced.
+- Updated regression coverage for the eight references and expanded the browser assertion for O/N Paper 3 Q1 graph matches from three to seven components.
+- Expected map total after this batch: **784** references — Physics **560**, Maths **187**, Computer Science **37**. CI must confirm these totals and all direct catalogue links.
