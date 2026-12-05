@@ -51,7 +51,7 @@ This is a baseline read from `useful-tools/topical-navigator/topical-map.js`, no
 
 | Subject / paper | Existing 2025 mapped components | Baseline gap |
 |---|---|---|
-| Maths P1 | M/J 11 and 12; F/M 12; O/N 12 | M/J 11 is newly mapped from the printed QP; remaining variants and any missing question-level records |
+| Maths P1 | M/J 11, 12 and 13; F/M 12; O/N 12 | M/J 11 and 13 are newly mapped from their printed QPs; remaining variants and any missing question-level records |
 | Maths P4 | M/J 42 | Other sessions and variants |
 | Physics P1 | M/J 12, O/N 12 | Remaining variants and F/M |
 | Physics P2 | M/J 22, 23; O/N 21, 24 | Remaining variants and F/M |
@@ -69,7 +69,8 @@ This is a baseline read from `useful-tools/topical-navigator/topical-map.js`, no
 
 ### Question-level mapping
 - [x] Maths P1 — 9709/11 M/J/25: all 10 printed questions mapped to syllabus topic IDs after reading the original QP and checking its matching MS.
-- [ ] Maths P1 — remaining February/March, May/June and October/November variants.
+- [x] Maths P1 — 9709/13 M/J/25: all 11 printed questions mapped to syllabus topic IDs after reading the original QP and checking its matching MS.
+- [ ] Maths P1 — remaining February/March, May/June and October/November variants (including 9709/12, /15 and all listed O/N components).
 - [ ] Maths P4 — February/March, May/June, October/November; all listed variants.
 - [ ] Physics P1 — all listed sessions and variants.
 - [ ] Physics P2 — all listed sessions and variants.
@@ -114,6 +115,23 @@ These public indexes are discovery aids; the printed question-paper PDF remains 
   - Q9 Circular measure
   - Q10 Functions
 - The map source points to the exact 9709/11 QP PDF. The catalogue separately resolves the QP and MS buttons to the matching 9709/11 files.
+
+**9709/13/M/J/25 — Maths Paper 1, May/June 2025, Variant 3**
+
+- Direct QP and matching MS endpoints opened; both printed covers identify 9709/13, Paper 1 Pure Mathematics 1, May/June 2025.
+- The QP contains 11 numbered questions. All 11 now have topic-level records in `topical-map.js`.
+- Classification from the printed questions:
+  - Q1 Differentiation
+  - Q2 Trigonometry and series
+  - Q3 Integration
+  - Q4 Series (binomial expansion)
+  - Q5 Trigonometry
+  - Q6 Series (arithmetic progression)
+  - Q7 Differentiation
+  - Q8 Circular measure
+  - Q9 Coordinate geometry
+  - Q10 Differentiation
+  - Q11 Quadratics and functions
 
 ## Important implementation note
 
