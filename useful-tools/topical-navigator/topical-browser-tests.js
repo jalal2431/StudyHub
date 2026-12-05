@@ -112,6 +112,7 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-topic","9618-p1-1.2a");
   check(await page.locator(".tn-result").count()===0,"an unmapped CS graphics topic is not given guessed question matches");
   await page.selectOption("#tn-topic","all");
+  await page.selectOption("#tn-chapter","all");
   check(await page.locator(".tn-result").count()===7,"CS 9618/12 shows its seven audited question references");
   check((await page.locator("#tn-question-results").textContent()).includes("9618/12/M/J/25 Q1"),"CS question reference uses the correct paper code");
   await page.locator("#tn-search").fill("CPU");
