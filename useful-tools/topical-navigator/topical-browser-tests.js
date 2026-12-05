@@ -81,6 +81,9 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-session","s");
   check(await page.locator(".tn-result").count()===7,"CS 9618/12 shows its seven audited question references");
   check((await page.locator("#tn-question-results").textContent()).includes("9618/12/M/J/25 Q1"),"CS question reference uses the correct paper code");
+  await page.locator("#tn-search").fill("CPU");
+  check(await page.locator(".tn-result").count()===1,"search matches mapped topic names");
+  await page.locator("#tn-search").fill("");
   await page.selectOption("#tn-topic","9618-p1-4.1");
   check((await page.locator("#tn-question-results").textContent()).includes("9618/12/M/J/25 Q1"),"CS topic filter narrows to its mapped CPU question");
   const csqp=await page.locator('.tn-result a:has-text("Open question paper")').getAttribute("href");
