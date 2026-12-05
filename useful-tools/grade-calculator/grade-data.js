@@ -239,6 +239,82 @@ route("a-9618-stg-33-99","Staged · 33 + 43 + 99",["33","43","99"],{"A*":239,A:2
 route("a-9618-lin-50-60","Linear · components 50 + 60",["50","60"],{"A*":131,A:120,B:106,C:88,D:71,E:54},"linear"),
 route("a-9618-stg-60-80","Staged · components 60 + 80",["60","80"],{"A*":132,A:119,B:105,C:89,D:73,E:57},"staged")
 ].forEach(function(r){r.maxWeightedMark=r.components.reduce(function(n,c){var x=data.subjects.cs.components[c];return n+x.rawMax*x.factor;},0);june.subjects.cs.routes.push(r);});
+
+// Historical full A Level routes are registered only after checking the official series
+// threshold tables and component-weighting factors.
+function registerAlevelRoutes(series,subject,routes){
+ routes.forEach(function(r){
+  r.maxWeightedMark=r.components.reduce(function(n,code){
+   var component=data.subjects[subject].components[code];
+   if(!component)throw new Error("Missing "+subject+" component metadata for "+code+" in "+series.id);
+   return n+component.rawMax*component.factor;
+  },0);
+  series.subjects[subject].routes.push(r);
+ });
+}
+var march=data.series.filter(function(s){return s.id==="2026-march";})[0];
+var november=data.series.filter(function(s){return s.id==="2025-november";})[0];
+registerAlevelRoutes(march,"maths",[
+route("a-9709-march-lin-12-32-42-52","Linear · components 12 + 32 + 42 + 52",["12","32","42","52"],{"A*":228,A:206,B:181,C:148,D:115,E:83},"linear"),
+route("a-9709-march-lin-12-32-52-62","Linear · components 12 + 32 + 52 + 62",["12","32","52","62"],{"A*":227,A:204,B:179,C:146,D:113,E:80},"linear"),
+route("a-9709-march-stg-32-42-78","Staged · components 32 + 42 + 78",["32","42","78"],{"A*":224,A:199,B:173,C:143,D:113,E:84},"staged"),
+route("a-9709-march-stg-32-42-88","Staged · components 32 + 42 + 88",["32","42","88"],{"A*":222,A:195,B:165,C:130,D:96,E:62},"staged"),
+route("a-9709-march-stg-32-42-98","Staged · components 32 + 42 + 98",["32","42","98"],{"A*":221,A:193,B:164,C:129,D:95,E:61},"staged"),
+route("a-9709-march-stg-32-52-75","Staged · components 32 + 52 + 75",["32","52","75"],{"A*":225,A:200,B:174,C:143,D:112,E:81},"staged"),
+route("a-9709-march-stg-32-52-85","Staged · components 32 + 52 + 85",["32","52","85"],{"A*":224,A:199,B:172,C:141,D:110,E:79},"staged"),
+route("a-9709-march-stg-32-52-95","Staged · components 32 + 52 + 95",["32","52","95"],{"A*":219,A:190,B:161,C:127,D:94,E:61},"staged"),
+route("a-9709-march-stg-32-62-78","Staged · components 32 + 62 + 78",["32","62","78"],{"A*":223,A:197,B:171,C:141,D:111,E:81},"staged"),
+route("a-9709-march-stg-32-62-88","Staged · components 32 + 62 + 88",["32","62","88"],{"A*":221,A:193,B:163,C:128,D:93,E:59},"staged"),
+route("a-9709-march-stg-32-62-98","Staged · components 32 + 62 + 98",["32","62","98"],{"A*":220,A:191,B:162,C:127,D:92,E:58},"staged")
+]);
+registerAlevelRoutes(march,"physics",[
+route("a-9702-march-lin-12-22-33-42-52","Linear · components 12 + 22 + 33 + 42 + 52",["12","22","33","42","52"],{"A*":210,A:189,B:168,C:142,D:116,E:90},"linear"),
+route("a-9702-march-stg-42-52-75","Staged · components 42 + 52 + 75",["42","52","75"],{"A*":206,A:186,B:166,C:140,D:114,E:89},"staged"),
+route("a-9702-march-stg-42-52-84","Staged · components 42 + 52 + 84",["42","52","84"],{"A*":201,A:181,B:161,C:136,D:111,E:86},"staged"),
+route("a-9702-march-stg-42-52-85","Staged · components 42 + 52 + 85",["42","52","85"],{"A*":207,A:184,B:161,C:134,D:107,E:81},"staged"),
+route("a-9702-march-stg-42-52-87","Staged · components 42 + 52 + 87",["42","52","87"],{"A*":203,A:181,B:159,C:134,D:109,E:85},"staged"),
+route("a-9702-march-stg-42-52-88","Staged · components 42 + 52 + 88",["42","52","88"],{"A*":207,A:183,B:159,C:132,D:106,E:80},"staged"),
+route("a-9702-march-stg-42-52-95","Staged · components 42 + 52 + 95",["42","52","95"],{"A*":208,A:185,B:162,C:135,D:108,E:82},"staged"),
+route("a-9702-march-stg-42-52-98","Staged · components 42 + 52 + 98",["42","52","98"],{"A*":208,A:185,B:162,C:136,D:110,E:84},"staged")
+]);
+registerAlevelRoutes(november,"maths",[
+route("a-9709-nov-lin-15-35-45-55","Linear · AC · 15 + 35 + 45 + 55",["15","35","45","55"],{"A*":227,A:204,B:176,C:140,D:104,E:69},"linear"),
+route("a-9709-nov-lin-11-31-41-51","Linear · AX · 11 + 31 + 41 + 51",["11","31","41","51"],{"A*":223,A:197,B:169,C:134,D:99,E:64},"linear"),
+route("a-9709-nov-lin-12-32-42-52","Linear · AY · 12 + 32 + 42 + 52",["12","32","42","52"],{"A*":205,A:178,B:151,C:118,D:86,E:54},"linear"),
+route("a-9709-nov-lin-13-33-43-53","Linear · AZ · 13 + 33 + 43 + 53",["13","33","43","53"],{"A*":225,A:200,B:171,C:137,D:103,E:70},"linear"),
+route("a-9709-nov-lin-15-35-55-65","Linear · CC · 15 + 35 + 55 + 65",["15","35","55","65"],{"A*":230,A:210,B:184,C:148,D:112,E:77},"linear"),
+route("a-9709-nov-lin-11-31-51-61","Linear · CX · 11 + 31 + 51 + 61",["11","31","51","61"],{"A*":227,A:205,B:179,C:143,D:107,E:71},"linear"),
+route("a-9709-nov-lin-12-32-52-62","Linear · CY · 12 + 32 + 52 + 62",["12","32","52","62"],{"A*":204,A:179,B:154,C:122,D:90,E:59},"linear"),
+route("a-9709-nov-lin-13-33-53-63","Linear · CZ · 13 + 33 + 53 + 63",["13","33","53","63"],{"A*":230,A:210,B:185,C:149,D:113,E:77},"linear"),
+route("a-9709-nov-stg-35-55-82","Staged · DC · 35 + 55 + 82",["35","55","82"],{"A*":229,A:208,B:179,C:141,D:104,E:67},"staged"),
+route("a-9709-nov-stg-31-51-84","Staged · DX · 31 + 51 + 84",["31","51","84"],{"A*":225,A:201,B:173,C:136,D:99,E:63},"staged"),
+route("a-9709-nov-stg-32-52-85","Staged · DY · 32 + 52 + 85",["32","52","85"],{"A*":212,A:187,B:162,C:132,D:102,E:72},"staged"),
+route("a-9709-nov-stg-33-53-86","Staged · DZ · 33 + 53 + 86",["33","53","86"],{"A*":228,A:206,B:177,C:139,D:101,E:64},"staged"),
+route("a-9709-nov-stg-35-45-83","Staged · EC · 35 + 45 + 83",["35","45","83"],{"A*":226,A:203,B:173,C:136,D:99,E:62},"staged"),
+route("a-9709-nov-stg-31-41-87","Staged · EX · 31 + 41 + 87",["31","41","87"],{"A*":223,A:196,B:166,C:131,D:96,E:62},"staged"),
+route("a-9709-nov-stg-32-42-88","Staged · EY · 32 + 42 + 88",["32","42","88"],{"A*":208,A:180,B:152,C:119,D:87,E:55},"staged"),
+route("a-9709-nov-stg-33-43-89","Staged · EZ · 33 + 43 + 89",["33","43","89"],{"A*":224,A:198,B:167,C:132,D:97,E:63},"staged"),
+route("a-9709-nov-stg-35-65-83","Staged · GC · 35 + 65 + 83",["35","65","83"],{"A*":229,A:209,B:181,C:144,D:107,E:70},"staged"),
+route("a-9709-nov-stg-31-61-87","Staged · GX · 31 + 61 + 87",["31","61","87"],{"A*":227,A:204,B:176,C:140,D:104,E:69},"staged"),
+route("a-9709-nov-stg-32-62-88","Staged · GY · 32 + 62 + 88",["32","62","88"],{"A*":207,A:181,B:155,C:123,D:91,E:60},"staged"),
+route("a-9709-nov-stg-33-63-89","Staged · GZ · 33 + 63 + 89",["33","63","89"],{"A*":229,A:208,B:181,C:144,D:107,E:70},"staged"),
+route("a-9709-nov-stg-35-55-96","Staged · HN · 35 + 55 + 96",["35","55","96"],{"A*":224,A:199,B:171,C:137,D:103,E:69},"staged"),
+route("a-9709-nov-stg-31-51-94","Staged · HX · 31 + 51 + 94",["31","51","94"],{"A*":214,A:189,B:164,C:130,D:96,E:63},"staged"),
+route("a-9709-nov-stg-32-52-95","Staged · HY · 32 + 52 + 95",["32","52","95"],{"A*":194,A:168,B:142,C:111,D:81,E:51},"staged"),
+route("a-9709-nov-stg-33-53-96","Staged · HZ · 33 + 53 + 96",["33","53","96"],{"A*":224,A:199,B:170,C:136,D:102,E:68},"staged"),
+route("a-9709-nov-stg-35-45-99","Staged · IN · 35 + 45 + 99",["35","45","99"],{"A*":221,A:193,B:163,C:130,D:97,E:65},"staged"),
+route("a-9709-nov-stg-31-41-97","Staged · IX · 31 + 41 + 97",["31","41","97"],{"A*":215,A:188,B:161,C:128,D:95,E:63},"staged"),
+route("a-9709-nov-stg-32-42-98","Staged · IY · 32 + 42 + 98",["32","42","98"],{"A*":197,A:172,B:147,C:117,D:87,E:58},"staged"),
+route("a-9709-nov-stg-33-43-99","Staged · IZ · 33 + 43 + 99",["33","43","99"],{"A*":219,A:189,B:158,C:127,D:97,E:67},"staged"),
+route("a-9709-nov-stg-35-65-99","Staged · KN · 35 + 65 + 99",["35","65","99"],{"A*":224,A:199,B:171,C:138,D:105,E:73},"staged"),
+route("a-9709-nov-stg-31-61-97","Staged · KX · 31 + 61 + 97",["31","61","97"],{"A*":221,A:196,B:171,C:137,D:103,E:70},"staged"),
+route("a-9709-nov-stg-32-62-98","Staged · KY · 32 + 62 + 98",["32","62","98"],{"A*":196,A:173,B:150,C:121,D:92,E:63},"staged"),
+route("a-9709-nov-stg-33-63-99","Staged · KZ · 33 + 63 + 99",["33","63","99"],{"A*":224,A:199,B:172,C:139,D:106,E:74},"staged"),
+route("a-9709-nov-stg-32-52-75","Staged · OV · 32 + 52 + 75",["32","52","75"],{"A*":212,A:188,B:164,C:134,D:104,E:74},"staged"),
+route("a-9709-nov-stg-32-42-78","Staged · PV · 32 + 42 + 78",["32","42","78"],{"A*":208,A:184,B:160,C:132,D:104,E:77},"staged"),
+route("a-9709-nov-stg-32-62-78","Staged · RV · 32 + 62 + 78",["32","62","78"],{"A*":207,A:185,B:163,C:136,D:109,E:82},"staged")
+]);
+
 })();
 
 root.STUDYHUB_GRADE_DATA=data;
