@@ -1650,3 +1650,16 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - 2023 CS P1 M/J coverage is now /11 (6), /12 (7), /13 (7) = **20 questions**. Exact QP/MS pairs were checked for /11 and /13; the existing /12 exact QP/MS source audit is recorded in the previous checkpoint.
 - Current totals: **960** — Physics 560, Maths 187, Computer Science 213.
 - Next: 2023 CS Paper 1 O/N variants /11, /12 and /13; then Paper 2 M/J and O/N variants /21, /22 and /23. Verify each exact QP/MS and insert before mapping.
+
+
+### 2023 CS Paper 1 /11, /12 and /13 O/N mapping batch — 6 December 2026
+
+- Previous 2023 CS P1 M/J /11 and /13 batch passed CI `47578514745` and Pages `47578514032`: 960 references (Physics 560, Maths 187, CS 213), catalogue regression passed, Workload Manager browser 22, Topical Navigator browser 97 and Study Timer browser 35.
+- Verified exact 9618/11, /12 and /13 October/November 2023 QP and matching MS. All QP/MS covers confirm Paper 1 Theory Fundamentals, 75 marks. Inspected all eight /11 questions, nine /12 questions and nine /13 questions against the matching MS.
+- Added 26 topic-level mappings using existing Paper 1 syllabus IDs: graphics/compression, LAN/public cloud, relational databases/SQL, logic circuits, CPU architecture/registers/interrupts, IDE/translators, sensors/embedded devices, memory/ports/buses, sound sampling, bitmap size, data integrity and network security.
+- Updated 2023 audit and Topical Navigator data/browser tests. New expected total: **986 references** — Physics 560, Maths 187, Computer Science 239. CS P1 O/N/23 now covers /11 (8), /12 (9), /13 (9) = **26 questions**; all six 2023 P1 M/J+O/N variants now have 46 questions total.
+- Exact /11 QP/MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_qp_11.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_ms_11.pdf
+- Exact /12 QP/MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_qp_12.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_ms_12.pdf
+- Exact /13 QP/MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_qp_13.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_ms_13.pdf
+- Updated the Useful Tools landing badge to **986 mapped question references**.
+- CI and Pages deployment for this batch are pending verification.

@@ -9,6 +9,9 @@ Scope: existing 2023 Computer Science topical mapping in StudyHub. This is a par
 | 9618/11 Paper 1 | May/June 2023 | 6 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_qp_11.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_ms_11.pdf) | Not required |
 | 9618/12 Paper 1 | May/June 2023 | 7 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_qp_12.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_ms_12.pdf) | Not required |
 | 9618/13 Paper 1 | May/June 2023 | 7 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_qp_13.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_ms_13.pdf) | Not required |
+| 9618/11 Paper 1 | October/November 2023 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_qp_11.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_ms_11.pdf) | Not required |
+| 9618/12 Paper 1 | October/November 2023 | 9 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_qp_12.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_ms_12.pdf) | Not required |
+| 9618/13 Paper 1 | October/November 2023 | 9 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_qp_13.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_ms_13.pdf) | Not required |
 
 ### 9618/12 M/J/23 — Paper 1
 
@@ -29,7 +32,7 @@ Scope: existing 2023 Computer Science topical mapping in StudyHub. This is a par
 
 The current map contains only the May/June 2023 Paper 1 /12 component. The following component families are not currently represented by a 2023 CS entry in `topical-map.js`; confirm each paper exists in the catalogue before adding it:
 
-- Paper 1: O/N variants /11, /12 and /13.
+- Paper 1: all M/J and O/N variants /11, /12 and /13 have now been mapped.
 - Paper 2: M/J variants /21, /22 and /23; O/N variants /21, /22 and /23.
 
 Do not infer availability from numbering alone. For each candidate, inspect the exact QP and matching MS, plus a companion insert for Paper 2 where supplied.
@@ -50,3 +53,26 @@ Do not infer availability from numbering alone. For each candidate, inspect the 
 - Added seven topic-level mappings with exact QP source. No question wording or mark-scheme answers copied.
 
 The current May/June 2023 Paper 1 coverage is now /11 (6), /12 (7), /13 (7) = **20 question references**. Remaining 2023 gaps are October/November Paper 1 and all Paper 2 variants.
+
+
+## October/November 2023 Paper 1 variants
+
+### 9618/11 O/N/23
+
+- Checked the exact QP cover: Computer Science 9618/11, Paper 1 Theory Fundamentals, October/November 2023, 75 marks; checked matching MS cover and maximum mark 75.
+- Inspected all eight questions against the MS. Coverage: vector/bitmap graphics and compression; LAN hardware/public cloud/topology; relational database design and SQL; logic circuits; Von Neumann registers/IAS/clock speed/cores; compilers/interpreters and IDE; 3D-printer sensors/memory; two-pass assembler/instruction set/addressing/bitwise shifts.
+- Added eight topic-level mappings with exact QP source. No question wording or mark-scheme answers copied.
+
+### 9618/12 O/N/23
+
+- Checked the exact QP cover: Computer Science 9618/12, Paper 1 Theory Fundamentals, October/November 2023, 75 marks; checked matching MS cover and maximum mark 75.
+- Inspected all nine questions against the MS. Coverage: sensor/actuator embedded systems; DBMS security and normalisation; binary/BCD/two's-complement representation; logic circuits; data integrity/privacy/phishing/spyware; compression/sound sampling/bitmap size; LAN/IP/subnetting; OS utilities/ports/buses/buffers; processor instruction set and addressing modes.
+- Added nine topic-level mappings with exact QP source. No question wording or mark-scheme answers copied.
+
+### 9618/13 O/N/23
+
+- Checked the exact QP cover: Computer Science 9618/13, Paper 1 Theory Fundamentals, October/November 2023, 75 marks; checked matching MS cover and maximum mark 75.
+- Inspected all nine questions against the MS. Coverage: sound sampling; bitmap image resolution/size; public cloud/network security/relational database and verification; logic circuits; IDE/file compression/disk formatting; shareware and professional ethics; VR headset/laser printer memory/buffer/ports; data integrity/phishing/malware; Von Neumann components/registers/F-E cycle/interrupts.
+- Added nine topic-level mappings with exact QP source. No question wording or mark-scheme answers copied.
+
+The 2023 CS Paper 1 O/N coverage is now /11 (8), /12 (9), /13 (9) = **26 questions**. Together with M/J/23, all six 2023 Paper 1 variants now have **46 question references**.
