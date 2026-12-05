@@ -218,6 +218,15 @@ const server=http.createServer((req,res)=>{
   const csqp=await page.locator('.tn-result a:has-text("Open question paper")').getAttribute("href");
   check(csqp==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_qp_12.pdf","CS question paper link is the matching direct PDF");
 
+  await page.selectOption("#tn-topic","all");
+  await page.selectOption("#tn-chapter","all");
+  await page.selectOption("#tn-year","25");
+  await page.selectOption("#tn-session","s");
+  check(await page.locator(".tn-result").count()===15&&(await page.locator("#tn-question-results").textContent()).includes("9618/11/M/J/25 Q8"),"CS Paper 1 M/J 2025 shows all eight /11 questions plus seven /12 questions");
+  await page.selectOption("#tn-session","w");
+  check(await page.locator(".tn-result").count()===10&&(await page.locator("#tn-question-results").textContent()).includes("9618/11/O/N/25 Q10"),"CS Paper 1 O/N 2025 shows all ten audited /11 questions");
+
+
   await page.selectOption("#tn-year","18");
   await page.selectOption("#tn-session","s");
   check(await page.locator("#tn-legacy-note").isVisible(),"legacy Computer Science syllabus warning is visible");

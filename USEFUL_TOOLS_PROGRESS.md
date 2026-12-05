@@ -1267,3 +1267,14 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Regression assertions now cover Q1/Q2 for all four components and the O/N P3 graph-match browser check expects seven variants (31, 33–38).
 - The previous P3 browser assertion fix is already validated by successful run 47570169548 on parent commit f76d10d. This new batch is not validated until its own CI run completes.
 - This batch is committed atomically with the source, focused tests, browser test and audit. Code/audit/test batch commit: `b7df8f2911387eba881c578978cb4b0037794e09`. GitHub Actions run `47571311997` was created for this commit and was queued at the time of this checkpoint; its final result must be checked before this batch is called validated. No merge or deployment performed.
+
+
+## Verified CS Paper 1 batch — 6 December 2026
+
+- Confirmed the prior full 2025 Physics P3 inventory is mapped: F/M /33; M/J /31, /32, /33, /34, /35, /37, /38; O/N /31, /33, /34, /35, /36, /37, /38. Each component has Q1 and Q2 references using the practical-skills tree.
+- Latest full Useful Tools CI run before this batch: 47571336118 on code commit b7df8f2911387eba881c578978cb4b0037794e09, conclusion SUCCESS. All data, syntax and Playwright browser acceptance steps passed.
+- Opened and checked exact QP and matching MS covers for 9618/11 M/J 2025 and O/N 2025; inspected the numbered question content and mapped all eight M/J questions and all ten O/N questions to existing Paper 1 topic IDs.
+- Updated map, map tests, browser tests, 2025 audit and this progress ledger.
+- New expected totals: 802 references — Physics 560, Maths 187, Computer Science 55. This batch adds 18 CS P1 references.
+- CI for this new batch has not yet run. The next action is inspect its run and resolve any failures before adding another CS component.
+- No merge or deployment performed.

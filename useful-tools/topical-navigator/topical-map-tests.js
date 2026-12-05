@@ -42,7 +42,7 @@ for(const rec of map){
  }
 }
 assert.deepEqual(missingPapers,[],"all mapped paper variants exist in the ten-year catalogue: "+missingPapers.join(", "));
-assert.equal(map.length,784,"question map contains expanded verified Physics, Maths and CS slices");
+assert.equal(map.length,802,"question map contains expanded verified Physics, Maths and CS slices");
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2").every(r=>r.mappingLevel==="chapter"),"Physics P1/P2 references are chapter-level AS theory mappings");
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p3").every(r=>r.mappingLevel==="topic"),"Physics P3 references use the existing practical-skill topic tree");
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"Maths P1 topic-level mappings are present");
@@ -133,6 +133,24 @@ for(const [component,count] of [["41",8],["42",7],["43",7],["45",6]]){
 
 
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p2"&&r.year==="25"&&r.component==="21"),"Computer Science Paper 2 2025 topic mappings are present");
+
+// Computer Science 9618 Paper 1 2025 variant 11, both sessions.
+for(const [session,count,source] of [
+ ["s",8,"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_qp_11.pdf"],
+ ["w",10,"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_qp_11.pdf"]
+]){
+ const rows=map.filter(r=>r.subject==="cs"&&r.paperId==="p1"&&r.year==="25"&&r.session===session&&r.component==="11");
+ assert.equal(rows.length,count,"9618/11/"+(session==="s"?"M/J":"O/N")+"/25 has "+count+" mapped questions");
+ assert.deepEqual(rows.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),Array.from({length:count},(_,i)=>String(i+1)),"all 9618/11/"+(session==="s"?"M/J":"O/N")+"/25 questions are mapped exactly once");
+ assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source===source),"9618/11/"+(session==="s"?"M/J":"O/N")+"/25 uses topic-level mapping and exact QP source");
+}
+const csMJ11=map.filter(r=>r.subject==="cs"&&r.paperId==="p1"&&r.year==="25"&&r.session==="s"&&r.component==="11");
+assert.ok(csMJ11.find(r=>r.question==="5").topicIds.includes("9618-p1-8.3"),"M/J 9618/11 Q5 covers SQL/database language");
+assert.ok(csMJ11.find(r=>r.question==="8").topicIds.includes("9618-p1-4.3"),"M/J 9618/11 Q8 covers bit manipulation");
+const csON11=map.filter(r=>r.subject==="cs"&&r.paperId==="p1"&&r.year==="25"&&r.session==="w"&&r.component==="11");
+assert.ok(csON11.find(r=>r.question==="8").topicIds.includes("9618-p1-7.1"),"O/N 9618/11 Q8 covers ethics and ownership");
+assert.ok(csON11.find(r=>r.question==="10").topicIds.includes("9618-p1-3.1"),"O/N 9618/11 Q10 covers hardware/output devices");
+
 assert.deepEqual(Array.from(new Set(map.map(r=>r.year))).sort(),["21","23","24","25"],"question map includes only years with matching paper files in the existing catalogue");
 assert.ok(map.some(r=>r.component==="23")&&map.some(r=>r.component==="21")&&map.some(r=>r.component==="22"),"map includes all available Paper 2 variants");
 assert.ok(map.some(r=>r.component==="12"&&r.year==="25"&&r.session==="s"),"map includes verified Paper 1 multiple-choice questions");
@@ -351,4 +369,7 @@ for(const [sk,papersForSubject] of Object.entries(paperIds)){
  }
 }
 const bySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
+assert.equal(bySubject.physics,560,"Physics map total is 560");
+assert.equal(bySubject.maths,187,"Maths map total is 187");
+assert.equal(bySubject.cs,55,"Computer Science map total is 55");
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
