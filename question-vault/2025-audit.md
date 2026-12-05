@@ -1,0 +1,88 @@
+# Question Vault — 2025 Coverage Audit
+
+Status: **in progress**  
+Working branch: `vault/2025-yearly-expansion`  
+Scope: Cambridge AS components requested for StudyHub — 9709 Maths P1/P4, 9702 Physics P1/P2/P3, and 9618 Computer Science P1/P2.
+
+## Rules for adding a question reference
+
+A question-level record may be added only after all of the following are checked:
+
+1. The paper code, session, year, component and variant match the printed question-paper cover.
+2. The question number exists in that exact PDF.
+3. The syllabus topic/chapter classification is supported by the paper itself or a traceable topic index.
+4. The StudyHub question-paper link opens the matching PDF, not merely a session landing page or another component.
+5. The marking-scheme link opens the matching component's mark scheme.
+6. Any classification source is recorded. A chapter-level mapping must not be presented as an exact subtopic mapping.
+
+Do not infer that every possible variant exists. Record only components confirmed for that session. Do not invent question numbers or fill gaps by copying a different variant's mapping.
+
+## 2025 paper inventory
+
+The component lists below are the current StudyHub catalogue inventory. They are the starting checklist, not a claim that every PDF endpoint has already been individually opened and response-checked.
+
+| Subject / paper | February–March 2025 | May–June 2025 | October–November 2025 |
+|---|---|---|---|
+| Maths P1 (9709) | 12 | 11, 12, 13, 15 | 11, 12, 13, 15 |
+| Maths P4 / Mechanics 1 (9709) | 42 | 41, 42, 43, 45 | 41, 42, 43, 45 |
+| Physics P1 (9702) | 12 | 11, 12, 13, 14 | 11, 12, 13, 14 |
+| Physics P2 (9702) | 22 | 21, 22, 23, 24 | 21, 22, 23, 24 |
+| Physics P3 (9702) | 33 | 31, 32, 33, 34, 35, 37, 38 | 31, 33, 34, 35, 36, 37, 38 |
+| Computer Science P1 (9618) | No 2025 March sitting indexed | 11, 12, 13 | 11, 12, 13 |
+| Computer Science P2 (9618) | No 2025 March sitting indexed | 21, 22, 23 | 21, 22, 23 |
+
+**Variant note:** the final digit(s) in a component such as 12 or 43 identify the variant. Keep each component as its own paper record. A component absent from the catalogue must be investigated, not silently assumed to exist or not exist.
+
+## Existing 2025 question-map coverage at the start of this phase
+
+This is a baseline read from `useful-tools/topical-navigator/topical-map.js`, not newly verified work.
+
+| Subject / paper | Existing 2025 mapped components | Baseline gap |
+|---|---|---|
+| Maths P1 | M/J 12, F/M 12, O/N 12 | Other P1 variants and any missing question-level records |
+| Maths P4 | M/J 42 | Other sessions and variants |
+| Physics P1 | M/J 12, O/N 12 | Remaining variants and F/M |
+| Physics P2 | M/J 22, 23; O/N 21, 24 | Remaining variants and F/M |
+| Physics P3 | No question-level topical map | Needs a practical-skills classification model; do not force practical tasks into theory chapters |
+| Computer Science P1 | M/J 12 | Remaining M/J and O/N variants |
+| Computer Science P2 | M/J 21 | Remaining M/J and O/N variants |
+
+## 2025 execution checklist
+
+### Inventory and link validation
+- [ ] Reconcile every catalogue component against at least one independent session inventory.
+- [ ] Individually request/check each QP and MS PDF destination for the requested components.
+- [ ] Check Computer Science Paper 2 insert links where provided.
+- [ ] Record missing, withdrawn, unavailable or unconfirmed components explicitly.
+
+### Question-level mapping
+- [ ] Maths P1 — February/March, May/June, October/November; all listed variants.
+- [ ] Maths P4 — February/March, May/June, October/November; all listed variants.
+- [ ] Physics P1 — all listed sessions and variants.
+- [ ] Physics P2 — all listed sessions and variants.
+- [ ] Physics P3 — all listed sessions and variants, using practical skill tags.
+- [ ] Computer Science P1 — all listed sessions and variants.
+- [ ] Computer Science P2 — all listed sessions and variants.
+
+### Regression
+- [ ] Every map record resolves to exactly one catalogue QP/MS pair.
+- [ ] Every question number is within the question count of its source paper.
+- [ ] No duplicate subject/paper/year/session/component/question records.
+- [ ] Search, chapter filters, paper filters and result headings remain accurate.
+- [ ] Existing 2024 and earlier records remain unchanged during the 2025-only pass.
+
+## Research sources used for the initial inventory
+
+These public indexes were consulted to cross-check session/component availability. They are discovery aids; the printed PDF remains the authority for a question reference.
+
+- Physics 9702 May/June 2025 component listing: https://e2alearning.com/past-papers/caie/as-a-level/9702/2025/mj
+- Physics 9702 October/November 2025 component listing: https://www.askpapers.com/papers/9702/2025/October~November
+- Computer Science 9618 October/November 2025 component listing: https://www.askpapers.com/papers/9618/2025/October~November
+- Computer Science 9618 May/June 2025 component listing: https://papermunch.org/cambridge/a-level/computer-science-9618/may-june-2025/
+- Maths 9709 February/March 2025 component listing: https://www.grademax.org/past-papers/cambridge-a-level-mathematics/2025/feb-mar
+- Maths 9709 Pure Mathematics 1 session/variant index: https://cambridgepapers.net/cambridge-as-a-level-mathematics-9709-pure-mathematics-1-past-papers
+- Maths 9709 Mechanics session/variant index: https://cambridgepapers.net/cambridge-as-a-level-mathematics-9709-mechanics-past-papers
+
+## Important implementation note
+
+The existing catalogue uses deterministic PapaCambridge PDF filenames. Existing catalogue tests validate URL structure and filename shape, but that is not equivalent to opening every PDF. This phase must add endpoint-level validation before marking a paper link fully verified. Keep the question map and paper catalogue separate: the catalogue establishes which paper files exist; the topical map establishes which questions are mapped to syllabus areas.
