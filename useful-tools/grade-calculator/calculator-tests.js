@@ -75,7 +75,7 @@ test("June 2026 Computer Science A Level route calculates A* out of 300",()=>{
 });
 test("A Level target planner accepts A* and returns component suggestions",()=>{
  const o=calc.planTarget(route("2026-june","maths","a-9709-ax"),{"11":75,"31":70,"41":null,"51":null},"A*");
- assert.equal(o.targetGrade,"A*");assert.equal(o.targetThreshold,223);assert.ok(o.projectedTotal>=223);assert.equal(o.projectedRows.length,2);
+ assert.equal(o.targetGrade,"A*");assert.equal(o.targetThreshold,223);assert.equal(o.currentRaw,145);assert.equal(o.currentWeighted,145);assert.ok(o.projectedTotal>=223);assert.equal(o.projectedRows.length,2);
 });
 test("AS target planner rejects an A Level grade",()=>{
  assert.throws(()=>calc.planTarget(route("2026-june","maths","9709-12-42"),{"12":60,"42":null},"A*"),/grade available/);
