@@ -56,4 +56,5 @@ for(const [sk,papersForSubject] of Object.entries(paperIds)){
   assert.ok(components.length>0,"paper route has component codes");
  }
 }
-console.log("Topical Navigator data tests: 7 verified question mappings, all workload links and direct QP/MS references valid.");
+const bySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
+console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
