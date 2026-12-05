@@ -6,7 +6,7 @@ var KEY="studyhub-study-timer-v1";
 var $=function(id){return document.getElementById(id);};
 var state=loadState();
 var tickHandle=null;
-function fresh(){return {version:1,mode:"focus",theme:"cozy",notifications:false,history:[],timer:{mode:"focus",status:"idle",label:"Focus session",durationMs:25*60000,remainingMs:25*60000,deadlineAt:null,elapsedMs:0,startedAt:null}};}
+function fresh(){return {version:1,mode:"focus",theme:"cozy",notifications:false,paperSubject:"maths",paperId:"p1",history:[],timer:{mode:"focus",status:"idle",label:"Focus session",durationMs:25*60000,remainingMs:25*60000,deadlineAt:null,elapsedMs:0,startedAt:null}};}
 function validTimer(t){
  return t&&["focus","paper","stopwatch"].includes(t.mode)&&["idle","running","paused","complete"].includes(t.status)&&Number.isFinite(t.durationMs)&&t.durationMs>=0&&Number.isFinite(t.remainingMs)&&Number.isFinite(t.elapsedMs);
 }
@@ -18,6 +18,8 @@ function loadState(){
   clean.mode=["focus","paper","stopwatch"].includes(saved.mode)?saved.mode:"focus";
   clean.theme=saved.theme==="cool"?"cool":"cozy";
   clean.notifications=!!saved.notifications;
+  clean.paperSubject=DATA.subjects[saved.paperSubject]?saved.paperSubject:"maths";
+  clean.paperId=DATA.subjects[clean.paperSubject].papers.some(function(p){return p.id===saved.paperId;})?saved.paperId:DATA.subjects[clean.paperSubject].papers[0].id;
   clean.history=Array.isArray(saved.history)?saved.history.filter(function(x){return x&&Number.isFinite(x.completedAt)&&Number.isFinite(x.durationMs)&&typeof x.label==="string";}).slice(-20):[];
   clean.timer={
    mode:saved.timer.mode,status:saved.timer.status,label:String(saved.timer.label||"Study session").slice(0,120),
@@ -170,12 +172,16 @@ function selectedPaper(){
  var group=DATA.subjects[$("tm-paper-subject").value];
  return group.papers.find(function(p){return p.id===$("tm-paper-choice").value;})||group.papers[0];
 }
-function applyPaperPreset(skipConfirm){
- if(!skipConfirm&&!canReplace())return;
+function updatePaperInfo(){
  var subject=$("tm-paper-subject").value,group=DATA.subjects[subject],paper=selectedPaper();
  $("tm-paper-duration").textContent="Official duration · "+formatDuration(paper.minutes*60000);
  $("tm-paper-source").href=group.source;
  $("tm-paper-source").textContent="Cambridge "+group.code+" syllabus ("+group.syllabus+") ↗";
+}
+function applyPaperPreset(skipConfirm){
+ if(!skipConfirm&&!canReplace())return;
+ var subject=$("tm-paper-subject").value,group=DATA.subjects[subject],paper=selectedPaper();
+ state.paperSubject=subject;state.paperId=paper.id;updatePaperInfo();
  resetTimer("paper",group.code+" · "+paper.label,paper.minutes*60000);
 }
 function toggleNotification(){
@@ -197,17 +203,15 @@ $("tm-custom-apply").addEventListener("click",function(){
 });
 $("tm-start").addEventListener("click",startOrPause);
 $("tm-reset").addEventListener("click",reset);
-$("tm-paper-subject").addEventListener("change",function(){fillPaperOptions();applyPaperPreset(false);});
-$("tm-paper-choice").addEventListener("change",function(){applyPaperPreset(false);});
+$("tm-paper-subject").addEventListener("change",function(){if(!canReplace()){ $("tm-paper-subject").value=state.paperSubject;return;}state.paperSubject=this.value;state.paperId=DATA.subjects[state.paperSubject].papers[0].id;fillPaperOptions();applyPaperPreset(true);});
+$("tm-paper-choice").addEventListener("change",function(){if(!canReplace()){ $("tm-paper-choice").value=state.paperId;return;}state.paperId=this.value;applyPaperPreset(true);});
 $("tm-notify").addEventListener("change",toggleNotification);
 $("tm-theme-cozy").addEventListener("click",function(){setTheme("cozy");});
 $("tm-theme-cool").addEventListener("click",function(){setTheme("cool");});
 $("tm-history-clear").addEventListener("click",function(){if(!state.history.length)return;if(!window.confirm("Clear completed session history on this device?"))return;state.history=[];save();renderStats();});
-$("tm-custom-hours").value="0";$("tm-custom-minutes").value="25";
+$("tm-custom-hours").value=String(Math.floor((state.timer.durationMs/60000)/60));$("tm-custom-minutes").value=String(Math.floor(state.timer.durationMs/60000)%60);
 $("tm-paper-subject").innerHTML=Object.keys(DATA.subjects).map(function(k){return '<option value="'+k+'">'+escapeHtml(DATA.subjects[k].name)+'</option>';}).join("");
-$("tm-paper-subject").value="maths";fillPaperOptions();$("tm-paper-choice").value="p1";
-applyPaperPreset(true);
-state.mode="focus";resetTimer("focus","Focus session",25*60000);state.theme=state.theme||"cozy";
+$("tm-paper-subject").value=state.paperSubject;fillPaperOptions();$("tm-paper-choice").value=state.paperId;updatePaperInfo();
 if(state.timer.status==="running"&&state.timer.mode!=="stopwatch"&&state.timer.deadlineAt<=Date.now())completeCountdown();
 else render();
 tickHandle=window.setInterval(tick,250);
