@@ -5,7 +5,7 @@ if(!W||!Array.isArray(C)||!M)throw new Error("Topical Navigator data did not loa
 var $=function(id){return document.getElementById(id);};
 var componentRoutes={
  maths:{p1:["11","12","13","15"],p4:["41","42","43","45"]},
- physics:{p1:["11","12","13","14"],p2:["21","22","23","24"],p3:["31","32","33","34","35","37","38"]},
+ physics:{p1:["11","12","13","14"],p2:["21","22","23","24"],p3:["31","32","33","34","35","36","37","38"]},
  cs:{p1:["11","12","13"],p2:["21","22","23"]}
 };
 var sessionNames={s:"May / June",w:"October / November",m:"February / March"};
