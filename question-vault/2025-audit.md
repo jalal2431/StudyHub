@@ -40,6 +40,8 @@ These are confirmed direct PDF responses opened during this audit. This is a spo
 | Component | Question paper | Mark scheme | Cover/metadata match |
 |---|---|---|---|
 | 9709/12 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_12.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_ms_12.pdf) | Yes — Mathematics 9709/12, Paper 1 Pure Mathematics 1, May/June 2025 |
+| 9709/12 F/M/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m25_qp_12.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m25_ms_12.pdf) | Yes — Mathematics 9709/12, Paper 1 Pure Mathematics 1, February/March 2025 |
+| 9709/11 O/N/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_11.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_ms_11.pdf) | Yes — Mathematics 9709/11, Paper 1 Pure Mathematics 1, October/November 2025 |
 | 9702/12 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_12.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_12.pdf) | Yes — Physics 9702/12, Paper 1 Multiple Choice, May/June 2025; QP has 40 questions |
 | 9618/12 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_qp_12.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_ms_12.pdf) | Yes — Computer Science 9618/12, Paper 1 Theory Fundamentals, May/June 2025; QP has 7 numbered questions |
 
@@ -51,7 +53,7 @@ This is a baseline read from `useful-tools/topical-navigator/topical-map.js`, no
 
 | Subject / paper | Existing 2025 mapped components | Baseline gap |
 |---|---|---|
-| Maths P1 | M/J 11, 12, 13 and 15; F/M 12; O/N 12 | M/J 11, 13 and 15 are newly mapped from their printed QPs; remaining sessions/variants and any missing question-level records |
+| Maths P1 | M/J 11, 12, 13 and 15; F/M 12; O/N 11 and 12 | M/J 11, 13 and 15; F/M 12; O/N 11 newly mapped from printed QPs. Existing M/J and O/N 12 mappings still need independent re-audit; O/N 13 and 15 remain |
 | Maths P4 | M/J 42 | Other sessions and variants |
 | Physics P1 | M/J 12, O/N 12 | Remaining variants and F/M |
 | Physics P2 | M/J 22, 23; O/N 21, 24 | Remaining variants and F/M |
@@ -70,6 +72,9 @@ This is a baseline read from `useful-tools/topical-navigator/topical-map.js`, no
 ### Question-level mapping
 - [x] Maths P1 — 9709/11 M/J/25: all 10 printed questions mapped to syllabus topic IDs after reading the original QP and checking its matching MS.
 - [x] Maths P1 — 9709/13 M/J/25: all 11 printed questions mapped to syllabus topic IDs after reading the original QP and checking its matching MS.
+- [x] Maths P1 — 9709/15 M/J/25: all 10 printed questions mapped to syllabus topic IDs after reading the original QP and checking its matching MS.
+- [x] Maths P1 — 9709/12 F/M/25: all 11 printed questions mapped; exact QP and matching MS covers checked.
+- [x] Maths P1 — 9709/11 O/N/25: all 11 printed questions mapped; exact QP and matching MS covers checked.
 - [x] Maths P1 — 9709/15 M/J/25: all 10 printed questions mapped from the exact QP; matching MS and cover checked.
 - [ ] Maths P1 — remaining February/March 9709/12 and October/November variants 9709/11, /12, /13, /15; re-audit existing /12 mappings against the exact PDFs.
 - [ ] Maths P4 — February/March, May/June, October/November; all listed variants.
@@ -149,6 +154,21 @@ These public indexes are discovery aids; the printed question-paper PDF remains 
   - Q8 Differentiation
   - Q9 Functions
   - Q10 Quadratics and coordinate geometry
+
+
+### Second completed question-mapping slice
+
+**9709/12/F/M/25 — Maths Paper 1, February/March 2025**
+- Exact QP opened: [9709_m25_qp_12.pdf](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m25_qp_12.pdf). Printed cover confirms 9709/12, Paper 1 Pure Mathematics 1, February/March 2025; 11 numbered questions.
+- Exact matching MS opened: [9709_m25_ms_12.pdf](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m25_ms_12.pdf). Its cover confirms the same component/session.
+- All 11 questions mapped: Q1 quadratics; Q2 differentiation; Q3 binomial series; Q4 circular measure; Q5 arithmetic progression; Q6 coordinate geometry; Q7 trigonometry; Q8 geometric progression; Q9 differentiation and integration; Q10 differentiation and integration; Q11 functions and transformations.
+- Map source points to the exact QP URL above.
+
+**9709/11/O/N/25 — Maths Paper 1, October/November 2025, Variant 1**
+- Exact QP opened: [9709_w25_qp_11.pdf](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_11.pdf). Printed cover confirms 9709/11, Paper 1 Pure Mathematics 1, October/November 2025; 11 numbered questions.
+- Exact matching MS opened: [9709_w25_ms_11.pdf](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_ms_11.pdf). Its cover confirms the same component/session.
+- All 11 questions mapped: Q1 quadratics; Q2 trigonometry and geometric progression; Q3 binomial series; Q4 quadratics and function transformations; Q5 trigonometry; Q6 functions; Q7 circular measure and differentiation (related rates); Q8 integration; Q9 arithmetic progression; Q10 coordinate geometry; Q11 differentiation.
+- Map source points to the exact QP URL above.
 
 ## Important implementation note
 
