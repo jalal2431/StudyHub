@@ -1676,3 +1676,13 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Exact QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_qp_21.pdf
 - Exact MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_ms_21.pdf
 - Exact insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_in_21.pdf
+
+
+### 2023 CS Paper 2 /21 O/N mapping validation — 6 December 2026
+
+- Commit: `ac4e471ff3e3db5bb735dad9f172f1560db0c97d` (`feat: map 2023 CS Paper 2 variant 21`).
+- Full Useful Tools regression workflow `47579077411` completed successfully; GitHub Pages deployment `47579076187` also completed successfully for the same commit.
+- The workflow's data regression, paper-catalogue regression, topical-map/catalogue validation, Workload Manager browser acceptance, Topical Navigator browser acceptance and Study Timer browser acceptance steps all succeeded. (Calculator UI integration remains intentionally skipped by the workflow configuration.)
+- The new 9618/21 O/N/23 slice contains eight question-level mappings. The exact QP, matching MS and matching insert were checked; the insert is included in the 2023 audit table. Regression checks validate all eight question numbers, exact QP source and representative ADT/array/file classifications. Browser checks validate the eight results and ADT topic filter.
+- Current totals: **994 mapped references** — Physics 560, Maths 187, Computer Science 247. The 2023 CS P1 audit covers all six variants (46 questions); 2023 CS P2 currently has O/N /21 (8 questions) mapped.
+- Next: 2023 CS P2 remaining O/N /22 and /23, then M/J /21-/23. Exact QP/MS/insert verification required before each mapping batch.
