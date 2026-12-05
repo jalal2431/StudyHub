@@ -1405,3 +1405,15 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Live page inspection found the Useful Tools landing-card badge still said 802 after the map grew to 835. Updated that static badge to **835 mapped question references** in this follow-up commit. The Topical Navigator live page is serving the current page shell; its default Mathematics P1 view continues to show 117 verified question references. Browser acceptance validates the new CS P2 /22 behavior, but this browserless live read did not interact with the CS selectors.
 - Current mapped total remains **835** (Physics 560, Maths 187, CS 88). The badge-only correction does not change map data.
 - Next audit priority: CS Paper 2 remaining May/June /23 and October/November /21–/23 components. Verify exact QP, matching MS and any companion insert before mapping.
+
+
+### CS Paper 2 /23 M/J/25 mapping batch — 6 December 2026
+
+- Previous CS P2 /22 M/J/25 batch passed full CI run `47575929623` and Pages run `47575928648`; map regression reported 835 references, Workload Manager browser tests passed 22 checks, Topical Navigator browser tests passed 91 checks and Study Timer browser tests passed 35 checks.
+- Verified exact 9618/23 M/J/25 QP, matching MS and companion insert. All covers confirm Paper 2 Fundamental Problem-solving and Programming Skills, 75 marks; insert contains the pseudocode function/operator reference material. Inspected all seven numbered questions against the MS and insert.
+- Added seven topic-level mappings using existing Paper 2 syllabus IDs: modular programming, data types, stack/list/queue ADTs, random algorithms, file processing, testing/walkthroughs, parity and string operations, structure charts, module parameters and date processing.
+- Updated 2025 audit and Topical Navigator data/browser tests. New expected total: **842 references** — Physics 560, Maths 187, Computer Science 95. CS P2 M/J/25 now has 21 mapped questions across /21, /22 and /23 (7 each).
+- Exact QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_qp_23.pdf
+- Exact MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_ms_23.pdf
+- Exact insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_in_23.pdf
+- CI and Pages deployment for this /23 batch are pending verification.
