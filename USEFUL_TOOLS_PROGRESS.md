@@ -1593,3 +1593,15 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Exact /23 QP/MS/insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w24_qp_23.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w24_ms_23.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w24_in_23.pdf
 - Updated the Useful Tools landing badge to **947 mapped question references**.
 - CI and Pages deployment for this batch are pending verification.
+
+
+### 2024 CS Paper 2 O/N /21, /22 and /23 validation — 6 December 2026
+
+- Full Useful Tools regression workflow run `47578023156` completed successfully for commit `a6ebdab13860c7ed7ddd3650cffc08f5c57d5d72`.
+- The map test reported **947 verified references** (Physics 560, Maths 187, Computer Science 200); all direct QP/MS references passed. The 965-record paper catalogue regression passed. Workload Manager browser tests passed 22 checks, Topical Navigator browser tests passed 96 checks, and Study Timer browser tests passed 35 checks.
+- GitHub Pages deployment run `47578022535` completed successfully for the same commit.
+- A live Browserless read confirms the Useful Tools landing card displays **947 mapped question references**.
+- 2024 CS Paper 2 O/N coverage is now /21 (8), /22 (8), /23 (8) = **24 questions**. Combined with M/J/24, all six 2024 P2 variants now have 48 mapped questions.
+- All six 2024 Computer Science P1 components and all six P2 components (M/J and O/N, /11-/13 and /21-/23) are now represented at question level. The 2024 audit documents exact QP/MS/insert sources, topic coverage and the no-copying policy.
+- Current totals: **947** — Physics 560, Maths 187, Computer Science 200.
+- Next audit phase: review 2023 Computer Science mapping/source coverage, starting with the existing entries and verifying exact QP/MS/insert links before adding missing components.
