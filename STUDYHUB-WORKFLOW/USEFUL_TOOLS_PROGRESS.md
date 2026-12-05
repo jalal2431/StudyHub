@@ -557,3 +557,48 @@ Build a working topic-first navigator: Subject → paper → chapter → individ
 - Post-merge run `47554821972` passed.
 - Follow-up copy correction commit: `4a2de63b740d15102e449558b0ae76e7d18355a0` updated the Workload Manager footer to accurately say guest data is local and signed-in data syncs to the account. Its post-merge run `47554908755` passed.
 - Landing-page status correction commit: `ed77fe8d64bd26c480f3127f6812932a455962d0` marks Workload Manager as Available and advertises 85 topics, cloud sync and backup. Its push run had not appeared at the last check.
+
+
+## 13. Topical Navigator implementation checkpoint
+
+This supersedes the initial preview-only status in section 12.
+
+- Current release branch: `feature/topical-navigator-release`.
+- Current PR: https://github.com/jalal2431/StudyHub/pull/29 (draft).
+- Previous PR #28 was closed because its base branch had become dirty; PR #29 carries the same work on a fresh branch from current main.
+- The Useful Tools landing card now marks Topical Navigator as Available within the PR branch; merge only after final CI passes.
+
+### Implemented
+- Working filters: subject, syllabus paper, component, chapter, individual topic, year, session and text search.
+- Reuses `StudyHubPaperCatalogue` and the canonical Workload Manager topic tree; no duplicated paper archive.
+- Existing catalogue regression checks 965 direct QP/MS PDF component records from the 2016–2025 archive.
+- Adds **225 question references** with QP/MS links:
+  - Physics 9702: 211 chapter-level question references across available 2021, 2024 and 2025 Paper 1/2 components.
+  - Maths 9709: 7 topic-level references in May/June 2025 Paper 12 (Q1, Q2, Q3, Q8–Q11).
+  - CS 9618: 7 topic-level references in May/June 2025 Paper 12 (Q1–Q7).
+- Mapping source is stored on each record; QP/MS URLs come from the existing catalogue.
+- Unmapped topics show an explicit no-verified-match state; full-paper archive links are kept separate from topic-specific question references.
+- Pre-2021 CS 9608 is labelled legacy and never mapped to current 9618 topics.
+- A question-result handoff opens Workload Manager at the selected topic and opens Mistake Bank with the exact paper/question reference prefilled.
+- Shared catalogue JS now guards its finder-specific DOM initialization so it can also expose data to Topical Navigator.
+
+### Validation in current branch
+- Catalogue regression: 965 direct paper records.
+- Topical map test: 225 references validated against the catalogue and Workload Manager taxonomy.
+- Workload Manager browser suite: 22 checks.
+- Topical Navigator browser suite: 36 checks.
+- Workload cloud merge suite: 8 scenarios.
+- PR #29 workflow run `47557027685` was still installing Playwright at the last check; fetch its final status before marking PR ready or merging.
+
+### Coverage limitations
+- 225 mapped question references do not mean all 965 paper records are topic-mapped. The archive is larger than the current verified map.
+- Some Physics 2022–2023 component variants lack matching QP/MS records in the current catalogue; no question mappings were added for those variants.
+- Physics references are chapter-level, not exact subtopic-level. Maths and CS use topic-level mapping for the small verified slices described above.
+- Public Pages visual QA and real-account Supabase sign-in remain unverified due browser/network access limits. Workload browser tests use a mock Supabase client.
+- Do not claim complete 10-year topic mapping. Continue expanding verified batches after this initial release.
+
+### Next actions
+1. Wait for PR #29 CI run `47557027685` to finish and fix any failure.
+2. Mark PR #29 ready and merge only after all checks pass.
+3. Verify the GitHub Pages deployment when reachable.
+4. Then start Useful Tools Milestone 5: Study Timer.
