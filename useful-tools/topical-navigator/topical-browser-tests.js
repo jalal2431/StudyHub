@@ -24,11 +24,18 @@ const server=http.createServer((req,res)=>{
   await context.route(/fonts\.(googleapis|gstatic)/,route=>route.abort());
   const page=await context.newPage(),errors=[];
   page.on("pageerror",e=>errors.push(e.message));
+  await page.goto("http://127.0.0.1:"+PORT+"/index.html");
+  check(await page.locator(".links a").filter({hasText:"Past Papers"}).count()===0,"Past Papers is removed from the home-page primary navigation");
+  check(await page.locator(".past-paper-launch").count()===0,"large past-paper promotion is removed from below the subject cards");
+  await page.goto("http://127.0.0.1:"+PORT+"/useful-tools/index.html");
+  check(await page.locator(".wtcard[data-kind=\"past-papers\"]").count()===1&&await page.locator(".wtcard[data-kind=\"past-papers\"]").getAttribute("href")==="../past-papers/index.html","Past Paper Finder appears as a single Useful Tools card");
+  check(await page.locator(".wtlinks a").filter({hasText:"Past Papers"}).count()===0,"Past Papers is removed from the Useful Tools top navigation");
   await page.goto("http://127.0.0.1:"+PORT+"/useful-tools/topical-navigator/index.html");
   check((await page.title()).includes("Topical Past Paper Navigator"),"navigator page loads");
   check(await page.locator("#tn-subject option").count()===3,"all three subjects are available");
   check(await page.locator("#tn-component").count()===0,"component filter is removed");
   check(await page.locator("#tn-paper option").count()===2,"Maths P1 and Mechanics routes are available");
+  console.log("DEBUG Maths P1", {chapterOptions:await page.locator("#tn-chapter option").count(),topicHidden:await page.locator("#tn-topic").isHidden(),chapterFirst:await page.locator("#tn-chapter").locator("option").nth(1).textContent(),topicFieldHidden:await page.locator("#tn-topic").evaluate(el=>el.closest(".tn-field").hidden)});
   check(await page.locator("#tn-chapter option").count()===9&&await page.locator("#tn-topic").isHidden()&&await page.locator("#tn-chapter").locator("option").nth(1).textContent().then(t=>t.includes("Quadratics")),"Maths P1 exposes its eight syllabus areas directly as chapter choices without a duplicate topic selector");
   await page.selectOption("#tn-paper","p4");
   check(await page.locator("#tn-chapter option").count()===2&&await page.locator("#tn-topic option").count()===6,"Maths Mechanics exposes its chapter and five individual topics");
@@ -39,6 +46,8 @@ const server=http.createServer((req,res)=>{
 
   await page.selectOption("#tn-subject","physics");
   await page.selectOption("#tn-paper","p1-p2");
+  check(await page.locator("#tn-question-type").isVisible(),"Physics combined theory route exposes a question-type filter");
+  check(await page.locator("#tn-question-type option").count()===3,"Physics question-type filter offers all, MCQ and structured practice");
   check(await page.locator("#tn-chapter option").count()===12,"Physics AS theory exposes all eleven syllabus chapters");
   check(await page.locator("#tn-topic option").count()===32,"Physics AS theory exposes all 31 individual syllabus topics");
   check((await page.locator("#tn-syllabus-count").textContent()).includes("31 individual topics"),"Physics syllabus coverage count is visible");
@@ -59,6 +68,18 @@ const server=http.createServer((req,res)=>{
   check(mistakeHref.includes("questionRef="),"mistake link carries the exact question reference");
 
   check(await page.locator(".tn-result").count()===5,"Physics chapter selection returns all matching P1 and P2 questions without a component filter");
+  await page.selectOption("#tn-question-type","mcq");
+  check(await page.locator(".tn-result").count()>0&&(await page.locator("#tn-question-results").textContent()).includes("/12/")&&!((await page.locator("#tn-question-results").textContent()).includes("/22/")),"MCQ filter returns Paper 1 matches only");
+  check((await page.locator("#tn-archive-results").textContent()).includes("9702/12")&&!((await page.locator("#tn-archive-results").textContent()).includes("9702/22")),"MCQ filter also narrows the full-paper archive to Paper 1");
+  await page.selectOption("#tn-question-type","structured");
+  check(await page.locator(".tn-result").count()>0&&!((await page.locator("#tn-question-results").textContent()).includes("/12/")),"structured filter excludes Paper 1 MCQs");
+  check((await page.locator("#tn-archive-results").textContent()).includes("9702/22")&&!((await page.locator("#tn-archive-results").textContent()).includes("9702/12")),"structured filter also narrows the full-paper archive to Paper 2");
+  await page.selectOption("#tn-question-type","all");
+  check(await page.locator(".tn-result").count()===5,"All question types restores combined P1 and P2 results");
+  await page.selectOption("#tn-paper","p3");
+  check(await page.locator("#tn-question-type").isHidden(),"question-type filter is hidden for Physics practical papers");
+  await page.selectOption("#tn-paper","p1-p2");
+  check(await page.locator("#tn-question-type").isVisible(),"question-type filter returns on the combined Physics theory route");
   check((await page.locator("#tn-question-results").textContent()).includes("9702/12/M/J/25 Q1"),"Paper 1 question numbering and component are correct");
   const p1qp=await page.locator('.tn-result a:has-text("Open question paper")').first().getAttribute("href");
   check(p1qp==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_12.pdf","Paper 1 opens its own matching question paper PDF");
@@ -70,6 +91,7 @@ const server=http.createServer((req,res)=>{
   check(await page.locator(".tn-result").count()===0,"year filter removes out-of-session mapped questions");
 
   await page.selectOption("#tn-subject","maths");
+  check(await page.locator("#tn-question-type").isHidden(),"question-type filter is hidden for non-Physics subjects");
   await page.selectOption("#tn-paper","p1");
   await page.selectOption("#tn-year","25");
   await page.selectOption("#tn-session","s");

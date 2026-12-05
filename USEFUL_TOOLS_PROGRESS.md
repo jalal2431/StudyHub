@@ -4,7 +4,7 @@ Repository: jalal2431/StudyHub
 Live site: https://jalal2431.github.io/StudyHub/  
 Useful Tools: https://jalal2431.github.io/StudyHub/useful-tools/  
 Primary branch: main  
-Last updated: 5 December 2026
+Last updated: 6 December 2026
 
 This is the durable project ledger. Update it after every meaningful work session and every published milestone. Read it before resuming this work after a context change.
 
@@ -141,3 +141,14 @@ Next: implement/test a monotonic timer state machine; add custom countdown, stop
 3. Publish completed milestones directly to main only after checks.
 4. Check Actions/Pages deployment and distinguish commit, deployment and actual browser verification.
 5. Never leave the next session dependent on chat memory alone.
+
+
+## Session update — 6 December 2026
+
+Status: implementation staged on `feature/tools-navigation-physics-question-type`; not merged or deployed.
+
+- Home-page cleanup: remove the Past Papers item from the primary Home/About/Resources/Useful Tools navigation and remove the large Past Paper Finder promotional panel below the three subject cards.
+- Useful Tools landing page: add Past Paper Finder as a normal tool card, linking to the existing `/past-papers/` route. Remove Past Papers from the Useful Tools top navigation so the collection is the discovery point.
+- Topical Navigator: add a Physics-only Question Type selector on the combined AS theory route. `All` retains both Paper 1 and Paper 2; `MCQ` filters to Paper 1 component codes (11–14); `Structured` filters to Paper 2 component codes (21–24). The selector is hidden for other subjects and Physics practicals. It filters both verified question matches and the full-paper archive without changing the underlying combined paper route.
+- Added browser regression checks for the new selector, its three modes, and visibility outside Physics.
+- Pending: run the full useful-tools regression workflow and inspect the diff before asking for approval to merge. Live visual browser verification is not claimed.
