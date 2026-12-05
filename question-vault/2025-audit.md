@@ -62,6 +62,7 @@ These are confirmed direct PDF responses opened during this audit. This is a spo
 | 9702/24 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_24.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_24.pdf) | Yes — Physics 9702/24, Paper 2 AS Structured Questions, May/June 2025; QP has seven questions |
 | 9702/21 O/N/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_21.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_21.pdf) | Yes — Physics 9702/21, Paper 2 AS Structured Questions, October/November 2025; QP has six questions |
 | 9702/22 O/N/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_22.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_22.pdf) | Yes — Physics 9702/22, Paper 2 AS Structured Questions, October/November 2025; QP has six questions |
+| 9702/23 O/N/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_23.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_23.pdf) | Yes — Physics 9702/23, Paper 2 AS Structured Questions, October/November 2025; QP has six questions |
 | 9702/24 O/N/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_24.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_24.pdf) | Yes — Physics 9702/24, Paper 2 AS Structured Questions, October/November 2025; QP has six questions |
 | 9702/11 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_11.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_11.pdf) | Yes — Physics 9702/11, Paper 1 Multiple Choice, May/June 2025; QP has 40 questions |
 | 9702/12 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_12.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_12.pdf) | Yes — Physics 9702/12, Paper 1 Multiple Choice, May/June 2025; QP has 40 questions |
@@ -126,7 +127,7 @@ This is a baseline read from `useful-tools/topical-navigator/topical-map.js`, no
 - [x] Physics P2 — 9702/24 M/J/25: all seven structured questions mapped; exact QP/MS covers checked.
 - [x] Physics P2 — 9702/21 and /24 O/N/25 existing maps re-audited; exact QP/MS covers checked; O/N /24 Q1 and Q5 topic assignments corrected; direct QP sources added.
 - [x] Physics P2 — 9702/22 O/N/25: all six structured questions mapped; exact QP/MS covers checked.
-- [ ] Physics P2 — map O/N /23.
+- [x] Physics P2 — 9702/23 O/N/25: all six structured questions mapped; exact QP/MS covers checked. Physics P2 2025 is now complete for all listed sessions and variants.
 - [ ] Physics P3 — all listed sessions and variants, using practical skill tags.
 - [ ] Computer Science P1 — all listed sessions and variants.
 - [ ] Computer Science P2 — all listed sessions and variants.
@@ -536,6 +537,20 @@ These public indexes are discovery aids; the printed question-paper PDF remains 
   - Q5: LDR circuit, Kirchhoff's laws and internal resistance — chapter 10.
   - Q6: mesons, particle-antiparticle composition and decay — chapter 11.
 - Map source points to the exact QP PDF above.
+
+
+### Physics Paper 2 — 9702/23/O/N/25
+
+- Exact QP opened: [9702_w25_qp_23.pdf](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_23.pdf). Printed cover confirms Physics 9702/23, Paper 2 AS Level Structured Questions, October/November 2025; six numbered questions and 60 marks.
+- Exact matching MS opened: [9702_w25_ms_23.pdf](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_23.pdf). Cover confirms the same component/session and maximum mark 60.
+- All six mapped at chapter level. The question sequence matches the verified /21 O/N component:
+  - Q1: rocket kinematics and gravitational/kinetic energy — chapters 2 and 5.
+  - Q2: pressure, upthrust and terminal speed — chapters 1, 3 and 4.
+  - Q3: Young modulus, resistivity and spring constant — chapters 6 and 9.
+  - Q4: diffraction grating and polarisation — chapters 7 and 8.
+  - Q5: Kirchhoff's law, thermistor circuit and internal resistance — chapter 10.
+  - Q6: tritium beta decay and quark composition — chapter 11.
+- Map source points to the exact /23 QP PDF above; no /21 source URL is reused.
 
 ## Important implementation note
 
