@@ -116,7 +116,8 @@ const server=http.createServer((req,res)=>{
   check(await page.locator(".tn-result").count()===7,"Maths Mechanics 2024 has seven topic-mapped questions");
   check((await page.locator("#tn-question-results").textContent()).includes("9709/42/M/J/24 Q1"),"Mechanics question references use the correct component");
   await page.selectOption("#tn-year","25");
-  check(await page.locator(".tn-result").count()===7,"Maths Mechanics 2025 has seven topic-mapped questions");
+  const mjMechanicsText=await page.locator("#tn-question-results").textContent();
+  check(await page.locator(".tn-result").count()===28&&["9709/41/M/J/25 Q1","9709/42/M/J/25 Q1","9709/43/M/J/25 Q1","9709/45/M/J/25 Q1"].every(code=>mjMechanicsText.includes(code)),"Maths Mechanics May/June 2025 shows all 28 mapped questions across variants 41, 42, 43 and 45");
   await page.selectOption("#tn-session","m");
   check(await page.locator(".tn-result").count()===7&&(await page.locator("#tn-question-results").textContent()).includes("9709/42/F/M/25 Q1"),"Maths Mechanics February/March 2025 has seven mapped questions");
   await page.selectOption("#tn-session","s");
