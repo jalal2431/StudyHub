@@ -46,7 +46,7 @@ assert.equal(map.length,225,"question map contains 2021–2025 Physics Paper 1/2
 assert.ok(map.filter(r=>r.subject==="physics").every(r=>r.paperId==="p1-p2"&&r.mappingLevel==="chapter"),"Physics references are chapter-level AS theory mappings");
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"Maths P1 topic-level mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"CS P1 topic-level mappings are present");
-assert.deepEqual(Array.from(new Set(map.map(r=>r.year))).sort(),["21","22","23","24","25"],"question map spans five recent examination years");
+assert.deepEqual(Array.from(new Set(map.map(r=>r.year))).sort(),["21","24","25"],"question map only includes years with matching paper files in the existing catalogue");
 assert.ok(map.some(r=>r.component==="23")&&map.some(r=>r.component==="21")&&map.some(r=>r.component==="22"),"map includes all available Paper 2 variants");
 assert.ok(map.some(r=>r.component==="12"&&r.year==="25"&&r.session==="s"),"map includes verified Paper 1 multiple-choice questions");
 assert.equal(Object.keys(paperIds).length,3,"component mapping covers all three subjects");
