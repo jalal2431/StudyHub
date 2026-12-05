@@ -15,6 +15,7 @@ var records=[];
 function add(year,session,component,slug,questions){
  var source="https://pastopic.com/cambridge/physics-9702/papers/"+year+"/"+slug+"/"+component;
  questions.forEach(function(chapters,index){
+  if(!chapters)return;
   records.push({
    subject:"physics",paperId:"p1-p2",code:"9702",year:String(year).slice(-2),
    session:session,component:String(component),question:String(index+1),
@@ -35,9 +36,9 @@ add("2024","w","21","oct-nov",[[1,4],[2,3,5],[5],[6],[11],[8],[10]]);
 add("2024","w","22","oct-nov",[[1,3,4],[2,3],[4,6],[7,8],[9,10],[3,11]]);
 add("2024","w","23","oct-nov",[[2],[3,5],[4],[6],[7,8],[9,10],[11]]);
 // 2023
-add("2023","s","21","may-june",[[1],[4],[3],[4],[7,8],[9],[9,10,11]]);
+add("2023","s","21","may-june",[[1],[4],[2,3],[4],[7,8],[9],[10]]);
 add("2023","s","22","may-june",[[1],[4],[2,3,5],[6],[7,8],[9],[10],[11]]);
-add("2023","s","23","may-june",[[2],[4,6],[5],[7],[8],[9,10],[11]]);
+add("2023","s","23","may-june",[[1,2],[3,4],[3,5],[7],[9,10],[6],[11]]);
 // 2022
 add("2022","s","22","may-june",[[1],[4],[2],[3],[8],[9,10],[11]]);
 add("2022","s","23","may-june",[[1],[2,5],[2,3],[5,9],[7],[9,10],[11]]);
@@ -47,9 +48,9 @@ add("2022","w","23","oct-nov",[[1],[2,3],[4],[7],[9,10],[11]]);
 // 2021
 add("2021","s","21","may-june",[[1,4],[2,3,5],[3,4,5],[7,8],[9,10],[11]]);
 add("2021","s","22","may-june",[[1,4,6],[2,3],[2,5],[7,8],[9,10],[11]]);
-add("2021","s","23","may-june",[[4],[1,5],[1,4],[2],[7,8],[9,10],[3,11]]);
+add("2021","s","23","may-june",[[1],[2,3],[4,6],[8],[9,10],[11]]);
 add("2021","w","21","oct-nov",[[1,4],[3,5],[6],[7],[9,10],[11]]);
-add("2021","w","22","oct-nov",[[1,9],[5],[7],[8],[9,10],[3,11]]);
+add("2021","w","22","oct-nov",[[1,9],null,[5],[7],[8],[9,10],[3,11]]);
 add("2021","w","23","oct-nov",[[4],[1,5],[1,4],[2],[7,8],[9,10]]);
 var api={version:1,records:records};
 root.StudyHubTopicalQuestionMap=api;
