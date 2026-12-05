@@ -18,6 +18,34 @@ test("every advertised route has complete component metadata, route maximum and 
   thresholds.forEach((v,i)=>{assert.ok(Number.isInteger(v),s.id+" "+r.id+" missing "+prepared.grades[i]);if(i)assert.ok(thresholds[i-1]>=v,s.id+" "+r.id+" threshold order");});
  })));
 });
+test("June 2026 route catalogue contains every published AS and A Level combination",()=>{
+ const june=series("2026-june");
+ assert.equal(june.subjects.maths.routes.length,52);
+ assert.equal(june.subjects.physics.routes.length,36);
+ assert.equal(june.subjects.cs.routes.length,19);
+ [["maths",37],["physics",28],["cs",15]].forEach(([key,count])=>{
+  const routes=june.subjects[key].routes.filter(r=>r.level==="a");
+  assert.equal(routes.length,count,key+" A Level routes");
+  assert.equal(new Set(routes.map(r=>r.id)).size,count,key+" unique A Level route IDs");
+ });
+});
+test("June 2026 A Level route maxima match the official weighted maxima",()=>{
+ const june=series("2026-june");
+ const expected={maths:{two:150,other:250},physics:{two:150,other:260},cs:{two:150,other:300}};
+ Object.keys(expected).forEach(key=>june.subjects[key].routes.filter(r=>r.level==="a").forEach(r=>{
+  const max=r.components.length===2?expected[key].two:expected[key].other;
+  assert.equal(r.maxWeightedMark,max,key+" "+r.id);
+ }));
+});
+test("June 2026 standalone AS components use their published thresholds",()=>{
+ const cases=[["maths","9709-50",63],["maths","9709-58",63],["maths","9709-59",63],["physics","9702-50",59],["cs","9618-50",61]];
+ cases.forEach(([subject,id,threshold])=>{
+  const r=route("2026-june",subject,id);
+  const o=calc.calculateGrade(r,{[r.components[0]]:r.componentData[r.components[0]].rawMax});
+  assert.equal(o.weightedMaximum,75,subject+" "+id);
+  assert.equal(o.thresholds.a,threshold,subject+" "+id);
+ });
+});
 test("June 2026 Mathematics AS P1 plus Mechanics 1 calculates the published grade",()=>{
  const o=calc.calculateGrade(route("2026-june","maths","9709-12-42"),{"12":60,"42":39});
  assert.equal(o.weightedMaximum,125);assert.equal(o.syllabusTotal,99);assert.equal(o.grade,"a");
