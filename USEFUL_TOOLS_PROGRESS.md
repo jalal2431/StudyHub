@@ -1754,3 +1754,14 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 
 
 - CI correction for the 2022 CS P1 O/N mapping batch: run `47579978142` passed grade/workload and the 965-record paper catalogue regression, but topical-map/catalogue validation failed because the map test's expected CS year list still omitted 2022. The catalogue manifest already contains CS 9618 O/N/22, and the new /11-/13 references are valid. Updated the expected available-year list from 2021, 2023, 2024, 2025 to 2021–2025 inclusive. No mapping records or totals changed. Rerun full CI.
+
+
+### 2022 CS Paper 1 O/N validation — 6 December 2026
+
+- Mapping commit: `e67a486fe10432fd4532696cec879bc3c7680faa`; year-list assertion correction: `697052b3505a9c4df781035dee0f5e569629add9`.
+- Full Useful Tools regression workflow `47580056452` completed successfully; GitHub Pages deployment `47580055345` also completed successfully for the corrected commit.
+- Initial CI run `47579978142` passed grade/workload checks and the 965-record paper-catalogue regression, but the topical-map regression failed because its expected year list did not include the 2022 CS catalogue entries. Updated the assertion to include 2022; no map records or totals changed.
+- Successful rerun passed grade regression, Workload Manager syllabus and cloud merge tests, 965-record paper catalogue regression, topical-map/catalogue validation, Study Timer duration checks, Workload Manager browser acceptance, Topical Navigator browser acceptance and Study Timer browser acceptance. Calculator UI integration remains intentionally skipped by workflow configuration.
+- Live Useful Tools landing page read confirms **1063 mapped question references**.
+- 2022 CS O/N Paper 1 coverage: /11 (9), /12 (10), /13 (10) = **29 question references**. Current totals: **1063** — Physics 560, Maths 187, Computer Science 316.
+- The current paper catalogue manifest lists 2022 CS O/N/22 components /11, /12, /13 and /21, /22, /23; it does not list a 2022 M/J CS session. Next: audit 2022 O/N Paper 2 variants /21-/23 using exact QP/MS/insert sources.
