@@ -65,11 +65,27 @@ const server=http.createServer((req,res)=>{
 
   await page.selectOption("#tn-subject","maths");
   await page.selectOption("#tn-paper","p1");
+  await page.selectOption("#tn-component","12");
+  await page.selectOption("#tn-year","25");
   check((await page.locator("#tn-archive-results").textContent()).includes("9709/12"),"Maths full-paper archive is available");
-  check((await page.locator("#tn-question-results").textContent()).includes("No verified question-level matches"),"Maths topics without audited mappings remain clearly unmapped");
+  check(await page.locator(".tn-result").count()===7,"Maths 9709/12 shows its seven audited question references");
+  check((await page.locator("#tn-question-results").textContent()).includes("9709/12/M/J/25 Q1"),"Maths question reference uses the correct paper code");
+  await page.selectOption("#tn-chapter","maths-p1-1");
+  await page.selectOption("#tn-topic","9709-p1-1.3");
+  check(await page.locator(".tn-result").count()===0,"an unmapped Maths subtopic is not given guessed question matches");
 
   await page.selectOption("#tn-subject","cs");
   await page.selectOption("#tn-paper","p1");
+  await page.selectOption("#tn-component","12");
+  await page.selectOption("#tn-year","25");
+  await page.selectOption("#tn-session","s");
+  check(await page.locator(".tn-result").count()===7,"CS 9618/12 shows its seven audited question references");
+  check((await page.locator("#tn-question-results").textContent()).includes("9618/12/M/J/25 Q1"),"CS question reference uses the correct paper code");
+  await page.selectOption("#tn-topic","9618-p1-4.1");
+  check((await page.locator("#tn-question-results").textContent()).includes("9618/12/M/J/25 Q1"),"CS topic filter narrows to its mapped CPU question");
+  const csqp=await page.locator('.tn-result a:has-text("Open question paper")').getAttribute("href");
+  check(csqp==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_qp_12.pdf","CS question paper link is the matching direct PDF");
+
   await page.selectOption("#tn-year","18");
   await page.selectOption("#tn-session","s");
   check(await page.locator("#tn-legacy-note").isVisible(),"legacy Computer Science syllabus warning is visible");
