@@ -502,6 +502,12 @@ addChapterTopics("25","m","22","https://pastpapers.papacambridge.com/directories
  [1,4],[4],[2,3,5],[8],[7],[9],[11]
 ]);
 
+
+/* May/June 2025 Physics Paper 2 variant 21 — seven structured questions; exact QP/MS covers checked. */
+addChapterTopics("25","s","21","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_21.pdf",[
+ [2,5],[4,6],[5,10],[8],[7],[9,10],[11]
+]);
+
 var api={version:1,records:records};
 root.StudyHubTopicalQuestionMap=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
