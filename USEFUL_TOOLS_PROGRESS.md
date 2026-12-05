@@ -990,3 +990,37 @@ Current PR #34 remains draft, unmerged and undeployed.
 - Physics P1 2025 complete.
 - Physics P2 2025 complete.
 - Physics P3 F/M /33 and M/J /31 complete; no duplicate blocks.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P3 May/June variant 33 added)
+
+Current PR #34 remains draft, unmerged and undeployed.
+
+### Physics P3 verified components
+- F/M /33: Q1/Q2 mapped.
+- M/J /31, /32, /33: Q1/Q2 mapped for each.
+- Exact QP/MS covers checked for all four completed P3 components.
+- Q1s in these papers include the graph workflow (measurement/data collection, table, graph construction, gradient/intercept analysis).
+- Q2 skill tags were assigned per actual question: M/J /31 includes evaluation/improvements; M/J /32 includes evaluation/improvements; M/J /33 includes uncertainty/conclusions but does not receive an evaluation tag because the question does not ask for limitations/improvements.
+- All P3 records use the existing Workload Manager practical-skill topics, not theory chapters. Full details are in `question-vault/2025-audit.md`.
+
+### Current code/test totals
+- Question map: 762 records — Physics 538, Maths 187, CS 37.
+- Map tests assert exact Q1/Q2 counts, source QP URLs, topic-level mapping and selected skill tags for the completed variants.
+- Browser test checks F/M /33 measurement results and M/J /31–/33 graph-construction results.
+- Latest branch HEAD: `392b3babd3c9b75563a76442d2bd5ae8003b7ddc`.
+- Latest code/test commit: `4d0db6af12503c693a55475b73cbcfa207129612`.
+- Workflow run `47569214610` is in progress on the latest code/test commit. The preceding failure on `095e5a1d6962e911d2447b72ec40934407f9299a` was a stale expected map total from before the P3 M/J /32 and /33 records were included in tests. Inspect the latest run before claiming validation success.
+
+### Exact next actions
+1. Check run `47569214610` and inspect all map/browser tests.
+2. Continue Physics P3 M/J/25 variants 34, 35, 37 and 38.
+3. Then map Physics P3 O/N/25 variants 31, 33, 34, 35, 36, 37 and 38.
+4. Each QP/MS pair must be opened and its Q1/Q2 skills classified individually; do not assume every Q2 needs graph skills.
+5. Complete CS P1/P2 2025 after Physics P3. Do not start 2024 until all 2025 scope is reconciled.
+6. Update this file and the audit after each batch with exact SHA, CI state, counts and next variant.
+
+### Do not repeat completed work
+- Maths P1/P4 2025 complete.
+- Physics P1/P2 2025 complete for all listed variants.
+- Physics P3 F/M /33 and M/J /31, /32, /33 complete; do not duplicate.
