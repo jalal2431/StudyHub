@@ -11,6 +11,7 @@ const papers=window.StudyHubPaperCatalogue;
 const map=topical.records;
 const subject=workload.subjects;
 const seen=new Set();
+const missingPapers=[];
 const paperIds={
  maths:{p1:["11","12","13","15"],p4:["41","42","43","45"]},
  physics:{"p1-p2":["11","12","13","14","21","22","23","24"],p3:["31","32","33","34","35","36","37","38"]},
@@ -34,12 +35,13 @@ for(const rec of map){
  assert.ok(!seen.has(key),"no duplicate question mapping");
  seen.add(key);
  const sourcePaper=papers.find(p=>p.subject===rec.subject&&p.code===rec.code&&p.year===rec.year&&p.session===rec.session&&p.component===rec.component);
- assert.ok(sourcePaper,"mapped paper exists in the ten-year catalogue: "+[rec.code,rec.year,rec.session,rec.component].join("/"));
+ if(!sourcePaper){missingPapers.push([rec.code,rec.year,rec.session,rec.component].join("/"));continue;}
  assert.ok(sourcePaper.qp&&sourcePaper.ms,"mapped paper has QP and MS");
  for(const url of [sourcePaper.qp,sourcePaper.ms]){
   const u=new URL(url);assert.equal(u.protocol,"https:");assert.equal(u.hostname,"pastpapers.papacambridge.com");assert.match(u.pathname,/\.pdf$/i);
  }
 }
+assert.deepEqual(missingPapers,[],"all mapped paper variants exist in the ten-year catalogue: "+missingPapers.join(", "));
 assert.equal(map.length,273,"question map contains 2021–2025 Physics Paper 1/2 plus first Maths and CS slices");
 assert.ok(map.filter(r=>r.subject==="physics").every(r=>r.paperId==="p1-p2"&&r.mappingLevel==="chapter"),"Physics references are chapter-level AS theory mappings");
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"Maths P1 topic-level mappings are present");
