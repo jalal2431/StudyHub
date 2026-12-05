@@ -1523,3 +1523,14 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 
 
 - CI follow-up for 2024 CS Paper 1 /11 and /13 batch: run `47577215128` correctly computed the map as **881** references, but the aggregate regression assertions still expected 866 total and CS 119. Updated the expected total to 881 and Computer Science count to 134; no question-map records changed. The first failure occurred at the aggregate count before any browser tests. Rerun the full workflow.
+
+
+### 2024 CS Paper 1 /11 and /13 M/J validation — 6 December 2026
+
+- Corrected the initial stale aggregate assertion (the map correctly grew to 881 while the test still expected 866) in commit `f459ac9e2178523ffc4cc8057f4f89b091f196f2`; no question-map records changed in that correction.
+- Full Useful Tools regression workflow run `47577286590` completed successfully for commit `f459ac9e2178523ffc4cc8057f4f89b091f196f2`.
+- The map test reported **881 verified references** (Physics 560, Maths 187, Computer Science 134); all direct QP/MS checks passed. The 965-record paper catalogue regression passed. Workload Manager browser tests passed 22 checks, Topical Navigator browser tests passed 93 checks, and Study Timer browser tests passed 35 checks.
+- GitHub Pages deployment run `47577286099` completed successfully for the same commit.
+- 2024 CS Paper 1 M/J coverage is now /11 (8), /12 (8), /13 (7) = **23 question references**. The 2024 audit file records the exact QP/MS sources and remaining components to investigate.
+- Current totals: **881** — Physics 560, Maths 187, Computer Science 134.
+- Next audit target: 2024 Paper 2 May/June variants /21 and /23. Inspect exact QP, matching MS and companion inserts before adding topic-level mappings.
