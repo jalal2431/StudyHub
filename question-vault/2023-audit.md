@@ -13,6 +13,8 @@ Scope: verified 2023 Computer Science topical mapping in StudyHub. This remains 
 | 9618/12 Paper 1 | October/November 2023 | 9 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_qp_12.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_ms_12.pdf) | Not required |
 | 9618/13 Paper 1 | October/November 2023 | 9 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_qp_13.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_ms_13.pdf) | Not required |
 | 9618/21 Paper 2 | October/November 2023 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_qp_21.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_ms_21.pdf) | [Insert](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_in_21.pdf) |
+| 9618/22 Paper 2 | October/November 2023 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_qp_22.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_ms_22.pdf) | [Insert](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_in_22.pdf) |
+| 9618/23 Paper 2 | October/November 2023 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_qp_23.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_ms_23.pdf) | [Insert](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_in_23.pdf) |
 
 ### 9618/12 M/J/23 — Paper 1
 
@@ -33,7 +35,7 @@ Scope: verified 2023 Computer Science topical mapping in StudyHub. This remains 
 
 The current map includes all six 2023 Paper 1 variants and the October/November 2023 Paper 2 /21 component. Remaining components to verify are:
 
-- Paper 2: M/J variants /21, /22 and /23; O/N variants /22 and /23.
+- Paper 2: M/J variants /21, /22 and /23.
 
 Do not infer availability from numbering alone. For each candidate, inspect the exact QP and matching MS, plus a companion insert for Paper 2 where supplied.
 
@@ -95,3 +97,22 @@ The 2023 CS Paper 1 O/N coverage is now /11 (8), /12 (9), /13 (9) = **26 questio
   - Q8: text-file processing, EOF, modular procedures, message fields and string parsing
 - Added eight topic-level question references with the exact QP PDF as the classification source. The QP, MS and insert are linked from the audit; no question wording or mark-scheme answers are reproduced.
 - The verified 2023 CS Paper 2 O/N /21 slice now contains **8 questions**. The other five 2023 Paper 2 variants remain pending exact-source review.
+
+
+## 9618/22 October/November 2023 — Paper 2
+
+- Checked exact QP cover: Computer Science 9618/22, Paper 2 Fundamental Problem-solving and Programming Skills, October/November 2023, 75 marks; the paper specifies an enclosed insert.
+- Checked matching MS cover: 9618/22, October/November 2023, maximum mark 75. Checked matching insert cover and pseudocode function/operator reference content.
+- Inspected all eight numbered questions against the matching MS.
+- Topic-level classification: Q1 data types, expressions and composite records; Q2 flowcharts and conditional iteration; Q3 linked-list ADT and pointer arrays; Q4 procedure design, counters and sentinel-controlled loops; Q5 array tracing and algorithm execution; Q6 text-file creation and file modes; Q7 structure charts, parameters and module relationships; Q8 array-based routing algorithms, functions and serial message forwarding.
+- Added eight topic-level mappings with exact QP source. No question wording or mark-scheme answers copied.
+
+## 9618/23 October/November 2023 — Paper 2
+
+- Checked exact QP cover: Computer Science 9618/23, Paper 2 Fundamental Problem-solving and Programming Skills, October/November 2023, 75 marks; the paper specifies an enclosed insert.
+- Checked matching MS cover: 9618/23, October/November 2023, maximum mark 75. Checked matching insert cover and pseudocode function/operator reference content.
+- Inspected all eight numbered questions against the matching MS.
+- Topic-level classification: Q1 data types, expressions, program libraries and adaptive maintenance; Q2 array search, flowcharts and declarations; Q3 circular queue ADT; Q4 random-number generation and ascending-order validation; Q5 array/procedure trace; Q6 string-processing function and selection; Q7 structure charts, iteration, records and parameter passing; Q8 file receiving, terminator handling, character counting and message-based chat.
+- Added eight topic-level mappings with exact QP source. No question wording or mark-scheme answers copied.
+
+The O/N/23 CS Paper 2 set now covers /21 (8), /22 (8), /23 (8) = **24 question references**. The remaining 2023 CS Paper 2 work is May/June /21, /22 and /23.
