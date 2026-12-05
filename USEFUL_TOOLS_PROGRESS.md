@@ -555,3 +555,32 @@ Current PR #34 remains draft, unmerged and undeployed.
 - Maths P1 and P4 2025 are complete for the inventory variants.
 - Physics P1 F/M /12 and M/J /11, /13, /14 are complete.
 - Existing Physics /12 M/J and O/N maps are to be audited in place, not duplicated.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P1 O/N variant 11 added)
+
+Current PR #34 remains draft and unmerged.
+
+### Verified Physics P1 2025 components
+- F/M /12: 40 questions.
+- M/J /11, /13, /14: 40 questions each.
+- O/N /11: 40 questions.
+- Exact QP and matching MS covers checked for every listed component. Each question is mapped at chapter level, with exact direct QP URLs.
+- Physics P1 O/N /11 chapter mapping:
+  - Q1–3 chapter 1; Q4 chapter 4; Q5–7 chapter 2; Q8–12 chapter 3; Q13–16 chapter 4; Q17–19 chapter 5; Q20–23 chapter 6; Q24–27 chapter 7; Q28–30 chapter 8; Q31, Q33, Q36 chapter 9; Q32, Q38–40 chapter 11; Q34–35, Q37 chapter 10.
+- The existing O/N /12 chapter map already includes Q1–Q40 but still needs exact QP/MS re-audit; the browser check for O/N chapter 1 expects six results from /11 and /12.
+
+### Current code/test totals
+- Question map: 641 records — Physics 417, Maths 187, CS 37.
+- Exact map tests assert Q1–Q40 and exact QP source for Physics P1 F/M /12, M/J /11, /13, /14 and O/N /11.
+- Browser test checks O/N /11 and existing /12 chapter-1 references together.
+- Latest branch HEAD: `07b18567f1e62f42709a5b1a53c820a771d0e482`.
+- Latest code commit: `68dcb5ad9a3fa7b18df08c9ee85dce1d8ba018d9`.
+- Workflow run `47567561603` is in progress for the latest code commit. The latest audit-doc commit followed; inspect the run before claiming validation passed.
+
+### Exact next actions
+1. Check run `47567561603` and inspect map/browser logs.
+2. Continue Physics P1 O/N /13 and /14; audit existing M/J /12 and O/N /12 in place (do not duplicate).
+3. Then finish Physics P2 F/M, M/J, O/N variants; Physics P3 requires practical-skill tags.
+4. Complete CS P1/P2 2025 after Physics; do not start 2024 until the full 2025 inventory is reconciled.
+5. Keep updating this file and the audit after every batch with exact code SHA, run status, totals and next variant.
