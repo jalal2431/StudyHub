@@ -522,3 +522,38 @@ This section supersedes the earlier draft-only status in section 10.
 1. Verify post-merge CI run `47554821972`.
 2. Verify GitHub Pages deployment when the environment can reach the published URL.
 3. Then begin the next Useful Tools milestone: Topical Navigator. Keep any real-account sign-in acceptance gap documented.
+
+
+## 12. Topical Navigator — phase 4 started
+
+The Workload Manager is merged and its post-merge checks passed. The next Useful Tools milestone is now active.
+
+- Active branch: `feature/topical-navigator` (created from current `main`).
+- Existing page: `useful-tools/topical-navigator/index.html` is still a design preview; it has no working filters, question list or direct PDF actions yet.
+- Existing paper source catalogue: `past-papers/catalogue.js` and `past-papers/catalogue-tests.js`.
+- The existing catalogue already covers the 2016–2025 archive for Mathematics 9709, Physics 9702 and Computer Science (9618 from 2021 onward, legacy 9608 before 2021), across available May/June, October/November and February/March sessions. It provides direct PapaCambridge QP/MS PDF URLs and CS insert links for listed combinations. It has a tested single-source URL manifest.
+- Do not rebuild or duplicate this catalogue. Reuse `StudyHubPaperCatalogue` and `StudyHubPaperSubjects`.
+- The Workload Manager syllabus data at `useful-tools/workload-manager/workload-data.js` is the canonical current topic tree for the navigator filters. Reuse the topic IDs rather than inventing a parallel taxonomy.
+
+### Core implementation goal
+Build a working topic-first navigator: Subject → paper → chapter → individual syllabus topic → verified question references. Each question record should show the exact paper code, session, component, question number/subpart, and open the matching QP and MS PDFs. Link the selected topic back to Workload Manager progress and Mistake Bank where practical.
+
+### Important accuracy/copyright rules
+- Existing catalogue entries identify papers/components, not individual question-to-topic mappings. Do not pretend that a paper-level link is a verified topical question mapping.
+- Only add a question reference after checking the actual paper content and syllabus objective. If a mapping is uncertain, label it as unverified or leave it out.
+- Do not copy question wording, paper scans or marking-scheme content into StudyHub. Store only metadata (paper/session/component/question/subpart/topic IDs) and link to the source PDFs.
+- Aim for the user's requested large archive by reusing the existing 10-year paper catalogue, then grow the verified topic map in clearly labelled batches. Start with one subject/paper slice and expand systematically.
+
+### Current next actions
+1. Audit the existing catalogue's available sessions/components and run its regression tests before integrating it.
+2. Design a topic-map schema that joins workload topic IDs to catalogue records and exact question numbers.
+3. Build working subject/paper/chapter/topic filters and verified QP/MS links.
+4. Add tests for every mapping: topic ID exists, paper record exists, QP/MS are direct HTTPS PDFs, and question references are valid/non-empty.
+5. Add browser tests for filters, results, direct QP/MS actions and Workload Manager links.
+6. Keep the public Pages visual smoke test and real-account auth acceptance gaps documented until the browser environment can reach the deployed site.
+
+### Workload Manager post-merge follow-up
+- Main merge commit: `ebf82cae0fd6e78a29757c03efcec918c72b2088`.
+- Post-merge run `47554821972` passed.
+- Follow-up copy correction commit: `4a2de63b740d15102e449558b0ae76e7d18355a0` updated the Workload Manager footer to accurately say guest data is local and signed-in data syncs to the account. Its post-merge run `47554908755` passed.
+- Landing-page status correction commit: `ed77fe8d64bd26c480f3127f6812932a455962d0` marks Workload Manager as Available and advertises 85 topics, cloud sync and backup. Its push run had not appeared at the last check.
