@@ -55,6 +55,7 @@ These are confirmed direct PDF responses opened during this audit. This is a spo
 | 9709/15 O/N/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_15.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_ms_15.pdf) | Yes — Mathematics 9709/15, Paper 1 Pure Mathematics 1, October/November 2025 |
 | 9709/11 O/N/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_11.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_ms_11.pdf) | Yes — Mathematics 9709/11, Paper 1 Pure Mathematics 1, October/November 2025 |
 | 9702/12 F/M/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m25_qp_12.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m25_ms_12.pdf) | Yes — Physics 9702/12, Paper 1 Multiple Choice, February/March 2025; QP has 40 questions |
+| 9702/22 F/M/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m25_qp_22.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m25_ms_22.pdf) | Yes — Physics 9702/22, Paper 2 AS Structured Questions, February/March 2025; QP has seven questions |
 | 9702/11 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_11.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_11.pdf) | Yes — Physics 9702/11, Paper 1 Multiple Choice, May/June 2025; QP has 40 questions |
 | 9702/12 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_12.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_12.pdf) | Yes — Physics 9702/12, Paper 1 Multiple Choice, May/June 2025; QP has 40 questions |
 | 9702/12 O/N/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_12.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_12.pdf) | Yes — Physics 9702/12, Paper 1 Multiple Choice, October/November 2025; QP has 40 questions |
@@ -111,7 +112,8 @@ This is a baseline read from `useful-tools/topical-navigator/topical-map.js`, no
 - [x] Physics P1 — 9702/11 O/N/25: all 40 MCQs mapped to AS syllabus chapters; exact QP/MS covers checked.
 - [x] Physics P1 — 9702/13 O/N/25 and 9702/14 O/N/25: all 40 MCQs per component mapped; exact QP/MS covers checked.
 - [x] Physics P1 — existing 9702/12 M/J/25 and O/N/25 maps re-audited; incorrect chapter assignments corrected in place; exact source QP links added.
-- [ ] Physics P2 — all listed sessions and variants.
+- [x] Physics P2 — 9702/22 F/M/25: all seven structured questions mapped; exact QP/MS covers checked.
+- [ ] Physics P2 — remaining M/J and O/N variants; re-audit existing mappings in place.
 - [ ] Physics P3 — all listed sessions and variants, using practical skill tags.
 - [ ] Computer Science P1 — all listed sessions and variants.
 - [ ] Computer Science P2 — all listed sessions and variants.
@@ -429,6 +431,21 @@ These public indexes are discovery aids; the printed question-paper PDF remains 
 - Existing 40 question records retained, with corrections: Q1 weight estimate moved to forces/density/pressure (chapter 4); Q4 uncertainty in acceleration moved to physical quantities/units (chapter 1); Q8 weight definition moved to forces/density/pressure (chapter 4); Q34 charge/current moved to electricity (chapter 9). Source changed to the exact direct QP PDF.
 - QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_12.pdf
 - Matching MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_12.pdf (matching copy cover checked via XtraPapers mirror).
+
+
+### Physics Paper 2 — 9702/22/F/M/25
+
+- Exact QP opened: [9702_m25_qp_22.pdf](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m25_qp_22.pdf). Printed cover confirms Physics 9702/22, Paper 2 AS Level Structured Questions, February/March 2025; seven numbered questions.
+- Exact matching MS opened: [9702_m25_ms_22.pdf](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m25_ms_22.pdf). Cover confirms the same component/session and maximum mark 60.
+- All seven mapped at chapter level:
+  - Q1: accuracy/uncertainty and density — chapters 1 and 4.
+  - Q2: principle of moments, beam equilibrium and upthrust — chapter 4.
+  - Q3: acceleration, kinetic-energy change and force from momentum-time graph — chapters 2, 3 and 5.
+  - Q4: microwave stationary wave and nodes/antinodes — chapter 8.
+  - Q5: sound wavelength and Doppler effect — chapter 7.
+  - Q6: resistance, resistivity and drift speed — chapter 9.
+  - Q7: alpha decay and conservation — chapter 11.
+- Map source points to the exact QP PDF above.
 
 ## Important implementation note
 
