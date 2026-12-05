@@ -65,7 +65,7 @@ function renderTracker(){
    html+='<details class="wl-chapter" open><summary><span class="wl-chapter-title"><b>'+esc(ch.code)+' · '+esc(ch.title)+'</b><small>'+chItems.length+' topics · '+cc.overall+'% overall</small></span><span class="wl-chapter-progress">'+cc.overall+'%</span></summary><div class="wl-topic-list">';
    chItems.forEach(function(x){
     var t=x.topic,v=state.progress[t.id]||{coverage:false,revision:false,topical1:false,topical2:false},flags=mistakeFlags(t.id),mistakes=state.mistakes.filter(function(m){return m.topicId===t.id;}).length;
-    html+='<article class="wl-topic '+(flags>=2?"flagged":"")+'" data-topic-row="'+esc(t.id)+'"><div class="wl-topic-main"><div class="wl-topic-name"><span>'+esc(t.code)+'</span><b>'+esc(t.title)+'</b></div><div class="wl-topic-actions">'+(flags>=2?'<span class="wl-flag">Repeated conceptual mistake · revise</span>':"")+'<span class="wl-mistake-count">'+mistakes+' mistakes</span><button type="button" data-add-mistake="'+esc(t.id)+'">＋ Add mistake</button></div></div><div class="wl-checks">'+[
+    html+='<article id="wl-topic-'+esc(t.id)+'" class="wl-topic '+(flags>=2?"flagged":"")+'" data-topic-row="'+esc(t.id)+'"><div class="wl-topic-main"><div class="wl-topic-name"><span>'+esc(t.code)+'</span><b>'+esc(t.title)+'</b></div><div class="wl-topic-actions">'+(flags>=2?'<span class="wl-flag">Repeated conceptual mistake · revise</span>':"")+'<span class="wl-mistake-count">'+mistakes+' mistakes</span><button type="button" data-add-mistake="'+esc(t.id)+'">＋ Add mistake</button></div></div><div class="wl-checks">'+[
      ["coverage","Learned"],["revision","Revised"],["topical1","Topicals 1"],["topical2","Topicals 2"]
     ].map(function(pair){return '<label><input type="checkbox" data-topic="'+esc(t.id)+'" data-stage="'+pair[0]+'" '+(v[pair[0]]?"checked":"")+'><span>'+pair[1]+'</span></label>';}).join("")+'</div></article>';
    });
@@ -138,7 +138,19 @@ $("wl-export").addEventListener("click",function(){
  var url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="studyhub-workload-backup.json";a.click();URL.revokeObjectURL(url);
 });
 $("wl-mistake-topic").addEventListener("change",function(){formTopicId=this.value;});
+var launchParams=new URLSearchParams(window.location.search),launchTopic=launchParams.get("topic"),launchQuestionRef=launchParams.get("questionRef")||"";
+var launchSubject=launchParams.get("subject"),launchPaper=launchParams.get("paper");
+if(launchTopic&&TOPIC_BY_ID[launchTopic]){selectedSubject=TOPIC_BY_ID[launchTopic].subjectKey;selectedPaper=TOPIC_BY_ID[launchTopic].paper.id;}
+else if(launchSubject&&DATA.subjects[launchSubject]){selectedSubject=launchSubject;selectedPaper="all";}
 $("wl-subject").innerHTML=Object.keys(DATA.subjects).map(function(k){return '<option value="'+k+'">'+esc(DATA.subjects[k].name)+'</option>';}).join("");
-$("wl-subject").value=selectedSubject;renderPaperOptions();renderTopicSelect();updateAll();save();
+$("wl-subject").value=selectedSubject;renderPaperOptions();
+if(launchPaper&&DATA.subjects[selectedSubject].papers.some(function(p){return p.id===launchPaper;}))selectedPaper=launchPaper;
+if(launchTopic&&TOPIC_BY_ID[launchTopic]&&TOPIC_BY_ID[launchTopic].subjectKey===selectedSubject)selectedPaper=TOPIC_BY_ID[launchTopic].paper.id;
+$("wl-paper").value=selectedPaper;renderTopicSelect();updateAll();save();
+if(launchTopic&&TOPIC_BY_ID[launchTopic]){
+ var launchRow=document.getElementById("wl-topic-"+launchTopic);
+ if(launchRow){var launchDetails=launchRow.closest("details");if(launchDetails)launchDetails.open=true;launchRow.scrollIntoView({behavior:"smooth",block:"center"});}
+ if(launchParams.get("addMistake")==="1"){openMistake(launchTopic);$("wl-mistake-ref").value=launchQuestionRef;}
+}
 window.StudyHubWorkload={getState:function(){return JSON.parse(JSON.stringify(state));},replaceState:function(next){state=loadState(next);save();updateAll();},hasLocalData:function(){return Object.keys(state.progress).length>0||state.mistakes.length>0||(state.deletedMistakes||[]).length>0;},refresh:updateAll};
 })();
