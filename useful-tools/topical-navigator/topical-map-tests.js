@@ -161,6 +161,22 @@ assert.equal(physicsON25P1V1.length,40,"9702/11/O/N/25 has forty mapped MCQ ques
 assert.deepEqual(physicsON25P1V1.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),Array.from({length:40},(_,i)=>String(i+1)),"all October/November Physics P1 variant 11 questions are mapped exactly once");
 assert.ok(physicsON25P1V1.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_11.pdf"),"October/November Physics P1 variant 11 maps to the exact source QP");
 
+const physicsMJ25P1V2=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="25"&&r.session==="s"&&r.component==="12");
+assert.equal(physicsMJ25P1V2.length,40,"9702/12/M/J/25 has forty mapped MCQ questions");
+assert.deepEqual(physicsMJ25P1V2.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),Array.from({length:40},(_,i)=>String(i+1)),"all May/June Physics P1 variant 12 questions are mapped exactly once");
+assert.ok(physicsMJ25P1V2.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_12.pdf"),"May/June Physics P1 variant 12 maps to the exact source QP");
+assert.deepEqual(physicsMJ25P1V2.find(r=>r.question==="3").chapterIds,["physics-as-4"],"May/June variant 12 density question is classified under forces, density and pressure");
+assert.deepEqual(physicsMJ25P1V2.find(r=>r.question==="5").chapterIds,["physics-as-7"],"May/June variant 12 radio-wave distance question is classified under waves");
+const physicsON25P1V2=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="25"&&r.session==="w"&&r.component==="12");
+assert.equal(physicsON25P1V2.length,40,"9702/12/O/N/25 has forty mapped MCQ questions");
+assert.deepEqual(physicsON25P1V2.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),Array.from({length:40},(_,i)=>String(i+1)),"all October/November Physics P1 variant 12 questions are mapped exactly once");
+assert.ok(physicsON25P1V2.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_12.pdf"),"October/November Physics P1 variant 12 maps to the exact source QP");
+assert.deepEqual(physicsON25P1V2.find(r=>r.question==="1").chapterIds,["physics-as-4"],"October/November variant 12 weight estimate is classified under forces");
+assert.deepEqual(physicsON25P1V2.find(r=>r.question==="4").chapterIds,["physics-as-1"],"October/November variant 12 uncertainty question is classified under physical quantities");
+assert.deepEqual(physicsON25P1V2.find(r=>r.question==="8").chapterIds,["physics-as-4"],"October/November variant 12 weight definition is classified under forces");
+assert.deepEqual(physicsON25P1V2.find(r=>r.question==="34").chapterIds,["physics-as-9"],"October/November variant 12 charge/current question is classified under electricity");
+
+
 for(const component of ["13","14"]){
  const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="25"&&r.session==="w"&&r.component===component);
  assert.equal(rows.length,40,"9702/"+component+"/O/N/25 has forty mapped MCQ questions");
