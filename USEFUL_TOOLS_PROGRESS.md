@@ -1922,3 +1922,10 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
   - /12: https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_qp_12.pdf ; https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_ms_12.pdf
   - /13: https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_qp_13.pdf ; https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_ms_13.pdf
 - CI and Pages deployment for this batch are pending verification.
+
+
+### 2020 9608 Paper 1 regression correction — 6 December 2026
+
+- First workflow run for commit `d7d05ee4154ab7b6be02ddd8c93070521838c986` reached the topical-map regression after the catalogue tests passed. The map correctly included year 20, but the test's global year-set expectation still listed only 21–25.
+- Corrected the expected year set to include 20 and clarified the catalogue test summary: 965 direct-PDF component records total, comprising 959 PapaCambridge records and six verified Dynamic Papers overrides for 9608/11, /12 and /13 O/N/20.
+- No map data or catalogue links were changed in this correction. Re-running the full workflows and Pages deployment is pending.
