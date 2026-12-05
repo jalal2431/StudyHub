@@ -1087,3 +1087,35 @@ Current PR #34 remains draft, unmerged and undeployed.
 - Maths P1/P4 2025 complete.
 - Physics P1/P2 2025 complete.
 - Physics P3 F/M /33 and M/J /31–/35 complete; do not duplicate.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P3 M/J 2025 complete)
+
+Current PR #34 remains draft, unmerged and undeployed.
+
+### Physics P3 verified components
+- F/M /33: Q1/Q2 mapped.
+- M/J /31, /32, /33, /34, /35, /37, /38: Q1/Q2 mapped for each.
+- Exact QP/MS covers checked for all eight completed P3 components.
+- M/J /38 Q1 pendulum experiment uses measurement, repeated readings, table, graph and gradient/intercept analysis; Q2 steel-ball timing uses measurement, uncertainty, conclusions and evaluation/improvements.
+- All P3 records use the existing Workload Manager practical-skill tree (3 chapters, 11 topics), not Physics theory chapters.
+
+### Current code/test totals
+- Question map: 770 records — Physics 546, Maths 187, CS 37.
+- Exact map tests assert Q1/Q2 counts, exact QP URLs and P3 topic assignments for all completed variants.
+- Browser test checks graph-construction filtering across all seven M/J P3 variants (31–35, 37, 38).
+- Latest branch HEAD: `2486f19d654ff96fe9ce909bed12009e8cdafcb7`.
+- Latest code/test commit: `bde22b1293365791ef49b1f06a65026ac1999219`.
+- Workflow run `47569547732` is in progress on the latest code/test commit. The preceding failure on `0a827538d435ac0abf33bff7720799c4051d55a3` was a stale expected map total before the P3 /38 tests updated it. Inspect the latest run before claiming success.
+
+### Exact next actions
+1. Check run `47569547732` and inspect all map/browser test logs.
+2. Map Physics P3 O/N/25 variants 31, 33, 34, 35, 36, 37 and 38. Each QP/MS pair must be opened and Q1/Q2 practical skills classified individually.
+3. After Physics P3, complete CS P1/P2 2025.
+4. Do not start 2024 until all 2025 sessions, components and variants are reconciled.
+5. Update this file and the audit after each batch with exact SHA, workflow state, counts and next variant.
+
+### Do not repeat completed work
+- Maths P1/P4 2025 complete.
+- Physics P1/P2 2025 complete.
+- Physics P3 F/M /33 and all listed M/J variants complete; do not duplicate.
