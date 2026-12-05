@@ -185,6 +185,10 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-session","s");
   const csP1MJ24Text=await page.locator("#tn-question-results").textContent();
    check(await page.locator(".tn-result").count()===23&&["9618/11/M/J/24 Q8","9618/12/M/J/24 Q8","9618/13/M/J/24 Q7"].every(code=>csP1MJ24Text.includes(code)),"CS Paper 1 May/June 2024 shows all 23 audited questions across /11, /12 and /13");
+  await page.selectOption("#tn-session","w");
+  const csP1ON24Text=await page.locator("#tn-question-results").textContent();
+  check(await page.locator(".tn-result").count()===26&&["9618/11/O/N/24 Q8","9618/12/O/N/24 Q9","9618/13/O/N/24 Q9"].every(code=>csP1ON24Text.includes(code)),"CS Paper 1 October/November 2024 shows all 26 audited questions across /11, /12 and /13");
+
   await page.selectOption("#tn-paper","p2");
   check(await page.locator("#tn-chapter option").count()===5&&await page.locator("#tn-topic option").count()===13,"Computer Science Paper 2 exposes all four chapters and twelve individual topics");
   await page.selectOption("#tn-year","25");

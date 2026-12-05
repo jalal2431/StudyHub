@@ -9,6 +9,9 @@ Scope: existing 2024 Computer Science Paper 1 and Paper 2 topical mappings in St
 | 9618/11 Paper 1 | May/June 2024 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_qp_11.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_ms_11.pdf) | Not required |
 | 9618/12 Paper 1 | May/June 2024 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_qp_12.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_ms_12.pdf) | Not required |
 | 9618/13 Paper 1 | May/June 2024 | 7 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_qp_13.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_ms_13.pdf) | Not required |
+| 9618/11 Paper 1 | October/November 2024 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w24_qp_11.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w24_ms_11.pdf) | Not required |
+| 9618/12 Paper 1 | October/November 2024 | 9 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w24_qp_12.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w24_ms_12.pdf) | Not required |
+| 9618/13 Paper 1 | October/November 2024 | 9 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w24_qp_13.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w24_ms_13.pdf) | Not required |
 | 9618/21 Paper 2 | May/June 2024 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_qp_21.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_ms_21.pdf) | [Insert](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_in_21.pdf) |
 | 9618/22 Paper 2 | May/June 2024 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_qp_22.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_ms_22.pdf) | [Insert](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_in_22.pdf) |
 | 9618/23 Paper 2 | May/June 2024 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_qp_23.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_ms_23.pdf) | [Insert](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_in_23.pdf) |
@@ -35,7 +38,7 @@ Scope: existing 2024 Computer Science Paper 1 and Paper 2 topical mappings in St
 
 The current map contains only the two May/June components listed above. The following component families are not currently represented by a 2024 CS entry in `topical-map.js`; verify that each paper exists in the official catalogue before adding it:
 
-- Paper 1: O/N variants /11, /12 and /13.
+- Paper 1: all O/N variants /11, /12 and /13 have now been mapped.
 - Paper 2: O/N variants /21, /22 and /23.
 
 Do not infer availability from the numbering pattern. For each candidate, locate and inspect its exact QP and matching MS, plus an insert for Paper 2 when one is supplied.
@@ -75,3 +78,26 @@ The current May/June 2024 Paper 1 coverage is now /11 (8), /12 (8), /13 (7) = **
 - Added eight topic-level mappings with exact QP source. No question wording or mark-scheme answers copied.
 
 The current May/June 2024 Paper 2 coverage is now /21 (8), /22 (8), /23 (8) = **24 question references**. The remaining 2024 gaps are October/November variants, which must be checked against actual QP/MS availability.
+
+
+## October/November 2024 Paper 1 variants
+
+### 9618/11 O/N/24
+
+- Checked the exact QP cover: Computer Science 9618/11, Paper 1 Theory Fundamentals, October/November 2024, 75 marks; checked the matching MS cover and maximum mark 75.
+- Inspected all eight questions against the MS. Coverage: binary/hex/two's-complement/BCD; relational database design and SQL; CPU clock/control unit, cores, USB, RAM, optical media and buffering; OS file management, backup/compression, libraries and IDE; sensor-based security and logic/control; AI number-plate recognition; software licences; processor registers.
+- Added eight topic-level mappings with exact QP source. No question wording or mark-scheme answers copied.
+
+### 9618/12 O/N/24
+
+- Checked the exact QP cover: Computer Science 9618/12, Paper 1 Theory Fundamentals, October/November 2024, 75 marks; checked the matching MS cover and maximum mark 75.
+- Inspected all nine questions against the MS. Coverage: logic circuits; embedded systems and memory; Von Neumann registers, HDMI and OS process management; IDE debugging/libraries and email security; ethics/licensing/copyright; relational database design and SQL; bitmap/vector graphics; processor addressing and bit manipulation/shifts; sensor-based bridge monitoring/control.
+- Added nine topic-level mappings with exact QP source. No question wording or mark-scheme answers copied.
+
+### 9618/13 O/N/24
+
+- Checked the exact QP cover: Computer Science 9618/13, Paper 1 Theory Fundamentals, October/November 2024, 75 marks; checked the matching MS cover and maximum mark 75.
+- Inspected all nine questions against the MS. Coverage: logic circuits; DRAM buffering; automatic braking control; relational database design/normalisation/SQL/DBMS integrity; software licences and professional ethics; character sets, bitmap/vector representation, sound sampling and compression; processor instruction set/addressing/bit manipulation; hexadecimal/two's-complement/shifts; WAN transmission media, streaming, IP addressing and subnetting.
+- Added nine topic-level mappings with exact QP source. No question wording or mark-scheme answers copied.
+
+The 2024 Computer Science Paper 1 O/N coverage is now /11 (8), /12 (9), /13 (9) = **26 question references**. Together with M/J/24, all six Paper 1 components for 2024 are now mapped at question level (49 questions total).
