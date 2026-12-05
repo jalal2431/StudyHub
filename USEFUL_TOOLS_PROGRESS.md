@@ -1417,3 +1417,13 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Exact MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_ms_23.pdf
 - Exact insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_in_23.pdf
 - CI and Pages deployment for this /23 batch are pending verification.
+
+
+### CS Paper 2 /23 M/J/25 validation and 835-count badge deployment — 6 December 2026
+
+- CS P2 /23 full regression workflow run `47576152147` completed successfully for commit `b2a58dfb51b5b10025f3e71597487c88f3a0998d`.
+- The map test reported **842 verified references** (Physics 560, Maths 187, Computer Science 95); the 965-record paper catalogue regression passed. Workload Manager browser tests passed 22 checks, Topical Navigator browser tests passed 91 checks, and Study Timer browser tests passed 35 checks.
+- GitHub Pages deployment run `47576151158` completed successfully for the same commit.
+- The separate landing-card correction commit `a3639fa289004be3a5a8919cd4889a7cac49b788` deployed successfully via Pages run `47576070541`; a live Browserless read confirms the Useful Tools card now says **835 mapped question references**. The subsequent /23 deployment contains the 842 map data; the landing-card number was then stale again by seven after /23. Next follow-up should update it to **842** in the same batch as the next source mapping, rather than creating an extra badge-only commit.
+- CS P2 M/J/25 now has 21 topic-level question references across /21, /22 and /23 (7 each). Exact QP/MS/insert sources were checked for /22 and /23; the companion inserts were verified.
+- Next audit priority: CS Paper 2 O/N/25 variants /21, /22 and /23. Inspect each exact QP, matching MS and companion insert where supplied, then map and update tests/audit/progress.
