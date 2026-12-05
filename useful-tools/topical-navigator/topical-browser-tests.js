@@ -205,18 +205,18 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-year","25");
   await page.selectOption("#tn-session","s");
   await page.selectOption("#tn-topic","9618-p1-1.2a");
-  check(await page.locator(".tn-result").count()===0,"an unmapped CS graphics topic is not given guessed question matches");
+  check(await page.locator(".tn-result").count()===1&&(await page.locator("#tn-question-results").textContent()).includes("9618/11/M/J/25 Q3"),"CS graphics topic matches the audited M/J /11 bitmap question only");
   await page.selectOption("#tn-topic","all");
   await page.selectOption("#tn-chapter","all");
-  check(await page.locator(".tn-result").count()===7,"CS 9618/12 shows its seven audited question references");
+  check(await page.locator(".tn-result").count()===15&&(await page.locator("#tn-question-results").textContent()).includes("9618/11/M/J/25 Q8"),"CS Paper 1 M/J 2025 shows all 15 mapped questions across /11 and /12");
   check((await page.locator("#tn-question-results").textContent()).includes("9618/12/M/J/25 Q1"),"CS question reference uses the correct paper code");
   await page.locator("#tn-search").fill("CPU");
-  check(await page.locator(".tn-result").count()===1,"search matches mapped topic names");
+  check(await page.locator(".tn-result").count()===2&&(await page.locator("#tn-question-results").textContent()).includes("9618/11/M/J/25 Q6"),"CPU search finds both audited 2025 Paper 1 CPU questions");
   await page.locator("#tn-search").fill("");
   await page.selectOption("#tn-topic","9618-p1-4.1");
-  check((await page.locator("#tn-question-results").textContent()).includes("9618/12/M/J/25 Q1"),"CS topic filter narrows to its mapped CPU question");
+  check((await page.locator("#tn-question-results").textContent()).includes("9618/11/M/J/25 Q6")&&(await page.locator("#tn-question-results").textContent()).includes("9618/12/M/J/25 Q1"),"CS CPU topic filter narrows to both mapped CPU questions");
   const csqp=await page.locator('.tn-result a:has-text("Open question paper")').getAttribute("href");
-  check(csqp==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_qp_12.pdf","CS question paper link is the matching direct PDF");
+  check(csqp==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_qp_11.pdf","CS question paper link opens the first matching direct PDF");
 
   await page.selectOption("#tn-topic","all");
   await page.selectOption("#tn-chapter","all");

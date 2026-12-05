@@ -1287,3 +1287,13 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Updated that exact assertion from CS 37 to CS 55. No mapping records or topic assignments changed in this fix.
 - The run stopped before browser acceptance tests; full validation remains pending for the next commit.
 - Failure log: https://github.com/jalal2431/StudyHub/actions/runs/47572530094
+
+
+### CS P1 browser regression follow-up — 6 December 2026
+
+- CI run 47572590335 validated the 802-record map and all data-level checks; Workload Manager browser tests passed.
+- Topical Navigator browser acceptance then failed on assertions that predated the newly added 9618/11 M/J mapping: it expected no 1.2 Graphics result, one CPU search result, seven M/J CS P1 results, and a /12 QP link as the first result.
+- Corrected those expectations to reflect the new verified data: M/J /11 Q3 is a bitmap-graphics match; the CPU topic/search includes M/J /11 Q6 and /12 Q1; the M/J Paper 1 result count is now 15; the first component link is /11.
+- This is a test expectation correction only. No question mappings or topic assignments were changed.
+- CI run 47572590335: https://github.com/jalal2431/StudyHub/actions/runs/47572590335
+- The next run must confirm the updated browser suite and full workflow.
