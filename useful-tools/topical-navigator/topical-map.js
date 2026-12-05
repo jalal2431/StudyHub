@@ -946,6 +946,38 @@ addTopics("cs","p2","9618","23","w","23","https://pastpapers.papacambridge.com/d
  {question:8,topicIds:["9618-p2-10.1","9618-p2-10.3","9618-p2-11.1","9618-p2-11.2","9618-p2-11.3"]}
 ]);
 
+
+addTopics("cs","p2","9618","23","s","21","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_qp_21.pdf",[
+ {question:1,topicIds:["9618-p2-11.1","9618-p2-11.2","9618-p2-12.3"]},
+ {question:2,topicIds:["9618-p2-9.2","9618-p2-10.1","9618-p2-11.2"]},
+ {question:3,topicIds:["9618-p2-10.1","9618-p2-10.2","9618-p2-9.2","9618-p2-11.2"]},
+ {question:4,topicIds:["9618-p2-10.1","9618-p2-11.1","9618-p2-11.3"]},
+ {question:5,topicIds:["9618-p2-12.1","9618-p2-12.3"]},
+ {question:6,topicIds:["9618-p2-10.2","9618-p2-11.2","9618-p2-11.3"]},
+ {question:7,topicIds:["9618-p2-10.3","9618-p2-11.1","9618-p2-11.3","9618-p2-12.2"]},
+ {question:8,topicIds:["9618-p2-10.1","9618-p2-10.3","9618-p2-11.1","9618-p2-11.2","9618-p2-11.3","9618-p2-12.3"]}
+]);
+addTopics("cs","p2","9618","23","s","22","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_qp_22.pdf",[
+ {question:1,topicIds:["9618-p2-10.1","9618-p2-11.1"]},
+ {question:2,topicIds:["9618-p2-9.2","9618-p2-10.1","9618-p2-10.2","9618-p2-11.2"]},
+ {question:3,topicIds:["9618-p2-10.2","9618-p2-10.3","9618-p2-10.4","9618-p2-11.2","9618-p2-11.3"]},
+ {question:4,topicIds:["9618-p2-10.1","9618-p2-11.1","9618-p2-11.2","9618-p2-11.3"]},
+ {question:5,topicIds:["9618-p2-11.1","9618-p2-12.3"]},
+ {question:6,topicIds:["9618-p2-11.1","9618-p2-11.2","9618-p2-11.3"]},
+ {question:7,topicIds:["9618-p2-9.1","9618-p2-11.2","9618-p2-12.2"]},
+ {question:8,topicIds:["9618-p2-10.1","9618-p2-10.3","9618-p2-11.1","9618-p2-11.2","9618-p2-11.3"]}
+]);
+addTopics("cs","p2","9618","23","s","23","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_qp_23.pdf",[
+ {question:1,topicIds:["9618-p2-10.2","9618-p2-10.3","9618-p2-11.1"]},
+ {question:2,topicIds:["9618-p2-10.1","9618-p2-11.1","9618-p2-11.2","9618-p2-12.3"]},
+ {question:3,topicIds:["9618-p2-10.3","9618-p2-10.4","9618-p2-11.1","9618-p2-11.2"]},
+ {question:4,topicIds:["9618-p2-10.1","9618-p2-11.1","9618-p2-11.2","9618-p2-11.3"]},
+ {question:5,topicIds:["9618-p2-12.1","9618-p2-12.3"]},
+ {question:6,topicIds:["9618-p2-9.2","9618-p2-10.1","9618-p2-11.1","9618-p2-11.2","9618-p2-11.3","9618-p2-12.2"]},
+ {question:7,topicIds:["9618-p2-9.1","9618-p2-11.1","9618-p2-11.3","9618-p2-12.2"]},
+ {question:8,topicIds:["9618-p2-10.1","9618-p2-10.3","9618-p2-11.1","9618-p2-11.2","9618-p2-11.3","9618-p2-12.2"]}
+]);
+
 var api={version:1,records:records};
 root.StudyHubTopicalQuestionMap=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;

@@ -1710,3 +1710,17 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - The live Useful Tools landing page was read after deployment and confirms **1010 mapped question references**.
 - Current totals: **1010** — Physics 560, Maths 187, Computer Science 263. 2023 CS Paper 2 O/N is now complete at /21-/23 (24 question references); M/J /21-/23 remains pending.
 - Next audit batch: 2023 CS Paper 2 May/June /21, /22 and /23. Verify exact QP/MS/insert before mapping.
+
+
+### 2023 CS Paper 2 /21, /22 and /23 M/J mapping batch — 6 December 2026
+
+- Previous 2023 CS Paper 2 O/N /22 and /23 batch: commit `c5efe14f84f895d5998858579f2ea72330cbca86`; CI `47579306396` and Pages `47579305951` succeeded. Data, catalogue, topical-map/catalogue, Workload Manager, Topical Navigator and Study Timer checks passed. Live Useful Tools landing page confirmed 1010 mapped references.
+- Verified exact 9618/21, /22 and /23 M/J/23 QP and matching MS. All covers confirm Paper 2 Fundamental Problem-solving and Programming Skills, 75 marks. Verified each matching insert cover and pseudocode reference material. Inspected all eight numbered questions in each paper against the corresponding MS.
+- Added 24 topic-level references: /21 covers IDE/debugging and Boolean logic, flowcharts/date types, records and array processing, string replacement, lifecycle/testing, 2D sample arrays, decomposition/structure charts and text-file validation; /22 covers constants/types, date functions and arrays, circular queue/file processing, string functions, debugging, procedure constructs, abstraction/state diagrams and file validation; /23 covers multidimensional arrays/file I/O, date validation, stack ADT/file output, string generation, testing/maintenance, digit algorithms/modular functions, abstraction/structure charts and text-file transformation/reporting.
+- Added data regression assertions for all question numbers, exact QP sources and representative record/ADT/file/algorithm classifications. Added browser acceptance checks for all 24 M/J Paper 2 results and the queue/stack ADT topic filter.
+- Updated `question-vault/2023-audit.md` with exact QP/MS/insert links and question-level coverage notes. Updated landing badge to **1034 mapped question references**.
+- New expected totals: **1034** — Physics 560, Maths 187, Computer Science 287. 2023 CS P2 M/J now has /21-/23 (8 questions each) = 24; with O/N, all six 2023 P2 variants have **48 questions**. Combined 2023 CS P1 (46) and P2 (48) = **94 question references**.
+- Exact /21 QP/MS/insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_qp_21.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_ms_21.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_in_21.pdf
+- Exact /22 QP/MS/insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_qp_22.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_ms_22.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_in_22.pdf
+- Exact /23 QP/MS/insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_qp_23.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_ms_23.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_in_23.pdf
+- CI and Pages for this batch are pending verification.

@@ -15,6 +15,9 @@ Scope: verified 2023 Computer Science topical mapping in StudyHub. This remains 
 | 9618/21 Paper 2 | October/November 2023 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_qp_21.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_ms_21.pdf) | [Insert](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_in_21.pdf) |
 | 9618/22 Paper 2 | October/November 2023 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_qp_22.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_ms_22.pdf) | [Insert](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_in_22.pdf) |
 | 9618/23 Paper 2 | October/November 2023 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_qp_23.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_ms_23.pdf) | [Insert](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_in_23.pdf) |
+| 9618/21 Paper 2 | May/June 2023 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_qp_21.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_ms_21.pdf) | [Insert](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_in_21.pdf) |
+| 9618/22 Paper 2 | May/June 2023 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_qp_22.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_ms_22.pdf) | [Insert](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_in_22.pdf) |
+| 9618/23 Paper 2 | May/June 2023 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_qp_23.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_ms_23.pdf) | [Insert](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_in_23.pdf) |
 
 ### 9618/12 M/J/23 — Paper 1
 
@@ -35,7 +38,7 @@ Scope: verified 2023 Computer Science topical mapping in StudyHub. This remains 
 
 The current map includes all six 2023 Paper 1 variants and the October/November 2023 Paper 2 /21 component. Remaining components to verify are:
 
-- Paper 2: M/J variants /21, /22 and /23.
+- Paper 2: all M/J and O/N variants /21, /22 and /23 have now been mapped.
 
 Do not infer availability from numbering alone. For each candidate, inspect the exact QP and matching MS, plus a companion insert for Paper 2 where supplied.
 
@@ -116,3 +119,30 @@ The 2023 CS Paper 1 O/N coverage is now /11 (8), /12 (9), /13 (9) = **26 questio
 - Added eight topic-level mappings with exact QP source. No question wording or mark-scheme answers copied.
 
 The O/N/23 CS Paper 2 set now covers /21 (8), /22 (8), /23 (8) = **24 question references**. The remaining 2023 CS Paper 2 work is May/June /21, /22 and /23.
+
+
+## 9618/21 May/June 2023 — Paper 2
+
+- Checked exact QP cover: Computer Science 9618/21, Paper 2 Fundamental Problem-solving and Programming Skills, May/June 2023, 75 marks; the paper specifies an enclosed insert.
+- Checked matching MS cover: 9618/21, May/June 2023, maximum mark 75. Checked matching insert cover and pseudocode function/operator reference content.
+- Inspected all eight numbered questions against the matching MS.
+- Topic-level classification: Q1 IDE debugging, expression evaluation and Boolean logic; Q2 flowcharts, string generation and date data types; Q3 records, arrays of records and stepwise-refined points algorithms; Q4 string replacement function; Q5 development lifecycle selection and beta testing; Q6 2D arrays, sample processing and averages; Q7 decomposition, structure charts and file-based overdue-book processing; Q8 text-file record validation, supplier-code checks and efficient searching.
+- Added eight topic-level mappings with exact QP source. No question wording or mark-scheme answers copied.
+
+## 9618/22 May/June 2023 — Paper 2
+
+- Checked exact QP cover: Computer Science 9618/22, Paper 2 Fundamental Problem-solving and Programming Skills, May/June 2023, 75 marks; the paper specifies an enclosed insert.
+- Checked matching MS cover: 9618/22, May/June 2023, maximum mark 75. Checked matching insert cover and pseudocode function/operator reference content.
+- Inspected all eight numbered questions against the matching MS.
+- Topic-level classification: Q1 constants, pseudocode conventions and data types; Q2 date functions and a day-name array; Q3 circular queue ADT and file-to-queue processing; Q4 string/character counting function; Q5 parameter passing, debugging and IDE/compiler behaviour; Q6 procedure design with nested output/iteration; Q7 abstraction and PIN state-transition diagrams; Q8 file-record validation and string parsing.
+- Added eight topic-level mappings with exact QP source. No question wording or mark-scheme answers copied.
+
+## 9618/23 May/June 2023 — Paper 2
+
+- Checked exact QP cover: Computer Science 9618/23, Paper 2 Fundamental Problem-solving and Programming Skills, May/June 2023, 75 marks; the paper specifies an enclosed insert.
+- Checked matching MS cover: 9618/23, May/June 2023, maximum mark 75. Checked matching insert cover and pseudocode function/operator reference content.
+- Inspected all eight numbered questions against the matching MS.
+- Topic-level classification: Q1 multidimensional arrays and file I/O; Q2 date validation and date functions; Q3 stack ADT and stack-to-file processing; Q4 string generation function; Q5 walkthrough testing and maintenance; Q6 algorithm design, digit extraction and modular function interfaces; Q7 abstraction, structure charts and modular design; Q8 text-file transformation, supplier-code replacement and report generation.
+- Added eight topic-level mappings with exact QP source. No question wording or mark-scheme answers copied.
+
+The M/J/23 CS Paper 2 set now covers /21 (8), /22 (8), /23 (8) = **24 question references**. Combined with O/N/23, all six 2023 CS Paper 2 variants now have **48 question references**.
