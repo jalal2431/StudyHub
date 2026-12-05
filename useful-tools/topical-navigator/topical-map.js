@@ -26,7 +26,7 @@ function add(year,session,component,slug,questions,sourceOverride){
 }
 // 2025
 add("2025","w","24","oct-nov",[[2],[4],[5,6],[7,8],[9,10],[11]]);
-add("2025","s","22","may-june",[[1,2,5],[4],[7,8],[3],[6],[9,10],[11]]);
+add("2025","s","22","may-june",[[1,2,5],[4],[7,8],[3,5],[6],[9,10],[11]],"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_22.pdf");
 add("2025","s","23","may-june",[[2],[4,6],[5],[3,5],[7],[8],[9,10],[11]]);
 add("2025","w","21","oct-nov",[[2,5],[1,3,4],[6,9],[7,8],[10],[11]]);
 // February/March 2025 Physics Paper 1, component 12 (40 questions).
