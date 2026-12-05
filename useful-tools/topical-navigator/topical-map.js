@@ -596,6 +596,13 @@ addTopics("physics","p3","9702","25","w","33","https://pastpapers.papacambridge.
  {question:2,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3"]}
 ]);
 
+
+/* October/November 2025 Physics Paper 3 variant 34 — two practical questions mapped to P3 topics. */
+addTopics("physics","p3","9702","25","w","34","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_34.pdf",[
+ {question:1,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"]},
+ {question:2,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3"]}
+]);
+
 var api={version:1,records:records};
 root.StudyHubTopicalQuestionMap=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
