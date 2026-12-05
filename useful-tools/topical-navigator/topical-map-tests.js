@@ -377,5 +377,5 @@ for(const [sk,papersForSubject] of Object.entries(paperIds)){
 const bySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
 assert.equal(bySubject.physics,560,"Physics map total is 560");
 assert.equal(bySubject.maths,187,"Maths map total is 187");
-assert.equal(bySubject.cs,55,"Computer Science map total is 55");
+assert.equal(bySubject.cs,62,"Computer Science map total is 62");
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
