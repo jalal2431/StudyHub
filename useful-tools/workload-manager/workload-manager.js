@@ -34,7 +34,7 @@ function getItems(subjectKey,paperId){
 }
 function counts(items){
  var c={coverage:0,revision:0,topical1:0,topical2:0,total:items.length};
- items.forEach(function(x){var p=progressFor(x.topic.id);Object.keys(c).filter(function(k){return k!=="total";}).forEach(function(k){if(p[k])c[k]++;});});
+ items.forEach(function(x){var p=state.progress[x.topic.id]||{coverage:false,revision:false,topical1:false,topical2:false};Object.keys(c).filter(function(k){return k!=="total";}).forEach(function(k){if(p[k])c[k]++;});});
  c.overall=c.total?Math.round(((c.coverage+c.revision+c.topical1+c.topical2)/(c.total*4))*100):0;
  return c;
 }
@@ -64,7 +64,7 @@ function renderTracker(){
    var chItems=pItems.filter(function(x){return x.chapter.id===ch.id;}),cc=counts(chItems);
    html+='<details class="wl-chapter" open><summary><span class="wl-chapter-title"><b>'+esc(ch.code)+' · '+esc(ch.title)+'</b><small>'+chItems.length+' topics · '+cc.overall+'% overall</small></span><span class="wl-chapter-progress">'+cc.overall+'%</span></summary><div class="wl-topic-list">';
    chItems.forEach(function(x){
-    var t=x.topic,v=progressFor(t.id),flags=mistakeFlags(t.id),mistakes=state.mistakes.filter(function(m){return m.topicId===t.id;}).length;
+    var t=x.topic,v=state.progress[t.id]||{coverage:false,revision:false,topical1:false,topical2:false},flags=mistakeFlags(t.id),mistakes=state.mistakes.filter(function(m){return m.topicId===t.id;}).length;
     html+='<article class="wl-topic '+(flags>=2?"flagged":"")+'" data-topic-row="'+esc(t.id)+'"><div class="wl-topic-main"><div class="wl-topic-name"><span>'+esc(t.code)+'</span><b>'+esc(t.title)+'</b></div><div class="wl-topic-actions">'+(flags>=2?'<span class="wl-flag">Repeated conceptual mistake · revise</span>':"")+'<span class="wl-mistake-count">'+mistakes+' mistakes</span><button type="button" data-add-mistake="'+esc(t.id)+'">＋ Add mistake</button></div></div><div class="wl-checks">'+[
      ["coverage","Learned"],["revision","Revised"],["topical1","Topicals 1"],["topical2","Topicals 2"]
     ].map(function(pair){return '<label><input type="checkbox" data-topic="'+esc(t.id)+'" data-stage="'+pair[0]+'" '+(v[pair[0]]?"checked":"")+'><span>'+pair[1]+'</span></label>';}).join("")+'</div></article>';
