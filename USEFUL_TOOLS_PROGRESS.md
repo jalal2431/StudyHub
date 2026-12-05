@@ -1440,3 +1440,13 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Exact MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_ms_21.pdf
 - Exact insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_in_21.pdf
 - CI and Pages deployment for this /21 batch are pending verification.
+
+
+### CS Paper 2 /21 O/N/25 validation — 6 December 2026
+
+- Full Useful Tools regression workflow run `47576390635` completed successfully for commit `902e6bbc54636255df1261810f7ea59dd183bab8`.
+- The map test reported **850 verified references** (Physics 560, Maths 187, Computer Science 103); the 965-record paper catalogue regression passed. Workload Manager browser tests passed 22 checks, Topical Navigator browser tests passed 92 checks, and Study Timer browser tests passed 35 checks.
+- GitHub Pages deployment run `47576389716` completed successfully for the same commit.
+- A live Browserless read confirms the Useful Tools landing card now displays **850 mapped question references**.
+- CS P2 O/N/25 variant /21 now has eight topic-level question references; the exact QP, matching MS and companion insert were checked.
+- Next audit priority: CS Paper 2 O/N/25 variants /22 and /23. Inspect each exact QP, matching MS and companion insert where supplied, then map and update tests/audit/progress.
