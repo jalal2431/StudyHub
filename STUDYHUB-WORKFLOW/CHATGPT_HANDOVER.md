@@ -1399,3 +1399,22 @@ These are separate unfinished workstreams and should remain until separately rev
 - Next: audit catalogue tests and coverage, define topic-question mapping schema, implement filters/results, add mapping validation and Playwright tests. Start with a verified slice, then scale across the existing archive.
 - Public Pages smoke test and real-account auth acceptance remain unverified due Browser Use credits and environment network restrictions. Do not claim them passed.
 - Keep all work in Useful Tools. Do not drift into CS learning-area changes.
+
+
+## Latest handover — Topical Navigator PR #29
+
+- Workload Manager + Mistake Bank is merged to main; live Supabase schema and RLS are already applied.
+- Topical Navigator is now implemented on `feature/topical-navigator-release`.
+- PR #29: https://github.com/jalal2431/StudyHub/pull/29 (draft).
+- PR #28 was closed as superseded because its base had become dirty. Review PR #29.
+- The page has subject/paper/component/chapter/topic/year/session/search filters and separate QP/MS actions.
+- Reuses `past-papers/catalogue.js` and `useful-tools/workload-manager/workload-data.js`.
+- Existing paper catalogue regression validates 965 direct QP/MS component records (2016–2025).
+- 225 question refs: Physics 211 chapter-level (available 2021, 2024, 2025 P1/P2 components); Maths 7 topic-level (9709/12/M/J/25 Q1,2,3,8,9,10,11); CS 7 topic-level (9618/12/M/J/25 Q1–7).
+- Physics chapter mappings source Pastopic; Maths Paperstreak; CS PrepWithTee. QP/MS links remain from the StudyHub catalogue. Only metadata is stored, no question text.
+- Unmapped topics remain visibly unmapped. Full-paper archive is separate. Pre-2021 9608 CS is labelled legacy.
+- Handoff from topical question to Workload Manager/Mistake Bank is implemented and browser-tested.
+- CI run `47557027685` was in Playwright install at last check; wait for completion.
+- Browser suites: 22 Workload Manager checks and 36 Topical Navigator checks; merge logic 8 scenarios. Catalogue tests check 965 records.
+- Public Pages visual QA and real-account sign-in remain unverified; Workload browser suite uses mocked Supabase. Do not claim full live acceptance.
+- Next: finish CI, merge PR #29, verify Pages if possible, then Milestone 5 Study Timer.
