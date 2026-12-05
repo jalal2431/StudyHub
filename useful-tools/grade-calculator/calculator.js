@@ -25,6 +25,7 @@ function mapRows(route,components){
 function calculateGrade(route,marks){
  var result=Engine.evaluate(route.engineSubject,route.engineRoute,marks||{});
  if(!result.ok)throw new Error(result.error);
+ if(!result.complete)throw new Error("Enter a mark for every selected component before calculating your grade.");
  var rows=mapRows(route,result.components);
  var rawSum=result.components.reduce(function(n,row){return n+(row.raw===null?0:row.raw);},0);
  var rawMaximum=result.components.reduce(function(n,row){return n+row.maxRaw;},0);
