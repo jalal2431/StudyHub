@@ -152,3 +152,8 @@ Status: implementation staged on `feature/tools-navigation-physics-question-type
 - Topical Navigator: add a Physics-only Question Type selector on the combined AS theory route. `All` retains both Paper 1 and Paper 2; `MCQ` filters to Paper 1 component codes (11–14); `Structured` filters to Paper 2 component codes (21–24). The selector is hidden for other subjects and Physics practicals. It filters both verified question matches and the full-paper archive without changing the underlying combined paper route.
 - Added browser regression checks for the new selector, its three modes, and visibility outside Physics.
 - Pending: run the full useful-tools regression workflow and inspect the diff before asking for approval to merge. Live visual browser verification is not claimed.
+
+
+## Follow-up fix — 6 December 2026
+
+PR #32 was merged to `main` (merge commit `6fcf8f18706b75aca51cdfd11c4c7c036242c783`). The first Playwright run then exposed a pre-existing CSS interaction: `.tn-field { display:flex }` overrode the browser's default `[hidden]` rendering, so hidden topic/question-type fields remained visible. A fix branch adds an explicit `.tn-field[hidden]{display:none}` rule and removes temporary diagnostic output from the browser test. Validate the fix before publishing it; no further merge is authorized without explicit approval.
