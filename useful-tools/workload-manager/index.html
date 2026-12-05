@@ -48,6 +48,21 @@
    </svg>
   </div>
  </section>
+ <section class="wl-account-panel" aria-labelledby="wl-account-title">
+  <div class="wl-account-copy"><span class="wl-eyebrow">CLOUD PROGRESS</span><h2 id="wl-account-title">Keep your preparation in sync.</h2><p>Use your existing StudyHub account to access this tracker and Mistake Bank on another device. Guest progress stays on this browser until you sign in.</p></div>
+  <div id="wl-account-guest" class="wl-account-guest">
+   <form id="wl-auth-signin" class="wl-auth-form">
+    <label for="wl-auth-email">Email address</label><input id="wl-auth-email" type="email" autocomplete="email" required placeholder="you@example.com">
+    <label for="wl-auth-password">Password</label><input id="wl-auth-password" type="password" autocomplete="current-password" required minlength="8" placeholder="Your StudyHub password">
+    <div class="wl-auth-actions"><button id="wl-auth-login" class="wl-btn primary" type="submit">Log in</button><button id="wl-auth-signup" class="wl-btn" type="button">Create account</button></div>
+   </form>
+  </div>
+  <div id="wl-account-user" class="wl-account-user" hidden>
+   <p>Signed in as <strong id="wl-account-email"></strong></p>
+   <div class="wl-auth-actions"><button id="wl-cloud-retry" class="wl-btn" type="button">Sync now</button><button id="wl-auth-signout" class="wl-btn" type="button">Sign out</button></div>
+  </div>
+  <p id="wl-cloud-status" class="wl-cloud-status" role="status" aria-live="polite">Checking cloud availability…</p>
+ </section>
  <div class="wl-top-actions">
   <button id="wl-print" type="button">Print syllabus checklist</button>
   <button id="wl-export" type="button">Export progress backup</button>
@@ -101,7 +116,10 @@
 </main>
 <footer class="wtfooter"><span>Workload Manager &amp; Mistake Bank · Cambridge AS</span><a href="../index.html">← All Useful Tools</a></footer>
 </div>
-<script src="workload-data.js"></script>
-<script src="workload-manager.js"></script>
+<script defer src="../../config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script defer src="workload-data.js"></script>
+<script defer src="workload-manager.js"></script>
+<script defer src="workload-sync.js"></script>
 </body>
 </html>
