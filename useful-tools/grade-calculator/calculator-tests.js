@@ -125,13 +125,15 @@ test("November 2025 Physics practical 34 uses its specific weighting and thresho
 test("November 2025 Computer Science thresholds are series-specific",()=>{
  const r=route("2025-november","cs","9618-12-22");assert.equal(r.thresholds.a,95);assert.equal(r.thresholds.c,64);
 });
-test("March 2026 Mathematics AS routes are available",()=>{
- const s=series("2026-march");assert.equal(s.subjects.maths.routes.length,3);
- assert.equal(s.subjects.maths.routes.find(r=>r.id==="9709-12-42").thresholds.a,111);
+test("March 2026 Mathematics AS routes remain available alongside A Level routes",()=>{
+ const s=series("2026-march"),as=s.subjects.maths.routes.filter(r=>r.level!=="a");
+ assert.equal(as.length,3);
+ assert.equal(as.find(r=>r.id==="9709-12-42").thresholds.a,111);
 });
-test("March 2026 Physics exposes its published AS route and no CS route",()=>{
- const s=series("2026-march");assert.equal(s.subjects.physics.routes.length,1);
- assert.equal(s.subjects.physics.routes[0].thresholds.a,102);assert.equal(s.subjects.cs,undefined);
+test("March 2026 Physics AS route remains available alongside A Level routes",()=>{
+ const s=series("2026-march"),as=s.subjects.physics.routes.filter(r=>r.level!=="a");
+ assert.equal(as.length,1);
+ assert.equal(as[0].thresholds.a,102);assert.equal(s.subjects.cs,undefined);
 });
 test("June 2026 Mathematics A Level linear route calculates A* out of 250",()=>{
  const o=calc.calculateGrade(route("2026-june","maths","a-9709-ax"),{"11":75,"31":75,"41":50,"51":50});
