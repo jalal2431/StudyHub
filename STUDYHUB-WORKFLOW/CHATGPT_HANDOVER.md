@@ -1449,3 +1449,17 @@ These are separate unfinished workstreams and should remain until separately rev
 - Topical Navigator: 965 direct QP/MS paper records and 225 verified question mappings (Physics 211, Maths 7, CS 7). It labels chapter-level mappings and unmapped topics honestly.
 - Public Pages visual QA remains unverified because the environment cannot access the Pages URL; Browser Use previously lacked credits and container networking is blocked. Real-account Supabase sign-in/cross-device sync also remains unverified.
 - Final Useful Tools implementation roadmap is complete. Next: final end-to-end QA when reachable and continue verified question mapping. Do not invent another phase or claim the live site was visually checked.
+
+
+## Latest handover — topical question bank expansion branch
+
+- Active branch: `feature/topical-question-bank-expansion`.
+- Latest checkpoint commit: `85fbd9ebd381fbaa3dd28ccc6c8c94ee3dc53107`.
+- Topical Navigator release PR #29 remains merged; production remains at 225 mapped question references until the expansion PR is merged.
+- New branch expands the internal map to 284 references: Physics 217 chapter-level, Maths 46 topic-level, CS 21 topic-level.
+- Added Maths P1 component 12 mappings for M/J 2023–2025, Maths Mechanics component 42 mappings for M/J 2024–2025, CS P1 component 12 mappings for M/J 2023 and 2025, CS P2 component 21 for M/J 2025, and Physics 9702/24/O/N/25.
+- Workload syllabus data contains Maths, Physics and CS topics. Visible syllabus coverage counts and Playwright tests have been added for Maths P1/Mechanics, Physics AS theory, CS P1/P2.
+- Added separately labelled external topical-bank links: Maths PrepWithTee (4,900), Physics Pastopic (2,372 total / 1,931 AS), CS PrepWithTee (2,385). These are not counted as StudyHub's own verified mappings.
+- CI path filters now include topical-navigator, study-timer and paper catalogue files on pull requests.
+- Browser Use cloud run cannot start due insufficient credits; Browserless search works, but direct Pastopic reads may hit its Vercel security checkpoint. Playwright CI is the current route for interaction tests.
+- Next: open draft PR, wait for CI, fix all failures, then review before merge. Do not publish this branch until checks pass. Keep public Pages visual QA and real Supabase sign-in/cross-device sync marked unverified.
