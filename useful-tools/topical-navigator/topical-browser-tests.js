@@ -41,7 +41,7 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-paper","p1");
   check((await page.locator("#tn-syllabus-count").textContent()).includes("8 syllabus topics"),"selected syllabus coverage count is visible");
   check(await page.locator(".tn-archive-card").count()>0,"ten-year paper catalogue populates full-paper archive");
-  check(await page.locator(".tn-result").count()===53,"default Maths P1 shows mapped questions across all four audited 2023–2025 sessions");
+  check(await page.locator(".tn-result").count()===84,"default Maths P1 shows all mapped questions across the audited 2023–2025 sessions, including the three newly mapped 2025 variants");
 
   await page.selectOption("#tn-subject","physics");
   check(await page.locator("#tn-paper option").count()===3,"Physics offers Paper 1, Paper 2 and Paper 3 directly in the Paper selector");
