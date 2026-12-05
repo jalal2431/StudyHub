@@ -1345,3 +1345,13 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Next full CI must validate the 809-record map and browser counts before another component is added. No deployment or merge was performed for this new batch; it is a direct main-branch change and will publish through Pages after the workflow succeeds.
 
 - CI correction note for CS /13 M/J/25 batch: run `47574842770` failed before browser tests because a second aggregate assertion near the end of `topical-map-tests.js` still expected CS 55 after the new seven /13 questions raised CS to 62. Updated that exact remaining assertion to 62; no map records changed. Re-run full CI before proceeding.
+
+
+### CS P1 /13 M/J/25 validation and deployment — 6 December 2026
+
+- Corrected the remaining stale CS aggregate assertion from 55 to 62 in commit `c74361117fefcbad7d3217821b7c628d99f2f545`; no mapping data changed in the correction.
+- Full Useful Tools regression workflow run `47574891792` completed with conclusion **success** for that commit.
+- GitHub Pages build/deployment run `47574891219` also completed with conclusion **success** for the same commit.
+- The /13 mapping batch is therefore CI-validated and deployment workflow completed. A fresh interactive live UI verification of the newly added /13 filters was not performed; do not claim that specific browser interaction was observed.
+- Current map totals: **809** records — Physics 560, Maths 187, Computer Science 62. CS P1 M/J/25 includes /11 (8), /12 (7), /13 (7) = 22 question references.
+- Next: reconcile the remaining 2025 Computer Science P1/P2 components from the audit. Open each exact QP and matching MS, inspect every numbered question, then update map/tests/audit/progress in one small batch. Do not start 2024 until 2025 is reconciled.
