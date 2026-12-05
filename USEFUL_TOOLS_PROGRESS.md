@@ -1305,3 +1305,14 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - This unintentionally restored the earlier CS subject-count assertion (37) even though the previous fix commit a5a896eb5650fd67d067e43c57cc9fedf6d3521a had correctly changed it to 55.
 - Re-applied the CS 55 assertion against the actual current branch files and built this commit from the current HEAD tree. This preserves the browser-test changes and all question-map additions.
 - CI run 47572681550 exposed this regression at the subject distribution assertion before browser tests began.
+
+
+### Live-versus-branch Question Bank audit — 6 December 2026
+
+- User-reported live Maths counts: 53 verified Paper 1 question references overall; 40 Paper 4 references overall; in 2025, seven Mechanics references and 32 Paper 1 references. These UI figures were reported by the user and have not been independently reproduced in a live browser during this audit.
+- Independently inspected the repository's current `main` map and regression assertions. Main commit: `65a3ebe141bfadfa094693289db8b63e6bdd8d74`. Its map test asserts 321 total records: Physics 217, Maths 67 and Computer Science 37. It does not contain the 2025 expansion batch from PR #34.
+- The expanded 802-record map (Physics 560, Maths 187, CS 55) is present on `vault/2025-yearly-expansion`, HEAD `4252e165d92eb04aa7c5a10c92156f1b3b7a6d37`, under open PR #34. PR #34 is not merged; therefore these branch counts must not be described as live-site counts.
+- Correction to earlier status messages: 802 is the branch's map/test total, not the current live Question Bank count. The earlier statement that 802 references were available on the live site was incorrect.
+- Latest full CI run `47572742660`: data/map checks and Workload Manager browser tests passed; Topical Navigator browser tests failed at line 218 because a strict locator found two valid CS Paper 1 PDF links (/12 and /11). The assertion incorrectly assumed only one link and attempted to read a single href.
+- Fixed the browser assertion to collect all matching QP hrefs and assert that the audited /11 PDF is among them. This is a test-only correction; no question mappings changed.
+- No merge, Pages deployment or production push performed. Re-run the complete workflow and confirm the actual deployed site after the branch passes; obtain explicit user approval before merging PR #34.

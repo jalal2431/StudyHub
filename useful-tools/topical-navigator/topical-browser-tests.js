@@ -215,8 +215,8 @@ const server=http.createServer((req,res)=>{
   await page.locator("#tn-search").fill("");
   await page.selectOption("#tn-topic","9618-p1-4.1");
   check((await page.locator("#tn-question-results").textContent()).includes("9618/11/M/J/25 Q6")&&(await page.locator("#tn-question-results").textContent()).includes("9618/12/M/J/25 Q1"),"CS CPU topic filter narrows to both mapped CPU questions");
-  const csqp=await page.locator('.tn-result a:has-text("Open question paper")').getAttribute("href");
-  check(csqp==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_qp_11.pdf","CS question paper link opens the first matching direct PDF");
+  const csqp=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  check(csqp.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_qp_11.pdf"),"CS question paper links include the audited M/J /11 direct PDF");
 
   await page.selectOption("#tn-topic","all");
   await page.selectOption("#tn-chapter","all");
