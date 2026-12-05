@@ -443,6 +443,15 @@ addTopics("maths","p4","9709","25","w","45","https://pastpapers.papacambridge.co
  {question:6,topicIds:["9709-p4-4.3","9709-p4-4.5"]}
 ]);
 
+
+/* May/June 2025 Physics Paper 1 variant 11 — 40 MCQs; exact QP/MS covers checked. */
+addChapterTopics("25","s","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_11.pdf",[
+ [1],[1],[1],[1],[2],[2],[2],[2],[3],[3],
+ [3],[5],[4],[4],[4],[4],[5],[5],[5],[5],
+ [6],[6],[6],[7],[7],[7],[7],[7],[8],[8],
+ [8],[9],[9],[10],[10],[10],[10],[11],[11],[11]
+]);
+
 var api={version:1,records:records};
 root.StudyHubTopicalQuestionMap=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
