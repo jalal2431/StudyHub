@@ -57,7 +57,7 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-year","25");
   await page.selectOption("#tn-session","s");
   const mjPhysicsP1Text=await page.locator("#tn-question-results").textContent();
-  check(await page.locator(".tn-result").count()===14&&["9702/11/M/J/25 Q1","9702/12/M/J/25 Q1","9702/13/M/J/25 Q1","9702/14/M/J/25 Q1"].every(code=>mjPhysicsP1Text.includes(code)),"Physics Paper 1 selection returns May/June variants 11, 12, 13 and 14 for this chapter");
+  check(await page.locator(".tn-result").count()===13&&["9702/11/M/J/25 Q1","9702/12/M/J/25 Q1","9702/13/M/J/25 Q1","9702/14/M/J/25 Q1"].every(code=>mjPhysicsP1Text.includes(code))&&!mjPhysicsP1Text.includes("9702/12/M/J/25 Q3"),"Physics Paper 1 chapter-1 results include all four May/June variants with corrected variant-12 classification");
   await page.selectOption("#tn-session","m");
   const fmPhysicsP1Text=await page.locator("#tn-question-results").textContent();
   check(await page.locator(".tn-result").count()===3&&fmPhysicsP1Text.includes("9702/12/F/M/25 Q1")&&fmPhysicsP1Text.includes("9702/12/F/M/25 Q2")&&fmPhysicsP1Text.includes("9702/12/F/M/25 Q12"),"Physics Paper 1 February/March 2025 maps the three measurement questions to the correct chapter");
@@ -67,7 +67,7 @@ const server=http.createServer((req,res)=>{
   check((await page.locator("#tn-archive-results").textContent()).includes("9702/12")&&!((await page.locator("#tn-archive-results").textContent()).includes("9702/22")),"Paper 1 archive contains MCQ papers only");
   await page.selectOption("#tn-session","w");
   const onPhysicsP1Text=await page.locator("#tn-question-results").textContent();
-  check(await page.locator(".tn-result").count()===12&&["9702/11/O/N/25 Q1","9702/12/O/N/25 Q1","9702/13/O/N/25 Q1","9702/14/O/N/25 Q1"].every(code=>onPhysicsP1Text.includes(code)),"Physics Paper 1 October/November chapter-1 matches include variants 11, 12, 13 and 14");
+  check(await page.locator(".tn-result").count()===12&&["9702/11/O/N/25 Q1","9702/12/O/N/25 Q2","9702/12/O/N/25 Q3","9702/12/O/N/25 Q4","9702/13/O/N/25 Q1","9702/14/O/N/25 Q1"].every(code=>onPhysicsP1Text.includes(code))&&!onPhysicsP1Text.includes("9702/12/O/N/25 Q1"),"Physics Paper 1 October/November chapter-1 matches include all four variants with corrected variant-12 classification");
   await page.selectOption("#tn-session","s");
   check((await page.locator("#tn-question-results").textContent()).includes("9702/11/M/J/25 Q1")&&(await page.locator("#tn-question-results").textContent()).includes("9702/12/M/J/25 Q1")&&(await page.locator("#tn-question-results").textContent()).includes("9702/13/M/J/25 Q1")&&(await page.locator("#tn-question-results").textContent()).includes("9702/14/M/J/25 Q1"),"Paper 1 question numbering and all mapped May/June variants are correct");
   const p1Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9702/12/M/J/25 Q1",exact:true})});
