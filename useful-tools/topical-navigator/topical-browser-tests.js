@@ -66,6 +66,8 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-paper","p2");
   check((await page.locator("#tn-subject-label").textContent()).includes("Paper 2 · AS Structured"),"results heading identifies Physics Paper 2 accurately");
   check(await page.locator("#tn-chapter option").count()===12,"Physics Paper 2 shares the correct AS theory syllabus chapters");
+  await page.selectOption("#tn-chapter","physics-as-1");
+  await page.selectOption("#tn-topic","9702-as-1.1");
   check(await page.locator(".tn-result").count()===1&&(await page.locator("#tn-question-results").textContent()).includes("/22/")&&!((await page.locator("#tn-question-results").textContent()).includes("/12/")),"Physics Paper 2 selection returns structured questions only");
   check((await page.locator("#tn-archive-results").textContent()).includes("9702/22")&&!((await page.locator("#tn-archive-results").textContent()).includes("9702/12")),"Paper 2 archive contains structured papers only");
   const p2Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9702/22/M/J/25 Q1",exact:true})});
