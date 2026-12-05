@@ -654,3 +654,37 @@ Current PR #34 remains draft, unmerged and undeployed.
 ### Do not repeat completed work
 - Maths P1 and P4 2025 are complete for all listed variants.
 - Physics P1 2025 is complete for all listed variants; do not add duplicate blocks for any /12 component.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P2 started)
+
+Current PR #34 remains draft, unmerged and undeployed.
+
+### Physics P1 2025 status
+- Complete for all listed variants: F/M /12; M/J /11–/14; O/N /11–/14.
+- Existing M/J /12 and O/N /12 records were re-audited and corrected in place. Exact QP links stored on all audited/new records; matching MS covers checked (O/N /12 MS via a verified mirror copy).
+- Do not duplicate any Physics P1 /12 mappings.
+
+### Physics P2 2025 completed first component
+- 9702/22 F/M/25: all seven structured questions mapped after opening the exact QP and matching MS; both covers confirm Physics 9702/22, Paper 2 AS Structured Questions, February/March 2025.
+- Question-to-chapter assignments: Q1 measurement/density (1,4); Q2 moments/upthrust (4); Q3 kinematics/dynamics/energy (2,3,5); Q4 stationary microwaves (8); Q5 sound waves/Doppler (7); Q6 resistivity/drift (9); Q7 alpha decay (11).
+- Exact QP URL is stored as the source and in the audit.
+
+### Current code/test totals
+- Question map: 728 records — Physics 504, Maths 187, CS 37.
+- Exact map test asserts all seven F/M /22 question numbers and exact QP source. Browser regression checks F/M /22 Q1 appears under the correct chapter.
+- Latest branch HEAD: `9f0aab9a68b81a982b481f99ddf516a1493c9e66`.
+- Latest code/test commit: `ee94729b17ca96788a5b2526d41574027156e4a4`.
+- Workflow run `47567956605` is in progress on the latest code/test commit. The preceding failure on commit `aef57404948e899d3692acf4428b6e2249b3f542` was the old map-total assertion (the map had increased to 728 while the test still expected 721); the expectation was updated before the latest run. Inspect the latest run before claiming success.
+
+### Exact next actions
+1. Check run `47567956605` and inspect complete regression logs.
+2. Continue Physics P2: M/J /21, /22, /23, /24; O/N /21, /22, /23, /24. Re-audit existing M/J /22 and /23 and O/N /21 and /24 in place; do not duplicate.
+3. Then complete Physics P3 using practical-skill tags (measurement, graphing, uncertainty, analysis, planning), not theory chapters.
+4. Finish CS P1/P2 2025 after Physics. Do not start 2024 until all 2025 subjects, papers, sessions and variants are reconciled.
+5. Update this file and the audit after each verified batch with exact code SHA, test state, counts and next component.
+
+### Do not repeat completed work
+- Maths P1/P4 2025 complete for all listed variants.
+- Physics P1 2025 complete for all listed variants.
+- Physics P2 F/M /22 complete. Do not append a duplicate.
