@@ -5,12 +5,12 @@ on:
     paths:
       - "useful-tools/grade-calculator/**"
       - "useful-tools/workload-manager/**"
-      - "useful-tools/workload-manager/**"
       - ".github/workflows/useful-tools-tests.yml"
   pull_request:
     branches: [main]
     paths:
       - "useful-tools/grade-calculator/**"
+      - "useful-tools/workload-manager/**"
       - ".github/workflows/useful-tools-tests.yml"
   workflow_dispatch:
 permissions:
