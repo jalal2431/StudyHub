@@ -281,3 +281,59 @@ Every meaningful checkpoint must record:
 ### Next exact action
 
 Continue Milestone 2 only: complete the official route/source audit and browser acceptance. Do not start Workload Manager implementation until the calculator is accepted and published to `main`.
+
+## 7. Latest checkpoint — 5 December 2026, 22:xx PKT
+
+**This section supersedes the working-branch and PR details in section 6.**
+
+- **Active milestone:** Milestone 2 — Grade & Component Calculator.
+- **Current feature branch:** `feature/grade-calculator-june-2026-final`.
+- **Current PR:** #26 — https://github.com/jalal2431/StudyHub/pull/26
+- **PR head:** `6c316717a940118003b26ad28941bb8563d4c508`.
+- **PR base:** `main` at `5f7e6b4d31520b87933135c176db0fe42bce6287`.
+- PR #26 is open and GitHub reports it as mergeable. It changes 7 files and contains no Computer Science learning-area changes.
+- Superseded PR #25 was closed unmerged; its branch is not the active release branch.
+- No calculator code has been merged or deployed to production.
+
+### June 2026 official catalogue audit — completed
+
+Compared the live `grade-data.js` route catalogue against Cambridge's official June 2026 threshold PDFs and the official component-weighting guide.
+
+| Subject | AS routes | A Level linear | A Level staged | Total |
+|---|---:|---:|---:|---:|
+| Mathematics 9709 | 15 | 10 | 27 | 52 |
+| Physics 9702 | 8 | 8 | 20 | 36 |
+| Computer Science 9618 | 4 | 4 | 11 | 19 |
+
+Added the missing published rows and component metadata, including:
+- Mathematics standalone AS components 50, 58 and 59; missing staged A Level combinations; component metadata for 68, 80, 81, 92 and 93.
+- Physics standalone AS component 50; missing staged combinations; component metadata for 62, 63, 72 and 73.
+- Computer Science standalone AS component 50 and A Level linear 50 + 60 route.
+- Confirmed A Level weighted maxima: Mathematics 250 (or 150 for two-component routes), Physics 260 (or 150), Computer Science 300 (or 150).
+
+The A Level route rows and thresholds were checked against the official subject PDFs:
+- Mathematics: https://www.cambridgeinternational.org/Images/761530-mathematics-9709-june-2026-grade-threshold-table.pdf
+- Physics: https://www.cambridgeinternational.org/Images/761526-physics-9702-june-2026-grade-threshold-table.pdf
+- Computer Science: https://www.cambridgeinternational.org/Images/761508-computer-science-9618-june-2026-grade-threshold-table.pdf
+- Component maximums and factors: https://www.cambridgeinternational.org/images/206341-syllabus-component-weighting-factors.pdf
+
+The calculation UI clearly distinguishes raw marks, weighted syllabus totals and weighted-total percentage; it labels the percentage as **not a PUM**. The shared calculation engine follows Cambridge's rounding instruction: round up syllabus totals ending in .5 to the nearest whole number, while preserving other fractional totals. Official guide: https://www.cambridgeinternational.org/Images/206374-guide-to-converting-component-marks-into-syllabus-grades.pdf
+
+### Latest CI on PR #26
+
+- Dedicated Useful Tools workflow **47549402355**: passed.
+- Full StudyHub regression workflow **47549402341**: passed.
+- Live calculator integration tests: **23 checks completed**.
+- Secondary `data.json` / `engine.js` tests: **18/18 passed**.
+- Full regression also passed the 343-check Paper 1 source audit and the wider existing regression suites.
+
+### Remaining release blockers
+
+1. **Browser acceptance is still pending.** The branch code has not been visually tested in a live browser at desktop and mobile widths. A browser preview attempt was unavailable in this session, so do not claim this QA is complete.
+2. Reconcile the secondary `data.json` catalogue with the live `grade-data.js` source. `data.json` is still not loaded by the published page; it must not be described as synchronized with the live catalogue.
+3. Finish checking the historical November 2025 and March 2026 route data against their exact official sources. June 2026 route coverage is the completed audit above.
+4. Only merge PR #26 after browser acceptance and historical-source review. Then verify the GitHub Pages production site before starting Milestone 3.
+
+### Next exact action
+
+Continue Milestone 2 only. Resolve the browser-preview limitation or arrange an available preview, complete desktop/mobile acceptance, then finish the historical source audit. Do not begin Workload Manager + Mistake Bank until the calculator has passed these checks and is published on `main`.
