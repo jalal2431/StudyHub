@@ -1478,3 +1478,16 @@ These are separate unfinished workstreams and should remain until separately rev
 - Browserless can read the live GitHub Pages page; Browser Use interactive automation lacks credits. Live production remains unchanged until PR #31 is merged.
 - Supabase read-only audit: 26/26 public tables have RLS; no anon table grants; workload_snapshots policies are owner-scoped and its updated_at trigger exists. Only security warning: leaked-password protection disabled; Supabase docs say Pro+; no Auth setting was changed. Real-user sign-in/cross-device sync remain unverified.
 - Next: finish run 108, then continue source-backed internal question mapping expansion. Do not merge/publish until the requested scope is ready and checks pass.
+
+
+## Latest handover — 6 December 2026, Topical Navigator UX corrections in progress
+
+- Active draft PR #31: https://github.com/jalal2431/StudyHub/pull/31
+- Branch: `feature/topical-question-bank-expansion`; latest verified code/docs head before this handover update: `739e14f8161ccbe2ccbe9ae061ab0e6e923bd81c`.
+- PR branch internal question map: **313 references** (Physics 217 chapter-level, Maths 67 topic-level, CS 29 topic-level); main remains at 225 until owner-approved merge.
+- Removed the Component filter from the Navigator. Results now combine all available components for the chosen subject/paper; Year and Session remain available.
+- Maths P1 selector now presents its eight official syllabus areas directly as choices in the Chapter selector; the duplicate individual-topic selector is hidden for Maths P1 because the current syllabus tree has no deeper topic layer. Mechanics, Physics and CS keep their relevant hierarchy.
+- Updated Playwright tests for these behaviours. GitHub Actions run **47559910067** on code head `739e14f` was pending at handover; inspect it before claiming test success.
+- Latest preceding successful run **47559305884** validates only the earlier head `d5443ce`, not the new UX changes.
+- Next: inspect CI, repair failures, then continue source-backed internal question mapping growth. External provider counts remain clearly separate from StudyHub's own verified mappings.
+- Do not merge PR #31 or deploy without the owner's explicit approval. Public Pages visual QA and real-account Supabase sign-in/cross-device sync remain unverified.
