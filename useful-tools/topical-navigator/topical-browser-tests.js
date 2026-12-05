@@ -33,6 +33,7 @@ const server=http.createServer((req,res)=>{
 
   await page.selectOption("#tn-subject","physics");
   await page.selectOption("#tn-paper","p1-p2");
+  await page.selectOption("#tn-component","22");
   await page.selectOption("#tn-chapter","physics-as-1");
   await page.selectOption("#tn-topic","9702-as-1.1");
   await page.selectOption("#tn-year","25");
@@ -49,10 +50,17 @@ const server=http.createServer((req,res)=>{
   check(mistakeHref.includes("subject=physics")&&mistakeHref.includes("paper=p1-p2")&&mistakeHref.includes("topic=9702-as-1.1")&&mistakeHref.includes("addMistake=1"),"mistake link carries the selected syllabus topic");
   check(mistakeHref.includes("questionRef="),"mistake link carries the exact question reference");
 
+  await page.selectOption("#tn-component","12");
+  check(await page.locator(".tn-result").count()===4,"Paper 1 multiple-choice topic map returns all four matching questions");
+  check((await page.locator("#tn-question-results").textContent()).includes("9702/12/M/J/25 Q1"),"Paper 1 question numbering and component are correct");
+  const p1qp=await page.locator('.tn-result a:has-text("Open question paper")').first().getAttribute("href");
+  check(p1qp==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_12.pdf","Paper 1 opens its own matching question paper PDF");
+
+  await page.selectOption("#tn-component","22");
   await page.selectOption("#tn-chapter","physics-as-4");
   await page.selectOption("#tn-topic","9702-as-4.1");
   check((await page.locator("#tn-question-results").textContent()).includes("Q2"),"changing topic updates the matching question");
-  await page.selectOption("#tn-year","24");
+  await page.selectOption("#tn-year","18");
   check(await page.locator(".tn-result").count()===0,"year filter removes out-of-session mapped questions");
 
   await page.selectOption("#tn-subject","maths");
@@ -68,7 +76,7 @@ const server=http.createServer((req,res)=>{
   check((await page.locator("#tn-archive-results").textContent()).includes("Legacy 9608"),"pre-2021 CS papers are labelled as legacy");
 
   await page.click("#tn-reset");
-  check(await page.locator("#tn-subject").inputValue()==="maths"&&await page.locator("#tn-paper").inputValue()==="p1","reset restores the default filter state");
+  check(await page.locator("#tn-subject").inputValue()==="maths"&&await page.locator("#tn-paper").inputValue()==="p1"&&await page.locator("#tn-component").inputValue()==="all","reset restores the default filter state");
   check(errors.length===0,"no navigator runtime errors: "+errors.join("; "));
 
   await page.goto("http://127.0.0.1:"+PORT+"/useful-tools/workload-manager/index.html"+mistakeHref.slice(mistakeHref.indexOf("?")));
