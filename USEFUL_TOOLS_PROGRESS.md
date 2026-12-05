@@ -1381,3 +1381,6 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Exact QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_qp_13.pdf
 - Exact MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_ms_13.pdf
 - Previous CS /12 batch full CI and Pages deployment succeeded (run `47575385773` and `47575384693`). This /13 batch is committed separately; its CI and Pages deployment still need checking.
+
+
+- CI correction for CS /13 O/N/25: run `47575713514` confirmed the map total and per-subject distribution assertions at 828 total (Physics 560, Maths 187, CS 81), then failed at the duplicate final aggregate assertion, which still expected CS 73. Updated that final assertion to 81; no mapping data changed. Rerun the full workflow before considering this batch complete.
