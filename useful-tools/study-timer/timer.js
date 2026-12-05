@@ -129,7 +129,7 @@ function updateCountdownDisplay(){
  var t=state.timer,progress=t.durationMs?((t.durationMs-t.remainingMs)/t.durationMs)*100:0;
  $("tm-time").textContent=formatTime(t.remainingMs);
  $("tm-dial").style.setProperty("--progress",Math.max(0,Math.min(100,progress))+"%");
- $("tm-status").textContent=t.status==="running"?"In progress":t.status==="paused"?"Paused":"Ready when you are";
+ $("tm-status").textContent=t.status==="running"?"In progress":t.status==="paused"?"Paused":t.status==="complete"?"Completed":"Ready when you are";
 }
 function render(){
  var t=state.timer;
@@ -143,6 +143,7 @@ function render(){
  if(t.mode==="stopwatch"){
   var elapsed=t.elapsedMs+(t.status==="running"&&t.startedAt?Date.now()-t.startedAt:0);
   $("tm-time").textContent=formatTime(elapsed);
+  $("tm-status").textContent=t.status==="running"?"Stopwatch running":t.status==="paused"?"Paused":"Ready when you are";
   $("tm-dial").style.setProperty("--progress",((elapsed%3600000)/3600000*100)+"%");
  }else{
   if(t.status==="running")t.remainingMs=Math.max(0,t.deadlineAt-Date.now());
