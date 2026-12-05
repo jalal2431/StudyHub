@@ -70,7 +70,8 @@ This is a baseline read from `useful-tools/topical-navigator/topical-map.js`, no
 ### Question-level mapping
 - [x] Maths P1 — 9709/11 M/J/25: all 10 printed questions mapped to syllabus topic IDs after reading the original QP and checking its matching MS.
 - [x] Maths P1 — 9709/13 M/J/25: all 11 printed questions mapped to syllabus topic IDs after reading the original QP and checking its matching MS.
-- [ ] Maths P1 — remaining February/March, May/June and October/November variants (including 9709/12, /15 and all listed O/N components).
+- [x] Maths P1 — 9709/15 M/J/25: all 10 printed questions mapped from the exact QP; matching MS and cover checked.
+- [ ] Maths P1 — remaining February/March 9709/12 and October/November variants 9709/11, /12, /13, /15; re-audit existing /12 mappings against the exact PDFs.
 - [ ] Maths P4 — February/March, May/June, October/November; all listed variants.
 - [ ] Physics P1 — all listed sessions and variants.
 - [ ] Physics P2 — all listed sessions and variants.
