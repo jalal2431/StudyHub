@@ -221,6 +221,24 @@ addTopics("maths","p1","9709","25","s","13","https://pastpapers.papacambridge.co
  {question:11,topicIds:["9709-p1-1.1","9709-p1-1.2"]}
 ]);
 
+
+/*
+ * Independently classified from the printed 9709/15/M/J/25 question paper.
+ * The exact matching QP and MS were opened; all ten printed questions are mapped.
+ */
+addTopics("maths","p1","9709","25","s","15","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_15.pdf",[
+ {question:1,topicIds:["9709-p1-1.8"]},
+ {question:2,topicIds:["9709-p1-1.6"]},
+ {question:3,topicIds:["9709-p1-1.1","9709-p1-1.5"]},
+ {question:4,topicIds:["9709-p1-1.8"]},
+ {question:5,topicIds:["9709-p1-1.4"]},
+ {question:6,topicIds:["9709-p1-1.6"]},
+ {question:7,topicIds:["9709-p1-1.3"]},
+ {question:8,topicIds:["9709-p1-1.7"]},
+ {question:9,topicIds:["9709-p1-1.2"]},
+ {question:10,topicIds:["9709-p1-1.1","9709-p1-1.3"]}
+]);
+
 var api={version:1,records:records};
 root.StudyHubTopicalQuestionMap=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
