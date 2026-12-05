@@ -55,14 +55,14 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-year","25");
   await page.selectOption("#tn-session","s");
   check(await page.locator(".tn-result").count()===5,"Physics 2025 May/June chapter selection includes matching questions across P1 and P2");
-  check((await page.locator(".tn-result").textContent()).includes("9702/22/M/J/25 Q1"),"exact paper and question reference is shown");
-  check((await page.locator(".tn-result .tn-tag").textContent()).includes("Chapter-level"),"chapter-level mapping is clearly labelled");
-  const qp=await page.locator('.tn-result a:has-text("Open question paper")').getAttribute("href");
-  const ms=await page.locator('.tn-result a:has-text("Open marking scheme")').getAttribute("href");
+  check((await page.locator(".tn-result").first().textContent()).includes("9702/22/M/J/25 Q1"),"exact paper and question reference is shown");
+  check((await page.locator(".tn-result .tn-tag").first().textContent()).includes("Chapter-level"),"chapter-level mapping is clearly labelled");
+  const qp=await page.locator('.tn-result a:has-text("Open question paper")').first().getAttribute("href");
+  const ms=await page.locator('.tn-result a:has-text("Open marking scheme")').first().getAttribute("href");
   check(qp==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_22.pdf","question paper link is the matching direct PDF");
   check(ms==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_22.pdf","marking scheme link is the matching direct PDF");
   check(await page.locator('.tn-result a:has-text("Open both")').count()===0,"question paper and mark scheme remain separate actions");
-  const mistakeHref=await page.locator('.tn-result a:has-text("Log a mistake")').getAttribute("href");
+  const mistakeHref=await page.locator('.tn-result a:has-text("Log a mistake")').first().getAttribute("href");
   check(mistakeHref.includes("subject=physics")&&mistakeHref.includes("paper=p1-p2")&&mistakeHref.includes("topic=9702-as-1.1")&&mistakeHref.includes("addMistake=1"),"mistake link carries the selected syllabus topic");
   check(mistakeHref.includes("questionRef="),"mistake link carries the exact question reference");
 
