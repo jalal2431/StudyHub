@@ -676,3 +676,68 @@ This supersedes the draft status in section 14.
 1. Perform a final end-to-end review when the public Pages site is reachable, including real account sign-in and cross-device Workload Manager sync.
 2. Continue expanding the topical question map in verified batches, especially Maths/CS and missing Physics variants.
 3. Do not start another Useful Tools feature merely to extend the roadmap; the four planned tool pages are now implemented and published. Prioritize QA and mapping completeness.
+
+
+## 16. Topical question bank expansion and syllabus-selector QA — active PR work
+
+This section supersedes the 225-reference coverage figures in section 15 for the new branch only. Main/production remains at the 225-reference release until this work is merged.
+
+- Active branch: `feature/topical-question-bank-expansion`.
+- Latest branch commit at this checkpoint: `85fbd9ebd381fbaa3dd28ccc6c8c94ee3dc53107`.
+- PR is to be opened as a draft after this checkpoint.
+- No production deployment has been made from this branch.
+
+### Question-map expansion
+
+- Expanded StudyHub's own question-reference map from 225 to **284** entries, all with source URLs and matched to the existing QP/MS catalogue:
+  - Physics 9702: **217** chapter-level references.
+  - Mathematics 9709: **46** topic-level references.
+  - Computer Science 9618: **21** topic-level references.
+- Maths:
+  - Paper 1 / component 12: M/J 2023, 2024 and 2025.
+  - Mechanics / component 42: M/J 2024 and 2025.
+- Physics:
+  - Added 9702/24/O/N/25 chapter-level mappings after checking the published paper question/topic index.
+  - Existing 2021, 2024 and 2025 chapter-level map retained; no subtopic precision is claimed.
+- Computer Science:
+  - Paper 1 / component 12: M/J 2023 and 2025.
+  - Paper 2 / component 21: M/J 2025.
+- StudyHub stores syllabus IDs, question numbers, component/session metadata and source links only. No question wording, paper scans or mark-scheme content is copied.
+- Question-level mapping tests now expect 284 entries and validate each mapped topic/chapter against Workload Manager's syllabus data and each paper against the existing catalogue.
+
+### Syllabus selector clarity and tests
+
+The underlying Workload Manager syllabus data already contains all three AS subject trees. The branch adds a visible per-paper coverage line and browser assertions for the selectors:
+
+- Maths P1: 1 chapter / 8 topics.
+- Maths Mechanics: 1 chapter / 5 topics.
+- Physics AS theory: 11 chapters / 31 topics.
+- CS Paper 1: 8 chapters / 18 topics.
+- CS Paper 2: 4 chapters / 12 topics.
+
+This is intended to distinguish a missing syllabus selector from a syllabus that exists but does not yet have many StudyHub question mappings.
+
+### Large external topical banks
+
+Added a separate section labelled as external practice, distinct from StudyHub's verified question matches:
+
+- Maths 9709: PrepWithTee reports 4,900 questions across 36 chapters (2010–2026).
+- Physics 9702: Pastopic reports 2,372 questions overall, including 1,931 AS questions.
+- CS 9618: PrepWithTee reports 2,385 questions across 20 chapters (2015–2026).
+
+These are external independent sources, not StudyHub-owned or StudyHub-verified mappings. The page labels them accordingly and reminds users to check syllabus year and paper route.
+
+### QA / browser tooling
+
+- Added Playwright checks for all subject syllabus selectors, Maths P1 and Mechanics mappings, CS P1 and P2 mappings, and existing filter/QP/MS/Mistake Bank behaviour.
+- Updated the Useful Tools workflow pull-request path filters so topical-navigator and paper-catalogue changes actually trigger CI. Previously the PR filter omitted these paths.
+- Browser Use's hosted browser run currently reports insufficient project credits. Browserless public search was usable; direct Pastopic page reading hit its Vercel security checkpoint. Web-indexed paper pages were used only where the visible question-to-topic labels were explicit.
+- CI has not yet been run for this branch at this checkpoint. Do not call the browser tests passed until the new PR workflow completes.
+- Public GitHub Pages visual QA and real-account Supabase sign-in/cross-device sync remain unverified.
+
+### Next actions
+
+1. Open draft PR and wait for all Useful Tools regression jobs.
+2. Fix all map/data/browser-test failures before marking the PR ready.
+3. Check the live deployed page after merge; do not claim visual acceptance if the browser service cannot access it.
+4. Continue growing the internal map with source-backed question lists, prioritising more Maths/Mechanics and CS components and additional Physics variants. Keep external banks clearly separate from StudyHub-verified mappings.
