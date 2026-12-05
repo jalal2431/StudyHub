@@ -170,6 +170,13 @@ These public indexes are discovery aids; the printed question-paper PDF remains 
 - All 11 questions mapped: Q1 quadratics; Q2 trigonometry and geometric progression; Q3 binomial series; Q4 quadratics and function transformations; Q5 trigonometry; Q6 functions; Q7 circular measure and differentiation (related rates); Q8 integration; Q9 arithmetic progression; Q10 coordinate geometry; Q11 differentiation.
 - Map source points to the exact QP URL above.
 
+
+**Existing 9709/12 M/J/25 and O/N/25 maps — re-audited**
+- 9709/12 M/J/25: exact QP and matching MS opened; both covers confirm the same Paper 1 component and May/June 2025 session. The QP has 11 numbered questions. Existing question/topic assignments were checked against the printed paper and retained; source updated to the exact direct QP PDF.
+- 9709/12 O/N/25: exact QP and matching MS opened; both covers confirm the same Paper 1 component and October/November 2025 session. The QP has 10 numbered questions. Existing question/topic assignments were checked against the printed paper and retained; source updated to the exact direct QP PDF.
+- M/J /12 classifications: Q1 graph transformations/functions; Q2 quadratic curve-line intersection; Q3 binomial series; Q4 related rates/differentiation; Q5 trigonometry; Q6 integration; Q7 trigonometry; Q8 coordinate geometry and circular measure; Q9 differentiation and integration; Q10 arithmetic/geometric progressions; Q11 quadratics and functions.
+- O/N /12 classifications: Q1 quadratics; Q2 binomial series; Q3 function transformations; Q4 differentiation and integration; Q5 differentiation and integration; Q6 trigonometry; Q7 coordinate geometry (circle); Q8 arithmetic/geometric progressions; Q9 differentiation and functions; Q10 coordinate geometry and circular measure.
+
 ## Important implementation note
 
 The existing catalogue generates deterministic PapaCambridge PDF filenames. Existing catalogue tests validate URL structure and filename shape; that is not equivalent to opening every PDF. This phase must add endpoint-level validation before marking a paper link fully verified. Keep the question map and paper catalogue separate: the catalogue establishes which paper files exist; the topical map establishes which questions are mapped to syllabus areas.
