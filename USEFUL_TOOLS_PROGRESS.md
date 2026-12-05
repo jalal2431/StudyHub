@@ -1938,3 +1938,18 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Topical Navigator browser acceptance: **121 checks passed**, including the separate 9608 syllabus selector, all four legacy paper trees, all 22 Paper 1 question results, and number-representation/compression filters.
 - Catalogue tests passed for 965 direct-PDF component records. Corrected the test's console summary so it reports the split accurately: 959 PapaCambridge records and 6 verified Dynamic Papers legacy overrides.
 - 2020 9608 Paper 1 O/N/20 mapping is complete for /11, /12 and /13. Next: audit 2020 Paper 2 /21, /22 and /23 exact QP/MS and required pre-release materials before mapping.
+
+
+### Legacy 9608 Paper 2 O/N 2020 mapping batch — 6 December 2026
+
+- Verified exact 9608/21, /22 and /23 October/November 2020 question papers, matching mark schemes and matching pre-release materials. Each QP/MS cover confirms Paper 2 Fundamental Problem-solving and Programming Skills and 75 marks. The pre-release PDFs are preparation materials and are now separate resource links, not exam inserts.
+- Added verified Dynamic Papers direct links for the six QP/MS files and three pre-release PDFs. The /22 pre-release link uses the verified download URL with its download query parameter. The catalogue now shows “Open pre-release material” for these 2020 Paper 2 variants.
+- Mapped all 15 numbered questions against the 2020 9608 Paper 2 syllabus: /21 has 5 questions, /22 has 5, /23 has 5. Topics cover algorithms, data types, arrays, file processing, string functions, selection/iteration, structured programming, maintenance, testing and debugging.
+- Updated the 2020 audit, catalogue tests, topical map regression tests and Topical Navigator browser tests. Browser checks cover all 15 Paper 2 questions and the file-handling topic filter.
+- Updated Useful Tools badge to **1211 mapped question references**. New totals: **1211** — Physics 560, Maths 187, Computer Science 464.
+- Combined 2020 legacy CS AS mapping now totals **37 references**: Paper 1 = 22, Paper 2 = 15.
+- Exact QP/MS/PM sources:
+  - /21: https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_qp_21.pdf ; https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_ms_21.pdf ; https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_pm_21.pdf
+  - /22: https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_qp_22.pdf ; https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_ms_22.pdf ; https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_pm_22.pdf?dl=1
+  - /23: https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_qp_23.pdf ; https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_ms_23.pdf ; https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_pm_23.pdf
+- CI and Pages deployment for this batch are pending verification.

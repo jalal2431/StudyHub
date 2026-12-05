@@ -21,12 +21,12 @@ for (const paper of papers) {
   assert.ok(['16','17','18','19','20','21','22','23','24','25'].includes(paper.year), 'indexed years are in the expanded multi-year set');
   assert.ok(['s','w','m'].includes(paper.session), 'indexed session is a listed exam series');
   assert.match(paper.component, /^\d{2}$/, 'two-digit component');
-  const dynamicLegacyPaper = paper.code === '9608' && paper.year === '20' && paper.session === 'w' && ['11','12','13'].includes(paper.component);
+  const dynamicLegacyPaper = paper.code === '9608' && paper.year === '20' && paper.session === 'w' && ['11','12','13','21','22','23'].includes(paper.component);
   assert.equal(paper.source, dynamicLegacyPaper ? 'Dynamic Papers' : 'PapaCambridge', 'source label matches the verified direct-file provider');
   const key = [paper.subject, paper.year, paper.session, paper.component].join(':');
   assert.ok(!keys.has(key), 'no duplicate subject/session/component record');
   keys.add(key);
-  for (const resource of ['qp', 'ms', 'insert']) {
+  for (const resource of ['qp', 'ms', 'insert', 'prerelease']) {
     if (paper[resource]) {
       const url = new URL(paper[resource]);
       assert.equal(url.protocol, 'https:');
@@ -45,6 +45,12 @@ for (const paper of papers) {
 assert.ok(papers.some(p => p.subject === 'cs' && p.year === '16' && p.code === '9608' && p.component === '21' && p.qp.endsWith('/9608_s16_qp_21.pdf')), 'legacy 9608 2016 question paper is indexed');
 assert.ok(papers.some(p => p.subject === 'cs' && p.year === '20' && p.code === '9608' && p.session === 'w' && p.component === '43'), 'legacy 9608 2020 session is indexed');
 for (const component of ['11','12','13']) {
+for (const component of ['21','22','23']) {
+  const paper = papers.find(p => p.subject === 'cs' && p.code === '9608' && p.year === '20' && p.session === 'w' && p.component === component);
+  assert.ok(paper && paper.source === 'Dynamic Papers', '9608/20 Paper 2 component '+component+' uses the verified direct source');
+  assert.ok(paper.qp.endsWith('/9608_w20_qp_'+component+'.pdf') && paper.ms.endsWith('/9608_w20_ms_'+component+'.pdf'), '9608/20 Paper 2 component '+component+' has matching direct QP/MS files');
+  assert.ok(paper.prerelease && paper.prerelease.includes('/9608_w20_pm_'+component+'.pdf'), '9608/20 Paper 2 component '+component+' exposes its pre-release material');
+}
   const paper = papers.find(p => p.subject === 'cs' && p.code === '9608' && p.year === '20' && p.session === 'w' && p.component === component);
   assert.ok(paper && paper.source === 'Dynamic Papers', '9608/20 Paper 1 component '+component+' uses the verified direct source');
   assert.ok(paper.qp.endsWith('/9608_w20_qp_'+component+'.pdf') && paper.ms.endsWith('/9608_w20_ms_'+component+'.pdf'), '9608/20 Paper 1 component '+component+' has matching direct QP/MS files');
@@ -89,7 +95,7 @@ assert.ok(!source.includes('www.cambridgeinternational.org'), 'Cambridge-hosted 
 assert.ok(!source.includes('externalArchiveCard'), 'archive landing-page links are not rendered as paper results');
 assert.ok(!source.includes('getExternalArchiveLinks'), 'archive-page routing is removed');
 assert.ok(!source.includes('data-open-both') && !source.includes('window.open('), 'no multi-tab open-both action remains');
-assert.ok(source.includes('Open question paper') && source.includes('Open marking scheme') && source.includes('Open insert'), 'each paper card offers separate direct document links');
+assert.ok(source.includes('Open question paper') && source.includes('Open marking scheme') && source.includes('Open insert') && source.includes('Open pre-release material'), 'each paper card offers separate direct document links including pre-release material');
 assert.ok(source.includes('href="\'+p[key]+\'"'), 'each resource link routes to that resource field, not always the question paper');
 assert.ok(source.includes('data-resource="\'+key+\'"'), 'resource links identify QP, MS and insert independently');
 assert.ok(!source.includes('resourceKey=resource') && !source.includes('resource==='), 'search does not reference a removed resource selector');
