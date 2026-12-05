@@ -133,7 +133,7 @@ route("a-9709-ac","Linear · option AC · 15 + 35 + 45 + 55",["15","35","45","55
 route("a-9709-cc","Linear · option CC · 15 + 35 + 55 + 65",["15","35","55","65"],{"A*":227,A:204,B:178,C:138,D:98,E:58},"linear"),
 route("a-9709-59-60","Linear · components 59 + 60",["59","60"],{"A*":136,A:126,B:108,C:87,D:66,E:46},"linear"),
 route("a-9709-59-69","Linear · components 59 + 69",["59","69"],{"A*":136,A:126,B:108,C:87,D:66,E:46},"linear")
-].forEach(function(r){june.subjects.maths.routes.push(r);});
+].forEach(function(r){r.maxWeightedMark=r.components.reduce(function(n,c){var x=data.subjects.maths.components[c];return n+x.rawMax*x.factor;},0);june.subjects.maths.routes.push(r);});
 [
 ["physics","41","Advanced structured · component 41",100,1],["physics","42","Advanced structured · component 42",100,1],
 ["physics","43","Advanced structured · component 43",100,1],["physics","44","Advanced structured · component 44",100,1],
@@ -169,7 +169,7 @@ route("a-9702-stg-42-98","Staged · 42 + 52 + 98",["42","52","98"],{"A*":206,A:1
 route("a-9702-stg-42-99","Staged · 42 + 52 + 99",["42","52","99"],{"A*":205,A:178,B:151,C:126,D:101,E:76},"staged"),
 route("a-9702-stg-43-86","Staged · 43 + 53 + 86",["43","53","86"],{"A*":197,A:175,B:153,C:127,D:102,E:77},"staged"),
 route("a-9702-stg-43-94","Staged · 43 + 53 + 94",["43","53","94"],{"A*":199,A:177,B:155,C:130,D:105,E:80},"staged")
-].forEach(function(r){june.subjects.physics.routes.push(r);});
+].forEach(function(r){r.maxWeightedMark=r.components.reduce(function(n,c){var x=data.subjects.physics.components[c];return n+x.rawMax*x.factor;},0);june.subjects.physics.routes.push(r);});
 [
 ["cs","31","Advanced paper · component 31",75,1],["cs","32","Advanced paper · component 32",75,1],["cs","33","Advanced paper · component 33",75,1],
 ["cs","41","Advanced paper · component 41",75,1],["cs","42","Advanced paper · component 42",75,1],["cs","43","Advanced paper · component 43",75,1],
@@ -193,7 +193,7 @@ route("a-9618-stg-33-95","Staged · 33 + 43 + 95",["33","43","95"],{"A*":239,A:2
 route("a-9618-stg-33-98","Staged · 33 + 43 + 98",["33","43","98"],{"A*":239,A:202,B:165,C:136,D:107,E:78},"staged"),
 route("a-9618-stg-33-99","Staged · 33 + 43 + 99",["33","43","99"],{"A*":239,A:202,B:165,C:136,D:107,E:78},"staged"),
 route("a-9618-stg-60-80","Staged · components 60 + 80",["60","80"],{"A*":132,A:119,B:105,C:89,D:73,E:57},"staged")
-].forEach(function(r){june.subjects.cs.routes.push(r);});
+].forEach(function(r){r.maxWeightedMark=r.components.reduce(function(n,c){var x=data.subjects.cs.components[c];return n+x.rawMax*x.factor;},0);june.subjects.cs.routes.push(r);});
 })();
 
 root.STUDYHUB_GRADE_DATA=data;
