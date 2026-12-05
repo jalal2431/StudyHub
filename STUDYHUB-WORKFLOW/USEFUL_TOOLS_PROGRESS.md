@@ -467,3 +467,58 @@ The user instructed ChatGPT to merge the Grade Calculator to main and continue. 
 3. Add browser-level interaction tests for checkboxes, subject/paper filters, mistake creation/status transitions, backup export and print behavior.
 4. Complete browser acceptance when a browser environment is available.
 5. Only then mark PR #27 ready and merge it.
+
+
+## 11. Workload Manager + Mistake Bank — merged to main
+
+This section supersedes the earlier draft-only status in section 10.
+
+- PR #27: https://github.com/jalal2431/StudyHub/pull/27
+- Merged via squash on 5 December 2026.
+- Merge commit: `ebf82cae0fd6e78a29757c03efcec918c72b2088`
+- Source branch head at merge: `f359c7e3faba02cd023e863cd266f60483a11673`
+- Main now contains the interactive Workload Manager + Mistake Bank.
+
+### Delivered
+- 85 AS syllabus topics:
+  - Mathematics 9709 (2026–27): P1 and Mechanics, 13 topics.
+  - Physics 9702 (2025–27): shared AS theory for P1/P2 plus P3 practical, 42 topics.
+  - Computer Science 9618 (2027–29): AS P1 sections 1–8 and P2 sections 9–12, 30 topics.
+- Four independent stages per topic: learned, revised, topical attempt 1, topical attempt 2.
+- Roll-up progress dashboard; subject and paper filters.
+- Mistake Bank with silly/execution vs conceptual/method categories, question references, issue/correction notes, reviewed/retested statuses, and deletion tombstones.
+- Device-local guest saving, JSON backup export and print-friendly checklist.
+- Existing StudyHub Supabase Auth login/create-account UI on the page.
+- Cloud snapshot sync with guest-to-account merge, account switching isolation, per-stage timestamps, conflict-aware merge, and compare-and-swap updates.
+- A render-time state mutation bug was found by browser tests and fixed: displaying topics no longer creates fake empty progress records.
+
+### Supabase live project changes
+- Project ref: `zdsxfiswxneufjhvpgug`.
+- Applied migration `20261205182611_workload_snapshots`: dedicated `public.workload_snapshots` table with user_id PK/FK to auth.users, JSONB payload, object check, 1 MB payload size check, and updated_at.
+- RLS enabled with separate owner-only SELECT/INSERT/UPDATE/DELETE policies using `auth.uid() = user_id`.
+- Revoked all table privileges from `anon`; granted CRUD to `authenticated` subject to RLS.
+- Applied migration `20261205183000_workload_snapshot_updated_at`: server-side `clock_timestamp()` trigger on updates for CAS concurrency tokens.
+- Verified RLS enabled, anon SELECT false, authenticated CRUD true, and timestamp trigger exists.
+- Existing Maths, Physics and CS tables and policies were not altered.
+- Reproducible SQL files:
+  - `source/useful-tools/supabase/migrations/20261205182611_workload_snapshots.sql`
+  - `source/useful-tools/supabase/migrations/20261205183000_workload_snapshot_updated_at.sql`
+
+### Validation
+- PR CI run `47554725983` passed before merge.
+- Grade calculator data regression suite passed; live calculator integration suite had 32 checks on PR.
+- Workload syllabus structure test passed: 85 topics.
+- Workload sync merge tests passed: 8 scenarios.
+- Playwright browser suite passed: 23 checks, including topic rendering, no fake progress mutation, local save, filters, mistake lifecycle, export, print, guest import, preservation of pre-existing cloud progress, sign-out, and account isolation.
+- Post-merge push workflow `47554821972` was still in progress at the last check; fetch its final status before calling post-merge CI complete.
+
+### Remaining limitations / acceptance
+- Playwright tests use a mocked Supabase client. They validate the UI and merge behavior but do not authenticate against a real user account.
+- Browser Use project still reports insufficient credits. Web open could not access the GitHub Pages URL, and container network DNS is unavailable. Therefore public Pages visual smoke test and real-account sign-in remain unverified. Do not claim they passed.
+- Supabase security advisor reports the existing project-level warning `auth_leaked_password_protection` (leaked-password protection disabled). This setting was not changed because it affects the shared Auth project.
+- The full nested syllabus learning-outcome audit is still due; current list is a structured first-pass map, not a claim that every sub-bullet is separately tracked.
+
+### Next
+1. Verify post-merge CI run `47554821972`.
+2. Verify GitHub Pages deployment when the environment can reach the published URL.
+3. Then begin the next Useful Tools milestone: Topical Navigator. Keep any real-account sign-in acceptance gap documented.
