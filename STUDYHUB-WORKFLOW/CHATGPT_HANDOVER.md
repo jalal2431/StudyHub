@@ -1384,3 +1384,18 @@ These are separate unfinished workstreams and should remain until separately rev
 - Public Pages visual acceptance and real-account sign-in are still unverified: Browser Use lacks credits; web open and container network could not reach the Pages URL. Do not claim the public deployment has been visually tested.
 - Supabase security advisor has an existing warning that leaked-password protection is disabled. Not changed.
 - Next after post-merge checks: start Useful Tools Milestone 4 — Topical Navigator. Do not drift into CS learning-area redesign.
+
+
+## Latest StudyHub handover — 5 December 2026, Topical Navigator phase started
+
+- Workload Manager + Mistake Bank is merged to main in commit `ebf82cae0fd6e78a29757c03efcec918c72b2088`.
+- Follow-up copy fix `4a2de63b740d15102e449558b0ae76e7d18355a0` accurately describes guest-local and signed-in cloud sync. Post-merge CI `47554908755` passed.
+- Landing-page card update commit `ed77fe8d64bd26c480f3127f6812932a455962d0` marks Workload Manager Available and lists cloud sync, backup and 85 topics.
+- Active next branch: `feature/topical-navigator`.
+- Existing Topical Navigator page is still only a design preview.
+- Reuse existing 10-year direct paper catalogue in `past-papers/catalogue.js` / `catalogue-tests.js`; it includes 2016–2025 sessions for Maths 9709, Physics 9702 and CS (legacy 9608 before 2021; current 9618 from 2021), with direct QP/MS PDF links and available CS inserts. Do not duplicate this data.
+- Reuse `useful-tools/workload-manager/workload-data.js` topic IDs as the navigator's taxonomy.
+- Critical: catalogue paper/component presence is not a verified question-to-topic mapping. Add exact question numbers only after checking source paper content. Store metadata and links only; do not copy CAIE question wording or PDFs into the site.
+- Next: audit catalogue tests and coverage, define topic-question mapping schema, implement filters/results, add mapping validation and Playwright tests. Start with a verified slice, then scale across the existing archive.
+- Public Pages smoke test and real-account auth acceptance remain unverified due Browser Use credits and environment network restrictions. Do not claim them passed.
+- Keep all work in Useful Tools. Do not drift into CS learning-area changes.
