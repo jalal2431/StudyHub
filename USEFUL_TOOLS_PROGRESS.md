@@ -1266,4 +1266,4 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Expected total: 784 question references (Physics 560, Maths 187, CS 37); eight new Physics P3 records.
 - Regression assertions now cover Q1/Q2 for all four components and the O/N P3 graph-match browser check expects seven variants (31, 33–38).
 - The previous P3 browser assertion fix is already validated by successful run 47570169548 on parent commit f76d10d. This new batch is not validated until its own CI run completes.
-- This batch is committed atomically with the source, focused tests, browser test and audit. The resulting commit SHA and CI run are recorded in the next checkpoint update. No merge or deployment performed.
+- This batch is committed atomically with the source, focused tests, browser test and audit. Code/audit/test batch commit: `b7df8f2911387eba881c578978cb4b0037794e09`. GitHub Actions run `47571311997` was created for this commit and was queued at the time of this checkpoint; its final result must be checked before this batch is called validated. No merge or deployment performed.
