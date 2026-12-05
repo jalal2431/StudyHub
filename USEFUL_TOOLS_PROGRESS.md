@@ -956,3 +956,37 @@ Current PR #34 remains draft, unmerged and undeployed.
 - Physics P1 2025 complete for all listed variants.
 - Physics P2 2025 complete for all listed variants.
 - Physics P3 F/M /33 has one Q1/Q2 mapping block only; do not duplicate it.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P3 May/June variant 31 added)
+
+Current PR #34 remains draft, unmerged and undeployed.
+
+### Physics P3 verified components
+- F/M /33: Q1 and Q2 mapped to the existing P3 practical-skill topics.
+- M/J /31: Q1 and Q2 mapped to the existing P3 practical-skill topics.
+- Both exact QP/MS covers checked. The M/J /31 Q1 includes repeated spring-oscillation measurements, a results table, a graph and gradient/intercept analysis; Q2 includes measurements, uncertainty, conclusions and evaluation.
+- The existing P3 topic tree has 3 chapters and 11 topics; use those exact IDs. Planning is not tagged for Paper 3.
+
+### Current code/test totals
+- Question map: 758 records — Physics 534, Maths 187, CS 37.
+- P3 tests assert both question numbers, exact QP sources, topic-level mapping and key practical-skill tags.
+- Browser test checks F/M /33 measurement filtering and M/J /31 graph-construction filtering.
+- The last completed run on commit `4c195ae707ab3eeb6953c8d6f0233e696a5c53e1` failed because a test incorrectly required every Physics record to be chapter-level. This is no longer true after adding P3 topic-level records. The assertion has been split: P1/P2 must be chapter-level, P3 must be topic-level.
+- Latest branch HEAD: `1386eb91453cd3c74090e40b1b8c3a64dbd085cd`.
+- Latest code/test commit: `1386eb91453cd3c74090e40b1b8c3a64dbd085cd`.
+- Check Actions for a new run on this HEAD; earlier failures are from pre-fix commits.
+
+### Exact next actions
+1. Check the new workflow run on `1386eb91453cd3c74090e40b1b8c3a64dbd085cd`; inspect map and browser tests.
+2. Continue Physics P3 M/J/25 variants 32, 33, 34, 35, 37 and 38.
+3. Then Physics P3 O/N/25 variants 31, 33, 34, 35, 36, 37 and 38.
+4. Each QP/MS pair must be opened and its Q1/Q2 practical skills classified individually. Do not assume every Q2 needs graph skills.
+5. Complete CS P1/P2 2025 after P3; do not start 2024 until all 2025 components are reconciled.
+6. Update this file and the audit after each batch with exact SHA, CI status, totals and next component.
+
+### Do not repeat completed work
+- Maths P1/P4 2025 complete.
+- Physics P1 2025 complete.
+- Physics P2 2025 complete.
+- Physics P3 F/M /33 and M/J /31 complete; no duplicate blocks.
