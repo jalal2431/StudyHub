@@ -514,6 +514,12 @@ addChapterTopics("25","s","24","https://pastpapers.papacambridge.com/directories
  [4],[2,3],[3,5,6],[7,8],[9,10],[9,10],[11]
 ]);
 
+
+/* October/November 2025 Physics Paper 2 variant 22 — six structured questions; exact QP/MS covers checked. */
+addChapterTopics("25","w","22","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_22.pdf",[
+ [1,3,4],[3,4],[4,6],[8],[10],[11]
+]);
+
 var api={version:1,records:records};
 root.StudyHubTopicalQuestionMap=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
