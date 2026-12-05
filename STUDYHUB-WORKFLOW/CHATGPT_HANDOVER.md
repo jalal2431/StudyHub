@@ -1437,3 +1437,15 @@ These are separate unfinished workstreams and should remain until separately rev
 - Wait for all browser suites (Workload Manager, Topical Navigator, Study Timer), fix failures, then merge only after checks pass.
 - Public Pages visual smoke test and real-account auth acceptance remain unverified due browser/network restrictions.
 - After Timer merges, perform a final Useful Tools end-to-end audit; do not drift into Computer Science learning-area changes.
+
+
+## Latest handover — all four Useful Tools pages merged
+
+- Study Timer PR #30 merged to main: `2acdce982ad7ed65383ede5d3edf8c66c36047c7`.
+- Post-merge Useful Tools workflow `47557839214` passed.
+- All four Useful Tools landing-page cards are now Available: Grade Calculator, Workload Manager/Mistake Bank, Topical Navigator and Study Timer.
+- Timer: focus countdown (25/50/90/custom), official Cambridge paper countdowns (Maths P1 110m/P4 75m; Physics P1/P2 75m/P3 120m; CS P1 90m/P2 120m), stopwatch, optional browser notifications, Cozy/Cool themes, local history. Seven official presets validated; 35 browser checks passed.
+- Workload Manager: Supabase snapshot table with owner-only RLS, guest merge, account isolation and local backup; browser tests use mocked Supabase.
+- Topical Navigator: 965 direct QP/MS paper records and 225 verified question mappings (Physics 211, Maths 7, CS 7). It labels chapter-level mappings and unmapped topics honestly.
+- Public Pages visual QA remains unverified because the environment cannot access the Pages URL; Browser Use previously lacked credits and container networking is blocked. Real-account Supabase sign-in/cross-device sync also remains unverified.
+- Final Useful Tools implementation roadmap is complete. Next: final end-to-end QA when reachable and continue verified question mapping. Do not invent another phase or claim the live site was visually checked.
