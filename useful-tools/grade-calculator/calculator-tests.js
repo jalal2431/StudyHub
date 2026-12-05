@@ -6,7 +6,7 @@ function route(seriesId,subjectKey,id){const s=series(seriesId).subjects[subject
 test("all advertised series have valid maxima and descending thresholds",()=>{
  data.series.forEach(series=>Object.keys(series.subjects).forEach(key=>series.subjects[key].routes.forEach(r=>{
   const comps=data.subjects[key].components,max=r.components.reduce((n,c)=>n+comps[c].rawMax*comps[c].factor,0);
-  assert.equal(max,series.subjects[key].maxWeightedMark,series.id+" "+r.id);
+  assert.equal(max,r.maxWeightedMark||series.subjects[key].maxWeightedMark,series.id+" "+r.id);
   const ts=["a","b","c","d","e"].map(g=>r.thresholds[g]);ts.forEach((v,i)=>{assert.ok(Number.isInteger(v));if(i)assert.ok(ts[i-1]>=v);});
  })));
 });
