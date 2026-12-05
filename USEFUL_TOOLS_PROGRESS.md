@@ -1520,3 +1520,6 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Exact /11 QP/MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_qp_11.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_ms_11.pdf
 - Exact /13 QP/MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_qp_13.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_ms_13.pdf
 - CI and Pages deployment for this batch are pending verification.
+
+
+- CI follow-up for 2024 CS Paper 1 /11 and /13 batch: run `47577215128` correctly computed the map as **881** references, but the aggregate regression assertions still expected 866 total and CS 119. Updated the expected total to 881 and Computer Science count to 134; no question-map records changed. The first failure occurred at the aggregate count before any browser tests. Rerun the full workflow.

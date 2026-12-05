@@ -33,7 +33,7 @@ Scope: existing 2024 Computer Science Paper 1 and Paper 2 topical mappings in St
 
 The current map contains only the two May/June components listed above. The following component families are not currently represented by a 2024 CS entry in `topical-map.js`; verify that each paper exists in the official catalogue before adding it:
 
-- Paper 1: M/J variants /11 and /13; O/N variants /11, /12 and /13.
+- Paper 1: O/N variants /11, /12 and /13.
 - Paper 2: M/J variants /21 and /23; O/N variants /21, /22 and /23.
 
 Do not infer availability from the numbering pattern. For each candidate, locate and inspect its exact QP and matching MS, plus an insert for Paper 2 when one is supplied.
