@@ -1896,3 +1896,15 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Added data regression assertions for the four legacy paper trees, unique 9608 topic IDs and the exact 2020 syllabus source. Added browser acceptance checks for the 9608 P1/P2/P3/P4 selector and topic counts.
 - Updated the legacy-syllabus notice and created question-vault/2020-audit.md. No 9608 questions have been mapped in this batch; exact QP/MS review remains required before question references are added.
 - Existing verified totals remain **1174** — Physics 560, Maths 187, Computer Science 427. This taxonomy setup does not change the mapped-question count. Regression workflow and Pages deployment are pending verification.
+
+
+### Legacy 9608 taxonomy CI and Pages verification — 6 December 2026
+
+- Taxonomy implementation commit: `9d05479a51cb933334787f8d8df767d82a484c23` (`feat: add separate legacy 9608 topical syllabus`).
+- Full Useful Tools regression workflow `47582515354` completed successfully for this commit.
+- GitHub Pages deployment `47582514861` completed successfully for the same commit.
+- Confirmed successful steps: grade calculator data tests, Workload Manager hierarchy/cloud-merge tests, ten-year paper catalogue regression, topical map/catalogue validation (1174 references; 560 Physics, 187 Maths, 427 CS), Study Timer data tests, JavaScript syntax checks, Workload Manager browser acceptance, Topical Navigator browser acceptance and Study Timer browser acceptance.
+- The Topical Navigator browser suite now exercises the 9608 year switch, all four legacy paper choices, and syllabus topic selectors for Papers 1–4. The workflow's successful browser step confirms these checks passed.
+- The 9608 topic tree is available only when a pre-2021 CS year is selected. 2021 onward remains on the current 9618 tree. Legacy 9608 records are filtered separately and do not create 9618 Workload Manager mistake-log links.
+- Mapped-reference total is unchanged at **1174**. No 9608 question mappings have been added yet.
+- Next work: inspect exact November 2020 9608 Paper 1 QP/MS pairs for /11, /12 and /13, map only after complete source review, then Paper 2 /21, /22 and /23. Keep Papers 3 and 4 as separate A Level work.
