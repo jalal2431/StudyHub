@@ -741,3 +741,67 @@ These are external independent sources, not StudyHub-owned or StudyHub-verified 
 2. Fix all map/data/browser-test failures before marking the PR ready.
 3. Check the live deployed page after merge; do not claim visual acceptance if the browser service cannot access it.
 4. Continue growing the internal map with source-backed question lists, prioritising more Maths/Mechanics and CS components and additional Physics variants. Keep external banks clearly separate from StudyHub-verified mappings.
+
+
+## 17. Latest checkpoint — expanded bank, browser QA and Supabase audit
+
+This section supersedes section 16's 284-reference count and earlier CI status.
+
+- Active draft PR: [#31 — Expand Topical Navigator question bank and syllabus coverage](https://github.com/jalal2431/StudyHub/pull/31).
+- Branch: `feature/topical-question-bank-expansion`.
+- Current branch head before this documentation-only checkpoint: `eaa0f7113b4fe0843a9e1befb6d5a386186811cb`.
+- Production/main is unchanged; the current live page still has the prior 225-reference map. Do not describe this branch as published.
+
+### Current internal mapping count
+
+- **295** StudyHub-owned question references, with metadata/source URLs only:
+  - Physics 9702: **217** chapter-level references.
+  - Mathematics 9709: **57** topic-level references.
+  - Computer Science 9618: **21** topic-level references.
+- Maths P1 component 12 now includes M/J 2023–2025 and F/M 2025; Mechanics component 42 includes M/J 2024–2025.
+- CS P1 component 12 includes M/J 2023 and 2025; CS P2 component 21 includes M/J 2025.
+- Physics 9702/24 O/N 2025 was added at chapter-level.
+- Every mapping is checked against the current Workload Manager taxonomy and the existing paper catalogue. Question text and scanned papers are not copied.
+
+### Large external banks
+
+The Navigator now links to clearly labelled independent external banks, separate from StudyHub's own 295 references:
+
+- Maths 9709: PrepWithTee reports 4,900 questions across all 9709 papers and 36 chapters, including P1 and Mechanics.
+- Physics 9702: Pastopic reports 2,372 questions overall, including 1,931 AS questions.
+- CS 9618: PrepWithTee reports 2,385 questions across 20 chapters and AS/A Level papers.
+- Paperstreak reports 14,890 questions across 928 papers (2016–2025), including Maths P1/Mechanics, Physics AS and CS AS. It is free without sign-up; its topic tags are automated and spot-checked, not manually verified one by one.
+
+These counts belong to the external providers, not StudyHub's internal map. Check syllabus year and paper route before use.
+
+### Syllabus-selector UX and browser tests
+
+Underlying Workload Manager taxonomy includes all three subjects. The PR shows live chapter/topic counts for the selected paper and tests:
+
+- Maths P1: 1 chapter / 8 topics.
+- Maths Mechanics: 1 chapter / 5 topics.
+- Physics AS theory: 11 chapters / 31 topics.
+- CS P1: 8 chapters / 18 topics.
+- CS P2: 4 chapters / 12 topics.
+
+Run 107 at commit `a51f231716cd0f915617d4c2e8aa2b7fbcd397ee` passed all Useful Tools jobs, including map validation and all Playwright suites. A small follow-up edit added Paperstreak coverage details to the external-bank note; run 108 for the current code is still in progress at this checkpoint. Do not treat run 107 as validating the final HTML-only follow-up until run 108 completes.
+
+Browserless successfully read the published GitHub Pages page. Browser Use interactive automation still reports insufficient project credits, so Playwright CI is the interaction test route. The published page is still the older main-branch version until PR #31 is merged.
+
+### Supabase audit
+
+Read-only audit of the connected StudyHub Supabase project:
+
+- 26/26 public tables have Row Level Security enabled.
+- No `anon` table grants were found.
+- The `workload_snapshots` table has owner-scoped select/insert/update/delete policies, authenticated-role grants, a unique `user_id` key, and a before-update `updated_at` trigger.
+- No database schema changes were made during this audit.
+- Supabase Security Advisor reports one Auth warning: leaked-password protection is disabled. Supabase documentation says this feature is available on Pro and above. The connected Supabase tools do not expose the Auth setting itself, so it remains a dashboard follow-up; do not claim it is enabled.
+- Real-user sign-in and cross-device sync still need a real browser/account acceptance test. CI's simulated auth tests are not proof of live Auth success.
+
+### Next actions
+
+1. Wait for run 108 on the current PR head and fix any failure.
+2. Continue expanding internal mappings with source-backed paper question lists, especially more Maths/Mechanics and CS sessions and additional Physics variants.
+3. Keep the external banks clearly separated from StudyHub-verified matches.
+4. Only after the user-requested scope is complete and final checks pass, merge/publish and then move to the next Useful Tools milestone.
