@@ -157,3 +157,10 @@ Status: implementation staged on `feature/tools-navigation-physics-question-type
 ## Follow-up fix — 6 December 2026
 
 PR #32 was merged to `main` (merge commit `6fcf8f18706b75aca51cdfd11c4c7c036242c783`). The first Playwright run then exposed a pre-existing CSS interaction: `.tn-field { display:flex }` overrode the browser's default `[hidden]` rendering, so hidden topic/question-type fields remained visible. A fix branch adds an explicit `.tn-field[hidden]{display:none}` rule and removes temporary diagnostic output from the browser test. Validate the fix before publishing it; no further merge is authorized without explicit approval.
+
+
+Validation update — PR #33 fix branch (`fix/topical-filter-hidden-state`):
+- Added `.tn-field[hidden]{display:none}` so fields marked hidden are actually removed from layout despite the generic flex styling.
+- Updated Playwright tests to reflect the single-level Maths P1 selector and to select the exact Physics Paper 1 question card. These exposed test assumptions that had been masked by the hidden-state CSS issue.
+- Useful Tools regression workflow run `47563177816` completed successfully, including the Topical Navigator browser acceptance suite; the browser suite verifies MCQ-only, structured-only, all-types, full-paper archive filtering, and correct hide/show behavior.
+- PR #33 is open for review and is not merged. Do not merge without the user's explicit approval.
