@@ -210,6 +210,7 @@ const server=http.createServer((req,res)=>{
   check(["9618/21/O/N/23 Q3","9618/22/O/N/23 Q3","9618/23/O/N/23 Q3"].every(code=>csP2ON23Adt.includes(code)),"CS Paper 2 O/N 2023 ADT filter finds stack, linked-list and queue implementations");
   await page.selectOption("#tn-year","24");
   await page.selectOption("#tn-topic","all");
+  await page.selectOption("#tn-chapter","all");
   await page.selectOption("#tn-session","s");
   await page.selectOption("#tn-year","23");
   const csP2MJ23Text=await page.locator("#tn-question-results").textContent();
@@ -220,6 +221,7 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-year","24");
   await page.selectOption("#tn-session","w");
   await page.selectOption("#tn-topic","all");
+  await page.selectOption("#tn-chapter","all");
 
   await page.selectOption("#tn-topic","9618-p2-10.4");
   const csP2ON24Adt=await page.locator("#tn-question-results").textContent();

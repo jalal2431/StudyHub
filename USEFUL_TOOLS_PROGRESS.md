@@ -1724,3 +1724,6 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Exact /22 QP/MS/insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_qp_22.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_ms_22.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_in_22.pdf
 - Exact /23 QP/MS/insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_qp_23.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_ms_23.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_in_23.pdf
 - CI and Pages for this batch are pending verification.
+
+
+- CI correction for the 2023 CS P2 M/J browser test: run `47579522121` passed map/data and catalogue validation plus Workload Manager browser tests, but Topical Navigator browser acceptance failed at the new M/J/23 total assertion. Root cause: after choosing the ADT topic, the navigator also selected its parent chapter; resetting only the topic to `all` left that chapter filter active, restricting the all-questions count. Reset the chapter selector to `all` after clearing the topic at both transition points. No mappings or expected totals changed. Rerun full CI.
