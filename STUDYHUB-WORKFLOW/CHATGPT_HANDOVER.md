@@ -1350,3 +1350,20 @@ These are separate unfinished workstreams and should remain until separately rev
 - Browser acceptance remains outstanding. Browser Use could not launch because its project has insufficient credits. No desktop/mobile visual or interactive browser pass has been completed or claimed.
 - Next: complete a real published-page browser acceptance pass (desktop/mobile, series/route selection, AS/A Level grade options, calculation, target planning, clear, keyboard focus and source links). Then start Milestone 3 — Workload Manager + Mistake Bank.
 - Keep work scoped to Useful Tools. Do not switch to CS notes or learning-area tasks.
+
+
+## Latest StudyHub handover — 5 December 2026, Workload Manager started
+
+- PR #26 is merged to main: `0d9a5662cc9596a618b3435bca90aa14ef90c918`. Its pre-merge and post-merge workflows passed. Calculator browser acceptance remains a known gap.
+- The user asked to merge and continue, so the next Useful Tools workstream is now underway.
+- Draft PR #27: https://github.com/jalal2431/StudyHub/pull/27
+- Branch: `feature/workload-manager-mistake-bank`; latest known head `b9f23e08d03685214c3900bcdeeae2c90a827eab`.
+- The branch replaces the Workload Manager preview with a first interactive tracker and Mistake Bank.
+- 85 topic IDs across AS Maths 9709 (P1 + Mechanics), Physics 9702 (shared P1/P2 theory + P3 practical), and CS 9618 (P1 sections 1–8, P2 sections 9–12). Official Cambridge syllabus versions: Maths 2026–27, Physics 2025–27, CS 2027–29.
+- Each topic has four separate booleans: learned, revised, topical attempt 1, topical attempt 2.
+- Mistake Bank supports silly vs conceptual mistakes, question references, what went wrong, correction/lesson, review/retest states, and flags topics with 2+ unresolved conceptual mistakes.
+- Progress and mistakes are currently localStorage-only. JSON export and print checklist exist. Cloud sync, conflict-safe guest import, and browser-level tests are still missing. Do not represent the draft as complete or merge-ready.
+- CI run `47552227065` passed the earlier 84-topic draft snapshot, but the latest 85-topic head has no fresh run yet. Re-run/obtain fresh CI before advancing.
+- Browser acceptance is blocked: remote browser project has insufficient credits; local Chromium public navigation returns `ERR_BLOCKED_BY_ADMINISTRATOR`.
+- Next: fresh CI, add safe owner-scoped Supabase cloud sync without modifying existing subject tables/shared auth, then browser tests and acceptance. Keep the PR draft until complete.
+- Continue Useful Tools only; do not drift into CS learning-area notes.
