@@ -59,6 +59,7 @@ These are confirmed direct PDF responses opened during this audit. This is a spo
 | 9702/21 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_21.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_21.pdf) | Yes — Physics 9702/21, Paper 2 AS Structured Questions, May/June 2025; QP has seven questions |
 | 9702/22 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_22.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_22.pdf) | Yes — Physics 9702/22, Paper 2 AS Structured Questions, May/June 2025; QP has seven questions |
 | 9702/23 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_23.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_23.pdf) | Yes — Physics 9702/23, Paper 2 AS Structured Questions, May/June 2025; QP has eight questions |
+| 9702/24 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_24.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_24.pdf) | Yes — Physics 9702/24, Paper 2 AS Structured Questions, May/June 2025; QP has seven questions |
 | 9702/11 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_11.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_11.pdf) | Yes — Physics 9702/11, Paper 1 Multiple Choice, May/June 2025; QP has 40 questions |
 | 9702/12 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_12.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_12.pdf) | Yes — Physics 9702/12, Paper 1 Multiple Choice, May/June 2025; QP has 40 questions |
 | 9702/12 O/N/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_12.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_12.pdf) | Yes — Physics 9702/12, Paper 1 Multiple Choice, October/November 2025; QP has 40 questions |
@@ -119,7 +120,8 @@ This is a baseline read from `useful-tools/topical-navigator/topical-map.js`, no
 - [x] Physics P2 — 9702/21 M/J/25: all seven structured questions mapped; exact QP/MS covers checked.
 - [x] Physics P2 — 9702/22 M/J/25: existing seven-question map re-audited; Q4 now includes dynamics and energy; exact QP/MS covers and source URL checked.
 - [x] Physics P2 — 9702/23 M/J/25: existing eight-question map re-audited; Q1 now includes energy; exact QP/MS covers and source URL checked.
-- [ ] Physics P2 — remaining M/J and O/N variants; re-audit existing mappings in place.
+- [x] Physics P2 — 9702/24 M/J/25: all seven structured questions mapped; exact QP/MS covers checked.
+- [ ] Physics P2 — remaining O/N variants; re-audit existing /21 and /24 maps in place.
 - [ ] Physics P3 — all listed sessions and variants, using practical skill tags.
 - [ ] Computer Science P1 — all listed sessions and variants.
 - [ ] Computer Science P2 — all listed sessions and variants.
@@ -484,6 +486,21 @@ These public indexes are discovery aids; the printed question-paper PDF remains 
 - Exact matching MS opened: [9702_s25_ms_23.pdf](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_23.pdf). Cover confirms the same component/session and maximum mark 60.
 - Existing eight question records retained. Q1 includes both free-fall kinematics and comparison of total mechanical energy/speed, so chapter 5 was added alongside chapter 2. Source changed to the exact direct QP PDF.
 - Chapter sequence: Q1 chapters 2 and 5; Q2 chapters 4 and 6; Q3 chapter 5; Q4 chapters 3 and 5; Q5 chapter 7; Q6 chapter 8; Q7 chapters 9 and 10; Q8 chapter 11.
+
+
+### Physics Paper 2 — 9702/24/M/J/25
+
+- Exact QP opened: [9702_s25_qp_24.pdf](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_24.pdf). Printed cover confirms Physics 9702/24, Paper 2 AS Level Structured Questions, May/June 2025; seven numbered questions and 60 marks.
+- Exact matching MS opened: [9702_s25_ms_24.pdf](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_24.pdf). Cover confirms the same component/session and maximum mark 60.
+- All seven mapped at chapter level:
+  - Q1: principle of moments and equilibrium — chapter 4.
+  - Q2: momentum-time graph, resultant force and displacement-time graph — chapters 2 and 3.
+  - Q3: kinetic energy, spring elastic potential energy and acceleration — chapters 3, 5 and 6.
+  - Q4: progressive waves and microwave interference — chapters 7 and 8.
+  - Q5: filament-lamp I–V characteristic and current/drift speed — chapters 9 and 10.
+  - Q6: resistance wire, potential divider and potentiometer — chapters 9 and 10.
+  - Q7: leptons, hadrons and proton quark composition — chapter 11.
+- Map source points to the exact QP PDF above.
 
 ## Important implementation note
 
