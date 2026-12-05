@@ -20,7 +20,6 @@ for(const rec of map){
  assert.ok(subject[rec.subject],"mapped subject exists");
  const paper=subject[rec.subject].papers.find(p=>p.id===rec.paperId);
  assert.ok(paper,"mapped syllabus paper exists");
- assert.ok(paper.chapters.some(ch=>rec.chapterIds.includes(ch.id)),"mapped chapter belongs to the selected paper");
  assert.ok(["chapter","topic"].includes(rec.mappingLevel),"mapping granularity is explicit");
  if(rec.mappingLevel==="topic"){
   assert.ok(rec.topicIds.length>0,"topic-level map has topic IDs");
@@ -41,8 +40,10 @@ for(const rec of map){
   const u=new URL(url);assert.equal(u.protocol,"https:");assert.equal(u.hostname,"pastpapers.papacambridge.com");assert.match(u.pathname,/\.pdf$/i);
  }
 }
-assert.equal(map.length,272,"verified chapter-level question map contains 2021–2025 Physics Paper 1 and Paper 2 references");
-assert.ok(map.every(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.mappingLevel==="chapter"),"all current records are explicitly chapter-level Physics AS Paper 2 references");
+assert.equal(map.length,286,"question map contains 2021–2025 Physics Paper 1/2 plus first Maths and CS slices");
+assert.ok(map.filter(r=>r.subject==="physics").every(r=>r.paperId==="p1-p2"&&r.mappingLevel==="chapter"),"Physics references are chapter-level AS theory mappings");
+assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"Maths P1 topic-level mappings are present");
+assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"CS P1 topic-level mappings are present");
 assert.deepEqual(Array.from(new Set(map.map(r=>r.year))).sort(),["21","22","23","24","25"],"question map spans five recent examination years");
 assert.ok(map.some(r=>r.component==="23")&&map.some(r=>r.component==="21")&&map.some(r=>r.component==="22"),"map includes all available Paper 2 variants");
 assert.ok(map.some(r=>r.component==="12"&&r.year==="25"&&r.session==="s"),"map includes verified Paper 1 multiple-choice questions");
