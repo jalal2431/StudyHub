@@ -55,7 +55,7 @@ function addTopics(subject,paperId,code,year,session,component,source,questions)
   records.push({subject:subject,paperId:paperId,code:code,year:year,session:session,component:component,question:String(q.question),chapterIds:[],topicIds:q.topicIds,mappingLevel:"topic",source:source});
  });
 }
-addTopics("maths","p1","9709","25","s","12","https://paperstreak.com/past/9709_s25_12",[
+addTopics("maths","p1","9709","25","s","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_12.pdf",[
  {question:1,topicIds:["9709-p1-1.2"]},
  {question:2,topicIds:["9709-p1-1.1"]},
  {question:3,topicIds:["9709-p1-1.6"]},
@@ -82,7 +82,7 @@ addTopics("maths","p1","9709","25","m","12","https://pastpapers.papacambridge.co
  {question:11,topicIds:["9709-p1-1.2"]}
 ]);
 
-addTopics("maths","p1","9709","25","w","12","https://paperstreak.com/past/9709_w25_12",[
+addTopics("maths","p1","9709","25","w","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_12.pdf",[
  {question:1,topicIds:["9709-p1-1.1"]},
  {question:2,topicIds:["9709-p1-1.6"]},
  {question:3,topicIds:["9709-p1-1.2"]},
