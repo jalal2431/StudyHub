@@ -34,7 +34,7 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-paper","p1");
   check((await page.locator("#tn-syllabus-count").textContent()).includes("8 individual topics"),"selected syllabus coverage count is visible");
   check(await page.locator(".tn-archive-card").count()>0,"ten-year paper catalogue populates full-paper archive");
-  check(await page.locator(".tn-result").count()===7,"default Maths P1 shows only its seven audited question references");
+  check(await page.locator(".tn-result").count()===32,"default Maths P1 shows all mapped questions across the three audited sessions");
 
   await page.selectOption("#tn-subject","physics");
   await page.selectOption("#tn-paper","p1-p2");
@@ -76,7 +76,7 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-component","12");
   await page.selectOption("#tn-year","25");
   check((await page.locator("#tn-archive-results").textContent()).includes("9709/12"),"Maths full-paper archive is available");
-  check(await page.locator(".tn-result").count()===7,"Maths 9709/12 shows its seven audited question references");
+  check(await page.locator(".tn-result").count()===11,"Maths 9709/12 shows all eleven audited 2025 question references");
   check((await page.locator("#tn-question-results").textContent()).includes("9709/12/M/J/25 Q1"),"Maths question reference uses the correct paper code");
   check(await page.locator(".tn-result").count()===11,"Maths 2025 Paper 12 includes all eleven question references");
   await page.selectOption("#tn-paper","p4");
