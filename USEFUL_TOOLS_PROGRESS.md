@@ -1953,3 +1953,34 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
   - /22: https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_qp_22.pdf ; https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_ms_22.pdf ; https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_pm_22.pdf?dl=1
   - /23: https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_qp_23.pdf ; https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_ms_23.pdf ; https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_pm_23.pdf
 - CI and Pages deployment for this batch are pending verification.
+
+
+## Priority override and checkpoint — 6 December 2026
+
+The user's latest instruction explicitly changes the active work priority. This supersedes older calculator-first / 9608-legacy continuation notes where they conflict.
+
+### Governing scope
+- Finish mapping the current 9618 Computer Science syllabus as comprehensively as possible, covering every available session and variant from the new-syllabus era. Do not continue expanding retired 9608 references. Existing 9608 references may remain separately labelled as legacy; do not delete them.
+- After the 9618 mapping audit is complete, continue expanding Mathematics 9709 and Physics 9702 references.
+- Fix the Maths Paper 4 Mechanics chapter selector: the five syllabus areas must appear as the main chapter choices, rather than one umbrella Mechanics chapter with the five areas in the secondary individual-topic selector.
+- Preserve existing mappings and audit history. Do not duplicate component/question keys.
+- Update this ledger after each meaningful batch and before every context handoff. Distinguish code totals from live/deployed totals and report exact CI/deployment evidence.
+
+### Repository state observed before this checkpoint
+- Latest inspected commit: 3243d8773478e2409edd75126a827d55cf20c625 — added 15 legacy 9608 Paper 2 O/N 2020 mappings.
+- Its general StudyHub regression workflow 47583417409 passed.
+- Its Useful Tools workflow 47583417327 failed in the Topical Navigator browser acceptance step. Data/catalogue checks and Workload Manager browser tests passed; this is not a fully green run.
+- Map totals at that commit: 1,211 references (Physics 560, Maths 187, CS 464). The 2020 legacy 9608 slice is 37 references; the remaining 427 are current 9618 references. Keep the legacy/current distinction explicit.
+- No further 9608 expansion is authorised by the latest instruction.
+
+### Mechanics selector correction in progress
+- Root cause: topical-navigator.js special-cased Maths P1 only. Maths P4 data contains one umbrella chapter named Mechanics with five actual syllabus areas stored as topics, so the UI displayed the umbrella as the only chapter.
+- Focused fix on branch fix/math-p4-chapter-selector: treat both Maths P1 and P4 as flat syllabus-topic selectors, expose the eight P1 areas / five Mechanics areas in the main Chapter selector, and hide the redundant Individual topic selector for both.
+- Browser acceptance now asserts all five Mechanics chapter choices and verifies that selecting Kinematics filters to mapped questions.
+- This branch is not merged or deployed. Run the dedicated Useful Tools workflow and general regression workflow against the exact branch head before considering release.
+
+### Next actions
+1. Finish and validate the Mechanics selector fix; update this checkpoint with exact commit and CI results.
+2. Audit the full current 9618 reference inventory by year/session/paper/component, compare the map with the ten-year catalogue, and record every missing variant. Verify exact QP/MS and every printed question before adding records.
+3. Do not start 9608 work again. Treat 9608 only as an isolated historical syllabus.
+4. Once 9618 coverage is reconciled, proceed with 9709 Maths and 9702 Physics, updating this ledger and the 2025 audit after each batch.
