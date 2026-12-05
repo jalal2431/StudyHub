@@ -201,6 +201,18 @@ assert.deepEqual(physicsMJ25P2V3.find(r=>r.question==="1").chapterIds,["physics-
 const physicsMJ25P2V4=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="25"&&r.session==="s"&&r.component==="24");
 assert.equal(physicsMJ25P2V4.length,7,"9702/24/M/J/25 has seven mapped structured questions");
 assert.deepEqual(physicsMJ25P2V4.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7"],"all May/June Physics P2 variant 24 questions are mapped exactly once");
+
+const physicsON25P2V1=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="25"&&r.session==="w"&&r.component==="21");
+assert.equal(physicsON25P2V1.length,6,"9702/21/O/N/25 has six mapped structured questions");
+assert.deepEqual(physicsON25P2V1.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6"],"all October/November Physics P2 variant 21 questions are mapped exactly once");
+assert.ok(physicsON25P2V1.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_21.pdf"),"October/November Physics P2 variant 21 maps to the exact source QP");
+const physicsON25P2V4=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="25"&&r.session==="w"&&r.component==="24");
+assert.equal(physicsON25P2V4.length,6,"9702/24/O/N/25 has six mapped structured questions");
+assert.deepEqual(physicsON25P2V4.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6"],"all October/November Physics P2 variant 24 questions are mapped exactly once");
+assert.ok(physicsON25P2V4.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_24.pdf"),"October/November Physics P2 variant 24 maps to the exact source QP");
+assert.deepEqual(physicsON25P2V4.find(r=>r.question==="1").chapterIds,["physics-as-2","physics-as-3"],"October/November variant 24 projectile question includes kinematics and dynamics");
+assert.deepEqual(physicsON25P2V4.find(r=>r.question==="5").chapterIds,["physics-as-1","physics-as-9"],"October/November variant 24 resistance measurement includes uncertainty and electricity");
+
 assert.ok(physicsMJ25P2V4.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_24.pdf"),"May/June Physics P2 variant 24 maps to the exact source QP");
 
 
