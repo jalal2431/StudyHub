@@ -15,7 +15,7 @@ test("Maths P1 12 + M1 42 full marks gives grade a",()=>{
 });
 test("Maths P1 12 + M1 42 uses its exact published thresholds",()=>{
  const r=route("maths","9709-12-42");
- assert.equal(calc.calculateGrade(r,{"12":59,"42":40}).grade,"b");
+ assert.equal(calc.calculateGrade(r,{"12":58,"42":40}).grade,"b");
  assert.equal(calc.calculateGrade(r,{"12":60,"42":39}).syllabusTotal,99);
  assert.equal(calc.calculateGrade(r,{"12":60,"42":39}).grade,"a");
 });

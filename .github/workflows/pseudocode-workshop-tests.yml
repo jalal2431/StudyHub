@@ -8,6 +8,9 @@ on:
       - cs/pseudocode-workshop
       - redesign/cs-subject-experience
     paths:
+      - "useful-tools/grade-calculator/**/*.js"
+      - "useful-tools/grade-calculator/**/*.html"
+      - "useful-tools/tools.css"
       - "cs/paper2/pseudocode-*.js"
       - "cs/*.js"
       - "cs/**/*.js"
@@ -33,6 +36,9 @@ on:
     branches:
       - main
     paths:
+      - "useful-tools/grade-calculator/**/*.js"
+      - "useful-tools/grade-calculator/**/*.html"
+      - "useful-tools/tools.css"
       - "cs/paper2/pseudocode-*.js"
       - "cs/*.js"
       - "cs/**/*.js"
@@ -149,6 +155,9 @@ jobs:
 
       - name: Run Paper 1 source inventory and answer-data audit
         run: node cs/paper1-audit-tests.js
+
+      - name: Run Useful Tools grade calculator regression tests
+        run: node useful-tools/grade-calculator/calculator-tests.js
 
       - name: Run homepage timetable and official reference regression checks
         run: node exam-reference-tests.js
