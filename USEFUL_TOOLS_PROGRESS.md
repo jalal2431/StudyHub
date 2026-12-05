@@ -225,3 +225,37 @@ Active work is on draft PR #34, branch `vault/2025-yearly-expansion` (base `main
 
 ### Session handover rule
 Always read this checkpoint and the 2025 audit before resuming. Do not repeat completed 9709/11, /13 or /15 M/J/25 mapping work. Resume at the stale browser assertion fix, then proceed to 9709/12 F/M/25.
+
+
+## Question Vault checkpoint — 6 December 2026 (supersedes prior resume point)
+
+Current PR: #34, draft, branch `vault/2025-yearly-expansion`, base `main`: https://github.com/jalal2431/StudyHub/pull/34. Keep it unmerged and undeployed pending user approval.
+
+### What is now complete
+- 9709/11 M/J/25: 10/10 question mappings added, exact QP/MS covers checked.
+- 9709/13 M/J/25: 11/11 mappings added, exact QP/MS covers checked.
+- 9709/15 M/J/25: 10/10 mappings added, exact QP/MS covers checked.
+- 9709/12 F/M/25: the repository already had an 11-question mapping. Re-audited it against the exact printed QP and matching MS, corrected Q1 from coordinate geometry to quadratics, corrected Q10 to include differentiation as well as integration, and replaced the generic source link with the exact direct QP PDF URL. Do not add another block for this component.
+- 9709/11 O/N/25: 11/11 mappings added from the exact QP; matching MS and covers checked.
+- Audit file records the paper identity, exact QP/MS URLs and topic classification for the new/re-audited papers.
+- M/J 2025 Maths P1 now has 42 mapped questions across variants 11, 12, 13 and 15. O/N 2025 Maths P1 currently has 21 mapped questions across variants 11 and 12 (the /12 map is pre-existing and not yet re-audited). F/M 2025 /12 has 11 mapped questions.
+
+### Duplicate prevention / validation correction
+- An intermediate commit accidentally appended a duplicate F/M /12 map; the workflow correctly failed on the duplicate-key assertion. That duplicate block was removed. The pre-existing F/M /12 block was edited in place instead.
+- Current expected topical map totals after the deduplication: 363 records overall (Physics 217, Maths 109, CS 37).
+- Default Maths P1 browser result expectation is 95 across currently mapped sessions/years. M/J 2025 is 42; O/N 2025 is 21.
+- Browser test expectations were updated for those counts and exact variant presence. The map tests assert the exact 11-question sets and source URLs for F/M /12 and O/N /11.
+- Latest branch HEAD at this checkpoint: `4f2a513172079f52538048d04d048e7d219d39e3`. Workflow run `47566360263` was in progress on the preceding map commit `c95f9d95096ed98ae4864b4752d26c4cac421ee9`; the latest commits may have newer pending/cancelled runs. Check Actions by branch HEAD before declaring validation passed.
+
+### Exact next actions
+1. Check the latest Actions run for branch HEAD `4f2a513172079f52538048d04d048e7d219d39e3`. If the run on `c95f9d95096ed98ae4864b4752d26c4cac421ee9` completed, inspect its logs; it may predate the last test expectation updates. Do not claim a clean run until the latest HEAD passes.
+2. Re-audit existing 9709/12 M/J/25 and 9709/12 O/N/25 maps against their exact printed QPs/MSs. Do not duplicate them. Confirm question counts, fix incorrect topic IDs and replace non-direct source links with exact QP URLs if needed.
+3. Map 9709/13 and 9709/15 O/N/25 (each exact QP/MS pair, every printed question) and update exact tests. Then complete Maths P4 2025 before moving to Physics and CS.
+4. Continue the 2025 inventory, link checks and component coverage as documented in `question-vault/2025-audit.md`.
+5. Update this file and the audit after each verified batch. At each checkpoint record exact branch HEAD, tests and exact next component. Never redo 9709/11, /13, /15 M/J/25 or /11 O/N/25 mapping work.
+
+### Evidence URLs for current completed batch
+- 9709/12 F/M/25 QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m25_qp_12.pdf
+- 9709/12 F/M/25 MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m25_ms_12.pdf
+- 9709/11 O/N/25 QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_11.pdf
+- 9709/11 O/N/25 MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_ms_11.pdf
