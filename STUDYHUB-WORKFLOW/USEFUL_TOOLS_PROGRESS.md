@@ -337,3 +337,63 @@ The calculation UI clearly distinguishes raw marks, weighted syllabus totals and
 ### Next exact action
 
 Continue Milestone 2 only. Resolve the browser-preview limitation or arrange an available preview, complete desktop/mobile acceptance, then finish the historical source audit. Do not begin Workload Manager + Mistake Bank until the calculator has passed these checks and is published on `main`.
+
+## 8. Latest historical-route checkpoint — 5 December 2026
+
+**Supersedes the historical-source review status in section 7.**
+
+- **Active branch:** `feature/grade-calculator-june-2026-final`
+- **Active PR:** #26 — https://github.com/jalal2431/StudyHub/pull/26
+- **Latest head:** `acb8583ed5c9a0c0673c22f2420574410a1cf7c5`
+- **PR #26 remains open and mergeable.** PR #25 is closed unmerged.
+- No calculator code has been merged or published.
+
+### Historical A Level routes added and source-checked
+
+The official November 2025 and March 2026 PDFs contain A Level routes, so the live catalogue now includes them instead of silently presenting those sessions as AS-only.
+
+| Series | Subject | AS routes | A Level routes | Total |
+|---|---|---:|---:|---:|
+| June 2026 | Mathematics | 15 | 37 | 52 |
+| June 2026 | Physics | 8 | 28 | 36 |
+| June 2026 | Computer Science | 4 | 15 | 19 |
+| March 2026 | Mathematics | 3 | 11 | 14 |
+| March 2026 | Physics | 1 | 8 | 9 |
+| March 2026 | Computer Science | — | — | No published session table in the current source set |
+| November 2025 | Mathematics | 12 | 35 | 47 |
+| November 2025 | Physics | 7 | 26 | 33 |
+| November 2025 | Computer Science | 4 | 13 | 17 |
+
+- Added the March 2026 Mathematics and Physics linear/staged combinations and November 2025 Mathematics, Physics and Computer Science linear/staged combinations.
+- Added the missing November 2025 Computer Science AS 11 + 22 route.
+- Corrected/confirmed Mathematics components 75 and 78 as 125 raw/weighted marks (factor 1), as shown in the official component-weighting guide. This matters for the March/November staged routes.
+- Historical A Level route maxima are checked in tests: Mathematics 250, Physics 260, Computer Science 300 for the published routes in these series.
+- All route component references are checked against the component metadata; route thresholds are checked for completeness and descending order.
+
+### Official historical sources
+
+- March 2026 Mathematics 9709: https://www.cambridgeinternational.org/Images/758531-mathematics-9709-march-2026-grade-threshold-table.pdf
+- March 2026 Physics 9702: https://www.cambridgeinternational.org/Images/758533-physics-9702-march-2026-grade-threshold-table.pdf
+- November 2025 Mathematics 9709: https://www.cambridgeinternational.org/Images/749725-mathematics-9709-november-2025-grade-threshold-table.pdf
+- November 2025 Physics 9702: https://www.cambridgeinternational.org/Images/749728-physics-9702-november-2025-grade-threshold-table.pdf
+- November 2025 Computer Science 9618: https://www.cambridgeinternational.org/Images/749702-computer-science-9618-november-2025-grade-threshold-table.pdf
+- Component weighting factors: https://www.cambridgeinternational.org/images/206341-syllabus-component-weighting-factors.pdf
+
+### Latest validation on PR #26
+
+- Dedicated Useful Tools workflow **47549876165**: passed.
+- Full StudyHub regression workflow **47549876085**: passed.
+- Live calculator integration suite: **32 checks completed**.
+- Secondary `data.json` / `engine.js` suite: **18/18 passed**.
+- Wider regression checks, including the 343-check Paper 1 source audit, passed.
+
+### Remaining before merge
+
+1. Browser acceptance remains incomplete. A live preview could not be tested in this session; do not mark desktop/mobile QA as passed.
+2. The secondary `data.json` dataset still contains June 2025 data but is not loaded by the live page. Reconcile or explicitly keep it as a separate audit fixture before claiming a unified catalogue.
+3. Do not claim five years of grade-threshold coverage: the current live source catalogue covers June 2026, March 2026 and November 2025. June 2025 exists only in the secondary dataset.
+4. After browser QA and the data-source decision, merge PR #26, verify the GitHub Pages production page, and only then begin Milestone 3.
+
+### Next exact action
+
+Complete browser acceptance of PR #26 and decide whether June 2025 should be merged into the live catalogue. Keep the project on Milestone 2; do not begin Workload Manager + Mistake Bank yet.
