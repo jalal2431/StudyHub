@@ -239,6 +239,45 @@ addTopics("maths","p1","9709","25","s","15","https://pastpapers.papacambridge.co
  {question:10,topicIds:["9709-p1-1.1","9709-p1-1.3"]}
 ]);
 
+
+/*
+ * Independently classified from the printed 9709/12/F/M/25 question paper.
+ * Matching QP/MS covers identify the same February/March 2025 component;
+ * all eleven printed questions are mapped at syllabus-topic level.
+ */
+addTopics("maths","p1","9709","25","m","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m25_qp_12.pdf",[
+ {question:1,topicIds:["9709-p1-1.1"]},
+ {question:2,topicIds:["9709-p1-1.7"]},
+ {question:3,topicIds:["9709-p1-1.6"]},
+ {question:4,topicIds:["9709-p1-1.4"]},
+ {question:5,topicIds:["9709-p1-1.6"]},
+ {question:6,topicIds:["9709-p1-1.3"]},
+ {question:7,topicIds:["9709-p1-1.5"]},
+ {question:8,topicIds:["9709-p1-1.6"]},
+ {question:9,topicIds:["9709-p1-1.7","9709-p1-1.8"]},
+ {question:10,topicIds:["9709-p1-1.7","9709-p1-1.8"]},
+ {question:11,topicIds:["9709-p1-1.2"]}
+]);
+
+/*
+ * Independently classified from the printed 9709/11/O/N/25 question paper.
+ * Matching QP/MS covers identify the same October/November 2025 component;
+ * all eleven printed questions are mapped at syllabus-topic level.
+ */
+addTopics("maths","p1","9709","25","w","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_11.pdf",[
+ {question:1,topicIds:["9709-p1-1.1"]},
+ {question:2,topicIds:["9709-p1-1.5","9709-p1-1.6"]},
+ {question:3,topicIds:["9709-p1-1.6"]},
+ {question:4,topicIds:["9709-p1-1.1","9709-p1-1.2"]},
+ {question:5,topicIds:["9709-p1-1.5"]},
+ {question:6,topicIds:["9709-p1-1.2"]},
+ {question:7,topicIds:["9709-p1-1.4","9709-p1-1.7"]},
+ {question:8,topicIds:["9709-p1-1.8"]},
+ {question:9,topicIds:["9709-p1-1.6"]},
+ {question:10,topicIds:["9709-p1-1.3"]},
+ {question:11,topicIds:["9709-p1-1.7"]}
+]);
+
 var api={version:1,records:records};
 root.StudyHubTopicalQuestionMap=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
