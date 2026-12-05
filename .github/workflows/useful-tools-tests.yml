@@ -1,9 +1,10 @@
-name: Useful Tools grade calculator tests
+name: Useful Tools regression tests
 on:
   push:
     branches: [main]
     paths:
       - "useful-tools/grade-calculator/**"
+      - "useful-tools/workload-manager/**"
       - ".github/workflows/useful-tools-tests.yml"
   pull_request:
     branches: [main]
@@ -29,6 +30,8 @@ jobs:
       - name: Run calculator UI and calculation integration tests
         if: github.event_name == 'pull_request'
         run: node useful-tools/grade-calculator/calculator-tests.js
+      - name: Validate Workload Manager syllabus hierarchy
+        run: node useful-tools/workload-manager/workload-data-tests.js
       - name: Check calculator JavaScript syntax
         run: |
           node --check useful-tools/grade-calculator/engine.js
