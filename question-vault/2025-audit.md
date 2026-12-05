@@ -99,7 +99,7 @@ This is a baseline read from `useful-tools/topical-navigator/topical-map.js`, no
 | Physics P1 | F/M 12; M/J 11, 12, 13, 14; O/N 11, 12, 13, 14 | F/M /12; M/J /11, /13, /14; O/N /11 newly mapped; existing /12 maps and remaining variants need audit |
 | Physics P2 | M/J 22, 23; O/N 21, 24 | Remaining variants and F/M |
 | Physics P3 | No question-level topical map | Needs a practical-skills classification model; do not force practical tasks into theory chapters |
-| Computer Science P1 | M/J 11, 12; O/N 11 | Remaining M/J 13; O/N 12, 13 |
+| Computer Science P1 | M/J 11, 12, 13; O/N 11 | O/N 12, 13 |
 | Computer Science P2 | M/J 21 | Remaining M/J and O/N variants |
 
 ## 2025 execution checklist
@@ -716,3 +716,13 @@ The existing catalogue generates deterministic PapaCambridge PDF filenames. Exis
 - O/N paper has ten numbered questions. Mapped data representation; relational databases/SQL; logic circuits; bit manipulation; operating-system management and software tools; CPU registers, cores and memory; IP addressing/URLs; malware and ethics; monitoring/control systems; 3D printing/output hardware.
 - Added 18 question-level references, using only the existing 9618 Paper 1 syllabus topic IDs. The two papers remain separate component records; no paper contents or mark-scheme text was copied into StudyHub.
 - Data regression coverage checks exact question counts, sequential question IDs, topic-level mapping, QP source URLs and representative syllabus matches. Browser tests check that Paper 1 results show 15 M/J references (eight /11 plus seven existing /12) and ten O/N /11 references.
+
+
+### Computer Science Paper 1 — 9618/13 M/J/25
+
+- Opened the exact QP and matching MS. The QP cover confirms Computer Science 9618/13, Paper 1 Theory Fundamentals, May/June 2025, 75 marks; the MS cover confirms the same component/session and maximum mark.
+- QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_qp_13.pdf
+- MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_ms_13.pdf
+- The paper has seven numbered questions. Mapped Q1 to data representation, bitmap graphics and sound representation; Q2 to hardware/peripherals and CPU architecture; Q3 to networks, language translators, data security and professional ethics; Q4 to logic gates/circuits; Q5 to assembly language and bit manipulation; Q6 to database concepts, DBMS and SQL; Q7 to binary data representation and arithmetic.
+- Added seven question-level references using existing 9618 Paper 1 syllabus topic IDs. Matching MS content was checked against the question topics; no question or mark-scheme text was copied into StudyHub.
+- Regression assertions check all seven question numbers and the exact QP source. Browser acceptance expectations updated for the new graphics, CPU, and May/June Paper 1 result counts.

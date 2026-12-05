@@ -205,16 +205,16 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-year","25");
   await page.selectOption("#tn-session","s");
   await page.selectOption("#tn-topic","9618-p1-1.2a");
-  check(await page.locator(".tn-result").count()===1&&(await page.locator("#tn-question-results").textContent()).includes("9618/11/M/J/25 Q3"),"CS graphics topic matches the audited M/J /11 bitmap question only");
+  check(await page.locator(".tn-result").count()===2&&(await page.locator("#tn-question-results").textContent()).includes("9618/11/M/J/25 Q3")&&(await page.locator("#tn-question-results").textContent()).includes("9618/13/M/J/25 Q1"),"CS graphics topic finds the /11 bitmap and /13 image-representation questions");
   await page.selectOption("#tn-topic","all");
   await page.selectOption("#tn-chapter","all");
-  check(await page.locator(".tn-result").count()===15&&(await page.locator("#tn-question-results").textContent()).includes("9618/11/M/J/25 Q8"),"CS Paper 1 M/J 2025 shows all 15 mapped questions across /11 and /12");
+  check(await page.locator(".tn-result").count()===22&&(await page.locator("#tn-question-results").textContent()).includes("9618/13/M/J/25 Q7"),"CS Paper 1 M/J 2025 shows all 22 mapped questions across /11, /12 and /13");
   check((await page.locator("#tn-question-results").textContent()).includes("9618/12/M/J/25 Q1"),"CS question reference uses the correct paper code");
   await page.locator("#tn-search").fill("CPU");
-  check(await page.locator(".tn-result").count()===2&&(await page.locator("#tn-question-results").textContent()).includes("9618/11/M/J/25 Q6"),"CPU search finds both audited 2025 Paper 1 CPU questions");
+  check(await page.locator(".tn-result").count()===3&&(await page.locator("#tn-question-results").textContent()).includes("9618/13/M/J/25 Q2"),"CPU search finds all three audited 2025 Paper 1 CPU questions");
   await page.locator("#tn-search").fill("");
   await page.selectOption("#tn-topic","9618-p1-4.1");
-  check((await page.locator("#tn-question-results").textContent()).includes("9618/11/M/J/25 Q6")&&(await page.locator("#tn-question-results").textContent()).includes("9618/12/M/J/25 Q1"),"CS CPU topic filter narrows to both mapped CPU questions");
+  check((await page.locator("#tn-question-results").textContent()).includes("9618/11/M/J/25 Q6")&&(await page.locator("#tn-question-results").textContent()).includes("9618/12/M/J/25 Q1")&&(await page.locator("#tn-question-results").textContent()).includes("9618/13/M/J/25 Q2"),"CS CPU topic filter finds all three mapped CPU questions");
   const csqp=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
   check(csqp.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_qp_11.pdf"),"CS question paper links include the audited M/J /11 direct PDF");
 
@@ -222,7 +222,7 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-chapter","all");
   await page.selectOption("#tn-year","25");
   await page.selectOption("#tn-session","s");
-  check(await page.locator(".tn-result").count()===15&&(await page.locator("#tn-question-results").textContent()).includes("9618/11/M/J/25 Q8"),"CS Paper 1 M/J 2025 shows all eight /11 questions plus seven /12 questions");
+  check(await page.locator(".tn-result").count()===22&&(await page.locator("#tn-question-results").textContent()).includes("9618/13/M/J/25 Q7"),"CS Paper 1 M/J 2025 shows eight /11, seven /12 and seven /13 questions");
   await page.selectOption("#tn-session","w");
   check(await page.locator(".tn-result").count()===10&&(await page.locator("#tn-question-results").textContent()).includes("9618/11/O/N/25 Q10"),"CS Paper 1 O/N 2025 shows all ten audited /11 questions");
 

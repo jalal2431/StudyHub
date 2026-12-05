@@ -1334,3 +1334,12 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - No further question-map data was changed in this checkpoint. Next: validate the updated landing-page badge with CI, then continue filling missing year/session/variant coverage using exact QP/MS inspection and update this ledger after each batch.
 
 - Deployment follow-up: GitHub Pages build/deploy run `47574542905` completed successfully for commit `3d8ef90577124880b612c1ce9e48b8f30f86e9b3`. Re-read the live Useful Tools landing page after deployment: the Topical Navigator card now displays **802 mapped question references**. Re-read the live Topical Navigator counter: default Mathematics P1 displays **117 verified question references**, matching the map and the code's filter logic.
+
+
+### CS Paper 1 /13 M/J 2025 mapping batch — 6 December 2026
+
+- Merged PR #34 is live on `main` at `dc2e71582482ea08b036e9602255f066217ff6fc`; post-merge CI passed. A subsequent Useful Tools landing-page badge refresh was committed at `3d8ef90577124880b612c1ce9e48b8f30f86e9b3` and GitHub Pages deployment run `47574542905` succeeded. The progress-only follow-up commit is `7a6f308d0d409e8a61566e1ff66f5155f4b66d7f`.
+- Verified the exact 9618/13 M/J/25 QP and matching MS PDFs. The QP cover confirms 9618/13 Paper 1 Theory Fundamentals, May/June 2025, 75 marks; the MS cover confirms the same variant/session and maximum mark.
+- Inspected all seven numbered questions and added seven mappings: Q1 data representation/graphics/sound; Q2 hardware and CPU architecture; Q3 networks, translators, data security and ethics; Q4 logic circuits; Q5 assembly and bit manipulation; Q6 databases/DBMS/SQL; Q7 binary data representation.
+- Updated the map, map regression tests, browser acceptance assertions, 2025 audit and this ledger. Expected total is now **809** mapped question references: Physics 560, Maths 187, CS 62. CS P1 M/J/25 now has 22 references across /11 (8), /12 (7) and /13 (7).
+- Next full CI must validate the 809-record map and browser counts before another component is added. No deployment or merge was performed for this new batch; it is a direct main-branch change and will publish through Pages after the workflow succeeds.
