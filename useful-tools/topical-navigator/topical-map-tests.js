@@ -42,12 +42,12 @@ for(const rec of map){
  }
 }
 assert.deepEqual(missingPapers,[],"all mapped paper variants exist in the ten-year catalogue: "+missingPapers.join(", "));
-assert.equal(map.length,374,"question map contains expanded verified Physics, Maths and CS slices");
+assert.equal(map.length,385,"question map contains expanded verified Physics, Maths and CS slices");
 assert.ok(map.filter(r=>r.subject==="physics").every(r=>r.paperId==="p1-p2"&&r.mappingLevel==="chapter"),"Physics references are chapter-level AS theory mappings");
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"Maths P1 topic-level mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"CS P1 topic-level mappings are present");
 const countsBySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
-assert.deepEqual(countsBySubject,{physics:217,maths:120,cs:37},"expanded question references are distributed across all three subjects");
+assert.deepEqual(countsBySubject,{physics:217,maths:131,cs:37},"expanded question references are distributed across all three subjects");
 assert.ok(map.some(r=>r.subject==="maths"&&r.year==="23"&&r.component==="12"),"Maths 2023 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.year==="23"&&r.component==="12"),"CS 2023 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="physics"&&r.year==="25"&&r.session==="w"&&r.component==="24"),"Physics Oct/Nov 2025 Paper 24 chapter mappings are present");
@@ -88,6 +88,12 @@ const mathsON25P1V3=map.filter(r=>r.subject==="maths"&&r.paperId==="p1"&&r.year=
 assert.equal(mathsON25P1V3.length,11,"9709/13/O/N/25 has eleven mapped questions");
 assert.deepEqual(mathsON25P1V3.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7","8","9","10","11"],"all October/November variant 3 questions are mapped exactly once");
 assert.ok(mathsON25P1V3.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_13.pdf"),"October/November variant 3 mappings point to the exact source QP");
+
+const mathsON25P1V5=map.filter(r=>r.subject==="maths"&&r.paperId==="p1"&&r.year==="25"&&r.session==="w"&&r.component==="15");
+assert.equal(mathsON25P1V5.length,11,"9709/15/O/N/25 has eleven mapped questions");
+assert.deepEqual(mathsON25P1V5.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7","8","9","10","11"],"all October/November variant 5 questions are mapped exactly once");
+assert.ok(mathsON25P1V5.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_15.pdf"),"October/November variant 5 mappings point to the exact source QP");
+
 
 
 
