@@ -46,6 +46,55 @@ test("June 2026 standalone AS components use their published thresholds",()=>{
   assert.equal(o.thresholds.a,threshold,subject+" "+id);
  });
 });
+test("March 2026 includes every published Mathematics and Physics A Level route",()=>{
+ const s=series("2026-march");
+ assert.equal(s.subjects.maths.routes.length,14);
+ assert.equal(s.subjects.physics.routes.length,9);
+ assert.equal(s.subjects.cs,undefined);
+ assert.equal(s.subjects.maths.routes.filter(r=>r.level==="a").length,11);
+ assert.equal(s.subjects.physics.routes.filter(r=>r.level==="a").length,8);
+});
+test("November 2025 includes every published A Level route for all three subjects",()=>{
+ const s=series("2025-november");
+ assert.equal(s.subjects.maths.routes.length,47);
+ assert.equal(s.subjects.physics.routes.length,33);
+ assert.equal(s.subjects.cs.routes.length,17);
+ assert.equal(s.subjects.maths.routes.filter(r=>r.level==="a").length,35);
+ assert.equal(s.subjects.physics.routes.filter(r=>r.level==="a").length,26);
+ assert.equal(s.subjects.cs.routes.filter(r=>r.level==="a").length,13);
+});
+test("historical A Level routes use their official weighted maxima",()=>{
+ const checks=[["2026-march","maths",250],["2026-march","physics",260],["2025-november","maths",250],["2025-november","physics",260],["2025-november","cs",300]];
+ checks.forEach(([seriesId,key,expected])=>{
+  const s=series(seriesId).subjects[key];
+  s.routes.filter(r=>r.level==="a").forEach(r=>assert.equal(r.maxWeightedMark,expected,seriesId+" "+key+" "+r.id));
+ });
+});
+test("November 2025 Computer Science includes its standalone AS 11 + 22 route",()=>{
+ const r=route("2025-november","cs","9618-11-22");
+ assert.equal(r.thresholds.a,95);
+ assert.equal(calc.calculateGrade(r,{"11":75,"22":75}).weightedMaximum,150);
+});
+test("March 2026 Mathematics linear A Level route calculates A* out of 250",()=>{
+ const o=calc.calculateGrade(route("2026-march","maths","a-9709-march-lin-12-32-42-52"),{"12":75,"32":75,"42":50,"52":50});
+ assert.equal(o.weightedMaximum,250);assert.equal(o.grade,"A*");assert.equal(o.thresholds["A*"],228);
+});
+test("March 2026 Physics linear A Level route calculates A* out of 260",()=>{
+ const o=calc.calculateGrade(route("2026-march","physics","a-9702-march-lin-12-22-33-42-52"),{"12":40,"22":60,"33":40,"42":100,"52":30});
+ assert.equal(o.weightedMaximum,260);assert.equal(o.grade,"A*");assert.equal(o.thresholds["A*"],210);
+});
+test("November 2025 Mathematics linear A Level route calculates A* out of 250",()=>{
+ const o=calc.calculateGrade(route("2025-november","maths","a-9709-nov-lin-15-35-45-55"),{"15":75,"35":75,"45":50,"55":50});
+ assert.equal(o.weightedMaximum,250);assert.equal(o.grade,"A*");assert.equal(o.thresholds["A*"],227);
+});
+test("November 2025 Physics linear A Level route calculates A* out of 260",()=>{
+ const o=calc.calculateGrade(route("2025-november","physics","a-9702-nov-lin-14-24-37-44-54"),{"14":40,"24":60,"37":40,"44":100,"54":30});
+ assert.equal(o.weightedMaximum,260);assert.equal(o.grade,"A*");assert.equal(o.thresholds["A*"],214);
+});
+test("November 2025 Computer Science linear A Level route calculates A* out of 300",()=>{
+ const o=calc.calculateGrade(route("2025-november","cs","a-9618-nov-lin-11-22-32-42"),{"11":75,"22":75,"32":75,"42":75});
+ assert.equal(o.weightedMaximum,300);assert.equal(o.grade,"A*");assert.equal(o.thresholds["A*"],233);
+});
 test("June 2026 Mathematics AS P1 plus Mechanics 1 calculates the published grade",()=>{
  const o=calc.calculateGrade(route("2026-june","maths","9709-12-42"),{"12":60,"42":39});
  assert.equal(o.weightedMaximum,125);assert.equal(o.syllabusTotal,99);assert.equal(o.grade,"a");
