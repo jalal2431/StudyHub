@@ -1580,3 +1580,16 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - 2024 CS Paper 1 O/N coverage is now /11 (8), /12 (9), /13 (9) = **26 questions**. Combined with M/J/24, all six 2024 Paper 1 variants now have 49 mapped questions.
 - Current totals: **923** — Physics 560, Maths 187, Computer Science 176.
 - Remaining 2024 gaps are Paper 2 O/N variants /21, /22 and /23. Verify exact QP, matching MS and companion inserts before adding mappings.
+
+
+### 2024 CS Paper 2 /21, /22 and /23 O/N mapping batch — 6 December 2026
+
+- Previous 2024 CS P1 O/N /11,/12,/13 batch passed CI `47577750078` and Pages `47577749230`: 923 references (Physics 560, Maths 187, CS 176), catalogue regression passed, Workload Manager browser 22, Topical Navigator browser 94 and Study Timer browser 35.
+- Verified exact 9618/21, /22 and /23 October/November 2024 QP, matching MS and companion inserts. All QP/MS covers confirm Paper 2 Fundamental Problem-solving and Programming Skills, 75 marks. Inspected all eight questions in each component against the MS and insert.
+- Added 24 topic-level mappings using existing Paper 2 syllabus IDs: tax/clock algorithms, file processing, numeric validation, lifecycle/testing, dates and arrays, module/structure charts, grade-boundary processing, IDE/debugging, string masking, stack ADTs, timers, random selection, loyalty-card decomposition, records, linked lists and file restoration.
+- Updated 2024 audit and Topical Navigator data/browser tests. New expected total: **947 references** — Physics 560, Maths 187, Computer Science 200. CS P2 O/N/24 now covers /21 (8), /22 (8), /23 (8) = **24 questions**; all six 2024 P2 M/J+O/N variants now have 48 questions total.
+- Exact /21 QP/MS/insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w24_qp_21.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w24_ms_21.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w24_in_21.pdf
+- Exact /22 QP/MS/insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w24_qp_22.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w24_ms_22.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w24_in_22.pdf
+- Exact /23 QP/MS/insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w24_qp_23.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w24_ms_23.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w24_in_23.pdf
+- Updated the Useful Tools landing badge to **947 mapped question references**.
+- CI and Pages deployment for this batch are pending verification.

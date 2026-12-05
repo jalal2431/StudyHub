@@ -15,6 +15,9 @@ Scope: existing 2024 Computer Science Paper 1 and Paper 2 topical mappings in St
 | 9618/21 Paper 2 | May/June 2024 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_qp_21.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_ms_21.pdf) | [Insert](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_in_21.pdf) |
 | 9618/22 Paper 2 | May/June 2024 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_qp_22.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_ms_22.pdf) | [Insert](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_in_22.pdf) |
 | 9618/23 Paper 2 | May/June 2024 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_qp_23.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_ms_23.pdf) | [Insert](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_in_23.pdf) |
+| 9618/21 Paper 2 | October/November 2024 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w24_qp_21.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w24_ms_21.pdf) | [Insert](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w24_in_21.pdf) |
+| 9618/22 Paper 2 | October/November 2024 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w24_qp_22.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w24_ms_22.pdf) | [Insert](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w24_in_22.pdf) |
+| 9618/23 Paper 2 | October/November 2024 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w24_qp_23.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w24_ms_23.pdf) | [Insert](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w24_in_23.pdf) |
 
 ### 9618/12 M/J/24 — Paper 1
 
@@ -101,3 +104,29 @@ The current May/June 2024 Paper 2 coverage is now /21 (8), /22 (8), /23 (8) = **
 - Added nine topic-level mappings with exact QP source. No question wording or mark-scheme answers copied.
 
 The 2024 Computer Science Paper 1 O/N coverage is now /11 (8), /12 (9), /13 (9) = **26 question references**. Together with M/J/24, all six Paper 1 components for 2024 are now mapped at question level (49 questions total).
+
+
+## October/November 2024 Paper 2 variants
+
+### 9618/21 O/N/24
+
+- Checked exact QP cover: Computer Science 9618/21, Paper 2 Fundamental Problem-solving and Programming Skills, October/November 2024, 75 marks; matching MS cover confirms the same component and maximum mark 75.
+- Checked exact companion insert cover and pseudocode function/operator references.
+- Inspected all eight questions against the MS and insert. Coverage: tax-rate CASE logic and constants; clock/time procedure; text-file last-line processing and Boolean function; numeric-string validation/division; program life cycle and validation test plan; date calculation using month arrays; module headers and structure charts; grade-boundary arrays and file output.
+- Added eight topic-level mappings with exact QP source. No question wording or mark-scheme answers copied.
+
+### 9618/22 O/N/24
+
+- Checked exact QP cover: Computer Science 9618/22, Paper 2 Fundamental Problem-solving and Programming Skills, October/November 2024, 75 marks; matching MS cover confirms the same component and maximum mark 75.
+- Checked exact companion insert cover and pseudocode string/numeric/date function references.
+- Inspected all eight questions against the MS and insert. Coverage: maintenance and IDE debugging; card-number string masking; stack ADT implementation; timer using a global tick counter; run-time errors and infinite loops; random sandwich selection using arrays; loyalty-card module requirements/decomposition/structure chart; character record arrays and assignment/search.
+- Added eight topic-level mappings with exact QP source. No question wording or mark-scheme answers copied.
+
+### 9618/23 O/N/24
+
+- Checked exact QP cover: Computer Science 9618/23, Paper 2 Fundamental Problem-solving and Programming Skills, October/November 2024, 75 marks; matching MS cover confirms the same component and maximum mark 75.
+- Checked exact companion insert cover and pseudocode function/operator references.
+- Inspected all eight questions against the MS and insert. Coverage: constructs/data types/expressions; positive-integer sequence; linked-list ADT; grade-boundary arrays; program life cycle/integration testing and stubs; date-based daylight-saving function; loyalty-card requirements and decomposition; character records, arrays, and text-file save/restore.
+- Added eight topic-level mappings with exact QP source. No question wording or mark-scheme answers copied.
+
+The 2024 CS Paper 2 O/N coverage is now /21 (8), /22 (8), /23 (8) = **24 questions**. Together with M/J/24, all six Paper 2 components for 2024 now have 48 mapped questions. Combined 2024 CS coverage across both papers is **97 question references**.

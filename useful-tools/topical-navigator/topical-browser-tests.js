@@ -188,6 +188,14 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-session","w");
   const csP1ON24Text=await page.locator("#tn-question-results").textContent();
   check(await page.locator(".tn-result").count()===26&&["9618/11/O/N/24 Q8","9618/12/O/N/24 Q9","9618/13/O/N/24 Q9"].every(code=>csP1ON24Text.includes(code)),"CS Paper 1 October/November 2024 shows all 26 audited questions across /11, /12 and /13");
+  await page.selectOption("#tn-paper","p2");
+  await page.selectOption("#tn-topic","all");
+  const csP2ON24Text=await page.locator("#tn-question-results").textContent();
+  check(await page.locator(".tn-result").count()===24&&["9618/21/O/N/24 Q8","9618/22/O/N/24 Q8","9618/23/O/N/24 Q8"].every(code=>csP2ON24Text.includes(code)),"CS Paper 2 October/November 2024 shows all 24 questions across /21, /22 and /23");
+  await page.selectOption("#tn-topic","9618-p2-10.4");
+  const csP2ON24Adt=await page.locator("#tn-question-results").textContent();
+  check(["9618/22/O/N/24 Q3","9618/23/O/N/24 Q3"].every(code=>csP2ON24Adt.includes(code)),"CS Paper 2 O/N 2024 ADT filter finds both stack and linked-list implementations");
+
 
   await page.selectOption("#tn-paper","p2");
   check(await page.locator("#tn-chapter option").count()===5&&await page.locator("#tn-topic option").count()===13,"Computer Science Paper 2 exposes all four chapters and twelve individual topics");
