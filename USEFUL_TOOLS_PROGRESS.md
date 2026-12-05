@@ -1739,3 +1739,15 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - 2023 CS Paper 2 M/J now covers /21, /22 and /23 (8 questions each) = 24 references. Together with O/N (24), all six 2023 P2 variants now have **48** question references. 2023 CS P1 has 46, so 2023 CS total is **94** question references.
 - Current totals: **1034** — Physics 560, Maths 187, Computer Science 287.
 - 2023 CS P1 and P2 are both fully mapped for M/J and O/N. Next: move to 2022 CS mapping after auditing current 2022 gaps and exact QP/MS/insert sources.
+
+
+### 2022 CS Paper 1 /11, /12 and /13 O/N mapping batch — 6 December 2026
+
+- Previous checkpoint: all six 2023 CS Paper 2 variants completed (48 question references), bringing 2023 CS P1+P2 to 94 references. Current pre-batch totals were 1034 (Physics 560, Maths 187, CS 287).
+- Catalogue review: `past-papers/catalogue.js` currently lists the 2022 CS 9618 O/N session with components /11, /12, /13 and /21, /22, /23. It does not currently list a 2022 M/J CS session; do not infer one without an exact catalogue/source check.
+- Verified exact 9618/11, /12 and /13 O/N/22 QP and matching MS. All QP/MS covers confirm Paper 1 Theory Fundamentals, October/November 2022, maximum mark 75. Inspected all nine /11 questions and all ten /12 and /13 questions against the matching MS.
+- Added 29 topic-level mappings: /11 covers number and sound representation, security, logic, databases, CPU architecture, assembly/bitwise operations, OS/compression/cache/ports, CSMA/CD and embedded systems; /12 covers utilities/translators, binary, logic/embedded ROM, validation/checksums, databases, digital signatures/firewalls/sound, CPU/assembly, graphics/compression, facial-recognition impact and LAN routing; /13 covers sound/buffering, databases, OS management, CPU/interrupts, logic, assembly/bitwise operations, cloud/network/subnetting, licensing/AI impact, binary/BCD and feedback control/embedded systems.
+- Added regression assertions for all 29 question numbers, exact QP sources and representative classification checks. Added browser acceptance checks for all 29 O/N/22 P1 results and the data-representation topic filter.
+- Created `question-vault/2022-audit.md` with exact QP/MS links, question counts and topic-level coverage notes. Updated landing badge to **1063 mapped question references**.
+- New expected totals: **1063** — Physics 560, Maths 187, Computer Science 316. CI and Pages for this batch are pending verification.
+- Exact QP/MS pairs: /11 https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w22_qp_11.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w22_ms_11.pdf ; /12 https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w22_qp_12.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w22_ms_12.pdf ; /13 https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w22_qp_13.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w22_ms_13.pdf.
