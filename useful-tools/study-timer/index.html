@@ -1,3 +1,129 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Study Timer | StudyHub</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../platform/platform.css"><link rel="stylesheet" href="../tools.css"></head><body class="wt"><a class="skip" href="#main">Skip to content</a><div class="wtw"><header class="wtnav"><a class="wtbrand" href="../../index.html"><span class="wtmark">S</span><span>StudyHub <small>USEFUL TOOLS</small></span></a><nav class="wtlinks"><a href="../index.html">All tools</a><a href="../grade-calculator/index.html">Grade calculator</a><a href="../workload-manager/index.html">Workload manager</a><a href="../topical-navigator/index.html">Topical navigator</a><a aria-current="page" href="index.html">Timer</a></nav><a class="wtaccount" href="../../index.html">Account ↗</a></header><nav class="wtcrumb"><a href="../index.html">Useful Tools</a><span>›</span><span>Study Timer</span></nav><main id="main"><section class="wttoolhero" style="--ac:#f0b875"><div><span class="wtkicker">TOOL 04 · FOCUS AND PRACTICE</span><h1>Find your rhythm.<br>Keep your focus.</h1><p>A large, calm timer for custom study sessions, stopwatch timing and exam-length past-paper practice, with cozy and cool visual themes.</p><div class="wtmeta"><span class="wtpill">Custom durations</span><span class="wtpill">Paper presets</span><span class="wtpill">Cozy / cool themes</span></div></div><div class="wttoolart"><svg viewBox="0 0 330 220"><circle cx="165" cy="112" r="84" fill="#1a2034" stroke="#b88c5c" stroke-width="2"/><circle cx="165" cy="112" r="69" fill="none" stroke="#b88c5c" stroke-opacity=".35" stroke-width="9"/><path d="M165 43a69 69 0 0 1 65 46" fill="none" stroke="#f2c98e" stroke-width="9" stroke-linecap="round"/><path d="M152 18h26m-13 0v16M165 72v42l26 17" stroke="#eac18d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></section>
-<div class="wtcols"><section class="wtpanel"><span class="wtpreview">Cozy theme preview</span><h2 style="margin-top:.7rem">Warm and relaxed</h2><p>Soft amber light, quiet contrast and a timer that stays the focus.</p><div class="wttimer"><small>FOCUS SESSION · SAMPLE SCREEN</small><div class="wttimer-ring"><div><strong>25:00</strong><span>Illustrative timer</span></div></div><div class="wttimer-options"><span>Custom</span><span>Past paper</span><span>Stopwatch</span></div></div></section><section class="wtpanel"><span class="wtpreview">Cool theme preview</span><h2 style="margin-top:.7rem">Calm and minimal</h2><p>Deep blue tones, crisp type and a distraction-free layout.</p><div class="wttimer cool"><small>FOCUS SESSION · SAMPLE SCREEN</small><div class="wttimer-ring"><div><strong>90:00</strong><span>Illustrative timer</span></div></div><div class="wttimer-options"><span>Custom</span><span>Past paper</span><span>Stopwatch</span></div></div></section></div>
-<section class="wtpanel" style="margin-top:.85rem"><h2>Planned timer modes</h2><div class="wtfeatures"><div class="wtfeature"><span class="wtmark2">◷</span><div><b>Custom practice timing</b><small>Choose a duration for a revision block or question set.</small></div></div><div class="wtfeature"><span class="wtmark2">▣</span><div><b>Past-paper practice</b><small>Select a subject and paper, using its verified duration.</small></div></div><div class="wtfeature"><span class="wtmark2">↗</span><div><b>Stopwatch</b><small>Track the time taken for a paper or practice set.</small></div></div><div class="wtfeature"><span class="wtmark2">♪</span><div><b>Optional finish notification</b><small>Choose a subtle sound or visual alert.</small></div></div></div><div class="wtnote">The timer is intentionally last. This page establishes its own design area only; the clock and controls will be implemented in that final milestone.</div></section></main><footer class="wtfooter"><span>Study Timer · Design foundation</span><a href="../index.html">← All Useful Tools</a></footer></div></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#111d2a">
+<meta name="description" content="A focused study timer with custom sessions, official Cambridge paper durations and a stopwatch.">
+<title>Study Timer | StudyHub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../platform/platform.css">
+<link rel="stylesheet" href="../tools.css">
+<link rel="stylesheet" href="study-timer.css">
+</head>
+<body class="wt" data-theme="cozy">
+<a class="skip" href="#main">Skip to content</a>
+<div class="wtw">
+<header class="wtnav">
+ <a class="wtbrand" href="../../index.html"><span class="wtmark">S</span><span>StudyHub <small>USEFUL TOOLS</small></span></a>
+ <nav class="wtlinks">
+  <a href="../index.html">All tools</a>
+  <a href="../grade-calculator/index.html">Grade calculator</a>
+  <a href="../workload-manager/index.html">Workload manager</a>
+  <a href="../topical-navigator/index.html">Topical navigator</a>
+  <a aria-current="page" href="index.html">Study timer</a>
+ </nav>
+ <a class="wtaccount" href="../../index.html">Account ↗</a>
+</header>
+<nav class="wtcrumb"><a href="../index.html">Useful Tools</a><span>›</span><span>Study Timer</span></nav>
+<main id="main" class="tm-wrap">
+ <section class="tm-hero">
+  <div>
+   <span class="tm-kicker">TOOL 04 · PROTECT YOUR FOCUS</span>
+   <h1>Make time<br>work for you.</h1>
+   <p>Set a focused study block, run a full Cambridge paper at its official duration, or use the stopwatch when you want to track time without a countdown.</p>
+   <div class="tm-hero-tags"><span>Custom focus blocks</span><span>Official paper timings</span><span>Progress saved locally</span></div>
+  </div>
+  <div class="tm-hero-art" aria-hidden="true">
+   <svg viewBox="0 0 250 210" fill="none">
+    <circle cx="125" cy="108" r="82" fill="#142c35" stroke="#4d8e86" stroke-width="2"/>
+    <circle cx="125" cy="108" r="66" stroke="#345a62" stroke-width="9"/>
+    <path d="M125 42a66 66 0 0 1 62 43" stroke="#8fe0ca" stroke-width="9" stroke-linecap="round"/>
+    <path d="M125 12v17M125 187v12M29 108h17M204 108h17" stroke="#9bc7d1" stroke-width="4" stroke-linecap="round"/>
+    <path d="M125 108 155 77" stroke="#e7c17a" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="125" cy="108" r="7" fill="#e7c17a"/>
+    <rect x="104" y="5" width="42" height="14" rx="7" fill="#1b3944" stroke="#6ca99f"/>
+   </svg>
+  </div>
+ </section>
+ <section class="tm-workspace" aria-label="Timer controls and display">
+  <div class="tm-setup">
+   <div class="tm-panel-head"><div><span class="tm-eyebrow">SET YOUR SESSION</span><h2>Choose a mode</h2></div><span id="tm-save-status" class="tm-save" role="status">Saved on this device</span></div>
+   <div class="tm-mode-tabs" role="group" aria-label="Timer mode">
+    <button type="button" data-mode="focus" class="active" aria-pressed="true">Focus</button>
+    <button type="button" data-mode="paper" aria-pressed="false">Past paper</button>
+    <button type="button" data-mode="stopwatch" aria-pressed="false">Stopwatch</button>
+   </div>
+   <div id="tm-focus-panel" class="tm-mode-panel">
+    <p class="tm-panel-copy">Choose a starting point or set your own duration.</p>
+    <div class="tm-presets">
+     <button type="button" data-minutes="25" data-label="Focus · 25 minutes"><b>25</b><span>Quick focus</span></button>
+     <button type="button" data-minutes="50" data-label="Deep focus · 50 minutes"><b>50</b><span>Deep focus</span></button>
+     <button type="button" data-minutes="90" data-label="Long focus · 90 minutes"><b>90</b><span>Long focus</span></button>
+    </div>
+    <div class="tm-custom">
+     <span class="tm-field-title">Custom duration</span>
+     <div class="tm-custom-inputs">
+      <label><span>Hours</span><input id="tm-custom-hours" type="number" min="0" max="12" step="1" value="0"></label>
+      <label><span>Minutes</span><input id="tm-custom-minutes" type="number" min="0" max="59" step="1" value="25"></label>
+      <button id="tm-custom-apply" type="button">Apply</button>
+     </div>
+     <p id="tm-custom-error" class="tm-error" role="alert"></p>
+    </div>
+   </div>
+   <div id="tm-paper-panel" class="tm-mode-panel" hidden>
+    <p class="tm-panel-copy">Use the official duration listed in the current Cambridge syllabus.</p>
+    <div class="tm-paper-fields">
+     <label><span>Subject</span><select id="tm-paper-subject"></select></label>
+     <label><span>Paper</span><select id="tm-paper-choice"></select></label>
+    </div>
+    <div class="tm-paper-duration" id="tm-paper-duration">Official duration · 1h 50m</div>
+    <a id="tm-paper-source" class="tm-source-link" href="https://www.cambridgeinternational.org/Images/697427-2026-2027-syllabus.pdf" target="_blank" rel="noopener noreferrer">Cambridge syllabus ↗</a>
+   </div>
+   <div id="tm-stopwatch-panel" class="tm-mode-panel" hidden>
+    <p class="tm-panel-copy">Count up from zero. Useful for timed practice, review blocks or tracking an unstructured session.</p>
+    <div class="tm-stopwatch-note"><span class="tm-stopwatch-dot"></span> Stopwatch runs until you pause or reset it.</div>
+   </div>
+   <div class="tm-options">
+    <label class="tm-notify"><input id="tm-notify" type="checkbox"><span>Notify me when a countdown finishes</span></label>
+    <p id="tm-notify-note" class="tm-option-note">Browser notification permission is optional.</p>
+   </div>
+   <div class="tm-theme-row"><span>Appearance</span><div><button id="tm-theme-cozy" type="button" class="active">Cozy</button><button id="tm-theme-cool" type="button">Cool</button></div></div>
+  </div>
+  <div class="tm-clock-panel">
+   <div class="tm-clock-top"><span id="tm-phase">FOCUS SESSION</span><span class="tm-live-dot"></span></div>
+   <div id="tm-dial" class="tm-dial" style="--progress:0%">
+    <div class="tm-dial-inner">
+     <span id="tm-session-label">Focus session</span>
+     <strong id="tm-time">25:00</strong>
+     <small id="tm-status">Ready when you are</small>
+    </div>
+   </div>
+   <div class="tm-clock-actions">
+    <button id="tm-start" class="tm-start" type="button">Start</button>
+    <button id="tm-reset" class="tm-reset" type="button" disabled>Reset</button>
+   </div>
+   <p class="tm-clock-foot">The timer keeps its place if you switch tabs or refresh this page.</p>
+  </div>
+ </section>
+ <section class="tm-stats-section" aria-labelledby="tm-stats-title">
+  <div class="tm-section-head"><div><span class="tm-eyebrow">YOUR DAY SO FAR</span><h2 id="tm-stats-title">A little progress adds up.</h2></div><p>Completed countdown sessions saved on this device.</p></div>
+  <div class="tm-stats">
+   <article><span>Focus time today</span><b id="tm-stat-focus">0m</b><small>Focus + full-paper sessions</small></article>
+   <article><span>Sessions completed</span><b id="tm-stat-sessions">0</b><small>Completed countdowns</small></article>
+   <article><span>Longest session</span><b id="tm-stat-longest">—</b><small>Today</small></article>
+  </div>
+ </section>
+ <section class="tm-history-section">
+  <div class="tm-section-head"><div><span class="tm-eyebrow">RECENT COMPLETIONS</span><h2>Session history</h2></div><div class="tm-history-tools"><span id="tm-history-count">0 completed</span><button id="tm-history-clear" type="button">Clear history</button></div></div>
+  <ul id="tm-history" class="tm-history"><li class="tm-empty-history">Completed focus and paper sessions will appear here.</li></ul>
+ </section>
+ <p class="tm-footer-note">Timer settings and completed sessions are stored in this browser only. Paper durations link to the official Cambridge syllabus versions listed for each subject.</p>
+</main>
+<footer class="wtfooter"><span>Study Timer · StudyHub</span><a href="../index.html">← All Useful Tools</a></footer>
+</div>
+<script defer src="timer-presets.js"></script>
+<script defer src="timer.js"></script>
+</body>
+</html>
