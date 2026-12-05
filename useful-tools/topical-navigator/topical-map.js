@@ -479,6 +479,23 @@ addChapterTopics("25","w","11","https://pastpapers.papacambridge.com/directories
  [9],[11],[9],[10],[10],[9],[10],[11],[11],[11]
 ]);
 
+
+/* October/November 2025 Physics Paper 1 variant 13 — 40 MCQs; exact QP/MS covers checked. */
+addChapterTopics("25","w","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_13.pdf",[
+ [1],[1],[1],[4],[2],[2],[2],[3],[3],[3],
+ [3],[3],[4],[4],[4],[4],[5],[5],[5],[6],
+ [6],[6],[6],[7],[7],[7],[7],[8],[8],[8],
+ [9],[11],[9],[10],[10],[9],[10],[11],[11],[11]
+]);
+
+/* October/November 2025 Physics Paper 1 variant 14 — 40 MCQs; exact QP/MS covers checked. */
+addChapterTopics("25","w","14","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_14.pdf",[
+ [1],[1],[1],[3],[2],[2],[2],[4],[4],[3,5],
+ [3,5],[4],[4],[4],[4],[5],[5],[5],[5],[6],
+ [6],[6],[6],[7],[7],[8],[7],[7],[8],[8],
+ [8],[9],[10],[9],[9],[10],[10],[11],[11],[11]
+]);
+
 var api={version:1,records:records};
 root.StudyHubTopicalQuestionMap=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
