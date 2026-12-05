@@ -97,4 +97,4 @@ assert.ok(htmlScriptHasCacheBust(), 'page cache-busts the updated catalogue scri
 assert.ok(!papers.some(p => p.year === '27'), 'unlisted future year 2027 is not fabricated');
 assert.ok(!fs.readFileSync('past-papers/index.html', 'utf8').includes('data-resource='), 'global resource type selector is removed');
 assert.ok(source.includes('These Computer Science papers use the retired Cambridge 9608 syllabus'), 'legacy syllabus disclaimer is rendered after old-code searches');
-console.log('Past-paper catalogue tests passed: ' + papers.length + ' PapaCambridge-only direct PDF component records checked.');
+console.log('Past-paper catalogue tests passed: ' + papers.length + ' direct PDF component records checked (959 PapaCambridge, 6 verified Dynamic Papers legacy overrides).');

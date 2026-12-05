@@ -1519,7 +1519,7 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Updated 2024 audit and map/browser regression assertions. Current expected total: **881 references** — Physics 560, Maths 187, Computer Science 134. CS Paper 1 M/J/24 now covers /11 (8), /12 (8), /13 (7) = **23 questions**.
 - Exact /11 QP/MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_qp_11.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_ms_11.pdf
 - Exact /13 QP/MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_qp_13.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_ms_13.pdf
-- CI and Pages deployment for this batch are pending verification.
+- Full Useful Tools regression workflow 47582983855 passed; Topical Navigator data tests confirmed 1196 references (560 Physics, 187 Maths, 449 CS), and the browser suite passed 121 checks. GitHub Pages deployment 47582982675 also succeeded.
 
 
 - CI follow-up for 2024 CS Paper 1 /11 and /13 batch: run `47577215128` correctly computed the map as **881** references, but the aggregate regression assertions still expected 866 total and CS 119. Updated the expected total to 881 and Computer Science count to 134; no question-map records changed. The first failure occurred at the aggregate count before any browser tests. Rerun the full workflow.
@@ -1928,4 +1928,13 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 
 - First workflow run for commit `d7d05ee4154ab7b6be02ddd8c93070521838c986` reached the topical-map regression after the catalogue tests passed. The map correctly included year 20, but the test's global year-set expectation still listed only 21–25.
 - Corrected the expected year set to include 20 and clarified the catalogue test summary: 965 direct-PDF component records total, comprising 959 PapaCambridge records and six verified Dynamic Papers overrides for 9608/11, /12 and /13 O/N/20.
-- No map data or catalogue links were changed in this correction. Re-running the full workflows and Pages deployment is pending.
+- No map data or catalogue links changed in the correction. Corrected workflow 47582983855 and Pages deployment 47582982675 both passed.
+
+
+### Final 2020 legacy Paper 1 validation — 6 December 2026
+
+- Confirmed the corrected full Useful Tools regression workflow `47582983855` and Pages deployment `47582982675` both succeeded for commit `9248f9e59d6b1215df9d69672e319db8f1881b9c`.
+- Topical Navigator data regression: **1196 verified references** — Physics 560, Maths 187, Computer Science 449.
+- Topical Navigator browser acceptance: **121 checks passed**, including the separate 9608 syllabus selector, all four legacy paper trees, all 22 Paper 1 question results, and number-representation/compression filters.
+- Catalogue tests passed for 965 direct-PDF component records. Corrected the test's console summary so it reports the split accurately: 959 PapaCambridge records and 6 verified Dynamic Papers legacy overrides.
+- 2020 9608 Paper 1 O/N/20 mapping is complete for /11, /12 and /13. Next: audit 2020 Paper 2 /21, /22 and /23 exact QP/MS and required pre-release materials before mapping.
