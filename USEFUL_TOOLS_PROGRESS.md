@@ -1885,3 +1885,14 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Live Useful Tools landing page read confirms **1174 mapped question references**.
 - All 2021 CS P1/P2 variants across M/J and O/N are now mapped: P1 48 + P2 40 = **88 question references**. Current totals: **1174** — Physics 560, Maths 187, Computer Science 427.
 - 9618 first appeared in 2021. Before extending earlier than 2021, audit the catalogue's 2020 CS entries (legacy 9608 syllabus) and decide whether a separate 9608 topic taxonomy is required; do not map legacy papers onto 9618 topic IDs.
+
+
+### Legacy Computer Science 9608 taxonomy groundwork — 6 December 2026
+
+- Audited the exact 2020 Cambridge syllabus PDF (9608, June/November 2020, Version 2, April 2019): https://mes.govmu.org/mes/2020/pdf/9608_y20_sy.pdf . It explicitly says there are no significant changes affecting teaching for 2020 and defines four paper-linked syllabus sections. The June 2020 sitting was cancelled; the catalogue includes the November 2020 9608 series.
+- Cambridge's 9618 syllabus confirms there is no carry-forward from 9608, so the retired 9608 questions must not be assigned current 9618 topic IDs.
+- Added a separate 9608 legacy syllabus tree to Workload Manager data for Papers 1–4: P1 has 8 chapters/26 topics; P2 has 4 chapters/16 topics; P3 has 6 chapters/21 topics; P4 has 4 chapters/14 topics.
+- Updated Topical Navigator to switch its paper choices and chapter/topic selectors to the separate 9608 tree when a pre-2021 Computer Science year is selected, and restore the current 9618 tree for 2021 onward or when the year filter is cleared.
+- Added data regression assertions for the four legacy paper trees, unique 9608 topic IDs and the exact 2020 syllabus source. Added browser acceptance checks for the 9608 P1/P2/P3/P4 selector and topic counts.
+- Updated the legacy-syllabus notice and created question-vault/2020-audit.md. No 9608 questions have been mapped in this batch; exact QP/MS review remains required before question references are added.
+- Existing verified totals remain **1174** — Physics 560, Maths 187, Computer Science 427. This taxonomy setup does not change the mapped-question count. Regression workflow and Pages deployment are pending verification.

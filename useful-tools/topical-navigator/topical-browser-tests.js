@@ -340,6 +340,20 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-session","s");
   check(await page.locator("#tn-legacy-note").isVisible(),"legacy Computer Science syllabus warning is visible");
   check((await page.locator("#tn-archive-results").textContent()).includes("Legacy 9608"),"pre-2021 CS papers are labelled as legacy");
+  await page.selectOption("#tn-year","20");
+  await page.selectOption("#tn-session","w");
+  check(await page.locator("#tn-paper option").count()===4,"legacy 9608 exposes its four distinct papers in the Paper selector");
+  await page.selectOption("#tn-paper","p1");
+  check(await page.locator("#tn-chapter option").count()===9&&await page.locator("#tn-topic option").count()===27&&await page.locator("#tn-topic option").nth(1).textContent().then(t=>t.includes("1.1.1")&&t.includes("Number representation")),"legacy 9608 Paper 1 displays its own eight chapters and 26 syllabus topics");
+  await page.selectOption("#tn-topic","9608-p1-1.1.1");
+  check(await page.locator("#tn-topic").inputValue()==="9608-p1-1.1.1","legacy 9608 Paper 1 can select its own number-representation topic");
+  await page.selectOption("#tn-paper","p2");
+  check(await page.locator("#tn-chapter option").count()===5&&await page.locator("#tn-topic option").count()===17&&await page.locator("#tn-topic option").nth(1).textContent().then(t=>t.includes("2.1.1")&&t.includes("Algorithms")),"legacy 9608 Paper 2 displays its own four chapters and 16 syllabus topics");
+  await page.selectOption("#tn-paper","p3");
+  check(await page.locator("#tn-topic option").count()===22,"legacy 9608 Paper 3 displays its 21 Advanced Theory topics");
+  await page.selectOption("#tn-paper","p4");
+  check(await page.locator("#tn-topic option").count()===15,"legacy 9608 Paper 4 displays its 14 Further Problem-solving topics");
+
 
   await page.click("#tn-reset");
   check(await page.locator("#tn-subject").inputValue()==="maths"&&await page.locator("#tn-paper").inputValue()==="p1"&&await page.locator("#tn-component").count()===0&&await page.locator("#tn-question-type").count()===0,"reset restores defaults and no redundant filters are rendered");

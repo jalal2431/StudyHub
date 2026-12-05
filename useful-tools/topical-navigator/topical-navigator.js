@@ -6,25 +6,26 @@ var $=function(id){return document.getElementById(id);};
 var componentRoutes={
  maths:{p1:["11","12","13","15"],p4:["41","42","43","45"]},
  physics:{p1:["11","12","13","14"],p2:["21","22","23","24"],p3:["31","32","33","34","35","36","37","38"]},
- cs:{p1:["11","12","13"],p2:["21","22","23"]}
+ cs:{p1:["11","12","13"],p2:["21","22","23"],p3:["31","32","33"],p4:["41","42","43"]}
 };
 var sessionNames={s:"May / June",w:"October / November",m:"February / March"};
 var selected={subject:"maths",paper:"p1",chapter:"all",topic:"all",year:"all",session:"all",search:""};
 var topicsById=Object.create(null),chaptersById=Object.create(null);
-Object.keys(W.subjects).forEach(function(sk){W.subjects[sk].papers.forEach(function(p){p.chapters.forEach(function(ch){chaptersById[ch.id]=ch;ch.topics.forEach(function(t){topicsById[t.id]={subjectKey:sk,paper:p,chapter:ch,topic:t};});});});});
+Object.keys(W.subjects).forEach(function(sk){var sets=W.subjects[sk].papers.concat(W.subjects[sk].legacyPapers||[]);sets.forEach(function(p){p.chapters.forEach(function(ch){chaptersById[ch.id]=ch;ch.topics.forEach(function(t){topicsById[t.id]={subjectKey:sk,paper:p,chapter:ch,topic:t};});});});});
 function esc(v){return String(v==null?"":v).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
 function sessionCode(v){return {s:"M/J",w:"O/N",m:"F/M"}[v]||v;}
 function dataPaperId(){return selected.subject==="physics"&&(selected.paper==="p1"||selected.paper==="p2")?"p1-p2":selected.paper;}
-function paperLabel(){if(selected.subject==="physics"){return selected.paper==="p1"?"Paper 1 · Multiple Choice (MCQ)":selected.paper==="p2"?"Paper 2 · AS Structured Questions":"Paper 3 · Advanced Practical Skills";}var p=W.subjects[selected.subject].papers.find(function(x){return x.id===selected.paper;});return p?p.label:selected.paper;}
+function availablePapers(){var s=W.subjects[selected.subject];return selected.subject==="cs"&&selected.year!=="all"&&Number(selected.year)<21&&s.legacyPapers?s.legacyPapers:s.papers;}
+function paperLabel(){if(selected.subject==="physics"){return selected.paper==="p1"?"Paper 1 · Multiple Choice (MCQ)":selected.paper==="p2"?"Paper 2 · AS Structured Questions":"Paper 3 · Advanced Practical Skills";}var p=availablePapers().find(function(x){return x.id===selected.paper;});return p?p.label:selected.paper;}
 function components(){return componentRoutes[selected.subject][selected.paper]||[];}
-function subjectTopics(){var s=W.subjects[selected.subject],p=s.papers.find(function(x){return x.id===dataPaperId();});return p?p.chapters:[];}
+function subjectTopics(){var p=availablePapers().find(function(x){return x.id===dataPaperId();});return p?p.chapters:[];}
 function setSelect(id,items,value){$(id).innerHTML=items.map(function(x){return '<option value="'+esc(x.value)+'">'+esc(x.label)+'</option>';}).join("");$(id).value=value;}
 function fillPapers(){
  var papers=selected.subject==="physics"?[
   {id:"p1",label:"Paper 1 · Multiple Choice (MCQ)"},
   {id:"p2",label:"Paper 2 · AS Structured Questions"},
   {id:"p3",label:"Paper 3 · Advanced Practical Skills"}
- ]:W.subjects[selected.subject].papers;
+ ]:availablePapers();
  if(!papers.some(function(p){return p.id===selected.paper;}))selected.paper=papers[0].id;
  setSelect("tn-paper",papers.map(function(p){return {value:p.id,label:p.label};}),selected.paper);
 }
@@ -69,6 +70,7 @@ function topicMatchesRecord(r){
 }
 function mapMatches(){
  return M.records.filter(function(r){
+  if(selected.subject==="cs"){var legacyCS=selected.year!=="all"&&Number(selected.year)<21;if(legacyCS?r.code!=="9608":r.code!=="9618")return false;}
   return r.subject===selected.subject&&r.paperId===dataPaperId()&&components().includes(r.component)&&
    (selected.year==="all"||r.year===selected.year)&&(selected.session==="all"||r.session===selected.session)&&topicMatchesRecord(r);
  }).filter(function(r){
@@ -103,7 +105,7 @@ function renderQuestionCard(r){
  var topicChips=(r.topicIds||[]).map(function(id){var x=topicsById[id];return x?'<span class="tn-chip">'+esc(x.topic.code+" "+x.topic.title)+'</span>':"";}).join("");
  var questionRef=r.code+"/"+r.component+"/"+({s:"M/J",w:"O/N",m:"F/M"}[r.session]||r.session)+"/"+r.year+" Q"+r.question;
  var topicId=selected.topic!=="all"?selected.topic:(r.topicIds||[])[0]||((r.chapterIds||[])[0]&&chaptersById[r.chapterIds[0]]&&chaptersById[r.chapterIds[0]].topics[0].id);
- return '<article class="tn-result tn-verified"><div class="tn-result-head"><div><span class="tn-kicker">VERIFIED QUESTION REFERENCE</span><h3>'+esc(questionRef)+'</h3><p>'+esc(paper.title)+' · '+esc(sessionNames[r.session])+' 20'+esc(r.year)+'</p></div><span class="tn-tag">'+(r.mappingLevel==="topic"?"Topic-level":"Chapter-level")+'</span></div><div class="tn-chip-row">'+chapters+topicChips+'</div><p class="tn-map-note">'+(r.mappingLevel==="topic"?"Mapped to the selected syllabus topic.":"Mapped to syllabus chapter(s); the exact subtopic within the question has not been separately classified.")+' Mapping reference: <a href="'+esc(r.source)+'" target="_blank" rel="noopener noreferrer">classification source ↗</a></p><div class="tn-actions"><a class="tn-link primary" href="'+esc(paper.qp)+'" target="_blank" rel="noopener noreferrer">Open question paper ↗</a><a class="tn-link" href="'+esc(paper.ms)+'" target="_blank" rel="noopener noreferrer">Open marking scheme ↗</a>'+(topicId?'<a class="tn-link secondary" href="'+esc(workloadLink(topicId,questionRef))+'">Log a mistake ↗</a>':"")+'</div></article>';
+ return '<article class="tn-result tn-verified"><div class="tn-result-head"><div><span class="tn-kicker">VERIFIED QUESTION REFERENCE</span><h3>'+esc(questionRef)+'</h3><p>'+esc(paper.title)+' · '+esc(sessionNames[r.session])+' 20'+esc(r.year)+'</p></div><span class="tn-tag">'+(r.mappingLevel==="topic"?"Topic-level":"Chapter-level")+'</span></div><div class="tn-chip-row">'+chapters+topicChips+'</div><p class="tn-map-note">'+(r.mappingLevel==="topic"?"Mapped to the selected syllabus topic.":"Mapped to syllabus chapter(s); the exact subtopic within the question has not been separately classified.")+' Mapping reference: <a href="'+esc(r.source)+'" target="_blank" rel="noopener noreferrer">classification source ↗</a></p><div class="tn-actions"><a class="tn-link primary" href="'+esc(paper.qp)+'" target="_blank" rel="noopener noreferrer">Open question paper ↗</a><a class="tn-link" href="'+esc(paper.ms)+'" target="_blank" rel="noopener noreferrer">Open marking scheme ↗</a>'+(topicId&&r.code!=="9608"?'<a class="tn-link secondary" href="'+esc(workloadLink(topicId,questionRef))+'">Log a mistake ↗</a>':"")+'</div></article>';
 }
 function renderArchiveCard(p){
  var legacy=p.code==="9608";
@@ -126,7 +128,7 @@ $("tn-subject").addEventListener("change",function(){selected.subject=this.value
 $("tn-paper").addEventListener("change",function(){selected.paper=this.value;selected.chapter="all";selected.topic="all";fillChapters();render();});
 $("tn-chapter").addEventListener("change",function(){selected.chapter=this.value;selected.topic="all";fillTopics();render();});
 $("tn-topic").addEventListener("change",function(){selected.topic=this.value;if(selected.topic!=="all"){selected.chapter=topicsById[selected.topic].chapter.id;$("tn-chapter").value=selected.chapter;}render();});
-$("tn-year").addEventListener("change",function(){selected.year=this.value;render();});
+$("tn-year").addEventListener("change",function(){selected.year=this.value;fillPapers();fillChapters();render();});
 $("tn-session").addEventListener("change",function(){selected.session=this.value;render();});
 $("tn-search").addEventListener("input",function(){selected.search=this.value.trim();render();});
 $("tn-reset").addEventListener("click",function(){selected={subject:"maths",paper:"p1",chapter:"all",topic:"all",year:"all",session:"all",search:""};$("tn-subject").value=selected.subject;fillPapers();fillChapters();fillYears();fillSessions();$("tn-search").value="";render();});

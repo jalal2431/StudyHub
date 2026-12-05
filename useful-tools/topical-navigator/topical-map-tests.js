@@ -10,6 +10,12 @@ const topical=require("./topical-map.js");
 const papers=window.StudyHubPaperCatalogue;
 const map=topical.records;
 const subject=workload.subjects;
+assert.equal(subject.cs.legacyPapers.length,4,"legacy 9608 exposes all four syllabus papers separately");
+assert.deepEqual(subject.cs.legacyPapers.map(p=>p.id),["p1","p2","p3","p4"],"legacy 9608 paper IDs remain separate from current 9618");
+const legacyTopicIds=subject.cs.legacyPapers.flatMap(p=>p.chapters.flatMap(ch=>ch.topics.map(t=>t.id)));
+assert.equal(new Set(legacyTopicIds).size,legacyTopicIds.length,"legacy 9608 topic IDs are unique");
+assert.ok(legacyTopicIds.every(id=>id.startsWith("9608-")),"legacy 9608 topic IDs never reuse current 9618 IDs");
+assert.ok(subject.cs.legacyPapers.every(p=>p.source==="https://mes.govmu.org/mes/2020/pdf/9608_y20_sy.pdf"),"legacy syllabus topics cite the exact 2020 9608 syllabus source");
 const seen=new Set();
 const missingPapers=[];
 const paperIds={
@@ -19,7 +25,7 @@ const paperIds={
 };
 for(const rec of map){
  assert.ok(subject[rec.subject],"mapped subject exists");
- const paper=subject[rec.subject].papers.find(p=>p.id===rec.paperId);
+ const paper=(rec.code==="9608"?(subject[rec.subject].legacyPapers||[]):subject[rec.subject].papers).find(p=>p.id===rec.paperId);
  assert.ok(paper,"mapped syllabus paper exists");
  assert.ok(["chapter","topic"].includes(rec.mappingLevel),"mapping granularity is explicit");
  if(rec.mappingLevel==="topic"){
