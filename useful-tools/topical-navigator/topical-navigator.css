@@ -59,3 +59,5 @@
  .tn-hero p,.tn-section-head p,.tn-results-head p,.tn-map-note,.tn-archive-head span:not(.tn-tag){color:#333!important}
  .tn-link{color:#111!important;background:#fff!important;border:1px solid #888!important}.tn-actions{display:none}
 }
+
+.tn-syllabus-count{margin:10px 0 0;color:#9ed9cf;font-size:.76rem;font-weight:700;letter-spacing:.01em}
