@@ -57,9 +57,10 @@ function renderComponents(){
  result.innerHTML='<div class="gc-empty"><span class="gc-empty-icon">✦</span><b>Ready when you are</b><p>The selected route has a maximum weighted total of '+routeMaximum+'.</p></div>';
 }
 function renderGrade(out){
- var grade=out.grade,gradeLabel=grade==="u"?"Ungraded":grade;
+ var grade=out.grade,gradeLabel=grade==="u"?"Ungraded":String(grade).toUpperCase();
  var level=out.grades&&out.grades[0]==="A*"?"A Level":"AS Level";
  var threshold=grade==="u"?"Below the "+(level==="A Level"?"E":"e")+" threshold":("Grade "+gradeLabel+" threshold: "+out.thresholds[grade]);
+ var levelChip=$("gc-level-chip");if(levelChip)levelChip.textContent="CAMBRIDGE "+level.toUpperCase();
  var pct=(out.weightedSum/out.weightedMaximum)*100;
  var rows=out.rows.map(function(row){return '<tr><td><b>'+esc(row.code)+'</b><small>'+esc(row.name)+'</small></td><td>'+format(row.rawMark)+' / '+row.rawMaximum+'</td><td>'+row.factor+'</td><td>'+format(row.weightedMark)+'</td></tr>';}).join("");
  result.innerHTML='<div class="gc-result-head"><div><span class="gc-result-kicker">YOUR CAMBRIDGE '+level.toUpperCase()+' RESULT</span><div class="gc-grade '+gradeClass(grade)+'">'+gradeLabel+'</div><p class="gc-result-caption">'+threshold+'</p></div><div class="gc-total"><small>Weighted syllabus total</small><strong>'+format(out.syllabusTotal)+' <i>/ '+out.weightedMaximum+'</i></strong><span>'+pct.toFixed(1)+'% of the weighted maximum · not a PUM</span></div></div><div class="gc-meter"><span style="width:'+Math.min(100,Math.max(0,pct))+'%"></span></div><div class="gc-stat-row"><div><small>Raw marks earned</small><b>'+format(out.rawSum)+' / '+out.rawMaximum+'</b></div><div><small>Weighted total before rounding</small><b>'+format(out.weightedSum)+'</b></div></div><div class="gc-table-wrap"><table class="gc-breakdown"><thead><tr><th>Component</th><th>Raw mark</th><th>Factor</th><th>Final mark</th></tr></thead><tbody>'+rows+'</tbody></table></div><p class="gc-result-note">Cambridge compares the rounded weighted syllabus total with the threshold for this exact component combination. Component grades are not averaged.</p>';
