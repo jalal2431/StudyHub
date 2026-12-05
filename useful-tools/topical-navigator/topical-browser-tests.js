@@ -168,9 +168,12 @@ const server=http.createServer((req,res)=>{
   const fmP3Text=await page.locator("#tn-question-results").textContent();
   check(await page.locator(".tn-result").count()===2&&fmP3Text.includes("9702/33/F/M/25 Q1")&&fmP3Text.includes("9702/33/F/M/25 Q2"),"Physics Paper 3 February/March variant 33 maps both questions to measurement skills");
   await page.selectOption("#tn-session","s");
+  await page.selectOption("#tn-chapter","physics-p3-2");
   await page.selectOption("#tn-topic","9702-p3-2.3");
   const mjP3GraphText=await page.locator("#tn-question-results").textContent();
   check(await page.locator(".tn-result").count()===7&&["9702/31/M/J/25 Q1","9702/32/M/J/25 Q1","9702/33/M/J/25 Q1","9702/34/M/J/25 Q1","9702/35/M/J/25 Q1","9702/37/M/J/25 Q1","9702/38/M/J/25 Q1"].every(code=>mjP3GraphText.includes(code)),"Physics Paper 3 May/June variants 31–35, 37 and 38 map Q1 to graph construction");
+  await page.selectOption("#tn-session","w");
+  check(await page.locator(".tn-result").count()===1&&(await page.locator("#tn-question-results").textContent()).includes("9702/31/O/N/25 Q1"),"Physics Paper 3 October/November variant 31 Q1 is mapped to graph construction");
 
   await page.selectOption("#tn-subject","cs");
   await page.selectOption("#tn-paper","p1");
