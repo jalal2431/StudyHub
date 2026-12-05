@@ -33,7 +33,7 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-paper","p4");
   check(await page.locator("#tn-chapter option").count()===2&&await page.locator("#tn-topic option").count()===6,"Maths Mechanics exposes its chapter and five individual topics");
   await page.selectOption("#tn-paper","p1");
-  check((await page.locator("#tn-syllabus-count").textContent()).includes("8 individual topics"),"selected syllabus coverage count is visible");
+  check((await page.locator("#tn-syllabus-count").textContent()).includes("8 syllabus topics"),"selected syllabus coverage count is visible");
   check(await page.locator(".tn-archive-card").count()>0,"ten-year paper catalogue populates full-paper archive");
   check(await page.locator(".tn-result").count()===53,"default Maths P1 shows mapped questions across all four audited 2023–2025 sessions");
 
