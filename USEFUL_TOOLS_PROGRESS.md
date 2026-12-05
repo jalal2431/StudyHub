@@ -1119,3 +1119,36 @@ Current PR #34 remains draft, unmerged and undeployed.
 - Maths P1/P4 2025 complete.
 - Physics P1/P2 2025 complete.
 - Physics P3 F/M /33 and all listed M/J variants complete; do not duplicate.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P3 O/N variant 31 added)
+
+Current PR #34 remains draft, unmerged and undeployed.
+
+### Physics P3 verified components
+- F/M /33: Q1/Q2 mapped.
+- M/J /31, /32, /33, /34, /35, /37, /38: Q1/Q2 mapped.
+- O/N /31: Q1/Q2 mapped.
+- Exact QP/MS covers checked for all nine completed components.
+- O/N /31 Q1 coupled-spring investigation maps to measurement, data collection, tables, graph construction and graph analysis; Q2 paper-cylinder investigation maps to measurement, calculations, conclusions, uncertainty and evaluation.
+- Existing P3 Workload Manager skill topics are used throughout.
+
+### Current code/test totals
+- Question map: 772 records — Physics 548, Maths 187, CS 37.
+- Exact map tests assert both question numbers, exact QP source and P3 topic-level mapping for O/N /31.
+- Browser test now switches to the P3.2 chapter before selecting graph-construction topic 2.3; it checks the M/J graph set and O/N /31 Q1.
+- Latest branch HEAD: `3b9f4ceba02399dd6be157098d59bd3e1d445c1a`.
+- Latest code/test commit: `aed5969f0f69f486e7bf71c7c0d6c50ee3913ef6`.
+- Workflow run `47569665657` is in progress on the latest code/test commit. Earlier runs were cancelled by subsequent commits; one earlier failure was a stale map total before P3 O/N /31 was included. Inspect this run's full logs before claiming success.
+
+### Exact next actions
+1. Check run `47569665657` and inspect map/browser tests.
+2. Map Physics P3 O/N/25 variants 33, 34, 35, 36, 37 and 38.
+3. Complete CS P1/P2 2025 after P3.
+4. Do not start 2024 until all 2025 subjects, papers, sessions and variants are reconciled.
+5. Update this file and the audit after each batch with exact SHA, CI state, totals and next variant.
+
+### Do not repeat completed work
+- Maths P1/P4 2025 complete.
+- Physics P1/P2 2025 complete.
+- Physics P3 F/M /33, M/J /31–/35,/37,/38 and O/N /31 complete; do not duplicate.
