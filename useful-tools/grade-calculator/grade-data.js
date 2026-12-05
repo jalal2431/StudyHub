@@ -34,7 +34,10 @@ maths:{maxWeightedMark:125,routes:[
 {id:"9709-13-53",label:"Pure 1 (13) + Statistics 1 (53)",components:["13","53"],thresholds:{a:107,b:94,c:72,d:50,e:29}},
 {id:"9709-15-25",label:"Pure 1 (15) + Pure 2 (25)",components:["15","25"],thresholds:{a:100,b:87,c:68,d:49,e:31}},
 {id:"9709-15-45",label:"Pure 1 (15) + Mechanics 1 (45)",components:["15","45"],thresholds:{a:102,b:86,c:67,d:49,e:31}},
-{id:"9709-15-55",label:"Pure 1 (15) + Statistics 1 (55)",components:["15","55"],thresholds:{a:105,b:92,c:70,d:48,e:27}}]},
+{id:"9709-15-55",label:"Pure 1 (15) + Statistics 1 (55)",components:["15","55"],thresholds:{a:105,b:92,c:70,d:48,e:27}},
+{id:"9709-50",label:"Component 50 · standalone AS option",components:["50"],maxWeightedMark:75,thresholds:{a:63,b:54,c:43,d:33,e:23}},
+{id:"9709-58",label:"Component 58 · standalone AS option",components:["58"],maxWeightedMark:75,thresholds:{a:63,b:54,c:43,d:33,e:23}},
+{id:"9709-59",label:"Component 59 · standalone AS option",components:["59"],maxWeightedMark:75,thresholds:{a:63,b:54,c:43,d:33,e:23}}]},
 physics:{maxWeightedMark:130,routes:[
 {id:"9702-11-21-31",label:"MCQ 11 + Structured 21 + Practical 31",components:["11","21","31"],thresholds:{a:97,b:86,c:75,d:64,e:53}},
 {id:"9702-11-21-32",label:"MCQ 11 + Structured 21 + Practical 32",components:["11","21","32"],thresholds:{a:96,b:86,c:75,d:64,e:53}},
@@ -42,11 +45,13 @@ physics:{maxWeightedMark:130,routes:[
 {id:"9702-12-22-34",label:"MCQ 12 + Structured 22 + Practical 34",components:["12","22","34"],thresholds:{a:94,b:82,c:70,d:58,e:47}},
 {id:"9702-13-23-35",label:"MCQ 13 + Structured 23 + Practical 35",components:["13","23","35"],thresholds:{a:94,b:82,c:70,d:59,e:48}},
 {id:"9702-14-24-37",label:"MCQ 14 + Structured 24 + Practical 37",components:["14","24","37"],thresholds:{a:104,b:93,c:80,d:67,e:55}},
-{id:"9702-14-24-38",label:"MCQ 14 + Structured 24 + Practical 38",components:["14","24","38"],thresholds:{a:103,b:92,c:79,d:67,e:55}}]},
+{id:"9702-14-24-38",label:"MCQ 14 + Structured 24 + Practical 38",components:["14","24","38"],thresholds:{a:103,b:92,c:79,d:67,e:55}},
+{id:"9702-50",label:"Component 50 · standalone AS option",components:["50"],maxWeightedMark:75,thresholds:{a:59,b:54,c:45,d:36,e:27}}]},
 cs:{maxWeightedMark:150,routes:[
 {id:"9618-11-21",label:"Paper 1 (11) + Paper 2 (21)",components:["11","21"],thresholds:{a:99,b:85,c:70,d:56,e:42}},
 {id:"9618-12-22",label:"Paper 1 (12) + Paper 2 (22)",components:["12","22"],thresholds:{a:99,b:85,c:70,d:56,e:42}},
-{id:"9618-13-23",label:"Paper 1 (13) + Paper 2 (23)",components:["13","23"],thresholds:{a:109,b:95,c:81,d:68,e:55}}]}}
+{id:"9618-13-23",label:"Paper 1 (13) + Paper 2 (23)",components:["13","23"],thresholds:{a:109,b:95,c:81,d:68,e:55}},
+{id:"9618-50",label:"Component 50 · standalone AS option",components:["50"],maxWeightedMark:75,thresholds:{a:61,b:54,c:45,d:36,e:27}}]}}
 },
 {id:"2026-march",label:"March 2026",sources:{
 maths:"https://www.cambridgeinternational.org/Images/758531-mathematics-9709-march-2026-grade-threshold-table.pdf",
@@ -109,6 +114,7 @@ function route(id,label,components,thresholds,assessment){
  return {id:id,label:label,components:components,thresholds:thresholds,grades:fullGrades.slice(),level:"a",assessment:assessment};
 }
 [
+["maths","50","Component 50",75,1],["maths","58","Component 58",75,1],
 ["maths","31","Pure Mathematics 3 · component 31",75,1],["maths","32","Pure Mathematics 3 · component 32",75,1],
 ["maths","33","Pure Mathematics 3 · component 33",75,1],["maths","35","Pure Mathematics 3 · component 35",75,1],
 ["maths","59","Component 59",75,1],["maths","60","Component 60",75,1],["maths","61","Statistics option · component 61",50,1],
