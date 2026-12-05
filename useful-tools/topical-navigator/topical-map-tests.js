@@ -42,12 +42,12 @@ for(const rec of map){
  }
 }
 assert.deepEqual(missingPapers,[],"all mapped paper variants exist in the ten-year catalogue: "+missingPapers.join(", "));
-assert.equal(map.length,481,"question map contains expanded verified Physics, Maths and CS slices");
+assert.equal(map.length,521,"question map contains expanded verified Physics, Maths and CS slices");
 assert.ok(map.filter(r=>r.subject==="physics").every(r=>r.paperId==="p1-p2"&&r.mappingLevel==="chapter"),"Physics references are chapter-level AS theory mappings");
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"Maths P1 topic-level mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"CS P1 topic-level mappings are present");
 const countsBySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
-assert.deepEqual(countsBySubject,{physics:257,maths:187,cs:37},"expanded question references are distributed across all three subjects");
+assert.deepEqual(countsBySubject,{physics:297,maths:187,cs:37},"expanded question references are distributed across all three subjects");
 assert.ok(map.some(r=>r.subject==="maths"&&r.year==="23"&&r.component==="12"),"Maths 2023 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.year==="23"&&r.component==="12"),"CS 2023 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="physics"&&r.year==="25"&&r.session==="w"&&r.component==="24"),"Physics Oct/Nov 2025 Paper 24 chapter mappings are present");
@@ -140,6 +140,12 @@ const physicsFM25P1V2=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&
 assert.equal(physicsFM25P1V2.length,40,"9702/12/F/M/25 has forty mapped MCQ questions");
 assert.deepEqual(physicsFM25P1V2.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),Array.from({length:40},(_,i)=>String(i+1)),"all February/March Physics P1 questions are mapped exactly once");
 assert.ok(physicsFM25P1V2.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m25_qp_12.pdf"),"February/March Physics P1 maps to the exact source QP");
+
+const physicsMJ25P1V1=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="25"&&r.session==="s"&&r.component==="11");
+assert.equal(physicsMJ25P1V1.length,40,"9702/11/M/J/25 has forty mapped MCQ questions");
+assert.deepEqual(physicsMJ25P1V1.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),Array.from({length:40},(_,i)=>String(i+1)),"all May/June Physics P1 variant 11 questions are mapped exactly once");
+assert.ok(physicsMJ25P1V1.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_11.pdf"),"May/June Physics P1 variant 11 maps to the exact source QP");
+
 
 assert.equal(Object.keys(paperIds).length,3,"component mapping covers all three subjects");
 for(const [sk,papersForSubject] of Object.entries(paperIds)){
