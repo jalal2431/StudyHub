@@ -1874,3 +1874,14 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Exact /21 QP/MS/insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w21_qp_21.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w21_ms_21.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w21_in_21.pdf
 - Exact /22 QP/MS/insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w21_qp_22.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w21_ms_22.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w21_in_22.pdf
 - Exact /23 QP/MS/insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w21_qp_23.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w21_ms_23.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w21_in_23.pdf
+
+
+### 2021 CS Paper 2 O/N validation — 6 December 2026
+
+- Mapping commit: `3cab5b11be36d7f470ec2b74b345e826d1a8e820` (`feat: map 2021 CS Paper 2 October November variants`).
+- Full Useful Tools regression workflow `47581381505` completed successfully; GitHub Pages deployment `47581380964` also completed successfully for the same commit.
+- Grade/workload regressions, 965-record paper catalogue regression, topical-map/catalogue validation, Workload Manager browser acceptance, Topical Navigator browser acceptance, Study Timer browser acceptance and calculator syntax checks all passed. Calculator UI integration remains intentionally skipped by workflow configuration.
+- Added 18 topic-level references across 9618/21, /22 and /23 O/N/21 (six numbered questions each). Exact QP/MS/insert pairs are documented in the 2021 audit. Browser tests validate all 18 results and the 2D touchscreen-array filter across variants.
+- Live Useful Tools landing page read confirms **1174 mapped question references**.
+- All 2021 CS P1/P2 variants across M/J and O/N are now mapped: P1 48 + P2 40 = **88 question references**. Current totals: **1174** — Physics 560, Maths 187, Computer Science 427.
+- 9618 first appeared in 2021. Before extending earlier than 2021, audit the catalogue's 2020 CS entries (legacy 9608 syllabus) and decide whether a separate 9608 topic taxonomy is required; do not map legacy papers onto 9618 topic IDs.
