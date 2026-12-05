@@ -1368,3 +1368,6 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 
 
 - CI correction for CS /12 O/N/25 batch: run `47575285301` reached the topical-map regression test and failed only at the final aggregate assertion, which still expected CS 62. The map total and per-subject distribution assertions earlier in the file had already confirmed 820 total and CS 73; the final duplicate assertion was stale. Updated that final assertion to 73; no question mappings changed. Re-run the full workflow before adding another paper.
+
+
+- CI follow-up for CS /12 O/N/25: after the aggregate assertion was corrected, map/catalogue validation passed at 820 total (Physics 560, Maths 187, CS 73). The run then stopped at the JavaScript syntax check because the browser-test assertion used `await` inside a non-async `.every()` callback. Rewrote it to read the results text once into a local variable before checking both question references. No mapping data changed. Rerun full CI.
