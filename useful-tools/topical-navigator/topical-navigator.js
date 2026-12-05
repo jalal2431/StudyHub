@@ -30,21 +30,21 @@ function fillPapers(){
  setSelect("tn-paper",papers.map(function(p){return {value:p.id,label:p.label};}),selected.paper);
 }
 // Cambridge 9709 P1 has eight syllabus areas; do not expose the umbrella paper label as a chapter.
-function isMathsPure(){return selected.subject==="maths"&&selected.paper==="p1";}
+function isMathsFlatTopicPaper(){return selected.subject==="maths"&&(selected.paper==="p1"||selected.paper==="p4");}
 function fillChapters(){
  var chapters=subjectTopics();
- var chapterOptions=isMathsPure()?chapters[0].topics.map(function(t){return {id:t.id,value:t.id,code:t.code,title:t.title};}):chapters;
+ var chapterOptions=isMathsFlatTopicPaper()?chapters[0].topics.map(function(t){return {id:t.id,value:t.id,code:t.code,title:t.title};}):chapters;
  if(selected.chapter!=="all"&&!chapterOptions.some(function(c){return c.id===selected.chapter;}))selected.chapter="all";
- var chapterLabel=isMathsPure()?"All syllabus topics":"All chapters";
+ var chapterLabel=isMathsFlatTopicPaper()?"All syllabus topics":"All chapters";
  var list=[{value:"all",label:chapterLabel}].concat(chapterOptions.map(function(c){return {value:c.id,label:c.code+" · "+c.title};}));
- $("tn-chapter").previousElementSibling.textContent=isMathsPure()?"Syllabus topic":"Chapter";
+ $("tn-chapter").previousElementSibling.textContent=isMathsFlatTopicPaper()?"Syllabus topic":"Chapter";
  setSelect("tn-chapter",list,selected.chapter);
  fillTopics();
 }
 function fillTopics(){
  var topicField=$("tn-topic").closest(".tn-field");
- topicField.hidden=isMathsPure();
- if(isMathsPure()){selected.topic="all";setSelect("tn-topic",[{value:"all",label:"No finer subtopics in the syllabus"}],"all");return;}
+ topicField.hidden=isMathsFlatTopicPaper();
+ if(isMathsFlatTopicPaper()){selected.topic="all";setSelect("tn-topic",[{value:"all",label:"No finer subtopics in the syllabus"}],"all");return;}
  var chapters=subjectTopics().filter(function(c){return selected.chapter==="all"||c.id===selected.chapter;});
  var topics=[];chapters.forEach(function(c){c.topics.forEach(function(t){topics.push({value:t.id,label:t.code+" · "+t.title});});});
  if(selected.topic!=="all"&&!topics.some(function(t){return t.value===selected.topic;}))selected.topic="all";
@@ -63,7 +63,7 @@ function topicMatchesRecord(r){
   return (r.topicIds||[]).includes(selected.topic)||(r.chapterIds||[]).includes(x.chapter.id);
  }
  if(selected.chapter!=="all"){
-  if(isMathsPure())return (r.topicIds||[]).includes(selected.chapter);
+  if(isMathsFlatTopicPaper())return (r.topicIds||[]).includes(selected.chapter);
   return (r.chapterIds||[]).includes(selected.chapter)||(r.topicIds||[]).some(function(id){return topicsById[id]&&topicsById[id].chapter.id===selected.chapter;});
  }
  return true;
@@ -114,7 +114,7 @@ function renderArchiveCard(p){
 }
 function render(){
  var matches=mapMatches(),archive=archiveMatches(),s=W.subjects[selected.subject],p=s.papers.find(function(x){return x.id===selected.paper;}),syllabusChapters=subjectTopics(),syllabusTopicCount=syllabusChapters.reduce(function(total,ch){return total+ch.topics.length;},0);
- $("tn-syllabus-count").textContent=isMathsPure()?s.name+" · "+syllabusTopicCount+" syllabus topics available as chapter selections":s.name+" · "+syllabusChapters.length+" syllabus chapters · "+syllabusTopicCount+" individual topics in this paper";
+ $("tn-syllabus-count").textContent=isMathsFlatTopicPaper()?s.name+" · "+syllabusTopicCount+" syllabus topics available as chapter selections":s.name+" · "+syllabusChapters.length+" syllabus chapters · "+syllabusTopicCount+" individual topics in this paper";
  $("tn-subject-label").textContent=s.name+" · "+paperLabel();
  $("tn-question-count").textContent=matches.length+" verified question reference"+(matches.length===1?"":"s");
  $("tn-archive-count").textContent=archive.length+" full paper"+(archive.length===1?"":"s")+" with direct QP/MS PDFs";
