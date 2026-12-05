@@ -1,0 +1,60 @@
+"use strict";
+const assert=require("node:assert/strict");
+const fs=require("node:fs");
+const vm=require("node:vm");
+const window={};
+const document={addEventListener(){}};
+vm.runInNewContext(fs.readFileSync("past-papers/catalogue.js","utf8"),{window,document,URL,Set,Map});
+const workload=require("../workload-manager/workload-data.js");
+const topical=require("./topical-map.js");
+const papers=window.StudyHubPaperCatalogue;
+const map=topical.records;
+const subject=workload.subjects;
+const seen=new Set();
+const missingPapers=[];
+const paperIds={
+ maths:{p1:["11","12","13","15"],p4:["41","42","43","45"]},
+ physics:{"p1-p2":["11","12","13","14","21","22","23","24"],p3:["31","32","33","34","35","36","37","38"]},
+ cs:{p1:["11","12","13"],p2:["21","22","23"]}
+};
+for(const rec of map){
+ assert.ok(subject[rec.subject],"mapped subject exists");
+ const paper=subject[rec.subject].papers.find(p=>p.id===rec.paperId);
+ assert.ok(paper,"mapped syllabus paper exists");
+ assert.ok(["chapter","topic"].includes(rec.mappingLevel),"mapping granularity is explicit");
+ if(rec.mappingLevel==="topic"){
+  assert.ok(rec.topicIds.length>0,"topic-level map has topic IDs");
+  rec.topicIds.forEach(id=>assert.ok(paper.chapters.some(ch=>ch.topics.some(t=>t.id===id)),"topic ID belongs to mapped paper"));
+ }else{
+  assert.ok(rec.chapterIds.length>0,"chapter-level map has chapter IDs");
+  rec.chapterIds.forEach(id=>assert.ok(paper.chapters.some(ch=>ch.id===id),"chapter ID belongs to mapped paper"));
+ }
+ assert.ok(/^\d+$/.test(rec.question),"question number is numeric");
+ assert.ok(rec.source&&new URL(rec.source).protocol==="https:","mapping source is an HTTPS page");
+ const key=[rec.subject,rec.code,rec.year,rec.session,rec.component,rec.question].join(":");
+ assert.ok(!seen.has(key),"no duplicate question mapping");
+ seen.add(key);
+ const sourcePaper=papers.find(p=>p.subject===rec.subject&&p.code===rec.code&&p.year===rec.year&&p.session===rec.session&&p.component===rec.component);
+ if(!sourcePaper){missingPapers.push([rec.code,rec.year,rec.session,rec.component].join("/"));continue;}
+ assert.ok(sourcePaper.qp&&sourcePaper.ms,"mapped paper has QP and MS");
+ for(const url of [sourcePaper.qp,sourcePaper.ms]){
+  const u=new URL(url);assert.equal(u.protocol,"https:");assert.equal(u.hostname,"pastpapers.papacambridge.com");assert.match(u.pathname,/\.pdf$/i);
+ }
+}
+assert.deepEqual(missingPapers,[],"all mapped paper variants exist in the ten-year catalogue: "+missingPapers.join(", "));
+assert.equal(map.length,225,"question map contains 2021–2025 Physics Paper 1/2 plus first Maths and CS slices");
+assert.ok(map.filter(r=>r.subject==="physics").every(r=>r.paperId==="p1-p2"&&r.mappingLevel==="chapter"),"Physics references are chapter-level AS theory mappings");
+assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"Maths P1 topic-level mappings are present");
+assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"CS P1 topic-level mappings are present");
+assert.deepEqual(Array.from(new Set(map.map(r=>r.year))).sort(),["21","24","25"],"question map only includes years with matching paper files in the existing catalogue");
+assert.ok(map.some(r=>r.component==="23")&&map.some(r=>r.component==="21")&&map.some(r=>r.component==="22"),"map includes all available Paper 2 variants");
+assert.ok(map.some(r=>r.component==="12"&&r.year==="25"&&r.session==="s"),"map includes verified Paper 1 multiple-choice questions");
+assert.equal(Object.keys(paperIds).length,3,"component mapping covers all three subjects");
+for(const [sk,papersForSubject] of Object.entries(paperIds)){
+ for(const [pid,components] of Object.entries(papersForSubject)){
+  assert.ok(subject[sk].papers.some(p=>p.id===pid),"paper route exists: "+sk+"/"+pid);
+  assert.ok(components.length>0,"paper route has component codes");
+ }
+}
+const bySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
+console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
