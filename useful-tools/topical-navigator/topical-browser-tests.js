@@ -95,7 +95,7 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-chapter","physics-as-2");
   await page.selectOption("#tn-topic","9702-as-2.1");
   const onP2Text=await page.locator("#tn-question-results").textContent();
-  check(await page.locator(".tn-result").count()===2&&onP2Text.includes("9702/21/O/N/25 Q1")&&onP2Text.includes("9702/24/O/N/25 Q1"),"Physics Paper 2 October/November existing variants 21 and 24 both return their mapped kinematics questions");
+  check(await page.locator(".tn-result").count()===3&&["9702/21/O/N/25 Q1","9702/23/O/N/25 Q1","9702/24/O/N/25 Q1"].every(code=>onP2Text.includes(code)),"Physics Paper 2 October/November variants 21, 23 and 24 return their mapped kinematics questions");
   await page.selectOption("#tn-session","s");
   await page.selectOption("#tn-chapter","physics-as-1");
   await page.selectOption("#tn-topic","9702-as-1.1");
