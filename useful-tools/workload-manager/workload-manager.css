@@ -95,3 +95,5 @@
  .wl-chapter{break-inside:avoid}.wl-chapter summary:after{display:none}.wl-chapter summary{color:#111!important}.wl-topic{break-inside:avoid}.wl-topic-name b,.wl-mistake-card>b{color:#111!important}
  .wl-ring:before{background:#fff}.wl-ring span{color:#111}.wl-mistake-list{grid-template-columns:1fr 1fr}
 }
+
+.wl-legend{display:flex;gap:8px;flex-wrap:wrap;margin:-4px 0 12px}.wl-legend span{border:1px solid #314b5c;border-radius:99px;padding:5px 9px;color:#a9bfca;font-size:.7rem;font-weight:700}.wl-legend span:nth-child(1){border-color:#3d7295}.wl-legend span:nth-child(2){border-color:#7964a4}.wl-legend span:nth-child(3){border-color:#9a7844}.wl-legend span:nth-child(4){border-color:#3d8276}
