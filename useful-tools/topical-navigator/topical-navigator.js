@@ -106,7 +106,7 @@ function renderArchiveCard(p){
 }
 function render(){
  var matches=mapMatches(),archive=archiveMatches(),s=W.subjects[selected.subject],p=s.papers.find(function(x){return x.id===selected.paper;}),syllabusChapters=subjectTopics(),syllabusTopicCount=syllabusChapters.reduce(function(total,ch){return total+ch.topics.length;},0);
- $("tn-syllabus-count").textContent=s.name+" · "+syllabusChapters.length+" syllabus chapters · "+syllabusTopicCount+" individual topics in this paper";
+ $("tn-syllabus-count").textContent=isMathsPure()?s.name+" · "+syllabusTopicCount+" syllabus topics available as chapter selections":s.name+" · "+syllabusChapters.length+" syllabus chapters · "+syllabusTopicCount+" individual topics in this paper";
  $("tn-subject-label").textContent=s.name+" · "+p.label;
  $("tn-question-count").textContent=matches.length+" verified question reference"+(matches.length===1?"":"s");
  $("tn-archive-count").textContent=archive.length+" full paper"+(archive.length===1?"":"s")+" with direct QP/MS PDFs";
