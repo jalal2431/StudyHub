@@ -28,11 +28,19 @@ const server=http.createServer((req,res)=>{
   check((await page.title()).includes("Topical Past Paper Navigator"),"navigator page loads");
   check(await page.locator("#tn-subject option").count()===3,"all three subjects are available");
   check(await page.locator("#tn-paper option").count()===2,"Maths P1 and Mechanics routes are available");
+  check(await page.locator("#tn-chapter option").count()===2&&await page.locator("#tn-topic option").count()===9,"Maths P1 exposes its chapter and all eight individual topics");
+  await page.selectOption("#tn-paper","p4");
+  check(await page.locator("#tn-chapter option").count()===2&&await page.locator("#tn-topic option").count()===6,"Maths Mechanics exposes its chapter and all five individual topics");
+  await page.selectOption("#tn-paper","p1");
+  check((await page.locator("#tn-syllabus-count").textContent()).includes("8 individual topics"),"selected syllabus coverage count is visible");
   check(await page.locator(".tn-archive-card").count()>0,"ten-year paper catalogue populates full-paper archive");
   check(await page.locator(".tn-result").count()===7,"default Maths P1 shows only its seven audited question references");
 
   await page.selectOption("#tn-subject","physics");
   await page.selectOption("#tn-paper","p1-p2");
+  check(await page.locator("#tn-chapter option").count()===12,"Physics AS theory exposes all eleven syllabus chapters");
+  check(await page.locator("#tn-topic option").count()===32,"Physics AS theory exposes all 31 individual syllabus topics");
+  check((await page.locator("#tn-syllabus-count").textContent()).includes("31 individual topics"),"Physics syllabus coverage count is visible");
   await page.selectOption("#tn-component","22");
   await page.selectOption("#tn-chapter","physics-as-1");
   await page.selectOption("#tn-topic","9702-as-1.1");
@@ -75,6 +83,11 @@ const server=http.createServer((req,res)=>{
   check(await page.locator(".tn-result").count()===0,"an unmapped Maths subtopic is not given guessed question matches");
 
   await page.selectOption("#tn-subject","cs");
+  await page.selectOption("#tn-paper","p1");
+  check(await page.locator("#tn-chapter option").count()===9,"Computer Science Paper 1 exposes all eight syllabus chapters");
+  check(await page.locator("#tn-topic option").count()===19,"Computer Science Paper 1 exposes all 18 individual syllabus topics");
+  await page.selectOption("#tn-paper","p2");
+  check(await page.locator("#tn-chapter option").count()===5&&await page.locator("#tn-topic option").count()===13,"Computer Science Paper 2 exposes all four chapters and twelve individual topics");
   await page.selectOption("#tn-paper","p1");
   await page.selectOption("#tn-component","12");
   await page.selectOption("#tn-year","25");
