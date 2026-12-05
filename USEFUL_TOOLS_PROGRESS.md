@@ -1605,3 +1605,14 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - All six 2024 Computer Science P1 components and all six P2 components (M/J and O/N, /11-/13 and /21-/23) are now represented at question level. The 2024 audit documents exact QP/MS/insert sources, topic coverage and the no-copying policy.
 - Current totals: **947** — Physics 560, Maths 187, Computer Science 200.
 - Next audit phase: review 2023 Computer Science mapping/source coverage, starting with the existing entries and verifying exact QP/MS/insert links before adding missing components.
+
+
+### 2023 CS Paper 1 /12 M/J source audit — 6 December 2026
+
+- Verified exact 9618/12 M/J/23 question paper and matching mark scheme. Both covers confirm Paper 1 Theory Fundamentals and 75 marks; inspected all seven questions against the MS.
+- Replaced the existing PaperStreak page source with the exact PapaCambridge QP PDF. Refined Q3 to include addressing modes, removed the incorrect addressing-mode tag from Q4 (which is binary/hex/one's-complement/shift representation), and added hardware architecture to Q5.
+- Added map regression assertions for all seven question numbers, exact QP source and representative topic assignments; added a browser acceptance check for the seven live results.
+- Added `question-vault/2023-audit.md` documenting the exact QP/MS sources and remaining 2023 component gaps. Map total remains **947** (Physics 560, Maths 187, CS 200); no references were added or removed.
+- Exact QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_qp_12.pdf
+- Exact MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_ms_12.pdf
+- CI and Pages deployment for this audit batch are pending verification.

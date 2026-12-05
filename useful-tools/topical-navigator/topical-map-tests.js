@@ -52,6 +52,15 @@ assert.deepEqual(countsBySubject,{physics:560,maths:187,cs:200},"expanded questi
 assert.ok(map.some(r=>r.subject==="maths"&&r.year==="23"&&r.component==="12"),"Maths 2023 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.year==="23"&&r.component==="12"),"CS 2023 Paper 12 topic mappings are present");
 
+const csMJ23P1V12=map.filter(r=>r.subject==="cs"&&r.paperId==="p1"&&r.year==="23"&&r.session==="s"&&r.component==="12");
+assert.equal(csMJ23P1V12.length,7,"9618/12/M/J/23 has seven mapped questions");
+assert.deepEqual(csMJ23P1V12.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7"],"all seven CS P1 /12 M/J/23 questions are mapped exactly once");
+assert.ok(csMJ23P1V12.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_qp_12.pdf"),"CS P1 /12 M/J/23 mappings use topic-level classification and exact QP source");
+assert.ok(csMJ23P1V12.find(r=>r.question==="2").topicIds.includes("9618-p1-8.3"),"CS P1 /12 M/J/23 Q2 covers SQL");
+assert.ok(csMJ23P1V12.find(r=>r.question==="3").topicIds.includes("9618-p1-4.3"),"CS P1 /12 M/J/23 Q3 covers addressing modes");
+assert.ok(csMJ23P1V12.find(r=>r.question==="6").topicIds.includes("9618-p1-3.2"),"CS P1 /12 M/J/23 Q6 covers logic circuits");
+
+
 
 const csON12=map.filter(r=>r.subject==="cs"&&r.paperId==="p1"&&r.year==="25"&&r.session==="w"&&r.component==="12");
 assert.equal(csON12.length,11,"9618/12/O/N/25 has eleven mapped questions");
