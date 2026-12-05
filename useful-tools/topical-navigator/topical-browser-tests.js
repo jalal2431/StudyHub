@@ -225,6 +225,18 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-session","w");
   await page.selectOption("#tn-paper","p2");
   await page.selectOption("#tn-topic","all");
+  await page.selectOption("#tn-chapter","all");
+  await page.selectOption("#tn-year","21");
+  await page.selectOption("#tn-session","s");
+  const csP2MJ21Text=await page.locator("#tn-question-results").textContent();
+  check(await page.locator(".tn-result").count()===22&&["9618/21/M/J/21 Q7","9618/22/M/J/21 Q8","9618/23/M/J/21 Q7"].every(code=>csP2MJ21Text.includes(code)),"CS Paper 2 May/June 2021 shows all 22 questions across /21, /22 and /23");
+  await page.selectOption("#tn-topic","9618-p2-10.4");
+  const csP2MJ21Adt=await page.locator("#tn-question-results").textContent();
+  check(["9618/21/M/J/21 Q6","9618/22/M/J/21 Q3","9618/23/M/J/21 Q6"].every(code=>csP2MJ21Adt.includes(code)),"CS Paper 2 M/J 2021 ADT filter finds linked-list and tree implementations");
+  await page.selectOption("#tn-topic","all");
+  await page.selectOption("#tn-chapter","all");
+  await page.selectOption("#tn-year","24");
+  await page.selectOption("#tn-session","w");
   const csP2ON24Text=await page.locator("#tn-question-results").textContent();
   check(await page.locator(".tn-result").count()===24&&["9618/21/O/N/24 Q8","9618/22/O/N/24 Q8","9618/23/O/N/24 Q8"].every(code=>csP2ON24Text.includes(code)),"CS Paper 2 October/November 2024 shows all 24 questions across /21, /22 and /23");
   await page.selectOption("#tn-year","23");

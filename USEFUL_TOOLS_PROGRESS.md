@@ -1837,3 +1837,16 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Live Useful Tools landing page read confirms **1134 mapped question references**.
 - All six 2021 CS Paper 1 variants are now mapped: M/J /11-/13 and O/N /11-/13 = **48 question references**. Current totals: **1134** — Physics 560, Maths 187, Computer Science 387.
 - Next: 2021 CS Paper 2 /21-/23 in M/J and O/N, each checked against exact QP/MS/insert sources.
+
+
+### 2021 CS Paper 2 /21, /22 and /23 M/J mapping batch — 6 December 2026
+
+- Previous checkpoint: all six 2021 CS P1 variants (M/J and O/N /11-/13) were mapped, with 48 references. Full CI `47580892130` and Pages `47580891343` succeeded for the O/N P1 batch; live badge confirmed 1134 references.
+- Verified exact 9618/21, /22 and /23 M/J/21 QP, matching MS and insert. All QP/MS covers confirm Paper 2 Fundamental Problem-solving and Programming Skills, 75 marks. Inspected all seven /21 questions, eight /22 questions and seven /23 questions against matching mark schemes.
+- Added 22 topic-level mappings: /21 and /23 cover club-member data and pseudocode, modular library-system design, max/average flowchart, text-file persistence/preview, string conversion/trace, 2D arrays/bubble sort, linked-list ADT and initials/string modules; /22 covers data types/expressions/constructs, state-transition diagrams and library data modelling, tree ADT, grade/average algorithm, random arrays and StringClean, vowel counting, black-box testing/fault exposure and modular initials.
+- Added regression assertions for all question numbers, exact QP sources and representative text-file/ADT/string/array classifications. Added browser checks for all 22 M/J/21 P2 results and linked-list/tree ADT filtering.
+- Updated `question-vault/2021-audit.md` with exact QP/MS/insert links and topic summaries. Updated landing badge to **1156 mapped question references**.
+- New expected totals: **1156** — Physics 560, Maths 187, Computer Science 409. All 2021 M/J CS P1+P2 components are mapped: P1 24 + P2 22 = **46 references**. CI and Pages for this batch are pending verification.
+- Exact /21 QP/MS/insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_qp_21.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_ms_21.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_in_21.pdf
+- Exact /22 QP/MS/insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_qp_22.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_ms_22.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_in_22.pdf
+- Exact /23 QP/MS/insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_qp_23.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_ms_23.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_in_23.pdf
