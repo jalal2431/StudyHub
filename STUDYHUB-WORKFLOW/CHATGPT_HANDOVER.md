@@ -1,5 +1,8 @@
 # StudyHub — ChatGPT Handover
 
+> **Project priority update — 5 December 2026:** The user's current governing roadmap is `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md`. Continue the Useful Tools sequence: shared design foundation (already present on main; QA sign-off pending) → Grade & Component Calculator (active milestone) → Workload Manager + Mistake Bank → Topical Navigator → Study Timer. Do not switch to CS Paper 1/Paper 2 or pseudocode work unless the user explicitly changes priorities. The detailed scope, current file inventory, test failures, next tasks and quarantined accidental PR #24 are recorded in that progress file. Update it at every meaningful milestone and before context handoff.
+
+
 **Last updated:** 4 December 2026  
 **Repository:** `jalal2431/StudyHub`  
 **Primary Paper 2 branch:** `cs/paper2-notes`  
