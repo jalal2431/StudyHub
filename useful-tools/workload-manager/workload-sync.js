@@ -34,7 +34,7 @@ function paintAccount(){
  var logged=!!user;
  $("wl-account-guest").hidden=logged;
  $("wl-account-user").hidden=!logged;
- if(logged){$("wl-account-email").textContent=user.email||"Signed in";status("Connected to your StudyHub account.","good");}
+ if(logged){$("wl-account-email").textContent=user.email||"Signed in";}
  if($("wl-auth-signout"))$("wl-auth-signout").disabled=busy;
  if($("wl-cloud-retry"))$("wl-cloud-retry").disabled=busy;
 }
@@ -74,7 +74,7 @@ async function syncAccount(u){
 }
 async function persist(){
  if(!user||busy||suppress)return;
- busy=true;status("Syncing latest changes…","pending");
+ busy=true;paintAccount();status("Syncing latest changes…","pending");
  try{
   var merged=await reconcile(user.id,localState());
   suppress=true;
@@ -82,7 +82,7 @@ async function persist(){
   finally{suppress=false;}
   status("All changes saved to your account.","good");
  }catch(e){status("Couldn't sync: "+friendly(e)+" Your local changes are safe.","error");}
- finally{busy=false;if(queued){queued=false;schedule();}}
+ finally{busy=false;paintAccount();if(queued){queued=false;schedule();}}
 }
 function schedule(){if(!user||suppress)return;queued=true;clearTimeout(timer);timer=setTimeout(function(){if(busy)return;queued=false;persist();},1200);}
 window.addEventListener("studyhub-workload-local-change",function(){if(user&&!suppress)schedule();});
