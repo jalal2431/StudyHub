@@ -62,6 +62,7 @@ These are confirmed direct PDF responses opened during this audit. This is a spo
 | 9702/33 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_33.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_33.pdf) | Yes — Physics 9702/33, Paper 3 Advanced Practical Skills 1, May/June 2025; QP has two questions |
 | 9702/34 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_34.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_34.pdf) | Yes — Physics 9702/34, Paper 3 Advanced Practical Skills 2, May/June 2025; QP has two questions |
 | 9702/35 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_35.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_35.pdf) | Yes — Physics 9702/35, Paper 3 Advanced Practical Skills 1, May/June 2025; QP has two questions |
+| 9702/37 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_37.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_37.pdf) | Yes — Physics 9702/37, Paper 3 Advanced Practical Skills 1, May/June 2025; QP has two questions |
 | 9702/21 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_21.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_21.pdf) | Yes — Physics 9702/21, Paper 2 AS Structured Questions, May/June 2025; QP has seven questions |
 | 9702/22 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_22.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_22.pdf) | Yes — Physics 9702/22, Paper 2 AS Structured Questions, May/June 2025; QP has seven questions |
 | 9702/23 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_23.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_23.pdf) | Yes — Physics 9702/23, Paper 2 AS Structured Questions, May/June 2025; QP has eight questions |
@@ -624,6 +625,17 @@ These public indexes are discovery aids; the printed question-paper PDF remains 
   - Q2 (suspended cardboard sheets): P3.1.1–1.4 apparatus, measurement and data quality; P3.2.2 recording/calculations; P3.3.2 conclusions; P3.3.3 uncertainty; P3.3.4 limitations and improvements.
 - QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_35.pdf
 - MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_35.pdf
+
+
+### Physics Paper 3 — 9702/37/M/J/25
+
+- Exact QP opened: [9702_s25_qp_37.pdf](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_37.pdf). Printed cover confirms Physics 9702/37, Paper 3 Advanced Practical Skills 1, May/June 2025, 2 hours and 40 marks.
+- Exact matching MS opened: [9702_s25_ms_37.pdf](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_37.pdf). Cover confirms the same component/session and maximum mark 40.
+- Both questions mapped to the existing P3 practical-skill topics:
+  - Q1 (resistance-wire circuit): P3.1.1–1.4 apparatus, measurement, repeated data and range; P3.2.1–2.3 table, numerical handling and graph; P3.3.1 gradient/intercept analysis.
+  - Q2 (paper-clip chain oscillations): P3.1.1–1.4 apparatus, measurement, data collection and quality; P3.2.2 recording/calculations; P3.3.2 conclusions; P3.3.3 uncertainty. The question does not ask for limitations/improvements, so P3.3.4 is not assigned.
+- QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_37.pdf
+- MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_37.pdf
 
 ## Important implementation note
 
