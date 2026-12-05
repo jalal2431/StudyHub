@@ -63,7 +63,10 @@ async function syncAccount(u){
  busy=true;user=u;paintAccount();status("Checking your saved progress…","pending");
  try{
   var owner=localStorage.getItem(OWNER),local=localState(),allowLocal=!owner||owner===u.id;
-  if(!allowLocal)local={version:1,progress:{},mistakes:[],deletedMistakes:[]};
+  if(!allowLocal){
+   local={version:1,progress:{},mistakes:[],deletedMistakes:[]};
+   suppress=true;try{window.StudyHubWorkload.replaceState(local);}finally{suppress=false;}
+  }
   var merged=await reconcile(u.id,allowLocal?local:{version:1,progress:{},mistakes:[],deletedMistakes:[]});
   suppress=true;
   try{window.StudyHubWorkload.replaceState(merged);localStorage.setItem(OWNER,u.id);}
