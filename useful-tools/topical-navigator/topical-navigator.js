@@ -29,7 +29,7 @@ function fillPapers(){
  if(!papers.some(function(p){return p.id===selected.paper;}))selected.paper=papers[0].id;
  setSelect("tn-paper",papers.map(function(p){return {value:p.id,label:p.label};}),selected.paper);
 }
-// Cambridge 9709 P1 has eight syllabus areas; do not expose the umbrella paper label as a chapter.
+// Cambridge 9709 P1 and P4 expose their actual syllabus areas directly; do not expose an umbrella label as a chapter.
 function isMathsFlatTopicPaper(){return selected.subject==="maths"&&(selected.paper==="p1"||selected.paper==="p4");}
 function fillChapters(){
  var chapters=subjectTopics();
