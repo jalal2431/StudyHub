@@ -164,3 +164,14 @@ Validation update — PR #33 fix branch (`fix/topical-filter-hidden-state`):
 - Updated Playwright tests to reflect the single-level Maths P1 selector and to select the exact Physics Paper 1 question card. These exposed test assumptions that had been masked by the hidden-state CSS issue.
 - Useful Tools regression workflow run `47563177816` completed successfully, including the Topical Navigator browser acceptance suite; the browser suite verifies MCQ-only, structured-only, all-types, full-paper archive filtering, and correct hide/show behavior.
 - PR #33 is open for review and is not merged. Do not merge without the user's explicit approval.
+
+
+## UX correction — Physics paper selector, 6 December 2026
+
+User feedback identified that a separate Physics Question Type selector was redundant and confusing. The Physics route is now represented directly in the Paper dropdown:
+- Paper 1 · Multiple Choice (MCQ), components 11–14.
+- Paper 2 · AS Structured Questions, components 21–24.
+- Paper 3 · Advanced Practical Skills, practical components.
+Papers 1 and 2 share the existing AS theory syllabus tree and Workload Manager route, but question matches and full-paper archive are independently filtered by the selected paper. Results context labels use the selected paper, so Paper 1 never displays the combined “Papers 1 & 2 · AS Theory” label. The standalone Question Type control and state have been removed. Maths and Computer Science paper routes remain unchanged.
+
+Validation required: browser tests for all three Physics paper choices, paper-specific result references, archive components, accurate result headings, and absence of a redundant control. Question-bank expansion remains explicitly on hold pending user approval.
