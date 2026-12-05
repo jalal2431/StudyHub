@@ -59,6 +59,8 @@ These are confirmed direct PDF responses opened during this audit. This is a spo
 | 9702/13 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_13.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_13.pdf) | Yes — Physics 9702/13, Paper 1 Multiple Choice, May/June 2025; QP has 40 questions |
 | 9702/14 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_14.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_14.pdf) | Yes — Physics 9702/14, Paper 1 Multiple Choice, May/June 2025; QP has 40 questions |
 | 9702/11 O/N/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_11.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_11.pdf) | Yes — Physics 9702/11, Paper 1 Multiple Choice, October/November 2025; QP has 40 questions |
+| 9702/13 O/N/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_13.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_13.pdf) | Yes — Physics 9702/13, Paper 1 Multiple Choice, October/November 2025; QP has 40 questions |
+| 9702/14 O/N/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_14.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_14.pdf) | Yes — Physics 9702/14, Paper 1 Multiple Choice, October/November 2025; QP has 40 questions |
 | 9702/12 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_12.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_12.pdf) | Yes — Physics 9702/12, Paper 1 Multiple Choice, May/June 2025; QP has 40 questions |
 | 9618/12 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_qp_12.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_ms_12.pdf) | Yes — Computer Science 9618/12, Paper 1 Theory Fundamentals, May/June 2025; QP has 7 numbered questions |
 
@@ -105,7 +107,8 @@ This is a baseline read from `useful-tools/topical-navigator/topical-map.js`, no
 - [x] Physics P1 — 9702/13 M/J/25: all 40 MCQs mapped to AS syllabus chapters; exact QP/MS covers checked.
 - [x] Physics P1 — 9702/14 M/J/25: all 40 MCQs mapped to AS syllabus chapters; exact QP/MS covers checked.
 - [x] Physics P1 — 9702/11 O/N/25: all 40 MCQs mapped to AS syllabus chapters; exact QP/MS covers checked.
-- [ ] Physics P1 — O/N /13 and /14; re-audit existing M/J and O/N /12 maps in place.
+- [x] Physics P1 — 9702/13 O/N/25 and 9702/14 O/N/25: all 40 MCQs per component mapped; exact QP/MS covers checked.
+- [ ] Physics P1 — re-audit existing 9702/12 M/J/25 and O/N/25 maps in place.
 - [ ] Physics P2 — all listed sessions and variants.
 - [ ] Physics P3 — all listed sessions and variants, using practical skill tags.
 - [ ] Computer Science P1 — all listed sessions and variants.
@@ -379,6 +382,35 @@ These public indexes are discovery aids; the printed question-paper PDF remains 
   - Q32, Q38–40: Particle physics (chapter 11)
   - Q34–35, Q37: D.C. circuits (chapter 10)
 - Chapter-level map source points to the exact QP PDF above.
+
+
+### Physics Paper 1 — 9702/13/O/N/25
+
+- Exact QP and matching MS opened; both covers confirm Physics 9702/13, Paper 1 Multiple Choice, October/November 2025; QP has 40 questions.
+- The printed question sequence is the same chapter pattern as 9702/11/O/N/25; all Q1–Q40 were checked in the /13 PDF before using the same chapter assignments.
+- Chapter groups: Q1–3 chapter 1; Q4 chapter 4; Q5–7 chapter 2; Q8–12 chapter 3; Q13–16 chapter 4; Q17–19 chapter 5; Q20–23 chapter 6; Q24–27 chapter 7; Q28–30 chapter 8; Q31, Q33, Q36 chapter 9; Q32, Q38–40 chapter 11; Q34–35, Q37 chapter 10.
+- QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_13.pdf
+- MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_13.pdf
+
+### Physics Paper 1 — 9702/14/O/N/25
+
+- Exact QP opened: [9702_w25_qp_14.pdf](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_14.pdf). Printed cover confirms Physics 9702/14, Paper 1 Multiple Choice, October/November 2025; 40 questions.
+- Exact matching MS opened: [9702_w25_ms_14.pdf](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_14.pdf). Cover confirms the same component/session and answers Q1–Q40.
+- All 40 references mapped at chapter level:
+  - Q1–3: Physical quantities and units (chapter 1)
+  - Q4: Dynamics (chapter 3)
+  - Q5–7: Kinematics (chapter 2)
+  - Q8–9: Forces, density and pressure (chapter 4)
+  - Q10–11: Dynamics and work/energy (chapters 3 and 5)
+  - Q12–15: Forces, density and pressure (chapter 4)
+  - Q16–19: Work, energy and power (chapter 5)
+  - Q20–23: Deformation of solids (chapter 6)
+  - Q24–25, Q27–28: Waves (chapter 7)
+  - Q26, Q29–31: Superposition (chapter 8)
+  - Q32, Q34–35: Electricity (chapter 9)
+  - Q33, Q36–37: D.C. circuits (chapter 10)
+  - Q38–40: Particle physics (chapter 11)
+- Source points to the exact QP PDF above.
 
 ## Important implementation note
 
