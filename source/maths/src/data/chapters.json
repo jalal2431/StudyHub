@@ -298,13 +298,83 @@
   "slug": "trigonometry",
   "title": "Trigonometry",
   "blurb": "Graphs, exact values, inverse functions, identities and equations.",
-  "built": false,
+  "built": true,
   "los": [
    "1.5.1 Sketch and use the graphs of sin, cos and tan",
    "1.5.2 Use exact values at 30, 45 and 60 degrees and related angles",
    "1.5.3 Use arcsin, arccos and arctan as principal values",
    "1.5.4 Use tan = sin/cos and sin squared plus cos squared = 1",
    "1.5.5 Find all solutions of simple trigonometric equations in an interval"
+  ],
+  "page": "trigonometry.html",
+  "secs": [
+   [
+    "unit",
+    "Sine, cosine, tangent of any angle (1.5.1)"
+   ],
+   [
+    "exact",
+    "Exact values (1.5.2)"
+   ],
+   [
+    "graphs",
+    "Graphs and transformations (1.5.1)"
+   ],
+   [
+    "inverse",
+    "Inverse functions (1.5.3)"
+   ],
+   [
+    "identities",
+    "The two identities (1.5.4)"
+   ],
+   [
+    "solve",
+    "Solving: one angle (1.5.5)"
+   ],
+   [
+    "multi",
+    "Multiple and shifted angles (1.5.5)"
+   ],
+   [
+    "quad",
+    "Quadratics in sin, cos, tan (1.5.5)"
+   ],
+   [
+    "worked",
+    "Worked chain"
+   ],
+   [
+    "traps",
+    "Exam traps"
+   ],
+   [
+    "practice",
+    "Practice"
+   ],
+   [
+    "cheat",
+    "Cheat sheet"
+   ]
+  ],
+  "labs": [
+   "tracer",
+   "cast",
+   "exact",
+   "transform",
+   "match",
+   "ident",
+   "cuts",
+   "multi",
+   "quad",
+   "detective"
+  ],
+  "lomap": [
+   "graphs",
+   "exact",
+   "inverse",
+   "identities",
+   "solve"
   ]
  },
  {

@@ -1,0 +1,290 @@
+<section class="csec" id="intro">
+<h2>Before you start</h2>
+<p>Trigonometry in this course is not really about triangles. It is about <b>a point going round a circle</b>. The height of the point is the sine of the angle, its sideways position is the cosine, and everything in this chapter follows from that one picture: why the graphs wave up and down, why equations have several solutions, and why \(\sin^2\theta+\cos^2\theta=1\).</p>
+<div class="note"><b>What the syllabus asks for.</b> Five skills, numbered 1.5.1 to 1.5.5 on this site: sketch and use the graphs of sine, cosine and tangent for any angle; use the exact values of sine, cosine and tangent of \(30^\circ\), \(45^\circ\), \(60^\circ\) and related angles; use \(\sin^{-1}\), \(\cos^{-1}\) and \(\tan^{-1}\) as principal values; use \(\tan\theta\equiv\dfrac{\sin\theta}{\cos\theta}\) and \(\sin^2\theta+\cos^2\theta\equiv1\); and find all solutions of simple equations in a given interval. General solutions (with "\(+360n\)") are not part of Paper 1. Graph transformations (translations, reflections, stretches) are numbered 1.2, and radians are 1.4, so this chapter uses both.</div>
+<p class="trap"><b>Where the marks are.</b> The two official examiner reports reviewed for this chapter say marks are lost on <b>procedure</b>, not on difficult ideas: answer-given proofs with a skipped step, a quadratic solved without showing the method, a second root forgotten, "hence" ignored, answers rounded too early. So this chapter spends most of its time on one habit: <b>find every solution, and show every step</b>. Two reports are a small sample, so treat this as a pattern, not a statistic.</p>
+<p><b>You will need</b> right-angled triangle trigonometry (SOH CAH TOA), and radians from Chapter 4. <b>Calculator:</b> scientific, with the mode shown on screen. Use <b>degree mode</b> for degree intervals and <b>radian mode</b> for intervals with \(\pi\). Give non-exact answers to 3 significant figures, and angles in degrees to 1 decimal place.</p>
+</section>
+
+<section class="csec" id="unit">
+<h2>1.5.1 Sine, cosine and tangent of any angle</h2>
+<p>Draw a circle of radius 1 centred at the origin. Start at the point \((1,0)\) and turn <b>anticlockwise</b> through an angle \(\theta\). Where you land is the point</p>
+<p style="text-align:center">\((\cos\theta,\ \sin\theta)\).</p>
+<p>So \(\cos\theta\) is the <b>x-coordinate</b>, \(\sin\theta\) is the <b>y-coordinate</b>, and the tangent is the gradient of the line from the origin to the point:</p>
+<p style="text-align:center">\(\tan\theta=\dfrac{\sin\theta}{\cos\theta}\), which is undefined when \(\cos\theta=0\) (\(\theta=90^\circ,270^\circ,\dots\)).</p>
+<p>This works for <b>any</b> angle: bigger than \(90^\circ\), bigger than \(360^\circ\), or negative (turn clockwise). Since the circle has radius 1, both coordinates always lie between \(-1\) and \(1\). That is the reason sine and cosine can never equal 1.4, however clever you are.</p>
+<div class="lab" data-tool="tracer"><h3>Unit-circle tracer</h3>
+<p class="sub">Drag the angle. The point on the circle and the point on the graph move together: the height of the point is \(\sin\theta\), and the graph is its height plotted against the angle. Switch to cosine (sideways position) and tangent (the line meets the tangent line \(x=1\)). Before you move, try to predict the sign of each value in the second, third and fourth quadrants.</p>
+<div class="row"><label>Function <select id="tr-fn"><option value="sin">sin</option><option value="cos">cos</option><option value="tan">tan</option></select></label></div>
+<svg id="tr-svg" viewBox="0 0 480 240" role="img" aria-label="A unit circle with a moving point and the matching graph of the chosen function"></svg>
+<div class="ctl"><label for="tr-deg">angle (°)</label><input id="tr-deg" type="range" min="0" max="360" step="5" value="40"><output id="tr-dego"></output></div>
+<div id="tr-out" class="outs" aria-live="polite"></div></div>
+<h3>Related angles and the quadrants</h3>
+<p>Every angle has a <b>reference angle</b>: the acute angle between its radius and the x-axis. The point sits at the same height or the same sideways distance as the reference angle's point, only with a sign that depends on the quadrant. Reflect the point in the axes and you get the rules:</p>
+<div class="tablewrap"><table><tr><th>Quadrant</th><th>Angle</th><th>\(\sin\)</th><th>\(\cos\)</th><th>\(\tan\)</th></tr>
+<tr><td>1st (A)</td><td>\(\alpha\)</td><td>+</td><td>+</td><td>+</td></tr>
+<tr><td>2nd (S)</td><td>\(180^\circ-\alpha\)</td><td>+</td><td>\(-\)</td><td>\(-\)</td></tr>
+<tr><td>3rd (T)</td><td>\(180^\circ+\alpha\)</td><td>\(-\)</td><td>\(-\)</td><td>+</td></tr>
+<tr><td>4th (C)</td><td>\(360^\circ-\alpha\)</td><td>\(-\)</td><td>+</td><td>\(-\)</td></tr></table></div>
+<p>That is the <b>CAST</b> diagram written as a table: going round from the 4th quadrant, <b>C</b>os, <b>A</b>ll, <b>S</b>in, <b>T</b>an are the positive ones. Do not just memorise the word. You can rebuild the table in ten seconds from the unit circle, which is safer: sine is the height (positive above the x-axis), cosine is the sideways position (positive to the right), tangent is the ratio of the two (positive when they have the same sign).</p>
+<p>Written as identities, the useful ones are \(\sin(180^\circ-x)=\sin x\), \(\cos(180^\circ-x)=-\cos x\), \(\tan(180^\circ+x)=\tan x\), \(\sin(-x)=-\sin x\), \(\cos(-x)=\cos x\), \(\sin(360^\circ-x)=-\sin x\). In radians replace \(180^\circ\) by \(\pi\).</p>
+<div class="ex"><div class="exh">Example 1: signs and reference angles</div>
+<p>\(200^\circ=180^\circ+20^\circ\) is in the third quadrant, so \(\sin200^\circ=-\sin20^\circ=-0.342\), \(\cos200^\circ=-\cos20^\circ=-0.940\), \(\tan200^\circ=+\tan20^\circ=0.364\). And \(320^\circ=360^\circ-40^\circ\) is in the fourth quadrant: \(\cos320^\circ=\cos40^\circ\) (positive) while \(\sin320^\circ=-\sin40^\circ\) and \(\tan320^\circ=-\tan40^\circ\).</p></div>
+<div class="lab" data-tool="cast"><h3>Game: the other angle</h3>
+<p class="sub">Which <b>other</b> angle between \(0^\circ\) and \(360^\circ\) has exactly the same sine, cosine or tangent? Pick it, then see the reflection that gives it. Wrong answers are the real slips: using \(180^\circ+\) when you need \(180^\circ-\), and so on.</p>
+<div id="ca-q"></div><svg id="ca-svg" style="max-width:260px" viewBox="0 0 240 240" role="img" aria-label="A unit circle showing the given angle"></svg><div id="ca-opts" class="optlist"></div><div id="ca-fb" class="outs" aria-live="polite"></div><p id="ca-score" class="tag" role="status"></p></div>
+</section>
+
+<section class="csec" id="exact">
+<h2>1.5.2 Exact values</h2>
+<p>Two triangles give every exact value you need. Half of an equilateral triangle (sides 2, 2, 2 cut in half) has sides \(1,\sqrt3,2\) and angles \(30^\circ,60^\circ,90^\circ\). Half of a square has sides \(1,1,\sqrt2\) and angles \(45^\circ,45^\circ,90^\circ\). Read off sine, cosine and tangent:</p>
+<div class="tablewrap"><table><tr><th>\(\theta\)</th><th>\(30^\circ\)</th><th>\(45^\circ\)</th><th>\(60^\circ\)</th></tr>
+<tr><th>\(\sin\theta\)</th><td>\(\dfrac12\)</td><td>\(\dfrac{\sqrt2}{2}\)</td><td>\(\dfrac{\sqrt3}{2}\)</td></tr>
+<tr><th>\(\cos\theta\)</th><td>\(\dfrac{\sqrt3}{2}\)</td><td>\(\dfrac{\sqrt2}{2}\)</td><td>\(\dfrac12\)</td></tr>
+<tr><th>\(\tan\theta\)</th><td>\(\dfrac{1}{\sqrt3}\)</td><td>\(1\)</td><td>\(\sqrt3\)</td></tr></table></div>
+<p>You do <b>not</b> need to memorise a table of 36 numbers. Remember the two triangles (or the three sine values \(\dfrac12,\dfrac{\sqrt2}2,\dfrac{\sqrt3}2\) going up, which are \(\dfrac{\sqrt1}{2},\dfrac{\sqrt2}{2},\dfrac{\sqrt3}{2}\), with cosine going down), then use the reference angle and the quadrant sign for the rest. Also know the axis values: \(\sin0^\circ=0\), \(\cos0^\circ=1\), \(\sin90^\circ=1\), \(\cos90^\circ=0\), \(\tan0^\circ=0\), and \(\tan90^\circ\) is undefined.</p>
+<p><b>Method for an exact value:</b> (1) find the reference angle; (2) read the value for that acute angle; (3) put the sign from the quadrant.</p>
+<div class="ex"><div class="exh">Example 2: exact values of \(\sin\), \(\cos\), \(\tan\) of \(150^\circ\)</div>
+<p>The reference angle is \(180^\circ-150^\circ=30^\circ\), in the second quadrant (only sine positive). So \(\sin150^\circ=\dfrac12\), \(\cos150^\circ=-\dfrac{\sqrt3}{2}\), \(\tan150^\circ=-\dfrac{1}{\sqrt3}\).</p></div>
+<div class="ex"><div class="exh">Example 3: three more</div>
+<p>\(\cos225^\circ\): reference \(45^\circ\), third quadrant, cosine negative, so \(-\dfrac{\sqrt2}{2}\). \(\sin300^\circ\): reference \(60^\circ\), fourth quadrant, sine negative, so \(-\dfrac{\sqrt3}{2}\). \(\tan135^\circ\): reference \(45^\circ\), tangent negative, so \(-1\).</p></div>
+<div class="ex"><div class="exh">Example 4: in radians</div>
+<p>\(\sin\dfrac{5\pi}{6}=\sin\dfrac\pi6=\dfrac12\) (reference \(\dfrac\pi6\), second quadrant). \(\cos\dfrac{7\pi}{6}=-\cos\dfrac\pi6=-\dfrac{\sqrt3}{2}\) (third quadrant). \(\tan\dfrac{2\pi}{3}=-\tan\dfrac\pi3=-\sqrt3\) (second quadrant).</p></div>
+<div class="ex"><div class="exh">Example 5: combining exact values</div>
+<p>Evaluate \(\sin^260^\circ+\cos150^\circ\tan30^\circ\). \(\sin^260^\circ=\left(\dfrac{\sqrt3}{2}\right)^2=\dfrac34\), and \(\cos150^\circ\tan30^\circ=-\dfrac{\sqrt3}{2}\times\dfrac{1}{\sqrt3}=-\dfrac12\). Total \(\dfrac34-\dfrac12=\dfrac14\).</p></div>
+<div class="lab" data-tool="exact"><h3>Game: exact value</h3>
+<p class="sub">Choose the exact value. Some angles are in degrees and some in radians. The wrong answers are the right size with the wrong sign, or the value of the partner function (sine instead of cosine).</p>
+<div id="ex-q"></div><div id="ex-opts" class="optlist"></div><div id="ex-fb" class="outs" aria-live="polite"></div><p id="ex-score" class="tag" role="status"></p></div>
+</section>
+
+<section class="csec" id="graphs">
+<h2>1.5.1 Graphs of sine, cosine and tangent</h2>
+<p>Plot the height of the moving point against the angle and you get the <b>sine curve</b>. Plot the sideways position and you get the <b>cosine curve</b>, which is the same wave shifted \(90^\circ\) to the left. Plot the gradient and you get the <b>tangent curve</b>.</p>
+<div class="tablewrap"><table><tr><th></th><th>\(y=\sin x\)</th><th>\(y=\cos x\)</th><th>\(y=\tan x\)</th></tr>
+<tr><th>Period</th><td>\(360^\circ\) (\(2\pi\))</td><td>\(360^\circ\) (\(2\pi\))</td><td>\(180^\circ\) (\(\pi\))</td></tr>
+<tr><th>Range</th><td>\(-1\le y\le1\)</td><td>\(-1\le y\le1\)</td><td>all real numbers</td></tr>
+<tr><th>Passes through</th><td>\((0,0)\), max at \(90^\circ\)</td><td>\((0,1)\), min at \(180^\circ\)</td><td>\((0,0)\)</td></tr>
+<tr><th>Symmetry</th><td>odd (rotational about \(O\))</td><td>even (mirror in the y-axis)</td><td>odd</td></tr>
+<tr><th>Asymptotes</th><td>none</td><td>none</td><td>\(x=90^\circ+180^\circ n\)</td></tr></table></div>
+<p>The tangent graph has <b>asymptotes</b>: vertical lines it gets closer and closer to but never touches, where \(\cos x=0\). Do not draw the curve touching them, and do not join the two branches.</p>
+<h3>Transformations of the trigonometric graphs</h3>
+<p>From Chapter 2 you know what happens to a graph under transformations. For \(y=a\sin\bigl(b(x-c)\bigr)+d\):</p>
+<ul><li><b>\(a\)</b> stretches vertically. The <b>amplitude</b> (height from the midline to a peak) is \(|a|\). A negative \(a\) also reflects in the x-axis.</li>
+<li><b>\(b\)</b> stretches horizontally by scale factor \(\dfrac1b\). The <b>period</b> becomes \(\dfrac{360^\circ}{|b|}\) (and \(\dfrac{180^\circ}{|b|}\) for tangent).</li>
+<li><b>\(c\)</b> translates the graph \(c\) to the right (to the left if negative).</li>
+<li><b>\(d\)</b> translates up by \(d\). The midline is \(y=d\), and the range is \(d-|a|\le y\le d+|a|\).</li></ul>
+<p class="trap"><b>The shift is \(c\) only when \(b\) has been factorised out.</b> \(y=\sin(2x+60^\circ)\) is \(\sin\bigl(2(x+30^\circ)\bigr)\): a shift of \(30^\circ\) to the <b>left</b>, not \(60^\circ\). In general \(\sin(bx+p)\) shifts by \(-\dfrac pb\).</p>
+<div class="lab" data-tool="transform"><h3>Graph transformer</h3>
+<p class="sub">Move \(a\), \(b\), \(c\) and \(d\) and watch the solid curve move away from the dashed original \(y=f(x)\). The panel states the amplitude, period, midline, range and shift. Try to predict each one before you read it. Then read the \((bx+p)\) form at the bottom of the panel and see why the shift is \(-p/b\).</p>
+<div class="row"><label>Function <select id="tf-fn"><option value="sin">sin</option><option value="cos">cos</option><option value="tan">tan</option></select></label></div>
+<svg id="tf-svg" viewBox="0 0 480 240" role="img" aria-label="Graph of the transformed trigonometric function and the original"></svg>
+<div class="ctl"><label for="tf-a">a (stretch up)</label><input id="tf-a" type="range" min="-3" max="3" step="0.5" value="2"><output id="tf-ao"></output></div>
+<div class="ctl"><label for="tf-b">b (squash across)</label><input id="tf-b" type="range" min="0.5" max="4" step="0.5" value="2"><output id="tf-bo"></output></div>
+<div class="ctl"><label for="tf-c">c (shift right, °)</label><input id="tf-c" type="range" min="-90" max="90" step="15" value="30"><output id="tf-co"></output></div>
+<div class="ctl"><label for="tf-d">d (shift up)</label><input id="tf-d" type="range" min="-2" max="2" step="0.5" value="0"><output id="tf-do"></output></div>
+<div id="tf-out" class="outs" aria-live="polite"></div></div>
+<div class="ex"><div class="exh">Example 6: \(y=3\sin x\)</div>
+<p>Amplitude 3, period \(360^\circ\), range \(-3\le y\le3\). It passes through the origin and peaks at \((90^\circ,3)\) and bottoms at \((270^\circ,-3)\).</p></div>
+<div class="ex"><div class="exh">Example 7: \(y=1-\cos2x\)</div>
+<p>Cosine is reflected (the minus sign), squashed to period \(\dfrac{360^\circ}{2}=180^\circ\), then lifted by 1. Range \(0\le y\le2\). Minimum \(0\) at \(x=0^\circ,180^\circ,360^\circ\), maximum \(2\) at \(x=90^\circ,270^\circ\).</p></div>
+<div class="ex"><div class="exh">Example 8: a shift hidden inside a bracket</div>
+<p>\(y=\sin(2x+60^\circ)=\sin\bigl(2(x+30^\circ)\bigr)\). Period \(180^\circ\), shifted \(30^\circ\) to the left from \(y=\sin2x\) (not \(60^\circ\)).</p></div>
+<div class="ex"><div class="exh">Example 9: a tangent graph</div>
+<p>\(y=\tan(x-45^\circ)\) is \(y=\tan x\) moved \(45^\circ\) right. It crosses the x-axis at \(45^\circ\) and \(225^\circ\), and has asymptotes at \(x=135^\circ\) and \(x=315^\circ\) (where \(x-45^\circ=90^\circ\) and \(270^\circ\)). The period is still \(180^\circ\).</p></div>
+<div class="ex"><div class="exh">Example 10: stretching along the x-axis</div>
+<p>\(y=2\cos\dfrac x2+1\) has amplitude 2, period \(\dfrac{360^\circ}{1/2}=720^\circ\), midline \(y=1\) and range \(-1\le y\le3\). At \(x=0\) it is at its maximum, 3. At \(x=360^\circ\) it has fallen to its minimum, \(-1\).</p></div>
+<div class="lab" data-tool="match"><h3>Game: match the graph</h3>
+<p class="sub">Read the amplitude, the period and the midline off the graph, then choose the equation. Each wrong answer changes exactly one thing (amplitude, period, midline, or sine versus cosine).</p>
+<svg id="ma-svg" viewBox="0 0 480 240" role="img" aria-label="A trigonometric graph whose equation you must identify"></svg>
+<div id="ma-opts" class="optlist"></div><div id="ma-fb" class="outs" aria-live="polite"></div><p id="ma-score" class="tag" role="status"></p></div>
+</section>
+
+<section class="csec" id="inverse">
+<h2>1.5.3 Inverse functions: \(\sin^{-1}\), \(\cos^{-1}\), \(\tan^{-1}\)</h2>
+<p>Your calculator's \(\sin^{-1}\) button answers the question "which angle has this sine?" But infinitely many angles have the same sine, so the calculator must pick <b>one</b>. It gives the <b>principal value</b>:</p>
+<div class="tablewrap"><table><tr><th>Function</th><th>Inputs allowed</th><th>Principal value lies in</th></tr>
+<tr><td>\(\sin^{-1}k\)</td><td>\(-1\le k\le1\)</td><td>\(-90^\circ\le\theta\le90^\circ\)</td></tr>
+<tr><td>\(\cos^{-1}k\)</td><td>\(-1\le k\le1\)</td><td>\(0^\circ\le\theta\le180^\circ\)</td></tr>
+<tr><td>\(\tan^{-1}k\)</td><td>any \(k\)</td><td>\(-90^\circ&lt;\theta&lt;90^\circ\)</td></tr></table></div>
+<p>These are the inverse functions from Chapter 2: they undo sine, cosine and tangent on a <b>restricted</b> domain so that each is one-one. This is why the calculator can return a negative angle or an angle outside your interval, and why the principal value is only the <b>start</b> of solving an equation. Notation: \(\sin^{-1}k\) is also written \(\arcsin k\), and it does <b>not</b> mean \(\dfrac1{\sin k}\).</p>
+<div class="ex"><div class="exh">Example 11: principal values</div>
+<p>\(\sin^{-1}0.5=30^\circ\). \(\cos^{-1}(-0.5)=120^\circ\). \(\tan^{-1}(-1)=-45^\circ\) (negative: outside \(0^\circ\) to \(360^\circ\)). \(\sin^{-1}\left(-\dfrac{\sqrt3}{2}\right)=-60^\circ\). Angles like \(240^\circ\) and \(300^\circ\) also have sine \(-\dfrac{\sqrt3}2\), but they are not principal values.</p></div>
+</section>
+
+<section class="csec" id="identities">
+<h2>1.5.4 The two identities</h2>
+<p>An <b>identity</b> (written \(\equiv\)) is true for <b>every</b> value of the variable. An <b>equation</b> is true only for some. Two identities carry nearly all the weight in Paper 1:</p>
+<p style="text-align:center">\(\tan\theta\equiv\dfrac{\sin\theta}{\cos\theta}\qquad\qquad\sin^2\theta+\cos^2\theta\equiv1\)</p>
+<p>The second one is Pythagoras on the unit circle: the point \((\cos\theta,\sin\theta)\) is at distance 1 from the origin. Useful rearrangements: \(\sin^2\theta=1-\cos^2\theta\) and \(\cos^2\theta=1-\sin^2\theta\). Note that \(\sin^2\theta\) means \((\sin\theta)^2\), and that \(\sin(\theta^2)\) is something completely different.</p>
+<div class="lab" data-tool="ident"><h3>Identity checker</h3>
+<p class="sub">Pick a candidate "identity". Test it at one angle, then scan 73 angles. Which ones are true for every angle, and which only agree at lucky angles? Notice that agreeing at a few angles proves <b>nothing</b>: a proof needs algebra.</p>
+<div class="row"><label>Candidate <select id="id-sel"></select></label></div>
+<div class="ctl"><label for="id-x">angle (°)</label><input id="id-x" type="range" min="0" max="360" step="5" value="45"><output id="id-xo"></output></div>
+<div class="row"><button type="button" class="btn" id="id-scan">Scan all 73 angles</button></div>
+<div id="id-out" class="outs" aria-live="polite"></div></div>
+<h3>How to prove an identity (the "show that" question)</h3>
+<ol><li>Start with <b>one side</b> (usually the more complicated one) and work towards the other. Do not work on both sides at once.</li>
+<li>Write \(\tan\) as \(\dfrac{\sin}{\cos}\) and combine fractions.</li>
+<li>Use \(\sin^2+\cos^2=1\) <b>and say you are using it</b>.</li>
+<li>Write the last line so it matches the target exactly.</li></ol>
+<div class="ex"><div class="exh">Example 12: \(\tan x\cos x\equiv\sin x\)</div>
+<p>\(\tan x\cos x=\dfrac{\sin x}{\cos x}\times\cos x=\sin x\). One line, one identity.</p></div>
+<div class="ex"><div class="exh">Example 13: using \(\sin^2x=1-\cos^2x\)</div>
+<p>Show that \(\dfrac{\sin^2x}{1-\cos x}\equiv1+\cos x\). Start with the left side: \(\dfrac{\sin^2x}{1-\cos x}=\dfrac{1-\cos^2x}{1-\cos x}=\dfrac{(1-\cos x)(1+\cos x)}{1-\cos x}=1+\cos x\). (The identity holds wherever \(\cos x\ne1\).)</p></div>
+<div class="ex"><div class="exh">Example 14: combining fractions</div>
+<p>Show that \(\tan x+\dfrac1{\tan x}\equiv\dfrac{1}{\sin x\cos x}\). \(\tan x+\dfrac1{\tan x}=\dfrac{\sin x}{\cos x}+\dfrac{\cos x}{\sin x}=\dfrac{\sin^2x+\cos^2x}{\sin x\cos x}=\dfrac1{\sin x\cos x}\).</p></div>
+<div class="ex"><div class="exh">Example 15: a common denominator</div>
+<p>Show that \(\dfrac1{1+\sin x}+\dfrac1{1-\sin x}\equiv\dfrac2{\cos^2x}\). \(\dfrac{(1-\sin x)+(1+\sin x)}{(1+\sin x)(1-\sin x)}=\dfrac{2}{1-\sin^2x}=\dfrac2{\cos^2x}\).</p></div>
+</section>
+
+<section class="csec" id="solve">
+<h2>1.5.5 Solving equations: one angle, one function</h2>
+<p>To solve \(\sin x=k\), \(\cos x=k\) or \(\tan x=k\) in a given interval:</p>
+<ol><li><b>Check the value</b> is possible: \(|k|\le1\) for sine and cosine. If not, there are no solutions.</li>
+<li><b>Principal value</b> \(\alpha\) from the calculator (in the right mode).</li>
+<li><b>Other angles</b> using symmetry: for sine, \(180^\circ-\alpha\); for cosine, \(-\alpha\); for tangent, the same \(\alpha\) repeats every \(180^\circ\).</li>
+<li><b>Shift by full periods</b> (\(360^\circ\) for sine and cosine, \(180^\circ\) for tangent) until you leave the interval.</li>
+<li><b>Keep only those in the interval</b> and give 1 decimal place.</li></ol>
+<p>The picture is the best way to see it. Draw the curve and the horizontal line \(y=k\). Each crossing is a solution.</p>
+<div class="lab" data-tool="cuts"><h3>Line cuts curve: count the solutions</h3>
+<p class="sub">Choose sine, cosine or tangent, a multiple of \(x\) and a value \(k\), and make a prediction of the number of solutions <b>before</b> you read the answer. The horizontal line is \(y=k\). Move \(k\) past 1: when does the line stop touching? What changes when \(b=2\) or \(3\)?</p>
+<div class="row"><label>Function <select id="cu-fn"><option value="sin">sin</option><option value="cos">cos</option><option value="tan">tan</option></select></label>
+<label>Angle <select id="cu-b"><option value="1">x</option><option value="2">2x</option><option value="3">3x</option></select></label>
+<label>Interval <select id="cu-int"><option value="0,360">0° to 360°</option><option value="-180,180">−180° to 180°</option></select></label></div>
+<svg id="cu-svg" viewBox="0 0 480 240" role="img" aria-label="A trigonometric curve cut by the horizontal line y equals k"></svg>
+<div class="ctl"><label for="cu-k">k</label><input id="cu-k" type="range" min="-1.5" max="1.5" step="0.1" value="0.5"><output id="cu-ko"></output></div>
+<div class="row"><label>Your prediction <select id="cu-guess"><option value="">choose…</option><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label></div>
+<div id="cu-out" class="outs" aria-live="polite"></div></div>
+<div class="ex"><div class="exh">Example 16: \(\sin x=0.6\), \(0^\circ\le x\le360^\circ\)</div>
+<p>\(\alpha=\sin^{-1}0.6=36.87^\circ\), and the second angle is \(180^\circ-36.87^\circ=143.13^\circ\). So \(x=36.9^\circ\) or \(143.1^\circ\).</p></div>
+<div class="ex"><div class="exh">Example 17: \(\cos x=-0.3\), \(0^\circ\le x\le360^\circ\)</div>
+<p>\(\alpha=\cos^{-1}(-0.3)=107.46^\circ\). The other angle is \(360^\circ-107.46^\circ=252.54^\circ\). So \(x=107.5^\circ\) or \(252.5^\circ\).</p></div>
+<div class="ex"><div class="exh">Example 18: \(\tan x=2.5\), \(0^\circ\le x\le360^\circ\)</div>
+<p>\(\alpha=\tan^{-1}2.5=68.20^\circ\). Add \(180^\circ\): \(248.20^\circ\). So \(x=68.2^\circ\) or \(248.2^\circ\).</p></div>
+<div class="ex"><div class="exh">Example 19: a negative interval</div>
+<p>\(\sin x=-0.4\), \(-180^\circ\le x\le180^\circ\). The calculator gives \(\alpha=-23.58^\circ\), which is in the interval. The second angle is \(180^\circ-(-23.58^\circ)=203.58^\circ\), which is out. Subtract \(360^\circ\): \(-156.42^\circ\). So \(x=-23.6^\circ\) or \(-156.4^\circ\).</p></div>
+<div class="ex"><div class="exh">Example 20: no solutions</div>
+<p>\(\sin x=1.4\) has <b>no solutions</b>, because sine never exceeds 1. Say so; do not leave the answer blank.</p></div>
+<h3>Never divide by a function that could be zero</h3>
+<p>If an equation has \(\sin x\) or \(\cos x\) on both sides, do <b>not</b> cancel it. You lose the solutions where it is zero. Move everything to one side and <b>factorise</b>. And where the equation has sine on one side and cosine on the other, divide to make a tangent only when the dividing function is non-zero at your solutions (they are: \(\cos x=0\) would make \(\sin x\) zero too, which is impossible).</p>
+<div class="ex"><div class="exh">Example 21: sine and cosine together</div>
+<p>\(2\sin x=3\cos x\) for \(0^\circ\le x\le360^\circ\). Divide by \(\cos x\) (it cannot be zero here, because then \(2\sin x=0\) would need \(\sin x=0\) too): \(\tan x=1.5\). \(x=56.3^\circ\) or \(236.3^\circ\).</p></div>
+<div class="ex"><div class="exh">Example 22: a lost root</div>
+<p>\(\sin x=2\sin x\cos x\) for \(0^\circ\le x\le360^\circ\). Wrong: divide by \(\sin x\) to get \(\cos x=\tfrac12\), then \(60^\circ\) and \(300^\circ\). Right: \(\sin x(1-2\cos x)=0\), so \(\sin x=0\) (giving \(0^\circ,180^\circ,360^\circ\)) or \(\cos x=\tfrac12\) (giving \(60^\circ,300^\circ\)). Five solutions: \(0^\circ,60^\circ,180^\circ,300^\circ,360^\circ\). The cancelled version lost three.</p></div>
+</section>
+
+<section class="csec" id="multi">
+<h2>1.5.5 Solving with a multiple or shifted angle</h2>
+<p>For equations like \(\sin2x=0.5\) or \(\sin(2x+30^\circ)=0.5\), the angle inside the bracket is not \(x\). Call it \(u\). The trick is the interval: if \(x\) runs from \(0^\circ\) to \(360^\circ\), then \(2x\) runs from \(0^\circ\) to \(720^\circ\), <b>two full turns</b>, so there are twice as many solutions.</p>
+<ol><li>Let \(u=bx+c\) (the whole bracket).</li>
+<li><b>Transform the interval</b> for \(u\): multiply the end points by \(b\) and add \(c\).</li>
+<li>Solve for \(u\) in that wider interval (all the solutions).</li>
+<li>Convert back: \(x=\dfrac{u-c}{b}\).</li></ol>
+<p>Equivalently, you may solve in the basic interval and add full periods, but extending the interval first is harder to get wrong. Give the end points a thought too: the interval is usually closed, so a solution at an end point counts.</p>
+<div class="lab" data-tool="multi"><h3>Multiple-angle walkthrough</h3>
+<p class="sub">Set an equation \(\sin(bx+c)=k\) (or cos, tan). The steps appear: the new interval for \(u\), the principal value, all the \(u\) values, then \(x\). The panel also shows what you would get by <b>forgetting to extend the interval</b>, and which solutions that loses.</p>
+<div class="row"><label>Function <select id="mu-fn"><option value="sin">sin</option><option value="cos">cos</option><option value="tan">tan</option></select></label>
+<label>b <select id="mu-b"><option>1</option><option selected>2</option><option>3</option><option>4</option><option value="0.5">0.5</option></select></label>
+<label>c (°) <select id="mu-c"><option value="0">0</option><option value="30" selected>30</option><option value="-30">−30</option><option value="60">60</option><option value="-60">−60</option></select></label>
+<label>x from 0° to <select id="mu-hi"><option value="180">180°</option><option value="360" selected>360°</option></select></label></div>
+<div class="ctl"><label for="mu-k">k</label><input id="mu-k" type="range" min="-1.5" max="1.5" step="0.1" value="0.5"><output id="mu-ko"></output></div>
+<div id="mu-out" class="outs" aria-live="polite"></div></div>
+<div class="ex"><div class="exh">Example 23: \(\sin2x=0.5\), \(0^\circ\le x\le360^\circ\)</div>
+<p>Let \(u=2x\), so \(0^\circ\le u\le720^\circ\). \(\sin u=0.5\): \(u=30^\circ,150^\circ\) and, adding \(360^\circ\), \(390^\circ,510^\circ\). So \(x=15^\circ,75^\circ,195^\circ,255^\circ\): four solutions, not two.</p></div>
+<div class="ex"><div class="exh">Example 24: a shift as well, with end points</div>
+<p>\(\sin(2x+30^\circ)=0.5\), \(0^\circ\le x\le180^\circ\). Let \(u=2x+30^\circ\): \(30^\circ\le u\le390^\circ\). \(\sin u=0.5\): \(u=30^\circ,150^\circ,390^\circ\). Then \(x=\dfrac{u-30^\circ}{2}=0^\circ,60^\circ,180^\circ\). Both end points are solutions.</p></div>
+<div class="ex"><div class="exh">Example 25: \(\tan3x=1\), \(0^\circ\le x\le180^\circ\)</div>
+<p>\(0^\circ\le3x\le540^\circ\). \(\tan u=1\): \(u=45^\circ,225^\circ,405^\circ\) (adding \(180^\circ\) each time). \(x=15^\circ,75^\circ,135^\circ\).</p></div>
+<div class="ex"><div class="exh">Example 26: radians</div>
+<p>\(\cos\left(2x-\dfrac\pi3\right)=-\dfrac12\), \(0\le x\le2\pi\). \(u=2x-\dfrac\pi3\) runs from \(-\dfrac\pi3\) to \(\dfrac{11\pi}{3}\). \(\cos u=-\dfrac12\): \(u=\dfrac{2\pi}{3},\dfrac{4\pi}{3},\dfrac{8\pi}{3},\dfrac{10\pi}{3}\). \(x=\dfrac{u+\pi/3}{2}=\dfrac\pi2,\dfrac{5\pi}{6},\dfrac{3\pi}2,\dfrac{11\pi}6\).</p></div>
+<div class="ex"><div class="exh">Example 27: counting without solving</div>
+<p>\(\sin3x=0.4\) on \(0^\circ\le x\le360^\circ\): \(3x\) runs through three full turns and each turn has 2 solutions, so there are 6. For \(\sin\dfrac x2=0.4\), \(\dfrac x2\) runs only from \(0^\circ\) to \(180^\circ\), half a turn, which still contains 2 solutions (\(23.6^\circ\) and \(156.4^\circ\) for the angle). The counts are not always "2 times \(b\)": check the interval.</p></div>
+</section>
+
+<section class="csec" id="quad">
+<h2>1.5.5 Equations that are quadratics in sine, cosine or tangent</h2>
+<p>Equations such as \(2\sin^2x+\sin x-1=0\) look like quadratics in disguise. Let \(s=\sin x\):</p>
+<ol><li><b>One function only.</b> If both sine and cosine appear, use \(\sin^2x=1-\cos^2x\) (or \(\cos^2x=1-\sin^2x\)).</li>
+<li><b>Substitute</b> and <b>factorise</b> (or use the formula). Show the method.</li>
+<li><b>Check each root.</b> A root of sine or cosine outside \(-1\) to \(1\) has no solutions. Say so.</li>
+<li><b>Solve each remaining</b> equation for the angle (all solutions in the interval).</li></ol>
+<div class="lab" data-tool="quad"><h3>Quadratic step builder</h3>
+<p class="sub">Choose an equation, then press <b>Next step</b> to reveal one step at a time. Try to do each step yourself before revealing it. The last step collects every solution. Watch the cases where a root is rejected and where tangent gives four angles.</p>
+<div class="row"><label>Equation <select id="qd-sel"></select></label><button type="button" class="btn" id="qd-next">Next step</button><button type="button" class="btn g" id="qd-reset">Start again</button></div>
+<div id="qd-out" class="outs" aria-live="polite"></div></div>
+<div class="ex"><div class="exh">Example 28: \(2\sin^2x+\sin x-1=0\), \(0^\circ\le x\le360^\circ\)</div>
+<p>Let \(s=\sin x\): \(2s^2+s-1=0\), so \((2s-1)(s+1)=0\). \(\sin x=\tfrac12\) gives \(30^\circ,150^\circ\); \(\sin x=-1\) gives \(270^\circ\) (one solution only: the curve just touches \(y=-1\)). Solutions \(30^\circ,150^\circ,270^\circ\).</p></div>
+<div class="ex"><div class="exh">Example 29: a rejected root</div>
+<p>\(3\cos^2x+5\cos x-2=0\). \((3\cos x-1)(\cos x+2)=0\). \(\cos x=-2\) is impossible (cosine is never below \(-1\)). \(\cos x=\tfrac13\): \(\alpha=70.53^\circ\) and \(360^\circ-70.53^\circ=289.47^\circ\). So \(x=70.5^\circ,289.5^\circ\).</p></div>
+<div class="ex"><div class="exh">Example 30: sine and cosine mixed</div>
+<p>\(2\sin^2x=3\cos x\). Replace \(\sin^2x\) by \(1-\cos^2x\): \(2-2\cos^2x=3\cos x\), so \(2\cos^2x+3\cos x-2=0\), which factorises as \((2\cos x-1)(\cos x+2)=0\). \(\cos x=\tfrac12\) gives \(x=60^\circ,300^\circ\); \(\cos x=-2\) is rejected.</p></div>
+<div class="ex"><div class="exh">Example 31: factorise, do not cancel</div>
+<p>\(\tan x=3\sin x\), \(0^\circ\le x\le360^\circ\). \(\dfrac{\sin x}{\cos x}=3\sin x\), so \(\sin x=3\sin x\cos x\), so \(\sin x(1-3\cos x)=0\). \(\sin x=0\): \(0^\circ,180^\circ,360^\circ\). \(\cos x=\tfrac13\): \(70.5^\circ,289.5^\circ\). Five solutions: \(0^\circ,70.5^\circ,180^\circ,289.5^\circ,360^\circ\).</p></div>
+<div class="ex"><div class="exh">Example 32: a quadratic in a multiple angle</div>
+<p>\(2\cos^23x-\cos3x-1=0\), \(0^\circ\le x\le180^\circ\). \((2\cos3x+1)(\cos3x-1)=0\). Here \(0^\circ\le3x\le540^\circ\). \(\cos3x=-\tfrac12\): \(3x=120^\circ,240^\circ,480^\circ\), so \(x=40^\circ,80^\circ,160^\circ\). \(\cos3x=1\): \(3x=0^\circ,360^\circ\), so \(x=0^\circ,120^\circ\). Solutions \(0^\circ,40^\circ,80^\circ,120^\circ,160^\circ\). Notice that \(120^\circ\) is a "touching" solution, easy to miss when you only look for sign changes.</p></div>
+</section>
+
+<section class="csec" id="worked">
+<h2>Worked chain</h2>
+<div class="ex"><div class="exh">Example 33: from a mixed equation to every solution</div>
+<p>Solve \(6\cos^2x+\sin x-4=0\) for \(0^\circ\le x\le360^\circ\).</p>
+<p><b>Step 1: one function.</b> Replace \(\cos^2x\) by \(1-\sin^2x\): \(6-6\sin^2x+\sin x-4=0\), which is \(6\sin^2x-\sin x-2=0\).</p>
+<p><b>Step 2: factorise.</b> \((3\sin x-2)(2\sin x+1)=0\).</p>
+<p><b>Step 3: check the roots.</b> \(\sin x=\dfrac23\) and \(\sin x=-\dfrac12\) are both between \(-1\) and \(1\), so both give solutions.</p>
+<p><b>Step 4: angles.</b> \(\sin x=\dfrac23\): \(\alpha=41.81^\circ\), and \(180^\circ-41.81^\circ=138.19^\circ\). \(\sin x=-\dfrac12\): reference angle \(30^\circ\), in the third and fourth quadrants, so \(210^\circ\) and \(330^\circ\).</p>
+<p><b>Step 5: answer.</b> \(x=41.8^\circ,138.2^\circ,210.0^\circ,330.0^\circ\). Four solutions, because each of the two roots crossed one cycle twice.</p></div>
+</section>
+
+<section class="csec" id="traps">
+<h2>Exam traps</h2>
+<p class="sub">Traps marked ◆ appear in the two examiner reports reviewed for this chapter. The others are common classroom errors included as traps, but they were not confirmed in a report.</p>
+<ul class="traps">
+<li><b>Skipping steps in a "show that" ◆.</b> Write every line, and state each identity you use. The answer is given, so the marks are for the working.</li>
+<li><b>Missing a root ◆.</b> Equations with a squared function give two roots (a positive and a negative square root). Check you have used both.</li>
+<li><b>Ignoring "hence" ◆.</b> If a question says "hence", use the previous result. Solving from scratch can lose the method marks.</li>
+<li><b>No method for a quadratic ◆.</b> Show the factorising or the formula. A correct answer alone may earn nothing.</li>
+<li><b>Wrong period in a sketch ◆.</b> Tangent repeats every \(180^\circ\), and \(\sin2x\) every \(180^\circ\), not \(360^\circ\).</li>
+<li><b>Guessing the number of solutions ◆.</b> Count the crossings of the line with the curve, using the interval and the period.</li>
+<li><b>Rounding too early ◆.</b> Keep at least 4 significant figures in working, and round once at the end.</li>
+<li><b>Not extending the interval.</b> For \(\sin2x\) with \(0^\circ\le x\le360^\circ\), solve for \(2x\) in \(0^\circ\) to \(720^\circ\).</li>
+<li><b>Cancelling \(\sin x\) or \(\cos x\).</b> Factorise instead; cancelling loses solutions.</li>
+<li><b>Impossible values.</b> \(\sin x=-1.2\) and \(\cos x=-2\) have no solutions: say so.</li>
+<li><b>Only the principal value.</b> The calculator gives one angle; find all the others in the interval.</li>
+<li><b>Wrong quadrant.</b> Use \(180^\circ-\alpha\) for sine, \(360^\circ-\alpha\) for cosine, \(180^\circ+\alpha\) for tangent in the third quadrant.</li>
+<li><b>Calculator mode.</b> A radian interval needs radian mode, a degree interval needs degree mode.</li>
+<li><b>Treating sine as a multiplier.</b> \(\sin2x\ne2\sin x\) and \(\sin(A+B)\ne\sin A+\sin B\). Sine is a function, not a number you can factor out.</li>
+<li><b>Proving an identity by testing one angle.</b> Checking \(x=45^\circ\) shows nothing. Use algebra.</li></ul>
+<div class="lab" data-tool="detective"><h3>Game: mistake detective</h3>
+<p class="sub">Each solution has exactly one wrong line. Click the line you think is wrong, then read why.</p>
+<div id="md-q"></div><div id="md-lines" class="optlist"></div><div id="md-fb" class="outs" aria-live="polite"></div><div class="row"><button type="button" class="btn" id="md-next">Next case</button><span id="md-score" class="tag" role="status"></span></div></div>
+</section>
+
+<section class="csec" id="practice">
+<h2>Practice</h2>
+<h3>Quick checks (multiple choice)</h3>
+<p class="sub">Choose an answer to see whether it is right. Your answers are counted for this chapter on the hub.</p>
+<div id="mcq"></div>
+<div id="mcq-score" class="note" role="status"></div>
+<h3>Structured questions</h3>
+<p class="sub">Original questions in the style of Paper 1. Write your own working first, then open each part. The M, A and B labels are this site's own convention, not an official mark scheme.</p>
+<div id="sqs"></div>
+</section>
+
+<section class="csec" id="cheat">
+<h2>Cheat sheet</h2>
+<div class="cheat">
+<ul>
+<li>Unit circle: \((\cos\theta,\sin\theta)\). \(\tan\theta=\dfrac{\sin\theta}{\cos\theta}\). \(\sin^2\theta+\cos^2\theta=1\).</li>
+<li>Quadrants: 1st all positive; 2nd only sin; 3rd only tan; 4th only cos. Related angles: \(180^\circ-\alpha\), \(180^\circ+\alpha\), \(360^\circ-\alpha\).</li>
+<li>Exact values: \(\sin30^\circ=\cos60^\circ=\tfrac12\); \(\sin45^\circ=\cos45^\circ=\dfrac{\sqrt2}2\); \(\sin60^\circ=\cos30^\circ=\dfrac{\sqrt3}2\); \(\tan30^\circ=\dfrac1{\sqrt3}\), \(\tan45^\circ=1\), \(\tan60^\circ=\sqrt3\).</li>
+<li>Graphs: sin and cos period \(360^\circ\), range \(-1\) to \(1\); tan period \(180^\circ\), asymptotes at \(90^\circ+180^\circ n\).</li>
+<li>\(y=a\sin\bigl(b(x-c)\bigr)+d\): amplitude \(|a|\), period \(\dfrac{360^\circ}{|b|}\), shift \(c\) right, midline \(y=d\). \(\sin(bx+p)\) shifts \(-\dfrac pb\).</li>
+<li>Principal values: \(\sin^{-1}\) in \([-90^\circ,90^\circ]\), \(\cos^{-1}\) in \([0^\circ,180^\circ]\), \(\tan^{-1}\) in \((-90^\circ,90^\circ)\).</li>
+<li>Solve \(\sin x=k\): \(\alpha\) and \(180^\circ-\alpha\). \(\cos x=k\): \(\alpha\) and \(-\alpha\) (add \(360^\circ\)). \(\tan x=k\): \(\alpha\), add \(180^\circ\). Then shift by periods to fill the interval. \(|k|\gt1\): no solutions for sin or cos.</li>
+<li>Multiple angle: let \(u=bx+c\), transform the interval, solve for all \(u\), convert back. Check the end points.</li>
+<li>Quadratics: one function, factorise (show it), reject roots outside \([-1,1]\), solve each.</li>
+<li>Never cancel \(\sin x\) or \(\cos x\): factorise. Proofs: one side only, state \(\sin^2+\cos^2=1\).</li>
+<li>Degrees to 1 d.p., radians to 3 s.f. Check the calculator mode.</li>
+</ul></div>
+<div class="row"><span id="bmslot"></span></div>
+</section>

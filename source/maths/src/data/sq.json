@@ -464,5 +464,125 @@
 "\\(CB=10-3.6236=6.376\\) <b>(B1)</b>. Arc \\(AB=10\\times1.2=12\\) <b>(B1)</b>. Perimeter \\(=9.320+6.376+12=27.7\\) cm <b>(A1)</b>."
 ]
 ]
+},
+{
+"ch": "tr",
+"title": "Exact values and an identity",
+"q": "This question is about exact values and the identity \\(\\tan\\theta\\equiv\\dfrac{\\sin\\theta}{\\cos\\theta}\\).",
+"parts": [
+[
+"Find the exact value of \\(\\cos150^\\circ\\tan30^\\circ\\).",
+2,
+"\\(\\cos150^\\circ=-\\dfrac{\\sqrt3}{2}\\) and \\(\\tan30^\\circ=\\dfrac{1}{\\sqrt3}\\) <b>(M1)</b>, so the product is \\(-\\dfrac12\\) <b>(A1)</b>. The sign comes from the second quadrant; the \\(\\sqrt3\\) cancels."
+],
+[
+"Show that \\(\\tan x+\\dfrac{1}{\\tan x}\\equiv\\dfrac{1}{\\sin x\\cos x}\\).",
+3,
+"\\(\\tan x+\\dfrac1{\\tan x}=\\dfrac{\\sin x}{\\cos x}+\\dfrac{\\cos x}{\\sin x}\\) <b>(M1)</b> \\(=\\dfrac{\\sin^2x+\\cos^2x}{\\sin x\\cos x}\\) <b>(M1)</b> \\(=\\dfrac{1}{\\sin x\\cos x}\\) <b>(A1)</b>. Work on one side only, and state that \\(\\sin^2x+\\cos^2x=1\\)."
+],
+[
+"Hence, or otherwise, solve \\(\\tan x+\\dfrac{1}{\\tan x}=2.5\\) for \\(0^\\circ<x<180^\\circ\\).",
+4,
+"Let \\(t=\\tan x\\): \\(t+\\dfrac1t=2.5\\), so \\(2t^2-5t+2=0\\) <b>(M1)</b>. \\((2t-1)(t-2)=0\\) <b>(M1)</b>, so \\(t=\\dfrac12\\) or \\(2\\) <b>(A1)</b>. \\(x=26.6^\\circ\\) or \\(63.4^\\circ\\) <b>(A1)</b>. In \\(0^\\circ<x<180^\\circ\\) tangent takes each positive value once."
+]
+]
+},
+{
+"ch": "tr",
+"title": "Show that, then solve",
+"q": "The equation \\(2\\sin x\\tan x=3\\) is to be solved for \\(0^\\circ\\le x\\le360^\\circ\\).",
+"parts": [
+[
+"Show that the equation can be written \\(2\\cos^2x+3\\cos x-2=0\\).",
+3,
+"Write \\(\\tan x=\\dfrac{\\sin x}{\\cos x}\\) and multiply by \\(\\cos x\\): \\(2\\sin^2x=3\\cos x\\) <b>(M1)</b>. Replace \\(\\sin^2x\\) by \\(1-\\cos^2x\\) <b>(M1)</b>: \\(2-2\\cos^2x=3\\cos x\\), which rearranges to \\(2\\cos^2x+3\\cos x-2=0\\) <b>(A1)</b>."
+],
+[
+"Hence solve the equation for \\(0^\\circ\\le x\\le360^\\circ\\).",
+4,
+"\\((2\\cos x-1)(\\cos x+2)=0\\) <b>(M1)</b>. \\(\\cos x=\\dfrac12\\) <b>(A1)</b>; \\(\\cos x=-2\\) is impossible <b>(B1)</b>. \\(x=60^\\circ,300^\\circ\\) <b>(A1)</b>."
+],
+[
+"Write down the solutions of the same equation for \\(-180^\\circ\\le x\\le180^\\circ\\).",
+2,
+"\\(x=60^\\circ\\) and \\(-60^\\circ\\) <b>(B1 B1)</b>. Cosine is even, so the solutions come in pairs \\(\\pm x\\)."
+]
+]
+},
+{
+"ch": "tr",
+"title": "Describing a graph and counting solutions",
+"q": "A curve has equation \\(y=3\\sin2x-1\\) for \\(0^\\circ\\le x\\le360^\\circ\\).",
+"parts": [
+[
+"State the amplitude, the period and the range of the function.",
+3,
+"Amplitude \\(3\\) <b>(B1)</b>. Period \\(\\dfrac{360^\\circ}{2}=180^\\circ\\) <b>(B1)</b>. Range \\(-4\\le y\\le2\\) <b>(B1)</b>."
+],
+[
+"State the number of solutions of \\(3\\sin2x-1=2\\) in the interval, and give a reason.",
+2,
+"\\(\\sin2x=1\\) <b>(M1)</b>. The line touches the top of each of two cycles, so there are 2 solutions: \\(x=45^\\circ,225^\\circ\\) <b>(A1)</b>."
+],
+[
+"Solve \\(3\\sin2x=1\\) for \\(0^\\circ\\le x\\le360^\\circ\\).",
+4,
+"Let \\(u=2x\\), \\(0^\\circ\\le u\\le720^\\circ\\) <b>(B1)</b>. \\(\\sin u=\\dfrac13\\), so \\(u=19.47^\\circ\\) <b>(M1)</b> and \\(160.53^\\circ\\), then add \\(360^\\circ\\): \\(379.47^\\circ,520.53^\\circ\\) <b>(A1)</b>. \\(x=9.7^\\circ,80.3^\\circ,189.7^\\circ,260.3^\\circ\\) <b>(A1)</b>."
+]
+]
+},
+{
+"ch": "tr",
+"title": "Shifted and multiple angles",
+"q": "Solve each equation in the given interval. Give non-exact answers to 1 decimal place, or in terms of \\(\\pi\\) where the interval is in radians.",
+"parts": [
+[
+"\\(\\sin(2x+30^\\circ)=0.5\\) for \\(0^\\circ\\le x\\le180^\\circ\\).",
+4,
+"Let \\(u=2x+30^\\circ\\): \\(30^\\circ\\le u\\le390^\\circ\\) <b>(B1)</b>. \\(\\sin u=0.5\\): \\(u=30^\\circ,150^\\circ,390^\\circ\\) <b>(M1 A1)</b>. \\(x=0^\\circ,60^\\circ,180^\\circ\\) <b>(A1)</b>. Both end points count, because the interval is closed."
+],
+[
+"\\(\\tan3x=1\\) for \\(0^\\circ\\le x\\le180^\\circ\\).",
+3,
+"\\(0^\\circ\\le3x\\le540^\\circ\\) <b>(B1)</b>. \\(3x=45^\\circ,225^\\circ,405^\\circ\\) <b>(M1)</b>. \\(x=15^\\circ,75^\\circ,135^\\circ\\) <b>(A1)</b>."
+],
+[
+"\\(\\cos\\left(2x-\\dfrac\\pi3\\right)=-\\dfrac12\\) for \\(0\\le x\\le2\\pi\\).",
+4,
+"Let \\(u=2x-\\dfrac\\pi3\\): \\(-\\dfrac\\pi3\\le u\\le\\dfrac{11\\pi}{3}\\) <b>(B1)</b>. \\(\\cos u=-\\dfrac12\\): \\(u=\\dfrac{2\\pi}3,\\dfrac{4\\pi}3,\\dfrac{8\\pi}3,\\dfrac{10\\pi}3\\) <b>(M1 A1)</b>. \\(x=\\dfrac{u+\\pi/3}{2}=\\dfrac\\pi2,\\dfrac{5\\pi}6,\\dfrac{3\\pi}2,\\dfrac{11\\pi}{6}\\) <b>(A1)</b>."
+]
+]
+},
+{
+"ch": "tr",
+"title": "Trigonometry in a sector",
+"q": "The sector \\(OAB\\) has centre \\(O\\), radius 6 cm and angle \\(\\theta\\) radians, where \\(0<\\theta<\\pi\\) and \\(\\tan\\theta=2\\sin\\theta\\).",
+"parts": [
+[
+"Show that \\(\\theta=\\dfrac\\pi3\\).",
+3,
+"\\(\\dfrac{\\sin\\theta}{\\cos\\theta}=2\\sin\\theta\\), so \\(\\sin\\theta(1-2\\cos\\theta)=0\\) <b>(M1)</b>. \\(\\sin\\theta\\ne0\\) for \\(0<\\theta<\\pi\\), so \\(\\cos\\theta=\\dfrac12\\) <b>(A1)</b>, giving \\(\\theta=\\dfrac\\pi3\\) <b>(A1)</b>. Do not divide by \\(\\sin\\theta\\) without saying why it is non-zero."
+],
+[
+"Find the exact length of the arc \\(AB\\).",
+1,
+"\\(6\\times\\dfrac\\pi3=2\\pi\\) cm <b>(B1)</b>."
+],
+[
+"Find the exact area of the sector.",
+2,
+"\\(\\tfrac12(36)\\dfrac\\pi3=6\\pi\\) cm² <b>(M1 A1)</b>."
+],
+[
+"Find the exact area of the segment between the chord \\(AB\\) and the arc.",
+2,
+"Triangle \\(OAB\\) has area \\(\\tfrac12(36)\\sin\\dfrac\\pi3=9\\sqrt3\\). Segment \\(=6\\pi-9\\sqrt3\\) cm² <b>(M1 A1)</b>."
+],
+[
+"Find the perimeter of this segment, correct to 3 significant figures.",
+2,
+"Triangle \\(OAB\\) is equilateral, so the chord is 6. Perimeter \\(=2\\pi+6=12.3\\) cm <b>(M1 A1)</b>."
+]
+]
 }
 ]
