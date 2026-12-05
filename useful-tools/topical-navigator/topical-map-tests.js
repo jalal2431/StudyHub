@@ -75,6 +75,16 @@ assert.equal(mathsON25P1V1.length,11,"9709/11/O/N/25 has eleven mapped questions
 assert.deepEqual(mathsON25P1V1.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7","8","9","10","11"],"all October/November variant 1 questions are mapped exactly once");
 assert.ok(mathsON25P1V1.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_11.pdf"),"October/November mappings point to the exact source QP");
 
+const mathsMJ25P1V2=map.filter(r=>r.subject==="maths"&&r.paperId==="p1"&&r.year==="25"&&r.session==="s"&&r.component==="12");
+assert.equal(mathsMJ25P1V2.length,11,"9709/12/M/J/25 has eleven mapped questions");
+assert.deepEqual(mathsMJ25P1V2.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7","8","9","10","11"],"all May/June variant 2 questions are mapped exactly once");
+assert.ok(mathsMJ25P1V2.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_12.pdf"),"May/June variant 2 mappings point to the exact source QP");
+const mathsON25P1V2=map.filter(r=>r.subject==="maths"&&r.paperId==="p1"&&r.year==="25"&&r.session==="w"&&r.component==="12");
+assert.equal(mathsON25P1V2.length,10,"9709/12/O/N/25 has ten mapped questions");
+assert.deepEqual(mathsON25P1V2.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7","8","9","10"],"all October/November variant 2 questions are mapped exactly once");
+assert.ok(mathsON25P1V2.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_12.pdf"),"October/November variant 2 mappings point to the exact source QP");
+
+
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p1"&&r.year==="24"&&r.session==="s"&&r.component==="12"),"Computer Science May/June 2024 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p2"&&r.year==="24"&&r.session==="s"&&r.component==="22"),"Computer Science May/June 2024 Paper 22 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p4"&&r.year==="24"&&r.component==="42"),"Maths Mechanics 2024 Paper 42 topic mappings are present");
