@@ -9,7 +9,7 @@ var componentRoutes={
  cs:{p1:["11","12","13"],p2:["21","22","23"]}
 };
 var sessionNames={s:"May / June",w:"October / November",m:"February / March"};
-var selected={subject:"maths",paper:"p1",component:"all",chapter:"all",topic:"all",year:"all",session:"all",search:""};
+var selected={subject:"maths",paper:"p1",chapter:"all",topic:"all",year:"all",session:"all",search:""};
 var topicsById=Object.create(null),chaptersById=Object.create(null);
 Object.keys(W.subjects).forEach(function(sk){W.subjects[sk].papers.forEach(function(p){p.chapters.forEach(function(ch){chaptersById[ch.id]=ch;ch.topics.forEach(function(t){topicsById[t.id]={subjectKey:sk,paper:p,chapter:ch,topic:t};});});});});
 function esc(v){return String(v==null?"":v).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
@@ -23,19 +23,21 @@ function fillPapers(){
  if(!papers.some(function(p){return p.id===selected.paper;}))selected.paper=papers[0].id;
  setSelect("tn-paper",papers.map(function(p){return {value:p.id,label:p.label};}),selected.paper);
 }
-function fillComponents(){
- var list=components().map(function(code){return {value:code,label:code+" · Paper "+code.charAt(0)+", variant "+code.charAt(1)};});
- if(selected.component!=="all"&&!list.some(function(x){return x.value===selected.component;}))selected.component="all";
- setSelect("tn-component",[{value:"all",label:"All components"}].concat(list),selected.component);
-}
+function isMathsPure(){return selected.subject==="maths"&&selected.paper==="p1";}
 function fillChapters(){
  var chapters=subjectTopics();
- if(selected.chapter!=="all"&&!chapters.some(function(c){return c.id===selected.chapter;}))selected.chapter="all";
- var list=[{value:"all",label:"All chapters"}].concat(chapters.map(function(c){return {value:c.id,label:c.code+" · "+c.title};}));
+ var chapterOptions=isMathsPure()?chapters[0].topics.map(function(t){return {id:t.id,code:t.code,title:t.title};}):chapters;
+ if(selected.chapter!=="all"&&!chapterOptions.some(function(c){return c.id===selected.chapter;}))selected.chapter="all";
+ var chapterLabel=isMathsPure()?"All syllabus topics":"All chapters";
+ var list=[{value:"all",label:chapterLabel}].concat(chapterOptions.map(function(c){return {value:c.id,label:c.code+" · "+c.title};}));
+ $("tn-chapter").previousElementSibling.textContent=isMathsPure()?"Syllabus topic":"Chapter";
  setSelect("tn-chapter",list,selected.chapter);
  fillTopics();
 }
 function fillTopics(){
+ var topicField=$("tn-topic").closest(".tn-field");
+ topicField.hidden=isMathsPure();
+ if(isMathsPure()){selected.topic="all";setSelect("tn-topic",[{value:"all",label:"No finer subtopics in the syllabus"}],"all");return;}
  var chapters=subjectTopics().filter(function(c){return selected.chapter==="all"||c.id===selected.chapter;});
  var topics=[];chapters.forEach(function(c){c.topics.forEach(function(t){topics.push({value:t.id,label:t.code+" · "+t.title});});});
  if(selected.topic!=="all"&&!topics.some(function(t){return t.value===selected.topic;}))selected.topic="all";
@@ -53,13 +55,16 @@ function topicMatchesRecord(r){
   if(!x)return false;
   return (r.topicIds||[]).includes(selected.topic)||(r.chapterIds||[]).includes(x.chapter.id);
  }
- if(selected.chapter!=="all")return (r.chapterIds||[]).includes(selected.chapter)||(r.topicIds||[]).some(function(id){return topicsById[id]&&topicsById[id].chapter.id===selected.chapter;});
+ if(selected.chapter!=="all"){
+  if(isMathsPure())return (r.topicIds||[]).includes(selected.chapter);
+  return (r.chapterIds||[]).includes(selected.chapter)||(r.topicIds||[]).some(function(id){return topicsById[id]&&topicsById[id].chapter.id===selected.chapter;});
+ }
  return true;
 }
 function mapMatches(){
  return M.records.filter(function(r){
   return r.subject===selected.subject&&r.paperId===selected.paper&&components().includes(r.component)&&
-   (selected.component==="all"||r.component===selected.component)&&(selected.year==="all"||r.year===selected.year)&&(selected.session==="all"||r.session===selected.session)&&topicMatchesRecord(r);
+   (selected.year==="all"||r.year===selected.year)&&(selected.session==="all"||r.session===selected.session)&&topicMatchesRecord(r);
  }).filter(function(r){
   if(!selected.search)return true;
   var x=topicsById[selected.topic],ch=(r.chapterIds||[]).map(function(id){return chaptersById[id]&&chaptersById[id].title;}).join(" "),mapped=(r.topicIds||[]).map(function(id){return topicsById[id]&&topicsById[id].topic.title;}).join(" ");
@@ -75,7 +80,7 @@ function archiveMatches(){
    if(!legacyCS&&selected.year!=="all"&&p.code!=="9618")return false;
    if(selected.year==="all"&&!["9608","9618"].includes(p.code))return false;
   }else if(p.code!==W.subjects[selected.subject].code)return false;
-  return components().includes(p.component)&&(selected.component==="all"||p.component===selected.component)&&(selected.year==="all"||p.year===selected.year)&&(selected.session==="all"||p.session===selected.session)&&Boolean(p.qp)&&Boolean(p.ms);
+  return components().includes(p.component)&&(selected.year==="all"||p.year===selected.year)&&(selected.session==="all"||p.session===selected.session)&&Boolean(p.qp)&&Boolean(p.ms);
  }).sort(function(a,b){return Number(b.year)-Number(a.year)||a.session.localeCompare(b.session)||a.component.localeCompare(b.component);});
 }
 function workloadLink(topicId,questionRef){
@@ -111,15 +116,14 @@ function render(){
  $("tn-legacy-note").hidden=!legacy;
  $("tn-map-note").textContent=matches.length?"Question references are currently mapped at chapter level unless explicitly labelled topic-level.":"The existing ten-year archive is available by component; exact topic-to-question classification is being added in verified batches.";
 }
-$("tn-subject").addEventListener("change",function(){selected.subject=this.value;selected.paper=W.subjects[selected.subject].papers[0].id;selected.component="all";selected.chapter="all";selected.topic="all";selected.year="all";fillPapers();fillComponents();fillChapters();fillYears();render();});
-$("tn-paper").addEventListener("change",function(){selected.paper=this.value;selected.component="all";selected.chapter="all";selected.topic="all";fillComponents();fillChapters();render();});
-$("tn-component").addEventListener("change",function(){selected.component=this.value;render();});
+$("tn-subject").addEventListener("change",function(){selected.subject=this.value;selected.paper=W.subjects[selected.subject].papers[0].id;selected.chapter="all";selected.topic="all";selected.year="all";fillPapers();fillChapters();fillYears();render();});
+$("tn-paper").addEventListener("change",function(){selected.paper=this.value;selected.chapter="all";selected.topic="all";fillChapters();render();});
 $("tn-chapter").addEventListener("change",function(){selected.chapter=this.value;selected.topic="all";fillTopics();render();});
 $("tn-topic").addEventListener("change",function(){selected.topic=this.value;if(selected.topic!=="all"){selected.chapter=topicsById[selected.topic].chapter.id;$("tn-chapter").value=selected.chapter;}render();});
 $("tn-year").addEventListener("change",function(){selected.year=this.value;render();});
 $("tn-session").addEventListener("change",function(){selected.session=this.value;render();});
 $("tn-search").addEventListener("input",function(){selected.search=this.value.trim();render();});
-$("tn-reset").addEventListener("click",function(){selected={subject:"maths",paper:"p1",component:"all",chapter:"all",topic:"all",year:"all",session:"all",search:""};$("tn-subject").value=selected.subject;fillPapers();fillComponents();fillChapters();fillYears();fillSessions();$("tn-search").value="";render();});
+$("tn-reset").addEventListener("click",function(){selected={subject:"maths",paper:"p1",chapter:"all",topic:"all",year:"all",session:"all",search:""};$("tn-subject").value=selected.subject;fillPapers();fillChapters();fillYears();fillSessions();$("tn-search").value="";render();});
 $("tn-subject").innerHTML=Object.keys(W.subjects).map(function(k){return '<option value="'+k+'">'+esc(W.subjects[k].name)+'</option>';}).join("");
-$("tn-subject").value=selected.subject;fillPapers();fillComponents();fillChapters();fillYears();fillSessions();render();
+$("tn-subject").value=selected.subject;fillPapers();fillChapters();fillYears();fillSessions();render();
 })();
