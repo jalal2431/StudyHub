@@ -91,7 +91,7 @@ test("marks must be whole numbers within component limits",()=>{
  assert.throws(()=>calc.calculateGrade(r,{"12":-1,"42":40}),/whole number/);
 });
 test("grade calculation requires every selected component",()=>{
- assert.throws(()=>calc.calculateGrade(route("2026-june","cs","9618-12-22"),{"12":70}),/must be a whole number|must be a whole number/);
+ assert.throws(()=>calc.calculateGrade(route("2026-june","cs","9618-12-22"),{"12":70}),/every selected component/);
 });
 test("calculator page loads the engine and live data before the UI",()=>{
  const html=fs.readFileSync(path.join(__dirname,"index.html"),"utf8");
