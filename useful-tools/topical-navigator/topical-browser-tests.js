@@ -103,12 +103,12 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-year","25");
   await page.selectOption("#tn-session","s");
   check((await page.locator("#tn-archive-results").textContent()).includes("9709/12"),"Maths full-paper archive is available");
-  check(await page.locator(".tn-result").count()===11,"Maths M/J 2025 shows all eleven mapped P1 question references without a component filter");
+  check(await page.locator(".tn-result").count()===42&&["9709/11/M/J/25","9709/12/M/J/25","9709/13/M/J/25","9709/15/M/J/25"].every(code=>(page.locator("#tn-question-results").textContent()).then(text=>text.includes(code))),"Maths M/J 2025 shows all 42 mapped P1 questions across components 11, 12, 13 and 15");
   await page.selectOption("#tn-session","w");
   check(await page.locator(".tn-result").count()===10&&(await page.locator("#tn-question-results").textContent()).includes("9709/12/O/N/25 Q1"),"Maths October/November 2025 Paper 12 shows all ten mapped questions");
   await page.selectOption("#tn-session","s");
   check((await page.locator("#tn-question-results").textContent()).includes("9709/12/M/J/25 Q1"),"Maths question reference uses the correct paper code");
-  check(await page.locator(".tn-result").count()===11,"Maths 2025 Paper 12 includes all eleven question references");
+  check(await page.locator(".tn-result").count()===42,"Maths M/J 2025 retains all 42 mapped P1 references after session reselection");
   await page.selectOption("#tn-paper","p4");
   await page.selectOption("#tn-year","24");
   check(await page.locator(".tn-result").count()===7,"Maths Mechanics 2024 has seven topic-mapped questions");
