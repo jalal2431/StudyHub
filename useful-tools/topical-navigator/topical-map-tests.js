@@ -1,9 +1,13 @@
 "use strict";
 const assert=require("node:assert/strict");
-const catalogue=require("../../past-papers/catalogue.js");
+const fs=require("node:fs");
+const vm=require("node:vm");
+const window={};
+const document={addEventListener(){}};
+vm.runInNewContext(fs.readFileSync("past-papers/catalogue.js","utf8"),{window,document,URL,Set,Map});
 const workload=require("../workload-manager/workload-data.js");
 const topical=require("./topical-map.js");
-const papers=catalogue.StudyHubPaperCatalogue;
+const papers=window.StudyHubPaperCatalogue;
 const map=topical.records;
 const subject=workload.subjects;
 const seen=new Set();
