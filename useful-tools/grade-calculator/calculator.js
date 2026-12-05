@@ -43,7 +43,7 @@ function planTarget(route,marks,targetGrade){
  });
  var projectedWeighted=projectedRows.reduce(function(n,row){return n+row.weightedMark;},0);
  var projectedRaw=projectedRows.reduce(function(n,row){return n+row.rawMark;},0);
- var currentRaw=(result.components||[]).reduce(function(n,row){return n+(row.raw===null?0:row.raw);},0);
+ var currentRaw=route.components.reduce(function(n,code){var value=marks&&marks[code];return n+(value===null||value===undefined||String(value).trim()===""?0:Number(value));},0);
  var currentWeighted=result.currentTotal==null?0:result.currentTotal;
  var projectedTotal=result.suggestedTotal==null?Engine.roundSyllabusTotal(currentWeighted+projectedWeighted):result.suggestedTotal;
  return {targetGrade:targetGrade,targetThreshold:result.required,currentWeighted:currentWeighted,currentRoundedTotal:Engine.roundSyllabusTotal(currentWeighted),currentRaw:currentRaw,remainingWeightedMaximum:result.available==null?0:result.available,missing:remaining.map(function(row){return row.id;}),alreadyReached:!!result.alreadyMet,estimatedPercentage:result.requiredPercentage||0,projectedRows:projectedRows,projectedWeighted:projectedWeighted,projectedRaw:projectedRaw,projectedTotal:projectedTotal};
