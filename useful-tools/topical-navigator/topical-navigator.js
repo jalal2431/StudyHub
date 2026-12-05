@@ -62,8 +62,8 @@ function mapMatches(){
    (selected.component==="all"||r.component===selected.component)&&(selected.year==="all"||r.year===selected.year)&&(selected.session==="all"||r.session===selected.session)&&topicMatchesRecord(r);
  }).filter(function(r){
   if(!selected.search)return true;
-  var x=topicsById[selected.topic],ch=(r.chapterIds||[]).map(function(id){return chaptersById[id]&&chaptersById[id].title;}).join(" ");
-  return (r.question+" "+r.component+" "+ch+" "+(x?x.topic.title:"")).toLowerCase().includes(selected.search.toLowerCase());
+  var x=topicsById[selected.topic],ch=(r.chapterIds||[]).map(function(id){return chaptersById[id]&&chaptersById[id].title;}).join(" "),mapped=(r.topicIds||[]).map(function(id){return topicsById[id]&&topicsById[id].topic.title;}).join(" ");
+  return (r.question+" "+r.component+" "+ch+" "+mapped+" "+(x?x.topic.title:"")).toLowerCase().includes(selected.search.toLowerCase());
  });
 }
 function archiveMatches(){
