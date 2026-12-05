@@ -398,3 +398,36 @@ The official November 2025 and March 2026 PDFs contain A Level routes, so the li
 ### Next exact action
 
 Complete browser acceptance of PR #26 and decide whether June 2025 should be merged into the live catalogue. Keep the project on Milestone 2; do not begin Workload Manager + Mistake Bank yet.
+
+
+## 9. Release checkpoint — 5 December 2026, after PR #26 merge
+
+**Calculator release:** PR #26 was explicitly approved by the user and squash-merged to `main`.
+
+- PR: https://github.com/jalal2431/StudyHub/pull/26
+- Merge commit: `0d9a5662cc9596a618b3435bca90aa14ef90c918`
+- Merge result: GitHub confirmed `merged: true`.
+- The PR contained the live calculator integration, AS/A Level route-aware grade handling, route catalogue additions, tests and workflow alignment. No CS learning-area files were part of the PR.
+- Pre-merge PR checks passed: Useful Tools run `47550027019`; full StudyHub regression run `47550027017`.
+- Post-merge `main` push checks also passed: Useful Tools run `47551683225`; full StudyHub regression run `47551683208`.
+- The published Pages site is configured from `main`; the merge is therefore the production release commit. Direct browser verification of the deployed page is still outstanding.
+
+### June 2025 secondary dataset decision
+
+Keep `useful-tools/grade-calculator/data.json` as a **separate secondary audit/test fixture** for now. Do not describe it as the live catalogue or synchronized with `grade-data.js`. It contains June 2025 entries, but the live calculator loads `grade-data.js` through the compatibility adapter.
+
+The June 2025 fixture was inspected and its stored route thresholds were checked against the official Cambridge PDFs:
+- Mathematics 9709: https://www.cambridgeinternational.org/Images/740340-mathematics-9709-june-2025-grade-threshold-table.pdf — 18 stored routes (10 AS, 8 A Level).
+- Physics 9702: https://www.cambridgeinternational.org/Images/740343-physics-9702-june-2025-grade-threshold-table.pdf — 13 stored routes (7 AS, 6 A Level).
+- Computer Science 9618: https://www.cambridgeinternational.org/Images/740314-computer-science-9618-june-2025-grade-threshold-table.pdf — 6 stored routes (3 AS, 3 A Level).
+- The fixture's route references exist, thresholds are complete and descending, and the stored route values correspond to the published route rows reviewed in those PDFs. This does not make June 2025 available in the live UI.
+
+### Remaining acceptance gap
+
+- Browser Use could not start a public-browser run because the connected browser project reported insufficient credits. This is an environment limitation, not a passed test.
+- Do not claim desktop/mobile visual acceptance, interactive browser acceptance, keyboard/screen-reader acceptance or a live Pages smoke test.
+- Existing automated suites passed, but they do not replace the missing browser checks.
+
+### Next exact action
+
+Stay on Milestone 2 until a real browser acceptance pass can be completed. Verify the published calculator at desktop and mobile widths, route/series changes, AS and A Level grade displays, target planning, clear/reset behavior, keyboard focus and PDF source links. Once that is accepted, begin Milestone 3 (Workload Manager + Mistake Bank). Do not drift into CS learning-area work.
