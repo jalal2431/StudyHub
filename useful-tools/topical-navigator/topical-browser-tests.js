@@ -83,6 +83,9 @@ const server=http.createServer((req,res)=>{
   check((await page.locator("#tn-archive-results").textContent()).includes("9702/22")&&!((await page.locator("#tn-archive-results").textContent()).includes("9702/12")),"Paper 2 archive contains structured papers only");
   const p2Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9702/22/M/J/25 Q1",exact:true})});
   check(await p2Card.count()===1,"Paper 2 question card is uniquely identified");
+  await page.selectOption("#tn-session","m");
+  check(await page.locator(".tn-result").count()===1&&(await page.locator("#tn-question-results").textContent()).includes("9702/22/F/M/25 Q1"),"Physics Paper 2 February/March 2025 variant 22 is mapped to the correct chapter");
+  await page.selectOption("#tn-session","s");
   const p2qp=await p2Card.locator('a:has-text("Open question paper")').getAttribute("href");
   check(p2qp==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_22.pdf","Paper 2 opens its own matching question paper PDF");
   await page.selectOption("#tn-paper","p3");
