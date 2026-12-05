@@ -1619,3 +1619,13 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 
 
 - CI correction for the 2023 CS source audit: run `47578224790` passed map/data validation and Workload Manager browser tests, then the Topical Navigator browser test failed because the new 2023 M/J check left the year selector at 2023 before switching only the session to O/N/2024. The test was therefore querying O/N/2023 while expecting O/N/2024. Reset the year selector to 2024 before switching session to `w`; no map data or expected counts changed. Rerun full CI.
+
+
+### 2023 CS P1 /12 M/J source audit validation — 6 December 2026
+
+- Corrected the first browser-test failure in commit `bab2eb97929346aafca4fb78552eb7b5ce77c50b`: the test now resets the year selector to 2024 before switching from the 2023 M/J view to the 2024 O/N view. No map data or expected totals changed.
+- Full Useful Tools regression workflow run `47578321225` completed successfully; GitHub Pages deployment run `47578319972` also succeeded.
+- The map test remained at **947 verified references** (Physics 560, Maths 187, Computer Science 200); the 965-record paper catalogue regression passed. Workload Manager browser tests passed 22 checks, Topical Navigator browser tests passed 97 checks, and Study Timer browser tests passed 35 checks.
+- Replaced the existing 2023 CS P1 /12 PaperStreak source with the exact PapaCambridge QP PDF, verified the matching MS, corrected the addressing-mode tag on Q3 and removed an incorrect addressing-mode tag from the binary representation question Q4. Added 2023 audit documentation and map/browser assertions.
+- Current totals remain **947** — Physics 560, Maths 187, Computer Science 200.
+- Next audit phase: 2023 CS Paper 1 remaining M/J /11,/13 and O/N /11,/12,/13; then 2023 Paper 2 variants /21,/22,/23 across M/J and O/N. Verify each exact QP/MS and any companion insert before mapping.
