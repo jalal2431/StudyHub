@@ -80,7 +80,7 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-paper","p1-p2");
   check(await page.locator("#tn-question-type").isVisible(),"question-type filter returns on the combined Physics theory route");
   check((await page.locator("#tn-question-results").textContent()).includes("9702/12/M/J/25 Q1"),"Paper 1 question numbering and component are correct");
-  const p1qp=await page.locator('.tn-result a:has-text("Open question paper")').first().getAttribute("href");
+  const p1qp=await page.locator(".tn-result").filter({hasText:"9702/12/M/J/25 Q1"}).locator('a:has-text("Open question paper")').getAttribute("href");
   check(p1qp==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_12.pdf","Paper 1 opens its own matching question paper PDF");
 
   await page.selectOption("#tn-chapter","physics-as-4");
