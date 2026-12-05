@@ -157,6 +157,17 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-chapter","9709-p1-1.3");
   check(await page.locator(".tn-result").count()>=1&&(await page.locator("#tn-question-results").textContent()).includes("9709/12/M/J/25 Q8"),"Maths coordinate geometry topic includes its audited question across the expanded variant set");
 
+  await page.selectOption("#tn-subject","physics");
+  await page.selectOption("#tn-paper","p3");
+  check(await page.locator("#tn-chapter option").count()===4,"Physics Paper 3 exposes its three practical-skill areas");
+  await page.selectOption("#tn-chapter","physics-p3-1");
+  check(await page.locator("#tn-topic option").count()===5,"Physics Paper 3 exposes the four measurement and manipulation skills");
+  await page.selectOption("#tn-topic","9702-p3-1.3");
+  await page.selectOption("#tn-year","25");
+  await page.selectOption("#tn-session","m");
+  const fmP3Text=await page.locator("#tn-question-results").textContent();
+  check(await page.locator(".tn-result").count()===2&&fmP3Text.includes("9702/33/F/M/25 Q1")&&fmP3Text.includes("9702/33/F/M/25 Q2"),"Physics Paper 3 February/March variant 33 maps both questions to measurement skills");
+
   await page.selectOption("#tn-subject","cs");
   await page.selectOption("#tn-paper","p1");
   check(await page.locator("#tn-chapter option").count()===9,"Computer Science Paper 1 exposes all eight syllabus chapters");
