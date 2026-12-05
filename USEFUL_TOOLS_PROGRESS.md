@@ -1055,3 +1055,35 @@ Current PR #34 remains draft, unmerged and undeployed.
 - Maths P1/P4 2025 complete.
 - Physics P1/P2 2025 complete for all listed variants.
 - Physics P3 F/M /33 and M/J /31–/34 complete; do not duplicate.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P3 M/J variant 35 added)
+
+Current PR #34 remains draft, unmerged and undeployed.
+
+### Physics P3 verified components
+- F/M /33: Q1/Q2 mapped.
+- M/J /31, /32, /33, /34, /35: Q1/Q2 mapped for each.
+- Exact QP/MS covers checked for all six completed components.
+- M/J /35 Q1 magnet oscillations uses measurement, repeated readings, table, graph and gradient/intercept analysis; Q2 suspended-cardboard investigation uses measurement, uncertainty, conclusions and evaluation/improvements, with no unsupported graph tag.
+- All P3 records use the existing 3-chapter/11-topic Workload Manager practical-skill tree.
+
+### Current code/test totals
+- Question map: 766 records — Physics 542, Maths 187, CS 37.
+- Exact map tests assert Q1/Q2 counts, exact QP URLs and P3 practical-topic assignments for all completed components.
+- Browser tests check graph-construction mapping across M/J /31–/35.
+- Latest branch HEAD: `0ad513e6d2156208f776604fadbf9141b3b169e3`.
+- Latest code/test commit: `17057c60517ef4f07b51aca1f4399e547e4a3277`.
+- Workflow run `47569410825` is in progress on the latest code/test commit. Earlier runs were cancelled by later commits, not failures. Check this run's full logs before claiming validation passed.
+
+### Exact next actions
+1. Check run `47569410825` and inspect map/browser logs.
+2. Finish Physics P3 M/J/25 variants 37 and 38.
+3. Then map Physics P3 O/N/25 variants 31, 33, 34, 35, 36, 37 and 38.
+4. Complete CS P1/P2 2025 after Physics P3; do not start 2024 until all 2025 components are reconciled.
+5. Update this file and the audit after each batch with exact SHA, CI status, totals and next component.
+
+### Do not repeat completed work
+- Maths P1/P4 2025 complete.
+- Physics P1/P2 2025 complete.
+- Physics P3 F/M /33 and M/J /31–/35 complete; do not duplicate.
