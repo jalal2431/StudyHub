@@ -1319,3 +1319,16 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 
 
 - Follow-up checkpoint: browser-link assertion fix committed as `8aafdd327e0245a76cd21ecec0d38c397f4976f1`. The branch ref is updated and PR #34 points to this commit. No Actions run was returned for this SHA at the time of this note; do not claim the correction is validated until a new full workflow run is visible and passes.
+
+
+## Post-merge Question Bank verification — 6 December 2026
+
+- PR #34 was merged by squash into `main`: merge commit `dc2e71582482ea08b036e9602255f066217ff6fc`. PR state is closed/merged.
+- Post-merge GitHub Actions run `47574215115` completed successfully. The map-vs-catalogue regression, topical-map data tests, Workload Manager browser tests, Topical Navigator browser acceptance tests and Study Timer browser tests all passed.
+- The live GitHub Pages Topical Navigator was fetched after merge. With its default Mathematics → Paper 1 selection, the rendered counter reads **117 verified question references**.
+- Independently counted the current `main` Maths records from the actual map data and grouped by paper/year/session/component: Paper 1 = **117** records; Paper 4 = **70** records. The UI's filtering logic includes all allowed components and applies year/session/topic filters to this map.
+- 2025 Maths records across all sessions/components: Paper 1 = **96** (M/J 42, F/M 11, O/N 43); Paper 4 = **63** (F/M 7, M/J 28, O/N 28). These are computed from the merged map data; a live browser interaction with the year selector was not possible in this session, so the interactive 2025 count is not independently observed.
+- The user's earlier observed counts (P1 53, P4 40; 2025 P1 32 and Mechanics 7) do not match the current merged map. The live default P1 counter now reads 117. The 2025 Mechanics count of 7 matches the single F/M /42 component, not all 2025 P4 components. Need compare the exact UI filter selections if the discrepancy persists.
+- Found a stale static badge on the Useful Tools landing page still showing 225 references. Updated it to **802 mapped question references**, matching the merged regression-tested map total. Used “mapped” rather than implying all mappings are fine-grained topic-level; some Physics P1/P2 references are chapter-level and visibly labelled as such.
+- The total map assertions remain 802: Physics 560, Maths 187, Computer Science 55. Maths splits into P1 117 and P4 70.
+- No further question-map data was changed in this checkpoint. Next: validate the updated landing-page badge with CI, then continue filling missing year/session/variant coverage using exact QP/MS inspection and update this ledger after each batch.
