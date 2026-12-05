@@ -181,3 +181,47 @@ Validation result — 6 December 2026:
 - Latest Topical Navigator Playwright suite passed on code commit `36c600c66874aedc410d79ccc4175b5f808c3fef` (workflow run `47563958568`). It checks direct Physics Paper 1/2/3 selection, paper-specific verified question matches and full-paper archive, exact matching PDF URLs, correct results context labels, the shared AS syllabus routing for P1/P2, and that no Question Type control exists.
 - Full Useful Tools regression workflow completed successfully. Maths and Computer Science paper selection tests also passed; Workload Manager and Study Timer browser suites passed.
 - Paper 1 question mappings are retained where they exist; Paper 3 does not display fabricated question-level matches. The question-bank expansion is not started and remains pending user confirmation.
+
+
+## Question Vault expansion checkpoint — 6 December 2026
+
+Active work is on draft PR #34, branch `vault/2025-yearly-expansion` (base `main`): https://github.com/jalal2431/StudyHub/pull/34. Do not merge or deploy without explicit user approval.
+
+### Scope and sequencing
+- User approved a year-by-year Question Vault expansion: complete 2025 across Maths P1/P4, Physics P1/P2/P3 and Computer Science P1/P2 before starting 2024.
+- Within each year, reconcile every session, component and variant; record missing/unavailable variants explicitly.
+- A question mapping is only "verified" after the exact printed QP and matching MS are checked, question numbering is confirmed, and topic classification is traceable. Catalogue URL-shape tests alone do not establish PDF validity.
+- Keep the question map separate from the paper catalogue. Physics P3 needs practical-skill tags, not forced theory-topic mappings.
+
+### Completed on PR #34
+- Added `question-vault/2025-audit.md` with the initial component inventory, evidence rules, endpoint spot-checks, baseline gaps and per-year checklist.
+- Added 31 new Maths P1 question references for May/June 2025:
+  - 9709/11: Q1–Q10 (10)
+  - 9709/13: Q1–Q11 (11)
+  - 9709/15: Q1–Q10 (10)
+- For those three components, matching QP/MS PDFs were opened and printed covers checked. Topic classifications are recorded in the audit.
+- Existing 9709/12 mappings were retained; they have not yet been independently re-audited as part of this expansion.
+- Map tests now assert the exact question-number sets and source QP URLs for the three new variants.
+- The overall default Maths P1 browser expectation was updated from 53 to 84 mapped results, and that assertion passed in workflow run 47565892078.
+
+### Latest validation state
+- Workflow run 47565892078 failed later in `topical-browser-tests.js`, not in the new question-map assertions. The failing stale assertion expects only 11 Maths M/J/25 P1 results; with /11, /12, /13 and /15 present, the correct aggregate should be 42 (10 + 11 + existing /12 mapping + 10). Update the browser test to assert all four component codes and 42 total, then rerun the full workflow.
+- Other browser checks preceding that assertion passed, including Physics P1/P2/P3 routing, archive filtering, exact QP opening and no fabricated Paper 3 question matches.
+- The most recent branch commit at this checkpoint is `098f495daa31f9717bd9a995adf9ee689f050239`; it changed the default Maths P1 result expectation. The current follow-up must fix the second stale M/J count assertion before continuing paper expansion.
+
+### Immediate next actions (resume here)
+1. Fix the stale M/J Maths P1 browser assertions around lines 102–106 of `useful-tools/topical-navigator/topical-browser-tests.js`: M/J total 42; assert that /11, /12, /13 and /15 are represented; after selecting M/J, assert the /12 reference and 42 total. Keep the October/November /12-only assertion at 10 if still accurate.
+2. Push the fix and wait for the full Useful Tools workflow to finish. Inspect logs for any subsequent stale assertions; update tests only when the new expected behaviour is grounded in the actual data.
+3. Continue Maths P1 audit with February/March 9709/12 and October/November 9709/11, /12, /13, /15. Verify each exact QP/MS and map all printed questions, checking the retained /12 mapping rather than blindly duplicating it.
+4. Then complete Maths P4 for all 2025 sessions/components; continue Physics P1/P2/P3 and CS P1/P2.
+5. Update this file and `question-vault/2025-audit.md` after each meaningful verified batch, recording commit SHA, sources, tested endpoints, question counts, unresolved issues and the exact next component.
+
+### Useful verified discovery references for the next Maths P1 batch
+- February/March 2025 component inventory lists 9709/12: https://www.grademax.org/past-papers/cambridge-a-level-mathematics/2025/feb-mar
+- February/March 9709/12 QP/MS identity and 11-question count: https://educateachange.com/past-papers/paper/57175/mathematics-9709-2025-february-march-question-paper-12/
+- October/November 2025 P1 variants 11, 12, 13 and 15 with QP/MS pairs: https://www.papermunch.org/cambridge/a-level/mathematics-9709/oct-nov-2025/
+- October/November P1 inventory independently corroborated: https://cambridgepapers.net/cambridge-as-a-level-mathematics-9709-pure-mathematics-1-past-papers
+- These are discovery references only. Open the exact PDFs and inspect covers/questions before adding mappings.
+
+### Session handover rule
+Always read this checkpoint and the 2025 audit before resuming. Do not repeat completed 9709/11, /13 or /15 M/J/25 mapping work. Resume at the stale browser assertion fix, then proceed to 9709/12 F/M/25.
