@@ -37,7 +37,7 @@ function counts(items){
 }
 function pct(n,d){return d?Math.round(n/d*100):0;}
 function renderDashboard(){
- var items=selectedSubject==="all"?TOPICS:getItems(selectedSubject,selectedPaper);
+ var items=TOPICS;
  var c=counts(items),cards=[
   ["Syllabus coverage","coverage","#7dbdff"],
   ["Revision","revision","#bca5ff"],
