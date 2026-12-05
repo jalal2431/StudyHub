@@ -126,6 +126,7 @@ function route(id,label,components,thresholds,assessment){
 ["maths","84","Further option · component 84",125,1],["maths","85","Further option · component 85",125,1],
 ["maths","86","Further option · component 86",125,1],["maths","87","Further option · component 87",125,1],
 ["maths","88","Further option · component 88",125,1],["maths","89","Further option · component 89",125,1],
+["maths","92","Further option · component 92",125,1],["maths","93","Further option · component 93",125,1],
 ["maths","94","Further option · component 94",125,1],["maths","95","Further option · component 95",125,1],
 ["maths","96","Further option · component 96",125,1],["maths","97","Further option · component 97",125,1],
 ["maths","98","Further option · component 98",125,1],["maths","99","Further option · component 99",125,1]
