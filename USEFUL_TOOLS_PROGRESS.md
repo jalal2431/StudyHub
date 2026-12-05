@@ -1789,3 +1789,15 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Live Useful Tools landing page read confirms **1086 mapped question references**.
 - 2022 CS O/N now has P1 (29) + P2 (23) = **52 question references**. Current totals: **1086** — Physics 560, Maths 187, Computer Science 339.
 - Current catalogue manifest also lists 2021 CS M/J and O/N, and 2022 CS O/N. Next: audit the remaining 2021 CS variants /11-/13 and /21-/23 against exact QP/MS/insert sources; do not assume unlisted sessions or components.
+
+
+### 2021 CS Paper 1 /11, /12 and /13 M/J mapping batch — 6 December 2026
+
+- Previous checkpoint: 2022 CS O/N Paper 1 (29 questions) and Paper 2 (23 questions) completed; current totals were 1086 (Physics 560, Maths 187, CS 339). The live Useful Tools landing page confirmed 1086 mapped references.
+- Catalogue review: `past-papers/catalogue.js` lists 2021 CS 9618 M/J and O/N, with Paper 1 /11-/13 and Paper 2 /21-/23. This batch covers M/J Paper 1 only.
+- Verified exact 9618/11, /12 and /13 M/J/21 QP and matching MS. All QP/MS covers confirm Paper 1 Theory Fundamentals, May/June 2021, maximum mark 75. Inspected all eight questions per component against the corresponding MS.
+- Added 24 topic-level mappings: /11 and /13 cover bitmap graphics/compression/number representation/copyright, OS/utility software, CPU registers/instruction sets/assembly/bit shifts, peer-to-peer networks/routers/WWW, embedded systems and control, validation, databases and logic gates; /12 covers databases, ethics/AI/licensing, logic circuits, processor assembly/bitwise operations, CPU/cloud/IP addressing, ASCII/Unicode, libraries/translators/IDE debugging and data security/privacy.
+- Added data regression assertions for all 24 question numbers, exact QP sources and representative classification checks. Added browser acceptance for all 24 M/J/21 P1 results and the instruction-set topic filter across all three variants.
+- Created `question-vault/2021-audit.md` with exact QP/MS links and question-level coverage notes. Updated landing badge to **1110 mapped question references**.
+- New expected totals: **1110** — Physics 560, Maths 187, Computer Science 363. CI and Pages for this batch are pending verification.
+- Exact QP/MS pairs: /11 https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_qp_11.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_ms_11.pdf ; /12 https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_qp_12.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_ms_12.pdf ; /13 https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_qp_13.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_ms_13.pdf.
