@@ -1699,3 +1699,14 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Exact /22 QP/MS/insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_qp_22.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_ms_22.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_in_22.pdf
 - Exact /23 QP/MS/insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_qp_23.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_ms_23.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_in_23.pdf
 - CI and Pages for this batch are pending verification.
+
+
+### 2023 CS Paper 2 /22 and /23 O/N validation — 6 December 2026
+
+- Commit: `c5efe14f84f895d5998858579f2ea72330cbca86` (`feat: map 2023 CS Paper 2 variants 22 and 23`).
+- Full Useful Tools regression workflow `47579306396` completed successfully; GitHub Pages deployment `47579305951` also completed successfully for the same commit.
+- Data regression, existing paper-catalogue regression, topical-map/catalogue validation, Workload Manager browser acceptance, Topical Navigator browser acceptance and Study Timer browser acceptance all succeeded. Calculator UI integration remains intentionally skipped by workflow configuration.
+- Added 16 topic-level references across 9618/22 and /23 O/N/23 (eight numbered questions each), with exact QP sources and matching QP/MS/insert links documented in the audit. Regression assertions cover all question numbers, exact sources and representative ADT/file/array/function mappings. Browser acceptance confirms all 24 O/N Paper 2 results and the ADT filter across stack, linked-list and queue questions.
+- The live Useful Tools landing page was read after deployment and confirms **1010 mapped question references**.
+- Current totals: **1010** — Physics 560, Maths 187, Computer Science 263. 2023 CS Paper 2 O/N is now complete at /21-/23 (24 question references); M/J /21-/23 remains pending.
+- Next audit batch: 2023 CS Paper 2 May/June /21, /22 and /23. Verify exact QP/MS/insert before mapping.
