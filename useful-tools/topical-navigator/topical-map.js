@@ -496,6 +496,12 @@ addChapterTopics("25","w","14","https://pastpapers.papacambridge.com/directories
  [8],[9],[10],[9],[9],[10],[10],[11],[11],[11]
 ]);
 
+
+/* February/March 2025 Physics Paper 2 variant 22 — seven structured questions; exact QP/MS covers checked. */
+addChapterTopics("25","m","22","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m25_qp_22.pdf",[
+ [1,4],[4],[2,3,5],[8],[7],[9],[11]
+]);
+
 var api={version:1,records:records};
 root.StudyHubTopicalQuestionMap=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
