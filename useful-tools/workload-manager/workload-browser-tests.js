@@ -134,7 +134,8 @@ async function until(fn,ms=7000){const start=Date.now();while(Date.now()-start<m
   await page.locator("#wl-auth-login").click();
   const ownerChanged=await until(async()=>await page.evaluate(()=>localStorage.getItem("studyhub-workload-owner"))==="uid-second@example.com");
   check(ownerChanged,"switching accounts changes the local owner marker; status="+await page.locator("#wl-cloud-status").textContent()+" owner="+await page.evaluate(()=>localStorage.getItem("studyhub-workload-owner")));
-  check(await page.evaluate(()=>{const s=JSON.parse(localStorage.getItem("studyhub-workload-v1"));return Object.keys(s.progress).length===1&&s.progress["9709-p1-1.2"].revision===true;}),"switching accounts replaces the previous user's local data with the new account snapshot");
+  const secondState=await page.evaluate(()=>JSON.parse(localStorage.getItem("studyhub-workload-v1")));
+  check(Object.keys(secondState.progress).length===1&&secondState.progress["9709-p1-1.2"].revision===true,"switching accounts replaces the previous user's local data with the new account snapshot: "+JSON.stringify(secondState));
 
   check(errors.length===0,"no browser runtime errors: "+errors.join("; "));
   console.log("Workload Manager browser tests: "+passed+" checks passed.");
