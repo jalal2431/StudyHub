@@ -602,3 +602,42 @@ This supersedes the initial preview-only status in section 12.
 2. Mark PR #29 ready and merge only after all checks pass.
 3. Verify the GitHub Pages deployment when reachable.
 4. Then start Useful Tools Milestone 5: Study Timer.
+
+
+## 14. Topical Navigator published; Study Timer phase started
+
+### Topical Navigator publication
+- PR #29 merged: https://github.com/jalal2431/StudyHub/pull/29
+- Main merge commit: `b099ac46a82b096313890d167c0c0172acb314ed`
+- Post-merge full regression workflow `47557202742` passed.
+- Post-merge Useful Tools workflow `47557202824` passed, including the 225-reference topical data validation, 22 Workload Manager browser checks and 36 Topical Navigator browser checks.
+- Topical Navigator is marked Available on the Useful Tools dashboard.
+- Public Pages visual smoke test and real-account Supabase sign-in are still unverified due browser/network access restrictions.
+
+### Study Timer — active implementation
+- Branch: `feature/study-timer`
+- Draft PR #30: https://github.com/jalal2431/StudyHub/pull/30
+- Replaces the preview with three modes: Focus countdown, Past Paper countdown, Stopwatch.
+- Focus presets 25/50/90 minutes plus custom duration 1 minute–12 hours.
+- Seven official paper duration presets:
+  - Maths 9709: P1 110 min, P4 Mechanics 75 min; syllabus 2026–27.
+  - Physics 9702: P1 75 min, P2 75 min, P3 120 min; syllabus 2025–27.
+  - CS 9618: P1 90 min, P2 120 min; syllabus 2027–29.
+- Each paper mode links to the current official Cambridge syllabus PDF.
+- Uses wall-clock deadlines for countdown accuracy when backgrounded; running state persists across refresh.
+- Completed focus/paper sessions are stored locally with daily totals and recent history.
+- Optional browser completion notifications; no audio.
+- Cozy/Cool themes.
+- Timer data tests validate all seven durations and their Workload Manager routes.
+- Browser suite includes fake-clock tests for pause/resume, background time, refresh persistence, completion, notifications, official paper presets, stopwatch and theme/history.
+- Timer and history remain device-local; no cloud sync is claimed.
+
+### Current CI
+- Timer PR run `47557609496` passed calculator, workload, cloud merge, paper catalogue, topical map and timer duration data checks. Playwright installation was still running at last check; wait for Workload Manager, Topical Navigator and Study Timer browser tests to finish.
+- Do not merge PR #30 until all browser tests pass and any failures are fixed.
+
+### Next
+1. Finish PR #30 browser tests and resolve any failures.
+2. Mark PR #30 ready and merge only after all checks pass.
+3. Verify GitHub Pages when reachable.
+4. Useful Tools roadmap is then complete for the four tool pages; audit the shared landing page and perform a final end-to-end review before adding new features.
