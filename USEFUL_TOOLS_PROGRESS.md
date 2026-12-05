@@ -152,3 +152,32 @@ Status: implementation staged on `feature/tools-navigation-physics-question-type
 - Topical Navigator: add a Physics-only Question Type selector on the combined AS theory route. `All` retains both Paper 1 and Paper 2; `MCQ` filters to Paper 1 component codes (11–14); `Structured` filters to Paper 2 component codes (21–24). The selector is hidden for other subjects and Physics practicals. It filters both verified question matches and the full-paper archive without changing the underlying combined paper route.
 - Added browser regression checks for the new selector, its three modes, and visibility outside Physics.
 - Pending: run the full useful-tools regression workflow and inspect the diff before asking for approval to merge. Live visual browser verification is not claimed.
+
+
+## Follow-up fix — 6 December 2026
+
+PR #32 was merged to `main` (merge commit `6fcf8f18706b75aca51cdfd11c4c7c036242c783`). The first Playwright run then exposed a pre-existing CSS interaction: `.tn-field { display:flex }` overrode the browser's default `[hidden]` rendering, so hidden topic/question-type fields remained visible. A fix branch adds an explicit `.tn-field[hidden]{display:none}` rule and removes temporary diagnostic output from the browser test. Validate the fix before publishing it; no further merge is authorized without explicit approval.
+
+
+Validation update — PR #33 fix branch (`fix/topical-filter-hidden-state`):
+- Added `.tn-field[hidden]{display:none}` so fields marked hidden are actually removed from layout despite the generic flex styling.
+- Updated Playwright tests to reflect the single-level Maths P1 selector and to select the exact Physics Paper 1 question card. These exposed test assumptions that had been masked by the hidden-state CSS issue.
+- Useful Tools regression workflow run `47563177816` completed successfully, including the Topical Navigator browser acceptance suite; the browser suite verifies MCQ-only, structured-only, all-types, full-paper archive filtering, and correct hide/show behavior.
+- PR #33 is open for review and is not merged. Do not merge without the user's explicit approval.
+
+
+## UX correction — Physics paper selector, 6 December 2026
+
+User feedback identified that a separate Physics Question Type selector was redundant and confusing. The Physics route is now represented directly in the Paper dropdown:
+- Paper 1 · Multiple Choice (MCQ), components 11–14.
+- Paper 2 · AS Structured Questions, components 21–24.
+- Paper 3 · Advanced Practical Skills, practical components.
+Papers 1 and 2 share the existing AS theory syllabus tree and Workload Manager route, but question matches and full-paper archive are independently filtered by the selected paper. Results context labels use the selected paper, so Paper 1 never displays the combined “Papers 1 & 2 · AS Theory” label. The standalone Question Type control and state have been removed. Maths and Computer Science paper routes remain unchanged.
+
+Validation required: browser tests for all three Physics paper choices, paper-specific result references, archive components, accurate result headings, and absence of a redundant control. Question-bank expansion remains explicitly on hold pending user approval.
+
+
+Validation result — 6 December 2026:
+- Latest Topical Navigator Playwright suite passed on code commit `36c600c66874aedc410d79ccc4175b5f808c3fef` (workflow run `47563958568`). It checks direct Physics Paper 1/2/3 selection, paper-specific verified question matches and full-paper archive, exact matching PDF URLs, correct results context labels, the shared AS syllabus routing for P1/P2, and that no Question Type control exists.
+- Full Useful Tools regression workflow completed successfully. Maths and Computer Science paper selection tests also passed; Workload Manager and Study Timer browser suites passed.
+- Paper 1 question mappings are retained where they exist; Paper 3 does not display fabricated question-level matches. The question-bank expansion is not started and remains pending user confirmation.

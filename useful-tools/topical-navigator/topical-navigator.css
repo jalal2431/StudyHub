@@ -13,6 +13,7 @@
 .tn-section-head p,.tn-results-head p{color:#9db2c1;font-size:.83rem;margin:0}
 .tn-filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
 .tn-field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.tn-field[hidden]{display:none}
 .tn-field label{font-size:.77rem;font-weight:700;color:#b9cad6}
 .tn-field select,.tn-field input{width:100%;min-width:0;background:#0d1928;border:1px solid #3a5369;border-radius:10px;color:#edf4f9;padding:11px 12px;font:500 .87rem Inter,system-ui}
 .tn-field select:focus,.tn-field input:focus,.tn-reset:focus-visible,.tn-link:focus-visible{outline:2px solid #82d8cd;outline-offset:2px}

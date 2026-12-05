@@ -5,25 +5,28 @@ if(!W||!Array.isArray(C)||!M)throw new Error("Topical Navigator data did not loa
 var $=function(id){return document.getElementById(id);};
 var componentRoutes={
  maths:{p1:["11","12","13","15"],p4:["41","42","43","45"]},
- physics:{"p1-p2":["11","12","13","14","21","22","23","24"],p3:["31","32","33","34","35","36","37","38"]},
+ physics:{p1:["11","12","13","14"],p2:["21","22","23","24"],p3:["31","32","33","34","35","36","37","38"]},
  cs:{p1:["11","12","13"],p2:["21","22","23"]}
 };
 var sessionNames={s:"May / June",w:"October / November",m:"February / March"};
-var selected={subject:"maths",paper:"p1",questionType:"all",chapter:"all",topic:"all",year:"all",session:"all",search:""};
+var selected={subject:"maths",paper:"p1",chapter:"all",topic:"all",year:"all",session:"all",search:""};
 var topicsById=Object.create(null),chaptersById=Object.create(null);
 Object.keys(W.subjects).forEach(function(sk){W.subjects[sk].papers.forEach(function(p){p.chapters.forEach(function(ch){chaptersById[ch.id]=ch;ch.topics.forEach(function(t){topicsById[t.id]={subjectKey:sk,paper:p,chapter:ch,topic:t};});});});});
 function esc(v){return String(v==null?"":v).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
 function sessionCode(v){return {s:"M/J",w:"O/N",m:"F/M"}[v]||v;}
-function paperLabel(subject,paperId){var p=W.subjects[subject].papers.find(function(x){return x.id===paperId;});return p?p.label:paperId;}
-function components(){var list=componentRoutes[selected.subject][selected.paper]||[];if(selected.subject!=="physics"||selected.paper!=="p1-p2"||selected.questionType==="all")return list;return list.filter(function(code){return selected.questionType==="mcq"?code.charAt(0)==="1":code.charAt(0)==="2";});}
-function fillQuestionTypes(){var field=$("tn-question-type").closest(".tn-field");var enabled=selected.subject==="physics"&&selected.paper==="p1-p2";field.hidden=!enabled;if(!enabled)selected.questionType="all";$("tn-question-type").value=selected.questionType;}
-function subjectTopics(){var s=W.subjects[selected.subject],p=s.papers.find(function(x){return x.id===selected.paper;});return p?p.chapters:[];}
+function dataPaperId(){return selected.subject==="physics"&&(selected.paper==="p1"||selected.paper==="p2")?"p1-p2":selected.paper;}
+function paperLabel(){if(selected.subject==="physics"){return selected.paper==="p1"?"Paper 1 · Multiple Choice (MCQ)":selected.paper==="p2"?"Paper 2 · AS Structured Questions":"Paper 3 · Advanced Practical Skills";}var p=W.subjects[selected.subject].papers.find(function(x){return x.id===selected.paper;});return p?p.label:selected.paper;}
+function components(){return componentRoutes[selected.subject][selected.paper]||[];}
+function subjectTopics(){var s=W.subjects[selected.subject],p=s.papers.find(function(x){return x.id===dataPaperId();});return p?p.chapters:[];}
 function setSelect(id,items,value){$(id).innerHTML=items.map(function(x){return '<option value="'+esc(x.value)+'">'+esc(x.label)+'</option>';}).join("");$(id).value=value;}
 function fillPapers(){
- var papers=W.subjects[selected.subject].papers;
+ var papers=selected.subject==="physics"?[
+  {id:"p1",label:"Paper 1 · Multiple Choice (MCQ)"},
+  {id:"p2",label:"Paper 2 · AS Structured Questions"},
+  {id:"p3",label:"Paper 3 · Advanced Practical Skills"}
+ ]:W.subjects[selected.subject].papers;
  if(!papers.some(function(p){return p.id===selected.paper;}))selected.paper=papers[0].id;
  setSelect("tn-paper",papers.map(function(p){return {value:p.id,label:p.label};}),selected.paper);
- fillQuestionTypes();
 }
 // Cambridge 9709 P1 has eight syllabus areas; do not expose the umbrella paper label as a chapter.
 function isMathsPure(){return selected.subject==="maths"&&selected.paper==="p1";}
@@ -66,7 +69,7 @@ function topicMatchesRecord(r){
 }
 function mapMatches(){
  return M.records.filter(function(r){
-  return r.subject===selected.subject&&r.paperId===selected.paper&&components().includes(r.component)&&
+  return r.subject===selected.subject&&r.paperId===dataPaperId()&&components().includes(r.component)&&
    (selected.year==="all"||r.year===selected.year)&&(selected.session==="all"||r.session===selected.session)&&topicMatchesRecord(r);
  }).filter(function(r){
   if(!selected.search)return true;
@@ -110,7 +113,7 @@ function renderArchiveCard(p){
 function render(){
  var matches=mapMatches(),archive=archiveMatches(),s=W.subjects[selected.subject],p=s.papers.find(function(x){return x.id===selected.paper;}),syllabusChapters=subjectTopics(),syllabusTopicCount=syllabusChapters.reduce(function(total,ch){return total+ch.topics.length;},0);
  $("tn-syllabus-count").textContent=isMathsPure()?s.name+" · "+syllabusTopicCount+" syllabus topics available as chapter selections":s.name+" · "+syllabusChapters.length+" syllabus chapters · "+syllabusTopicCount+" individual topics in this paper";
- $("tn-subject-label").textContent=s.name+" · "+p.label;
+ $("tn-subject-label").textContent=s.name+" · "+paperLabel();
  $("tn-question-count").textContent=matches.length+" verified question reference"+(matches.length===1?"":"s");
  $("tn-archive-count").textContent=archive.length+" full paper"+(archive.length===1?"":"s")+" with direct QP/MS PDFs";
  $("tn-question-results").innerHTML=matches.length?matches.map(renderQuestionCard).join(""):'<div class="tn-empty"><b>No verified question-level matches for this selection yet.</b><p>StudyHub will not guess question numbers. You can still open the full-paper archive below for this subject, paper, year and session.</p></div>';
@@ -119,15 +122,14 @@ function render(){
  $("tn-legacy-note").hidden=!legacy;
  $("tn-map-note").textContent=matches.length?"Question references are currently mapped at chapter level unless explicitly labelled topic-level.":"The existing ten-year archive is available by component; exact topic-to-question classification is being added in verified batches.";
 }
-$("tn-subject").addEventListener("change",function(){selected.subject=this.value;selected.paper=W.subjects[selected.subject].papers[0].id;selected.questionType="all";selected.chapter="all";selected.topic="all";selected.year="all";fillPapers();fillChapters();fillYears();render();});
-$("tn-paper").addEventListener("change",function(){selected.paper=this.value;selected.questionType="all";fillQuestionTypes();selected.chapter="all";selected.topic="all";fillChapters();render();});
+$("tn-subject").addEventListener("change",function(){selected.subject=this.value;selected.paper=W.subjects[selected.subject].papers[0].id;selected.chapter="all";selected.topic="all";selected.year="all";fillPapers();fillChapters();fillYears();render();});
+$("tn-paper").addEventListener("change",function(){selected.paper=this.value;selected.chapter="all";selected.topic="all";fillChapters();render();});
 $("tn-chapter").addEventListener("change",function(){selected.chapter=this.value;selected.topic="all";fillTopics();render();});
 $("tn-topic").addEventListener("change",function(){selected.topic=this.value;if(selected.topic!=="all"){selected.chapter=topicsById[selected.topic].chapter.id;$("tn-chapter").value=selected.chapter;}render();});
-$("tn-question-type").addEventListener("change",function(){selected.questionType=this.value;render();});
 $("tn-year").addEventListener("change",function(){selected.year=this.value;render();});
 $("tn-session").addEventListener("change",function(){selected.session=this.value;render();});
 $("tn-search").addEventListener("input",function(){selected.search=this.value.trim();render();});
-$("tn-reset").addEventListener("click",function(){selected={subject:"maths",paper:"p1",questionType:"all",chapter:"all",topic:"all",year:"all",session:"all",search:""};$("tn-subject").value=selected.subject;fillPapers();fillChapters();fillYears();fillSessions();$("tn-search").value="";render();});
+$("tn-reset").addEventListener("click",function(){selected={subject:"maths",paper:"p1",chapter:"all",topic:"all",year:"all",session:"all",search:""};$("tn-subject").value=selected.subject;fillPapers();fillChapters();fillYears();fillSessions();$("tn-search").value="";render();});
 $("tn-subject").innerHTML=Object.keys(W.subjects).map(function(k){return '<option value="'+k+'">'+esc(W.subjects[k].name)+'</option>';}).join("");
 $("tn-subject").value=selected.subject;fillPapers();fillChapters();fillYears();fillSessions();render();
 })();
