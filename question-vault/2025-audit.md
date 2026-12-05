@@ -45,6 +45,9 @@ These are confirmed direct PDF responses opened during this audit. This is a spo
 | 9709/13 O/N/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_13.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_ms_13.pdf) | Yes — Mathematics 9709/13, Paper 1 Pure Mathematics 1, October/November 2025 |
 | 9709/42 F/M/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m25_qp_42.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m25_ms_42.pdf) | Yes — Mathematics 9709/42, Paper 4 Mechanics, February/March 2025 |
 | 9709/42 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_42.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_ms_42.pdf) | Yes — Mathematics 9709/42, Paper 4 Mechanics, May/June 2025 |
+| 9709/41 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_41.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_ms_41.pdf) | Yes — Mathematics 9709/41, Paper 4 Mechanics, May/June 2025 |
+| 9709/43 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_43.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_ms_43.pdf) | Yes — Mathematics 9709/43, Paper 4 Mechanics, May/June 2025 |
+| 9709/45 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_45.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_ms_45.pdf) | Yes — Mathematics 9709/45, Paper 4 Mechanics, May/June 2025 |
 | 9709/15 O/N/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_15.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_ms_15.pdf) | Yes — Mathematics 9709/15, Paper 1 Pure Mathematics 1, October/November 2025 |
 | 9709/11 O/N/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_11.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_ms_11.pdf) | Yes — Mathematics 9709/11, Paper 1 Pure Mathematics 1, October/November 2025 |
 | 9702/12 M/J/25 | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_12.pdf) | [Direct PDF](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_12.pdf) | Yes — Physics 9702/12, Paper 1 Multiple Choice, May/June 2025; QP has 40 questions |
@@ -86,7 +89,8 @@ This is a baseline read from `useful-tools/topical-navigator/topical-map.js`, no
 - [x] Maths P1 — 9709/15 O/N/25: all 11 printed questions mapped; exact QP/MS covers checked.
 - [x] Maths P4 — 9709/42 F/M/25: all seven printed questions mapped; exact QP/MS covers checked.
 - [x] Maths P4 — 9709/42 M/J/25: all seven printed questions mapped; existing map re-audited and exact source link corrected.
-- [ ] Maths P4 — remaining 9709/41, /43 and /45 variants for M/J; all listed O/N variants.
+- [x] Maths P4 — 9709/41, /42, /43 and /45 M/J/25: all seven questions per variant mapped; exact QP/MS covers checked.
+- [ ] Maths P4 — O/N/25 variants 9709/41, /42, /43 and /45.
 - [ ] Physics P1 — all listed sessions and variants.
 - [ ] Physics P2 — all listed sessions and variants.
 - [ ] Physics P3 — all listed sessions and variants, using practical skill tags.
@@ -212,6 +216,27 @@ These public indexes are discovery aids; the printed question-paper PDF remains 
 - Exact QP opened: [9709_s25_qp_42.pdf](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_42.pdf). Cover confirms Mathematics 9709/42, Paper 4 Mechanics, May/June 2025; seven numbered questions.
 - Exact matching MS opened: [9709_s25_ms_42.pdf](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_ms_42.pdf). Cover confirms the same component/session.
 - Existing seven-question map re-audited against the paper. Q2 covers momentum and kinetic energy loss, so the energy/work/power topic was added alongside momentum. Source changed from the generic Paperstreak page to the exact direct QP PDF.
+
+
+### May/June Mechanics variants 41, 43 and 45
+
+**9709/41/M/J/25**
+- Exact QP and matching MS opened; both covers confirm Paper 4 Mechanics, May/June 2025; QP has seven numbered questions.
+- All seven mapped: Q1 forces/equilibrium and Newton's laws; Q2 forces/equilibrium; Q3 kinematics; Q4 Newton's laws and energy/work/power; Q5 momentum and energy/work/power; Q6 forces/equilibrium, Newton's laws and energy/work/power; Q7 kinematics.
+- Direct QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_41.pdf
+- Matching MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_ms_41.pdf
+
+**9709/43/M/J/25**
+- Exact QP and matching MS opened; both covers confirm Paper 4 Mechanics, May/June 2025; QP has seven numbered questions.
+- All seven mapped: Q1 momentum and energy/work/power; Q2 Newton's laws; Q3 kinematics; Q4 forces/equilibrium; Q5 Newton's laws and energy/work/power; Q6 energy/work/power; Q7 kinematics.
+- Direct QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_43.pdf
+- Matching MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_ms_43.pdf
+
+**9709/45/M/J/25**
+- Exact QP and matching MS opened; both covers confirm Paper 4 Mechanics, May/June 2025; QP has seven numbered questions.
+- All seven mapped: Q1 energy/work/power; Q2 momentum and energy/work/power; Q3 kinematics; Q4 forces/equilibrium; Q5 Newton's laws and energy/work/power; Q6 kinematics; Q7 forces/equilibrium, Newton's laws and energy/work/power.
+- Direct QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_45.pdf
+- Matching MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_ms_45.pdf
 
 ## Important implementation note
 
