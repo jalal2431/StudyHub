@@ -79,6 +79,7 @@ async function until(fn,ms=7000){const start=Date.now();while(Date.now()-start<m
   check(await until(()=>page.locator("#wl-cloud-status").textContent().then(x=>x.includes("Guest mode"))),"guest cloud status initializes");
   check(await page.locator("[data-subject-card]").count()===3,"all three subject dashboards render");
   check(await page.locator("[data-topic-row]").count()===13,"Maths P1 topic list renders");
+  check(await page.evaluate(()=>Object.keys(JSON.parse(localStorage.getItem("studyhub-workload-v1")).progress).length===0),"rendering topics does not create fake incomplete progress records");
 
   const topic="9709-p1-1.1";
   await page.locator('[data-topic="'+topic+'"][data-stage="coverage"]').check();
