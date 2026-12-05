@@ -454,3 +454,36 @@ Current PR #34 remains draft, unmerged and undeployed: https://github.com/jalal2
 - Maths P1 2025 is complete for the inventory variants above.
 - Maths P4 2025 is complete for the inventory variants above.
 - Do not append duplicate question-map blocks for existing /12 P1 or /42 P4 components; correct them in place if needed.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P1 started)
+
+Current PR #34 remains draft and unmerged: https://github.com/jalal2431/StudyHub/pull/34.
+
+### Physics P1 2025 completed components
+- 9702/12 F/M/25: 40/40 MCQs mapped to AS chapters 1–11; exact QP/MS covers checked.
+- 9702/11 M/J/25: 40/40 MCQs mapped to AS chapters 1–11; exact QP/MS covers checked.
+- Each component is chapter-level (not subtopic-level), consistent with existing Physics P1/P2 data. Exact direct QP URL is stored as source and in the audit.
+- Physics chapter mapping: 1 physical quantities/units; 2 kinematics; 3 dynamics; 4 forces/density/pressure; 5 work/energy/power; 6 deformation of solids; 7 waves; 8 superposition; 9 electricity; 10 D.C. circuits; 11 particle physics.
+- F/M /12 assignments are recorded in the audit by question ranges; M/J /11 assignments are similarly recorded.
+
+### Current code/test totals
+- Question map: 521 records — Physics 297, Maths 187, CS 37.
+- Physics P1 map tests assert all 40 question numbers and exact QP URLs for F/M /12 and M/J /11.
+- Browser regression checks the F/M /12 measurement questions and both M/J variants /11 and /12.
+- Latest branch HEAD: `7f4b8dad9e4b62c402c24c486a4cce36c798df77`.
+- Latest code commit: `1a92a4fe24d5d4bd2bfc5aaf617fc891f1c4fe98`.
+- Workflow run `47567282524` is in progress on that code commit; later audit-only commit `7f4b8dad9e4b62c402c24c486a4cce36c798df77` followed. Earlier failure on commit `38744d654ad84c3992eb80f83f123ddcda50542d` was the stale total assertion (481 vs 441) before the updated test file. Check the current run and its logs before claiming success.
+
+### Exact next actions
+1. Check workflow run `47567282524` and inspect full tests.
+2. Continue Physics P1: map M/J /13 and /14, O/N /11, /12, /13, /14. Re-audit existing M/J /12 and O/N /12 mappings in place rather than duplicating.
+3. Then complete Physics P2 variants for F/M, M/J and O/N. Physics P3 must use practical-skill tags (measurement, graphing, uncertainty, analysis, planning) rather than theory chapters.
+4. Complete Computer Science P1/P2 2025 only after Physics.
+5. Keep 2025 as the active year until all sessions/variants/components are reconciled; then start 2024.
+6. Update this file and the audit after each verified batch, including exact commit SHA, CI state, totals and next component.
+
+### Do not repeat completed work
+- All listed 2025 Maths P1/P4 components are complete.
+- Physics P1 F/M /12 and M/J /11 are complete.
+- Do not add duplicate records for any existing Physics M/J /12 or O/N /12 mapping; audit and correct those in place.
