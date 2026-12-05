@@ -51,7 +51,7 @@ This is a baseline read from `useful-tools/topical-navigator/topical-map.js`, no
 
 | Subject / paper | Existing 2025 mapped components | Baseline gap |
 |---|---|---|
-| Maths P1 | M/J 11, 12 and 13; F/M 12; O/N 12 | M/J 11 and 13 are newly mapped from their printed QPs; remaining variants and any missing question-level records |
+| Maths P1 | M/J 11, 12, 13 and 15; F/M 12; O/N 12 | M/J 11, 13 and 15 are newly mapped from their printed QPs; remaining sessions/variants and any missing question-level records |
 | Maths P4 | M/J 42 | Other sessions and variants |
 | Physics P1 | M/J 12, O/N 12 | Remaining variants and F/M |
 | Physics P2 | M/J 22, 23; O/N 21, 24 | Remaining variants and F/M |
@@ -132,6 +132,22 @@ These public indexes are discovery aids; the printed question-paper PDF remains 
   - Q9 Coordinate geometry
   - Q10 Differentiation
   - Q11 Quadratics and functions
+
+**9709/15/M/J/25 — Maths Paper 1, May/June 2025, Variant 5**
+
+- Direct QP and matching MS endpoints opened; both printed covers identify 9709/15, Paper 1 Pure Mathematics 1, May/June 2025.
+- The QP contains 10 numbered questions. All 10 now have topic-level records in `topical-map.js`.
+- Classification from the printed questions:
+  - Q1 Integration
+  - Q2 Series (binomial expansion)
+  - Q3 Quadratics and trigonometry
+  - Q4 Integration (volume of revolution)
+  - Q5 Circular measure
+  - Q6 Series (arithmetic and geometric progressions)
+  - Q7 Coordinate geometry
+  - Q8 Differentiation
+  - Q9 Functions
+  - Q10 Quadratics and coordinate geometry
 
 ## Important implementation note
 
