@@ -1727,3 +1727,15 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 
 
 - CI correction for the 2023 CS P2 M/J browser test: run `47579522121` passed map/data and catalogue validation plus Workload Manager browser tests, but Topical Navigator browser acceptance failed at the new M/J/23 total assertion. Root cause: after choosing the ADT topic, the navigator also selected its parent chapter; resetting only the topic to `all` left that chapter filter active, restricting the all-questions count. Reset the chapter selector to `all` after clearing the topic at both transition points. No mappings or expected totals changed. Rerun full CI.
+
+
+### 2023 CS Paper 2 M/J mapping validation — 6 December 2026
+
+- Mapping commit: `aae5e24966ce16d62b6574e5145ea6d0bcd7cdd9`; browser-test correction commit: `20f3c7ac0cafc12c69b8ddd15348c52681eb1199`.
+- Full Useful Tools regression workflow `47579632174` completed successfully; GitHub Pages deployment `47579631161` also completed successfully for the corrected commit.
+- The initial run `47579522121` exposed a browser-test state leak: selecting the ADT topic also selected its parent chapter, and clearing only the topic left the chapter filter active. The test now resets both topic and chapter before counting all M/J 2023 results. No mapping records or expected totals changed.
+- On the successful rerun, the data regression, paper-catalogue regression, topical-map/catalogue validation, Workload Manager browser acceptance, Topical Navigator browser acceptance and Study Timer browser acceptance steps all passed. Calculator UI integration remains intentionally skipped by workflow configuration.
+- Live Useful Tools landing page read confirms **1034 mapped question references**.
+- 2023 CS Paper 2 M/J now covers /21, /22 and /23 (8 questions each) = 24 references. Together with O/N (24), all six 2023 P2 variants now have **48** question references. 2023 CS P1 has 46, so 2023 CS total is **94** question references.
+- Current totals: **1034** — Physics 560, Maths 187, Computer Science 287.
+- 2023 CS P1 and P2 are both fully mapped for M/J and O/N. Next: move to 2022 CS mapping after auditing current 2022 gaps and exact QP/MS/insert sources.
