@@ -1024,3 +1024,34 @@ Current PR #34 remains draft, unmerged and undeployed.
 - Maths P1/P4 2025 complete.
 - Physics P1/P2 2025 complete for all listed variants.
 - Physics P3 F/M /33 and M/J /31, /32, /33 complete; do not duplicate.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P3 M/J variant 34 added)
+
+Current PR #34 remains draft, unmerged and undeployed.
+
+### Physics P3 verified components
+- F/M /33: Q1/Q2 mapped.
+- M/J /31, /32, /33, /34: Q1/Q2 mapped for each.
+- Exact QP/MS covers checked for all five completed components.
+- M/J /34 Q1 pendulum experiment uses measurement, repeats, table, graph and gradient/intercept topics; Q2 steel-ball timing uses measurement, uncertainty, conclusions and evaluation/improvements, without an unsupported graph tag.
+- P3 mapping reuses the three existing Workload Manager P3 chapters and eleven practical topics.
+
+### Current code/test totals
+- Question map: 764 records — Physics 540, Maths 187, CS 37.
+- Tests assert exact Q1/Q2 counts, source QP URLs, practical-skill topic IDs and browser filtering for graph construction across M/J /31–/34.
+- Latest branch HEAD: `016a0c6109b660774ebf699a21175d01932ef28c`.
+- Latest code/test commit: `0bc4eb40153a0e7f9cc994ebd5bd15e109d1cf61`.
+- Workflow run `47569319378` is in progress on the latest code/test commit. Earlier runs were cancelled by later commits, not failures. Check this run's complete logs before claiming success.
+
+### Exact next actions
+1. Check run `47569319378` and inspect map/browser tests.
+2. Continue Physics P3 M/J/25 variants 35, 37 and 38.
+3. Then Physics P3 O/N/25 variants 31, 33, 34, 35, 36, 37 and 38.
+4. Complete CS P1/P2 2025 after P3; do not start 2024 until all 2025 scope is reconciled.
+5. Update this file and the audit after each batch with exact SHA, CI state, totals and next component.
+
+### Do not repeat completed work
+- Maths P1/P4 2025 complete.
+- Physics P1/P2 2025 complete for all listed variants.
+- Physics P3 F/M /33 and M/J /31–/34 complete; do not duplicate.
