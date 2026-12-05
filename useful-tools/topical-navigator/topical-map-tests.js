@@ -126,6 +126,21 @@ assert.ok(mathsON25P1V5.every(r=>r.source==="https://pastpapers.papacambridge.co
 
 
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p1"&&r.year==="24"&&r.session==="s"&&r.component==="12"),"Computer Science May/June 2024 Paper 12 topic mappings are present");
+
+const csMJ24P1V11=map.filter(r=>r.subject==="cs"&&r.paperId==="p1"&&r.year==="24"&&r.session==="s"&&r.component==="11");
+assert.equal(csMJ24P1V11.length,8,"9618/11/M/J/24 has eight mapped questions");
+assert.deepEqual(csMJ24P1V11.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7","8"],"all eight CS P1 /11 M/J/24 questions are mapped exactly once");
+assert.ok(csMJ24P1V11.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_qp_11.pdf"),"CS P1 /11 M/J/24 mappings use topic-level classification and exact QP source");
+assert.ok(csMJ24P1V11.find(r=>r.question==="6").topicIds.includes("9618-p1-8.3"),"CS P1 /11 M/J/24 Q6 covers SQL");
+assert.ok(csMJ24P1V11.find(r=>r.question==="8").topicIds.includes("9618-p1-2.1"),"CS P1 /11 M/J/24 Q8 covers network topology and IP addressing");
+const csMJ24P1V13=map.filter(r=>r.subject==="cs"&&r.paperId==="p1"&&r.year==="24"&&r.session==="s"&&r.component==="13");
+assert.equal(csMJ24P1V13.length,7,"9618/13/M/J/24 has seven mapped questions");
+assert.deepEqual(csMJ24P1V13.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7"],"all seven CS P1 /13 M/J/24 questions are mapped exactly once");
+assert.ok(csMJ24P1V13.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_qp_13.pdf"),"CS P1 /13 M/J/24 mappings use topic-level classification and exact QP source");
+assert.ok(csMJ24P1V13.find(r=>r.question==="2").topicIds.includes("9618-p1-1.3"),"CS P1 /13 M/J/24 Q2 covers compression");
+assert.ok(csMJ24P1V13.find(r=>r.question==="4").topicIds.includes("9618-p1-8.3"),"CS P1 /13 M/J/24 Q4 covers SQL");
+assert.ok(csMJ24P1V13.find(r=>r.question==="7").topicIds.includes("9618-p1-6.2"),"CS P1 /13 M/J/24 Q7 covers data integrity");
+
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p2"&&r.year==="24"&&r.session==="s"&&r.component==="22"),"Computer Science May/June 2024 Paper 22 topic mappings are present");
 
 const csMJ24P1=map.filter(r=>r.subject==="cs"&&r.paperId==="p1"&&r.year==="24"&&r.session==="s"&&r.component==="12");

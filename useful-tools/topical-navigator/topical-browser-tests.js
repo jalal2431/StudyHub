@@ -183,7 +183,8 @@ const server=http.createServer((req,res)=>{
   check(await page.locator("#tn-topic option").count()===19,"Computer Science Paper 1 exposes all 18 individual syllabus topics");
   await page.selectOption("#tn-year","24");
   await page.selectOption("#tn-session","s");
-  check(await page.locator(".tn-result").count()>=8&&(await page.locator("#tn-question-results").textContent()).includes("9618/12/M/J/24 Q1"),"CS May/June 2024 shows mapped questions without component filtering");
+  const csP1MJ24Text=await page.locator("#tn-question-results").textContent();
+   check(await page.locator(".tn-result").count()===23&&["9618/11/M/J/24 Q8","9618/12/M/J/24 Q8","9618/13/M/J/24 Q7"].every(code=>csP1MJ24Text.includes(code)),"CS Paper 1 May/June 2024 shows all 23 audited questions across /11, /12 and /13");
   await page.selectOption("#tn-paper","p2");
   check(await page.locator("#tn-chapter option").count()===5&&await page.locator("#tn-topic option").count()===13,"Computer Science Paper 2 exposes all four chapters and twelve individual topics");
   await page.selectOption("#tn-year","25");

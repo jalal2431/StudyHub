@@ -6,7 +6,9 @@ Scope: existing 2024 Computer Science Paper 1 and Paper 2 topical mappings in St
 
 | Component | Session | Questions | QP | MS | Insert |
 |---|---|---:|---|---|---|
+| 9618/11 Paper 1 | May/June 2024 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_qp_11.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_ms_11.pdf) | Not required |
 | 9618/12 Paper 1 | May/June 2024 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_qp_12.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_ms_12.pdf) | Not required |
+| 9618/13 Paper 1 | May/June 2024 | 7 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_qp_13.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_ms_13.pdf) | Not required |
 | 9618/22 Paper 2 | May/June 2024 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_qp_22.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_ms_22.pdf) | [Insert](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_in_22.pdf) |
 
 ### 9618/12 M/J/24 — Paper 1
@@ -35,3 +37,20 @@ The current map contains only the two May/June components listed above. The foll
 - Paper 2: M/J variants /21 and /23; O/N variants /21, /22 and /23.
 
 Do not infer availability from the numbering pattern. For each candidate, locate and inspect its exact QP and matching MS, plus an insert for Paper 2 when one is supplied.
+
+
+## Additional May/June 2024 Paper 1 variants
+
+### 9618/11 M/J/24
+
+- Checked the exact QP cover: Computer Science 9618/11, Paper 1 Theory Fundamentals, May/June 2024, 75 marks; checked the matching MS cover and maximum mark 75.
+- Inspected all eight questions against the MS. Coverage: logic circuits; embedded video doorbell, flash memory, buffering, sound sampling and bit streaming; language translators; processor instruction set/addressing/bit manipulation; client-server, verification, firewall and biometric AI; database design/DBMS/SQL; binary addition; LAN topology and IPv6.
+- Added eight topic-level mappings with exact QP source. No question wording or mark-scheme answers copied.
+
+### 9618/13 M/J/24
+
+- Checked the exact QP cover: Computer Science 9618/13, Paper 1 Theory Fundamentals, May/June 2024, 75 marks; checked the matching MS cover and maximum mark 75.
+- Inspected all seven questions against the MS. Coverage: data sizes/binary/character sets; bitmap graphics and compression; processor instruction set/addressing/bit manipulation; relational database design and SQL; private cloud and network protocols; logic circuits; robot sensors/AI/control/touchscreen, program libraries, data verification and encryption.
+- Added seven topic-level mappings with exact QP source. No question wording or mark-scheme answers copied.
+
+The current May/June 2024 Paper 1 coverage is now /11 (8), /12 (8), /13 (7) = **23 question references**. The 2024 Paper 2 gaps remain under investigation.

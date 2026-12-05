@@ -1510,3 +1510,13 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - The 2025 CS P2 /23 O/N batch's earlier pending marker is resolved: CI `47576764314` and Pages `47576763292` succeeded; map total 866, Workload Manager browser 22, Topical Navigator browser 93, Study Timer browser 35.
 - Current map totals remain **866** — Physics 560, Maths 187, Computer Science 119.
 - Next: verify the 2024 component gaps from actual QP/MS availability, beginning with the other 2024 M/J Paper 1 and Paper 2 variants. Do not infer a paper exists solely from variant numbering.
+
+
+### 2024 CS Paper 1 /11 and /13 M/J mapping batch — 6 December 2026
+
+- Verified exact 9618/11 and 9618/13 May/June 2024 question papers and matching mark schemes. Both QP/MS pairs confirm Paper 1 Theory Fundamentals, 75 marks. Inspected all eight /11 questions and all seven /13 questions against the matching MS.
+- Added 15 topic-level references using existing 9618 Paper 1 syllabus IDs. /11 covers logic circuits, embedded systems, flash memory, audio/streaming, translators, processor architecture/addressing, security/verification, databases/SQL, binary and networking. /13 covers data representation, graphics/compression, processor architecture/addressing, databases/SQL, networks/cloud, logic circuits, sensors/AI/control/touchscreens, libraries and data integrity/security.
+- Updated 2024 audit and map/browser regression assertions. Current expected total: **881 references** — Physics 560, Maths 187, Computer Science 134. CS Paper 1 M/J/24 now covers /11 (8), /12 (8), /13 (7) = **23 questions**.
+- Exact /11 QP/MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_qp_11.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_ms_11.pdf
+- Exact /13 QP/MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_qp_13.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_ms_13.pdf
+- CI and Pages deployment for this batch are pending verification.
