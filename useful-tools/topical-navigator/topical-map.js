@@ -25,6 +25,7 @@ function add(year,session,component,slug,questions){
  });
 }
 // 2025
+add("2025","w","24","oct-nov",[[2],[4],[5,6],[7,8],[9,10],[11]]);
 add("2025","s","22","may-june",[[1,2,5],[4],[7,8],[3],[6],[9,10],[11]]);
 add("2025","s","23","may-june",[[2],[4,6],[5],[3,5],[7],[8],[9,10],[11]]);
 add("2025","w","21","oct-nov",[[2,5],[1,3,4],[6,9],[7,8],[10],[11]]);
@@ -58,12 +59,41 @@ addTopics("maths","p1","9709","25","s","12","https://paperstreak.com/past/9709_s
  {question:1,topicIds:["9709-p1-1.2"]},
  {question:2,topicIds:["9709-p1-1.1"]},
  {question:3,topicIds:["9709-p1-1.6"]},
- {question:8,topicIds:["9709-p1-1.4"]},
+ {question:4,topicIds:["9709-p1-1.7"]},
+ {question:5,topicIds:["9709-p1-1.5"]},
+ {question:6,topicIds:["9709-p1-1.8"]},
+ {question:7,topicIds:["9709-p1-1.5"]},
+ {question:8,topicIds:["9709-p1-1.3","9709-p1-1.4"]},
  {question:9,topicIds:["9709-p1-1.7","9709-p1-1.8"]},
  {question:10,topicIds:["9709-p1-1.6"]},
  {question:11,topicIds:["9709-p1-1.1","9709-p1-1.2"]}
 ]);
-addTopics("cs","p1","9618","25","s","12","https://prepwithtee.com/yearly/a-level/computer-science-9618/2025/9618-12-may-june",[
+addTopics("maths","p1","9709","24","s","12","https://paperstreak.com/past/9709_s24_12",[
+ {question:1,topicIds:["9709-p1-1.6"]},
+ {question:2,topicIds:["9709-p1-1.2"]},
+ {question:3,topicIds:["9709-p1-1.5"]},
+ {question:4,topicIds:["9709-p1-1.2"]},
+ {question:5,topicIds:["9709-p1-1.6"]},
+ {question:6,topicIds:["9709-p1-1.7","9709-p1-1.8"]},
+ {question:7,topicIds:["9709-p1-1.3"]},
+ {question:8,topicIds:["9709-p1-1.4","9709-p1-1.5"]},
+ {question:9,topicIds:["9709-p1-1.7","9709-p1-1.8"]},
+ {question:10,topicIds:["9709-p1-1.3","9709-p1-1.7"]}
+]);
+addTopics("maths","p1","9709","23","s","12","https://paperstreak.com/past/9709_s23_12",[
+ {question:1,topicIds:["9709-p1-1.8"]},
+ {question:2,topicIds:["9709-p1-1.6"]},
+ {question:3,topicIds:["9709-p1-1.1"]},
+ {question:4,topicIds:["9709-p1-1.1","9709-p1-1.2"]},
+ {question:5,topicIds:["9709-p1-1.8"]},
+ {question:6,topicIds:["9709-p1-1.4"]},
+ {question:7,topicIds:["9709-p1-1.5"]},
+ {question:8,topicIds:["9709-p1-1.2"]},
+ {question:9,topicIds:["9709-p1-1.6"]},
+ {question:10,topicIds:["9709-p1-1.3"]},
+ {question:11,topicIds:["9709-p1-1.7"]}
+]);
+addTopics("cs","p1","9618","25","s","12","https://paperstreak.com/past/9618_s25_12",[
  {question:1,topicIds:["9618-p1-4.1"]},
  {question:2,topicIds:["9618-p1-1.1"]},
  {question:3,topicIds:["9618-p1-7.1"]},
@@ -71,6 +101,15 @@ addTopics("cs","p1","9618","25","s","12","https://prepwithtee.com/yearly/a-level
  {question:5,topicIds:["9618-p1-8.1","9618-p1-8.2","9618-p1-8.3"]},
  {question:6,topicIds:["9618-p1-2.1"]},
  {question:7,topicIds:["9618-p1-4.2","9618-p1-4.3"]}
+]);
+addTopics("cs","p1","9618","23","s","12","https://paperstreak.com/past/9618_s23_12",[
+ {question:1,topicIds:["9618-p1-2.1"]},
+ {question:2,topicIds:["9618-p1-8.1","9618-p1-8.2","9618-p1-6.2","9618-p1-8.3"]},
+ {question:3,topicIds:["9618-p1-4.2"]},
+ {question:4,topicIds:["9618-p1-1.1","9618-p1-4.3"]},
+ {question:5,topicIds:["9618-p1-4.1","9618-p1-5.1"]},
+ {question:6,topicIds:["9618-p1-3.2"]},
+ {question:7,topicIds:["9618-p1-5.1","9618-p1-5.2","9618-p1-7.1"]}
 ]);
 var api={version:1,records:records};
 root.StudyHubTopicalQuestionMap=api;
