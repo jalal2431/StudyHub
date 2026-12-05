@@ -12,8 +12,8 @@ var chapterIds={
  9:"physics-as-9",10:"physics-as-10",11:"physics-as-11"
 };
 var records=[];
-function add(year,session,component,slug,questions){
- var source="https://pastopic.com/cambridge/physics-9702/papers/"+year+"/"+slug+"/"+component;
+function add(year,session,component,slug,questions,sourceOverride){
+ var source=sourceOverride||"https://pastopic.com/cambridge/physics-9702/papers/"+year+"/"+slug+"/"+component;
  questions.forEach(function(chapters,index){
   if(!chapters)return;
   records.push({
@@ -54,8 +54,8 @@ add("2021","w","21","oct-nov",[[1,4],[3,5],[6],[7],[9,10],[11]]);
 add("2021","w","22","oct-nov",[[1,9],null,[5],[7],[8],[9,10],[3,11]]);
 add("2021","w","23","oct-nov",[[4],[1,5],[1,4],[2],[7,8],[9,10]]);
 
-add("2025","s","12","may-june",[[1],[1],[1],[1],[2],[2],[3],[2],[3],[3],[3],[3],[3],[4],[4],[4],[4],[5],[5],[5],[6],[6],[6],[8],[7],[7],[7],[7],[8],[8],[8],[9],[9],[9],[10],[10],[10],[11],[11],[11]]);
-add("2025","w","12","oct-nov",[[1],[1],[1],[2],[2],[2],[2],[3],[3],[3],[3],[3],[4],[4],[4],[4],[5],[5],[5],[5],[6],[6],[6],[7],[7],[7],[7],[8],[8],[8],[8],[9],[9],[10],[10],[10],[10],[11],[11],[11]]);
+add("2025","s","12","may-june",[[1],[1],[4],[1],[7],[2],[3],[2],[3],[3],[3],[3],[3],[4],[4],[4],[4],[5],[5],[5],[6],[6],[6],[8],[7],[7],[7],[7],[8],[8],[8],[9],[9],[9],[10],[10],[10],[11],[11],[11]],"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_12.pdf");
+add("2025","w","12","oct-nov",[[4],[1],[1],[1],[2],[2],[2],[4],[3],[3],[3],[3],[4],[4],[4],[4],[5],[5],[5],[5],[6],[6],[6],[7],[7],[7],[7],[8],[8],[8],[8],[9],[9],[9],[10],[10],[10],[11],[11],[11]],"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_12.pdf");
 add("2024","s","12","may-june",[[1],[1],[3],[2],[2],[2],[3],[3],[3],[3],[4],[4],[4],[5],[5],[5],[5],[6],[6],[6],[7],[8],[8],[7],[7],[8],[8],[8],[9],[10],[9],[9],[9],[10],[10],[10],[11],[11],[11],[11]]);
 
 
