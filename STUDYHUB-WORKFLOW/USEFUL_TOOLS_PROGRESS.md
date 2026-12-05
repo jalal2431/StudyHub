@@ -233,3 +233,51 @@ Every meaningful checkpoint must record:
 - Any work explicitly out of scope or quarantined.
 
 **Never write “complete” without evidence. Never silently change the roadmap.**
+
+## 6. Live checkpoint — 5 December 2026, late evening PKT
+
+**Active milestone:** Milestone 2 — Grade & Component Calculator  
+**Working branch:** `feature/grade-calculator-a-level-support`  
+**Open PR:** #25 — https://github.com/jalal2431/StudyHub/pull/25  
+**Latest branch commit:** `cc620cee083d6ff8db31a59327bd2982d677c32e`  
+**Production main remains unchanged by calculator code.** The only main-branch changes in this continuation are the roadmap/handover documentation.
+
+### Findings and implementation completed on the branch
+
+1. Confirmed that the live calculator page previously loaded `grade-data.js` + `calculator.js` + `app.js`, but the separate Useful Tools workflow tested `data.json` + `engine.js` instead. A green test for the secondary path did not prove the live page worked.
+2. Wired the live page to the shared `engine.js`, retaining the richer existing `grade-data.js` route catalogue through a compatibility adapter in `calculator.js`.
+3. The live page now loads scripts in this order: `engine.js` → `grade-data.js` → `calculator.js` → `app.js`.
+4. Added route-aware labels and target-grade choices: AS uses a–e; A Level uses A*–E. Result heading and result chip identify the selected level.
+5. The target planner now uses the shared engine's exact remaining-component weighting logic and returns current raw/weighted subtotals plus component suggestions.
+6. The shared engine's syllabus-total rounding follows Cambridge's guide: totals ending in .5 are rounded up; other fractional totals are preserved. Official guide: https://www.cambridgeinternational.org/Images/206374-guide-to-converting-component-marks-into-syllabus-grades.pdf
+7. Added missing Mathematics component 69 metadata (maximum 75, factor 1), verified against the official June 2026 Mathematics 9709 table. Official source: https://www.cambridgeinternational.org/Images/761530-mathematics-9709-june-2026-grade-threshold-table.pdf
+8. Added route-specific weighted maxima for the June 2026 A Level routes in Mathematics, Physics and Computer Science. This prevents the earlier test error that compared a 250/260/300-mark A Level route with the subject's AS maximum.
+9. Added live-path tests for route component references, route maxima, threshold order, AS/A Level grade scales, fractional weighting, A* calculation, target planning and script-load order.
+10. Updated `.github/workflows/useful-tools-tests.yml` so the dedicated workflow tests both the secondary data audit and the live calculator path.
+
+### Validation observed
+
+- Full StudyHub regression workflow **47548569243**: **passed**.
+- Dedicated Useful Tools grade calculator workflow **47548569228**: **passed**.
+- Live calculator integration suite: **20 checks completed**.
+- Secondary `data.json` engine/data suite: **18/18 tests passed**.
+- Existing wider regression checks, including the 343-check Paper 1 source audit, passed in the same full regression run.
+
+### Official evidence reviewed in this continuation
+
+- Cambridge June 2026 Mathematics 9709 threshold table: https://www.cambridgeinternational.org/Images/761530-mathematics-9709-june-2026-grade-threshold-table.pdf
+- Cambridge June 2026 Physics 9702 threshold table: https://www.cambridgeinternational.org/Images/761526-physics-9702-june-2026-grade-threshold-table.pdf
+- Cambridge June 2026 Computer Science 9618 threshold table: https://www.cambridgeinternational.org/Images/761508-computer-science-9618-june-2026-grade-threshold-table.pdf
+- Cambridge component-mark conversion guide (rounding rule): https://www.cambridgeinternational.org/Images/206374-guide-to-converting-component-marks-into-syllabus-grades.pdf
+
+### Remaining before PR #25 can be merged
+
+- Audit the route catalogue against the official PDFs, especially all A Level linear/staged option rows and each component combination/threshold. The automated checks validate internal consistency, not every source-table transcription.
+- Reconcile the secondary `data.json` + `tests.js` dataset with the live `grade-data.js` dataset. The page now uses the latter; `data.json` is still not loaded by the live page. Do not describe both as a single synchronized catalogue.
+- Run a real browser acceptance pass on the PR code for desktop and mobile: subject/series/route changes, AS/A Level grade display, A* target dropdown, target suggestions, clearing marks, keyboard navigation and narrow-screen layout. GitHub Actions tests do not replace this.
+- Verify all source links open the correct Cambridge PDF and that unavailable subject/series combinations are clearly disabled.
+- Only merge PR #25 after the above checks. No calculator code has been merged or deployed yet.
+
+### Next exact action
+
+Continue Milestone 2 only: complete the official route/source audit and browser acceptance. Do not start Workload Manager implementation until the calculator is accepted and published to `main`.
