@@ -117,7 +117,8 @@ var data={
     {id:"p1",label:"Paper 1 · Theory Fundamentals",chapters:[
      {id:"cs-p1-1",code:"1",title:"Information representation",topics:[
       {id:"9618-p1-1.1",code:"1.1",title:"Data Representation"},
-      {id:"9618-p1-1.2",code:"1.2",title:"Multimedia — Graphics and Sound"},
+      {id:"9618-p1-1.2a",code:"1.2 · Graphics",title:"Multimedia — Graphics"},
+      {id:"9618-p1-1.2b",code:"1.2 · Sound",title:"Multimedia — Sound"},
       {id:"9618-p1-1.3",code:"1.3",title:"Compression"}
      ]},
      {id:"cs-p1-2",code:"2",title:"Communication",topics:[
