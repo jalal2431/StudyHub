@@ -33,10 +33,14 @@ jobs:
         run: node useful-tools/grade-calculator/calculator-tests.js
       - name: Validate Workload Manager syllabus hierarchy
         run: node useful-tools/workload-manager/workload-data-tests.js
+      - name: Test Workload Manager cloud merge behaviour
+        run: node useful-tools/workload-manager/workload-sync-tests.js
       - name: Check Workload Manager JavaScript syntax
         run: |
           node --check useful-tools/workload-manager/workload-data.js
           node --check useful-tools/workload-manager/workload-manager.js
+          node --check useful-tools/workload-manager/workload-sync-core.js
+          node --check useful-tools/workload-manager/workload-sync.js
       - name: Check calculator JavaScript syntax
         run: |
           node --check useful-tools/grade-calculator/engine.js
