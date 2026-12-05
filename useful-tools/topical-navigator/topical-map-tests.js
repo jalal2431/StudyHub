@@ -127,6 +127,21 @@ assert.ok(mathsON25P1V5.every(r=>r.source==="https://pastpapers.papacambridge.co
 
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p1"&&r.year==="24"&&r.session==="s"&&r.component==="12"),"Computer Science May/June 2024 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p2"&&r.year==="24"&&r.session==="s"&&r.component==="22"),"Computer Science May/June 2024 Paper 22 topic mappings are present");
+
+const csMJ24P1=map.filter(r=>r.subject==="cs"&&r.paperId==="p1"&&r.year==="24"&&r.session==="s"&&r.component==="12");
+assert.equal(csMJ24P1.length,8,"9618/12/M/J/24 has eight mapped questions");
+assert.deepEqual(csMJ24P1.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7","8"],"all eight CS P1 /12 M/J/24 questions are mapped exactly once");
+assert.ok(csMJ24P1.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_qp_12.pdf"),"CS P1 /12 M/J/24 mappings use topic-level classification and exact QP source");
+assert.ok(csMJ24P1.find(r=>r.question==="4").topicIds.includes("9618-p1-8.3"),"CS P1 /12 M/J/24 Q4 covers SQL");
+assert.ok(csMJ24P1.find(r=>r.question==="5").topicIds.includes("9618-p1-4.3"),"CS P1 /12 M/J/24 Q5 covers addressing modes");
+const csMJ24P2=map.filter(r=>r.subject==="cs"&&r.paperId==="p2"&&r.year==="24"&&r.session==="s"&&r.component==="22");
+assert.equal(csMJ24P2.length,8,"9618/22/M/J/24 has eight mapped questions");
+assert.deepEqual(csMJ24P2.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7","8"],"all eight CS P2 /22 M/J/24 questions are mapped exactly once");
+assert.ok(csMJ24P2.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_qp_22.pdf"),"CS P2 /22 M/J/24 mappings use topic-level classification and exact QP source");
+assert.ok(csMJ24P2.find(r=>r.question==="3").topicIds.includes("9618-p2-10.2"),"CS P2 /22 M/J/24 Q3 covers arrays of records");
+assert.ok(csMJ24P2.find(r=>r.question==="6").topicIds.includes("9618-p2-10.3"),"CS P2 /22 M/J/24 Q6 covers text-file data");
+assert.ok(csMJ24P2.find(r=>r.question==="8").topicIds.includes("9618-p2-10.3"),"CS P2 /22 M/J/24 Q8 covers staged file processing");
+
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p4"&&r.year==="24"&&r.component==="42"),"Maths Mechanics 2024 Paper 42 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p4"&&r.year==="25"&&r.component==="42"),"Maths Mechanics 2025 Paper 42 topic mappings are present");
 

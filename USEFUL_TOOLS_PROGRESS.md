@@ -1380,10 +1380,10 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Updated 2025 audit coverage, map regression assertions and Topical Navigator browser expectations. New expected total: **828 references** — Physics 560, Maths 187, Computer Science 81. CS P1 O/N/25 now covers /11 (10), /12 (11), /13 (8) = **29 questions**.
 - Exact QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_qp_13.pdf
 - Exact MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_ms_13.pdf
-- Previous CS /12 batch full CI and Pages deployment succeeded (run `47575385773` and `47575384693`). This /13 batch is committed separately; its CI and Pages deployment still need checking.
+- Previous CS /12 batch full CI and Pages deployment succeeded (run `47575385773` and `47575384693`). The /13 O/N batch was later validated by CI run `47575754041` and Pages run `47575753176`; see the validation checkpoint below.
 
 
-- CI correction for CS /13 O/N/25: run `47575713514` confirmed the map total and per-subject distribution assertions at 828 total (Physics 560, Maths 187, CS 81), then failed at the duplicate final aggregate assertion, which still expected CS 73. Updated that final assertion to 81; no mapping data changed. Rerun the full workflow before considering this batch complete.
+- CI correction for CS /13 O/N/25: run `47575713514` confirmed the map total and per-subject distribution assertions at 828 total (Physics 560, Maths 187, CS 81), then failed at the duplicate final aggregate assertion, which still expected CS 73. Updated that final assertion to 81; no mapping data changed. The corrected rerun `47575754041` and Pages deployment `47575753176` both succeeded.
 
 
 ### CS Paper 2 /22 M/J/25 mapping batch — 6 December 2026
@@ -1395,7 +1395,7 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Exact QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_qp_22.pdf
 - Exact MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_ms_22.pdf
 - Exact insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_in_22.pdf
-- CI and Pages deployment for this /22 batch are pending verification; do not call it validated/live until both finish.
+- Validation completed: CI run `47575929623` and Pages run `47575928648` both succeeded; see the validation section below.
 
 
 ### CS Paper 2 /22 M/J/25 validation and live-card correction — 6 December 2026
@@ -1416,7 +1416,7 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Exact QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_qp_23.pdf
 - Exact MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_ms_23.pdf
 - Exact insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_in_23.pdf
-- CI and Pages deployment for this /23 batch are pending verification.
+- Validation completed: CI run `47576152147` and Pages run `47576151158` both succeeded; see the validation section below.
 
 
 ### CS Paper 2 /23 M/J/25 validation and 835-count badge deployment — 6 December 2026
@@ -1439,7 +1439,7 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Exact QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_qp_21.pdf
 - Exact MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_ms_21.pdf
 - Exact insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_in_21.pdf
-- CI and Pages deployment for this /21 batch are pending verification.
+- Validation completed: CI run `47576390635` and Pages run `47576389716` both succeeded; see the validation section below.
 
 
 ### CS Paper 2 /21 O/N/25 validation — 6 December 2026
@@ -1461,7 +1461,7 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Exact QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_qp_22.pdf
 - Exact MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_ms_22.pdf
 - Exact insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_in_22.pdf
-- CI and Pages deployment for this /22 batch are pending verification.
+- Validation completed: CI run `47576585028` and Pages run `47576583848` both succeeded; see the validation section below.
 
 
 ### CS Paper 2 /23 O/N/25 mapping batch — 6 December 2026
@@ -1474,7 +1474,7 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Exact MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_ms_23.pdf
 - Companion insert text page: https://dynamicpapers.com/paper/2015/09/9618_w25_in_23/
 - The static Useful Tools landing-card badge is updated to **866 mapped question references** in this same commit.
-- CI and Pages deployment for this /23 batch are pending verification.
+- Validation completed: CI run `47576764314` and Pages run `47576763292` both succeeded; see the validation section below.
 
 
 ### CS Paper 2 /23 O/N/25 validation and 866-count badge deployment — 6 December 2026
@@ -1486,3 +1486,15 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - CS P2 O/N/25 now has all 24 questions mapped across /21, /22 and /23 (8 each). The /23 companion insert was verified through its indexed text page after the direct PDF viewer request failed; this limitation is documented in the audit.
 - 2025 Computer Science Paper 2 mapping is now complete across M/J and O/N variants /21, /22 and /23. Current subject totals: Physics 560, Maths 187, CS 119.
 - Next audit phase: assess 2024 CS P1/P2 mapping quality and identify any 2024 components still represented only at chapter level. Continue exact QP/MS inspection before replacing any existing entries; update tests, audit and progress in the same small batch.
+
+
+### 2024 CS P1/P2 source and mapping audit — 6 December 2026
+
+- Replaced the two existing 2024 PaperStreak page references with exact PapaCambridge QP PDF sources after opening the matching question papers and mark schemes.
+- Re-audited all eight questions in 9618/12 M/J/24 Paper 1 and 9618/22 M/J/24 Paper 2. Corrected P1 Q5 to include the processor addressing-mode syllabus area and refined the P2 topic assignments across constructs, flowcharts, records/arrays, error types, string/file handling, decomposition, state transitions and staged text-file processing.
+- Verified the exact P2 companion insert and its pseudocode function references.
+- Added `question-vault/2024-audit.md` documenting sources, question-level coverage and unverified 2024 component gaps. Current map total remains **866** (Physics 560, Maths 187, CS 119); no references were added or removed in this source/mapping-quality correction.
+- Added map regression assertions for all 16 existing 2024 questions, exact QP source URLs and representative syllabus-topic assignments.
+- Exact P1 QP/MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_qp_12.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_ms_12.pdf
+- Exact P2 QP/MS/insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_qp_22.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_ms_22.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s24_in_22.pdf
+- This audit batch is committed separately; CI and Pages deployment still need verification.
