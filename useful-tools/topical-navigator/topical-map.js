@@ -175,9 +175,9 @@ addTopics("maths","p4","9709","24","s","42","https://paperstreak.com/past/9709_s
  {question:6,topicIds:["9709-p4-4.2","9709-p4-4.3","9709-p4-4.5"]},
  {question:7,topicIds:["9709-p4-4.4","9709-p4-4.5"]}
 ]);
-addTopics("maths","p4","9709","25","s","42","https://paperstreak.com/past/9709_s25_42",[
+addTopics("maths","p4","9709","25","s","42","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_42.pdf",[
  {question:1,topicIds:["9709-p4-4.2","9709-p4-4.5"]},
- {question:2,topicIds:["9709-p4-4.3"]},
+ {question:2,topicIds:["9709-p4-4.3","9709-p4-4.5"]},
  {question:3,topicIds:["9709-p4-4.1"]},
  {question:4,topicIds:["9709-p4-4.2"]},
  {question:5,topicIds:["9709-p4-4.1","9709-p4-4.2","9709-p4-4.4"]},
@@ -298,6 +298,22 @@ addTopics("maths","p1","9709","25","w","15","https://pastpapers.papacambridge.co
  {question:9,topicIds:["9709-p1-1.6"]},
  {question:10,topicIds:["9709-p1-1.2"]},
  {question:11,topicIds:["9709-p1-1.7","9709-p1-1.8"]}
+]);
+
+
+/*
+ * Independently classified from the printed 9709/42/F/M/25 question paper.
+ * Matching QP/MS covers confirm the February/March 2025 Mechanics component;
+ * all seven printed questions are mapped at syllabus-topic level.
+ */
+addTopics("maths","p4","9709","25","m","42","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m25_qp_42.pdf",[
+ {question:1,topicIds:["9709-p4-4.1"]},
+ {question:2,topicIds:["9709-p4-4.2"]},
+ {question:3,topicIds:["9709-p4-4.5"]},
+ {question:4,topicIds:["9709-p4-4.2","9709-p4-4.4"]},
+ {question:5,topicIds:["9709-p4-4.2","9709-p4-4.3"]},
+ {question:6,topicIds:["9709-p4-4.1","9709-p4-4.2","9709-p4-4.4"]},
+ {question:7,topicIds:["9709-p4-4.2"]}
 ]);
 
 var api={version:1,records:records};
