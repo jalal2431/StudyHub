@@ -42,25 +42,325 @@ for(const rec of map){
  }
 }
 assert.deepEqual(missingPapers,[],"all mapped paper variants exist in the ten-year catalogue: "+missingPapers.join(", "));
-assert.equal(map.length,321,"question map contains expanded verified Physics, Maths and CS slices");
-assert.ok(map.filter(r=>r.subject==="physics").every(r=>r.paperId==="p1-p2"&&r.mappingLevel==="chapter"),"Physics references are chapter-level AS theory mappings");
+assert.equal(map.length,802,"question map contains expanded verified Physics, Maths and CS slices");
+assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2").every(r=>r.mappingLevel==="chapter"),"Physics P1/P2 references are chapter-level AS theory mappings");
+assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p3").every(r=>r.mappingLevel==="topic"),"Physics P3 references use the existing practical-skill topic tree");
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"Maths P1 topic-level mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"CS P1 topic-level mappings are present");
 const countsBySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
-assert.deepEqual(countsBySubject,{physics:217,maths:67,cs:37},"expanded question references are distributed across all three subjects");
+assert.deepEqual(countsBySubject,{physics:560,maths:187,cs:55},"expanded question references are distributed across all three subjects");
 assert.ok(map.some(r=>r.subject==="maths"&&r.year==="23"&&r.component==="12"),"Maths 2023 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.year==="23"&&r.component==="12"),"CS 2023 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="physics"&&r.year==="25"&&r.session==="w"&&r.component==="24"),"Physics Oct/Nov 2025 Paper 24 chapter mappings are present");
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.year==="25"&&r.session==="m"&&r.component==="12"),"Maths February/March 2025 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.year==="25"&&r.session==="w"&&r.component==="12"),"Maths October/November 2025 Paper 12 topic mappings are present");
+const mathsMJU25V1=map.filter(r=>r.subject==="maths"&&r.paperId==="p1"&&r.year==="25"&&r.session==="s"&&r.component==="11");
+assert.equal(mathsMJU25V1.length,10,"9709/11/M/J/25 has ten mapped questions");
+assert.deepEqual(mathsMJU25V1.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7","8","9","10"],"all ten printed questions are mapped exactly once");
+assert.ok(mathsMJU25V1.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_11.pdf"),"new mappings point to the exact source question paper");
+const mathsMJU25V3=map.filter(r=>r.subject==="maths"&&r.paperId==="p1"&&r.year==="25"&&r.session==="s"&&r.component==="13");
+assert.equal(mathsMJU25V3.length,11,"9709/13/M/J/25 has eleven mapped questions");
+assert.deepEqual(mathsMJU25V3.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7","8","9","10","11"],"all eleven printed questions are mapped exactly once");
+assert.ok(mathsMJU25V3.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_13.pdf"),"variant 3 mappings point to its exact source question paper");
+const mathsMJU25V5=map.filter(r=>r.subject==="maths"&&r.paperId==="p1"&&r.year==="25"&&r.session==="s"&&r.component==="15");
+assert.equal(mathsMJU25V5.length,10,"9709/15/M/J/25 has ten mapped questions");
+assert.deepEqual(mathsMJU25V5.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7","8","9","10"],"all ten printed questions are mapped exactly once");
+assert.ok(mathsMJU25V5.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_15.pdf"),"variant 5 mappings point to its exact source question paper");
+
+const mathsFM25P1=map.filter(r=>r.subject==="maths"&&r.paperId==="p1"&&r.year==="25"&&r.session==="m"&&r.component==="12");
+assert.equal(mathsFM25P1.length,11,"9709/12/F/M/25 has eleven mapped questions");
+assert.deepEqual(mathsFM25P1.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7","8","9","10","11"],"all February/March printed questions are mapped exactly once");
+assert.ok(mathsFM25P1.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m25_qp_12.pdf"),"February/March mappings point to the exact source QP");
+const mathsON25P1V1=map.filter(r=>r.subject==="maths"&&r.paperId==="p1"&&r.year==="25"&&r.session==="w"&&r.component==="11");
+assert.equal(mathsON25P1V1.length,11,"9709/11/O/N/25 has eleven mapped questions");
+assert.deepEqual(mathsON25P1V1.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7","8","9","10","11"],"all October/November variant 1 questions are mapped exactly once");
+assert.ok(mathsON25P1V1.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_11.pdf"),"October/November mappings point to the exact source QP");
+
+const mathsMJ25P1V2=map.filter(r=>r.subject==="maths"&&r.paperId==="p1"&&r.year==="25"&&r.session==="s"&&r.component==="12");
+assert.equal(mathsMJ25P1V2.length,11,"9709/12/M/J/25 has eleven mapped questions");
+assert.deepEqual(mathsMJ25P1V2.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7","8","9","10","11"],"all May/June variant 2 questions are mapped exactly once");
+assert.ok(mathsMJ25P1V2.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_12.pdf"),"May/June variant 2 mappings point to the exact source QP");
+const mathsON25P1V2=map.filter(r=>r.subject==="maths"&&r.paperId==="p1"&&r.year==="25"&&r.session==="w"&&r.component==="12");
+assert.equal(mathsON25P1V2.length,10,"9709/12/O/N/25 has ten mapped questions");
+assert.deepEqual(mathsON25P1V2.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7","8","9","10"],"all October/November variant 2 questions are mapped exactly once");
+assert.ok(mathsON25P1V2.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_12.pdf"),"October/November variant 2 mappings point to the exact source QP");
+
+const mathsON25P1V3=map.filter(r=>r.subject==="maths"&&r.paperId==="p1"&&r.year==="25"&&r.session==="w"&&r.component==="13");
+assert.equal(mathsON25P1V3.length,11,"9709/13/O/N/25 has eleven mapped questions");
+assert.deepEqual(mathsON25P1V3.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7","8","9","10","11"],"all October/November variant 3 questions are mapped exactly once");
+assert.ok(mathsON25P1V3.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_13.pdf"),"October/November variant 3 mappings point to the exact source QP");
+
+const mathsON25P1V5=map.filter(r=>r.subject==="maths"&&r.paperId==="p1"&&r.year==="25"&&r.session==="w"&&r.component==="15");
+assert.equal(mathsON25P1V5.length,11,"9709/15/O/N/25 has eleven mapped questions");
+assert.deepEqual(mathsON25P1V5.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7","8","9","10","11"],"all October/November variant 5 questions are mapped exactly once");
+assert.ok(mathsON25P1V5.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_15.pdf"),"October/November variant 5 mappings point to the exact source QP");
+
+
+
+
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p1"&&r.year==="24"&&r.session==="s"&&r.component==="12"),"Computer Science May/June 2024 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p2"&&r.year==="24"&&r.session==="s"&&r.component==="22"),"Computer Science May/June 2024 Paper 22 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p4"&&r.year==="24"&&r.component==="42"),"Maths Mechanics 2024 Paper 42 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p4"&&r.year==="25"&&r.component==="42"),"Maths Mechanics 2025 Paper 42 topic mappings are present");
+
+const mathsFM25P4V2=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.year==="25"&&r.session==="m"&&r.component==="42");
+assert.equal(mathsFM25P4V2.length,7,"9709/42/F/M/25 has seven mapped questions");
+assert.deepEqual(mathsFM25P4V2.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7"],"all February/March Mechanics questions are mapped exactly once");
+assert.ok(mathsFM25P4V2.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m25_qp_42.pdf"),"February/March Mechanics mappings point to the exact source QP");
+const mathsMJ25P4V2=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.year==="25"&&r.session==="s"&&r.component==="42");
+assert.equal(mathsMJ25P4V2.length,7,"9709/42/M/J/25 has seven mapped questions");
+assert.deepEqual(mathsMJ25P4V2.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7"],"all May/June Mechanics questions are mapped exactly once");
+assert.ok(mathsMJ25P4V2.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_42.pdf"),"May/June Mechanics mappings point to the exact source QP");
+
+for(const [component,source] of [
+ ["41","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_41.pdf"],
+ ["43","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_43.pdf"],
+ ["45","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_45.pdf"]
+]){
+ const rows=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.year==="25"&&r.session==="s"&&r.component===component);
+ assert.equal(rows.length,7,"9709/"+component+"/M/J/25 has seven mapped questions");
+ assert.deepEqual(rows.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7"],"all May/June Mechanics variant "+component+" questions are mapped exactly once");
+ assert.ok(rows.every(r=>r.source===source),"May/June Mechanics variant "+component+" maps to the exact source QP");
+}
+
+for(const [component,count] of [["41",8],["42",7],["43",7],["45",6]]){
+ const rows=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.year==="25"&&r.session==="w"&&r.component===component);
+ assert.equal(rows.length,count,"9709/"+component+"/O/N/25 has "+count+" mapped questions");
+ assert.deepEqual(rows.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),Array.from({length:count},(_,i)=>String(i+1)),"all October/November Mechanics variant "+component+" questions are mapped exactly once");
+ assert.ok(rows.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_"+component+".pdf"),"October/November Mechanics variant "+component+" maps to the exact source QP");
+}
+
+
+
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p2"&&r.year==="25"&&r.component==="21"),"Computer Science Paper 2 2025 topic mappings are present");
+
+// Computer Science 9618 Paper 1 2025 variant 11, both sessions.
+for(const [session,count,source] of [
+ ["s",8,"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_qp_11.pdf"],
+ ["w",10,"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_qp_11.pdf"]
+]){
+ const rows=map.filter(r=>r.subject==="cs"&&r.paperId==="p1"&&r.year==="25"&&r.session===session&&r.component==="11");
+ assert.equal(rows.length,count,"9618/11/"+(session==="s"?"M/J":"O/N")+"/25 has "+count+" mapped questions");
+ assert.deepEqual(rows.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),Array.from({length:count},(_,i)=>String(i+1)),"all 9618/11/"+(session==="s"?"M/J":"O/N")+"/25 questions are mapped exactly once");
+ assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source===source),"9618/11/"+(session==="s"?"M/J":"O/N")+"/25 uses topic-level mapping and exact QP source");
+}
+const csMJ11=map.filter(r=>r.subject==="cs"&&r.paperId==="p1"&&r.year==="25"&&r.session==="s"&&r.component==="11");
+assert.ok(csMJ11.find(r=>r.question==="5").topicIds.includes("9618-p1-8.3"),"M/J 9618/11 Q5 covers SQL/database language");
+assert.ok(csMJ11.find(r=>r.question==="8").topicIds.includes("9618-p1-4.3"),"M/J 9618/11 Q8 covers bit manipulation");
+const csON11=map.filter(r=>r.subject==="cs"&&r.paperId==="p1"&&r.year==="25"&&r.session==="w"&&r.component==="11");
+assert.ok(csON11.find(r=>r.question==="8").topicIds.includes("9618-p1-7.1"),"O/N 9618/11 Q8 covers ethics and ownership");
+assert.ok(csON11.find(r=>r.question==="10").topicIds.includes("9618-p1-3.1"),"O/N 9618/11 Q10 covers hardware/output devices");
+
 assert.deepEqual(Array.from(new Set(map.map(r=>r.year))).sort(),["21","23","24","25"],"question map includes only years with matching paper files in the existing catalogue");
 assert.ok(map.some(r=>r.component==="23")&&map.some(r=>r.component==="21")&&map.some(r=>r.component==="22"),"map includes all available Paper 2 variants");
 assert.ok(map.some(r=>r.component==="12"&&r.year==="25"&&r.session==="s"),"map includes verified Paper 1 multiple-choice questions");
+
+const physicsFM25P1V2=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="25"&&r.session==="m"&&r.component==="12");
+assert.equal(physicsFM25P1V2.length,40,"9702/12/F/M/25 has forty mapped MCQ questions");
+assert.deepEqual(physicsFM25P1V2.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),Array.from({length:40},(_,i)=>String(i+1)),"all February/March Physics P1 questions are mapped exactly once");
+assert.ok(physicsFM25P1V2.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m25_qp_12.pdf"),"February/March Physics P1 maps to the exact source QP");
+
+const physicsMJ25P1V1=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="25"&&r.session==="s"&&r.component==="11");
+assert.equal(physicsMJ25P1V1.length,40,"9702/11/M/J/25 has forty mapped MCQ questions");
+assert.deepEqual(physicsMJ25P1V1.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),Array.from({length:40},(_,i)=>String(i+1)),"all May/June Physics P1 variant 11 questions are mapped exactly once");
+assert.ok(physicsMJ25P1V1.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_11.pdf"),"May/June Physics P1 variant 11 maps to the exact source QP");
+
+const physicsMJ25P1V3=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="25"&&r.session==="s"&&r.component==="13");
+assert.equal(physicsMJ25P1V3.length,40,"9702/13/M/J/25 has forty mapped MCQ questions");
+assert.deepEqual(physicsMJ25P1V3.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),Array.from({length:40},(_,i)=>String(i+1)),"all May/June Physics P1 variant 13 questions are mapped exactly once");
+assert.ok(physicsMJ25P1V3.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_13.pdf"),"May/June Physics P1 variant 13 maps to the exact source QP");
+
+const physicsMJ25P1V4=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="25"&&r.session==="s"&&r.component==="14");
+assert.equal(physicsMJ25P1V4.length,40,"9702/14/M/J/25 has forty mapped MCQ questions");
+assert.deepEqual(physicsMJ25P1V4.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),Array.from({length:40},(_,i)=>String(i+1)),"all May/June Physics P1 variant 14 questions are mapped exactly once");
+assert.ok(physicsMJ25P1V4.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_14.pdf"),"May/June Physics P1 variant 14 maps to the exact source QP");
+
+const physicsON25P1V1=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="25"&&r.session==="w"&&r.component==="11");
+assert.equal(physicsON25P1V1.length,40,"9702/11/O/N/25 has forty mapped MCQ questions");
+assert.deepEqual(physicsON25P1V1.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),Array.from({length:40},(_,i)=>String(i+1)),"all October/November Physics P1 variant 11 questions are mapped exactly once");
+assert.ok(physicsON25P1V1.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_11.pdf"),"October/November Physics P1 variant 11 maps to the exact source QP");
+
+const physicsMJ25P1V2=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="25"&&r.session==="s"&&r.component==="12");
+assert.equal(physicsMJ25P1V2.length,40,"9702/12/M/J/25 has forty mapped MCQ questions");
+assert.deepEqual(physicsMJ25P1V2.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),Array.from({length:40},(_,i)=>String(i+1)),"all May/June Physics P1 variant 12 questions are mapped exactly once");
+assert.ok(physicsMJ25P1V2.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_12.pdf"),"May/June Physics P1 variant 12 maps to the exact source QP");
+assert.deepEqual(physicsMJ25P1V2.find(r=>r.question==="3").chapterIds,["physics-as-4"],"May/June variant 12 density question is classified under forces, density and pressure");
+assert.deepEqual(physicsMJ25P1V2.find(r=>r.question==="5").chapterIds,["physics-as-7"],"May/June variant 12 radio-wave distance question is classified under waves");
+const physicsON25P1V2=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="25"&&r.session==="w"&&r.component==="12");
+assert.equal(physicsON25P1V2.length,40,"9702/12/O/N/25 has forty mapped MCQ questions");
+assert.deepEqual(physicsON25P1V2.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),Array.from({length:40},(_,i)=>String(i+1)),"all October/November Physics P1 variant 12 questions are mapped exactly once");
+assert.ok(physicsON25P1V2.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_12.pdf"),"October/November Physics P1 variant 12 maps to the exact source QP");
+assert.deepEqual(physicsON25P1V2.find(r=>r.question==="1").chapterIds,["physics-as-4"],"October/November variant 12 weight estimate is classified under forces");
+assert.deepEqual(physicsON25P1V2.find(r=>r.question==="4").chapterIds,["physics-as-1"],"October/November variant 12 uncertainty question is classified under physical quantities");
+assert.deepEqual(physicsON25P1V2.find(r=>r.question==="8").chapterIds,["physics-as-4"],"October/November variant 12 weight definition is classified under forces");
+assert.deepEqual(physicsON25P1V2.find(r=>r.question==="34").chapterIds,["physics-as-9"],"October/November variant 12 charge/current question is classified under electricity");
+
+const physicsFM25P2V2=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="25"&&r.session==="m"&&r.component==="22");
+assert.equal(physicsFM25P2V2.length,7,"9702/22/F/M/25 has seven mapped structured questions");
+assert.deepEqual(physicsFM25P2V2.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7"],"all February/March Physics P2 questions are mapped exactly once");
+assert.ok(physicsFM25P2V2.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m25_qp_22.pdf"),"February/March Physics P2 maps to the exact source QP");
+
+const physicsMJ25P2V1=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="25"&&r.session==="s"&&r.component==="21");
+assert.equal(physicsMJ25P2V1.length,7,"9702/21/M/J/25 has seven mapped structured questions");
+assert.deepEqual(physicsMJ25P2V1.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7"],"all May/June Physics P2 variant 21 questions are mapped exactly once");
+assert.ok(physicsMJ25P2V1.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_21.pdf"),"May/June Physics P2 variant 21 maps to the exact source QP");
+
+const physicsMJ25P2V2=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="25"&&r.session==="s"&&r.component==="22");
+assert.equal(physicsMJ25P2V2.length,7,"9702/22/M/J/25 has seven mapped structured questions");
+assert.deepEqual(physicsMJ25P2V2.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7"],"all May/June Physics P2 variant 22 questions are mapped exactly once");
+assert.ok(physicsMJ25P2V2.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_22.pdf"),"May/June Physics P2 variant 22 maps to the exact source QP");
+assert.deepEqual(physicsMJ25P2V2.find(r=>r.question==="4").chapterIds,["physics-as-3","physics-as-5"],"May/June Physics P2 variant 22 collision question includes dynamics and energy");
+
+const physicsMJ25P2V3=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="25"&&r.session==="s"&&r.component==="23");
+assert.equal(physicsMJ25P2V3.length,8,"9702/23/M/J/25 has eight mapped structured questions");
+assert.deepEqual(physicsMJ25P2V3.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7","8"],"all May/June Physics P2 variant 23 questions are mapped exactly once");
+assert.ok(physicsMJ25P2V3.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_23.pdf"),"May/June Physics P2 variant 23 maps to the exact source QP");
+assert.deepEqual(physicsMJ25P2V3.find(r=>r.question==="1").chapterIds,["physics-as-2","physics-as-5"],"May/June Physics P2 variant 23 free-fall question includes kinematics and energy");
+
+const physicsMJ25P2V4=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="25"&&r.session==="s"&&r.component==="24");
+assert.equal(physicsMJ25P2V4.length,7,"9702/24/M/J/25 has seven mapped structured questions");
+assert.deepEqual(physicsMJ25P2V4.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7"],"all May/June Physics P2 variant 24 questions are mapped exactly once");
+
+const physicsON25P2V1=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="25"&&r.session==="w"&&r.component==="21");
+assert.equal(physicsON25P2V1.length,6,"9702/21/O/N/25 has six mapped structured questions");
+assert.deepEqual(physicsON25P2V1.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6"],"all October/November Physics P2 variant 21 questions are mapped exactly once");
+assert.ok(physicsON25P2V1.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_21.pdf"),"October/November Physics P2 variant 21 maps to the exact source QP");
+const physicsON25P2V4=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="25"&&r.session==="w"&&r.component==="24");
+assert.equal(physicsON25P2V4.length,6,"9702/24/O/N/25 has six mapped structured questions");
+assert.deepEqual(physicsON25P2V4.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6"],"all October/November Physics P2 variant 24 questions are mapped exactly once");
+assert.ok(physicsON25P2V4.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_24.pdf"),"October/November Physics P2 variant 24 maps to the exact source QP");
+assert.deepEqual(physicsON25P2V4.find(r=>r.question==="1").chapterIds,["physics-as-2","physics-as-3"],"October/November variant 24 projectile question includes kinematics and dynamics");
+assert.deepEqual(physicsON25P2V4.find(r=>r.question==="5").chapterIds,["physics-as-1","physics-as-9"],"October/November variant 24 resistance measurement includes uncertainty and electricity");
+
+const physicsON25P2V2=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="25"&&r.session==="w"&&r.component==="22");
+assert.equal(physicsON25P2V2.length,6,"9702/22/O/N/25 has six mapped structured questions");
+assert.deepEqual(physicsON25P2V2.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6"],"all October/November Physics P2 variant 22 questions are mapped exactly once");
+assert.ok(physicsON25P2V2.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_22.pdf"),"October/November Physics P2 variant 22 maps to the exact source QP");
+
+const physicsON25P2V3=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="25"&&r.session==="w"&&r.component==="23");
+assert.equal(physicsON25P2V3.length,6,"9702/23/O/N/25 has six mapped structured questions");
+assert.deepEqual(physicsON25P2V3.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6"],"all October/November Physics P2 variant 23 questions are mapped exactly once");
+assert.ok(physicsON25P2V3.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_23.pdf"),"October/November Physics P2 variant 23 maps to the exact source QP");
+
+
+
+assert.ok(physicsMJ25P2V4.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_24.pdf"),"May/June Physics P2 variant 24 maps to the exact source QP");
+
+
+
+
+
+
+
+for(const component of ["13","14"]){
+ const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="25"&&r.session==="w"&&r.component===component);
+ assert.equal(rows.length,40,"9702/"+component+"/O/N/25 has forty mapped MCQ questions");
+ assert.deepEqual(rows.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),Array.from({length:40},(_,i)=>String(i+1)),"all October/November Physics P1 variant "+component+" questions are mapped exactly once");
+ assert.ok(rows.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_"+component+".pdf"),"October/November Physics P1 variant "+component+" maps to the exact source QP");
+}
+
+
+
+
+
+
+
+const physicsFM25P3V33=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.year==="25"&&r.session==="m"&&r.component==="33");
+assert.equal(physicsFM25P3V33.length,2,"9702/33/F/M/25 has two mapped practical questions");
+assert.deepEqual(physicsFM25P3V33.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2"],"both February/March Paper 3 questions are mapped exactly once");
+assert.ok(physicsFM25P3V33.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m25_qp_33.pdf"),"Paper 3 questions use topic-level practical-skill mapping and the exact QP source");
+assert.ok(physicsFM25P3V33.find(r=>r.question==="1").topicIds.includes("9702-p3-2.3")&&physicsFM25P3V33.find(r=>r.question==="1").topicIds.includes("9702-p3-3.1"),"Paper 3 Q1 includes graph construction and graph analysis skills");
+assert.ok(physicsFM25P3V33.find(r=>r.question==="2").topicIds.includes("9702-p3-3.3")&&physicsFM25P3V33.find(r=>r.question==="2").topicIds.includes("9702-p3-3.2"),"Paper 3 Q2 includes uncertainty and data-supported conclusions");
+assert.equal(subject.physics.papers.find(p=>p.id==="p3").chapters.length,3,"Physics Paper 3 reuses the three existing practical-skill chapters");
+assert.equal(subject.physics.papers.find(p=>p.id==="p3").chapters.reduce((n,ch)=>n+ch.topics.length,0),11,"Physics Paper 3 reuses all eleven existing practical-skill topics");
+
+const physicsMJ25P3V31=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.year==="25"&&r.session==="s"&&r.component==="31");
+assert.equal(physicsMJ25P3V31.length,2,"9702/31/M/J/25 has two mapped practical questions");
+assert.deepEqual(physicsMJ25P3V31.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2"],"both May/June Paper 3 variant 31 questions are mapped exactly once");
+assert.ok(physicsMJ25P3V31.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_31.pdf"),"May/June Paper 3 variant 31 uses topic-level practical-skill mapping and exact QP source");
+assert.ok(physicsMJ25P3V31.find(r=>r.question==="2").topicIds.includes("9702-p3-3.4"),"May/June Paper 3 variant 31 Q2 includes evaluation and improvements");
+
+const physicsMJ25P3V32=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.year==="25"&&r.session==="s"&&r.component==="32");
+assert.equal(physicsMJ25P3V32.length,2,"9702/32/M/J/25 has two mapped practical questions");
+assert.deepEqual(physicsMJ25P3V32.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2"],"both May/June Paper 3 variant 32 questions are mapped exactly once");
+assert.ok(physicsMJ25P3V32.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_32.pdf"),"May/June Paper 3 variant 32 uses topic-level mapping and exact QP source");
+assert.ok(physicsMJ25P3V32.find(r=>r.question==="1").topicIds.includes("9702-p3-2.3")&&physicsMJ25P3V32.find(r=>r.question==="1").topicIds.includes("9702-p3-3.1"),"May/June Paper 3 variant 32 Q1 includes graph skills");
+assert.ok(physicsMJ25P3V32.find(r=>r.question==="2").topicIds.includes("9702-p3-3.4"),"May/June Paper 3 variant 32 Q2 includes evaluation");
+
+const physicsMJ25P3V33=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.year==="25"&&r.session==="s"&&r.component==="33");
+assert.equal(physicsMJ25P3V33.length,2,"9702/33/M/J/25 has two mapped practical questions");
+assert.deepEqual(physicsMJ25P3V33.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2"],"both May/June Paper 3 variant 33 questions are mapped exactly once");
+assert.ok(physicsMJ25P3V33.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_33.pdf"),"May/June Paper 3 variant 33 uses topic-level mapping and exact QP source");
+assert.ok(physicsMJ25P3V33.find(r=>r.question==="1").topicIds.includes("9702-p3-2.3")&&physicsMJ25P3V33.find(r=>r.question==="1").topicIds.includes("9702-p3-3.1"),"May/June Paper 3 variant 33 Q1 includes graph construction and analysis");
+assert.ok(physicsMJ25P3V33.find(r=>r.question==="2").topicIds.includes("9702-p3-3.3")&&!physicsMJ25P3V33.find(r=>r.question==="2").topicIds.includes("9702-p3-3.4"),"May/June Paper 3 variant 33 Q2 includes uncertainty without an unsupported evaluation tag");
+
+const physicsMJ25P3V34=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.year==="25"&&r.session==="s"&&r.component==="34");
+assert.equal(physicsMJ25P3V34.length,2,"9702/34/M/J/25 has two mapped practical questions");
+assert.deepEqual(physicsMJ25P3V34.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2"],"both May/June Paper 3 variant 34 questions are mapped exactly once");
+assert.ok(physicsMJ25P3V34.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_34.pdf"),"May/June Paper 3 variant 34 uses topic-level mapping and exact QP source");
+assert.ok(physicsMJ25P3V34.find(r=>r.question==="1").topicIds.includes("9702-p3-2.3")&&physicsMJ25P3V34.find(r=>r.question==="1").topicIds.includes("9702-p3-3.1"),"May/June Paper 3 variant 34 Q1 includes graph construction and analysis");
+assert.ok(physicsMJ25P3V34.find(r=>r.question==="2").topicIds.includes("9702-p3-3.4"),"May/June Paper 3 variant 34 Q2 includes limitations and improvements");
+
+const physicsMJ25P3V35=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.year==="25"&&r.session==="s"&&r.component==="35");
+assert.equal(physicsMJ25P3V35.length,2,"9702/35/M/J/25 has two mapped practical questions");
+assert.deepEqual(physicsMJ25P3V35.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2"],"both May/June Paper 3 variant 35 questions are mapped exactly once");
+assert.ok(physicsMJ25P3V35.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_35.pdf"),"May/June Paper 3 variant 35 uses topic-level mapping and exact QP source");
+assert.ok(physicsMJ25P3V35.find(r=>r.question==="1").topicIds.includes("9702-p3-2.3")&&physicsMJ25P3V35.find(r=>r.question==="1").topicIds.includes("9702-p3-3.1"),"May/June Paper 3 variant 35 Q1 includes graph skills");
+assert.ok(physicsMJ25P3V35.find(r=>r.question==="2").topicIds.includes("9702-p3-3.4"),"May/June Paper 3 variant 35 Q2 includes evaluation");
+
+const physicsMJ25P3V37=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.year==="25"&&r.session==="s"&&r.component==="37");
+assert.equal(physicsMJ25P3V37.length,2,"9702/37/M/J/25 has two mapped practical questions");
+assert.deepEqual(physicsMJ25P3V37.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2"],"both May/June Paper 3 variant 37 questions are mapped exactly once");
+assert.ok(physicsMJ25P3V37.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_37.pdf"),"May/June Paper 3 variant 37 uses topic-level mapping and exact QP source");
+assert.ok(physicsMJ25P3V37.find(r=>r.question==="1").topicIds.includes("9702-p3-2.3")&&physicsMJ25P3V37.find(r=>r.question==="1").topicIds.includes("9702-p3-3.1"),"May/June Paper 3 variant 37 Q1 includes graph skills");
+assert.ok(physicsMJ25P3V37.find(r=>r.question==="2").topicIds.includes("9702-p3-3.3")&&!physicsMJ25P3V37.find(r=>r.question==="2").topicIds.includes("9702-p3-3.4"),"May/June Paper 3 variant 37 Q2 includes uncertainty without an unsupported evaluation tag");
+
+const physicsMJ25P3V38=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.year==="25"&&r.session==="s"&&r.component==="38");
+assert.equal(physicsMJ25P3V38.length,2,"9702/38/M/J/25 has two mapped practical questions");
+assert.deepEqual(physicsMJ25P3V38.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2"],"both May/June Paper 3 variant 38 questions are mapped exactly once");
+assert.ok(physicsMJ25P3V38.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_38.pdf"),"May/June Paper 3 variant 38 uses topic-level mapping and exact QP source");
+assert.ok(physicsMJ25P3V38.find(r=>r.question==="1").topicIds.includes("9702-p3-2.3")&&physicsMJ25P3V38.find(r=>r.question==="1").topicIds.includes("9702-p3-3.1"),"May/June Paper 3 variant 38 Q1 includes graph skills");
+assert.ok(physicsMJ25P3V38.find(r=>r.question==="2").topicIds.includes("9702-p3-3.4"),"May/June Paper 3 variant 38 Q2 includes evaluation");
+
+const physicsON25P3V31=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.year==="25"&&r.session==="w"&&r.component==="31");
+assert.equal(physicsON25P3V31.length,2,"9702/31/O/N/25 has two mapped practical questions");
+assert.deepEqual(physicsON25P3V31.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2"],"both October/November Paper 3 variant 31 questions are mapped exactly once");
+assert.ok(physicsON25P3V31.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_31.pdf"),"October/November Paper 3 variant 31 uses topic-level mapping and exact QP source");
+
+const physicsON25P3V33=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.year==="25"&&r.session==="w"&&r.component==="33");
+assert.equal(physicsON25P3V33.length,2,"9702/33/O/N/25 has two mapped practical questions");
+assert.deepEqual(physicsON25P3V33.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2"],"both October/November Paper 3 variant 33 questions are mapped exactly once");
+assert.ok(physicsON25P3V33.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_33.pdf"),"October/November Paper 3 variant 33 uses topic-level mapping and exact QP source");
+assert.ok(physicsON25P3V33.find(r=>r.question==="2").topicIds.includes("9702-p3-3.3")&&!physicsON25P3V33.find(r=>r.question==="2").topicIds.includes("9702-p3-3.4"),"October/November Paper 3 variant 33 Q2 includes uncertainty without an unsupported evaluation tag");
+
+const physicsON25P3V34=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.year==="25"&&r.session==="w"&&r.component==="34");
+assert.equal(physicsON25P3V34.length,2,"9702/34/O/N/25 has two mapped practical questions");
+assert.deepEqual(physicsON25P3V34.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2"],"both October/November Paper 3 variant 34 questions are mapped exactly once");
+assert.ok(physicsON25P3V34.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_34.pdf"),"October/November Paper 3 variant 34 uses topic-level mapping and exact QP source");
+assert.ok(physicsON25P3V34.find(r=>r.question==="1").topicIds.includes("9702-p3-2.3")&&physicsON25P3V34.find(r=>r.question==="1").topicIds.includes("9702-p3-3.1"),"October/November Paper 3 variant 34 Q1 includes graph skills");
+assert.ok(physicsON25P3V34.find(r=>r.question==="2").topicIds.includes("9702-p3-3.3")&&!physicsON25P3V34.find(r=>r.question==="2").topicIds.includes("9702-p3-3.4"),"October/November Paper 3 variant 34 Q2 includes uncertainty without evaluation");
+
+
+
+
+
+
+
+
+
+
+
+
+// October/November 2025 Physics Paper 3 variants 35–38: both printed practical questions mapped.
+for(const component of ["35","36","37","38"]){
+ const records=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.year==="25"&&r.session==="w"&&r.component===component);
+ assert.equal(records.length,2,"9702/"+component+"/O/N/25 has two mapped practical questions");
+ assert.deepEqual(records.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2"],"9702/"+component+"/O/N/25 maps Q1 and Q2 exactly once");
+ assert.ok(records.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_"+component+".pdf"),"9702/"+component+"/O/N/25 uses topic-level mapping and exact QP source");
+ assert.ok(records.find(r=>r.question==="1").topicIds.includes("9702-p3-2.3")&&records.find(r=>r.question==="1").topicIds.includes("9702-p3-3.1"),"9702/"+component+"/O/N/25 Q1 includes graph construction and interpretation");
+ assert.ok(records.find(r=>r.question==="2").topicIds.includes("9702-p3-3.3")&&records.find(r=>r.question==="2").topicIds.includes("9702-p3-3.4"),"9702/"+component+"/O/N/25 Q2 includes uncertainty and evaluation");
+}
+
 assert.equal(Object.keys(paperIds).length,3,"component mapping covers all three subjects");
 for(const [sk,papersForSubject] of Object.entries(paperIds)){
  for(const [pid,components] of Object.entries(papersForSubject)){
@@ -69,4 +369,7 @@ for(const [sk,papersForSubject] of Object.entries(paperIds)){
  }
 }
 const bySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
+assert.equal(bySubject.physics,560,"Physics map total is 560");
+assert.equal(bySubject.maths,187,"Maths map total is 187");
+assert.equal(bySubject.cs,55,"Computer Science map total is 55");
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");

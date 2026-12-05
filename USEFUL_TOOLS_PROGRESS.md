@@ -181,3 +181,1141 @@ Validation result — 6 December 2026:
 - Latest Topical Navigator Playwright suite passed on code commit `36c600c66874aedc410d79ccc4175b5f808c3fef` (workflow run `47563958568`). It checks direct Physics Paper 1/2/3 selection, paper-specific verified question matches and full-paper archive, exact matching PDF URLs, correct results context labels, the shared AS syllabus routing for P1/P2, and that no Question Type control exists.
 - Full Useful Tools regression workflow completed successfully. Maths and Computer Science paper selection tests also passed; Workload Manager and Study Timer browser suites passed.
 - Paper 1 question mappings are retained where they exist; Paper 3 does not display fabricated question-level matches. The question-bank expansion is not started and remains pending user confirmation.
+
+
+## Question Vault expansion checkpoint — 6 December 2026
+
+Active work is on draft PR #34, branch `vault/2025-yearly-expansion` (base `main`): https://github.com/jalal2431/StudyHub/pull/34. Do not merge or deploy without explicit user approval.
+
+### Scope and sequencing
+- User approved a year-by-year Question Vault expansion: complete 2025 across Maths P1/P4, Physics P1/P2/P3 and Computer Science P1/P2 before starting 2024.
+- Within each year, reconcile every session, component and variant; record missing/unavailable variants explicitly.
+- A question mapping is only "verified" after the exact printed QP and matching MS are checked, question numbering is confirmed, and topic classification is traceable. Catalogue URL-shape tests alone do not establish PDF validity.
+- Keep the question map separate from the paper catalogue. Physics P3 needs practical-skill tags, not forced theory-topic mappings.
+
+### Completed on PR #34
+- Added `question-vault/2025-audit.md` with the initial component inventory, evidence rules, endpoint spot-checks, baseline gaps and per-year checklist.
+- Added 31 new Maths P1 question references for May/June 2025:
+  - 9709/11: Q1–Q10 (10)
+  - 9709/13: Q1–Q11 (11)
+  - 9709/15: Q1–Q10 (10)
+- For those three components, matching QP/MS PDFs were opened and printed covers checked. Topic classifications are recorded in the audit.
+- Existing 9709/12 mappings were retained; they have not yet been independently re-audited as part of this expansion.
+- Map tests now assert the exact question-number sets and source QP URLs for the three new variants.
+- The overall default Maths P1 browser expectation was updated from 53 to 84 mapped results, and that assertion passed in workflow run 47565892078.
+
+### Latest validation state
+- Workflow run 47565892078 failed later in `topical-browser-tests.js`, not in the new question-map assertions. The failing stale assertion expects only 11 Maths M/J/25 P1 results; with /11, /12, /13 and /15 present, the correct aggregate should be 42 (10 + 11 + existing /12 mapping + 10). Update the browser test to assert all four component codes and 42 total, then rerun the full workflow.
+- Other browser checks preceding that assertion passed, including Physics P1/P2/P3 routing, archive filtering, exact QP opening and no fabricated Paper 3 question matches.
+- The most recent branch commit at this checkpoint is `098f495daa31f9717bd9a995adf9ee689f050239`; it changed the default Maths P1 result expectation. The current follow-up must fix the second stale M/J count assertion before continuing paper expansion.
+
+### Immediate next actions (resume here)
+1. Fix the stale M/J Maths P1 browser assertions around lines 102–106 of `useful-tools/topical-navigator/topical-browser-tests.js`: M/J total 42; assert that /11, /12, /13 and /15 are represented; after selecting M/J, assert the /12 reference and 42 total. Keep the October/November /12-only assertion at 10 if still accurate.
+2. Push the fix and wait for the full Useful Tools workflow to finish. Inspect logs for any subsequent stale assertions; update tests only when the new expected behaviour is grounded in the actual data.
+3. Continue Maths P1 audit with February/March 9709/12 and October/November 9709/11, /12, /13, /15. Verify each exact QP/MS and map all printed questions, checking the retained /12 mapping rather than blindly duplicating it.
+4. Then complete Maths P4 for all 2025 sessions/components; continue Physics P1/P2/P3 and CS P1/P2.
+5. Update this file and `question-vault/2025-audit.md` after each meaningful verified batch, recording commit SHA, sources, tested endpoints, question counts, unresolved issues and the exact next component.
+
+### Useful verified discovery references for the next Maths P1 batch
+- February/March 2025 component inventory lists 9709/12: https://www.grademax.org/past-papers/cambridge-a-level-mathematics/2025/feb-mar
+- February/March 9709/12 QP/MS identity and 11-question count: https://educateachange.com/past-papers/paper/57175/mathematics-9709-2025-february-march-question-paper-12/
+- October/November 2025 P1 variants 11, 12, 13 and 15 with QP/MS pairs: https://www.papermunch.org/cambridge/a-level/mathematics-9709/oct-nov-2025/
+- October/November P1 inventory independently corroborated: https://cambridgepapers.net/cambridge-as-a-level-mathematics-9709-pure-mathematics-1-past-papers
+- These are discovery references only. Open the exact PDFs and inspect covers/questions before adding mappings.
+
+### Session handover rule
+Always read this checkpoint and the 2025 audit before resuming. Do not repeat completed 9709/11, /13 or /15 M/J/25 mapping work. Resume at the stale browser assertion fix, then proceed to 9709/12 F/M/25.
+
+
+## Question Vault checkpoint — 6 December 2026 (supersedes prior resume point)
+
+Current PR: #34, draft, branch `vault/2025-yearly-expansion`, base `main`: https://github.com/jalal2431/StudyHub/pull/34. Keep it unmerged and undeployed pending user approval.
+
+### What is now complete
+- 9709/11 M/J/25: 10/10 question mappings added, exact QP/MS covers checked.
+- 9709/13 M/J/25: 11/11 mappings added, exact QP/MS covers checked.
+- 9709/15 M/J/25: 10/10 mappings added, exact QP/MS covers checked.
+- 9709/12 F/M/25: the repository already had an 11-question mapping. Re-audited it against the exact printed QP and matching MS, corrected Q1 from coordinate geometry to quadratics, corrected Q10 to include differentiation as well as integration, and replaced the generic source link with the exact direct QP PDF URL. Do not add another block for this component.
+- 9709/11 O/N/25: 11/11 mappings added from the exact QP; matching MS and covers checked.
+- Audit file records the paper identity, exact QP/MS URLs and topic classification for the new/re-audited papers.
+- M/J 2025 Maths P1 now has 42 mapped questions across variants 11, 12, 13 and 15. O/N 2025 Maths P1 currently has 21 mapped questions across variants 11 and 12 (the /12 map is pre-existing and not yet re-audited). F/M 2025 /12 has 11 mapped questions.
+
+### Duplicate prevention / validation correction
+- An intermediate commit accidentally appended a duplicate F/M /12 map; the workflow correctly failed on the duplicate-key assertion. That duplicate block was removed. The pre-existing F/M /12 block was edited in place instead.
+- Current expected topical map totals after the deduplication: 363 records overall (Physics 217, Maths 109, CS 37).
+- Default Maths P1 browser result expectation is 95 across currently mapped sessions/years. M/J 2025 is 42; O/N 2025 is 21.
+- Browser test expectations were updated for those counts and exact variant presence. The map tests assert the exact 11-question sets and source URLs for F/M /12 and O/N /11.
+- Latest branch HEAD at this checkpoint: `4f2a513172079f52538048d04d048e7d219d39e3`. Workflow run `47566360263` was in progress on the preceding map commit `c95f9d95096ed98ae4864b4752d26c4cac421ee9`; the latest commits may have newer pending/cancelled runs. Check Actions by branch HEAD before declaring validation passed.
+
+### Exact next actions
+1. Check the latest Actions run for branch HEAD `4f2a513172079f52538048d04d048e7d219d39e3`. If the run on `c95f9d95096ed98ae4864b4752d26c4cac421ee9` completed, inspect its logs; it may predate the last test expectation updates. Do not claim a clean run until the latest HEAD passes.
+2. Re-audit existing 9709/12 M/J/25 and 9709/12 O/N/25 maps against their exact printed QPs/MSs. Do not duplicate them. Confirm question counts, fix incorrect topic IDs and replace non-direct source links with exact QP URLs if needed.
+3. Map 9709/13 and 9709/15 O/N/25 (each exact QP/MS pair, every printed question) and update exact tests. Then complete Maths P4 2025 before moving to Physics and CS.
+4. Continue the 2025 inventory, link checks and component coverage as documented in `question-vault/2025-audit.md`.
+5. Update this file and the audit after each verified batch. At each checkpoint record exact branch HEAD, tests and exact next component. Never redo 9709/11, /13, /15 M/J/25 or /11 O/N/25 mapping work.
+
+### Evidence URLs for current completed batch
+- 9709/12 F/M/25 QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m25_qp_12.pdf
+- 9709/12 F/M/25 MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m25_ms_12.pdf
+- 9709/11 O/N/25 QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_11.pdf
+- 9709/11 O/N/25 MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_ms_11.pdf
+
+
+## Question Vault checkpoint — 6 December 2026 (latest handover)
+
+Current work remains in draft PR #34 on `vault/2025-yearly-expansion`: https://github.com/jalal2431/StudyHub/pull/34. It is not merged or deployed. User explicitly asked that this file be kept current so a fresh context can resume without repeating completed work.
+
+### Verified Maths P1 2025 coverage so far
+- May/June:
+  - 9709/11: 10/10 questions newly mapped.
+  - 9709/12: 11/11 existing questions re-audited; exact source URL replaced with direct QP PDF.
+  - 9709/13: 11/11 questions newly mapped.
+  - 9709/15: 10/10 questions newly mapped.
+  - Aggregate: 42 mapped questions across all four listed variants.
+- February/March:
+  - 9709/12: 11/11 existing questions re-audited; corrected Q1 topic from coordinate geometry to quadratics and Q10 to include differentiation plus integration; exact source URL replaced with direct QP PDF. Do not add a duplicate mapping block.
+- October/November:
+  - 9709/11: 11/11 questions newly mapped.
+  - 9709/12: 10/10 existing questions re-audited; exact source URL replaced with direct QP PDF.
+  - 9709/13: 11/11 questions newly mapped.
+  - Aggregate: 32 mapped questions across variants 11, 12 and 13.
+  - 9709/15 remains the next outstanding Maths P1 component.
+
+### Exact PDF evidence
+For all newly mapped or re-audited Maths P1 components listed above, the exact QP and matching MS PDFs were opened; both covers confirmed the matching 9709 component and exam session. The printed QP question counts were checked. The audit document records exact QP/MS links and topic classifications:
+- `question-vault/2025-audit.md`
+- Exact paper links are recorded there for /11, /12, /13, /15 M/J; /12 F/M; /11, /12, /13 O/N.
+- Never treat an external index or generated catalogue URL as proof that an exact PDF was opened.
+
+### Current code and regression totals
+- Current expected question-map total: 374 (Physics 217, Maths 120, CS 37).
+- Default Maths P1 browser expected result count: 106 across mapped sessions/years.
+- M/J 2025 Maths P1 browser result count: 42.
+- O/N 2025 Maths P1 browser result count: 32 across /11, /12 and /13.
+- Exact map tests exist for the newly mapped/re-audited variants: F/M /12, M/J /11, /12, /13, /15, O/N /11, /12, /13. These assert complete question-number sequences and direct QP source URLs.
+- Latest branch HEAD at this checkpoint: `db96d14c2600707335a2ae0a4bb8f11692d42476`.
+- Workflow run `47566542113` is currently in progress on code commit `72580b0bbf9210b0bad406006a69dc4fd71fc84e`, immediately before the latest audit-doc-only commit. Wait for its result and inspect logs. If a new workflow run is not triggered for the doc-only commit, the code validation still applies to the same code files; do not overstate the exact tested HEAD.
+
+### Immediate resume point
+1. Finish checking run `47566542113` and fix any remaining test failures before adding further map records.
+2. Complete 9709/15 O/N/25: open exact QP and matching MS, check covers and all printed questions, add topic-level records, exact map assertions, and update browser counts. This should bring O/N Maths P1 to 43 results and default Maths P1 to 117.
+3. Then complete Maths P4 / Mechanics 1 for F/M, M/J and O/N 2025, all inventory variants. After that continue Physics P1/P2/P3 and CS P1/P2.
+4. Keep 2025 as the active year until all subjects/components/sessions/variants and endpoint checks are reconciled. Do not begin 2024 yet.
+5. Update this file and the audit after each meaningful verified batch. Include the new commit SHA, current map counts, latest workflow status, and exact next paper.
+
+### Important deduplication guard
+- F/M /12 and M/J /12 and O/N /12 were already present before this expansion. Their existing records have been audited and corrected in place; do not append new blocks for them.
+- A duplicate F/M /12 block was briefly introduced and then removed after the duplicate-map test caught it. The current map has one record per question key.
+- Do not repeat the completed /11, /13 or /15 M/J mappings, or /11 O/N and /13 O/N mappings.
+
+
+## Question Vault checkpoint — 6 December 2026 (Maths P1 2025 complete)
+
+Current PR #34 remains a draft on `vault/2025-yearly-expansion`: https://github.com/jalal2431/StudyHub/pull/34. No merge or deployment.
+
+### Maths P1 2025 — completed coverage
+All listed variants for Maths P1 in the 2025 audit inventory now have a question-level mapping:
+- F/M 2025: 9709/12 — 11 questions, existing map re-audited and corrected in place.
+- M/J 2025: 9709/11 — 10; 9709/12 — 11, existing map re-audited; 9709/13 — 11; 9709/15 — 10.
+- O/N 2025: 9709/11 — 11; 9709/12 — 10, existing map re-audited; 9709/13 — 11; 9709/15 — 11.
+- Every listed QP and matching MS cover checked. Exact direct QP links and topic assignments are in `question-vault/2025-audit.md`.
+- No duplicate question records; pre-existing /12 maps were edited in place rather than duplicated.
+
+### Current code/test totals
+- Question map: 385 records total — Physics 217, Maths 131, CS 37.
+- Default Maths P1 browser result count expected: 117.
+- M/J 2025 Maths P1: 42 mapped questions.
+- O/N 2025 Maths P1: 43 mapped questions across /11, /12, /13, /15.
+- Exact question-sequence/source URL assertions now cover the completed 2025 Maths P1 components.
+- Latest branch HEAD: `b30b7b141dc6600c334cfb625962e7213cb7171f` (latest code commit is `57b0aa5ff5d2592d287dd9c1366af581f135d001`; audit doc update followed).
+- Latest workflow run `47566654975` is pending for code commit `57b0aa5ff5d2592d287dd9c1366af581f135d001`. Earlier runs were cancelled by subsequent commits; do not call them failures. Check the latest run before declaring success.
+
+### Exact resume point — next stage
+1. Wait for workflow run `47566654975`; inspect the full browser tests and fix any failures before continuing.
+2. Start Maths P4 / Mechanics 1 for 2025. Audit February/March, May/June, October/November variants from the component inventory in `question-vault/2025-audit.md`. For each, verify exact QP/MS covers, question counts and topic assignments; check whether existing maps need correction before adding.
+3. After Maths P4, complete Physics P1, P2 and P3 (P3 uses practical-skill tags), then Computer Science P1/P2.
+4. Do not start 2024 until all 2025 sessions/components/variants have been reconciled.
+5. Update this file and the audit after each batch. Never redo the completed Maths P1 mappings above.
+
+### Maths P1 mapping record details
+- /11, /13, /15 M/J and /11, /13, /15 O/N are new map blocks; exact question numbers and topics were read from each printed QP.
+- /12 F/M was pre-existing. The old mapping had Q1 incorrectly assigned to coordinate geometry and Q10 missing differentiation; both were corrected. Its source now points to the exact QP PDF.
+- /12 M/J and /12 O/N were pre-existing. Their 11- and 10-question maps were checked against the printed QPs and matching MS covers; exact direct QP source URLs replaced the generic paperstreak links.
+- The temporary duplicate /12 F/M block introduced during work was removed; the duplicate-key regression passed in the subsequent map validation.
+
+
+## Question Vault checkpoint — 6 December 2026 (Maths P4 started)
+
+Current work remains in draft PR #34, branch `vault/2025-yearly-expansion`; do not merge or deploy.
+
+### Maths P4 / Mechanics 2025 — completed first batch
+- 9709/42 F/M/25: all 7 questions mapped after opening exact QP and matching MS; both covers confirm the February/March 2025 component.
+- 9709/42 M/J/25: all 7 existing questions re-audited after opening exact QP and matching MS; both covers confirm the May/June 2025 component. Updated Q2 to include both momentum and energy/work/power, and replaced generic source with exact direct QP URL.
+- Mechanics topic IDs from the syllabus:
+  - 4.1 Forces and equilibrium
+  - 4.2 Kinematics of motion in a straight line
+  - 4.3 Momentum
+  - 4.4 Newton's laws of motion
+  - 4.5 Energy, work and power
+- Exact component evidence and topic classifications are in `question-vault/2025-audit.md`.
+
+### Current code/test totals
+- Question map: 392 records total — Physics 217, Maths 138, CS 37.
+- Maths P1 2025 is fully mapped for all listed variants (see prior checkpoint).
+- Maths P4 now has question-level mappings for 9709/42 F/M and M/J 2025; all other 2025 variants remain to be audited/mapped.
+- Exact map tests assert 7 question numbers and direct QP source for both /42 variants. Browser test now switches the Mechanics selector to F/M/25 and checks the 7 results.
+- Latest branch HEAD: `a76da7d5408bfa929cd96bdba6ff36ece08665cb`; latest code commit: `85a3b65e7dfc785b1be5991b0767659bd93c3d33`.
+- Workflow run `47566779117` is in progress for code commit `85a3b65e7dfc785b1be5991b0767659bd93c3d33`; subsequent audit-only commit does not alter tested code. Inspect the run before declaring validation passed.
+
+### Exact next actions
+1. Check run `47566779117` and inspect the Topical Navigator browser tests. Fix any failure before adding more Mechanics mappings.
+2. Continue Maths P4: M/J variants 9709/41, /43, /45; O/N variants /41, /42, /43, /45. The current inventory is in `question-vault/2025-audit.md`.
+3. For every variant, open exact QP and matching MS, verify printed component/session, count all numbered questions, map to one or more of the five Mechanics topic IDs, and add exact question-sequence/source assertions. Re-audit any existing map blocks in place.
+4. Complete Physics P1/P2/P3 and CS P1/P2 only after Maths P4 2025 is reconciled. Do not start 2024 before the full 2025 scope is complete.
+5. Update this progress file and the audit after each verified batch with commit SHA, counts, CI status and exact next variant.
+
+### Do not repeat completed work
+- Maths P1 all listed 2025 components are complete.
+- Maths P4 9709/42 F/M/25 and M/J/25 are complete. Do not append duplicates; update existing entries if corrections are needed.
+
+
+## Question Vault checkpoint — 6 December 2026 (Maths P4 May/June completed)
+
+Current PR #34 remains draft and unmerged: https://github.com/jalal2431/StudyHub/pull/34.
+
+### Verified Maths P4 / Mechanics 2025 coverage
+- F/M 2025: 9709/42 — 7 questions mapped; exact QP/MS covers checked.
+- M/J 2025:
+  - 9709/41 — 7 questions newly mapped.
+  - 9709/42 — 7 questions re-audited in place; Q2 now includes momentum and energy/work/power.
+  - 9709/43 — 7 questions newly mapped.
+  - 9709/45 — 7 questions newly mapped.
+  - Aggregate: 28 questions across all four listed May/June variants.
+- For each listed component above, exact QP and matching MS PDFs were opened and both covers checked. Exact QP source URLs and per-question topic classifications are in `question-vault/2025-audit.md`.
+- Mechanics topic IDs:
+  - 4.1 Forces and equilibrium
+  - 4.2 Kinematics of motion in a straight line
+  - 4.3 Momentum
+  - 4.4 Newton's laws of motion
+  - 4.5 Energy, work and power
+
+### Current code/test totals
+- Question map: 413 records total — Physics 217, Maths 159, CS 37.
+- Maths P1 2025 remains complete: all listed variants mapped (see earlier checkpoint).
+- Maths P4 2025 currently mapped for F/M /42 and M/J /41, /42, /43, /45.
+- Map tests assert seven question numbers and exact QP URL for the newly mapped /41, /43, /45 M/J components, as well as /42 F/M and /42 M/J.
+- Browser test expects 28 M/J Mechanics results and separately switches to F/M /42, expecting seven results.
+- Latest branch HEAD at this checkpoint: `7bc55e91d59f372886542fe9316d3ef6ad93f2e1`; latest code commit: `d72cfa698db5d11427cad8afa81695476b4a8418`.
+- Workflow run `47566883980` was triggered for code commit `d72cfa698db5d11427cad8afa81695476b4a8418`; at the time of this note its job log showed checkout only and subsequent test steps had not run yet. Check final status before claiming validation.
+
+### Exact resume point
+1. Re-check workflow run `47566883980`; if cancelled, use the latest run for branch HEAD and wait for a complete result.
+2. Continue Maths P4 O/N/25 variants 9709/41, /42, /43, /45. Verify exact QP/MS and all question numbers, then add map/test/audit entries.
+3. Once Maths P4 is complete, continue Physics P1/P2/P3 and Computer Science P1/P2. Do not begin 2024 until all 2025 work is reconciled.
+4. Keep updating this file and the audit after each verified batch. Do not redo any Maths P1 2025 mappings or the Mechanics F/M /42 and M/J /41, /42, /43, /45 mappings.
+
+
+## Question Vault checkpoint — 6 December 2026 (Maths P4 2025 complete)
+
+Current PR #34 remains draft, unmerged and undeployed: https://github.com/jalal2431/StudyHub/pull/34.
+
+### Verified 2025 Maths coverage
+**Maths P1 — complete for all listed 2025 sessions/variants**
+- F/M /12: 11 questions, existing map re-audited and corrected in place.
+- M/J /11, /12, /13, /15: 10, 11, 11, 10 questions respectively.
+- O/N /11, /12, /13, /15: 11, 10, 11, 11 questions respectively.
+- All exact QP/MS covers checked. See the earlier P1 checkpoint and `question-vault/2025-audit.md`.
+
+**Maths P4 / Mechanics 1 — complete for all listed 2025 sessions/variants**
+- F/M /42: 7 questions.
+- M/J /41, /42, /43, /45: 7 questions each.
+- O/N /41: 8 questions; /42: 7; /43: 7; /45: 6.
+- All exact QP/MS covers checked and printed question counts verified. Each question mapped to the five Mechanics syllabus topics (4.1 forces/equilibrium, 4.2 kinematics, 4.3 momentum, 4.4 Newton's laws, 4.5 energy/work/power).
+- Existing M/J /42 map was re-audited and corrected in place (Q2 also covers energy/work/power); no duplicate added.
+- Detailed classifications and direct QP/MS URLs are recorded in `question-vault/2025-audit.md`.
+
+### Current code/test totals
+- Question map: 441 records total — Physics 217, Maths 187, CS 37.
+- Maths P1: 385 mapped references; Maths P4: 63 mapped references.
+- Exact map tests cover all newly added or re-audited 2025 Maths P1/P4 components, with full question-number sequences and direct QP source URL assertions.
+- Browser tests expect 28 M/J and 28 O/N Mechanics results, and 7 F/M Mechanics results.
+- Latest branch HEAD: `6a5db1d5e97797c9d80609f6b7dbfb169ca768e9`.
+- Latest code commit: `6486c92c38b7df4731f3306daeee11c3100553c3`.
+- Workflow run `47567015594` is pending for the latest code commit. Previous runs were cancelled due subsequent branch commits; do not label them failures. Wait for this run and inspect the complete Topical Navigator browser acceptance tests before declaring validation.
+
+### Exact next actions
+1. Check run `47567015594`. Fix any test failures and wait for a clean full workflow on the latest code.
+2. Begin Physics 2025: audit P1, P2 and P3 for F/M, M/J and O/N, all inventory variants. Verify exact QP/MS covers and question counts. Physics P3 must use practical-skill tags (not forced theory-topic IDs).
+3. After Physics, complete Computer Science P1 and P2 across the 2025 sessions/variants.
+4. Only after all 2025 subjects/papers/sessions/variants are reconciled, start 2024.
+5. Keep this progress file and `question-vault/2025-audit.md` current after each batch with exact next task, commit SHA, test status and map counts.
+
+### Do not repeat completed work
+- Maths P1 2025 is complete for the inventory variants above.
+- Maths P4 2025 is complete for the inventory variants above.
+- Do not append duplicate question-map blocks for existing /12 P1 or /42 P4 components; correct them in place if needed.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P1 started)
+
+Current PR #34 remains draft and unmerged: https://github.com/jalal2431/StudyHub/pull/34.
+
+### Physics P1 2025 completed components
+- 9702/12 F/M/25: 40/40 MCQs mapped to AS chapters 1–11; exact QP/MS covers checked.
+- 9702/11 M/J/25: 40/40 MCQs mapped to AS chapters 1–11; exact QP/MS covers checked.
+- Each component is chapter-level (not subtopic-level), consistent with existing Physics P1/P2 data. Exact direct QP URL is stored as source and in the audit.
+- Physics chapter mapping: 1 physical quantities/units; 2 kinematics; 3 dynamics; 4 forces/density/pressure; 5 work/energy/power; 6 deformation of solids; 7 waves; 8 superposition; 9 electricity; 10 D.C. circuits; 11 particle physics.
+- F/M /12 assignments are recorded in the audit by question ranges; M/J /11 assignments are similarly recorded.
+
+### Current code/test totals
+- Question map: 521 records — Physics 297, Maths 187, CS 37.
+- Physics P1 map tests assert all 40 question numbers and exact QP URLs for F/M /12 and M/J /11.
+- Browser regression checks the F/M /12 measurement questions and both M/J variants /11 and /12.
+- Latest branch HEAD: `7f4b8dad9e4b62c402c24c486a4cce36c798df77`.
+- Latest code commit: `1a92a4fe24d5d4bd2bfc5aaf617fc891f1c4fe98`.
+- Workflow run `47567282524` is in progress on that code commit; later audit-only commit `7f4b8dad9e4b62c402c24c486a4cce36c798df77` followed. Earlier failure on commit `38744d654ad84c3992eb80f83f123ddcda50542d` was the stale total assertion (481 vs 441) before the updated test file. Check the current run and its logs before claiming success.
+
+### Exact next actions
+1. Check workflow run `47567282524` and inspect full tests.
+2. Continue Physics P1: map M/J /13 and /14, O/N /11, /12, /13, /14. Re-audit existing M/J /12 and O/N /12 mappings in place rather than duplicating.
+3. Then complete Physics P2 variants for F/M, M/J and O/N. Physics P3 must use practical-skill tags (measurement, graphing, uncertainty, analysis, planning) rather than theory chapters.
+4. Complete Computer Science P1/P2 2025 only after Physics.
+5. Keep 2025 as the active year until all sessions/variants/components are reconciled; then start 2024.
+6. Update this file and the audit after each verified batch, including exact commit SHA, CI state, totals and next component.
+
+### Do not repeat completed work
+- All listed 2025 Maths P1/P4 components are complete.
+- Physics P1 F/M /12 and M/J /11 are complete.
+- Do not add duplicate records for any existing Physics M/J /12 or O/N /12 mapping; audit and correct those in place.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P1 May/June variant 13 added)
+
+Current PR #34 remains draft, unmerged and undeployed.
+
+### Newly verified Physics P1 components
+- 9702/12 F/M/25: 40 MCQs mapped; exact QP/MS covers checked.
+- 9702/11 M/J/25: 40 MCQs mapped; exact QP/MS covers checked.
+- 9702/13 M/J/25: 40 MCQs mapped; exact QP/MS covers checked.
+- All three use chapter-level mapping (not subtopic-level), consistent with the existing Physics P1/P2 design. Exact direct QP sources are stored on each record.
+- Audit file records the question-range-to-chapter mapping and exact QP/MS links.
+
+### Current code/test totals
+- Question map: 561 records — Physics 337, Maths 187, CS 37.
+- Physics P1 exact tests assert Q1–Q40 and direct QP URL for F/M /12, M/J /11 and M/J /13.
+- Browser regression now expects 11 mapped chapter-1 questions across M/J variants /11, /12 and /13, and still checks F/M /12 chapter-1 questions.
+- Latest branch HEAD: `6b4afb4d5161f8d809f114ab4f77035cad64e77f`.
+- Latest code commit: `e73eabd00dec44b1cb7f13b4c710c4f30d2c78e6`.
+- Workflow run `47567365623` is in progress on the latest code commit; the latest audit-doc commit followed. Previous runs were cancelled by later commits, and the earlier failure was the old map-count assertion before tests were updated. Inspect this run before claiming validation passed.
+
+### Exact next actions
+1. Check workflow run `47567365623` and inspect its complete test logs.
+2. Continue Physics P1 M/J/25: map 9702/14 (40 questions), and re-audit existing 9702/12 M/J/25 in place.
+3. Then audit Physics P1 O/N/25 variants 11–14, including existing /12, and ensure all F/M/M/J/O/N inventory entries are complete.
+4. Continue Physics P2 and P3. P3 must use practical-skill tags rather than theory chapter IDs.
+5. Finish CS P1/P2 2025 only after Physics.
+6. Do not start 2024 until all 2025 components are reconciled. Keep this file and the audit updated after every batch.
+
+### Do not repeat completed work
+- Maths P1/P4 2025 are complete for all listed variants.
+- Physics P1 F/M /12, M/J /11 and M/J /13 are complete.
+- Existing Physics M/J /12 and O/N /12 are still to be audited in place; do not append duplicates.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P1 May/June variants complete)
+
+Current PR #34 remains draft, unmerged and undeployed.
+
+### Verified Physics P1 2025 components
+- F/M /12: 40 questions.
+- M/J /11: 40 questions.
+- M/J /13: 40 questions.
+- M/J /14: 40 questions.
+- Exact QP and matching MS covers checked for each; every printed question mapped to the appropriate AS chapter.
+- The existing M/J /12 and O/N /12 map records have not yet been independently re-audited; do not append duplicate records for them.
+- Full per-paper chapter groupings and direct QP/MS URLs are in `question-vault/2025-audit.md`.
+
+### Current code/test totals
+- Question map: 601 records — Physics 377, Maths 187, CS 37.
+- Exact map tests assert Q1–Q40 and exact QP source for Physics P1 F/M /12, M/J /11, /13 and /14.
+- Browser checks the chapter-1 result sets for all four May/June variants and the February/March /12 paper.
+- Latest branch HEAD: `20b2596f96206787e6b0b9c692e1e55684374a96`.
+- Latest code commit: `72067f4458e714091981c8c3a3dc684852da08e3`.
+- Workflow run `47567446545` is in progress for the latest code commit. The subsequent audit-doc-only commit does not change tested code. Earlier runs were cancelled by later commits; inspect the current run before claiming success.
+
+### Exact next actions
+1. Check run `47567446545` and inspect full map/browser test logs.
+2. Re-audit existing 9702/12 M/J/25 and O/N/25 mappings against exact QP/MS covers, correct them in place and set direct QP source URLs.
+3. Complete Physics P1 O/N/25 variants 11, 12, 13 and 14; F/M /12 is already complete.
+4. Then complete Physics P2 across F/M, M/J and O/N. Physics P3 requires a practical-skill taxonomy (measurement, graphing, uncertainty, analysis, planning), not theory chapters.
+5. Finish CS P1/P2 2025 only after Physics. Do not start 2024 until all 2025 scope is reconciled.
+6. Update this file and the audit after each verified batch with commit SHA, test state, exact coverage and next paper.
+
+### Do not repeat completed work
+- Maths P1 and P4 2025 are complete for the inventory variants.
+- Physics P1 F/M /12 and M/J /11, /13, /14 are complete.
+- Existing Physics /12 M/J and O/N maps are to be audited in place, not duplicated.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P1 O/N variant 11 added)
+
+Current PR #34 remains draft and unmerged.
+
+### Verified Physics P1 2025 components
+- F/M /12: 40 questions.
+- M/J /11, /13, /14: 40 questions each.
+- O/N /11: 40 questions.
+- Exact QP and matching MS covers checked for every listed component. Each question is mapped at chapter level, with exact direct QP URLs.
+- Physics P1 O/N /11 chapter mapping:
+  - Q1–3 chapter 1; Q4 chapter 4; Q5–7 chapter 2; Q8–12 chapter 3; Q13–16 chapter 4; Q17–19 chapter 5; Q20–23 chapter 6; Q24–27 chapter 7; Q28–30 chapter 8; Q31, Q33, Q36 chapter 9; Q32, Q38–40 chapter 11; Q34–35, Q37 chapter 10.
+- The existing O/N /12 chapter map already includes Q1–Q40 but still needs exact QP/MS re-audit; the browser check for O/N chapter 1 expects six results from /11 and /12.
+
+### Current code/test totals
+- Question map: 641 records — Physics 417, Maths 187, CS 37.
+- Exact map tests assert Q1–Q40 and exact QP source for Physics P1 F/M /12, M/J /11, /13, /14 and O/N /11.
+- Browser test checks O/N /11 and existing /12 chapter-1 references together.
+- Latest branch HEAD: `07b18567f1e62f42709a5b1a53c820a771d0e482`.
+- Latest code commit: `68dcb5ad9a3fa7b18df08c9ee85dce1d8ba018d9`.
+- Workflow run `47567561603` is in progress for the latest code commit. The latest audit-doc commit followed; inspect the run before claiming validation passed.
+
+### Exact next actions
+1. Check run `47567561603` and inspect map/browser logs.
+2. Continue Physics P1 O/N /13 and /14; audit existing M/J /12 and O/N /12 in place (do not duplicate).
+3. Then finish Physics P2 F/M, M/J, O/N variants; Physics P3 requires practical-skill tags.
+4. Complete CS P1/P2 2025 after Physics; do not start 2024 until the full 2025 inventory is reconciled.
+5. Keep updating this file and the audit after every batch with exact code SHA, run status, totals and next variant.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P1 O/N variants 13 and 14 added)
+
+Current PR #34 remains draft, unmerged and undeployed.
+
+### Verified Physics P1 2025 components
+- F/M /12: 40 questions.
+- M/J /11, /13, /14: 40 questions each.
+- O/N /11, /13, /14: 40 questions each.
+- Exact QP/MS covers checked for each. All 40 printed questions mapped to Physics AS chapter IDs. O/N /13 was checked against its own QP; its question-topic sequence matches /11, so the same chapter assignments were used with a separate exact source URL.
+- Existing M/J /12 and O/N /12 mappings remain in the repository but have not yet been independently re-audited; update them in place, never duplicate them.
+- Full question-grouping details and exact QP/MS URLs are in `question-vault/2025-audit.md`.
+
+### Current code/test totals
+- Question map: 721 records — Physics 497, Maths 187, CS 37.
+- Exact map tests assert Q1–Q40 and exact QP source URLs for Physics P1 F/M /12, M/J /11, /13, /14, O/N /11, /13 and /14.
+- Browser test checks O/N chapter-1 results across /11, /12, /13 and /14.
+- Latest branch HEAD: `1426afe0681136769978aeb879ab9b15b076e6b6`.
+- Latest code commit: `c468ec695522aff4992e61f1302b31d2df220536`.
+- Workflow run `47567666452` is in progress on that code commit; the latest audit-only commit followed. Earlier runs were cancelled by later commits; inspect the current run before claiming success.
+
+### Exact next actions
+1. Check workflow run `47567666452` and inspect full map/browser logs.
+2. Re-audit existing Physics P1 9702/12 M/J/25 and O/N/25 records against exact QP/MS covers; correct source URLs and any chapter assignments in place.
+3. Physics P1 then becomes complete for F/M, M/J and O/N listed variants.
+4. Continue Physics P2 F/M /22, M/J /21–/24 and O/N /21–/24; audit existing mappings in place.
+5. Continue Physics P3 with practical-skill tags (measurement, graphing, uncertainty, analysis, planning), not theory chapters.
+6. Finish CS P1/P2 2025 after Physics; do not start 2024 until all 2025 components are reconciled.
+7. Update this file and the audit after each batch with exact code SHA, workflow status, totals and next component.
+
+### Do not repeat completed work
+- All listed 2025 Maths P1/P4 components are complete.
+- Physics P1 F/M /12, M/J /11, /13, /14, O/N /11, /13, /14 are complete.
+- Existing Physics P1 M/J /12 and O/N /12 are to be audited in place, not duplicated.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P1 2025 complete)
+
+Current PR #34 remains draft, unmerged and undeployed.
+
+### Physics P1 — all listed 2025 variants complete
+- F/M /12: 40 questions.
+- M/J /11, /12, /13, /14: 40 questions each.
+- O/N /11, /12, /13, /14: 40 questions each.
+- Exact QP covers checked for all components; exact matching MS covers checked. For O/N /12, the Cambridge-hosted MS URL was unreadable in the browser, so a matching mirror copy was opened and its 9702/12 O/N/25 cover and 40-answer sequence checked.
+- Existing M/J /12 and O/N /12 mappings were audited in place and corrected:
+  - M/J /12: Q3 density changed to chapter 4; Q5 radio-wave ranging changed to chapter 7.
+  - O/N /12: Q1 weight estimate changed to chapter 4; Q4 uncertainty changed to chapter 1; Q8 weight definition changed to chapter 4; Q34 charge/current changed to chapter 9.
+- Exact direct QP source URLs are now stored on every audited/new Physics P1 2025 map record. Details are in `question-vault/2025-audit.md`.
+
+### Current code/test totals
+- Question map: 721 records — Physics 497, Maths 187, CS 37.
+- Physics P1 exact map tests assert all Q1–Q40 and exact QP source URLs for all eight listed components.
+- Browser tests check the four M/J variants, four O/N variants and F/M /12 chapter result sets.
+- A workflow failure on commit `3289fd394c64759c62895dc214de084f725a9d1f` was a stale browser assertion expecting exactly one Maths coordinate-geometry result after expanding the map. It was changed to assert the audited question is present (count >= 1).
+- Latest branch HEAD: `e561f08414f12d14220b1fc89c42ebb77a9634bc`.
+- Latest browser-test fix commit: `e561f08414f12d14220b1fc89c42ebb77a9634bc`.
+- Workflow run `47567841460` is in progress on the preceding code commit `8cf494bc865f7bbdc5ff9f38e8cffe3d9a82d73e`; check for a new run on HEAD `e561f08414f12d14220b1fc89c42ebb77a9634bc`. Do not claim a clean workflow until the latest HEAD passes.
+
+### Exact next actions
+1. Check Actions for the latest run on `e561f08414f12d14220b1fc89c42ebb77a9634bc`. Inspect full test logs and fix any remaining stale browser assertions.
+2. Begin Physics P2: F/M /22; M/J /21, /22, /23, /24; O/N /21, /22, /23, /24. Re-audit existing M/J /22 and /23 and O/N /21 and /24 in place; do not duplicate.
+3. Then complete Physics P3 using practical-skill tags (measurement, graphing, uncertainty, analysis, planning), not theory chapters.
+4. Complete CS P1/P2 2025 only after Physics. Do not start 2024 until all 2025 sessions/components/variants are reconciled.
+5. Update this file and `question-vault/2025-audit.md` after each batch with code SHA, workflow state, exact coverage and next component.
+
+### Do not repeat completed work
+- Maths P1 and P4 2025 are complete for all listed variants.
+- Physics P1 2025 is complete for all listed variants; do not add duplicate blocks for any /12 component.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P2 started)
+
+Current PR #34 remains draft, unmerged and undeployed.
+
+### Physics P1 2025 status
+- Complete for all listed variants: F/M /12; M/J /11–/14; O/N /11–/14.
+- Existing M/J /12 and O/N /12 records were re-audited and corrected in place. Exact QP links stored on all audited/new records; matching MS covers checked (O/N /12 MS via a verified mirror copy).
+- Do not duplicate any Physics P1 /12 mappings.
+
+### Physics P2 2025 completed first component
+- 9702/22 F/M/25: all seven structured questions mapped after opening the exact QP and matching MS; both covers confirm Physics 9702/22, Paper 2 AS Structured Questions, February/March 2025.
+- Question-to-chapter assignments: Q1 measurement/density (1,4); Q2 moments/upthrust (4); Q3 kinematics/dynamics/energy (2,3,5); Q4 stationary microwaves (8); Q5 sound waves/Doppler (7); Q6 resistivity/drift (9); Q7 alpha decay (11).
+- Exact QP URL is stored as the source and in the audit.
+
+### Current code/test totals
+- Question map: 728 records — Physics 504, Maths 187, CS 37.
+- Exact map test asserts all seven F/M /22 question numbers and exact QP source. Browser regression checks F/M /22 Q1 appears under the correct chapter.
+- Latest branch HEAD: `9f0aab9a68b81a982b481f99ddf516a1493c9e66`.
+- Latest code/test commit: `ee94729b17ca96788a5b2526d41574027156e4a4`.
+- Workflow run `47567956605` is in progress on the latest code/test commit. The preceding failure on commit `aef57404948e899d3692acf4428b6e2249b3f542` was the old map-total assertion (the map had increased to 728 while the test still expected 721); the expectation was updated before the latest run. Inspect the latest run before claiming success.
+
+### Exact next actions
+1. Check run `47567956605` and inspect complete regression logs.
+2. Continue Physics P2: M/J /21, /22, /23, /24; O/N /21, /22, /23, /24. Re-audit existing M/J /22 and /23 and O/N /21 and /24 in place; do not duplicate.
+3. Then complete Physics P3 using practical-skill tags (measurement, graphing, uncertainty, analysis, planning), not theory chapters.
+4. Finish CS P1/P2 2025 after Physics. Do not start 2024 until all 2025 subjects, papers, sessions and variants are reconciled.
+5. Update this file and the audit after each verified batch with exact code SHA, test state, counts and next component.
+
+### Do not repeat completed work
+- Maths P1/P4 2025 complete for all listed variants.
+- Physics P1 2025 complete for all listed variants.
+- Physics P2 F/M /22 complete. Do not append a duplicate.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P2 May/June variant 21 added)
+
+Current PR #34 remains draft, unmerged and undeployed.
+
+### Physics P2 2025 completed components
+- F/M /22: 7 structured questions mapped.
+- M/J /21: 7 structured questions mapped.
+- Both exact QP/MS pairs opened; covers confirm the correct 9702 Paper 2 component/session and 60-mark structure.
+- M/J /21 question topics: Q1 kinematics + energy; Q2 moments + spring energy; Q3 work/power + motor circuit; Q4 double-slit superposition; Q5 sound waves/Doppler; Q6 resistivity/drift + parallel circuit; Q7 particle physics.
+- Exact QP URLs are stored in the map records and the audit.
+
+### Current code/test totals
+- Question map: 735 records — Physics 511, Maths 187, CS 37.
+- Exact map tests assert all seven questions and direct QP URLs for F/M /22 and M/J /21.
+- Browser tests check F/M /22 under its mapped chapter and M/J /21 under kinematics.
+- Latest branch HEAD: `0698d65f570eb8cc2150bf158fac8e23f67e4360`.
+- Latest code/test commit: `aaee57c063dfdbbbecfc682aae40e38451e04f05`.
+- Workflow run `47568065749` is in progress on the latest code/test commit; the audit-only commit followed. Earlier failure on `aef57404948e899d3692acf4428b6e2249b3f542` was a stale map-count assertion before the test total was updated. Check the current run before claiming success.
+
+### Exact next actions
+1. Check run `47568065749` and inspect all map/browser test logs.
+2. Continue Physics P2 M/J /22, /23, /24; audit existing /22 and /23 maps in place, and add /24 if missing.
+3. Continue Physics P2 O/N /21, /22, /23, /24; audit existing /21 and /24 maps in place, add /22 and /23 if missing.
+4. Then complete Physics P3 using practical-skill tags, not theory chapters.
+5. Complete CS P1/P2 2025 after Physics. Do not start 2024 until the full 2025 inventory is reconciled.
+6. Update this file and the audit after each batch with exact SHA, workflow state, totals and next component.
+
+### Do not repeat completed work
+- Maths P1/P4 2025 complete.
+- Physics P1 2025 complete for all listed variants.
+- Physics P2 F/M /22 and M/J /21 complete. Do not append duplicates.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P2 May/June variant 22 re-audited)
+
+Current PR #34 remains draft, unmerged and undeployed.
+
+### Physics P2 2025 completed/re-audited
+- F/M /22: 7 questions newly mapped.
+- M/J /21: 7 questions newly mapped.
+- M/J /22: 7 existing records re-audited in place; Q4 now includes both dynamics and work/energy (collision momentum plus rebound height). Source changed to exact direct QP URL.
+- Exact QP/MS covers checked for all three completed components.
+- Full topic assignments and direct QP/MS URLs are in `question-vault/2025-audit.md`.
+
+### Current code/test totals
+- Question map: 735 records — Physics 511, Maths 187, CS 37.
+- Map tests assert all seven questions and exact source URLs for Physics P2 F/M /22 and M/J /21, /22. M/J /22 also asserts Q4 includes chapters 3 and 5.
+- Browser tests check the F/M /22 question under its chapter and M/J /21 under kinematics.
+- Latest branch HEAD: `1ac7bd3b4126513535eb7a0f871b3c3a6d53dd68`.
+- Latest map-test commit: `806f6b093cfb7bacc31d0221ae7d64ec8d3bca3f`.
+- Workflow run `47568144291` is pending for the latest test commit; earlier run `47568135945` is in progress on the preceding map commit `a3a0d34f33904bf170782b9c8bac0fc313849516`. Wait for the latest run and inspect all tests before claiming success.
+
+### Exact next actions
+1. Check run `47568144291` and inspect full map/browser test logs.
+2. Continue Physics P2 M/J /23 and /24; re-audit existing /23 in place and add /24 if missing.
+3. Continue Physics P2 O/N /21, /22, /23, /24; re-audit existing /21 and /24 in place, add /22 and /23 if missing.
+4. Then complete Physics P3 using practical-skill tags (measurement, graphing, uncertainty, analysis, planning), not theory chapters.
+5. Complete CS P1/P2 2025 after Physics; do not start 2024 until all 2025 components are reconciled.
+6. Update this file and the audit after each batch with exact code SHA, test status, counts and next paper.
+
+### Do not repeat completed work
+- Maths P1/P4 2025 complete.
+- Physics P1 2025 complete for all listed variants.
+- Physics P2 F/M /22 and M/J /21, /22 complete; /22 was corrected in place, not duplicated.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P2 May/June variant 23 re-audited)
+
+Current PR #34 remains draft, unmerged and undeployed.
+
+### Physics P2 2025 completed/re-audited
+- F/M /22: 7 questions newly mapped.
+- M/J /21: 7 questions newly mapped.
+- M/J /22: 7 existing questions re-audited; Q4 includes dynamics and energy.
+- M/J /23: 8 existing questions re-audited; Q1 includes kinematics and energy.
+- Exact QP and matching MS covers checked for all four completed components. Existing /22 and /23 records were edited in place, not duplicated; exact direct QP source URLs are now stored.
+- Per-question topic sequences and direct links are in `question-vault/2025-audit.md`.
+
+### Current code/test totals
+- Question map: 735 records — Physics 511, Maths 187, CS 37.
+- Exact map tests assert all seven questions for F/M /22 and M/J /21, /22; all eight questions for M/J /23; direct QP sources; key mixed-topic assignments.
+- Latest branch HEAD: `0c8ea5c85808f0a64e088831fc37cd28051f459e`.
+- Latest test commit: `b9fd446b5b83f9f4da7c6f374fea4dba27bf2fa2`.
+- Workflow run `47568221712` is pending for the latest map-test commit; preceding run `47568135945` remains in progress on the earlier map commit. Inspect latest full test logs before claiming validation success.
+
+### Exact next actions
+1. Check run `47568221712` and inspect full map/browser logs.
+2. Continue Physics P2 M/J /24 (new mapping); M/J /22 and /23 are already re-audited.
+3. Continue Physics P2 O/N /21, /22, /23, /24; re-audit existing /21 and /24 in place, add /22 and /23 if missing.
+4. Then complete Physics P3 using practical-skill tags, not theory chapters.
+5. Finish CS P1/P2 2025 after Physics; do not start 2024 until all 2025 components are reconciled.
+6. Update this file and the audit after each batch with exact SHA, test status, totals and next component.
+
+### Do not repeat completed work
+- Maths P1/P4 2025 complete.
+- Physics P1 2025 complete for all listed variants.
+- Physics P2 F/M /22 and M/J /21, /22, /23 complete. Do not append duplicate records for existing /22 or /23.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P2 May/June complete)
+
+Current PR #34 remains draft, unmerged and undeployed.
+
+### Physics P2 2025 verified coverage so far
+- F/M /22: 7 questions newly mapped.
+- M/J /21: 7 questions newly mapped.
+- M/J /22: 7 existing questions re-audited; Q4 now includes both dynamics and energy.
+- M/J /23: 8 existing questions re-audited; Q1 now includes kinematics and energy.
+- M/J /24: 7 questions newly mapped.
+- Exact QP/MS covers checked for all five completed components. Existing /22 and /23 records were edited in place, not duplicated; exact QP sources recorded.
+- Question-by-question chapter classifications and URLs are in `question-vault/2025-audit.md`.
+
+### Current code/test totals
+- Question map: 742 records — Physics 518, Maths 187, CS 37.
+- Exact map tests assert full question sequences and exact QP sources for F/M /22, M/J /21–/24.
+- Latest branch HEAD: `d02478e0aec28d7b836eac406341a72c9a248fbb`.
+- Latest code/test commit: `2b93228f6988f8765dccfffaf1c2f84f9b15265b`.
+- Workflow run `47568297591` is pending for that code/test commit. The following audit-only commit does not change tested code. Earlier runs were cancelled because new commits were pushed while they were running; do not call those failures. Check this run's final status and full logs before claiming success.
+
+### Exact next actions
+1. Check run `47568297591` and inspect the full map/browser test logs.
+2. Continue Physics P2 O/N /21 and /24 by re-auditing existing mappings in place against exact QP/MS covers; update exact QP sources and any chapter corrections.
+3. Add Physics P2 O/N /22 and /23 (new mappings).
+4. Then complete Physics P3 using practical-skill tags (measurement, graphing, uncertainty, analysis, planning), not theory chapters.
+5. Finish CS P1/P2 2025 after Physics; do not start 2024 until all 2025 sessions/components/variants are reconciled.
+6. Update this file and the audit after each verified batch with exact code SHA, test state, counts and next component.
+
+### Do not repeat completed work
+- Maths P1/P4 2025 complete for all listed variants.
+- Physics P1 2025 complete for all listed variants.
+- Physics P2 F/M /22 and M/J /21, /22, /23, /24 complete. Existing M/J /22 and /23 were re-audited in place.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P2 O/N existing variants re-audited)
+
+Current PR #34 remains draft, unmerged and undeployed.
+
+### Physics P2 2025 completed/re-audited
+- F/M /22: 7 questions newly mapped.
+- M/J /21: 7 questions newly mapped; /22 (7) and /23 (8) existing maps re-audited in place; /24 (7) newly mapped.
+- O/N /21: 6 existing records re-audited in place; source changed to exact QP URL.
+- O/N /24: 6 existing records re-audited in place; Q1 corrected to include kinematics + dynamics; Q5 corrected to include measurement uncertainty + electricity; source changed to exact QP URL.
+- Exact QP/MS covers checked for these components; all direct QP URLs and chapter assignments are in `question-vault/2025-audit.md`.
+
+### Current code/test totals
+- Question map: 742 records — Physics 518, Maths 187, CS 37.
+- Map tests assert exact question sequences, direct QP sources and selected multi-chapter corrections for all completed Physics P2 components.
+- Browser regression checks O/N /21 and /24 Q1 appear under kinematics.
+- Latest branch HEAD: `4507fa92083fc618817395da4514750b998dd5aa`.
+- Latest browser-test commit: `112f413da5ff8cbfc6cc891568acb0c4d06558c7`.
+- Workflow run `47568397631` is pending for that browser-test commit. Earlier runs were cancelled due later commits; do not label them failures. Inspect this run's full logs before claiming validation passed.
+
+### Exact next actions
+1. Check run `47568397631` and inspect full map/browser regression logs.
+2. Complete Physics P2 O/N /22 and /23 (new mappings). Then all P2 sessions/variants will be covered.
+3. Complete Physics P3 with practical-skill tags, not theory chapters. Verify exact QP/MS covers for every listed variant and all practical question parts.
+4. Complete CS P1/P2 2025 after Physics.
+5. Do not start 2024 until all 2025 subjects, papers, sessions and variants are reconciled.
+6. Keep this file and the audit updated after each verified batch with exact SHA, CI status, counts and next component.
+
+### Do not repeat completed work
+- Maths P1/P4 2025 complete for all listed variants.
+- Physics P1 2025 complete for all listed variants.
+- Physics P2 F/M /22, M/J /21–/24, O/N /21 and /24 complete. Existing M/J /22,/23 and O/N /21,/24 were re-audited in place.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P2 O/N variant 22 added)
+
+Current PR #34 remains draft, unmerged and undeployed.
+
+### Physics P2 2025 verified coverage
+- F/M /22: 7 questions mapped.
+- M/J /21: 7 newly mapped; /22 (7) and /23 (8) existing maps re-audited in place; /24 (7) newly mapped.
+- O/N /21 (6) and /24 (6) existing maps re-audited in place; both exact sources updated and O/N /24 Q1/Q5 chapter assignments corrected.
+- O/N /22: 6 questions newly mapped.
+- Exact QP/MS covers checked for every completed component. Direct QP URLs and per-question chapter mappings are in `question-vault/2025-audit.md`.
+
+### Current code/test totals
+- Question map: 748 records — Physics 524, Maths 187, CS 37.
+- Exact map tests assert full question sequences and direct QP sources for all completed Physics P2 components; corrected O/N /24 chapter assignments are explicitly asserted.
+- Browser checks cover the existing O/N /21 and /24 questions under kinematics.
+- Latest branch HEAD: `b8c07ce9a520796a8c09accae418eff4bdc8eb8d`.
+- Latest test commit: `b49c618f875857e812781017cc533260fed2acd4`.
+- Workflow run `47568466328` is pending for that test commit. Previous runs were cancelled by later commits, not failures. Inspect the latest run's complete logs before claiming success.
+
+### Exact next actions
+1. Check run `47568466328` and inspect full map/browser logs.
+2. Complete Physics P2 O/N /23 (new mapping); then all P2 inventory components will be complete.
+3. Complete Physics P3 using practical-skill tags (measurement, graphing, uncertainty, analysis, planning), not theory chapters.
+4. Complete CS P1/P2 2025 after Physics; do not start 2024 until all 2025 subjects, papers, sessions and variants are reconciled.
+5. Update this file and the audit after each batch with exact SHA, CI state, totals and next component.
+
+### Do not repeat completed work
+- Maths P1/P4 2025 complete.
+- Physics P1 2025 complete for all listed variants.
+- Physics P2 F/M /22, M/J /21–/24, O/N /21, /22 and /24 complete. Do not duplicate existing maps.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P2 2025 complete)
+
+Current PR #34 remains draft, unmerged and undeployed.
+
+### Physics P2 — all listed 2025 variants complete
+- F/M /22: 7 questions newly mapped.
+- M/J /21: 7 newly mapped; /22 (7) and /23 (8) re-audited in place; /24 (7) newly mapped.
+- O/N /21 (6) and /24 (6) re-audited in place; /22 (6) and /23 (6) newly mapped.
+- Exact QP and matching MS covers checked for all listed components. Existing /22, /23, /21, /24 records were updated in place where present; no duplicates. Exact QP URLs and chapter classifications are recorded in the audit.
+- Physics P2 is now complete for the listed 2025 inventory.
+
+### Current code/test totals
+- Question map: 754 records — Physics 530, Maths 187, CS 37.
+- Exact map tests assert full question-number sequences and exact QP sources for all newly added/re-audited Physics P2 variants.
+- Browser tests check M/J /21 and O/N /21, /23, /24 kinematics references.
+- Latest branch HEAD: `adb2c76b3faf73945bf1be61711b442fccf56464`.
+- Latest test commit: `37e0cb1b697d259602725f24a19b14ed2fd05c55`.
+- Workflow run `47568529773` is pending for the latest test commit. Earlier runs were cancelled by subsequent commits, not failures. Check this run's full logs before claiming validation success.
+
+### Exact next actions
+1. Check run `47568529773` and inspect all map/browser tests.
+2. Begin Physics P3 practical-skill mapping for F/M /33; M/J /31, /32, /33, /34, /35, /37, /38; O/N /31, /33, /34, /35, /36, /37, /38.
+3. Define/use an explicit practical-skill taxonomy (measurement, graphing, uncertainty, analysis, planning) only after confirming how the navigator schema and UI support it. Do not force P3 questions into theory chapter IDs.
+4. Complete CS P1/P2 2025 after Physics P3.
+5. Do not start 2024 until all 2025 sessions, components and variants are reconciled.
+6. Update this file and the audit after each batch with exact code SHA, workflow state, totals and next component.
+
+### Do not repeat completed work
+- Maths P1/P4 2025 complete for all listed variants.
+- Physics P1 2025 complete for all listed variants.
+- Physics P2 2025 complete for all listed variants; no duplicate records should be added.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P3 F/M variant 33 started)
+
+Current PR #34 remains draft, unmerged and undeployed.
+
+### P3 taxonomy and first component
+- Verified on the active branch: Physics P3 already has three Workload Manager chapters and eleven practical-skill topic IDs. Reuse these exact IDs; no new taxonomy or UI changes are required.
+  - P3.1 Manipulation, measurement and observation (four topics).
+  - P3.2 Presentation of data and observations (three topics).
+  - P3.3 Analysis, conclusions and evaluation (four topics).
+- Independent experiment planning is not a Paper 3 skill domain; use P3.3.4 evaluation/improvements instead.
+- 9702/33 F/M/25: exact QP and MS covers checked; two practical questions mapped at topic level.
+  - Q1 resistance-wire investigation: apparatus/instructions, measurement/data collection, data quality/range, tables, graph construction, graph analysis.
+  - Q2 thermal properties of plastic pipe: measurement/data collection, recording/calculations, uncertainty and data-supported conclusions.
+- The first CI attempt detected two identical Q1/Q2 blocks for this component. One duplicate block has been removed. The map should now contain exactly two records for 9702/33 F/M/25.
+
+### Current code/test totals
+- Expected question map total after duplicate removal: 756 records — Physics 532, Maths 187, CS 37.
+- Tests assert both P3 questions, exact QP source, topic-level mapping, graph/uncertainty/conclusion skills and all 11 existing P3 syllabus topics.
+- Browser test checks the F/M /33 Q1/Q2 results under the measurement topic.
+- Latest branch HEAD and code commit: `3bc7a36af6b0076cbf5c5eb5e090a17ef3d8e039`.
+- Latest completed run `47568876068` was on the preceding duplicate-containing commit `dcb7b38a97f456ff8cc05caa18ef4cb15e4e4c92` and failed at the duplicate-question assertion. The duplicate block was removed in the latest commit. Check for a new workflow run on HEAD before claiming validation passed.
+
+### Exact next actions
+1. Check Actions for a new run on `3bc7a36af6b0076cbf5c5eb5e090a17ef3d8e039`; inspect all map/browser tests.
+2. Continue Physics P3 M/J/25 variants 31, 32, 33, 34, 35, 37 and 38.
+3. Then Physics P3 O/N/25 variants 31, 33, 34, 35, 36, 37 and 38.
+4. Each paper has Q1/Q2; inspect its own QP and matching MS, and map each question to the existing P3 practical-skill topic IDs. Do not assume every Q2 needs graph skills.
+5. Complete CS P1/P2 2025 after Physics P3. Do not start 2024 until all 2025 sessions/components/variants are reconciled.
+6. Update this file and the audit after each batch with exact SHA, workflow status, counts and next variant.
+
+### Do not repeat completed work
+- Maths P1/P4 2025 complete.
+- Physics P1 2025 complete for all listed variants.
+- Physics P2 2025 complete for all listed variants.
+- Physics P3 F/M /33 has one Q1/Q2 mapping block only; do not duplicate it.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P3 May/June variant 31 added)
+
+Current PR #34 remains draft, unmerged and undeployed.
+
+### Physics P3 verified components
+- F/M /33: Q1 and Q2 mapped to the existing P3 practical-skill topics.
+- M/J /31: Q1 and Q2 mapped to the existing P3 practical-skill topics.
+- Both exact QP/MS covers checked. The M/J /31 Q1 includes repeated spring-oscillation measurements, a results table, a graph and gradient/intercept analysis; Q2 includes measurements, uncertainty, conclusions and evaluation.
+- The existing P3 topic tree has 3 chapters and 11 topics; use those exact IDs. Planning is not tagged for Paper 3.
+
+### Current code/test totals
+- Question map: 758 records — Physics 534, Maths 187, CS 37.
+- P3 tests assert both question numbers, exact QP sources, topic-level mapping and key practical-skill tags.
+- Browser test checks F/M /33 measurement filtering and M/J /31 graph-construction filtering.
+- The last completed run on commit `4c195ae707ab3eeb6953c8d6f0233e696a5c53e1` failed because a test incorrectly required every Physics record to be chapter-level. This is no longer true after adding P3 topic-level records. The assertion has been split: P1/P2 must be chapter-level, P3 must be topic-level.
+- Latest branch HEAD: `1386eb91453cd3c74090e40b1b8c3a64dbd085cd`.
+- Latest code/test commit: `1386eb91453cd3c74090e40b1b8c3a64dbd085cd`.
+- Check Actions for a new run on this HEAD; earlier failures are from pre-fix commits.
+
+### Exact next actions
+1. Check the new workflow run on `1386eb91453cd3c74090e40b1b8c3a64dbd085cd`; inspect map and browser tests.
+2. Continue Physics P3 M/J/25 variants 32, 33, 34, 35, 37 and 38.
+3. Then Physics P3 O/N/25 variants 31, 33, 34, 35, 36, 37 and 38.
+4. Each QP/MS pair must be opened and its Q1/Q2 practical skills classified individually. Do not assume every Q2 needs graph skills.
+5. Complete CS P1/P2 2025 after P3; do not start 2024 until all 2025 components are reconciled.
+6. Update this file and the audit after each batch with exact SHA, CI status, totals and next component.
+
+### Do not repeat completed work
+- Maths P1/P4 2025 complete.
+- Physics P1 2025 complete.
+- Physics P2 2025 complete.
+- Physics P3 F/M /33 and M/J /31 complete; no duplicate blocks.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P3 May/June variant 33 added)
+
+Current PR #34 remains draft, unmerged and undeployed.
+
+### Physics P3 verified components
+- F/M /33: Q1/Q2 mapped.
+- M/J /31, /32, /33: Q1/Q2 mapped for each.
+- Exact QP/MS covers checked for all four completed P3 components.
+- Q1s in these papers include the graph workflow (measurement/data collection, table, graph construction, gradient/intercept analysis).
+- Q2 skill tags were assigned per actual question: M/J /31 includes evaluation/improvements; M/J /32 includes evaluation/improvements; M/J /33 includes uncertainty/conclusions but does not receive an evaluation tag because the question does not ask for limitations/improvements.
+- All P3 records use the existing Workload Manager practical-skill topics, not theory chapters. Full details are in `question-vault/2025-audit.md`.
+
+### Current code/test totals
+- Question map: 762 records — Physics 538, Maths 187, CS 37.
+- Map tests assert exact Q1/Q2 counts, source QP URLs, topic-level mapping and selected skill tags for the completed variants.
+- Browser test checks F/M /33 measurement results and M/J /31–/33 graph-construction results.
+- Latest branch HEAD: `392b3babd3c9b75563a76442d2bd5ae8003b7ddc`.
+- Latest code/test commit: `4d0db6af12503c693a55475b73cbcfa207129612`.
+- Workflow run `47569214610` is in progress on the latest code/test commit. The preceding failure on `095e5a1d6962e911d2447b72ec40934407f9299a` was a stale expected map total from before the P3 M/J /32 and /33 records were included in tests. Inspect the latest run before claiming validation success.
+
+### Exact next actions
+1. Check run `47569214610` and inspect all map/browser tests.
+2. Continue Physics P3 M/J/25 variants 34, 35, 37 and 38.
+3. Then map Physics P3 O/N/25 variants 31, 33, 34, 35, 36, 37 and 38.
+4. Each QP/MS pair must be opened and its Q1/Q2 skills classified individually; do not assume every Q2 needs graph skills.
+5. Complete CS P1/P2 2025 after Physics P3. Do not start 2024 until all 2025 scope is reconciled.
+6. Update this file and the audit after each batch with exact SHA, CI state, counts and next variant.
+
+### Do not repeat completed work
+- Maths P1/P4 2025 complete.
+- Physics P1/P2 2025 complete for all listed variants.
+- Physics P3 F/M /33 and M/J /31, /32, /33 complete; do not duplicate.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P3 M/J variant 34 added)
+
+Current PR #34 remains draft, unmerged and undeployed.
+
+### Physics P3 verified components
+- F/M /33: Q1/Q2 mapped.
+- M/J /31, /32, /33, /34: Q1/Q2 mapped for each.
+- Exact QP/MS covers checked for all five completed components.
+- M/J /34 Q1 pendulum experiment uses measurement, repeats, table, graph and gradient/intercept topics; Q2 steel-ball timing uses measurement, uncertainty, conclusions and evaluation/improvements, without an unsupported graph tag.
+- P3 mapping reuses the three existing Workload Manager P3 chapters and eleven practical topics.
+
+### Current code/test totals
+- Question map: 764 records — Physics 540, Maths 187, CS 37.
+- Tests assert exact Q1/Q2 counts, source QP URLs, practical-skill topic IDs and browser filtering for graph construction across M/J /31–/34.
+- Latest branch HEAD: `016a0c6109b660774ebf699a21175d01932ef28c`.
+- Latest code/test commit: `0bc4eb40153a0e7f9cc994ebd5bd15e109d1cf61`.
+- Workflow run `47569319378` is in progress on the latest code/test commit. Earlier runs were cancelled by later commits, not failures. Check this run's complete logs before claiming success.
+
+### Exact next actions
+1. Check run `47569319378` and inspect map/browser tests.
+2. Continue Physics P3 M/J/25 variants 35, 37 and 38.
+3. Then Physics P3 O/N/25 variants 31, 33, 34, 35, 36, 37 and 38.
+4. Complete CS P1/P2 2025 after P3; do not start 2024 until all 2025 scope is reconciled.
+5. Update this file and the audit after each batch with exact SHA, CI state, totals and next component.
+
+### Do not repeat completed work
+- Maths P1/P4 2025 complete.
+- Physics P1/P2 2025 complete for all listed variants.
+- Physics P3 F/M /33 and M/J /31–/34 complete; do not duplicate.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P3 M/J variant 35 added)
+
+Current PR #34 remains draft, unmerged and undeployed.
+
+### Physics P3 verified components
+- F/M /33: Q1/Q2 mapped.
+- M/J /31, /32, /33, /34, /35: Q1/Q2 mapped for each.
+- Exact QP/MS covers checked for all six completed components.
+- M/J /35 Q1 magnet oscillations uses measurement, repeated readings, table, graph and gradient/intercept analysis; Q2 suspended-cardboard investigation uses measurement, uncertainty, conclusions and evaluation/improvements, with no unsupported graph tag.
+- All P3 records use the existing 3-chapter/11-topic Workload Manager practical-skill tree.
+
+### Current code/test totals
+- Question map: 766 records — Physics 542, Maths 187, CS 37.
+- Exact map tests assert Q1/Q2 counts, exact QP URLs and P3 practical-topic assignments for all completed components.
+- Browser tests check graph-construction mapping across M/J /31–/35.
+- Latest branch HEAD: `0ad513e6d2156208f776604fadbf9141b3b169e3`.
+- Latest code/test commit: `17057c60517ef4f07b51aca1f4399e547e4a3277`.
+- Workflow run `47569410825` is in progress on the latest code/test commit. Earlier runs were cancelled by later commits, not failures. Check this run's full logs before claiming validation passed.
+
+### Exact next actions
+1. Check run `47569410825` and inspect map/browser logs.
+2. Finish Physics P3 M/J/25 variants 37 and 38.
+3. Then map Physics P3 O/N/25 variants 31, 33, 34, 35, 36, 37 and 38.
+4. Complete CS P1/P2 2025 after Physics P3; do not start 2024 until all 2025 components are reconciled.
+5. Update this file and the audit after each batch with exact SHA, CI status, totals and next component.
+
+### Do not repeat completed work
+- Maths P1/P4 2025 complete.
+- Physics P1/P2 2025 complete.
+- Physics P3 F/M /33 and M/J /31–/35 complete; do not duplicate.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P3 M/J 2025 complete)
+
+Current PR #34 remains draft, unmerged and undeployed.
+
+### Physics P3 verified components
+- F/M /33: Q1/Q2 mapped.
+- M/J /31, /32, /33, /34, /35, /37, /38: Q1/Q2 mapped for each.
+- Exact QP/MS covers checked for all eight completed P3 components.
+- M/J /38 Q1 pendulum experiment uses measurement, repeated readings, table, graph and gradient/intercept analysis; Q2 steel-ball timing uses measurement, uncertainty, conclusions and evaluation/improvements.
+- All P3 records use the existing Workload Manager practical-skill tree (3 chapters, 11 topics), not Physics theory chapters.
+
+### Current code/test totals
+- Question map: 770 records — Physics 546, Maths 187, CS 37.
+- Exact map tests assert Q1/Q2 counts, exact QP URLs and P3 topic assignments for all completed variants.
+- Browser test checks graph-construction filtering across all seven M/J P3 variants (31–35, 37, 38).
+- Latest branch HEAD: `2486f19d654ff96fe9ce909bed12009e8cdafcb7`.
+- Latest code/test commit: `bde22b1293365791ef49b1f06a65026ac1999219`.
+- Workflow run `47569547732` is in progress on the latest code/test commit. The preceding failure on `0a827538d435ac0abf33bff7720799c4051d55a3` was a stale expected map total before the P3 /38 tests updated it. Inspect the latest run before claiming success.
+
+### Exact next actions
+1. Check run `47569547732` and inspect all map/browser test logs.
+2. Map Physics P3 O/N/25 variants 31, 33, 34, 35, 36, 37 and 38. Each QP/MS pair must be opened and Q1/Q2 practical skills classified individually.
+3. After Physics P3, complete CS P1/P2 2025.
+4. Do not start 2024 until all 2025 sessions, components and variants are reconciled.
+5. Update this file and the audit after each batch with exact SHA, workflow state, counts and next variant.
+
+### Do not repeat completed work
+- Maths P1/P4 2025 complete.
+- Physics P1/P2 2025 complete.
+- Physics P3 F/M /33 and all listed M/J variants complete; do not duplicate.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P3 O/N variant 31 added)
+
+Current PR #34 remains draft, unmerged and undeployed.
+
+### Physics P3 verified components
+- F/M /33: Q1/Q2 mapped.
+- M/J /31, /32, /33, /34, /35, /37, /38: Q1/Q2 mapped.
+- O/N /31: Q1/Q2 mapped.
+- Exact QP/MS covers checked for all nine completed components.
+- O/N /31 Q1 coupled-spring investigation maps to measurement, data collection, tables, graph construction and graph analysis; Q2 paper-cylinder investigation maps to measurement, calculations, conclusions, uncertainty and evaluation.
+- Existing P3 Workload Manager skill topics are used throughout.
+
+### Current code/test totals
+- Question map: 772 records — Physics 548, Maths 187, CS 37.
+- Exact map tests assert both question numbers, exact QP source and P3 topic-level mapping for O/N /31.
+- Browser test now switches to the P3.2 chapter before selecting graph-construction topic 2.3; it checks the M/J graph set and O/N /31 Q1.
+- Latest branch HEAD: `3b9f4ceba02399dd6be157098d59bd3e1d445c1a`.
+- Latest code/test commit: `aed5969f0f69f486e7bf71c7c0d6c50ee3913ef6`.
+- Workflow run `47569665657` is in progress on the latest code/test commit. Earlier runs were cancelled by subsequent commits; one earlier failure was a stale map total before P3 O/N /31 was included. Inspect this run's full logs before claiming success.
+
+### Exact next actions
+1. Check run `47569665657` and inspect map/browser tests.
+2. Map Physics P3 O/N/25 variants 33, 34, 35, 36, 37 and 38.
+3. Complete CS P1/P2 2025 after P3.
+4. Do not start 2024 until all 2025 subjects, papers, sessions and variants are reconciled.
+5. Update this file and the audit after each batch with exact SHA, CI state, totals and next variant.
+
+### Do not repeat completed work
+- Maths P1/P4 2025 complete.
+- Physics P1/P2 2025 complete.
+- Physics P3 F/M /33, M/J /31–/35,/37,/38 and O/N /31 complete; do not duplicate.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P3 O/N variant 33 added)
+
+Current PR #34 remains draft, unmerged and undeployed.
+
+### Physics P3 verified components
+- F/M /33: Q1/Q2 mapped.
+- M/J /31, /32, /33, /34, /35, /37, /38: Q1/Q2 mapped.
+- O/N /31 and /33: Q1/Q2 mapped.
+- Exact QP/MS covers checked for all ten completed components.
+- O/N /33 Q1 pendulum-on-board uses measurement, repeated data, table, graph and graph analysis. Q2 LED/LDR uses apparatus, measurement, data recording, conclusions and uncertainty; no unsupported evaluation tag.
+- All P3 records use the existing practical-skill tree, with no theory chapter labels.
+
+### Current code/test totals
+- Question map: 774 records — Physics 550, Maths 187, CS 37.
+- Map tests assert exact Q1/Q2 counts, direct QP URLs and selected P3 skill classifications for O/N /33.
+- Browser test checks graph construction across O/N /31 and /33 and the M/J variants.
+- Latest branch HEAD: `295f29c3e7c76cd4fadde2a7efeac03258ec5725`.
+- Latest code/test commit: `2fea9176b237e6ba5bfc3637e41a6b9e48f09093`.
+- Workflow run `47569762330` is in progress on the latest code/test commit. Previous runs were cancelled by later commits, not failures. Inspect this run's full logs before claiming success.
+
+### Exact next actions
+1. Check run `47569762330` and inspect map/browser logs.
+2. Map Physics P3 O/N/25 variants 34, 35, 36, 37 and 38.
+3. Complete CS P1/P2 2025 after Physics P3.
+4. Do not start 2024 until all 2025 subjects, papers, sessions and variants are reconciled.
+5. Update this file and the audit after each batch with exact SHA, CI state, totals and next component.
+
+### Do not repeat completed work
+- Maths P1/P4 2025 complete.
+- Physics P1/P2 2025 complete.
+- Physics P3 F/M /33, all listed M/J variants, and O/N /31,/33 complete; do not duplicate.
+
+
+---
+
+# ACTIVE RESUME CHECKPOINT — 6 December 2026 (authoritative; read this first)
+
+This block supersedes older checkpoints above wherever they disagree. It was written after checking the current PR branch files, not from memory.
+
+## Repository state
+- Repository: `jalal2431/StudyHub`
+- Active branch: `vault/2025-yearly-expansion`
+- Draft PR #34: https://github.com/jalal2431/StudyHub/pull/34
+- PR is open, draft, unmerged and undeployed.
+- Branch HEAD at checkpoint: `38755ef402ace9b912a79d23b9c1f116e2114d0f`.
+- Latest Actions run at checkpoint: `47569865248`, on that HEAD, still in progress. Do not call it passed or failed until its final conclusion and logs have been inspected.
+
+## Question Vault status — exact current map state
+- Map has **776 records**: Physics **552**, Maths **187**, Computer Science **37**. These totals are asserted in `topical-map-tests.js`.
+- Maths P1 and P4 2025: marked complete in prior checkpoints; do not re-add those references.
+- Physics P1 and P2 2025: marked complete in prior checkpoints; do not re-add those references.
+- Physics P3 2025 currently has question-level practical-skill maps for:
+  - F/M: `33`
+  - M/J: `31, 32, 33, 34, 35, 37, 38`
+  - O/N: `31, 33, 34`
+- Each listed P3 component currently has Q1 and Q2 (22 question references total). All use the existing Workload Manager practical-skill topic tree. The matching map tests assert question counts, question numbers, QP URLs and selected skill tags. The audit contains detailed paper-by-paper notes and exact QP/MS links for these variants.
+- **Do not assume the remaining P3 variants exist or are missing solely from the catalogue pattern.** The next listed O/N inventory variants still requiring research/verification are `35, 36, 37, 38`; verify the session inventory and exact paper endpoints before adding.
+- CS P1/P2 2025 has not yet been expanded beyond its baseline records; it is the next subject after Physics P3 is fully reconciled.
+
+## Files to continue from
+1. `useful-tools/topical-navigator/topical-map.js` — actual records; inspect existing keys before every append.
+2. `useful-tools/topical-navigator/topical-map-tests.js` — expected total currently 776; expected subject counts Physics 552 / Maths 187 / CS 37. Update assertions with every addition.
+3. `useful-tools/topical-navigator/topical-browser-tests.js` — browser filtering coverage.
+4. `question-vault/2025-audit.md` — detailed paper evidence, endpoint links and per-component classifications.
+5. This file — authoritative resume checkpoint; update it immediately after each completed paper/batch and before moving to the next.
+
+## Exact next actions (resume here)
+1. Inspect Actions run `47569865248` and its map/browser test logs. If it was superseded/cancelled, inspect the newest run for the current HEAD.
+2. Finish the Physics P3 O/N/25 inventory reconciliation, starting with variants `35, 36, 37, 38`. For each, open the exact QP and matching MS, confirm cover/component/session, classify Q1 and Q2 against actual practical skills, then update map + data tests + browser test as relevant + audit + this progress file in the same batch.
+3. When Physics P3 is complete, expand CS P1 and P2 for all verified 2025 sessions/variants.
+4. Reconcile all of 2025 before beginning 2024.
+5. Keep PR #34 draft. Do not merge or deploy without the user's explicit go-ahead.
+
+## Mandatory checkpoint protocol
+After **every completed paper or coherent batch**, before starting another:
+1. Update `question-vault/2025-audit.md` with exact evidence and QP/MS URLs.
+2. Update `topical-map.js` and its exact count/coverage assertions.
+3. Run/trigger validation and record the actual run ID and current state.
+4. Update this file with completed variants, current totals, exact branch HEAD, CI status and the single next task.
+5. Re-fetch the branch HEAD before writing if other commits may have landed. Never append using stale file SHAs; always fetch the latest file and SHA first.
+6. Never overwrite/rebuild the map from a stale snapshot. Before adding, inspect existing composite keys `subject:paper:year:session:component:question` and skip keys already present.
+7. If the work session is interrupted, resume from this block and inspect current GitHub state first. Do not redo a listed completed component.
+
+## Connection interruption note
+The earlier "connection interrupted" messages have no diagnostic detail available to me, so I cannot reliably attribute them to the user's network. Long multi-call work sequences can be interrupted at the session/tool layer. To reduce lost work, make small, independently committed batches and write this checkpoint immediately after each batch rather than doing a long uncheckpointed run.
+
+
+## Immediate follow-up — Paper 3 browser regression corrected (6 Dec 2026)
+
+- The first latest CI run `47569865248` failed at browser acceptance line 108, not in map-data validation. The stale assertion expected zero Paper 3 topical results, which ceased to be true once verified P3 question maps were added.
+- Updated the assertion to require at least one initial P3 result and verify that every displayed result is a 9702/3x/2025 question reference. This preserves the intent (do not show unrelated/unverified paper references) without rejecting the new verified mappings.
+- An intermediate edit used an incorrectly escaped regular expression; run `47570084224` failed on that intermediate commit. It has been replaced with a simpler string-based check to avoid regex escaping.
+- Latest browser-test fix commit / current branch HEAD at this checkpoint: `71d0adeaa0204e1af90d11dfe39cf08a7e8144c0`.
+- Latest observed run before that fix: `47570084224` (failure on prior commit `7ce00220a0ec6c0208573031184af58ed110c943`). A workflow for the current HEAD may still be queued; check Actions before claiming validation.
+- No question-map records were changed in this regression fix. Current asserted totals remain 776 (Physics 552, Maths 187, CS 37).
+- Resume by checking the workflow for `71d0adeaa0204e1af90d11dfe39cf08a7e8144c0`; inspect the full browser-test log. Then continue Physics P3 O/N inventory from /35, /36, /37, /38. Do not repeat O/N /31, /33 or /34, nor any M/J/F/M P3 variants listed in the authoritative checkpoint above.
+
+
+### Checkpoint metadata correction
+- The follow-up checkpoint itself was committed after the browser-test fix. Therefore the **current branch HEAD is now** `e590e948c2b9b3c67acbc79ecae85b33473c6a6f` (progress-document-only commit after browser-test fix `71d0adeaa0204e1af90d11dfe39cf08a7e8144c0`).
+- Workflow `47570112857` is validating code commit `71d0adeaa0204e1af90d11dfe39cf08a7e8144c0` and was in progress when checked. Check the latest run after this documentation-only commit as well.
+
+
+## Verified Physics P3 O/N 2025 batch — 6 December 2026
+
+- Audited the actual PR branch `vault/2025-yearly-expansion` (PR #34), not the similarly named feature branch.
+- Confirmed O/N Mechanics variants 41, 42, 43 and 45 were already complete; no duplicate mapping was added.
+- Opened the exact QP and matching MS PDFs for Physics 9702/35, /36, /37 and /38, O/N 2025. Mapped both printed questions for each component to the existing Paper 3 practical-skills syllabus IDs.
+- Updated `useful-tools/topical-navigator/topical-map.js`, `topical-map-tests.js`, `topical-browser-tests.js`, and `question-vault/2025-audit.md`.
+- Expected total: 784 question references (Physics 560, Maths 187, CS 37); eight new Physics P3 records.
+- Regression assertions now cover Q1/Q2 for all four components and the O/N P3 graph-match browser check expects seven variants (31, 33–38).
+- The previous P3 browser assertion fix is already validated by successful run 47570169548 on parent commit f76d10d. This new batch is not validated until its own CI run completes.
+- This batch is committed atomically with the source, focused tests, browser test and audit. Code/audit/test batch commit: `b7df8f2911387eba881c578978cb4b0037794e09`. GitHub Actions run `47571311997` was created for this commit and was queued at the time of this checkpoint; its final result must be checked before this batch is called validated. No merge or deployment performed.
+
+
+## Verified CS Paper 1 batch — 6 December 2026
+
+- Confirmed the prior full 2025 Physics P3 inventory is mapped: F/M /33; M/J /31, /32, /33, /34, /35, /37, /38; O/N /31, /33, /34, /35, /36, /37, /38. Each component has Q1 and Q2 references using the practical-skills tree.
+- Latest full Useful Tools CI run before this batch: 47571336118 on code commit b7df8f2911387eba881c578978cb4b0037794e09, conclusion SUCCESS. All data, syntax and Playwright browser acceptance steps passed.
+- Opened and checked exact QP and matching MS covers for 9618/11 M/J 2025 and O/N 2025; inspected the numbered question content and mapped all eight M/J questions and all ten O/N questions to existing Paper 1 topic IDs.
+- Updated map, map tests, browser tests, 2025 audit and this progress ledger.
+- New expected totals: 802 references — Physics 560, Maths 187, Computer Science 55. This batch adds 18 CS P1 references.
+- CI for this new batch has not yet run. The next action is inspect its run and resolve any failures before adding another CS component.
+- No merge or deployment performed.
+
+
+### CS P1 batch validation correction — 6 December 2026
+
+- CI run 47572530094 for code commit 6fa7e84561bdd6b03d684cfda96a9bdfd9b381a9 failed at topical-map-tests.js line 51.
+- The map itself had the expected 802 total and subject distribution Physics 560 / Maths 187 / CS 55. A second pre-existing hard-coded distribution assertion still expected CS 37, so the new 18 CS references were correctly counted but the old assertion was stale.
+- Updated that exact assertion from CS 37 to CS 55. No mapping records or topic assignments changed in this fix.
+- The run stopped before browser acceptance tests; full validation remains pending for the next commit.
+- Failure log: https://github.com/jalal2431/StudyHub/actions/runs/47572530094
+
+
+### CS P1 browser regression follow-up — 6 December 2026
+
+- CI run 47572590335 validated the 802-record map and all data-level checks; Workload Manager browser tests passed.
+- Topical Navigator browser acceptance then failed on assertions that predated the newly added 9618/11 M/J mapping: it expected no 1.2 Graphics result, one CPU search result, seven M/J CS P1 results, and a /12 QP link as the first result.
+- Corrected those expectations to reflect the new verified data: M/J /11 Q3 is a bitmap-graphics match; the CPU topic/search includes M/J /11 Q6 and /12 Q1; the M/J Paper 1 result count is now 15; the first component link is /11.
+- This is a test expectation correction only. No question mappings or topic assignments were changed.
+- CI run 47572590335: https://github.com/jalal2431/StudyHub/actions/runs/47572590335
+- The next run must confirm the updated browser suite and full workflow.
+
+
+### Tree-base correction — 6 December 2026
+
+- The browser assertion update commit eaeb3431bea7ec8c784df0700c1ec482bd0bb86f was accidentally created using the prior commit's tree as its base instead of its direct parent's tree.
+- This unintentionally restored the earlier CS subject-count assertion (37) even though the previous fix commit a5a896eb5650fd67d067e43c57cc9fedf6d3521a had correctly changed it to 55.
+- Re-applied the CS 55 assertion against the actual current branch files and built this commit from the current HEAD tree. This preserves the browser-test changes and all question-map additions.
+- CI run 47572681550 exposed this regression at the subject distribution assertion before browser tests began.
+
+
+### Live-versus-branch Question Bank audit — 6 December 2026
+
+- User-reported live Maths counts: 53 verified Paper 1 question references overall; 40 Paper 4 references overall; in 2025, seven Mechanics references and 32 Paper 1 references. These UI figures were reported by the user and have not been independently reproduced in a live browser during this audit.
+- Independently inspected the repository's current `main` map and regression assertions. Main commit: `65a3ebe141bfadfa094693289db8b63e6bdd8d74`. Its map test asserts 321 total records: Physics 217, Maths 67 and Computer Science 37. It does not contain the 2025 expansion batch from PR #34.
+- The expanded 802-record map (Physics 560, Maths 187, CS 55) is present on `vault/2025-yearly-expansion`, HEAD `4252e165d92eb04aa7c5a10c92156f1b3b7a6d37`, under open PR #34. PR #34 is not merged; therefore these branch counts must not be described as live-site counts.
+- Correction to earlier status messages: 802 is the branch's map/test total, not the current live Question Bank count. The earlier statement that 802 references were available on the live site was incorrect.
+- Latest full CI run `47572742660`: data/map checks and Workload Manager browser tests passed; Topical Navigator browser tests failed at line 218 because a strict locator found two valid CS Paper 1 PDF links (/12 and /11). The assertion incorrectly assumed only one link and attempted to read a single href.
+- Fixed the browser assertion to collect all matching QP hrefs and assert that the audited /11 PDF is among them. This is a test-only correction; no question mappings changed.
+- No merge, Pages deployment or production push performed. Re-run the complete workflow and confirm the actual deployed site after the branch passes; obtain explicit user approval before merging PR #34.
+
+
+- Follow-up checkpoint: browser-link assertion fix committed as `8aafdd327e0245a76cd21ecec0d38c397f4976f1`. The branch ref is updated and PR #34 points to this commit. No Actions run was returned for this SHA at the time of this note; do not claim the correction is validated until a new full workflow run is visible and passes.

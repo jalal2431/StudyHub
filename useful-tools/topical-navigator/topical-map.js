@@ -12,8 +12,8 @@ var chapterIds={
  9:"physics-as-9",10:"physics-as-10",11:"physics-as-11"
 };
 var records=[];
-function add(year,session,component,slug,questions){
- var source="https://pastopic.com/cambridge/physics-9702/papers/"+year+"/"+slug+"/"+component;
+function add(year,session,component,slug,questions,sourceOverride){
+ var source=sourceOverride||"https://pastopic.com/cambridge/physics-9702/papers/"+year+"/"+slug+"/"+component;
  questions.forEach(function(chapters,index){
   if(!chapters)return;
   records.push({
@@ -25,10 +25,19 @@ function add(year,session,component,slug,questions){
  });
 }
 // 2025
-add("2025","w","24","oct-nov",[[2],[4],[5,6],[7,8],[9,10],[11]]);
-add("2025","s","22","may-june",[[1,2,5],[4],[7,8],[3],[6],[9,10],[11]]);
-add("2025","s","23","may-june",[[2],[4,6],[5],[3,5],[7],[8],[9,10],[11]]);
-add("2025","w","21","oct-nov",[[2,5],[1,3,4],[6,9],[7,8],[10],[11]]);
+add("2025","w","24","oct-nov",[[2,3],[4],[5,6],[7,8],[1,9],[11]],"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_24.pdf");
+add("2025","s","22","may-june",[[1,2,5],[4],[7,8],[3,5],[6],[9,10],[11]],"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_22.pdf");
+add("2025","s","23","may-june",[[2,5],[4,6],[5],[3,5],[7],[8],[9,10],[11]],"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_23.pdf");
+add("2025","w","21","oct-nov",[[2,5],[1,3,4],[6,9],[7,8],[10],[11]],"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_21.pdf");
+// February/March 2025 Physics Paper 1, component 12 (40 questions).
+// Exact QP/MS covers checked; chapter assignments follow the printed question topics.
+addChapterTopics("25","m","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m25_qp_12.pdf",[
+ [1],[1],[2,3],[2],[2],[3],[3],[3],[4],[4],
+ [4],[1],[4],[5],[5],[5],[5],[5],[6],[6],
+ [6],[7],[7],[7],[7],[7],[8],[8],[8],[9],
+ [9],[10],[9],[10],[10],[10],[11],[11],[11],[11]
+]);
+
 // 2024
 add("2024","s","21","may-june",[[1,3],[2],[3],[6],[7,8],[9,10],[11]]);
 add("2024","s","22","may-june",[[1,5,7],[2,3],[9],[5,6],[9,10],[7,8],[11]]);
@@ -45,17 +54,28 @@ add("2021","w","21","oct-nov",[[1,4],[3,5],[6],[7],[9,10],[11]]);
 add("2021","w","22","oct-nov",[[1,9],null,[5],[7],[8],[9,10],[3,11]]);
 add("2021","w","23","oct-nov",[[4],[1,5],[1,4],[2],[7,8],[9,10]]);
 
-add("2025","s","12","may-june",[[1],[1],[1],[1],[2],[2],[3],[2],[3],[3],[3],[3],[3],[4],[4],[4],[4],[5],[5],[5],[6],[6],[6],[8],[7],[7],[7],[7],[8],[8],[8],[9],[9],[9],[10],[10],[10],[11],[11],[11]]);
-add("2025","w","12","oct-nov",[[1],[1],[1],[2],[2],[2],[2],[3],[3],[3],[3],[3],[4],[4],[4],[4],[5],[5],[5],[5],[6],[6],[6],[7],[7],[7],[7],[8],[8],[8],[8],[9],[9],[10],[10],[10],[10],[11],[11],[11]]);
+add("2025","s","12","may-june",[[1],[1],[4],[1],[7],[2],[3],[2],[3],[3],[3],[3],[3],[4],[4],[4],[4],[5],[5],[5],[6],[6],[6],[8],[7],[7],[7],[7],[8],[8],[8],[9],[9],[9],[10],[10],[10],[11],[11],[11]],"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_12.pdf");
+add("2025","w","12","oct-nov",[[4],[1],[1],[1],[2],[2],[2],[4],[3],[3],[3],[3],[4],[4],[4],[4],[5],[5],[5],[5],[6],[6],[6],[7],[7],[7],[7],[8],[8],[8],[8],[9],[9],[9],[10],[10],[10],[11],[11],[11]],"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_12.pdf");
 add("2024","s","12","may-june",[[1],[1],[3],[2],[2],[2],[3],[3],[3],[3],[4],[4],[4],[5],[5],[5],[5],[6],[6],[6],[7],[8],[8],[7],[7],[8],[8],[8],[9],[10],[9],[9],[9],[10],[10],[10],[11],[11],[11],[11]]);
 
 
+function addChapterTopics(year,session,component,source,questions){
+ questions.forEach(function(chapters,index){
+  if(!chapters)return;
+  records.push({
+   subject:"physics",paperId:"p1-p2",code:"9702",year:year,
+   session:session,component:String(component),question:String(index+1),
+   chapterIds:chapters.map(function(n){return chapterIds[n];}).filter(Boolean),
+   topicIds:[],mappingLevel:"chapter",source:source
+  });
+ });
+}
 function addTopics(subject,paperId,code,year,session,component,source,questions){
  questions.forEach(function(q){
   records.push({subject:subject,paperId:paperId,code:code,year:year,session:session,component:component,question:String(q.question),chapterIds:[],topicIds:q.topicIds,mappingLevel:"topic",source:source});
  });
 }
-addTopics("maths","p1","9709","25","s","12","https://paperstreak.com/past/9709_s25_12",[
+addTopics("maths","p1","9709","25","s","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_12.pdf",[
  {question:1,topicIds:["9709-p1-1.2"]},
  {question:2,topicIds:["9709-p1-1.1"]},
  {question:3,topicIds:["9709-p1-1.6"]},
@@ -68,8 +88,8 @@ addTopics("maths","p1","9709","25","s","12","https://paperstreak.com/past/9709_s
  {question:10,topicIds:["9709-p1-1.6"]},
  {question:11,topicIds:["9709-p1-1.1","9709-p1-1.2"]}
 ]);
-addTopics("maths","p1","9709","25","m","12","https://paperstreak.com/past/9709_m25_12",[
- {question:1,topicIds:["9709-p1-1.3"]},
+addTopics("maths","p1","9709","25","m","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m25_qp_12.pdf",[
+ {question:1,topicIds:["9709-p1-1.1"]},
  {question:2,topicIds:["9709-p1-1.7"]},
  {question:3,topicIds:["9709-p1-1.6"]},
  {question:4,topicIds:["9709-p1-1.4"]},
@@ -78,10 +98,11 @@ addTopics("maths","p1","9709","25","m","12","https://paperstreak.com/past/9709_m
  {question:7,topicIds:["9709-p1-1.5"]},
  {question:8,topicIds:["9709-p1-1.6"]},
  {question:9,topicIds:["9709-p1-1.7","9709-p1-1.8"]},
- {question:10,topicIds:["9709-p1-1.8"]},
+ {question:10,topicIds:["9709-p1-1.7","9709-p1-1.8"]},
  {question:11,topicIds:["9709-p1-1.2"]}
 ]);
-addTopics("maths","p1","9709","25","w","12","https://paperstreak.com/past/9709_w25_12",[
+
+addTopics("maths","p1","9709","25","w","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_12.pdf",[
  {question:1,topicIds:["9709-p1-1.1"]},
  {question:2,topicIds:["9709-p1-1.6"]},
  {question:3,topicIds:["9709-p1-1.2"]},
@@ -174,15 +195,464 @@ addTopics("maths","p4","9709","24","s","42","https://paperstreak.com/past/9709_s
  {question:6,topicIds:["9709-p4-4.2","9709-p4-4.3","9709-p4-4.5"]},
  {question:7,topicIds:["9709-p4-4.4","9709-p4-4.5"]}
 ]);
-addTopics("maths","p4","9709","25","s","42","https://paperstreak.com/past/9709_s25_42",[
+addTopics("maths","p4","9709","25","s","42","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_42.pdf",[
  {question:1,topicIds:["9709-p4-4.2","9709-p4-4.5"]},
- {question:2,topicIds:["9709-p4-4.3"]},
+ {question:2,topicIds:["9709-p4-4.3","9709-p4-4.5"]},
  {question:3,topicIds:["9709-p4-4.1"]},
  {question:4,topicIds:["9709-p4-4.2"]},
  {question:5,topicIds:["9709-p4-4.1","9709-p4-4.2","9709-p4-4.4"]},
  {question:6,topicIds:["9709-p4-4.2"]},
  {question:7,topicIds:["9709-p4-4.5"]}
 ]);
+
+/*
+ * Independently classified from the printed 9709/11/M/J/25 question paper.
+ * QP and MS endpoints were opened and the paper identity was confirmed.
+ * This is topic-level mapping; multi-topic questions retain all applicable syllabus topics.
+ */
+addTopics("maths","p1","9709","25","s","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_11.pdf",[
+ {question:1,topicIds:["9709-p1-1.5"]},
+ {question:2,topicIds:["9709-p1-1.7","9709-p1-1.8"]},
+ {question:3,topicIds:["9709-p1-1.6"]},
+ {question:4,topicIds:["9709-p1-1.8"]},
+ {question:5,topicIds:["9709-p1-1.6"]},
+ {question:6,topicIds:["9709-p1-1.1","9709-p1-1.3"]},
+ {question:7,topicIds:["9709-p1-1.7"]},
+ {question:8,topicIds:["9709-p1-1.3"]},
+ {question:9,topicIds:["9709-p1-1.4"]},
+ {question:10,topicIds:["9709-p1-1.2"]}
+]);
+
+
+/*
+ * Independently classified from the printed 9709/13/M/J/25 question paper.
+ * The exact matching QP and MS were opened; all eleven printed questions are mapped.
+ */
+addTopics("maths","p1","9709","25","s","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_13.pdf",[
+ {question:1,topicIds:["9709-p1-1.7"]},
+ {question:2,topicIds:["9709-p1-1.5","9709-p1-1.6"]},
+ {question:3,topicIds:["9709-p1-1.8"]},
+ {question:4,topicIds:["9709-p1-1.6"]},
+ {question:5,topicIds:["9709-p1-1.5"]},
+ {question:6,topicIds:["9709-p1-1.6"]},
+ {question:7,topicIds:["9709-p1-1.7"]},
+ {question:8,topicIds:["9709-p1-1.4"]},
+ {question:9,topicIds:["9709-p1-1.3"]},
+ {question:10,topicIds:["9709-p1-1.7"]},
+ {question:11,topicIds:["9709-p1-1.1","9709-p1-1.2"]}
+]);
+
+
+/*
+ * Independently classified from the printed 9709/15/M/J/25 question paper.
+ * The exact matching QP and MS were opened; all ten printed questions are mapped.
+ */
+addTopics("maths","p1","9709","25","s","15","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_15.pdf",[
+ {question:1,topicIds:["9709-p1-1.8"]},
+ {question:2,topicIds:["9709-p1-1.6"]},
+ {question:3,topicIds:["9709-p1-1.1","9709-p1-1.5"]},
+ {question:4,topicIds:["9709-p1-1.8"]},
+ {question:5,topicIds:["9709-p1-1.4"]},
+ {question:6,topicIds:["9709-p1-1.6"]},
+ {question:7,topicIds:["9709-p1-1.3"]},
+ {question:8,topicIds:["9709-p1-1.7"]},
+ {question:9,topicIds:["9709-p1-1.2"]},
+ {question:10,topicIds:["9709-p1-1.1","9709-p1-1.3"]}
+]);
+
+
+/*
+ * Independently classified from the printed 9709/11/O/N/25 question paper.
+ * Matching QP/MS covers identify the same October/November 2025 component;
+ * all eleven printed questions are mapped at syllabus-topic level.
+ */
+addTopics("maths","p1","9709","25","w","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_11.pdf",[
+ {question:1,topicIds:["9709-p1-1.1"]},
+ {question:2,topicIds:["9709-p1-1.5","9709-p1-1.6"]},
+ {question:3,topicIds:["9709-p1-1.6"]},
+ {question:4,topicIds:["9709-p1-1.1","9709-p1-1.2"]},
+ {question:5,topicIds:["9709-p1-1.5"]},
+ {question:6,topicIds:["9709-p1-1.2"]},
+ {question:7,topicIds:["9709-p1-1.4","9709-p1-1.7"]},
+ {question:8,topicIds:["9709-p1-1.8"]},
+ {question:9,topicIds:["9709-p1-1.6"]},
+ {question:10,topicIds:["9709-p1-1.3"]},
+ {question:11,topicIds:["9709-p1-1.7"]}
+]);
+
+
+/*
+ * Independently classified from the printed 9709/13/O/N/25 question paper.
+ * Matching QP/MS covers confirm the same October/November 2025 component;
+ * all eleven printed questions are mapped at syllabus-topic level.
+ */
+addTopics("maths","p1","9709","25","w","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_13.pdf",[
+ {question:1,topicIds:["9709-p1-1.6"]},
+ {question:2,topicIds:["9709-p1-1.5"]},
+ {question:3,topicIds:["9709-p1-1.7"]},
+ {question:4,topicIds:["9709-p1-1.6"]},
+ {question:5,topicIds:["9709-p1-1.4"]},
+ {question:6,topicIds:["9709-p1-1.2"]},
+ {question:7,topicIds:["9709-p1-1.2"]},
+ {question:8,topicIds:["9709-p1-1.3","9709-p1-1.7"]},
+ {question:9,topicIds:["9709-p1-1.8"]},
+ {question:10,topicIds:["9709-p1-1.1","9709-p1-1.2"]},
+ {question:11,topicIds:["9709-p1-1.7"]}
+]);
+
+
+/*
+ * Independently classified from the printed 9709/15/O/N/25 question paper.
+ * Matching QP/MS covers confirm the same October/November 2025 component;
+ * all eleven printed questions are mapped at syllabus-topic level.
+ */
+addTopics("maths","p1","9709","25","w","15","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_15.pdf",[
+ {question:1,topicIds:["9709-p1-1.3"]},
+ {question:2,topicIds:["9709-p1-1.6"]},
+ {question:3,topicIds:["9709-p1-1.1"]},
+ {question:4,topicIds:["9709-p1-1.4"]},
+ {question:5,topicIds:["9709-p1-1.1"]},
+ {question:6,topicIds:["9709-p1-1.5"]},
+ {question:7,topicIds:["9709-p1-1.7"]},
+ {question:8,topicIds:["9709-p1-1.8"]},
+ {question:9,topicIds:["9709-p1-1.6"]},
+ {question:10,topicIds:["9709-p1-1.2"]},
+ {question:11,topicIds:["9709-p1-1.7","9709-p1-1.8"]}
+]);
+
+
+/*
+ * Independently classified from the printed 9709/42/F/M/25 question paper.
+ * Matching QP/MS covers confirm the February/March 2025 Mechanics component;
+ * all seven printed questions are mapped at syllabus-topic level.
+ */
+addTopics("maths","p4","9709","25","m","42","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m25_qp_42.pdf",[
+ {question:1,topicIds:["9709-p4-4.1"]},
+ {question:2,topicIds:["9709-p4-4.2"]},
+ {question:3,topicIds:["9709-p4-4.5"]},
+ {question:4,topicIds:["9709-p4-4.2","9709-p4-4.4"]},
+ {question:5,topicIds:["9709-p4-4.2","9709-p4-4.3"]},
+ {question:6,topicIds:["9709-p4-4.1","9709-p4-4.2","9709-p4-4.4"]},
+ {question:7,topicIds:["9709-p4-4.2"]}
+]);
+
+
+/*
+ * Independently classified from the printed 9709/41/M/J/25 question paper.
+ * Matching QP/MS covers confirm the May/June 2025 Mechanics component;
+ * all seven printed questions are mapped at syllabus-topic level.
+ */
+addTopics("maths","p4","9709","25","s","41","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_41.pdf",[
+ {question:1,topicIds:["9709-p4-4.1","9709-p4-4.4"]},
+ {question:2,topicIds:["9709-p4-4.1"]},
+ {question:3,topicIds:["9709-p4-4.2"]},
+ {question:4,topicIds:["9709-p4-4.4","9709-p4-4.5"]},
+ {question:5,topicIds:["9709-p4-4.3","9709-p4-4.5"]},
+ {question:6,topicIds:["9709-p4-4.1","9709-p4-4.4","9709-p4-4.5"]},
+ {question:7,topicIds:["9709-p4-4.2"]}
+]);
+
+/*
+ * Independently classified from the printed 9709/43/M/J/25 question paper.
+ * Matching QP/MS covers confirm the May/June 2025 Mechanics component;
+ * all seven printed questions are mapped at syllabus-topic level.
+ */
+addTopics("maths","p4","9709","25","s","43","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_43.pdf",[
+ {question:1,topicIds:["9709-p4-4.3","9709-p4-4.5"]},
+ {question:2,topicIds:["9709-p4-4.4"]},
+ {question:3,topicIds:["9709-p4-4.2"]},
+ {question:4,topicIds:["9709-p4-4.1"]},
+ {question:5,topicIds:["9709-p4-4.4","9709-p4-4.5"]},
+ {question:6,topicIds:["9709-p4-4.5"]},
+ {question:7,topicIds:["9709-p4-4.2"]}
+]);
+
+/*
+ * Independently classified from the printed 9709/45/M/J/25 question paper.
+ * Matching QP/MS covers confirm the May/June 2025 Mechanics component;
+ * all seven printed questions are mapped at syllabus-topic level.
+ */
+addTopics("maths","p4","9709","25","s","45","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_45.pdf",[
+ {question:1,topicIds:["9709-p4-4.5"]},
+ {question:2,topicIds:["9709-p4-4.3","9709-p4-4.5"]},
+ {question:3,topicIds:["9709-p4-4.2"]},
+ {question:4,topicIds:["9709-p4-4.1"]},
+ {question:5,topicIds:["9709-p4-4.4","9709-p4-4.5"]},
+ {question:6,topicIds:["9709-p4-4.2"]},
+ {question:7,topicIds:["9709-p4-4.1","9709-p4-4.4","9709-p4-4.5"]}
+]);
+
+
+/*
+ * Independently classified from the printed 9709/41/O/N/25 question paper.
+ * Matching QP/MS covers confirm the October/November 2025 Mechanics component;
+ * all eight printed questions are mapped at syllabus-topic level.
+ */
+addTopics("maths","p4","9709","25","w","41","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_41.pdf",[
+ {question:1,topicIds:["9709-p4-4.4","9709-p4-4.5"]},
+ {question:2,topicIds:["9709-p4-4.3","9709-p4-4.5"]},
+ {question:3,topicIds:["9709-p4-4.1"]},
+ {question:4,topicIds:["9709-p4-4.5"]},
+ {question:5,topicIds:["9709-p4-4.1"]},
+ {question:6,topicIds:["9709-p4-4.2","9709-p4-4.3"]},
+ {question:7,topicIds:["9709-p4-4.2"]},
+ {question:8,topicIds:["9709-p4-4.1","9709-p4-4.4"]}
+]);
+
+/*
+ * Independently classified from the printed 9709/42/O/N/25 question paper.
+ * Matching QP/MS covers confirm the October/November 2025 Mechanics component;
+ * all seven printed questions are mapped at syllabus-topic level.
+ */
+addTopics("maths","p4","9709","25","w","42","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_42.pdf",[
+ {question:1,topicIds:["9709-p4-4.2"]},
+ {question:2,topicIds:["9709-p4-4.4"]},
+ {question:3,topicIds:["9709-p4-4.4","9709-p4-4.5"]},
+ {question:4,topicIds:["9709-p4-4.2","9709-p4-4.3"]},
+ {question:5,topicIds:["9709-p4-4.1","9709-p4-4.5"]},
+ {question:6,topicIds:["9709-p4-4.2"]},
+ {question:7,topicIds:["9709-p4-4.1","9709-p4-4.4"]}
+]);
+
+/*
+ * Independently classified from the printed 9709/43/O/N/25 question paper.
+ * Matching QP/MS covers confirm the October/November 2025 Mechanics component;
+ * all seven printed questions are mapped at syllabus-topic level.
+ */
+addTopics("maths","p4","9709","25","w","43","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_43.pdf",[
+ {question:1,topicIds:["9709-p4-4.2"]},
+ {question:2,topicIds:["9709-p4-4.4","9709-p4-4.5"]},
+ {question:3,topicIds:["9709-p4-4.1","9709-p4-4.5"]},
+ {question:4,topicIds:["9709-p4-4.2"]},
+ {question:5,topicIds:["9709-p4-4.2","9709-p4-4.4"]},
+ {question:6,topicIds:["9709-p4-4.3"]},
+ {question:7,topicIds:["9709-p4-4.1"]}
+]);
+
+/*
+ * Independently classified from the printed 9709/45/O/N/25 question paper.
+ * Matching QP/MS covers confirm the October/November 2025 Mechanics component;
+ * all six printed questions are mapped at syllabus-topic level.
+ */
+addTopics("maths","p4","9709","25","w","45","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_45.pdf",[
+ {question:1,topicIds:["9709-p4-4.1"]},
+ {question:2,topicIds:["9709-p4-4.2"]},
+ {question:3,topicIds:["9709-p4-4.4","9709-p4-4.5"]},
+ {question:4,topicIds:["9709-p4-4.2"]},
+ {question:5,topicIds:["9709-p4-4.1","9709-p4-4.4"]},
+ {question:6,topicIds:["9709-p4-4.3","9709-p4-4.5"]}
+]);
+
+
+/* May/June 2025 Physics Paper 1 variant 11 — 40 MCQs; exact QP/MS covers checked. */
+addChapterTopics("25","s","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_11.pdf",[
+ [1],[1],[1],[1],[2],[2],[2],[2],[3],[3],
+ [3],[5],[4],[4],[4],[4],[5],[5],[5],[5],
+ [6],[6],[6],[7],[7],[7],[7],[7],[8],[8],
+ [8],[9],[9],[10],[10],[10],[10],[11],[11],[11]
+]);
+
+
+/* May/June 2025 Physics Paper 1 variant 13 — 40 MCQs; exact QP/MS covers checked. */
+addChapterTopics("25","s","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_13.pdf",[
+ [1],[9],[1],[1],[2],[2],[2],[3],[3],[3],
+ [3],[4],[4],[4],[4],[5],[5],[5],[5],[6],
+ [6],[6],[6],[7],[7],[7],[7],[8],[8],[8],
+ [8],[9],[9],[9],[10],[10],[10],[11],[11],[11]
+]);
+
+
+/* May/June 2025 Physics Paper 1 variant 14 — 40 MCQs; exact QP/MS covers checked. */
+addChapterTopics("25","s","14","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_14.pdf",[
+ [1],[1],[1],[3],[2],[2],[3,4,5],[3],[3],[4],
+ [4],[4],[4],[5],[5],[5],[6],[6],[8],[7],
+ [7],[7],[7],[7],[8],[8],[8],[8],[9],[9],
+ [9],[9],[10],[10],[10],[10],[11],[11],[11],[11]
+]);
+
+
+/* October/November 2025 Physics Paper 1 variant 11 — 40 MCQs; exact QP/MS covers checked. */
+addChapterTopics("25","w","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_11.pdf",[
+ [1],[1],[1],[4],[2],[2],[2],[3],[3],[3],
+ [3],[3],[4],[4],[4],[4],[5],[5],[5],[6],
+ [6],[6],[6],[7],[7],[7],[7],[8],[8],[8],
+ [9],[11],[9],[10],[10],[9],[10],[11],[11],[11]
+]);
+
+
+/* October/November 2025 Physics Paper 1 variant 13 — 40 MCQs; exact QP/MS covers checked. */
+addChapterTopics("25","w","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_13.pdf",[
+ [1],[1],[1],[4],[2],[2],[2],[3],[3],[3],
+ [3],[3],[4],[4],[4],[4],[5],[5],[5],[6],
+ [6],[6],[6],[7],[7],[7],[7],[8],[8],[8],
+ [9],[11],[9],[10],[10],[9],[10],[11],[11],[11]
+]);
+
+/* October/November 2025 Physics Paper 1 variant 14 — 40 MCQs; exact QP/MS covers checked. */
+addChapterTopics("25","w","14","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_14.pdf",[
+ [1],[1],[1],[3],[2],[2],[2],[4],[4],[3,5],
+ [3,5],[4],[4],[4],[4],[5],[5],[5],[5],[6],
+ [6],[6],[6],[7],[7],[8],[7],[7],[8],[8],
+ [8],[9],[10],[9],[9],[10],[10],[11],[11],[11]
+]);
+
+
+/* February/March 2025 Physics Paper 2 variant 22 — seven structured questions; exact QP/MS covers checked. */
+addChapterTopics("25","m","22","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m25_qp_22.pdf",[
+ [1,4],[4],[2,3,5],[8],[7],[9],[11]
+]);
+
+
+/* May/June 2025 Physics Paper 2 variant 21 — seven structured questions; exact QP/MS covers checked. */
+addChapterTopics("25","s","21","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_21.pdf",[
+ [2,5],[4,6],[5,10],[8],[7],[9,10],[11]
+]);
+
+
+/* May/June 2025 Physics Paper 2 variant 24 — seven structured questions; exact QP/MS covers checked. */
+addChapterTopics("25","s","24","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_24.pdf",[
+ [4],[2,3],[3,5,6],[7,8],[9,10],[9,10],[11]
+]);
+
+
+/* October/November 2025 Physics Paper 2 variant 22 — six structured questions; exact QP/MS covers checked. */
+addChapterTopics("25","w","22","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_22.pdf",[
+ [1,3,4],[3,4],[4,6],[8],[10],[11]
+]);
+
+
+/* October/November 2025 Physics Paper 2 variant 23 — six structured questions; exact QP/MS covers checked. */
+addChapterTopics("25","w","23","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_23.pdf",[
+ [2,5],[1,3,4],[6,9],[7,8],[10],[11]
+]);
+
+
+/* February/March 2025 Physics Paper 3 variant 33 — two questions mapped to the existing practical-skills syllabus topics. */
+addTopics("physics","p3","9702","25","m","33","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m25_qp_33.pdf",[
+ {question:1,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"]},
+ {question:2,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3"]}
+]);
+
+
+/* May/June 2025 Physics Paper 3 variant 31 — two practical questions mapped to P3 topics. */
+addTopics("physics","p3","9702","25","s","31","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_31.pdf",[
+ {question:1,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"]},
+ {question:2,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]}
+]);
+
+
+/* May/June 2025 Physics Paper 3 variant 32 — two practical questions mapped to P3 topics. */
+addTopics("physics","p3","9702","25","s","32","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_32.pdf",[
+ {question:1,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"]},
+ {question:2,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]}
+]);
+
+
+/* May/June 2025 Physics Paper 3 variant 33 — two practical questions mapped to P3 topics. */
+addTopics("physics","p3","9702","25","s","33","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_33.pdf",[
+ {question:1,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"]},
+ {question:2,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3"]}
+]);
+
+
+/* May/June 2025 Physics Paper 3 variant 34 — two practical questions mapped to P3 topics. */
+addTopics("physics","p3","9702","25","s","34","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_34.pdf",[
+ {question:1,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"]},
+ {question:2,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]}
+]);
+
+
+/* May/June 2025 Physics Paper 3 variant 35 — two practical questions mapped to P3 topics. */
+addTopics("physics","p3","9702","25","s","35","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_35.pdf",[
+ {question:1,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"]},
+ {question:2,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]}
+]);
+
+
+/* May/June 2025 Physics Paper 3 variant 37 — two practical questions mapped to P3 topics. */
+addTopics("physics","p3","9702","25","s","37","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_37.pdf",[
+ {question:1,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"]},
+ {question:2,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3"]}
+]);
+
+
+/* May/June 2025 Physics Paper 3 variant 38 — two practical questions mapped to P3 topics. */
+addTopics("physics","p3","9702","25","s","38","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_38.pdf",[
+ {question:1,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"]},
+ {question:2,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]}
+]);
+
+
+/* October/November 2025 Physics Paper 3 variant 31 — two practical questions mapped to P3 topics. */
+addTopics("physics","p3","9702","25","w","31","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_31.pdf",[
+ {question:1,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"]},
+ {question:2,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]}
+]);
+
+
+/* October/November 2025 Physics Paper 3 variant 33 — two practical questions mapped to P3 topics. */
+addTopics("physics","p3","9702","25","w","33","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_33.pdf",[
+ {question:1,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"]},
+ {question:2,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3"]}
+]);
+
+
+/* October/November 2025 Physics Paper 3 variant 34 — two practical questions mapped to P3 topics. */
+addTopics("physics","p3","9702","25","w","34","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_34.pdf",[
+ {question:1,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"]},
+ {question:2,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3"]}
+]);
+
+
+
+/* October/November 2025 Physics Paper 3 variant 35 — Q1 rod equilibrium and Q2 rolling bottle, mapped to the practical-skills syllabus. */
+addTopics("physics","p3","9702","25","w","35","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_35.pdf",[
+ {question:1,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"]},
+ {question:2,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]}
+]);
+
+/* October/November 2025 Physics Paper 3 variant 37 — Q1 rod equilibrium and Q2 rolling bottle, mapped to the practical-skills syllabus. */
+addTopics("physics","p3","9702","25","w","37","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_37.pdf",[
+ {question:1,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"]},
+ {question:2,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]}
+]);
+
+/* October/November 2025 Physics Paper 3 variant 36 — Q1 coupled oscillations and Q2 string tension, mapped to the practical-skills syllabus. */
+addTopics("physics","p3","9702","25","w","36","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_36.pdf",[
+ {question:1,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"]},
+ {question:2,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]}
+]);
+
+/* October/November 2025 Physics Paper 3 variant 38 — Q1 coupled oscillations and Q2 string tension, mapped to the practical-skills syllabus. */
+addTopics("physics","p3","9702","25","w","38","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_38.pdf",[
+ {question:1,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"]},
+ {question:2,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]}
+]);
+
+addTopics("cs","p1","9618","25","s","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_qp_11.pdf",[
+ {question:1,topicIds:["9618-p1-3.2"]},
+ {question:2,topicIds:["9618-p1-1.3","9618-p1-2.1"]},
+ {question:3,topicIds:["9618-p1-1.1","9618-p1-1.2a"]},
+ {question:4,topicIds:["9618-p1-3.1"]},
+ {question:5,topicIds:["9618-p1-8.1","9618-p1-8.2","9618-p1-8.3"]},
+ {question:6,topicIds:["9618-p1-3.1","9618-p1-4.1","9618-p1-5.1"]},
+ {question:7,topicIds:["9618-p1-6.1","9618-p1-6.2"]},
+ {question:8,topicIds:["9618-p1-4.2","9618-p1-4.3"]}
+]);
+
+addTopics("cs","p1","9618","25","w","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_qp_11.pdf",[
+ {question:1,topicIds:["9618-p1-1.1"]},
+ {question:2,topicIds:["9618-p1-8.1","9618-p1-8.2","9618-p1-8.3"]},
+ {question:3,topicIds:["9618-p1-3.2"]},
+ {question:4,topicIds:["9618-p1-4.3"]},
+ {question:5,topicIds:["9618-p1-5.1","9618-p1-5.2"]},
+ {question:6,topicIds:["9618-p1-3.1","9618-p1-4.1"]},
+ {question:7,topicIds:["9618-p1-2.1"]},
+ {question:8,topicIds:["9618-p1-6.1","9618-p1-7.1"]},
+ {question:9,topicIds:["9618-p1-3.1"]},
+ {question:10,topicIds:["9618-p1-3.1"]}
+]);
+
 var api={version:1,records:records};
 root.StudyHubTopicalQuestionMap=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
