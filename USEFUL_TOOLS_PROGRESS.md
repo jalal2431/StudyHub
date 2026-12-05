@@ -1297,3 +1297,11 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - This is a test expectation correction only. No question mappings or topic assignments were changed.
 - CI run 47572590335: https://github.com/jalal2431/StudyHub/actions/runs/47572590335
 - The next run must confirm the updated browser suite and full workflow.
+
+
+### Tree-base correction — 6 December 2026
+
+- The browser assertion update commit eaeb3431bea7ec8c784df0700c1ec482bd0bb86f was accidentally created using the prior commit's tree as its base instead of its direct parent's tree.
+- This unintentionally restored the earlier CS subject-count assertion (37) even though the previous fix commit a5a896eb5650fd67d067e43c57cc9fedf6d3521a had correctly changed it to 55.
+- Re-applied the CS 55 assertion against the actual current branch files and built this commit from the current HEAD tree. This preserves the browser-test changes and all question-map additions.
+- CI run 47572681550 exposed this regression at the subject distribution assertion before browser tests began.
