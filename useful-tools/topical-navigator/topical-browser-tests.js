@@ -37,7 +37,9 @@ const server=http.createServer((req,res)=>{
   check(await page.locator("#tn-paper option").count()===2,"Maths P1 and Mechanics routes are available");
   check(await page.locator("#tn-chapter option").count()===9&&await page.locator("#tn-topic").isHidden()&&await page.locator("#tn-chapter").locator("option").nth(1).textContent().then(t=>t.includes("Quadratics")),"Maths P1 exposes its eight syllabus areas directly as chapter choices without a duplicate topic selector");
   await page.selectOption("#tn-paper","p4");
-  check(await page.locator("#tn-chapter option").count()===2&&await page.locator("#tn-topic option").count()===6,"Maths Mechanics exposes its chapter and five individual topics");
+  check(await page.locator("#tn-chapter option").count()===6&&await page.locator("#tn-topic").isHidden()&&await page.locator("#tn-chapter").locator("option").nth(1).textContent().then(t=>t.includes("Forces and equilibrium"))&&await page.locator("#tn-chapter").locator("option").nth(5).textContent().then(t=>t.includes("Energy, work and power")),"Maths Mechanics exposes its five syllabus areas directly as chapter choices without a duplicate topic selector");
+  await page.selectOption("#tn-chapter","9709-p4-4.2");
+  check(await page.locator(".tn-result").count()>0&&(await page.locator("#tn-question-results").textContent()).includes("Kinematics of motion in a straight line"),"Maths Mechanics chapter filtering returns the mapped kinematics questions");
   await page.selectOption("#tn-paper","p1");
   check((await page.locator("#tn-syllabus-count").textContent()).includes("8 syllabus topics"),"selected syllabus coverage count is visible");
   check(await page.locator(".tn-archive-card").count()>0,"ten-year paper catalogue populates full-paper archive");
