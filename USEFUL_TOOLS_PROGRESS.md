@@ -1250,3 +1250,8 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Latest observed run before that fix: `47570084224` (failure on prior commit `7ce00220a0ec6c0208573031184af58ed110c943`). A workflow for the current HEAD may still be queued; check Actions before claiming validation.
 - No question-map records were changed in this regression fix. Current asserted totals remain 776 (Physics 552, Maths 187, CS 37).
 - Resume by checking the workflow for `71d0adeaa0204e1af90d11dfe39cf08a7e8144c0`; inspect the full browser-test log. Then continue Physics P3 O/N inventory from /35, /36, /37, /38. Do not repeat O/N /31, /33 or /34, nor any M/J/F/M P3 variants listed in the authoritative checkpoint above.
+
+
+### Checkpoint metadata correction
+- The follow-up checkpoint itself was committed after the browser-test fix. Therefore the **current branch HEAD is now** `e590e948c2b9b3c67acbc79ecae85b33473c6a6f` (progress-document-only commit after browser-test fix `71d0adeaa0204e1af90d11dfe39cf08a7e8144c0`).
+- Workflow `47570112857` is validating code commit `71d0adeaa0204e1af90d11dfe39cf08a7e8144c0` and was in progress when checked. Check the latest run after this documentation-only commit as well.
