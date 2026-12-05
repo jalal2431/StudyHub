@@ -754,3 +754,36 @@ Current PR #34 remains draft, unmerged and undeployed.
 - Maths P1/P4 2025 complete.
 - Physics P1 2025 complete for all listed variants.
 - Physics P2 F/M /22 and M/J /21, /22 complete; /22 was corrected in place, not duplicated.
+
+
+## Question Vault checkpoint — 6 December 2026 (Physics P2 May/June variant 23 re-audited)
+
+Current PR #34 remains draft, unmerged and undeployed.
+
+### Physics P2 2025 completed/re-audited
+- F/M /22: 7 questions newly mapped.
+- M/J /21: 7 questions newly mapped.
+- M/J /22: 7 existing questions re-audited; Q4 includes dynamics and energy.
+- M/J /23: 8 existing questions re-audited; Q1 includes kinematics and energy.
+- Exact QP and matching MS covers checked for all four completed components. Existing /22 and /23 records were edited in place, not duplicated; exact direct QP source URLs are now stored.
+- Per-question topic sequences and direct links are in `question-vault/2025-audit.md`.
+
+### Current code/test totals
+- Question map: 735 records — Physics 511, Maths 187, CS 37.
+- Exact map tests assert all seven questions for F/M /22 and M/J /21, /22; all eight questions for M/J /23; direct QP sources; key mixed-topic assignments.
+- Latest branch HEAD: `0c8ea5c85808f0a64e088831fc37cd28051f459e`.
+- Latest test commit: `b9fd446b5b83f9f4da7c6f374fea4dba27bf2fa2`.
+- Workflow run `47568221712` is pending for the latest map-test commit; preceding run `47568135945` remains in progress on the earlier map commit. Inspect latest full test logs before claiming validation success.
+
+### Exact next actions
+1. Check run `47568221712` and inspect full map/browser logs.
+2. Continue Physics P2 M/J /24 (new mapping); M/J /22 and /23 are already re-audited.
+3. Continue Physics P2 O/N /21, /22, /23, /24; re-audit existing /21 and /24 in place, add /22 and /23 if missing.
+4. Then complete Physics P3 using practical-skill tags, not theory chapters.
+5. Finish CS P1/P2 2025 after Physics; do not start 2024 until all 2025 components are reconciled.
+6. Update this file and the audit after each batch with exact SHA, test status, totals and next component.
+
+### Do not repeat completed work
+- Maths P1/P4 2025 complete.
+- Physics P1 2025 complete for all listed variants.
+- Physics P2 F/M /22 and M/J /21, /22, /23 complete. Do not append duplicate records for existing /22 or /23.
