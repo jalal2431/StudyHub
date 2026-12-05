@@ -110,8 +110,17 @@ Status: Initial implementation committed; static route checks passed; visual bro
 - All tool subpages are design previews only. No grade calculation, syllabus tracking, mistake persistence, topical index or timer interaction is active yet.
 
 ### Milestone 2 — Grade & Component Calculator
-Status: Not started.
-Next: research official component combinations, weightings and thresholds; define normalized sourced data; implement/test calculation engine; build selectors, mark entry, result and target-grade modes; verify representative results against Cambridge sources.
+Status: Functional implementation prepared for first publication; automated tests and deployment verification pending.
+- Data set: June 2026 official threshold PDFs for 9709, 9702 and 9618, plus the official component-weighting document.
+- Imported 20 Mathematics routes, 14 Physics routes and 6 Computer Science routes, including AS and linear full A-level combinations.
+- Physics practical components 31–35, 37 and 38 use the published 0.75 weighting (40 raw marks become 30 weighted marks). Included Maths and CS routes use their official factors.
+- Calculation engine validates whole-number raw marks, applies exact component weighting, totals the syllabus marks and applies Cambridge's .5-up final-total rule before selecting the exact-combination grade threshold.
+- UI supports subject, AS/full linear A-level, component-combination selection, component mark input, live threshold display, full-grade calculation and target-grade planning.
+- Target planner uses unrounded partial weighted marks until all components are considered; suggested component marks are illustrative, evenly spread and conservative.
+- PUM is explicitly not generated. Cambridge reports it separately; it cannot be derived from the raw marks or threshold table.
+- This release imports June 2026 only. Historical series and staged A-level carry-forward routes remain future work.
+- Includes Node regression tests and a dedicated GitHub Actions workflow; record final run and commit SHA after publication.
+
 
 ### Milestone 3 — Workload Manager + Mistake Bank
 Status: Not started.
