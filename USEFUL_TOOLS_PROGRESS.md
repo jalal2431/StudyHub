@@ -1316,3 +1316,6 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Latest full CI run `47572742660`: data/map checks and Workload Manager browser tests passed; Topical Navigator browser tests failed at line 218 because a strict locator found two valid CS Paper 1 PDF links (/12 and /11). The assertion incorrectly assumed only one link and attempted to read a single href.
 - Fixed the browser assertion to collect all matching QP hrefs and assert that the audited /11 PDF is among them. This is a test-only correction; no question mappings changed.
 - No merge, Pages deployment or production push performed. Re-run the complete workflow and confirm the actual deployed site after the branch passes; obtain explicit user approval before merging PR #34.
+
+
+- Follow-up checkpoint: browser-link assertion fix committed as `8aafdd327e0245a76cd21ecec0d38c397f4976f1`. The branch ref is updated and PR #34 points to this commit. No Actions run was returned for this SHA at the time of this note; do not claim the correction is validated until a new full workflow run is visible and passes.
