@@ -307,3 +307,38 @@ For all newly mapped or re-audited Maths P1 components listed above, the exact Q
 - F/M /12 and M/J /12 and O/N /12 were already present before this expansion. Their existing records have been audited and corrected in place; do not append new blocks for them.
 - A duplicate F/M /12 block was briefly introduced and then removed after the duplicate-map test caught it. The current map has one record per question key.
 - Do not repeat the completed /11, /13 or /15 M/J mappings, or /11 O/N and /13 O/N mappings.
+
+
+## Question Vault checkpoint — 6 December 2026 (Maths P1 2025 complete)
+
+Current PR #34 remains a draft on `vault/2025-yearly-expansion`: https://github.com/jalal2431/StudyHub/pull/34. No merge or deployment.
+
+### Maths P1 2025 — completed coverage
+All listed variants for Maths P1 in the 2025 audit inventory now have a question-level mapping:
+- F/M 2025: 9709/12 — 11 questions, existing map re-audited and corrected in place.
+- M/J 2025: 9709/11 — 10; 9709/12 — 11, existing map re-audited; 9709/13 — 11; 9709/15 — 10.
+- O/N 2025: 9709/11 — 11; 9709/12 — 10, existing map re-audited; 9709/13 — 11; 9709/15 — 11.
+- Every listed QP and matching MS cover checked. Exact direct QP links and topic assignments are in `question-vault/2025-audit.md`.
+- No duplicate question records; pre-existing /12 maps were edited in place rather than duplicated.
+
+### Current code/test totals
+- Question map: 385 records total — Physics 217, Maths 131, CS 37.
+- Default Maths P1 browser result count expected: 117.
+- M/J 2025 Maths P1: 42 mapped questions.
+- O/N 2025 Maths P1: 43 mapped questions across /11, /12, /13, /15.
+- Exact question-sequence/source URL assertions now cover the completed 2025 Maths P1 components.
+- Latest branch HEAD: `b30b7b141dc6600c334cfb625962e7213cb7171f` (latest code commit is `57b0aa5ff5d2592d287dd9c1366af581f135d001`; audit doc update followed).
+- Latest workflow run `47566654975` is pending for code commit `57b0aa5ff5d2592d287dd9c1366af581f135d001`. Earlier runs were cancelled by subsequent commits; do not call them failures. Check the latest run before declaring success.
+
+### Exact resume point — next stage
+1. Wait for workflow run `47566654975`; inspect the full browser tests and fix any failures before continuing.
+2. Start Maths P4 / Mechanics 1 for 2025. Audit February/March, May/June, October/November variants from the component inventory in `question-vault/2025-audit.md`. For each, verify exact QP/MS covers, question counts and topic assignments; check whether existing maps need correction before adding.
+3. After Maths P4, complete Physics P1, P2 and P3 (P3 uses practical-skill tags), then Computer Science P1/P2.
+4. Do not start 2024 until all 2025 sessions/components/variants have been reconciled.
+5. Update this file and the audit after each batch. Never redo the completed Maths P1 mappings above.
+
+### Maths P1 mapping record details
+- /11, /13, /15 M/J and /11, /13, /15 O/N are new map blocks; exact question numbers and topics were read from each printed QP.
+- /12 F/M was pre-existing. The old mapping had Q1 incorrectly assigned to coordinate geometry and Q10 missing differentiation; both were corrected. Its source now points to the exact QP PDF.
+- /12 M/J and /12 O/N were pre-existing. Their 11- and 10-question maps were checked against the printed QPs and matching MS covers; exact direct QP source URLs replaced the generic paperstreak links.
+- The temporary duplicate /12 F/M block introduced during work was removed; the duplicate-key regression passed in the subsequent map validation.
