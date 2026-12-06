@@ -24,7 +24,7 @@ Question-to-topic/chapter classifications were checked against the Exam Science 
 
 ## Mappings added
 
-- Maths P1 /12: 12 sequential questions, 75 marks; current 9709 P1 topic IDs.
+- Maths P1 /12: 12 sequential questions, 75 marks; current 9709 P1 topic IDs. The exact per-question sequence is asserted against the source inventory in tests.
 - Physics P1 /12: 40 sequential MCQs, 40 marks; historical question topics mapped to the current AS Physics chapter IDs.
 - Physics P2 /22: 7 sequential structured questions, 60 marks; question topics mapped to the current AS Physics chapter IDs.
 - Total new records: 59.
