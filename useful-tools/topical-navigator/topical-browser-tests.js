@@ -537,6 +537,12 @@ await page.selectOption("#tn-subject","cs");
   check(physics23OnText.includes("9702/13/O/N/23 Q1")&&physics23OnText.includes("9702/13/O/N/23 Q40"),"Physics 2023 O/N Paper 1 variant 13 exposes its independently mapped Q1–Q40 range");
   check(physics23OnLinks.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_13.pdf"),"Physics 9702/13 O/N/23 opens its exact direct question paper");
 
+  await page.selectOption("#tn-session","s");
+  const physics23MjText=await page.locator("#tn-question-results").textContent();
+  const physics23MjLinks=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  check(await page.locator(".tn-result").count()===120&&["11","12","13"].every(component=>physics23MjText.includes("9702/"+component+"/M/J/23 Q1")&&physics23MjText.includes("9702/"+component+"/M/J/23 Q40")),"Physics 2023 M/J Paper 1 exposes all 120 questions across variants 11, 12 and 13");
+  check(["11","12","13"].every(component=>physics23MjLinks.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_"+component+".pdf")),"all three Physics 9702 M/J/23 P1 variants open their matching direct question papers");
+
   await page.click("#tn-reset");
   check(await page.locator("#tn-subject").inputValue()==="maths"&&await page.locator("#tn-paper").inputValue()==="p1"&&await page.locator("#tn-component").count()===0&&await page.locator("#tn-question-type").count()===0,"reset restores defaults and no redundant filters are rendered");
   check(errors.length===0,"no navigator runtime errors: "+errors.join("; "));
