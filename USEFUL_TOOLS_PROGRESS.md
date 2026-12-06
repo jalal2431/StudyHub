@@ -2164,3 +2164,11 @@ This section supersedes earlier historical notes in this file that still describ
 - Added 11 topic-level references for 9709/12 F/M 2024, with the exact direct QP source and matching MS cover verified.
 - Current totals: 1,292 mapped questions — Physics 560, Maths 220, CS 512; catalogue 971 component records.
 - Next: complete remaining 2024 Maths P1 O/N variants, then 2024 Maths P4, then Physics 2024.
+
+
+## 2024 Maths P1 O/N 2024 variant 11 — 6 December 2026
+
+- Verified the 9709/11 O/N 2024 QP and matching MS covers: Paper 1 Pure Mathematics 1, October/November 2024, 75 marks.
+- Added all 11 numbered questions to the Maths P1 topic map using the exact direct QP URL. Coverage includes binomial expansion, differentiation, circular measure, quadratics/functions, coordinate geometry, integration, trigonometry, AP/GP and inverse functions.
+- Added exact question-sequence, topic-level and direct source assertions; browser acceptance checks the 11 O/N results and matching QP link.
+- Current expected totals: 1,303 references — Physics 560, Maths 231, CS 512. CI pending.
