@@ -1327,7 +1327,7 @@ for(const [component,expected] of Object.entries(physicsP1ON21Specs)){
  const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="21"&&r.session==="w"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
  assert.equal(rows.length,40,"9702/"+component+"/O/N/21 has all 40 MCQs");
  assert.deepEqual(rows.map(r=>Number(r.question)),Array.from({length:40},(_,i)=>i+1),"9702/"+component+"/O/N/21 question numbers are sequential");
- assert.deepEqual(rows.map(r=>r.chapterIds),expected.map(n=>["9702-as-"+n]),"9702/"+component+"/O/N/21 chapter tags match the question-level topic inventory");
+ assert.deepEqual(rows.map(r=>r.chapterIds),expected.map(n=>["physics-as-"+n]),"9702/"+component+"/O/N/21 chapter tags match the question-level topic inventory");
  assert.ok(rows.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_"+component+".pdf"),"9702/"+component+"/O/N/21 has exact QP source and chapter mapping");
 }
 const physicsP2ON22=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="21"&&r.session==="w"&&r.component==="22"&&r.question==="2");
