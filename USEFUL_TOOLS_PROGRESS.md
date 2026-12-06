@@ -2462,3 +2462,12 @@ This section supersedes earlier historical notes in this file that still describ
 - Current totals after merge: 1,909 mapped questions — Physics 1,102, Maths 295, CS 512; Full Paper Finder catalogue remains 988 components. 2023 P3 now covers all 11 available components and both questions in each.
 - Pages deployment for the latest application commit is pending; verify the latest Pages workflow before claiming the P3 batch is live.
 - Next: audit the 2022 question map/catalogue for gaps and expand verified missing references. Keep all 2024/2025 maps unchanged and do not expand 9608 beyond the agreed pre-2021 scope.
+
+
+## 2022 Physics catalogue gap identified — 6 December 2026
+
+- The 2022 catalogue audit found a missing session-level gap: the Physics catalogue listed only the February/March 2022 five-component session, while the full May/June and October/November 2022 sessions were absent.
+- Independent session inventories confirm 17 components for M/J 2022 (11, 12, 13; 21, 22, 23; 31–35; 41–43; 51–53) and 17 for O/N 2022 (11, 12, 13; 21, 22, 23; 31, 33–36; 41–43; 51–53). Direct QP/MS file patterns were sampled against the PapaCambridge archive.
+- Added both missing 17-component Physics manifests, catalogue assertions for exact component coverage and matching direct QP/MS URLs, and a cache-bust update for the Full Paper Finder.
+- Work is staged on vault/2022-physics-catalogue; regression and browser validation pending. Expected catalogue count after merge: 1,022 component records (988 current + 34 Physics 2022 M/J and O/N additions). The question map is not changed in this catalogue-only batch; mapping 2022 Physics variants is a subsequent task.
+- Next: validate CI and merge if clean, then continue the 2022 question-map audit across Physics and the other subjects. Preserve the 2024/2025 maps and existing 9608 historical coverage.

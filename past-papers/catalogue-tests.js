@@ -71,6 +71,17 @@ const physicsMJ23=papers.filter(p=>p.subject==="physics"&&p.code==="9702"&&p.yea
 assert.equal(physicsMJ23.map(p=>p.component).sort().join(","),"11,12,13,21,22,23,31,32,33,34,35,41,42,43,51,52,53","all 17 verified 2023 M/J Physics components are indexed");
 assert.ok(physicsMJ23.every(p=>p.source==="PapaCambridge"&&p.qp.endsWith("/9702_s23_qp_"+p.component+".pdf")&&p.ms.endsWith("/9702_s23_ms_"+p.component+".pdf")),"2023 M/J Physics components use matching direct QP/MS PDFs");
 
+const physicsMJ22=papers.filter(p=>p.subject==="physics"&&p.code==="9702"&&p.year==="22"&&p.session==="s");
+assert.equal(physicsMJ22.length,17,"all 17 available 9702 May/June 2022 components are indexed");
+assert.equal(physicsMJ22.map(p=>p.component).sort().join(","),"11,12,13,21,22,23,31,32,33,34,35,41,42,43,51,52,53","M/J 2022 Physics catalogue includes all available components");
+assert.ok(physicsMJ22.every(p=>p.source==="PapaCambridge"&&p.qp.endsWith("/9702_s22_qp_"+p.component+".pdf")&&p.ms.endsWith("/9702_s22_ms_"+p.component+".pdf")),"all M/J 2022 Physics components use matching direct QP/MS PDFs");
+
+const physicsON22=papers.filter(p=>p.subject==="physics"&&p.code==="9702"&&p.year==="22"&&p.session==="w");
+assert.equal(physicsON22.length,17,"all 17 available 9702 October/November 2022 components are indexed");
+assert.equal(physicsON22.map(p=>p.component).sort().join(","),"11,12,13,21,22,23,31,33,34,35,36,41,42,43,51,52,53","O/N 2022 Physics catalogue includes all available components");
+assert.ok(physicsON22.every(p=>p.source==="PapaCambridge"&&p.qp.endsWith("/9702_w22_qp_"+p.component+".pdf")&&p.ms.endsWith("/9702_w22_ms_"+p.component+".pdf")),"all O/N 2022 Physics components use matching direct QP/MS PDFs");
+
+
 assert.ok(papers.some(p => p.subject === 'maths' && p.year === '25' && p.session === 'w' && p.component === '65'), 'Maths 2025 October/November variant 65 is indexed');
 assert.ok(papers.some(p => p.subject === 'maths' && p.year === '21' && p.session === 's' && p.component === '63'), 'Maths 2021 May/June component is indexed');
 assert.ok(papers.some(p => p.subject === 'maths' && p.year === '22' && p.session === 'w' && p.component === '63'), 'Maths 2022 October/November component is indexed');
@@ -116,4 +127,4 @@ assert.ok(htmlScriptHasCacheBust(), 'page cache-busts the updated catalogue scri
 assert.ok(!papers.some(p => p.year === '27'), 'unlisted future year 2027 is not fabricated');
 assert.ok(!fs.readFileSync('past-papers/index.html', 'utf8').includes('data-resource='), 'global resource type selector is removed');
 assert.ok(source.includes('These Computer Science papers use the retired Cambridge 9608 syllabus'), 'legacy syllabus disclaimer is rendered after old-code searches');
-console.log('Past-paper catalogue tests passed: ' + papers.length + ' direct PDF component records checked (976 PapaCambridge, 6 verified Dynamic Papers legacy overrides, 6 verified AskZ 9618 M/J 2022 direct files).');
+console.log('Past-paper catalogue tests passed: ' + papers.length + ' direct PDF component records checked (1010 PapaCambridge, 6 verified Dynamic Papers legacy overrides, 6 verified AskZ 9618 M/J 2022 direct files).');
