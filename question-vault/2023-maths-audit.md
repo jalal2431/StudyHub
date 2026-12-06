@@ -2,7 +2,7 @@
 
 ## Scope
 
-Fill the verified 2023 May/June gaps in the currently supported Maths paper trees: Pure Mathematics 1 (Paper 1) and Mechanics (Paper 4). The existing /12 P1 map was retained; this batch adds the missing P1 /11 and /13 variants and all three M1 variants /41–/43.
+Fill the verified 2023 May/June gaps in the currently supported Maths paper trees: Pure Mathematics 1 (Paper 1) and Mechanics (Paper 4). The existing /12 P1 question and topic assignments were retained; its old landing-page source was corrected to the exact direct QP PDF. This batch adds the missing P1 /11 and /13 variants and all three M1 variants /41–/43.
 
 ## Source verification
 
@@ -14,7 +14,7 @@ The exact PapaCambridge question papers and matching mark schemes were opened an
 - [9709/42 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_qp_42.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_ms_42.pdf): Mechanics, 50 marks; 7 numbered questions.
 - [9709/43 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_qp_43.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_ms_43.pdf): Mechanics, 50 marks; 7 numbered questions.
 
-The existing [9709/12 M/J/23 P1 record](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_qp_12.pdf) remains unchanged and continues to provide its 11 sequential question references.
+The existing [9709/12 M/J/23 P1 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_qp_12.pdf) and matching [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_ms_12.pdf) were opened and verified. Its 11 question/topic assignments remain unchanged; the map source was upgraded from a PaperStreak landing page to the exact direct QP PDF.
 
 Question-to-topic classification was cross-checked against the component question inventories:
 - [9709/11 M/J/23 topic and question inventory](https://prepwithtee.com/yearly/a-level/mathematics-9709/2023/9709-11-may-june)
@@ -34,7 +34,7 @@ Question-to-topic classification was cross-checked against the component questio
 
 - Data tests verify exact per-component counts, sequential question numbering, topic-level mapping IDs and exact QP source URLs for all five new components.
 - Browser acceptance checks verify all 33 M/J/23 P1 results, all 21 Mechanics results and the direct QP links for each component.
-- The existing /12 P1 map was not modified.
+- Existing /12 question/topic assignments were not modified; its source was corrected to the verified direct QP PDF.
 
 ## Resulting totals (after the batch)
 
