@@ -2535,3 +2535,13 @@ This section supersedes earlier historical notes in this file that still describ
 - Current totals after merge: 2,388 mapped questions — Physics 1,411, Maths 419, CS 558; Full Paper Finder catalogue now contains 1,034 component records. The 2026 CS batch adds 46 AS question references and all twelve P1–P4 catalogue components, including Paper 2 inserts.
 - 2026 M/J coverage audit: 9618 has six AS components /11–/13 and /21–/23 mapped; 9702 has 23 released components across P1–P5; 9709 has 24 released components across P1–P6. None of the 2026 Physics or Maths papers are mapped or indexed yet.
 - Next: add the released 2026 Physics and Maths papers to the catalogue and map the AS components relevant to the current study tracks (Physics P1/P2/P3 practical; Maths P1/M1). Then fill verified gaps in older session variants. Preserve the agreed historical 9608 boundary.
+
+
+## 2026 May/June Physics and Mathematics catalogue expansion; Maths AS mapped — 6 December 2026
+
+- Added all 23 released 9702 May/June 2026 components and all 24 released 9709 May/June 2026 components to the Full Paper Finder catalogue.
+- Verified that 9702/21/M/J/26 has a matching published mark scheme on Dynamic Papers rather than the usual PapaCambridge direct host; added a narrowly scoped direct-PDF override for that one resource. The other 46 components use their matching PapaCambridge QP/MS PDFs.
+- Added question-level topic mappings for 2026 Maths P1 variants /11, /12, /13, /15 (44 questions) and Mechanics 1 variants /41, /42, /43, /45 (25 questions), based on the printed paper summaries and per-question topic inventories.
+- Added catalogue assertions for all 47 2026 Physics/Maths components, map tests for all 69 Maths questions, and browser checks for the 2026 Maths P1/M1 filters and direct links.
+- Work is staged on vault/2026-maths-as-mj; full regression and browser validation pending. Expected totals after merge: 2,457 mapped questions — Physics 1,411, Maths 488, CS 558; Full Paper Finder catalogue expected to grow from 1,034 to 1,081 component records.
+- Next: map the released 2026 Physics AS components (P1 /11–/14, P2 /21–/24 and P3 practical /31–/38 where available), then audit the remaining 2026 A2 and older-session gaps without expanding legacy 9608 beyond the agreed boundary.
