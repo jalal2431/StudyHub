@@ -2111,3 +2111,15 @@ This section supersedes earlier historical notes in this file that still describ
 2. Keep the current 9618 AS mapping stable; do not rewrite or duplicate the 475 mapped current-syllabus question references.
 3. Move on to Mathematics 9709 and Physics 9702 question-reference expansion, as the user requested. Preserve the existing map, verify exact QP/MS and every question before adding, and update this file after each meaningful batch.
 4. Recheck GitHub Pages deployment independently when possible; code merge and live deployment are separate states.
+
+
+## 2024 expansion — Maths P1 M/J first batch — 6 December 2026
+
+- New branch: `vault/2024-yearly-expansion`, based on current main after the 9618 AS merge and the preserved 2025 audit.
+- Verified the official covers and matching mark schemes for 9709/11 M/J 2024 and 9709/13 M/J 2024. Both QPs are Paper 1 Pure Mathematics 1, May/June 2024, 75 marks; both matching MS covers confirm the same component/session and maximum mark.
+- Re-audited the existing 9709/12 M/J 2024 record: opened its exact QP and MS; replaced the former PaperStreak landing-page source with the exact direct QP PDF. Its ten existing question mappings were preserved; no duplicate added.
+- Added all 11 questions for /11 and all 11 for /13, using the existing P1 syllabus IDs (quadratics, functions, coordinate geometry, circular measure, trigonometry, series, differentiation and integration).
+- Public session inventory lists only /11, /12 and /13 for 9709 P1 M/J 2024; no /15 is listed, so no /15 record was invented. Source inventory: https://askzbot.com/papers/cambridge/9709 and https://e2alearning.com/past-papers/caie/as-a-level/9709/2024/mj.
+- Updated map regression tests to expect 1,281 total references (Physics 560, Maths 209, CS 512), verify 11 sequential questions in each new component, and verify the existing /12 source is now the exact QP.
+- Updated browser acceptance to check 32 2024 M/J P1 questions across /11, /12 and /13 and each matching direct QP link.
+- Pending CI. Next: finish the remaining verified 2024 Maths P1/P4 variants, then proceed to Physics 2024.
