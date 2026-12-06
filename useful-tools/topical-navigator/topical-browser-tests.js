@@ -43,7 +43,17 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-paper","p1");
   check((await page.locator("#tn-syllabus-count").textContent()).includes("8 syllabus topics"),"selected syllabus coverage count is visible");
   check(await page.locator(".tn-archive-card").count()>0,"ten-year paper catalogue populates full-paper archive");
-  check(await page.locator(".tn-result").count()===117,"default Maths P1 shows all mapped questions across the audited 2023–2025 sessions, including the completed O/N variant 15");
+  check(await page.locator(".tn-result").count()===139,"default Maths P1 includes all mapped questions across audited 2023–2025 plus the two new 2024 May/June variants");
+  await page.selectOption("#tn-year","24");
+  await page.selectOption("#tn-session","s");
+  const mathsP1M24Text=await page.locator("#tn-question-results").textContent();
+  check(await page.locator(".tn-result").count()===32&&["9709/11/M/J/24 Q1","9709/12/M/J/24 Q1","9709/13/M/J/24 Q1"].every(code=>mathsP1M24Text.includes(code))&&!mathsP1M24Text.includes("9709/15/M/J/24"),"Maths P1 May/June 2024 shows the three verified variants and all 32 mapped questions");
+  const mathsP1V11=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9709/11/M/J/24 Q1",exact:true})});
+  check(await mathsP1V11.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_qp_11.pdf","Maths P1 /11 M/J 2024 opens its matching direct question paper");
+  const mathsP1V12=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9709/12/M/J/24 Q1",exact:true})});
+  check(await mathsP1V12.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_qp_12.pdf","existing Maths P1 /12 M/J 2024 mapping opens the exact QP rather than its former PaperStreak page");
+  const mathsP1V13=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9709/13/M/J/24 Q1",exact:true})});
+  check(await mathsP1V13.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_qp_13.pdf","Maths P1 /13 M/J 2024 opens its matching direct question paper");
 
   await page.selectOption("#tn-subject","physics");
   check(await page.locator("#tn-paper option").count()===3,"Physics offers Paper 1, Paper 2 and Paper 3 directly in the Paper selector");
