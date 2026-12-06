@@ -111,6 +111,16 @@ const server=http.createServer((req,res)=>{
    check(await page.locator(".tn-result").count()===40&&physicsP1FM24Text.includes("9702/12/F/M/24 Q1")&&physicsP1FM24Text.includes("9702/12/F/M/24 Q40"),"Physics Paper 1 F/M 2024 exposes all 40 MCQs for variant 12");
    const physicsP1FM24Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9702/12/F/M/24 Q1",exact:true})});
    check(await physicsP1FM24Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m24_qp_12.pdf","Physics P1 F/M 2024 opens its matching direct QP");
+   await page.selectOption("#tn-year","24");
+   await page.selectOption("#tn-session","w");
+   const physicsP1ON24Text=await page.locator("#tn-question-results").textContent();
+   check(await page.locator(".tn-result").count()===120&&["9702/11/O/N/24 Q1","9702/12/O/N/24 Q1","9702/13/O/N/24 Q1"].every(code=>physicsP1ON24Text.includes(code)),"Physics Paper 1 O/N 2024 exposes all 120 MCQs across variants 11, 12 and 13");
+   const physicsP1ON24V11=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9702/11/O/N/24 Q1",exact:true})});
+   check(await physicsP1ON24V11.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_11.pdf","Physics P1 O/N 2024 /11 opens its matching direct QP");
+   const physicsP1ON24V12=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9702/12/O/N/24 Q1",exact:true})});
+   check(await physicsP1ON24V12.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_12.pdf","Physics P1 O/N 2024 /12 opens its matching direct QP");
+   const physicsP1ON24V13=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9702/13/O/N/24 Q1",exact:true})});
+   check(await physicsP1ON24V13.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_13.pdf","Physics P1 O/N 2024 /13 opens its matching direct QP");
    await page.selectOption("#tn-year","25");
    await page.selectOption("#tn-session","s");
    await page.selectOption("#tn-chapter","physics-as-1");

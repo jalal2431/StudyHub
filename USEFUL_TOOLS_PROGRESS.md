@@ -2276,3 +2276,10 @@ This section supersedes earlier historical notes in this file that still describ
 - Added all 40 MCQs from 9702/12 F/M 2024 with chapter-level mappings and exact direct QP source.
 - Current totals: 1,495 mapped questions — Physics 688, Maths 295, CS 512; catalogue 971 component records.
 - 2024 Physics P1 coverage now includes F/M /12 and M/J /11,/12,/13. O/N /11,/12,/13 remain to map. 2024 P2 includes F/M /22 plus the already-mapped M/J/O/N variants. P3 practical components remain uncompleted.
+
+
+## 2024 Physics P1 O/N variants mapped — 6 December 2026
+
+- Added all 40 MCQs for 9702/11, /12 and /13 O/N 2024, 120 total. Matching mark schemes were opened and confirm all three components have Q1–Q40 and 40 marks; exact QP/MS covers match October/November 2024.
+- Mapped all questions across the existing 11 AS Physics theory chapters, with exact direct QP source per component. Added sequential-number, chapter-level, source and browser assertions for all 120 results and direct QP links.
+- Expected totals: 1,615 overall — Physics 808, Maths 295, CS 512. CI pending.

@@ -231,3 +231,24 @@ Scope: 9709 Mathematics P1/P4, followed by 9702 Physics P1/P2/P3. Do not duplica
 - PR #44 merged as `9cd42168d53e919433e534d1e4e3bb55694071e6`; Useful Tools run `47588164760` passed all 16 steps.
 - Added all 40 questions in 9702/12 F/M/24 with chapter-level mapping and exact direct QP source.
 - Current totals: 1,495 overall — Physics 688, Maths 295, CS 512.
+
+
+## 9702 Physics Paper 1 — October/November 2024
+
+### 9702/11 O/N/24
+- QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_11.pdf
+- MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_ms_11.pdf
+- MS cover confirms Paper 1 Multiple Choice, October/November 2024, maximum 40; mark scheme lists Q1–Q40.
+- Forty MCQs mapped across the 11 AS Physics chapters.
+
+### 9702/12 O/N/24
+- QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_12.pdf
+- MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_ms_12.pdf
+- MS cover confirms Paper 1 Multiple Choice, October/November 2024, maximum 40; mark scheme lists Q1–Q40.
+- Forty MCQs mapped across the 11 AS Physics chapters.
+
+### 9702/13 O/N/24
+- QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_13.pdf
+- MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_ms_13.pdf
+- MS cover confirms Paper 1 Multiple Choice, October/November 2024, maximum 40; mark scheme lists Q1–Q40.
+- Forty MCQs mapped across the 11 AS Physics chapters.
