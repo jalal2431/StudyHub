@@ -2804,5 +2804,13 @@ This section supersedes earlier historical notes in this file that still describ
 - Found a catalogue presentation omission: 9702/36/O/N/21 was present in the manifest but absent from the Physics component-name lookup, so Paper Finder labelled it generically. Added the missing 36 → Advanced Practical Skills label and a regression assertion.
 - Static branch validation: 3,414 unique references (Physics 2,125; Maths 731; CS 558); 201 references in the 2021 O/N scoped set, including the 18 pre-existing P2 questions plus 183 new records. Zero duplicate keys or invalid Workload Manager IDs. All changed JavaScript files parse.
 - Data tests now assert exact question counts, sequential question numbers, chapter/topic assignments and direct QP URLs. Browser tests cover all 6 Maths components, 3 Physics P1 variants, the repaired P2 /22 Q2, and all 5 P3 variants including /36.
-- Audit: question-vault/2021-oct-nov-as-audit.md. Branch: as/2021-oct-nov-as-variants. PR/CI pending; do not count the 183 new records as live until CI passes and the PR merges.
+- Audit: question-vault/2021-oct-nov-as-audit.md. PR #72 passed full CI (run #47655393986) and merged to main as f75458851dabb8d578cacf8c0800832d940fcd72. All 183 new records are now in main.
 - Next official series after this merge: 2022 February/March and May/June AS components, all catalogue-listed variants. Continue excluding A2 papers and keep the cancelled 2020 M/J practice set separate.
+
+
+## PR #72 merge checkpoint — 6 December 2026
+
+- PR #72 merged to main as f75458851dabb8d578cacf8c0800832d940fcd72 after the full regression/browser workflow passed (run #47655393986).
+- Main map: 3,414 references — Physics 2,125; Maths 731; CS 558.
+- 2021 O/N AS coverage: Maths 52 references; Physics 149 references (120 P1, 19 P2, 10 P3). All catalogue-listed variants for the scoped papers are included.
+- Post-merge main regression and Pages deployment are running; verify before reporting the live site updated.
