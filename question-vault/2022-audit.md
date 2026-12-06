@@ -1,6 +1,6 @@
 # 9618 Computer Science — 2022 component audit
 
-Scope: verified October/November 2022 Computer Science Paper 1 components in StudyHub. The current StudyHub paper catalogue manifest lists O/N/22 for 9618; no M/J/22 CS component is currently catalogued in the manifest, so this batch is limited to the three verified O/N Paper 1 variants.
+Scope: Cambridge 9618 current-syllabus AS Paper 1 and Paper 2 for 2022, including both May/June and October/November sessions. The original sections below preserve the October/November mapping record. **A previous statement that M/J/22 was not catalogued was incorrect and is superseded by the reconciliation section at the end of this file and the source-endpoint audit in `2022-mj22-cs-source-endpoint-audit.md`.**
 
 ## Verified components
 
@@ -59,3 +59,24 @@ Total added in this batch: **29 question references** across the three O/N/22 Pa
 - Added seven topic-level mappings with exact QP source. No question wording or mark-scheme answers copied.
 
 Total added in this batch: **23 question references** across the three O/N/22 Paper 2 variants. Combined with O/N/22 Paper 1 (29), the 2022 O/N CS total is **52 references**.
+
+
+## May/June 2022 reconciliation — all AS Paper 1 and Paper 2 variants
+
+The six May/June 2022 components were already represented in the paper catalogue and topical map; this section reconciles them with the actual source papers rather than adding duplicates. The earlier opening sentence claiming that no M/J/22 Computer Science component was catalogued is incorrect and superseded.
+
+| Component | Paper | Mapped questions | Final QP question | Current map |
+|---|---|---:|---:|---|
+| 9618/11 | Paper 1 | 6 | Q6 | Complete sequence |
+| 9618/12 | Paper 1 | 9 | Q9 | Complete sequence |
+| 9618/13 | Paper 1 | 8 | Q8 | Complete sequence |
+| 9618/21 | Paper 2 | 8 | Q8 | Complete sequence |
+| 9618/22 | Paper 2 | 8 | Q8 | Complete sequence |
+| 9618/23 | Paper 2 | 9 | Q9 | Complete sequence |
+| **Total** | **P1 + P2** | **48** |  | **6/6 source endpoints match** |
+
+Each matching mark scheme is present in the catalogue, and Paper 2 inserts /21, /22 and /23 are present. The topical-map regression tests already assert the six expected counts and continuous question sequences; browser tests check 23 M/J P1 results and 25 M/J P2 results across all three variants. No topical map additions were required.
+
+See [the dedicated M/J/22 source-endpoint audit](2022-mj22-cs-source-endpoint-audit.md) for direct QP/MS/insert links and the endpoint evidence.
+
+The full 2022 AS CS P1/P2 scope is **12 components and 100 mapped references**: 48 from M/J/22 and 52 from O/N/22. This is separate from A2 CS Paper 3 and Paper 4, which are outside the current StudyHub AS audit scope.
