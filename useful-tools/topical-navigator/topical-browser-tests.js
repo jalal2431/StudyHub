@@ -874,7 +874,7 @@ await page.selectOption("#tn-subject","cs");
   await page.selectOption("#tn-paper","p1-p2");
   const physicsP1ON21Text=await page.locator("#tn-question-results").textContent();
   const physicsP1ON21Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
-  check(await page.locator(".tn-result").count()===120&&["11","12","13"].every(component=>physicsP1ON21Text.includes("9702/"+component+"/O/N/21 Q40")),"Physics P1 O/N 2021 exposes all 120 MCQs across /11, /12 and /13");
+  check(await page.locator(".tn-result").count()===139&&["11","12","13"].every(component=>physicsP1ON21Text.includes("9702/"+component+"/O/N/21 Q40"))&&physicsP1ON21Text.includes("9702/22/O/N/21 Q7"),"Physics AS theory O/N 2021 exposes all 120 P1 MCQs and 19 P2 questions across all variants");
   check(["11","12","13"].every(component=>physicsP1ON21Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_"+component+".pdf")),"all three Physics P1 O/N 2021 variants open exact direct QPs");
   check(physicsP1ON21Text.includes("9702/22/O/N/21 Q2"),"Physics P2 /22 O/N 2021 includes the previously omitted electric-field Q2");
   await page.selectOption("#tn-paper","p3");
