@@ -1338,7 +1338,7 @@ for(const component of ["31","33","34","35","36"]){
  const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.year==="21"&&r.session==="w"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
  assert.equal(rows.length,2,"9702/"+component+"/O/N/21 has both practical tasks");
  assert.deepEqual(rows.map(r=>Number(r.question)),[1,2],"9702/"+component+"/O/N/21 task numbers are sequential");
- assert.deepEqual(rows.map(r=>r.topicIds),[p3skills1,p3skills2],"9702/"+component+"/O/N/21 uses both practical-skill sets");
+ assert.deepEqual(rows.map(r=>r.topicIds),[p3SkillsQ1,p3SkillsQ2],"9702/"+component+"/O/N/21 uses both practical-skill sets");
  assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_"+component+".pdf"),"9702/"+component+"/O/N/21 has exact QP source and practical skill IDs");
 }
 
