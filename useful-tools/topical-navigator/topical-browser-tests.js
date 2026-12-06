@@ -631,6 +631,16 @@ await page.selectOption("#tn-subject","cs");
   check(await page.locator(".tn-result").count()===25&&mathsM1_2026Components.every(([component,count])=>mathsM1_2026Text.includes("9709/"+component+"/M/J/26 Q1")&&mathsM1_2026Text.includes("9709/"+component+"/M/J/26 Q"+count)),"Maths 2026 M/J M1 exposes all 25 questions across four variants");
   check(mathsM1_2026Components.every(([component])=>mathsM1_2026Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_qp_"+component+".pdf")),"all four Maths 2026 M1 variants open their exact direct question papers");
 
+  await page.selectOption("#tn-subject","physics");
+  await page.selectOption("#tn-paper","p1");
+  await page.selectOption("#tn-year","26");
+  await page.selectOption("#tn-session","s");
+  const physicsP1_2026Text=await page.locator("#tn-question-results").textContent();
+  const physicsP1_2026Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  const physicsP1_2026Components=["11","12","13","14"];
+  check(await page.locator(".tn-result").count()===160&&physicsP1_2026Components.every(component=>physicsP1_2026Text.includes("9702/"+component+"/M/J/26 Q1")&&physicsP1_2026Text.includes("9702/"+component+"/M/J/26 Q40")),"Physics 2026 M/J P1 exposes all 160 MCQs across variants 11–14");
+  check(physicsP1_2026Components.every(component=>physicsP1_2026Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_"+component+".pdf")),"all four Physics 2026 P1 variants open their exact direct question papers");
+
   await page.click("#tn-reset");
   check(await page.locator("#tn-subject").inputValue()==="maths"&&await page.locator("#tn-paper").inputValue()==="p1"&&await page.locator("#tn-component").count()===0&&await page.locator("#tn-question-type").count()===0,"reset restores defaults and no redundant filters are rendered");
   check(errors.length===0,"no navigator runtime errors: "+errors.join("; "));
