@@ -3108,3 +3108,10 @@ This section supersedes earlier historical notes in this file that still describ
 - All seven Maths P4 and eleven Physics P3 endpoints agree with the current map; the latter end at practical task Q2. Matching MS covers had already been checked during prior mapping/source audits. No map or test change was needed.
 - Independent Maths/Physics endpoint review advances from 161/252 to 179/252; 73 remain. Existing 2023 P1/P2 checks are not repeated.
 - Next: verify 2024 Maths P4 and Physics P1/P3, then continue by year. Reconcile CS 9618 P1/P2 (2021–2026) separately from the 252-component Maths/Physics denominator.
+
+## 2024 Maths P4 and Physics P3 final-question source verification — 7 December 2026
+
+- Visually checked and reconciled the final question-bearing page in all 18 catalogue-listed 2024 QPs: seven Maths 9709 Paper 4 variants and eleven Physics 9702 Paper 3 practical variants. Direct QP/MS pairs, final question/task numbers and physical PDF pages are recorded in `question-vault/2024-maths-p4-physics-p3-final-question-source-audit.md`.
+- All endpoints agree with the map: Maths P4 ends at Q7 except O/N /41, which ends at Q8; each Physics P3 paper ends at task Q2. The 2024 P1 and P2 endpoint checks already existed, so they were not repeated.
+- No mapping or test change was needed. Cumulative Maths/Physics endpoint confirmation advances from 179/252 to 197/252, leaving 55 components.
+- Next: verify 2025 Maths P4 and Physics P1/P3. Continue the separate 2021–2026 CS 9618 P1/P2 reconciliation.
