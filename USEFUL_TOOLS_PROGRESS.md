@@ -3016,3 +3016,10 @@ This section supersedes earlier historical notes in this file that still describ
 - Fetched all four 2020 Mathematics P1 QP/MS pairs. Visually checked each QP cover and last numbered-question page, plus every matching MS cover and its 75-mark maximum. These QPs append unnumbered additional-answer pages, so the last question is on printed page 17, not the final physical PDF page.
 - Endpoints match the map: F/M /12=Q12; O/N /11=Q11, /12=Q11, /13=Q11. No mapping or test changes were needed. The F/M sitting is February/March and is separate from the cancelled May/June practice-only collection.
 - Recorded results in `question-vault/2020-maths-p1-final-question-source-audit.md`. The source endpoint audit now covers 56 of 252 components; 196 remain. The AS map remains at 3,050 references (Maths 803, Physics 2,247).
+
+
+## 2021 Mathematics P1 final-question source verification - 6 December 2026
+
+- Fetched all seven 2021 Mathematics P1 QP/MS pairs. Visually checked every QP cover, its final numbered-question pages, and each paired MS cover. All mark schemes confirm the matching component/session and 75-mark maximum.
+- Endpoints match the map: F/M /12=Q11; M/J /11=Q11, /12=Q12, /13=Q11; O/N /11=Q10, /12=Q12, /13=Q10. The PDFs may append unnumbered additional-answer sheets; those were excluded when identifying the final question.
+- Recorded results in `question-vault/2021-maths-p1-final-question-source-audit.md`. The source endpoint audit now covers 63 of 252 components; 189 remain. The AS map remains at 3,050 references (Maths 803, Physics 2,247). No map or test changes were needed.
