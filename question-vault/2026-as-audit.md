@@ -1,0 +1,61 @@
+# 2026 May/June AS Maths and Physics question-count audit
+
+Date: 6 December 2026
+
+## Scope
+
+All currently released May/June 2026 variants in the requested AS scope:
+- Mathematics 9709 Paper 1 Pure Mathematics 1 and Paper 4 Mechanics.
+- Physics 9702 Paper 1 Multiple Choice, Paper 2 AS Structured Questions and Paper 3 Advanced Practical Skills.
+
+The catalogue contains 23 components and the topical map contains 266 question/task references.
+
+## Paper-by-paper expected counts
+
+| Syllabus | Component | Mapped questions/tasks | Last mapped | Exact catalogue QP/MS pair | Every map row uses catalogue QP |
+|---|---:|---:|---|---|---|
+| 9709 | 11 | 11 | Q11 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_qp_11.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_ms_11.pdf) | Yes |
+| 9709 | 12 | 10 | Q10 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_qp_12.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_ms_12.pdf) | Yes |
+| 9709 | 13 | 11 | Q11 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_qp_13.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_ms_13.pdf) | Yes |
+| 9709 | 15 | 12 | Q12 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_qp_15.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_ms_15.pdf) | Yes |
+| 9709 | 41 | 6 | Q6 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_qp_41.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_ms_41.pdf) | Yes |
+| 9709 | 42 | 7 | Q7 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_qp_42.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_ms_42.pdf) | Yes |
+| 9709 | 43 | 7 | Q7 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_qp_43.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_ms_43.pdf) | Yes |
+| 9709 | 45 | 5 | Q5 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_qp_45.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_ms_45.pdf) | Yes |
+| 9702 | 11 | 40 | Q40 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_11.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_11.pdf) | Yes |
+| 9702 | 12 | 40 | Q40 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_12.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_12.pdf) | Yes |
+| 9702 | 13 | 40 | Q40 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_13.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_13.pdf) | Yes |
+| 9702 | 14 | 40 | Q40 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_14.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_14.pdf) | Yes |
+| 9702 | 21 | 5 | Q5 | [QP](https://dynamicpapers.com/wp-content/uploads/2026/11/9702%20Physics%20June%202026%20Question%20Paper%20%2021.pdf?dl=1) · [MS](https://dynamicpapers.com/wp-content/uploads/2026/11/9702%20Physics%20June%202026%20Mark%20Scheme%20%2021.pdf?dl=1) | Yes |
+| 9702 | 22 | 6 | Q6 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_22.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_22.pdf) | Yes |
+| 9702 | 23 | 5 | Q5 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_23.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_23.pdf) | Yes |
+| 9702 | 24 | 7 | Q7 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_24.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_24.pdf) | Yes |
+| 9702 | 31 | 2 | Q2 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_31.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_31.pdf) | Yes |
+| 9702 | 32 | 2 | Q2 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_32.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_32.pdf) | Yes |
+| 9702 | 33 | 2 | Q2 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_33.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_33.pdf) | Yes |
+| 9702 | 34 | 2 | Q2 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_34.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_34.pdf) | Yes |
+| 9702 | 35 | 2 | Q2 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_35.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_35.pdf) | Yes |
+| 9702 | 37 | 2 | Q2 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_37.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_37.pdf) | Yes |
+| 9702 | 38 | 2 | Q2 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_38.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_38.pdf) | Yes |
+
+## Reconciled totals
+
+| Paper | Components | References |
+|---|---:|---:|
+| Maths P1 | 4 | 44 |
+| Maths P4 Mechanics | 4 | 25 |
+| Physics P1 | 4 | 160 |
+| Physics P2 | 4 | 23 |
+| Physics P3 | 7 | 14 |
+| **Total** | **23** | **266** |
+
+The totals reconcile with the merged mapping PRs:
+- PR #60: all 44 P1 and 25 Mechanics references (69 Maths).
+- PR #61: all 160 Physics P1 MCQs across /11,/12,/13,/14.
+- PR #62: all 23 Physics P2 questions and all 14 Physics P3 practical tasks.
+
+All 23 component pairs have exact direct QP/MS URLs in the catalogue. The merged PR tests assert exact component counts, sequential question numbering, valid topic/chapter IDs and direct QP URLs.
+
+## Release boundary
+
+As of 6 December 2026, October/November 2026 AS question papers are not yet present in the available catalogue. Do not fabricate them or infer their availability. Add them only when the actual papers and matching mark schemes are published and verified.
