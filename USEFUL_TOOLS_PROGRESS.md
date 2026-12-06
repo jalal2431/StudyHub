@@ -2635,3 +2635,14 @@ This section supersedes earlier historical notes in this file that still describ
 - This is a reconciliation/audit update only. No production catalogue or question-map changes were made in this step.
 - Current baseline remains 2,697 mapped records (Physics 1,608; Maths 531; CS 558). The 67 gaps do not include the additional 2020 M/J practice papers not yet present in the catalogue.
 - Next active work: Maths P1/P4 gap closure first, with all variants per session; then Physics P1/P2/P3. Do not resume A2 work.
+
+
+### 2020 February/March AS first mapping batch — branch validation
+
+- Prepared 59 question references for three previously unmapped catalogue components: Maths 9709 P1 /12 (12 questions), Physics 9702 P1 /12 (40 MCQs), and Physics 9702 P2 /22 (7 structured questions).
+- Opened and checked the exact QP/MS covers for all three pairs. Maths P1 uses topic-level IDs; historical Physics question classifications are translated to the current AS Workload Manager chapter IDs, avoiding invalid old full-syllabus topic numbering.
+- Added data assertions for exact counts, sequential question numbering, valid syllabus IDs and direct QP sources; added browser acceptance checks for all 59 references and all three direct QP links. Static validation on the branch: 2,756 unique references, no duplicate keys, no invalid paper/chapter/topic IDs.
+- Source audit: `question-vault/2020-march-as-audit.md`. Updated overall reconciliation: `question-vault/as-coverage-audit.md`.
+- Still on branch `as/2020-march-initial`; PR/CI/merge pending. Do not count the 59 as live until regression/browser checks pass and the PR is merged.
+- Deferred in this first batch: Maths 9709/42 F/M/20 (QP could not be independently opened, although its MS cover was checked) and Physics 9702/33 F/M/20 (matching MS could not be independently opened). Continue only after exact source-pair verification.
+- Do not touch A2 paper mapping; continue the AS-first scope only.
