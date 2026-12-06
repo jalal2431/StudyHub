@@ -2307,3 +2307,12 @@ This section supersedes earlier historical notes in this file that still describ
 - Useful Tools run `47588686999` passed data/catalogue checks and Workload Manager browser tests, then failed at the old initial Paper 3 browser assertion. That assertion only allowed `/25` references, but this PR correctly adds `/24` practical papers to the default archive.
 - Updated the initial P3 acceptance check to allow the verified 2024 and 2025 question-reference years while still requiring valid 9702 Paper 3 Q1/Q2 records. This is a stale browser expectation, not a map or source error.
 - Re-run the full Useful Tools workflow on the new branch head before merging PR #46.
+
+
+## 2024 Physics P3 batch merged — 6 December 2026
+
+- PR #46 merged into main as `d114b481d2ee710b22e683e6b0832843d96c8b17`.
+- Useful Tools regression run `47588836142` passed all 16 steps, including map/catalogue validation, Workload Manager browser, Topical Navigator browser, Study Timer and JavaScript syntax checks.
+- Added both practical questions for all 11 verified 9702 2024 P3 components: F/M /33; M/J /31–/35; O/N /31,/33,/34,/35,/36. Total 22 new question references mapped to existing P3 practical-skills topics.
+- Current totals: 1,637 mapped questions — Physics 830, Maths 295, CS 512; catalogue 971 component records.
+- 2024 Physics P1 coverage: F/M /12, M/J /11-/13, O/N /11-/13. 2024 P3: all 11 available catalogue components. Next priority: verify and map 2024 Physics P2 variants comprehensively, then work backwards through 2023/2022 and fill any catalogue gaps. Do not invent unavailable component variants.
