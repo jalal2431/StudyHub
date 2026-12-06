@@ -2922,3 +2922,11 @@ This section supersedes earlier historical notes in this file that still describ
 - Revisited the 2021 O/N Physics P2 audit: /21 and /23 each have 6 questions; /22 has 7, including the legacy-AS electric-fields Q2 added in PR #72.
 - Added explicit data assertions for all three component totals and complete sequential Q1..Q6/Q7 numbering. This closes a test-coverage gap: the previous suite asserted the special /22 Q2 but did not assert the full /21,/22,/23 P2 question sequences together.
 - No map data changed; the component counts already exist. PR/CI pending.
+
+
+## PR #77 merge checkpoint — 2021 O/N Physics P2 full-count assertions
+
+- PR #77 merged as `d32e084012e1a8007e165744988e8c15fda80389` after full regression/browser CI passed (run #47659767444).
+- Added explicit complete-count assertions for all 2021 O/N Physics P2 variants: /21 Q1–Q6, /22 Q1–Q7, /23 Q1–Q6. The special legacy electric-fields Q2 in /22 remains separately tested.
+- No map data changed; the existing 19 references were already present. This closes a test-coverage gap in the independent final-question audit.
+- Continue auditing older component counts and 2020 M/J cancelled practice-only papers; keep the latter separate from real exam sittings.
