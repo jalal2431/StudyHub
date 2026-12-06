@@ -116,6 +116,16 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-paper","p2");
   check((await page.locator("#tn-subject-label").textContent()).includes("Paper 2 · AS Structured"),"results heading identifies Physics Paper 2 accurately");
   check(await page.locator("#tn-chapter option").count()===12,"Physics Paper 2 shares the correct AS theory syllabus chapters");
+  await page.selectOption("#tn-chapter","all");
+  await page.selectOption("#tn-topic","all");
+  await page.selectOption("#tn-year","24");
+  await page.selectOption("#tn-session","m");
+  const fmPhysicsP2Text=await page.locator("#tn-question-results").textContent();
+  check(await page.locator(".tn-result").count()===8&&["9702/22/F/M/24 Q1","9702/22/F/M/24 Q8"].every(code=>fmPhysicsP2Text.includes(code)),"Physics Paper 2 F/M 2024 exposes all eight mapped structured questions");
+  const fmPhysicsP2Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9702/22/F/M/24 Q1",exact:true})});
+  check(await fmPhysicsP2Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m24_qp_22.pdf","Physics P2 F/M 2024 opens its matching direct QP");
+  await page.selectOption("#tn-year","25");
+  await page.selectOption("#tn-session","s");
   await page.selectOption("#tn-chapter","physics-as-1");
   await page.selectOption("#tn-topic","9702-as-1.1");
   check(await page.locator(".tn-result").count()===1&&(await page.locator("#tn-question-results").textContent()).includes("/22/")&&!((await page.locator("#tn-question-results").textContent()).includes("/12/")),"Physics Paper 2 selection returns structured questions only");
