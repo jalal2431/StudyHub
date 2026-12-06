@@ -1,0 +1,75 @@
+# 2020–2026 AS catalogue-wide structural coverage audit
+
+Date: 6 December 2026
+
+## Scope
+
+This audit compares the current Topical Navigator question map with every component in the Paper Finder catalogue that falls within the requested AS scope:
+
+- Mathematics 9709: Paper 1 Pure Mathematics 1 and Paper 4 Mechanics.
+- Physics 9702: Paper 1 Multiple Choice, Paper 2 AS Structured, and Paper 3 Advanced Practical Skills.
+- Years: 2020 through 2026, including all catalogue-listed variants and sessions.
+
+Computer Science is intentionally excluded from the 2020–2026 sweep; its current syllabus mapping remains 2022+ only. A2 Maths and Physics papers are excluded.
+
+## Structural results
+
+| Measure | Result |
+|---|---:|
+| Catalogue-listed AS components | 252 |
+| Maths components | 90 |
+| Physics components | 162 |
+| Components with at least one mapped question | 252 |
+| Zero-mapped components | 0 |
+| Total question references | 3,048 |
+| Maths references | 803 |
+| Physics references | 2,245 |
+| Duplicate question numbers | 0 |
+| Internal question-number gaps | 0 |
+
+For every catalogue component, the map contains at least one reference; question numbering begins at Q1 and is continuous through the highest mapped question number.
+
+## Session-level component/question totals
+
+| Year/session | Components | Maths refs | Physics refs | Total refs |
+|---|---:|---:|---:|---:|
+| 2020 F/M | 5 | 19 | 49 | 68 |
+| 2020 O/N | 17 | 56 | 152 | 208 |
+| 2021 F/M | 5 | 18 | 49 | 67 |
+| 2021 M/J | 17 | 55 | 148 | 203 |
+| 2021 O/N | 17 | 52 | 149 | 201 |
+| 2022 F/M | 5 | 18 | 49 | 67 |
+| 2022 M/J | 17 | 53 | 151 | 204 |
+| 2022 O/N | 17 | 53 | 149 | 202 |
+| 2023 F/M | 5 | 18 | 49 | 67 |
+| 2023 M/J | 17 | 54 | 151 | 205 |
+| 2023 O/N | 17 | 54 | 152 | 206 |
+| 2024 F/M | 5 | 18 | 50 | 68 |
+| 2024 M/J | 17 | 53 | 150 | 203 |
+| 2024 O/N | 17 | 54 | 150 | 204 |
+| 2025 F/M | 5 | 18 | 49 | 67 |
+| 2025 M/J | 23 | 70 | 203 | 273 |
+| 2025 O/N | 23 | 71 | 198 | 269 |
+| 2026 M/J | 23 | 69 | 197 | 266 |
+
+## Observed question-count distributions
+
+- Maths P1 components: 10–12 mapped questions.
+- Maths Mechanics components: 5–8 mapped questions.
+- Physics P1 components: 40 mapped questions each.
+- Physics P2 components: 5–8 mapped questions.
+- Physics P3 components: 2 mapped practical tasks each.
+
+The counts above describe the current map. They are not yet an independent expected-question-count comparison for every paper.
+
+## Limitation and remaining verification
+
+A continuous sequence from Q1 through Qn does not prove that Qn is the final question in the source paper. Therefore this audit confirms catalogue-component presence, uniqueness and internal numbering continuity, but does **not** yet certify the maximum question number against every one of the 252 source QPs.
+
+Next quality gate: build an independently verified per-component expected final-question inventory from the actual QPs/mark schemes and compare it against the map. Prioritise components whose expected final question number is not already recorded in a source audit or regression test.
+
+## Exclusions
+
+- May/June 2020 was cancelled. The 17 candidate AS paper/mark-scheme pairs are a separate practice-only set and must never be presented as a real exam sitting.
+- October/November 2026 is not yet present in the available catalogue; include it only once papers are published.
+- A2 Maths and Physics papers are outside this current priority.
