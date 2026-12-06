@@ -2137,3 +2137,13 @@ This section supersedes earlier historical notes in this file that still describ
 - Runs 47586219825 and 47586320836 both exposed the same stale assertion in `countsBySubject` at line 57: it still expected Maths 187 even though the new map correctly contains 209. The later `bySubject.maths` assertion had already been updated; the earlier `countsBySubject` assertion was missed.
 - Corrected the remaining assertion to Physics 560 / Maths 209 / CS 512. Catalogue tests passed in both runs (971 component records); no map data change is needed for this correction.
 - Trigger the complete Useful Tools workflow again on the latest branch head; browser acceptance has not run yet because the map test stopped the workflow.
+
+
+## 2024 Maths P1 M/J 2024 batch merged — 6 December 2026
+
+- PR #37 merged into main as `31f48604ceb9f6e918e1ddd96b6814164d5f6006`.
+- Useful Tools regression run `47586369865` passed all 16 steps: calculator, Workload Manager data/sync/browser, catalogue (971 records), topical-map data, Topical Navigator browser, Study Timer browser and syntax checks.
+- Added 22 new topic-level question references: 9709/11 M/J 2024 (11 questions) and 9709/13 M/J 2024 (11 questions).
+- Re-audited existing 9709/12 M/J 2024 (10 questions) in place and replaced the PaperStreak landing-page source with the exact direct QP PDF; no duplicate references.
+- Current authoritative totals: 1,281 mapped questions — Physics 560, Maths 209, CS 512. Paper catalogue remains 971 component records.
+- Next: finish remaining 2024 Maths P1 F/M and O/N variants, then Maths P4, then Physics 2024. Do not redo the completed 2025 map or the three M/J 2024 P1 variants.
