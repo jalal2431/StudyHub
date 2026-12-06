@@ -1,0 +1,84 @@
+# AS coverage reconciliation — Pakistan-first scope (6 December 2026)
+
+## Scope lock
+
+This audit implements the priority reset in `USEFUL_TOOLS_PROGRESS.md`.
+
+- Mathematics 9709: Paper 1 (Pure Mathematics 1) and Paper 4 (Mechanics / M1).
+- Physics 9702: Paper 1 (MCQ), Paper 2 (AS structured), and Paper 3 (AS practical).
+- Computer Science 9618: retain the current syllabus work from 2022 onward; audit all available P1/P2 variants from 2022–2026, but do not backfill 2020–2021 legacy 9608.
+- Do not work on Physics P4/P5 or Maths P2/P5/P6 until this AS scope is reconciled.
+- Include every available variant in each catalogue session. `m` = February/March, `s` = May/June, `w` = October/November.
+
+## First map-to-catalogue comparison
+
+A static comparison of `past-papers/catalogue.js` with `useful-tools/topical-navigator/topical-map.js` found **67 catalogue components in the target Maths/Physics AS papers with zero mapped question references**. Existing CS 9618 P1/P2 components from 2022–2026 had no missing component in this comparison.
+
+### Mathematics 9709 gaps (24 components)
+
+| Year/session | Missing P1 | Missing P4 (Mechanics) |
+|---|---|---|
+| 2020 F/M (`m`) | /12 | /42 |
+| 2020 O/N (`w`) | /11, /12, /13 | /41, /42, /43 |
+| 2021 F/M (`m`) | /12 | /42 |
+| 2021 M/J (`s`) | /11, /12, /13 | /41, /42, /43 |
+| 2021 O/N (`w`) | /11, /12, /13 | /41, /42, /43 |
+| 2023 F/M (`m`) | /12 | /42 |
+| 2023 O/N (`w`) | /11, /12, /13 | /41, /42, /43 |
+
+### Physics 9702 gaps (43 components)
+
+| Year/session | Missing P1 | Missing P2 | Missing P3 |
+|---|---|---|---|
+| 2020 F/M (`m`) | /12 | /22 | /33 |
+| 2020 O/N (`w`) | /11, /12, /13 | /21, /22, /23 | /31, /33, /34, /35, /36 |
+| 2021 F/M (`m`) | /12 | /22 | /33 |
+| 2021 M/J (`s`) | /11, /12, /13 | /23 | /31, /32, /33, /34, /35 |
+| 2021 O/N (`w`) | /11, /12, /13 | — | /31, /33, /34, /35, /36 |
+| 2022 F/M (`m`) | /12 | — | — |
+| 2023 F/M (`m`) | /12 | — | — |
+| 2023 O/N (`w`) | /12 | — | — |
+
+A dash means the current catalogue-to-map comparison found no missing component for that paper in that session.
+
+## Important 2020 May/June finding: published practice papers despite cancelled exams
+
+The repository catalogue intentionally omitted June 2020 because Cambridge cancelled the sitting. However, Cambridge subsequently published question papers and mark schemes for most June 2020 components. These should be treated as **practice-only papers from a cancelled series**, not as an exam sitting that candidates completed.
+
+Official Cambridge announcement: https://www.cambridgeinternational.org/news/news-details/view/update-from-cambridge-international-on-may-june-2020-exams-20200323/
+
+The official 9709/11 question paper and mark scheme were opened and checked:
+- QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s20_qp_11.pdf
+- MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s20_ms_11.pdf
+
+The official 9702/11 question paper and mark scheme were opened and checked:
+- QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s20_qp_11.pdf
+- MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s20_ms_11.pdf
+
+The verified 9709/11 MS explicitly states that students did not sit the June 2020 paper and that the MS was published for teaching and learning. Cambridge's announcement confirms no May/June 2020 international examinations were run in any country. Before adding any 2020 M/J record, verify the exact QP/MS pair and show a visible “practice-only — exam cancelled” note in Paper Finder.
+
+Initial 2020 M/J candidate inventory to verify component by component:
+- Maths P1: /11, /12, /13.
+- Maths P4: /41, /42, /43.
+- Physics P1: /11, /12, /13.
+- Physics P2: /21, /22, /23.
+- Physics P3: /31, /32, /33, /34, /35.
+These are not yet in the repository catalogue or question map. Do not count them as completed until every pair and question inventory has been verified.
+
+## Verification rules for closing a component
+
+A component is complete only when all of the following are true:
+1. It appears in the catalogue for the correct syllabus, year, session and variant.
+2. Its QP and matching MS direct PDFs are verified as the exact component.
+3. Every numbered question is represented sequentially in the map, with correct question count and paper maximum marks recorded in the audit/tests.
+4. Every question has valid current AS syllabus topic/chapter IDs (Physics P3 uses the practical-skill taxonomy).
+5. The map source resolves to the matching QP PDF, including any justified provider override.
+6. Data tests and browser tests prove the variant appears under the correct subject/paper/session filters and opens the correct direct paper.
+7. A final catalogue-vs-map diff shows no unexplained missing variants or question numbers.
+
+## Status at audit creation
+
+- Current main-branch map baseline: 2,697 records (Physics 1,608; Maths 531; CS 558).
+- The 67 missing components above are a catalogue-to-map gap count only; they do not include the additional 2020 M/J cancelled-series practice papers not yet in the catalogue.
+- The 2020 M/J papers are to be added only after pair-by-pair source verification and clear practice-only labelling.
+- No question-map or catalogue production changes were made by this audit.
