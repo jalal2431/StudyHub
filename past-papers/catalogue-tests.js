@@ -36,7 +36,7 @@ for (const paper of papers) {
       if (paper.source === 'Dynamic Papers') {
         assert.equal(url.hostname, 'dynamicpapers.com', 'verified Dynamic Papers override uses its direct PDF host');
         if (dynamicLegacyPaper) assert.ok(url.pathname.startsWith('/wp-content/uploads/2015/09/'));
-        if (dynamicPhysicsMS21) assert.ok(decodeURIComponent(url.pathname).startsWith('/wp-content/uploads/2026/11/9702 Physics June 2026 Mark Scheme 21.pdf'));
+        if (dynamicPhysicsMS21) assert.match(decodeURIComponent(url.pathname), /^\/wp-content\/uploads\/2026\/11\/9702 Physics June 2026 (?:Question Paper|Mark Scheme) 21\.pdf$/);
       } else if (paper.source === 'AskZ') {
         assert.equal(url.hostname, 'files.askzbot.com', '2022 current-syllabus direct PDF uses verified AskZ file host');
         assert.ok(url.pathname.startsWith('/papers/cie/9618/2022-jun/'));
@@ -121,9 +121,11 @@ for (const component of ['21','22','23']) {
 const physicsMJ26 = papers.filter(p => p.subject === 'physics' && p.code === '9702' && p.year === '26' && p.session === 's');
 assert.equal(physicsMJ26.length, 23, 'all 23 released 9702 May/June 2026 components are indexed');
 assert.equal(physicsMJ26.map(p => p.component).sort().join(','), '11,12,13,14,21,22,23,24,31,32,33,34,35,37,38,41,42,43,44,51,52,53,54', '2026 Physics catalogue includes all published components');
-assert.ok(physicsMJ26.every(p => p.qp.endsWith('/9702_s26_qp_'+p.component+'.pdf') && p.ms), 'all 2026 Physics components have direct QP and MS links');
-assert.equal(physicsMJ26.find(p => p.component === '21').source, 'Dynamic Papers', '9702/21 M/J/26 uses the verified Dynamic Papers mark scheme override');
-assert.ok(physicsMJ26.filter(p => p.component !== '21').every(p => p.source === 'PapaCambridge' && p.ms.endsWith('/9702_s26_ms_'+p.component+'.pdf')), 'other 2026 Physics components use matching PapaCambridge QP/MS PDFs');
+assert.ok(physicsMJ26.every(p => p.qp && p.ms), 'all 2026 Physics components have direct QP and MS links');
+const physics21 = physicsMJ26.find(p => p.component === '21');
+assert.equal(physics21.source, 'Dynamic Papers', '9702/21 M/J/26 uses the verified Dynamic Papers QP/MS overrides');
+assert.ok(physics21.qp.includes('Question%20Paper%20%2021.pdf') && physics21.ms.includes('Mark%20Scheme%20%2021.pdf'), '9702/21 M/J/26 has matching Dynamic Papers direct QP and MS PDFs');
+assert.ok(physicsMJ26.filter(p => p.component !== '21').every(p => p.source === 'PapaCambridge' && p.qp.endsWith('/9702_s26_qp_'+p.component+'.pdf') && p.ms.endsWith('/9702_s26_ms_'+p.component+'.pdf')), 'other 2026 Physics components use matching PapaCambridge QP/MS PDFs');
 const mathsMJ26 = papers.filter(p => p.subject === 'maths' && p.code === '9709' && p.year === '26' && p.session === 's');
 assert.equal(mathsMJ26.length, 24, 'all 24 released 9709 May/June 2026 components are indexed');
 assert.equal(mathsMJ26.map(p => p.component).sort().join(','), '11,12,13,15,21,22,23,25,31,32,33,35,41,42,43,45,51,52,53,55,61,62,63,65', '2026 Maths catalogue includes all published components');
