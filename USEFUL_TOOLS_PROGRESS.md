@@ -2755,3 +2755,11 @@ This section supersedes earlier historical notes in this file that still describ
 - Static validation pending final branch check; expected total after this batch: 3,095 references (Physics 1,858; Maths 679; CS 558), with no new Physics/CS records.
 - Source audit: question-vault/2021-may-june-maths-audit.md. Branch as/2021-may-june-maths-all-variants; PR/CI/merge pending. Do not count these 55 references as live until CI passes and the PR merges.
 - Next: 2021 May/June Physics P1/P2/P3, all variants; then 2021 October/November Maths and Physics.
+
+
+## Post-PR #70 AS checkpoint — 6 December 2026
+
+- Main map: 3,095 references — Physics 1,858; Maths 679; CS 558.
+- PR #70 merged all six 2021 M/J Maths variants: P1 /11 (11), /12 (12), /13 (11); Mechanics /41,/42,/43 (7 each). Added 55 question references. Regression/browser workflow passed (run #47652494730).
+- The 2021 M/J Physics set is the next batch: P1 /11,/12,/13; P2 /21,/22,/23; P3 /31,/32,/33,/34,/35. All 11 QP/MS pairs have been opened and checked for component/session identity; topic-level mapping is underway.
+- 2020 M/J cancelled-series practice set remains separate and not mapped, pending practice-only labelling and legacy syllabus handling.
