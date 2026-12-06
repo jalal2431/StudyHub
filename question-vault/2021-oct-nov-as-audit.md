@@ -79,3 +79,10 @@ The direct PapaCambridge QP/MS files are the Paper Finder resources. For the two
 - Data tests assert exact question counts, sequential question numbering, topic/chapter IDs and exact QP sources.
 - Browser tests cover all six Maths variants, all three Physics P1 variants, the missing Physics P2 /22 Q2, and all five Physics P3 variants including /36.
 - PR #72 passed full regression/browser CI and merged to main as `f75458851dabb8d578cacf8c0800832d940fcd72`. All 183 references are live in main.
+
+
+## Follow-up regression guard — 2021 O/N Physics P2
+
+- Added explicit assertions for all three P2 components: /21 has Q1–Q6, /22 has Q1–Q7, /23 has Q1–Q6.
+- The special /22 Q2 legacy electric-field mapping remains separately asserted.
+- No new question records were required; this PR closes a missing full-component test assertion.

@@ -2915,3 +2915,10 @@ This section supersedes earlier historical notes in this file that still describ
 
 - Added `question-vault/2020-2026-as-component-matrix.md` with all 252 catalogue-listed AS components, exact QP/MS links, mapped counts, last mapped question and sequence status.
 - It is a review register, not a final-completeness certificate: each row still needs its last mapped question compared with the final question/task in the actual QP. Use it to complete the independent final-question audit without dropping regional variants.
+
+
+## 2021 O/N Physics P2 completeness test — PR pending
+
+- Revisited the 2021 O/N Physics P2 audit: /21 and /23 each have 6 questions; /22 has 7, including the legacy-AS electric-fields Q2 added in PR #72.
+- Added explicit data assertions for all three component totals and complete sequential Q1..Q6/Q7 numbering. This closes a test-coverage gap: the previous suite asserted the special /22 Q2 but did not assert the full /21,/22,/23 P2 question sequences together.
+- No map data changed; the component counts already exist. PR/CI pending.
