@@ -90,3 +90,7 @@ Twenty-five further exact QP endpoints were checked against their matching MS co
 ### 2022 Maths P4 and Physics P1/P3 source-endpoint update — 6 December 2026
 
 Twenty-five additional exact QP endpoints were matched with their MS covers: seven Maths P4, seven Physics P1 and eleven Physics P3 components across 2022 F/M, M/J and O/N. All map counts agree, including the 2022 M/J 9709/41 Q7 page followed by an unnumbered answer page. Independent Maths/Physics endpoint confirmation is now 161/252 components; 91 remain. Detailed source pairs and PDF pages: `question-vault/2022-maths-p4-physics-p1-p3-final-question-source-audit.md`.
+
+### 2023 Maths P4 and Physics P3 source-endpoint update — 6 December 2026
+
+Eighteen exact QP endpoints were visually checked against their existing question-level map: seven catalogue-listed Maths 9709 Paper 4 components and eleven Physics 9702 Paper 3 practical components across 2023 F/M, M/J and O/N. All endpoints match. Cumulative independent Maths/Physics endpoint review is now 179/252; 73 remain. Direct pairs and PDF pages: `question-vault/2023-maths-p4-physics-p3-final-question-source-audit.md`.
