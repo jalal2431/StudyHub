@@ -168,3 +168,11 @@ Scope: 9709 Mathematics P1/P4, followed by 9702 Physics P1/P2/P3. Do not duplica
 - QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_qp_43.pdf
 - MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_ms_43.pdf
 - Seven questions mapped: work-energy; coplanar force equilibrium; engine power and acceleration uphill; particle collision; limiting equilibrium on a rough horizontal plane; velocity-time motion; connected particles over a pulley.
+
+
+## 9709 Maths P4 O/N merge update — 6 December 2026
+
+- PR #41 merged as `76692100fa64202706f356e1ea54e0c397aba895`; Useful Tools run `47587254667` passed all 16 steps.
+- Added all 22 questions for 9709/41, /42 and /43 O/N 2024.
+- 2024 Maths P1 and P4 are now complete across the verified F/M, M/J and O/N components. Next subject: 9702 Physics 2024.
+- Current totals: 1,367 overall — Maths 295, Physics 560, CS 512.
