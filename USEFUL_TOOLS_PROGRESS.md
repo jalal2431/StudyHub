@@ -3311,3 +3311,45 @@ The six current map sequences have now been compared with the QP final questions
 ## Next batch
 
 Continue CS 9618 2023 P1/P2 source-endpoint checks, but first verify the external component inventory for M/J and O/N and all available variants. Then compare each mapped last question with its exact QP and matching MS. Record source evidence before moving to 2024.
+
+
+# Current audit checkpoint — 7 December 2026 (2023 CS endpoint correction in review)
+
+This note records a focused, source-verified update in branch `audit/2023-cs-source-endpoint-reconciliation`. It must not be described as merged or live until PR checks, merge and deployment are confirmed.
+
+## 2023 CS 9618 AS P1/P2 audit
+
+- External component inventories show six current-syllabus AS components in each of M/J/23 and O/N/23: P1 /11,/12,/13 and P2 /21,/22,/23. The catalogue contains all twelve with matching QP/MS fields and six P2 inserts.
+- All 12 source QPs were checked through their final numbered question; all 12 corresponding MS covers match the component/session and 75-mark maximum; all six P2 insert covers match their variants and sessions.
+- M/J endpoints: P1 /11 Q6, /12 Q7, /13 Q7; P2 /21,/22,/23 all Q8. M/J references: 44.
+- O/N endpoints: P1 /11 Q9, /12 Q9, /13 Q9; P2 /21,/22,/23 all Q8. O/N references after correction: 51.
+- **A real omission was identified:** 9618/11/O/N/23 Q9 (feedback in control systems; embedded systems) was in the source QP and matching MS but absent from the topical map, which stopped at Q8.
+- Added Q9 with `9618-p1-3.1`; updated aggregate map tests and browser acceptance test to expect all 27 O/N P1 results.
+- Corrected 2023 totals: 12 components, 95 references (M/J44 + O/N51). Previously the map contained 94.
+- Detailed evidence: `question-vault/2023-cs-source-endpoint-audit.md`.
+- Historical report corrected: `question-vault/2023-audit.md`.
+
+## Expected aggregate totals after this branch merges
+
+- Global map: **3,611** records (Maths 805, Physics 2,247, CS 559).
+- Requested current-syllabus scope: **3,574** (Maths/Physics 3,052 + CS 9618 2021–2026 522).
+- The extra 37 global CS records remain legacy 9608 material and are outside the requested 9618 scope.
+
+## Current branch files changed
+
+- `useful-tools/topical-navigator/topical-map.js`: add O/N/23 9618/11 Q9.
+- `useful-tools/topical-navigator/topical-map-tests.js`: update global and CS totals; assert Q1–Q9 and Q9's topic ID.
+- `useful-tools/topical-navigator/topical-browser-tests.js`: update 2023 O/N P1 result total from 26 to 27 and assert Q9 on /11.
+- `question-vault/2023-cs-source-endpoint-audit.md`: new 12-component QP/MS/insert endpoint crosswalk.
+- `question-vault/2023-audit.md`: correct stale /11 count and record source-endpoint completion.
+- This master progress ledger.
+
+CI, PR and deployment status: pending. Continue only after reviewing the branch diff and test results.
+
+## Next audit work
+
+1. Run all relevant CI/browser tests for this one-question addition. Fix real failures only.
+2. Merge only after required checks pass; then verify the main-branch commit and Pages deployment.
+3. Continue the endpoint pass for 2024 CS 9618 P1/P2, auditing external inventory, each exact QP endpoint, matching MS cover and P2 inserts.
+4. After CS 2023–2025, perform a cross-year external component-inventory audit. Then return to any unresolved Maths/Physics catalogue-inventory questions, including the 2026 Physics P3 /36 investigation.
+5. Keep the current paper scope unchanged; do not add A2 papers or unrelated features.
