@@ -1150,7 +1150,7 @@ for(const [component,expected] of Object.entries(physicsON20Specs)){
  const rows=map.filter(r=>r.subject==="physics"&&r.code==="9702"&&r.paperId==="p1-p2"&&r.year==="20"&&r.session==="w"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
  assert.equal(rows.length,40,"9702/"+component+"/O/N/20 P1 has all 40 MCQs");
  assert.deepEqual(rows.map(r=>Number(r.question)),Array.from({length:40},(_,i)=>i+1),"9702/"+component+"/O/N/20 P1 question numbers are sequential");
- assert.deepEqual(rows.map(r=>r.chapterIds.map(Number).sort((a,b)=>a-b)),expected,"9702/"+component+"/O/N/20 P1 chapter assignments match the question inventory");
+ assert.deepEqual(rows.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1))).sort((a,b)=>a-b)),expected,"9702/"+component+"/O/N/20 P1 chapter assignments match the question inventory");
  assert.ok(rows.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_qp_"+component+".pdf"),"9702/"+component+"/O/N/20 P1 uses valid AS chapters and exact direct QP source");
 }
 const physicsP2ON20Specs={
@@ -1162,7 +1162,7 @@ for(const [component,expected] of Object.entries(physicsP2ON20Specs)){
  const rows=map.filter(r=>r.subject==="physics"&&r.code==="9702"&&r.paperId==="p1-p2"&&r.year==="20"&&r.session==="w"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
  assert.equal(rows.length,expected.length,"9702/"+component+"/O/N/20 P2 has all structured questions");
  assert.deepEqual(rows.map(r=>Number(r.question)),Array.from({length:expected.length},(_,i)=>i+1),"9702/"+component+"/O/N/20 P2 question numbers are sequential");
- assert.deepEqual(rows.map(r=>r.chapterIds.map(Number).sort((a,b)=>a-b)),expected,"9702/"+component+"/O/N/20 P2 chapter assignments match the question inventory");
+ assert.deepEqual(rows.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1))).sort((a,b)=>a-b)),expected,"9702/"+component+"/O/N/20 P2 chapter assignments match the question inventory");
  assert.ok(rows.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_qp_"+component+".pdf"),"9702/"+component+"/O/N/20 P2 uses valid AS chapters and exact direct QP source");
 }
 
