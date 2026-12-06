@@ -224,7 +224,7 @@ PR #71 is merged. The 2021 M/J Physics set is complete across all 11 catalogue-l
 - PR #74 merged to main as `7eaad88d3c9e6eded52a5b67a48a2f4eac9e6014` after the full regression/browser workflow passed (run #47657934667).
 - The 94 new references are live in main: Maths 54, Physics 40. Main map totals: 3,548 (Physics 2,205; Maths 785; CS 558).
 - 2023 O/N scoped catalogue components now have full question coverage: Maths P1 /11,/12,/13; Mechanics /41,/42,/43; Physics P1 /11,/12,/13. Physics /11 and /13 were pre-existing and /12 was the missing component added here.
-- Post-merge regression and Pages deployment were queued; verify before claiming production is live.
+- Post-merge main regression run #47659888165 passed. Pages deployment #47659887415 was cancelled; production is not verified live.
 - Remaining 2023 official-series zero-mapped components identified: 9709/12 P1 F/M/23 (11), 9709/42 Mechanics F/M/23 (7), 9702/12 P1 F/M/23 (40). The session key `m` is February/March, not May/June.
 
 
@@ -272,3 +272,10 @@ PR #71 is merged. The 2021 M/J Physics set is complete across all 11 catalogue-l
 - All 39 catalogue-listed 2022 AS components are reconciled: Maths 124 refs (14 components), Physics 349 refs (25 components), 473 total.
 - Session totals: F/M 67, M/J 204, O/N 202. Per-component mapped counts and exact catalogue QP/MS links are listed in the audit.
 - The batch PRs (#55–#58 and #73) assert the exact expected counts and sequential numbering for their covered components.
+
+
+## Latest validation update
+
+- PR #77 adds full count assertions for 2021 O/N Physics P2 /21 (6), /22 (7), /23 (6); it merged and CI passed.
+- Post-merge main regression #47659888165 passed; Pages deployment #47659887415 was cancelled.
+- The 2020 M/J cancelled practice-only set remains outside the official 252-component scope; 2026 O/N is awaiting publication.
