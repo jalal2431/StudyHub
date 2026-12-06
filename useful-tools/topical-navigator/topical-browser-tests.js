@@ -553,7 +553,7 @@ await page.selectOption("#tn-subject","cs");
   check(await page.locator(".tn-result").count()===22&&physicsP3_2023Components.every(([session,component])=>physicsP3_2023Text.includes("9702/"+component+"/"+(session==="m"?"F/M":session==="s"?"M/J":"O/N")+"/23 Q1")&&physicsP3_2023Text.includes("9702/"+component+"/"+(session==="m"?"F/M":session==="s"?"M/J":"O/N")+"/23 Q2")),"Physics 2023 Paper 3 exposes both practical questions across all eleven catalogue components");
   check(physicsP3_2023Components.every(([session,component])=>physicsP3_2023Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_"+session+"23_qp_"+component+".pdf")),"all eleven Physics 9702 2023 P3 components open their exact direct question papers");
 
-  await page.selectOption("#tn-paper","p1-p2");
+  await page.selectOption("#tn-paper","p1");
   await page.selectOption("#tn-year","22");
   await page.selectOption("#tn-session","all");
   const physicsP1_2022Text=await page.locator("#tn-question-results").textContent();
