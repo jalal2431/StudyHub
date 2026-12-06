@@ -2374,3 +2374,18 @@ This section supersedes earlier historical notes in this file that still describ
 - Map assertions verify sequential question numbers, non-empty chapter assignments and exact QP source for all seven components. Browser checks verify all 7 F/M, 21 M/J and 22 O/N results and all seven direct QP links.
 - Current totals: 1,687 mapped questions — Physics 880, Maths 295, CS 512; Full Paper Finder catalogue 988 components.
 - Next: map the 2023 Physics P1 components (F/M /12, M/J /11-/13, O/N /11-/13) and practical P3 components, then continue 2022 and Maths. Audit every catalogue row against independent archives before assuming missing sessions do not exist.
+
+
+## 2023 Physics Paper 1 research checkpoint — 6 December 2026
+
+- Next mapping target after the merged 2023 P2 batch is 2023 Physics P1. Catalogue availability: F/M /12; M/J /11,/12,/13; O/N /11,/12,/13. Independent Paperstreak year inventory corroborates the same seven P1 components.
+- Question-by-question topic inventories retrieved so far:
+  - F/M /12: https://paperstreak.com/past/9702_m23_12
+  - M/J /11: https://paperstreak.com/past/9702_s23_11
+  - M/J /12: https://paperstreak.com/past/9702_s23_12
+  - M/J /13: https://paperstreak.com/past/9702_s23_13
+  - O/N /12: https://paperstreak.com/past/9702_w23_12
+- Each of the above Paperstreak pages lists all 40 questions and its topic tag. Paperstreak explains its topic tagging is automated, second-checked automatically and sample spot-checked by a person, not manually checked for every tag. Treat as a useful cross-reference, not an unquestionable authority; check chapter assignments against the syllabus and question papers before mapping.
+- Still need full topic inventories for O/N /11 and /13. Search snippets only confirmed selected individual questions; full page access was unavailable in the last research attempt. Do not fill those components from assumptions or copy another variant's sequence.
+- Public archive listings independently confirm QP/MS files for the seven components; the catalogue already exposes all seven. The M/J archive is listed at https://www.papersdaddy.com/cambridge/a-level/physics-9702/2023-may-june and O/N at https://www.papersdaddy.com/cambridge/a-level/physics-9702/2023-oct-nov. F/M is listed at https://azpastpapers.com/past-papers/cie/asa-level/physics-9702/2023/.
+- No 2023 P1 map data has been changed in this research checkpoint. Current map totals remain 1,687 (Physics 880, Maths 295, CS 512); catalogue remains 988 components. Next step: complete source-level topic verification for all seven variants, then add 280 chapter-level references with exact direct QP URLs, map assertions and browser coverage.
