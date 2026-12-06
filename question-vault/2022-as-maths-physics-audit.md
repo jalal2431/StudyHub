@@ -84,3 +84,18 @@ The session totals also reconcile to the current map:
 - All 2022 mapping PRs listed above state that the printed QPs and matching MS covers were checked and that exact component counts and sequential question numbering are asserted in regression tests.
 - The direct-source column confirms every mapped record uses the exact QP URL stored in the matching Paper Finder catalogue entry.
 - This is a count reconciliation for the 2022 batches; it does not replace inspecting each source PDF when a specific question's topic assignment is challenged.
+
+
+## Physics P2 final-question source check — 6 December 2026
+
+The QP covers and last substantive pages were visually checked for all seven 2022 Physics P2 variants. Their exact matching MS covers confirm the same session/component and 60-mark maximum. Every source endpoint matches the mapped sequence:
+
+| Session | Component | Final substantive QP page | QP endpoint | Mapped count | Result |
+|---|---:|---:|---:|---:|---|
+| F/M 2022 | 22 | 17 of 20 | Q7 | 7 | Match |
+| M/J 2022 | 21 | 16 of 16 | Q7 | 7 | Match |
+| M/J 2022 | 22 | 16 of 16 | Q7 | 7 | Match |
+| M/J 2022 | 23 | 16 of 16 | Q7 | 7 | Match |
+| O/N 2022 | 21 | 17 of 20 | Q6 | 6 | Match |
+| O/N 2022 | 22 | 15 of 16 | Q7 | 7 | Match |
+| O/N 2022 | 23 | 15 of 16 | Q6 | 6 | Match |

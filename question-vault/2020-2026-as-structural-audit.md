@@ -68,6 +68,10 @@ A continuous sequence from Q1 through Qn does not prove that Qn is the final que
 
 Next quality gate: build an independently verified per-component expected final-question inventory from the actual QPs/mark schemes and compare it against the map. Prioritise components whose expected final question number is not already recorded in a source audit or regression test.
 
+### Source-endpoint review update — 6 December 2026
+
+Exact QP endpoint reviews confirm 56 of 252 components: all seven 2023 Physics P1 variants; all seven 2023, 2024, 2022, 2021 and 2025 Physics P2 variants; all four 2026 Physics P2 variants; all four 2020 Physics P2 variants, and all four 2020 Mathematics P1 variants. The 2023 M/J Physics P2 /21 and /22 gaps discovered in this review were corrected; current totals are 3,050 AS references (Maths 803, Physics 2,247). The remaining 196 components still need independent QP endpoint checks.
+
 ## Exclusions
 
 - May/June 2020 was cancelled. The 17 candidate AS paper/mark-scheme pairs are a separate practice-only set and must never be presented as a real exam sitting.

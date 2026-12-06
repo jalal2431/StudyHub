@@ -812,3 +812,22 @@ This file is retained as the detailed evidence archive for the 2025 Maths, Physi
 - Current main after the 9618 M/J 2022 batch: 1,259 total mapped question references (Physics 560, Maths 187, CS 512); 971 catalogue component records. Current 9618 AS coverage is 475 questions across 60 component batches, 2021–2025.
 - PR #35 Mechanics selector fix and PR #36 9618 M/J 2022 AS batch are merged and validated. See the latest `USEFUL_TOOLS_PROGRESS.md`.
 - Next mapping scope is 2024 Maths 9709 and Physics 9702. Do not redo 2025 components marked complete above.
+
+
+### Physics P2 final-question source verification - 2025
+
+All nine 2025 Physics P2 question papers were checked at the cover and final substantive page; each paired mark scheme cover was checked for matching session/component and a 60-mark maximum.
+
+| Session | Component | Final substantive QP page | QP endpoint | Mapped count | Result |
+|---|---:|---:|---:|---:|---|
+| F/M 2025 | 22 | 16 of 16 | Q7 | 7 | Match |
+| M/J 2025 | 21 | 16 of 16 | Q7 | 7 | Match |
+| M/J 2025 | 22 | 17 of 20 | Q7 | 7 | Match |
+| M/J 2025 | 23 | 18 of 20 | Q8 | 8 | Match |
+| M/J 2025 | 24 | 15 of 16 | Q7 | 7 | Match |
+| O/N 2025 | 21 | 15 of 16 | Q6 | 6 | Match |
+| O/N 2025 | 22 | 16 of 16 | Q6 | 6 | Match |
+| O/N 2025 | 23 | 15 of 16 | Q6 | 6 | Match |
+| O/N 2025 | 24 | 15 of 16 | Q6 | 6 | Match |
+
+No mapped-count changes were required.
