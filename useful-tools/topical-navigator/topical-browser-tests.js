@@ -936,7 +936,7 @@ await page.selectOption("#tn-subject","cs");
   check(["41","42","43"].every(component=>mathsP4ON23Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w23_qp_"+component+".pdf")),"all Maths Mechanics O/N 2023 variants open their exact direct QPs");
 
   await page.selectOption("#tn-subject","physics");
-  await page.selectOption("#tn-paper","p1-p2");
+  await page.selectOption("#tn-paper","p1");
   await page.selectOption("#tn-year","23");
   await page.selectOption("#tn-session","w");
   await page.selectOption("#tn-chapter","all");
