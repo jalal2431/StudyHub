@@ -48,13 +48,13 @@ for(const rec of map){
  }
 }
 assert.deepEqual(missingPapers,[],"all mapped paper variants exist in the ten-year catalogue: "+missingPapers.join(", "));
-assert.equal(map.length,1324,"question map includes all three verified 9709 O/N 2024 P1 variants");
+assert.equal(map.length,1345,"question map includes three new 9709 P4 2024 components");
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2").every(r=>r.mappingLevel==="chapter"),"Physics P1/P2 references are chapter-level AS theory mappings");
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p3").every(r=>r.mappingLevel==="topic"),"Physics P3 references use the existing practical-skill topic tree");
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"Maths P1 topic-level mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"CS P1 topic-level mappings are present");
 const countsBySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
-assert.deepEqual(countsBySubject,{physics:560,maths:252,cs:512},"expanded question references include all 32 new 9709 O/N 2024 P1 questions");
+assert.deepEqual(countsBySubject,{physics:560,maths:273,cs:512},"expanded question references include 21 new 9709 P4 2024 questions");
 assert.ok(map.some(r=>r.subject==="maths"&&r.year==="23"&&r.component==="12"),"Maths 2023 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.year==="23"&&r.component==="12"),"CS 2023 Paper 12 topic mappings are present");
 const mj22Counts={"11":6,"12":9,"13":8,"21":8,"22":8,"23":9};
@@ -826,7 +826,16 @@ for(const [sk,papersForSubject] of Object.entries(paperIds)){
 }
 const bySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
 assert.equal(bySubject.physics,560,"Physics map total is 560");
-assert.equal(bySubject.maths,252,"Maths map total includes all 32 newly mapped 9709 O/N 2024 P1 questions");
+assert.equal(bySubject.maths,273,"Maths map total includes 21 new 9709 P4 2024 questions");
+for(const [session,component] of [["m","42"],["s","41"],["s","43"],["s","42"]]){
+ const rows=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.year==="24"&&r.session===session&&r.component===component);
+ assert.equal(rows.length,7,"9709/"+component+"/"+(session==="m"?"F/M":"M/J")+"/24 has all seven questions mapped");
+ assert.deepEqual(rows.map(r=>Number(r.question)).sort((a,b)=>a-b),Array.from({length:7},(_,i)=>i+1),"9709/"+component+"/24 question numbers are complete and sequential");
+ assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.topicIds.length>0&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_"+session+"24_qp_"+component+".pdf"),"9709/"+component+"/24 uses topic-level mappings and exact direct QP source");
+}
+const mechanicsM24=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.year==="24"&&r.session==="s");
+assert.equal(mechanicsM24.length,21,"all three verified 2024 M/J Mechanics components are mapped");
+
 for(const [component,count] of [["12",10],["13",11]]){
  const rows=map.filter(r=>r.subject==="maths"&&r.paperId==="p1"&&r.year==="24"&&r.session==="w"&&r.component===component);
  assert.equal(rows.length,count,"9709/"+component+"/O/N/24 has all numbered questions mapped");

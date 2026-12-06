@@ -2189,3 +2189,12 @@ This section supersedes earlier historical notes in this file that still describ
 - Current totals: 1,324 mapped questions — Physics 560, Maths 252, CS 512; catalogue 971 component records.
 - 2024 Maths P1 coverage now includes F/M /12, M/J /11-/13, and O/N /11-/13. The existing 2024 M/J /12 mapping was re-sourced in place.
 - Next: 2024 Maths P4 Mechanics variants, then 2024 Physics P1/P2/P3.
+
+
+## 2024 Maths P4 first batch — 6 December 2026
+
+- Verified exact QP and matching MS covers for 9709/42 F/M 2024, 9709/41 M/J 2024 and 9709/43 M/J 2024. The existing 9709/42 M/J 2024 QP/MS were also opened and its PaperStreak source was replaced in place with the direct QP PDF.
+- Added seven questions each for /42 F/M, /41 M/J and /43 M/J, covering kinematics, forces/equilibrium, Newton's laws, momentum and energy/work/power using the existing five Mechanics topic IDs.
+- Preserved the seven existing /42 M/J questions and corrected only their source URL. No duplicate question keys.
+- Updated map data tests and browser acceptance to verify 21 M/J questions across /41-/43, seven F/M questions, and exact direct QP links.
+- Expected totals: 1,345 mapped questions — Physics 560, Maths 273, CS 512. CI pending.
