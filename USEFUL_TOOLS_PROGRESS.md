@@ -2854,3 +2854,14 @@ This section supersedes earlier historical notes in this file that still describ
 - Main map: 3,548 unique references — Physics 2,205; Maths 785; Computer Science 558. PR data tests validate exact question totals, sequential numbering, topic/chapter IDs and direct QP URLs; browser tests validate all six Maths variants and all three Physics P1 variants.
 - PR #74 branch CI passed (run #47657934667). Post-merge main regression #47658025428 and Pages deployment #47658024371 were queued at checkpoint creation; verify before marking the production site updated.
 - Next identified catalogue-to-map gaps: 2023 May/June Maths P1 /12 (11 questions), Mechanics P4 /42 (7), and Physics P1 /12 (40). These are the remaining zero-mapped components from the 2023 official-series comparison. Continue 2023 M/J next, then repeat a full catalogue-to-map gap audit for all 2020–2026 AS variants. Keep A2 out and 2020 cancelled-series papers practice-only.
+
+
+## PR #74 follow-up: 2023 February/March gap batch — branch validation
+
+- Corrected the session label in the previous checkpoint: the three remaining 2023 gaps are **February/March (F/M)**, not May/June. The session key `m` means February/March; `s` means May/June.
+- Added all three missing F/M Pakistan variants: Maths 9709/12 P1 (11), Maths 9709/42 Mechanics (7), Physics 9702/12 P1 (40). Total 58 references.
+- Verified exact direct QP/MS pairs and component/session identity. QP covers confirm 9709/12 P1, 9709/42 Mechanics and 9702/12 Physics P1, all February/March 2023. Max marks: 75, 50, 40 respectively.
+- Maths P1 question-topic tags cross-checked against the per-question inventory. Mechanics tags cross-checked against both the paper question text and a per-question topic inventory; mixed-topic questions retain multiple topic IDs. Physics P1 all 40 MCQs classified against their question text and the AS chapter taxonomy.
+- Data tests assert exact counts, sequential question numbers, topic/chapter IDs and direct QP URLs; browser tests verify all three F/M components and direct links.
+- Static validation on branch: 3,606 unique records (Physics 2,245; Maths 803; CS 558), no duplicate question keys and no invalid syllabus IDs in the 58 new records. Syntax checks pass.
+- Audit: `question-vault/2023-feb-march-as-audit.md`. Branch `as/2023-feb-march-three-gaps`; PR/CI/merge pending. Do not count the 58 as live until checks pass and merge.
