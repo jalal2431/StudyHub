@@ -2,7 +2,7 @@
 // Covers the current 85-topic AS syllabus catalogue.
 const assert=require("node:assert/strict");
 const data=require("./workload-data.js");
-const expected={maths:13,physics:45,cs:30};
+const expected={maths:13,physics:49,cs:30};
 const seen=new Set();
 let total=0;
 for(const [key,count] of Object.entries(expected)){
@@ -28,7 +28,7 @@ for(const [key,count] of Object.entries(expected)){
   });
   assert.equal(subjectCount,count,"unexpected topic count for "+key);
 }
-assert.equal(total,88,"unexpected total topic count");
+assert.equal(total,92,"unexpected total topic count");
 assert.deepEqual(
   data.subjects.maths.papers.map(p=>p.id),
   ["p1","p4"],
@@ -39,4 +39,4 @@ assert.equal(data.subjects.physics.papers[1].id,"p3","Physics AS practical paper
 assert.deepEqual(data.subjects.cs.papers.map(p=>p.id),["p1","p2"],"Computer Science AS must cover Papers 1 and 2");
 assert.equal(data.subjects.cs.papers[0].chapters.length,8,"CS Paper 1 must cover sections 1–8");
 assert.equal(data.subjects.cs.papers[1].chapters.length,4,"CS Paper 2 must cover sections 9–12");
-console.log("Workload syllabus data: 88 topics across Mathematics, Physics and Computer Science — all structural checks passed.");
+console.log("Workload syllabus data: 92 topics across Mathematics, Physics and Computer Science — all structural checks passed.");
