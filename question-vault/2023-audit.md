@@ -1,6 +1,6 @@
 # 9618 Computer Science — 2023 component audit
 
-Scope: verified 2023 Computer Science topical mapping in StudyHub. This remains a partial audit; only components listed in the table have completed exact-source review.
+Scope: verified 2023 Computer Science AS Paper 1 and Paper 2 topical mapping in StudyHub. All twelve P1/P2 components across May/June and October/November have now received source-endpoint review; see the final crosswalk at the end and the dedicated 2023 source-endpoint audit.
 
 ## Verified component
 
@@ -9,7 +9,7 @@ Scope: verified 2023 Computer Science topical mapping in StudyHub. This remains 
 | 9618/11 Paper 1 | May/June 2023 | 6 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_qp_11.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_ms_11.pdf) | Not required |
 | 9618/12 Paper 1 | May/June 2023 | 7 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_qp_12.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_ms_12.pdf) | Not required |
 | 9618/13 Paper 1 | May/June 2023 | 7 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_qp_13.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_ms_13.pdf) | Not required |
-| 9618/11 Paper 1 | October/November 2023 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_qp_11.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_ms_11.pdf) | Not required |
+| 9618/11 Paper 1 | October/November 2023 | 9 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_qp_11.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_ms_11.pdf) | Not required |
 | 9618/12 Paper 1 | October/November 2023 | 9 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_qp_12.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_ms_12.pdf) | Not required |
 | 9618/13 Paper 1 | October/November 2023 | 9 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_qp_13.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_ms_13.pdf) | Not required |
 | 9618/21 Paper 2 | October/November 2023 | 8 | [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_qp_21.pdf) | [Mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_ms_21.pdf) | [Insert](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_in_21.pdf) |
@@ -65,8 +65,7 @@ The current May/June 2023 Paper 1 coverage is now /11 (6), /12 (7), /13 (7) = **
 ### 9618/11 O/N/23
 
 - Checked the exact QP cover: Computer Science 9618/11, Paper 1 Theory Fundamentals, October/November 2023, 75 marks; checked matching MS cover and maximum mark 75.
-- Inspected all eight questions against the MS. Coverage: vector/bitmap graphics and compression; LAN hardware/public cloud/topology; relational database design and SQL; logic circuits; Von Neumann registers/IAS/clock speed/cores; compilers/interpreters and IDE; 3D-printer sensors/memory; two-pass assembler/instruction set/addressing/bitwise shifts.
-- Added eight topic-level mappings with exact QP source. No question wording or mark-scheme answers copied.
+- The original mapping batch covered Q1–Q8: vector/bitmap graphics and compression; LAN hardware/public cloud/topology; relational database design and SQL; logic circuits; Von Neumann registers/IAS/clock speed/cores; compilers/interpreters and IDE; 3D-printer sensors/memory; two-pass assembler/instruction set/addressing/bitwise shifts. The final source-endpoint audit then found Q9 on the final QP page; it covers control-system feedback and embedded systems and has been added as topic 3.1. The corrected component has nine topic-level mappings with the exact QP source.
 
 ### 9618/12 O/N/23
 
@@ -80,7 +79,7 @@ The current May/June 2023 Paper 1 coverage is now /11 (6), /12 (7), /13 (7) = **
 - Inspected all nine questions against the MS. Coverage: sound sampling; bitmap image resolution/size; public cloud/network security/relational database and verification; logic circuits; IDE/file compression/disk formatting; shareware and professional ethics; VR headset/laser printer memory/buffer/ports; data integrity/phishing/malware; Von Neumann components/registers/F-E cycle/interrupts.
 - Added nine topic-level mappings with exact QP source. No question wording or mark-scheme answers copied.
 
-The 2023 CS Paper 1 O/N coverage is now /11 (8), /12 (9), /13 (9) = **26 questions**. Together with M/J/23, all six 2023 Paper 1 variants now have **46 question references**.
+The initial 2023 CS Paper 1 O/N coverage total was 26. The final QP endpoint audit found and added /11 Q9; the corrected O/N coverage is /11 (9), /12 (9), /13 (9) = **27 references**. Across both 2023 sessions, all six P1 variants now have **47 question references**.
 
 
 ## 9618/21 October/November 2023 — Paper 2
@@ -146,3 +145,12 @@ The O/N/23 CS Paper 2 set now covers /21 (8), /22 (8), /23 (8) = **24 question r
 - Added eight topic-level mappings with exact QP source. No question wording or mark-scheme answers copied.
 
 The M/J/23 CS Paper 2 set now covers /21 (8), /22 (8), /23 (8) = **24 question references**. Combined with O/N/23, all six 2023 CS Paper 2 variants now have **48 question references**.
+
+
+## Final source-endpoint reconciliation — 7 December 2026
+
+All twelve current-syllabus AS P1/P2 components in 2023 (six M/J and six O/N) have now been checked through the final numbered question in the exact QP. All twelve matching mark-scheme covers were checked for the same component/session and 75-mark maximum. All six P2 inserts were checked for the correct session and component.
+
+One omission was found and fixed: 9618/11/O/N/23 contains Q9, a control-system feedback and embedded-systems question, but the topical map previously stopped at Q8. Q9 is now mapped to `9618-p1-3.1`; the corrected component count is nine. No other 2023 component endpoint required a question-map change.
+
+Corrected 2023 current-syllabus AS CS P1/P2 total: **12 components and 95 references** (M/J 44; O/N 51). Detailed component links, endpoints and insert verification are in [the 2023 CS source-endpoint audit](2023-cs-source-endpoint-audit.md).
