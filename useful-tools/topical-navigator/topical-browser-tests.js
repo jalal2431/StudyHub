@@ -682,7 +682,7 @@ await page.selectOption("#tn-subject","cs");
   await page.selectOption("#tn-year","20");
   await page.selectOption("#tn-session","m");
   const mathsP1FM20Text=await page.locator("#tn-question-results").textContent();
-  const mathsP1FM20Card=page.locator(".tn-result").filter({hasText:"9709/12/F/M/20 Q1"});
+  const mathsP1FM20Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9709/12/F/M/20 Q1",exact:true})});
   check(await page.locator(".tn-result").count()===12&&mathsP1FM20Text.includes("9709/12/F/M/20 Q12"),"Maths P1 F/M 2020 exposes all 12 questions for variant /12");
   check(await mathsP1FM20Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m20_qp_12.pdf","Maths P1 F/M 2020 /12 opens its exact direct question paper");
 
@@ -691,13 +691,13 @@ await page.selectOption("#tn-subject","cs");
   await page.selectOption("#tn-year","20");
   await page.selectOption("#tn-session","m");
   const physicsP1FM20Text=await page.locator("#tn-question-results").textContent();
-  const physicsP1FM20Card=page.locator(".tn-result").filter({hasText:"9702/12/F/M/20 Q1"});
+  const physicsP1FM20Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9702/12/F/M/20 Q1",exact:true})});
   check(await page.locator(".tn-result").count()===40&&physicsP1FM20Text.includes("9702/12/F/M/20 Q40"),"Physics P1 F/M 2020 exposes all 40 MCQs for variant /12");
   check(await physicsP1FM20Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m20_qp_12.pdf","Physics P1 F/M 2020 /12 opens its exact direct question paper");
 
   await page.selectOption("#tn-paper","p2");
   const physicsP2FM20Text=await page.locator("#tn-question-results").textContent();
-  const physicsP2FM20Card=page.locator(".tn-result").filter({hasText:"9702/22/F/M/20 Q1"});
+  const physicsP2FM20Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9702/22/F/M/20 Q1",exact:true})});
   check(await page.locator(".tn-result").count()===7&&physicsP2FM20Text.includes("9702/22/F/M/20 Q7"),"Physics P2 F/M 2020 exposes all seven structured questions for variant /22");
   check(await physicsP2FM20Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m20_qp_22.pdf","Physics P2 F/M 2020 /22 opens its exact direct question paper");
 
