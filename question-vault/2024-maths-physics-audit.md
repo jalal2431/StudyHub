@@ -92,3 +92,11 @@ Scope: 9709 Mathematics P1/P4, followed by 9702 Physics P1/P2/P3. Do not duplica
 ### 9709/12 F/M/24 — merged
 - PR #38 merged as `32f76ca5125c7fda363e784e9a58f40c6e57bc7f`; Useful Tools run `47586536724` passed all 16 steps.
 - All 11 questions mapped to existing P1 syllabus topics, with exact QP source and matching MS verified.
+
+
+### 9709/11 O/N/24
+- QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_qp_11.pdf
+- MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_ms_11.pdf
+- Both covers confirm Mathematics 9709/11, Paper 1 Pure Mathematics 1, October/November 2024, maximum 75 marks.
+- Eleven questions mapped sequentially to existing syllabus topics: binomial expansion; stationary point; circular measure; quadratic/function intersection; differentiation; circle geometry; tangent and area by integration; trigonometry; decreasing function; arithmetic/geometric series; quadratic function range and inverse transformations.
+- Added 11 topic-level references with exact direct QP source.
