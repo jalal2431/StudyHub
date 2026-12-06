@@ -2147,3 +2147,11 @@ This section supersedes earlier historical notes in this file that still describ
 - Re-audited existing 9709/12 M/J 2024 (10 questions) in place and replaced the PaperStreak landing-page source with the exact direct QP PDF; no duplicate references.
 - Current authoritative totals: 1,281 mapped questions — Physics 560, Maths 209, CS 512. Paper catalogue remains 971 component records.
 - Next: finish remaining 2024 Maths P1 F/M and O/N variants, then Maths P4, then Physics 2024. Do not redo the completed 2025 map or the three M/J 2024 P1 variants.
+
+
+## 2024 Maths P1 February/March batch — 6 December 2026
+
+- Verified exact QP and matching MS for 9709/12 F/M 2024. Both covers confirm Mathematics 9709/12, Paper 1 Pure Mathematics 1, February/March 2024, 75 marks.
+- Added all 11 printed questions to the existing Maths P1 topic tree, using the exact direct QP source `9709_m24_qp_12.pdf`.
+- Added exact question-sequence, topic-level and QP-source assertions; browser acceptance checks the 11 results and exact direct QP link.
+- Expected totals after this batch: 1,292 overall — Physics 560, Maths 220, CS 512. CI pending.
