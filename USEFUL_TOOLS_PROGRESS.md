@@ -2054,3 +2054,12 @@ The existing map contains 427 current-syllabus 9618 references across 54 compone
 - Catalogue tests were extended to validate the AskZ host/path, all six components, their QP/MS files and all three matching inserts. New total expected catalogue records: 971 (959 PapaCambridge + 6 Dynamic Papers + 6 AskZ).
 - This batch is catalogue-only so far. The 9618 topical question map still has no M/J 2022 entries; mapping is the next task and must cover every question using the current 9618 syllabus topic IDs.
 - Source index and independent inventory: https://askzbot.com/papers/cambridge/9618. The AskZ index lists all 12 M/J 2022 components (P1–P4 variants 1–3). Only AS P1/P2 are in this active batch; A2 P3/P4 will be reconciled separately rather than silently omitted from the overall CS audit.
+
+
+## 9618 M/J 2022 AS question map batch — 6 December 2026
+
+- Added 48 topic-level question references to `topical-map.js`: 9618/11 (6), /12 (9), /13 (8), /21 (8), /22 (8), /23 (9). Every question number from the six opened question papers is mapped once.
+- Topic assignments were made from the actual UCLES 2022 question-paper content, not inferred from the existing O/N 2022 variants. Paper 1 mappings cover data representation, hardware, CPU, security, system software, databases, logic gates and networks; Paper 2 mappings cover algorithms, data types/records, arrays, ADTs, programming constructs, file handling, testing and software development.
+- Map regression tests now expect 1,259 total refs (Physics 560, Maths 187, CS 512) and explicitly verify the six new component question counts and sequential question numbers.
+- Browser acceptance now checks the 23 Paper 1 questions, 25 Paper 2 questions, matching AskZ QP links and the separate Paper 2 insert link.
+- These mappings are on branch `cs/9618-mj22-as-catalogue` and PR #36; pending CI. Do not merge until all regression/browser tests pass.
