@@ -72,3 +72,10 @@ Scope: 9709 Mathematics P1/P4, followed by 9702 Physics P1/P2/P3. Do not duplica
 2. Finish 9709 P4 F/M, M/J and O/N 2024 variants, preserving existing /42 M/J records.
 3. Continue 9702 Physics P1/P2/P3 2024, including practical-skill mapping for P3.
 4. Do not start 2023 until all verified 2024 components are reconciled.
+
+
+## Merge update — 6 December 2026
+
+- PR #37 is merged as `31f48604ceb9f6e918e1ddd96b6814164d5f6006`; run `47586369865` passed all 16 Useful Tools regression steps.
+- 9709/11 and /13 M/J 2024 each have all 11 questions mapped. Existing /12 M/J 2024 has its exact QP source corrected in place, with its 10 mappings preserved.
+- Current totals: Maths 209, Physics 560, CS 512 (1,281 overall).
