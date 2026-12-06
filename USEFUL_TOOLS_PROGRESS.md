@@ -2548,3 +2548,12 @@ This section supersedes earlier historical notes in this file that still describ
 - Current totals after merge: 2,457 mapped questions — Physics 1,411, Maths 488, CS 558; Full Paper Finder catalogue now contains 1,081 component records. This batch added 23 Physics and 24 Maths 2026 M/J catalogue components, plus 69 Maths AS question references (44 P1, 25 M1).
 - Pages deployment for the application commit is now the remaining live-site check; verify the latest Pages workflow before claiming these new catalogue/map additions are live.
 - Next: map the released 2026 Physics AS components (P1 /11–/14, P2 /21–/24 and P3 practical /31–/38 where available), then audit the remaining 2026 A2 and older-session gaps without expanding legacy 9608 beyond the agreed boundary.
+
+
+## 2026 May/June Physics Paper 1 mapped — 6 December 2026
+
+- Added all 160 9702 Paper 1 MCQ references across variants /11, /12, /13 and /14. Each question is tagged to the correct AS Physics chapter based on the per-question topic classifications; multi-chapter questions retain both relevant chapters.
+- Used question-by-question topic breakdowns from Exam Science as the classification cross-check and verified the 40-question structure for all four variants. All map links point to the exact direct PapaCambridge QP PDF.
+- Added data tests for all 160 sequential question numbers, chapter-level tags and direct QP sources. Added browser acceptance checks for all 160 results and all four direct paper links.
+- Work is staged on vault/2026-physics-p1-mj; full regression and browser validation pending. Expected totals after merge: 2,617 mapped questions — Physics 1,571, Maths 488, CS 558; Full Paper Finder catalogue remains 1,081 components.
+- Next: map 2026 Physics P2 variants /21–/24 and P3 practical variants /31–/35, /37 and /38, then continue with 2026 Maths and Physics older-session gaps. Preserve the historical 9608 boundary.
