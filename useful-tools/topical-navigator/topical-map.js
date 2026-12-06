@@ -2029,7 +2029,7 @@ addChapterTopics("26","s","14","https://pastpapers.papacambridge.com/directories
 
 // 2026 May/June Physics Paper 2 — four released AS structured variants.
 // Per-question chapter tags follow printed papers and cross-checked topic breakdowns.
-addChapterTopics("26","s","21","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_21.pdf",[
+addChapterTopics("26","s","21","https://dynamicpapers.com/wp-content/uploads/2026/11/9702%20Physics%20June%202026%20Question%20Paper%20%2021.pdf?dl=1",[
  [2],[6],[7],[9],[11]
 ]);
 addChapterTopics("26","s","22","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_22.pdf",[
