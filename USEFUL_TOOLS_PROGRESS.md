@@ -2699,5 +2699,14 @@ This section supersedes earlier historical notes in this file that still describ
 - Added 9 references, exact sequential-number assertions, topic/skill-set assertions, direct-QP URL assertions, and browser acceptance for both components.
 - Static validation on branch: 2,973 unique records (Physics 1,809; Maths 606; CS 558), no duplicate keys and no invalid Workload Manager topic IDs.
 - Source audit: `question-vault/2020-march-final-gaps-audit.md`.
-- Branch: `as/2020-march-final-physics-maths-gaps`; PR/CI/merge pending. Do not count the 9 new references as live until regression/browser checks pass and the PR merges.
+- PR #68 passed the full regression/browser workflow (run #47650926240) and merged to `main` as `aacdc1cba709ccf65559f50f9b3df95ceadc6910`. All 9 new references are now in `main`.
 - With this batch, the initial 2020 F/M gaps in Maths P4 /42 and Physics P3 /33 are covered. No A2 work.
+
+
+## Post-PR #68 AS checkpoint — 6 December 2026
+
+- Main map after PR #68: 2,973 references — Physics 1,809; Maths 606; Computer Science 558.
+- PR #68 closed the two deferred 2020 F/M components: Maths 9709/42 (7 questions) and Physics 9702/33 (2 practical tasks).
+- Initial catalogue-to-map zero-component gaps: 67 initially; 22 are now closed by PRs #65–#68, leaving 45 in the original catalogue comparison. This does not include 2020 M/J cancelled-series practice papers, which are an additional candidate set.
+- PR #68 branch regression/browser workflow passed (run #47650926240). Post-merge main workflow and GitHub Pages deployment were queued at checkpoint creation; verify before reporting deployment.
+- Next: address the separate 2020 M/J cancelled-series practice papers with visible practice-only/exam-cancelled labeling before adding them to the finder/catalogue/map. Then continue chronologically with the remaining 2021–2026 gaps, all variants, AS scope only.
