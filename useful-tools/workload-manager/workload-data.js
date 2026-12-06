@@ -39,7 +39,8 @@ var data={
       {id:"9702-as-1.1",code:"1.1",title:"Physical quantities"},
       {id:"9702-as-1.2",code:"1.2",title:"SI units"},
       {id:"9702-as-1.3",code:"1.3",title:"Errors and uncertainties"},
-      {id:"9702-as-1.4",code:"1.4",title:"Scalars and vectors"}
+      {id:"9702-as-1.4",code:"1.4",title:"Scalars and vectors"},
+      {id:"9702-as-1.5",code:"1.5",title:"Measurement techniques (legacy AS 2019–2021)"}
      ]},
      {id:"physics-as-2",code:"2",title:"Kinematics",topics:[
       {id:"9702-as-2.1",code:"2.1",title:"Equations of motion"}
@@ -52,11 +53,14 @@ var data={
      {id:"physics-as-4",code:"4",title:"Forces, density and pressure",topics:[
       {id:"9702-as-4.1",code:"4.1",title:"Turning effects of forces"},
       {id:"9702-as-4.2",code:"4.2",title:"Equilibrium of forces"},
-      {id:"9702-as-4.3",code:"4.3",title:"Density and pressure"}
+      {id:"9702-as-4.3",code:"4.3",title:"Density and pressure"},
+      {id:"9702-as-4.4",code:"4.4",title:"Types of force (legacy AS 2019–2021)"}
      ]},
      {id:"physics-as-5",code:"5",title:"Work, energy and power",topics:[
       {id:"9702-as-5.1",code:"5.1",title:"Energy conservation"},
-      {id:"9702-as-5.2",code:"5.2",title:"Gravitational potential energy and kinetic energy"}
+      {id:"9702-as-5.2",code:"5.2",title:"Gravitational potential energy and kinetic energy"},
+      {id:"9702-as-5.3",code:"5.3",title:"Work and efficiency"},
+      {id:"9702-as-5.4",code:"5.4",title:"Power"}
      ]},
      {id:"physics-as-6",code:"6",title:"Deformation of solids",topics:[
       {id:"9702-as-6.1",code:"6.1",title:"Stress and strain"},
