@@ -2826,3 +2826,11 @@ This section supersedes earlier historical notes in this file that still describ
 - Added data assertions for all 40 question numbers, exact chapter sequence and exact QP URL, plus browser acceptance for /12 Q1–Q40 and its direct QP link.
 - Audit: question-vault/2022-feb-march-physics-p1-audit.md. Branch: as/2022-feb-march-physics-p1-12. PR/CI pending; do not count these 40 references as live until checks pass and the PR merges.
 - Next: 2022 May/June AS variants for Maths P1/P4 and Physics P1/P2/P3. Do not include A2 papers or expand CS beyond its already completed 2022 new-syllabus set.
+
+
+## PR #73 merge checkpoint — 6 December 2026
+
+- PR #73 merged to main as 9c3be156fe65553f02a3cfbb75524dfd0432e898 after full regression/browser CI passed (run #47655943531).
+- Main map: 3,454 references — Physics 2,165; Maths 731; CS 558.
+- 2022 February/March AS scope is complete in the current catalogue: Maths P1 /12 and P4 /42; Physics P1 /12, P2 /22 and P3 /33. A2 Physics /42 and /52 remain excluded.
+- Post-merge main regression and Pages deployment are running; verify before claiming production site is updated.
