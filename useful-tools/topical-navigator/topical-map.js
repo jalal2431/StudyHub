@@ -2009,7 +2009,11 @@ addTopics("maths","p4","9709","26","s","45","https://pastpapers.papacambridge.co
  {question:2,topicIds:["9709-p4-4.4"]},
  {question:3,topicIds:["9709-p4-4.1"]},
  {question:4,topicIds:["9709-p4-4.5"]},
- {question:5,topicIds:["9709-p4-4.2"]}
+ {question:5,topicIds:["9709-p4-4.2"]},
+ // Q6 spans equilibrium/friction, kinematics, momentum, Newton's laws and energy methods.
+ {question:6,topicIds:["9709-p4-4.1","9709-p4-4.2","9709-p4-4.3","9709-p4-4.4","9709-p4-4.5"]},
+ // Q7: constant-acceleration motion in a straight line.
+ {question:7,topicIds:["9709-p4-4.2"]}
 ]);
 
 // 2026 May/June Physics Paper 1 — all 160 MCQs across four variants.

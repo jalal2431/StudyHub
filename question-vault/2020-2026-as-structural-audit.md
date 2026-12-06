@@ -1,6 +1,6 @@
 # 2020–2026 AS catalogue-wide structural coverage audit
 
-Date: 6 December 2026
+Date: 7 December 2026
 
 ## Scope
 
@@ -10,7 +10,7 @@ This audit compares the current Topical Navigator question map with every compon
 - Physics 9702: Paper 1 Multiple Choice, Paper 2 AS Structured, and Paper 3 Advanced Practical Skills.
 - Years: 2020 through 2026, including all catalogue-listed variants and sessions.
 
-Computer Science is intentionally excluded from the 2020–2026 sweep; its current syllabus mapping remains 2022+ only. A2 Maths and Physics papers are excluded.
+Computer Science is reported separately: the current-syllabus 9618 Paper 1 and Paper 2 catalogue scope is 2021–2026. The 252-component denominator in this file remains Maths/Physics only. A2 Maths and Physics papers are excluded.
 
 ## Structural results
 
@@ -21,8 +21,8 @@ Computer Science is intentionally excluded from the 2020–2026 sweep; its curre
 | Physics components | 162 |
 | Components with at least one mapped question | 252 |
 | Zero-mapped components | 0 |
-| Total question references | 3,050 |
-| Maths references | 803 |
+| Total question references | 3,052 |
+| Maths references | 805 |
 | Physics references | 2,247 |
 | Duplicate question numbers | 0 |
 | Internal question-number gaps | 0 |
@@ -50,7 +50,7 @@ For every catalogue component, the map contains at least one reference; question
 | 2025 F/M | 5 | 18 | 49 | 67 |
 | 2025 M/J | 23 | 70 | 203 | 273 |
 | 2025 O/N | 23 | 71 | 198 | 269 |
-| 2026 M/J | 23 | 69 | 197 | 266 |
+| 2026 M/J | 23 | 71 | 197 | 268 |
 
 ## Observed question-count distributions
 
@@ -111,3 +111,10 @@ A catalogue-to-map crosswalk also covered every requested record: all 252 Maths/
 ### 2024 Physics P1 source-endpoint update — 7 December 2026
 
 Seven exact QP endpoints were checked against the current maps: F/M /12, M/J /11–/13 and O/N /11–/13. All end at Q40 and match the 40 references in each map. The independent Maths/Physics endpoint review is now **237/252**, with the 15 2026 M/J P4, P1 and P3 components remaining. Direct QP/MS pairs and physical pages are in `question-vault/2024-physics-p1-final-question-source-audit.md`.
+
+
+### Final endpoint reconciliation — 7 December 2026
+
+The final 15 catalogue-listed M/J 2026 components were visually checked against their source QP final question/task pages and matching MS covers. The audit is recorded in `question-vault/2026-maths-p4-physics-p1-p3-final-question-source-audit.md`. This completes source-endpoint verification for **252/252** catalogue-listed Maths/Physics components. A missed pair of questions in 9709/45 (/45 ended at Q7, not Q5) was added to the topical map and its regression assertions. The reconciled Maths/Physics map now contains **3,052 references**: Maths 805 and Physics 2,247.
+
+This milestone certifies the endpoints of the catalogue-listed components only. It does not yet certify that every possible released regional variant is present in the catalogue. The independent catalogue-variant inventory audit remains open. The separate current-syllabus CS 9618 P1/P2 scope covers 66 catalogue-listed components and 521 references from 2021–2026; it is not included in the 252-component Maths/Physics denominator.

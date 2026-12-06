@@ -3132,3 +3132,86 @@ This section supersedes earlier historical notes in this file that still describ
 - Recorded exact QP/MS pairs and physical PDF pages in `question-vault/2024-physics-p1-final-question-source-audit.md`. The audit notes blank/copyright pages that follow or share the Q40 page.
 - No mapping or test changes were needed. Independent Maths/Physics source-endpoint confirmation advances from 230/252 to 237/252, leaving 15 components: 2026 M/J Maths P4 and Physics P1/P3.
 - Paper-source crosswalk currently confirms 3,571 question references across all 318 in-scope catalogue components. CS 9618 P1/P2 remains complete for all 66 listed components from 2021–2026 M/J/O/N, excluding unreleased O/N 2026.
+
+
+# Current takeover checkpoint — 7 December 2026 (authoritative AS audit scope)
+
+This checkpoint supersedes older scope notes elsewhere in this historical ledger where they describe Computer Science as 2022+ only, or where they state that the 2020–2026 Maths/Physics endpoint audit is still pending. Historical entries are retained as provenance; do not treat them as the current task definition.
+
+## User's current exact audit scope
+
+- **Mathematics 9709:** Paper 1 Pure Mathematics 1 and Paper 4 Mechanics, every released session and every available variant from 2020 through 2026.
+- **Physics 9702:** Paper 1 Multiple Choice, Paper 2 AS Structured Questions and Paper 3 Advanced Practical Skills, every released session and every available variant from 2020 through 2026.
+- **Computer Science 9618:** Paper 1 and Paper 2 under the current 9618 syllabus, every released session and every available variant from 2021 through 2026.
+- Exclude October/November 2026 until the actual papers and matching mark schemes are published and verified.
+- June 2020 was cancelled. Any released June 2020 material must be visibly separated as practice-only and never counted as an examination sitting.
+- The 2020 legacy 9608 CS material is a separate syllabus and is not part of the current-syllabus CS 2021–2026 target.
+- Do not divert to A2 Maths P2/Statistics or Physics P4/P5. Do not add unrelated features during this audit.
+
+## Verified baseline at takeover
+
+Main branch when this handover began: `f6b3d226f86f45a9239e3d41dd6055d9f7e4ed27` (PR #87, 2024 Physics P1 endpoint audit). There were no open PRs at that point.
+
+The repository contains substantial saved work from the previous Codex session. Do not repeat that work merely because Codex hit a usage limit. Its already committed changes remain in GitHub; any uncommitted/in-flight local changes were not assumed to be saved.
+
+### Mathematics and Physics
+
+- The catalogue-listed endpoint matrix contains **252 components**: Mathematics 90 and Physics 162.
+- Before the final 2026 batch, the source-final-question audit was 237/252.
+- The final 15 M/J 2026 components were checked on 7 December: four Maths P4, four Physics P1 and seven catalogue-listed Physics P3 variants.
+- This revealed a real omission in 9709/45/M/J/26: the map and prior audit stopped at Q5, but the QP contains Q6 and Q7. Both are now mapped. Q6 uses all five Mechanics syllabus topics across its parts; Q7 is straight-line constant-acceleration kinematics (topic 4.2).
+- The source audit is now **252/252 catalogue-listed Maths/Physics components**. Corrected current counts: Maths 805, Physics 2,247; total **3,052**.
+- Detailed final batch: `question-vault/2026-maths-p4-physics-p1-p3-final-question-source-audit.md`.
+- Corrected 2026 summary: `question-vault/2026-as-audit.md`.
+- Updated matrix: `question-vault/2020-2026-as-component-matrix.md`.
+- Updated structural audit: `question-vault/2020-2026-as-structural-audit.md`.
+
+### Computer Science
+
+- Current-syllabus 9618 P1/P2 catalogue scope for 2021–2026 contains **66 components and 521 question references**: 12 components/88 refs in 2021; 12/100 in 2022; 12/94 in 2023; 12/97 in 2024; 12/96 in 2025; 6/46 in 2026 M/J.
+- The current map crosswalk found no zero-mapped components, no internal sequence gaps, no missing QP/MS catalogue fields and no non-catalogue QP sources in these 66 components.
+- Existing year audits: `question-vault/2021-audit.md`, `question-vault/2022-audit.md`, `question-vault/2023-audit.md`, `question-vault/2024-audit.md`, `question-vault/2025-audit.md`. These document question-level work and should be read before any re-mapping.
+- The global CS map count is 558 only because it also contains 37 legacy 9608 references from 2020. Do not confuse this with the 521 current-syllabus references in the user's requested scope.
+
+### Combined counts
+
+- Target-scope current-syllabus references after the 9709/45 correction: **3,573** (Maths/Physics 3,052 + current-syllabus CS 521).
+- Global Topical Navigator records: **3,610** (Maths 805 + Physics 2,247 + CS 558); the difference is the 37 legacy 9608 references.
+- These are map/reference totals, not yet proof that the catalogue has every possible released variant.
+
+## Branch in progress
+
+A focused branch has been created for the 2026/45 omission and endpoint reconciliation:
+
+`audit/2026-maths-p4-45-question-gap`
+
+Changes currently on this branch:
+- `useful-tools/topical-navigator/topical-map.js`: added 9709/45 Q6 and Q7.
+- `useful-tools/topical-navigator/topical-map-tests.js`: updated aggregate and per-component assertions (global 3,610; Maths 805; 2026 P4 total 27; /45 7).
+- `question-vault/2026-maths-p4-physics-p1-p3-final-question-source-audit.md`: new source-page record for the final 15 components.
+- `question-vault/2026-as-audit.md`: corrected the 2026 total from 266 to 268 and /45 from Q5 to Q7.
+- `question-vault/2020-2026-as-component-matrix.md`: corrected /45 row and records 252/252 endpoint completion.
+- `question-vault/2020-2026-as-structural-audit.md`: corrected Maths/Physics totals and recorded endpoint completion.
+
+CI, PR and production deployment are **not yet confirmed** for this branch. Do not describe these changes as live until merge and GitHub Pages deployment are checked.
+
+## Remaining work — do not mark the overall project complete yet
+
+1. **Run CI on the current branch and review the exact diff.** Fix only genuine failures. Merge only after required checks pass.
+2. **Audit CS 9618 2026 M/J P1 and P2 source endpoints** for the six catalogue-listed components (/11–/13 and /21–/23), checking exact QP final question, matching MS cover, last question/task and topic mapping. Existing sequence/source crosswalk alone is not independent endpoint proof.
+3. **Audit catalogue variant completeness.** The 252/252 and 66-component denominators are based on catalogue-listed components; they do not independently prove that every released regional variant is present. Compare each target year/session/paper against reliable public exam inventories and actual released QP/MS files. Investigate any skipped component numbers rather than assuming a skipped number means a missing paper. One explicit item to investigate: 2026 Physics P3 catalogue lists /31,/32,/33,/34,/35,/37,/38; confirm whether /36 exists for that session or is legitimately unavailable.
+4. Check the catalogue's session coverage for every year and subject, including F/M where available, M/J, and O/N. Treat cancelled M/J 2020 separately.
+5. If catalogue gaps are found, add only exact, verified released QP/MS pairs, map every question, add regression tests, update the matrix, and update this ledger.
+6. Perform a final independent pass for question omissions, duplicates, internal gaps, incorrect topic tags, wrong paper/session/variant pairings, and exact source URL mismatches.
+7. Recheck whether October/November 2026 papers have since been publicly released before final sign-off; do not infer availability from the date alone.
+
+## Rules for this audit
+
+- Every available variant is required; never substitute a representative variant for all variants.
+- Every mapped sequence must be compared against the actual final numbered question or practical task in its own QP.
+- QP and MS must be the exact matching paper, series and component. Paper code, session, component, printed mark maximum and QP last question/task must agree.
+- A structurally continuous Q1..Qn sequence does not prove the source paper ends at Qn.
+- Topic tags must be validated against the actual question and the correct syllabus edition.
+- Keep cancelled papers and legacy 9608 CS separate from official current-syllabus counts.
+- Do not silently change totals. Update the master ledger and relevant audit/matrix together after each meaningful batch.
+- Keep work in small reviewable batches. No long, unfocused coding session and no unnecessary feature work.
