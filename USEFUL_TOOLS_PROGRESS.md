@@ -2593,5 +2593,5 @@ This section supersedes earlier historical notes in this file that still describ
 - Added 43 question-level mappings: P1 /11 (12) and /13 (10); Mechanics /41, /42 and /43 (7 each). Existing /12 (11) question/topic assignments were preserved, with its source corrected to the exact QP PDF. The complete 2023 M/J P1 batch now has 33 references and M1 has 21.
 - Added data assertions for sequential question numbering, topic IDs and exact direct QP sources; added browser acceptance for all 54 2023 M/J P1+M1 results and their five direct paper links.
 - Static in-tool validation of the updated map found 2,697 unique references with no missing workload paper/topic IDs: Physics 1,608; Maths 531; CS 558. Full Paper Finder remains 1,081 components.
-- Audit evidence: `question-vault/2023-maths-audit.md`. The source changes and tests are on branch `maths/2023-mj-p1-m1`; PR and CI verification are pending.
-- No production changes have been merged yet. Do not report the new 43 references as live until PR checks pass and the change is merged.
+- Audit evidence: `question-vault/2023-maths-audit.md`. PR #64 merged to `main` as `bece5e0192e0d7d51b6cf277a4eab4839d7ea2a4` after the full Useful Tools regression and browser workflow passed (run #47648548564).
+- The new 43 references and the corrected /12 direct QP source are now in `main`. GitHub Pages deployment verification is pending.
