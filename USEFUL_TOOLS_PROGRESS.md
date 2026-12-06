@@ -3060,8 +3060,9 @@ This section supersedes earlier historical notes in this file that still describ
 - Recorded the source-format note in `question-vault/2026-maths-p1-final-question-source-audit.md`. The source endpoint audit now covers 97 of 252 components; 155 remain. The AS map remains at 3,050 references (Maths 803, Physics 2,247). No mapping or test changes were needed.
 
 
-## Current branch publish retry - 6 December 2026
+## Source-audit publication and CI follow-up - 6 December 2026
 
-- The source-audit branch now ends at local commit `43f577bc` (`audit/as-source-completeness-crosswalk`). The source endpoint audit covers 97 of 252 components; 155 remain.
-- Retried `git push -u origin audit/as-source-completeness-crosswalk` after the documentation batches. Git Credential Manager could not start: Windows denied creation of its MSYS named object (`0xC0000022`), so Git could not prompt for GitHub credentials. The connected GitHub MCP also returned a transport error.
-- No push, pull request, merge or deployment succeeded. Keep the commits on this feature branch and retry when either the GitHub connector or local credential helper is available. The owner has already authorized publishing; no renewed approval is needed.
+- PR #78, `Audit/as source completeness crosswalk`, is merged into `main` at `a01bfb5282536fd1dd27b8230696b8179c7036ac`. This supersedes the earlier local publish-retry note below it.
+- The source endpoint audit covers 97 of 252 scoped components; 155 remain. Current AS topical map totals remain 3,050 references (Maths 803, Physics 2,247).
+- The PR's Useful Tools workflow run `47675317940` failed only in the Topical Navigator browser acceptance. The exact failure is the M/J 2023 Physics P2 result count: the browser test expected 21, while the merged, source-audited map now includes Q8 for /21 and /22 in addition to its previous 21 questions, for 23 total across /21–/23. Map data regression passed and already asserts those two added Q8 mappings.
+- Follow-up branch `fix/2023-physics-p2-browser-count` updates that stale browser expectation to 23. Await its workflow result before treating the CI issue as resolved. No Pages deployment status was checked in this audit; PR #78's merge confirms publication to `main`, not successful Pages deployment.
