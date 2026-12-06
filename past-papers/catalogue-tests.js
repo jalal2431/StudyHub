@@ -67,6 +67,10 @@ assert.ok(papers.some(p => p.subject === 'maths' && p.year === '23' && p.session
 assert.ok(papers.some(p => p.subject === 'maths' && p.year === '22' && p.session === 's' && p.component === '63'), 'Maths 2022 May/June component is indexed');
 assert.ok(papers.some(p => p.subject === 'physics' && p.year === '24' && p.session === 'w' && p.component === '36'), 'Physics 2024 Oct/Nov variant 36 is indexed');
 assert.ok(papers.some(p => p.subject === 'physics' && p.year === '23' && p.session === 'w' && p.component === '36'), 'Physics 2023 Oct/Nov variant 36 is indexed');
+const physicsMJ23=papers.filter(p=>p.subject==="physics"&&p.code==="9702"&&p.year==="23"&&p.session==="s");
+assert.equal(physicsMJ23.map(p=>p.component).sort().join(","),"11,12,13,21,22,23,31,32,33,34,35,41,42,43,51,52,53","all 17 verified 2023 M/J Physics components are indexed");
+assert.ok(physicsMJ23.every(p=>p.source==="PapaCambridge"&&p.qp.endsWith("/9702_s23_qp_"+p.component+".pdf")&&p.ms.endsWith("/9702_s23_ms_"+p.component+".pdf")),"2023 M/J Physics components use matching direct QP/MS PDFs");
+
 assert.ok(papers.some(p => p.subject === 'maths' && p.year === '25' && p.session === 'w' && p.component === '65'), 'Maths 2025 October/November variant 65 is indexed');
 assert.ok(papers.some(p => p.subject === 'maths' && p.year === '21' && p.session === 's' && p.component === '63'), 'Maths 2021 May/June component is indexed');
 assert.ok(papers.some(p => p.subject === 'maths' && p.year === '22' && p.session === 'w' && p.component === '63'), 'Maths 2022 October/November component is indexed');
@@ -112,4 +116,4 @@ assert.ok(htmlScriptHasCacheBust(), 'page cache-busts the updated catalogue scri
 assert.ok(!papers.some(p => p.year === '27'), 'unlisted future year 2027 is not fabricated');
 assert.ok(!fs.readFileSync('past-papers/index.html', 'utf8').includes('data-resource='), 'global resource type selector is removed');
 assert.ok(source.includes('These Computer Science papers use the retired Cambridge 9608 syllabus'), 'legacy syllabus disclaimer is rendered after old-code searches');
-console.log('Past-paper catalogue tests passed: ' + papers.length + ' direct PDF component records checked (959 PapaCambridge, 6 verified Dynamic Papers legacy overrides, 6 verified AskZ 9618 M/J 2022 direct files).');
+console.log('Past-paper catalogue tests passed: ' + papers.length + ' direct PDF component records checked (976 PapaCambridge, 6 verified Dynamic Papers legacy overrides, 6 verified AskZ 9618 M/J 2022 direct files).');
