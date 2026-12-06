@@ -2215,3 +2215,13 @@ This section supersedes earlier historical notes in this file that still describ
 - Added all questions from 9709/41 O/N 2024 (8), /42 (7) and /43 (7), 22 total. Exact QP/MS covers were opened for each component and the questions were mapped to the five existing Mechanics syllabus areas.
 - Browser acceptance now checks all 22 results and exact direct QP links for each variant. Map tests verify sequential question numbers, topic-level IDs and exact sources.
 - Expected totals: 1,367 overall — Physics 560, Maths 295, CS 512. CI pending.
+
+
+## 2024 Maths P4 O/N batch merged — 6 December 2026
+
+- PR #41 merged into main as `76692100fa64202706f356e1ea54e0c397aba895`.
+- Useful Tools run `47587254667` passed all 16 steps, including map/catalogue data checks, Workload Manager browser, Topical Navigator browser, Study Timer and syntax checks.
+- Added 22 question references for 9709/41 (8), /42 (7) and /43 (7) O/N 2024.
+- Current totals: 1,367 mapped questions — Physics 560, Maths 295, CS 512; catalogue 971 component records.
+- **2024 Maths P1 and P4 are now mapped for all verified 2024 sessions/components in the current catalogue:** P1 F/M /12; M/J /11,/12,/13; O/N /11,/12,/13. P4 F/M /42; M/J /41,/42,/43; O/N /41,/42,/43. Existing 2024 records were preserved and re-sourced where they previously pointed to PaperStreak.
+- Next priority: begin 2024 Physics 9702 P1/P2/P3 mapping, starting with May/June components and then F/M and O/N. Keep P3 practical skills mapped separately from theory topics.
