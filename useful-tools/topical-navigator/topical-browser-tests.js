@@ -113,6 +113,18 @@ const server=http.createServer((req,res)=>{
   const cs9608FilesText=await page.locator("#tn-question-results").textContent();
   check(await page.locator(".tn-result").count()===3&&["9608/21/O/N/20 Q3","9608/22/O/N/20 Q1","9608/22/O/N/20 Q5"].every(code=>cs9608FilesText.includes(code)),"legacy 9608 file-handling filter finds all three mapped file-processing questions");
   await page.selectOption("#tn-topic","all");
+  await page.selectOption("#tn-year","22");
+  await page.selectOption("#tn-session","s");
+  await page.selectOption("#tn-paper","p1");
+  const mj22CS1Text=await page.locator("#tn-question-results").textContent();
+  check(await page.locator(".tn-result").count()===23&&["9618/11/M/J/22 Q1","9618/12/M/J/22 Q1","9618/13/M/J/22 Q1"].every(code=>mj22CS1Text.includes(code)),"9618 May/June 2022 Paper 1 exposes all 23 mapped questions across variants 11, 12 and 13");
+  const mj22CS1Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9618/11/M/J/22 Q1",exact:true})});
+  check(await mj22CS1Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://files.askzbot.com/papers/cie/9618/2022-jun/qp-11.pdf","9618 May/June 2022 Paper 1 question card opens its matching direct QP");
+  await page.selectOption("#tn-paper","p2");
+  const mj22CS2Text=await page.locator("#tn-question-results").textContent();
+  check(await page.locator(".tn-result").count()===25&&["9618/21/M/J/22 Q1","9618/22/M/J/22 Q1","9618/23/M/J/22 Q1"].every(code=>mj22CS2Text.includes(code)),"9618 May/June 2022 Paper 2 exposes all 25 mapped questions across variants 21, 22 and 23");
+  const mj22CS2Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9618/21/M/J/22 Q1",exact:true})});
+  check(await mj22CS2Card.locator('a:has-text("Open insert")').getAttribute("href")==="https://files.askzbot.com/papers/cie/9618/2022-jun/in-21.pdf","9618 May/June 2022 Paper 2 exposes the matching insert separately");
   await page.selectOption("#tn-subject","physics");
   await page.selectOption("#tn-paper","p3");
   check((await page.locator("#tn-subject-label").textContent()).includes("Paper 3 · Advanced Practical"),"results heading identifies Physics Paper 3 accurately");
