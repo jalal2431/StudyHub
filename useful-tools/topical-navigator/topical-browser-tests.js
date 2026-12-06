@@ -194,7 +194,7 @@ const server=http.createServer((req,res)=>{
   check(await page.locator("#tn-chapter option").count()===4,"Physics Paper 3 exposes its practical syllabus chapters");
   check((await page.locator("#tn-archive-results").textContent()).includes("9702/33")&&!((await page.locator("#tn-archive-results").textContent()).includes("9702/22")),"Paper 3 archive contains practical papers only");
   const initialP3Matches=await page.locator(".tn-result").allTextContents();
-  check(initialP3Matches.length>0&&initialP3Matches.every(text=>text.includes("9702/3")&&text.includes("/25 Q")),"Paper 3 initial matches contain only verified practical question references");
+  check(initialP3Matches.length>0&&initialP3Matches.every(text=>text.includes("9702/3")&&/\/(?:24|25) Q[12]/.test(text)),"Paper 3 initial matches contain only verified 2024–2025 practical question references");
   await page.selectOption("#tn-paper","p2");
   await page.selectOption("#tn-chapter","physics-as-1");
   await page.selectOption("#tn-topic","9702-as-1.1");
@@ -285,7 +285,28 @@ const server=http.createServer((req,res)=>{
   const onP3GraphText=await page.locator("#tn-question-results").textContent();
   check(await page.locator(".tn-result").count()===7&&["9702/31/O/N/25 Q1","9702/33/O/N/25 Q1","9702/34/O/N/25 Q1","9702/35/O/N/25 Q1","9702/36/O/N/25 Q1","9702/37/O/N/25 Q1","9702/38/O/N/25 Q1"].every(code=>onP3GraphText.includes(code)),"Physics Paper 3 October/November variants 31 and 33–38 map Q1 to graph construction");
 
-  await page.selectOption("#tn-subject","cs");
+  
+   await page.selectOption("#tn-year","24");
+   await page.selectOption("#tn-session","m");
+   await page.selectOption("#tn-chapter","physics-p3-1");
+   await page.selectOption("#tn-topic","9702-p3-1.3");
+   const fmP3_24=await page.locator("#tn-question-results").textContent();
+   check(await page.locator(".tn-result").count()===2&&["9702/33/F/M/24 Q1","9702/33/F/M/24 Q2"].every(code=>fmP3_24.includes(code)),"Physics P3 F/M 2024 /33 exposes both practical questions");
+   const fmP3_24Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9702/33/F/M/24 Q1",exact:true})});
+   check(await fmP3_24Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m24_qp_33.pdf","Physics P3 F/M 2024 opens its direct QP");
+   await page.selectOption("#tn-session","s");
+   await page.selectOption("#tn-chapter","physics-p3-2");
+   await page.selectOption("#tn-topic","9702-p3-2.3");
+   const mjP3_24=await page.locator("#tn-question-results").textContent();
+   check(await page.locator(".tn-result").count()===5&&["9702/31/M/J/24 Q1","9702/32/M/J/24 Q1","9702/33/M/J/24 Q1","9702/34/M/J/24 Q1","9702/35/M/J/24 Q1"].every(code=>mjP3_24.includes(code)),"Physics P3 M/J 2024 exposes all five verified practical variants");
+   const mjP3_24Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9702/31/M/J/24 Q1",exact:true})});
+   check(await mjP3_24Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_31.pdf","Physics P3 M/J 2024 /31 opens its direct QP");
+   await page.selectOption("#tn-session","w");
+   const onP3_24=await page.locator("#tn-question-results").textContent();
+   check(await page.locator(".tn-result").count()===5&&["9702/31/O/N/24 Q1","9702/33/O/N/24 Q1","9702/34/O/N/24 Q1","9702/35/O/N/24 Q1","9702/36/O/N/24 Q1"].every(code=>onP3_24.includes(code)),"Physics P3 O/N 2024 exposes all five verified practical variants");
+   const onP3_24Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9702/36/O/N/24 Q1",exact:true})});
+   check(await onP3_24Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_36.pdf","Physics P3 O/N 2024 /36 opens its direct QP");
+await page.selectOption("#tn-subject","cs");
   await page.selectOption("#tn-paper","p1");
   check(await page.locator("#tn-chapter option").count()===9,"Computer Science Paper 1 exposes all eight syllabus chapters");
   check(await page.locator("#tn-topic option").count()===19,"Computer Science Paper 1 exposes all 18 individual syllabus topics");
