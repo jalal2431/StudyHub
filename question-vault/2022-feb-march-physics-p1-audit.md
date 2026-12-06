@@ -45,4 +45,4 @@ All 40 MCQs were added at chapter level, with the question sequence cross-checke
 - Browser tests assert Q1 and Q40 are visible and the direct QP link is correct.
 - Branch static totals: 3,454 references (Physics 2,165; Maths 731; CS 558).
 - No duplicate keys or invalid chapter IDs in the new batch.
-- Branch: as/2022-feb-march-physics-p1-12. PR/CI pending; these 40 references are not live until the PR passes and merges.
+- PR #73 passed full regression/browser CI and merged to main as `9c3be156fe65553f02a3cfbb75524dfd0432e898`. All 40 references are live in main.
