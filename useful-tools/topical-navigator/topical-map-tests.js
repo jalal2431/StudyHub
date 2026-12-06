@@ -371,6 +371,9 @@ assert.ok(csON24P2V23.every(r=>r.mappingLevel==="topic"&&r.source==="https://pas
 assert.ok(csON24P2V23.find(r=>r.question==="3").topicIds.includes("9618-p2-10.4"),"CS P2 /23 O/N/24 Q3 covers linked-list ADTs");
 assert.ok(csON24P2V23.find(r=>r.question==="5").topicIds.includes("9618-p2-12.3"),"CS P2 /23 O/N/24 Q5 covers integration testing");
 assert.ok(csON24P2V23.find(r=>r.question==="8").topicIds.includes("9618-p2-10.3"),"CS P2 /23 O/N/24 Q8 covers text-file restoration");
+const cs2024AS=map.filter(r=>r.subject==="cs"&&r.code==="9618"&&r.year==="24"&&["p1","p2"].includes(r.paperId));
+assert.equal(cs2024AS.length,97,"all twelve 2024 current-syllabus CS P1/P2 components total 97 question references");
+assert.equal(new Set(cs2024AS.map(r=>[r.session,r.paperId,r.component].join("/")).size,12,"2024 CS P1/P2 endpoint audit covers six variants in both M/J and O/N sessions");
 
 
 const csMJ23P1V11=map.filter(r=>r.subject==="cs"&&r.paperId==="p1"&&r.year==="23"&&r.session==="s"&&r.component==="11");
