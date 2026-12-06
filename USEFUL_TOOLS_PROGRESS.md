@@ -2710,3 +2710,15 @@ This section supersedes earlier historical notes in this file that still describ
 - Initial catalogue-to-map zero-component gaps: 67 initially; 22 are now closed by PRs #65–#68, leaving 45 in the original catalogue comparison. This does not include 2020 M/J cancelled-series practice papers, which are an additional candidate set.
 - PR #68 branch regression/browser workflow passed (run #47650926240). Post-merge main workflow and GitHub Pages deployment were queued at checkpoint creation; verify before reporting deployment.
 - Next: address the separate 2020 M/J cancelled-series practice papers with visible practice-only/exam-cancelled labeling before adding them to the finder/catalogue/map. Then continue chronologically with the remaining 2021–2026 gaps, all variants, AS scope only.
+
+
+### 2020 May/June cancelled-series source audit — verified, mapping not yet started
+
+- Verified the exact QP/MS pair identities for the full Pakistan-first AS component candidate set that Cambridge published for May/June 2020:
+  - Maths 9709 P1 /11,/12,/13 and Mechanics P4 /41,/42,/43 (6 pairs).
+  - Physics 9702 P1 /11,/12,/13; P2 /21,/22,/23; P3 /31,/32,/33,/34,/35 (11 pairs).
+- Cambridge's matching June 2020 mark schemes state that students did not sit the series because of the COVID-19 pandemic and that the papers were published for teaching/learning. These 17 components must be clearly marked **practice-only — exam cancelled** in Paper Finder and Topical Navigator, never presented as an exam sitting.
+- Verified question inventories: Maths P1 11 questions per variant; Mechanics /41 7, /42 6, /43 7; Physics P1 40 per variant; P2 /21 6, /22 7, /23 7; P3 two practical tasks per variant. Candidate set totals 203 question/task references.
+- Important syllabus-model finding: the Cambridge 2019–2021 9702 syllabus explicitly includes **Electric fields** and **Particle and nuclear physics** in AS content. These topics are not represented in the current 2022–2027 AS Workload Manager chapter tree (where electric fields moved to A2 and particle physics is represented differently). Do not force-map these legacy AS questions into unrelated current chapters. Add a clearly labelled 2019–2021 legacy AS topic taxonomy or a separate legacy paper tree before mapping the 2020 cancelled papers.
+- The source audit has been researched but not added to production catalogue/map. Branch as/2020-june-practice-only-all-variants was created from main for the next implementation, but has no commits yet.
+- Main after PR #68 and ledger reconciliation: 41c2f5fb3c1e62528eaeb6b2bfdf9a8702e96fc5; map remains 2,973 (Physics 1,809; Maths 606; CS 558). Main regression run #47651017905 passed and Pages deployment run #47651048257 succeeded.
