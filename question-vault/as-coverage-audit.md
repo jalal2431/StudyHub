@@ -171,3 +171,12 @@ PR #70 is merged; the 55 2021 M/J Maths references are live in main. Next in chr
 
 
 PR #71 is merged. The 2021 M/J Physics set is complete across all 11 catalogue-listed variants. The original zero-mapped component gap count is now 23 (excluding the separate cancelled 2020 M/J practice set).
+
+
+## 2021 October/November full AS inventory — corrected, mapping pending
+
+The complete catalogue inventory is 17 components, not 15: Maths P1 /11,/12,/13; Maths P4 Mechanics /41,/42,/43; Physics P1 /11,/12,/13; Physics P2 /21,/22,/23; Physics P3 /31,/33,/34,/35,/36. In particular, P3 /31 and /36 are catalogue-listed variants and must be included.
+
+Question inventory: Maths P1 10+12+10 and Mechanics 7+7+7 = 53; Physics P1 40×3, P2 6×3, P3 2×5 = 148; total 201.
+
+All 17 exact QP/MS pairs have been component/session checked. The /36 MS was verified via alternate archive sources after the PapaCambridge endpoint failed to render; /35 MS was also cross-checked via alternate archive sources. Mapping, catalogue reconciliation and browser tests remain pending.
