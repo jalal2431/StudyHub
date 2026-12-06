@@ -48,7 +48,7 @@ for(const rec of map){
  }
 }
 assert.deepEqual(missingPapers,[],"all mapped paper variants exist in the ten-year catalogue: "+missingPapers.join(", "));
-assert.equal(map.length,1259,"question map includes the six newly mapped 9618 M/J 2022 AS components");
+assert.equal(map.length,1281,"question map includes the two newly mapped 9709 M/J 2024 P1 components");
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2").every(r=>r.mappingLevel==="chapter"),"Physics P1/P2 references are chapter-level AS theory mappings");
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p3").every(r=>r.mappingLevel==="topic"),"Physics P3 references use the existing practical-skill topic tree");
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"Maths P1 topic-level mappings are present");
@@ -826,6 +826,18 @@ for(const [sk,papersForSubject] of Object.entries(paperIds)){
 }
 const bySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
 assert.equal(bySubject.physics,560,"Physics map total is 560");
-assert.equal(bySubject.maths,187,"Maths map total is 187");
+assert.equal(bySubject.maths,209,"Maths map total includes the 22 newly mapped 9709 M/J 2024 P1 questions");
 assert.equal(bySubject.cs,512,"Computer Science map total includes the 48 mapped 9618 M/J 2022 questions");
+for(const [component,count] of [["11",11],["13",11]]){
+ const rows=map.filter(r=>r.subject==="maths"&&r.paperId==="p1"&&r.year==="24"&&r.session==="s"&&r.component===component);
+ assert.equal(rows.length,count,"9709/"+component+"/M/J/24 has all eleven questions mapped");
+ assert.deepEqual(rows.map(r=>Number(r.question)).sort((a,b)=>a-b),Array.from({length:count},(_,i)=>i+1),"9709/"+component+"/M/J/24 question numbers are complete and sequential");
+ assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.topicIds.length>0&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_qp_"+component+".pdf"),"9709/"+component+"/M/J/24 uses topic-level mappings and exact direct QP source");
+}
+const mathsP1M24=map.filter(r=>r.subject==="maths"&&r.paperId==="p1"&&r.year==="24"&&r.session==="s");
+assert.equal(mathsP1M24.length,32,"all three verified 2024 May/June Maths P1 components are mapped (11, 12, 13)");
+const mathsP1M24V12=mathsP1M24.filter(r=>r.component==="12");
+assert.equal(mathsP1M24V12.length,10,"existing 9709/12 M/J/24 mapping is retained and re-sourced, not duplicated");
+assert.ok(mathsP1M24V12.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_qp_12.pdf"),"existing 9709/12 M/J/24 mapping now uses the exact direct QP URL");
+
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
