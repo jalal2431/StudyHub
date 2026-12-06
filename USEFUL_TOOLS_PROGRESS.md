@@ -2790,7 +2790,7 @@ This section supersedes earlier historical notes in this file that still describ
 ### 2021 October/November AS inventory correction — source audit
 
 - Re-read the live catalogue rather than relying on the earlier partial component filter. The complete Pakistan-first AS scope is 17 components: Maths P1 /11,/12,/13 and Mechanics P4 /41,/42,/43; Physics P1 /11,/12,/13, P2 /21,/22,/23, and P3 /31,/33,/34,/35,/36. P3 /31 and /36 must not be omitted.
-- Exact question inventory: Maths P1 /11 10, /12 12, /13 10; Mechanics all three 7 each (53 Maths references). Physics P1 all three 40 each, P2 all three 6 each, P3 all five 2 tasks each (148 Physics references). Total expected 201.
+- Exact question inventory: Maths P1 /11 10, /12 12, /13 10; Mechanics all three 7 each (53 Maths references). Physics P1 all three 40 each, P2 /21 (6), /22 (7), /23 (6), P3 all five 2 tasks each (149 Physics references). Total expected 201.
 - All 17 QP/MS pairs have now been checked for the correct O/N 2021 component and session. PapaCambridge's /36 MS endpoint did not render in the source checker, so its exact 9702_w21_ms_36 file was verified against Dynamic Papers / XtremePapers; /35 MS was independently checked via Dynamic Papers/CIE Buddy. Catalogue URLs remain unchanged.
 - Existing Topical Navigator placeholders: Physics P2 /21,/22,/23 already contain six rows each and must be enriched in place; do not append duplicate records. Physics P1 and P3 plus all six Maths components need new question mappings.
 - Topic inventory research is in progress. Do not mark this session complete until all 17 components, all 201 questions/tasks and exact QP links are represented and browser-tested.
