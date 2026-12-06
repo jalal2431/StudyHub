@@ -3448,12 +3448,12 @@ The 2025 CS endpoint work was developed on branch `audit/2025-cs-source-endpoint
 
 PR #93 merged. PR regression run `47707254457`, post-merge Useful Tools regression run `47707364304`, and GitHub Pages deployment `47707363106` all completed successfully. The 2025 CS audit and 96-reference regression assertion are merged and deployed.
 
-## Next focused work after PR #93
+## Next work after PR #93
 
-1. Perform the all-year external component-inventory reconciliation for Computer Science 9618 2021–2026. The 2021–2025 endpoint checks now cover every catalogue-listed CS component; 2026 M/J is separately endpoint checked. Still independently verify that no released session or variant is absent.
-2. Recheck O/N/26 availability only if actual 2026 QP/MS files are published; do not add placeholders.
-3. Turn to the Maths/Physics all-variant catalogue inventory audit. The 252/252 endpoint claim covers catalogue-listed papers only. Verify session/variant availability independently, investigate missing-looking identifiers (including 2026 Physics P3 /36), and only then report inventory completeness.
-4. Preserve current exact scope and keep A2 components out of the navigator until the AS audit has been independently reviewed.
+1. The released 2026 M/J CS inventory is now reconciled as six AS components and 46 references; O/N/26 remains pending until Cambridge releases the actual QP/MS files on results day.
+2. Proceed to the external component-inventory audit for Maths 9709 P1/P4 and Physics 9702 P1/P2/P3 across 2020–2026. The 252/252 endpoint claim only covers currently catalogued components, not every available released variant.
+3. Investigate apparent identifier gaps, especially 2026 Physics P3 /36, against actual QP/MS availability before adding or excluding anything.
+4. Keep A2 components and unrelated features out of scope until the AS inventory audit is complete.
 
 
 # Follow-up inventory checkpoint — 7 December 2026 (2026 CS M/J inventory reconciled)
