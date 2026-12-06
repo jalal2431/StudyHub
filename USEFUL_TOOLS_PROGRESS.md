@@ -2198,3 +2198,13 @@ This section supersedes earlier historical notes in this file that still describ
 - Preserved the seven existing /42 M/J questions and corrected only their source URL. No duplicate question keys.
 - Updated map data tests and browser acceptance to verify 21 M/J questions across /41-/43, seven F/M questions, and exact direct QP links.
 - Expected totals: 1,345 mapped questions — Physics 560, Maths 273, CS 512. CI pending.
+
+
+## 2024 Maths P4 F/M + M/J batch merged — 6 December 2026
+
+- PR #40 merged into main as `b4d49521a0a97e1563bc4d18679709e28d743581`.
+- Useful Tools run `47587071317` passed all 16 steps, including map data, Workload Manager browser, Topical Navigator browser, Study Timer and syntax checks.
+- Added 21 question references across 9709/42 F/M 2024, /41 M/J 2024 and /43 M/J 2024 (seven questions each).
+- Preserved the existing seven 9709/42 M/J 2024 mappings and replaced their PaperStreak source with the exact direct QP PDF.
+- Current totals: 1,345 mapped questions — Physics 560, Maths 273, CS 512; catalogue 971 component records.
+- Next: complete 9709 P4 O/N 2024 /41, /42, /43; then begin 9702 Physics 2024.
