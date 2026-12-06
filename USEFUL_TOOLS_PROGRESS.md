@@ -2042,7 +2042,7 @@ The existing map contains 427 current-syllabus 9618 references across 54 compone
 - Each record has a component-matched direct QP and MS PDF. Paper 2 /21, /22 and /23 also have the matching insert.
 - These six files use the AskZ direct-file host because those exact PDFs and the inserts were opened and confirmed as 2022 UCLES papers. Source index: https://askzbot.com/papers/cambridge/9618. Individual QP/MS/insert direct files were opened from the 2022 section.
 - The catalogue's provider handling and tests now explicitly recognise AskZ, while preserving PapaCambridge and the six separate Dynamic Papers legacy 9608 overrides. Existing records are unchanged.
-- The M/J 2022 AS question-topic map is not yet complete. Do not count these six catalogue records as mapped Question Bank entries until each printed question has been audited and mapped.
+- The M/J 2022 AS question-topic map has now been added: 48 question references across all six AS components. See the mapping audit below.
 - Independent index lists all 12 components for 2022 M/J (P1–P4, all three variants); current batch intentionally adds the six AS components only. A2 catalogue coverage remains a separate gap to reconcile later.
 
 
@@ -2063,3 +2063,10 @@ The existing map contains 427 current-syllabus 9618 references across 54 compone
 - Map regression tests now expect 1,259 total refs (Physics 560, Maths 187, CS 512) and explicitly verify the six new component question counts and sequential question numbers.
 - Browser acceptance now checks the 23 Paper 1 questions, 25 Paper 2 questions, matching AskZ QP links and the separate Paper 2 insert link.
 - These mappings are on branch `cs/9618-mj22-as-catalogue` and PR #36; pending CI. Do not merge until all regression/browser tests pass.
+
+
+## CI correction — 6 December 2026
+
+- Useful Tools run 47585495414 validated the catalogue successfully: 971 component records, including all six AskZ M/J 2022 AS direct QP/MS files and the three Paper 2 inserts.
+- The topical map test then failed only because a separate final subject-total assertion still expected the old CS count 464. Actual new count is 512 (48 new M/J 2022 questions). The assertion was corrected to 512 in commit c2cd29f57fb80b73125bffd0d0a4443c877db252.
+- The same run did not reach browser tests because the map data test stopped the workflow. Re-trigger full Useful Tools regression on the latest branch head; do not merge until it passes, including browser acceptance.
