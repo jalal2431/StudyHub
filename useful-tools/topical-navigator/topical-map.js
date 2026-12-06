@@ -1682,6 +1682,31 @@ addTopics("physics","p3","9702","22","w","36","https://pastpapers.papacambridge.
  {question:2,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]}
 ]);
 
+// 2022 Physics Paper 2 — all seven catalogue components.
+// Chapter sets were assigned from the printed QPs; Paperstreak question-topic
+// inventories served as a secondary cross-check, not the sole source.
+addChapterTopics("22","m","22","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m22_qp_22.pdf",[
+ [1,3,4],[2],[3,4],[5,6],[7,8],[9],[11]
+]);
+addChapterTopics("22","s","21","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s22_qp_21.pdf",[
+ [2,3],[4],[4,5],[6],[7,8],[9,10],[11]
+]);
+addChapterTopics("22","s","22","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s22_qp_22.pdf",[
+ [1],[4,5,6],[2],[3],[7,8],[9,10],[11]
+]);
+addChapterTopics("22","s","23","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s22_qp_23.pdf",[
+ [1,4],[2,5],[2,3],[5,9],[7,8],[9,10],[11]
+]);
+addChapterTopics("22","w","21","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w22_qp_21.pdf",[
+ [1],[2,3,4,5,6],[1,5],[7,8],[9,10],[11]
+]);
+addChapterTopics("22","w","22","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w22_qp_22.pdf",[
+ [1,5],[2,3,4],[1,4,6],[3,5,6],[7,8],[9,10],[11]
+]);
+addChapterTopics("22","w","23","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w22_qp_23.pdf",[
+ [1],[2,3],[4,5,6],[7,8],[9,10],[11]
+]);
+
 var api={version:1,records:records};
 root.StudyHubTopicalQuestionMap=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;

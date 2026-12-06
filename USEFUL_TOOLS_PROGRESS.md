@@ -2497,3 +2497,12 @@ This section supersedes earlier historical notes in this file that still describ
 - Current totals after merge: 2,171 mapped questions — Physics 1,364, Maths 295, CS 512; Full Paper Finder catalogue remains 1,022 components. The 2022 P3 batch contributes 22 references across eleven F/M, M/J and O/N components.
 - Pages deployment for the latest application commit is pending; verify the latest Pages workflow before claiming the 2022 P3 map is live.
 - Next: audit 2022 Physics Paper 2 question mapping, then continue 2022 Maths and 9618 CS map gaps. Preserve existing 2024/2025 mappings and the historical 9608 boundary.
+
+
+## 2022 Physics Paper 2 components mapped — 6 December 2026
+
+- Added all 47 structured-question references across seven 2022 Physics Paper 2 components: F/M /22; M/J /21–/23; O/N /21–/23.
+- Each question was assigned one or more of the existing 11 AS Physics chapters based on the printed QP content. The Paperstreak topic inventories were used as a secondary cross-check; the exact QP and matching MS covers were verified for all seven components.
+- Added data tests for each component's expected question count, sequential numbering, chapter IDs and exact direct QP source. Added browser acceptance checks for all 47 results and all seven direct links.
+- Work is staged on vault/2022-physics-p2; full regression and browser validation pending. Expected totals after merge: 2,218 mapped questions — Physics 1,411, Maths 295, CS 512; Full Paper Finder catalogue remains 1,022 components.
+- Next: complete remaining 2022 Physics practical and theory-map gaps, then audit 2022 Maths and 9618 Computer Science references. Preserve existing 2024/2025 maps and the historical 9608 boundary.

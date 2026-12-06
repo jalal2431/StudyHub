@@ -571,6 +571,15 @@ await page.selectOption("#tn-subject","cs");
   check(await page.locator(".tn-result").count()===240&&physicsP1_2022Components.every(([session,component])=>physicsP1_2022Text.includes("9702/"+component+"/"+(session==="s"?"M/J":"O/N")+"/22 Q1")&&physicsP1_2022Text.includes("9702/"+component+"/"+(session==="s"?"M/J":"O/N")+"/22 Q40")),"Physics 2022 P1 exposes all 240 questions across six M/J and O/N variants");
   check(physicsP1_2022Components.every(([session,component])=>physicsP1_2022Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_"+session+"22_qp_"+component+".pdf")),"all six Physics 9702 2022 P1 variants open their exact direct question papers");
 
+  await page.selectOption("#tn-paper","p2");
+  await page.selectOption("#tn-year","22");
+  await page.selectOption("#tn-session","all");
+  const physicsP2_2022Text=await page.locator("#tn-question-results").textContent();
+  const physicsP2_2022Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  const physicsP2_2022Components=[["m","22",7],["s","21",7],["s","22",7],["s","23",7],["w","21",6],["w","22",7],["w","23",6]];
+  check(await page.locator(".tn-result").count()===47&&physicsP2_2022Components.every(([session,component,count])=>physicsP2_2022Text.includes("9702/"+component+"/"+(session==="m"?"F/M":session==="s"?"M/J":"O/N")+"/22 Q1")&&physicsP2_2022Text.includes("9702/"+component+"/"+(session==="m"?"F/M":session==="s"?"M/J":"O/N")+"/22 Q"+count)),"Physics 2022 P2 exposes all 47 structured questions across seven catalogue components");
+  check(physicsP2_2022Components.every(([session,component])=>physicsP2_2022Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_"+session+"22_qp_"+component+".pdf")),"all seven Physics 9702 2022 P2 components open their exact direct question papers");
+
   await page.click("#tn-reset");
   check(await page.locator("#tn-subject").inputValue()==="maths"&&await page.locator("#tn-paper").inputValue()==="p1"&&await page.locator("#tn-component").count()===0&&await page.locator("#tn-question-type").count()===0,"reset restores defaults and no redundant filters are rendered");
   check(errors.length===0,"no navigator runtime errors: "+errors.join("; "));
