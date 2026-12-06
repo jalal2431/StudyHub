@@ -1,10 +1,10 @@
 (function(root){
 "use strict";
 /*
- * Chapter-level question references sourced from Pastopic's public question
- * indexes for Cambridge 9702 Paper 2. StudyHub stores question numbers and
- * syllabus chapter metadata only; no question wording or paper content.
- * The actual QP/MS links are resolved from StudyHubPaperCatalogue.
+ * Chapter-level question references sourced from verified public question
+ * indexes and question-by-question inspection of printed Cambridge papers.
+ * StudyHub stores question numbers and syllabus chapter metadata only; no
+ * question wording or paper content. QP/MS links resolve from the catalogue.
  */
 var chapterIds={
  1:"physics-as-1",2:"physics-as-2",3:"physics-as-3",4:"physics-as-4",
@@ -1530,6 +1530,16 @@ addChapterTopics("23","w","11","https://pastpapers.papacambridge.com/directories
  [4],[4],[4],[4],[5],[5],[5],[6],[6],[8],
  [7],[7],[7],[7],[8],[8],[8],[8],[8],[9],
  [10],[10],[9],[10],[10],[10],[10],[11],[11],[11]
+]);
+
+// 2023 October/November Physics Paper 1 variant 13 — 40 MCQs.
+// Independently classified question-by-question from the printed /13 QP;
+// do not reuse the /11 sequence because the variant has a different order.
+addChapterTopics("23","w","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_13.pdf",[
+ [7],[9],[1],[2],[2],[2],[3],[3],[4],[3],
+ [4],[4],[4],[4],[5],[5],[5],[6],[6],[7],
+ [7],[7],[7],[7],[8],[8],[8],[8],[8],[9],
+ [9],[9],[10],[10],[10],[10],[10],[11],[11],[11]
 ]);
 
 var api={version:1,records:records};
