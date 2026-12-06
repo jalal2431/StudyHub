@@ -189,3 +189,12 @@ PR #71 is merged. The 2021 M/J Physics set is complete across all 11 catalogue-l
 - PR #72 merged to main as f75458851dabb8d578cacf8c0800832d940fcd72.
 - Full branch regression/browser workflow passed (run #47655393986).
 - Post-merge main regression and Pages deployment were in progress at checkpoint; verify before marking the production site live.
+
+
+## 2022 February/March AS coverage — PR pending
+
+- Maths P1 /12 (11 questions) and P4 /42 (7 questions) were already mapped.
+- Physics P2 /22 (7 structured questions) and P3 /33 (2 practical tasks) were already mapped.
+- Physics P1 /12 was the only missing scoped component; added all 40 MCQs with chapter-level tags verified against the per-question inventory.
+- The full F/M 2022 Physics archive lists /12, /22, /33, /42 and /52. /42 and /52 are A2 and deliberately excluded; /12,/22,/33 are the AS set. No additional P1 variants are listed for this session.
+- Added 40 references. Branch static totals: 3,454 (Physics 2,165; Maths 731; CS 558), no duplicate question keys or invalid Physics chapter IDs. PR/CI pending.
