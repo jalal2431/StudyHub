@@ -155,6 +155,27 @@ const server=http.createServer((req,res)=>{
    check(await card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_"+component+".pdf","Physics P2 O/N 2024 /"+component+" opens its matching direct QP");
   }
 
+
+  await page.selectOption("#tn-year","23");
+  await page.selectOption("#tn-session","m");
+  const fmPhysicsP2_23=await page.locator("#tn-question-results").textContent();
+  check(await page.locator(".tn-result").count()===7&&fmPhysicsP2_23.includes("9702/22/F/M/23 Q1")&&fmPhysicsP2_23.includes("9702/22/F/M/23 Q7"),"Physics P2 F/M 2023 exposes all seven mapped questions");
+  const fmPhysicsP2_23Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9702/22/F/M/23 Q1",exact:true})});
+  check(await fmPhysicsP2_23Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m23_qp_22.pdf","Physics P2 F/M 2023 opens its matching direct QP");
+  await page.selectOption("#tn-session","s");
+  const mjPhysicsP2_23=await page.locator("#tn-question-results").textContent();
+  check(await page.locator(".tn-result").count()===21&&["9702/21/M/J/23 Q1","9702/22/M/J/23 Q1","9702/23/M/J/23 Q1"].every(code=>mjPhysicsP2_23.includes(code)),"Physics P2 M/J 2023 exposes all 21 mapped questions across variants 21, 22 and 23");
+  for(const component of ["21","22","23"]){
+   const card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9702/"+component+"/M/J/23 Q1",exact:true})});
+   check(await card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_"+component+".pdf","Physics P2 M/J 2023 /"+component+" opens its matching direct QP");
+  }
+  await page.selectOption("#tn-session","w");
+  const onPhysicsP2_23=await page.locator("#tn-question-results").textContent();
+  check(await page.locator(".tn-result").count()===22&&["9702/21/O/N/23 Q1","9702/22/O/N/23 Q1","9702/23/O/N/23 Q1"].every(code=>onPhysicsP2_23.includes(code)),"Physics P2 O/N 2023 exposes all 22 mapped questions across variants 21, 22 and 23");
+  for(const component of ["21","22","23"]){
+   const card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9702/"+component+"/O/N/23 Q1",exact:true})});
+   check(await card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_"+component+".pdf","Physics P2 O/N 2023 /"+component+" opens its matching direct QP");
+  }
   await page.selectOption("#tn-year","25");
   await page.selectOption("#tn-session","s");
   await page.selectOption("#tn-chapter","physics-as-1");

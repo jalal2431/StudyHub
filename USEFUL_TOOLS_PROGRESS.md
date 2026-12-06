@@ -2357,3 +2357,10 @@ This section supersedes earlier historical notes in this file that still describ
 - Added the missing Physics 9702 May/June 2023 session with all 17 available components: P1 /11-/13, P2 /21-/23, P3 /31-/35, P4 /41-/43 and P5 /51-/53. The QP/MS file inventory was independently cross-checked against public archives.
 - Full Paper Finder catalogue now contains 988 direct-PDF component records (976 PapaCambridge, 6 Dynamic Papers legacy overrides, 6 AskZ 9618 M/J 2022 files). Question-map totals remain 1,637 — Physics 830, Maths 295, CS 512.
 - New finding: 2023 M/J was a missing Physics session, not an unavailable session. Continue by adding topic references for newly exposed 2023 Physics papers, starting with P2, then audit P1/P3/P4/P5 and older years. Do not assume catalogue omissions are true exam-session omissions.
+
+ 
+## 2023 Physics Paper 2 mapping batch — 6 December 2026
+
+- Added all seven catalogue-verified 2023 P2 components: F/M /22; M/J /21,/22,/23; O/N /21,/22,/23. Mapped 50 question references across the existing AS theory chapter hierarchy, with exact direct QP URLs.
+- Map tests verify each paper's sequential question numbering, non-empty chapter mappings and exact direct source. Browser tests verify the F/M seven-question result, M/J 21-question result, O/N 22-question result and direct QP links for all seven components.
+- Expected new totals: 1,687 overall — Physics 880, Maths 295, CS 512. Full regression pending.
