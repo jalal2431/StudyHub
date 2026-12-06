@@ -69,4 +69,4 @@ The map already contained six chapter-level placeholders each for 9702/21 and /2
 - Browser tests cover all 120 P1 MCQs, 18 P2 questions and 10 P3 practical tasks, plus exact QP links.
 - Static branch validation: 3,231 unique references (Physics 1,994; Maths 679; CS 558), zero duplicate keys and zero invalid topic IDs.
 - Workload Manager tests validate 92 topic entries (Maths 13, Physics 49, CS 30); browser tests verify the expanded Physics theory selector.
-- PR/CI/merge pending at audit creation. Do not count these 148 references as live until the PR passes and merges.
+- PR #71 passed full regression/browser CI and merged to main as `e62bb5cd52816ce4245bdcdf95dd951a0e52c9bb`. All 148 references are live in main.
