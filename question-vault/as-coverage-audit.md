@@ -205,3 +205,15 @@ PR #71 is merged. The 2021 M/J Physics set is complete across all 11 catalogue-l
 - PR #73 merged to main as 9c3be156fe65553f02a3cfbb75524dfd0432e898.
 - Full branch regression/browser workflow passed (run #47655943531).
 - Post-merge main regression and Pages deployment are running; verify before marking the production site live.
+
+
+## 2023 October/November AS coverage — PR pending
+
+- Maths 9709 P1: /11, /12, /13 — 11 questions each, 33 total.
+- Maths 9709 P4 Mechanics: /41, /42, /43 — 7 questions each, 21 total.
+- Physics 9702 P1: /12 — 40 MCQs.
+- Total 94 new references. All variants in the current catalogue for the scoped AS papers are included.
+- Exact QP/MS component and session identities were checked. QP URLs stored in the map are direct PDFs. Topic-level Maths assignments use the question-by-question topic inventories and paper question text; Physics uses the AS chapter tree.
+- Special mark-scheme note: 9709/43/O/N/23 states all candidates were awarded full marks for Q1 and Q2(a) due to a series-specific issue. This does not alter the paper's question numbering or topical mapping.
+- Branch static totals: 3,548 (Physics 2,205; Maths 785; CS 558), no duplicate keys, all 94 new references use valid Workload Manager IDs.
+- Data tests cover 11/7/40 question counts, sequential numbering, topic/chapter assignments, and exact QP URLs. Browser tests verify all components and direct links in the session-filtered results. CI/PR pending; do not count as live until merged.
