@@ -2649,3 +2649,15 @@ This section supersedes earlier historical notes in this file that still describ
 
 
 - Post-merge baseline after PR #65: 2,756 mapped references (Physics 1,655; Maths 543; CS 558). Three of the original 67 mapped-zero catalogue components are now mapped, leaving 64 within the original catalogue comparison. The June 2020 cancelled-series practice-paper inventory remains separate and is not counted as catalogue coverage.
+
+
+### 2020 October/November Maths full-variant batch — branch validation
+
+- Prepared all six missing 9709 components for O/N/20: P1 /11 (12 questions), /12 (11), /13 (11); Mechanics P4 /41 (7), /42 (8), /43 (7).
+- Verified all six direct QP/MS pairs by opening the PDFs and checking exact component, session and maximum marks. Question-topic assignments were cross-checked against Exam Science question-level topic inventories; where a question had multiple tagged topics, all listed topic IDs are retained.
+- Added 56 question references, sequential question-number checks, exact topic-set assertions, exact QP-source checks and browser acceptance for all six variants and their direct QP links.
+- Static validation on branch: 2,812 unique references (Physics 1,655; Maths 599; CS 558), no duplicate keys and no invalid Workload Manager topic IDs.
+- Source audit: `question-vault/2020-october-maths-audit.md`. Overall gap audit updated to reflect this six-component batch.
+- This is branch `as/2020-october-maths-all-variants`; PR/CI/merge pending. Do not count these 56 references as live until regression/browser checks pass and the PR is merged.
+- After merge, the original 67 mapped-zero components should reduce by six more (to 58). This batch closes all six catalogue-listed 2020 O/N Maths AS components; it does not close 2020 O/N Physics or the separate cancelled June 2020 practice-paper inventory.
+- AS-only priority remains in force. Do not return to A2 work.
