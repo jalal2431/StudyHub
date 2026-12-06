@@ -38,6 +38,29 @@ addChapterTopics("25","m","12","https://pastpapers.papacambridge.com/directories
  [9],[10],[9],[10],[10],[10],[11],[11],[11],[11]
 ]);
 
+// 2023 Physics Paper 2 — all seven available catalogue components.
+// Chapter assignments are based on the printed question topics; only metadata and question numbers are stored.
+addChapterTopics("23","m","22","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m23_qp_22.pdf",[
+ [1,2],[4,6],[5],[3],[7,8],[9],[11]
+]);
+addChapterTopics("23","s","21","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_21.pdf",[
+ [1,7],[5,6],[3],[1,4],[7,8],[9],[11]
+]);
+addChapterTopics("23","s","22","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_22.pdf",[
+ [1,4],[5,6],[3],[6],[7,8],[9],[11]
+]);
+addChapterTopics("23","s","23","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_23.pdf",[
+ [1,2],[3,5],[3],[7,8],[9],[6],[11]
+]);
+addChapterTopics("23","w","21","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_21.pdf",[
+ [1,4],[1,3,4],[3],[7,8],[8],[9],[11]
+]);
+addChapterTopics("23","w","22","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_22.pdf",[
+ [2],[5,6],[6],[3],[7,8],[9],[11]
+]);
+addChapterTopics("23","w","23","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_23.pdf",[
+ [1,4],[2],[3,4],[6],[7,8],[8],[9],[11]
+]);
 // 2024
 // 2024 Physics Paper 2 variants: exact direct question-paper URLs, matching the existing chapter assignments.
 addChapterTopics("24","s","21","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_21.pdf",[[1,3],[2],[3],[6],[7,8],[9,10],[11]]);
