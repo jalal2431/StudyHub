@@ -3415,9 +3415,9 @@ Continue with 2025 CS 9618 AS P1/P2:
 The cross-year external inventory check remains open for all requested subjects/years. The 2020–2026 Maths/Physics result currently certifies endpoints for 252 catalogue-listed components only, not exhaustive variant inventory.
 
 
-# Current audit checkpoint — 7 December 2026 (2025 CS source endpoints complete; PR pending)
+# Current audit checkpoint — 7 December 2026 (2025 CS source endpoints merged and deployed)
 
-The following 2025 CS endpoint work is on branch `audit/2025-cs-source-endpoint-reconciliation`. It must not be described as merged or live until PR validation, merge and GitHub Pages deployment have all succeeded.
+The 2025 CS endpoint work was developed on branch `audit/2025-cs-source-endpoint-reconciliation` and merged to main in PR #93 as commit `d96129306e9336bf8c3a4453679de8da31b51e9f`. PR checks, post-merge regression and GitHub Pages deployment all succeeded.
 
 ## 2025 Computer Science 9618 AS P1/P2 — source-endpoint audit complete
 
@@ -3446,11 +3446,49 @@ The following 2025 CS endpoint work is on branch `audit/2025-cs-source-endpoint-
 - `useful-tools/topical-navigator/topical-map-tests.js`: 2025 aggregate/session/component assertions.
 - This master progress ledger.
 
-PR, CI and deployment are pending. Do not describe the audit doc/test changes as merged or live until they pass.
+PR #93 merged. PR regression run `47707254457`, post-merge Useful Tools regression run `47707364304`, and GitHub Pages deployment `47707363106` all completed successfully. The 2025 CS audit and 96-reference regression assertion are merged and deployed.
 
-## Next focused work after PR #93
+## Next work after PR #93
 
-1. Perform the all-year external component-inventory reconciliation for Computer Science 9618 2021–2026. The 2021–2025 endpoint checks now cover every catalogue-listed CS component; 2026 M/J is separately endpoint checked. Still independently verify that no released session or variant is absent.
-2. Recheck O/N/26 availability only if actual 2026 QP/MS files are published; do not add placeholders.
-3. Turn to the Maths/Physics all-variant catalogue inventory audit. The 252/252 endpoint claim covers catalogue-listed papers only. Verify session/variant availability independently, investigate missing-looking identifiers (including 2026 Physics P3 /36), and only then report inventory completeness.
-4. Preserve current exact scope and keep A2 components out of the navigator until the AS audit has been independently reviewed.
+1. The released 2026 M/J CS inventory is now reconciled as six AS components and 46 references; O/N/26 remains pending until Cambridge releases the actual QP/MS files on results day.
+2. Proceed to the external component-inventory audit for Maths 9709 P1/P4 and Physics 9702 P1/P2/P3 across 2020–2026. The 252/252 endpoint claim only covers currently catalogued components, not every available released variant.
+3. Investigate apparent identifier gaps, especially 2026 Physics P3 /36, against actual QP/MS availability before adding or excluding anything.
+4. Keep A2 components and unrelated features out of scope until the AS inventory audit is complete.
+
+
+# Follow-up inventory checkpoint — 7 December 2026 (2026 CS M/J inventory reconciled)
+
+## 2025 completion confirmation
+
+- PR #93 merged as `d96129306e9336bf8c3a4453679de8da31b51e9f`.
+- PR regression run `47707254457`: success.
+- Post-merge regression run `47707364304`: success.
+- GitHub Pages deployment `47707363106`: success.
+- 2025 CS 9618 AS P1/P2: 12 components, 96 references, all source endpoints matched.
+
+## 2026 CS external inventory — May/June complete, October/November pending
+
+- Two public inventories list the complete M/J/26 9618 paper set (12 QPs and 12 MSs across P1–P4, with three P2 inserts) and identify the six current AS components: P1 /11,/12,/13 and P2 /21,/22,/23.
+- The exact six QP/MS pairs and three P2 insert URLs exist in the StudyHub catalogue.
+- The topical map contains 46 references: /11 7, /12 8, /13 8, /21 9, /22 6, /23 8. Existing per-component tests check continuous Q1–Qn sequences, topic-level classifications, and exact QP sources. A new set assertion protects the exact six-component inventory.
+- Dedicated evidence: `question-vault/2026-cs-inventory-audit.md`.
+- 2026 M/J CS AS status: 6/6 components inventoried, 46 references present.
+- 2026 O/N CS AS papers are not yet released as of 7 December 2026. Cambridge’s published AS/A Level results date is 7 January 2027; current-series question papers and mark schemes are made available on results day. Keep this session pending; do not add placeholders.
+
+## Updated 9618 AS inventory/endpoint checkpoint
+
+- 2021: 12 components, 88 refs, source endpoints verified.
+- 2022: 12 components, 100 refs, source endpoints verified.
+- 2023: 12 components, 95 refs, source endpoints verified; missing 9618/11 O/N/23 Q9 corrected.
+- 2024: 12 components, 97 refs, source endpoints verified.
+- 2025: 12 components, 96 refs, source endpoints verified; PR #93 merged and deployed.
+- 2026 M/J: 6 AS components, 46 refs, map and per-component endpoint checks present.
+- 2026 O/N: pending Cambridge release; scheduled results day 7 January 2027.
+- Total currently released CS 9618 P1/P2 inventory for 2021–2026 M/J+O/N: 66 components and 522 references, with 2026 O/N six components not yet released.
+- Global map remains 3,611 total references, of which 3,574 are in the user's requested current-syllabus scope (Maths/Physics 3,052 + CS 9618 522). Legacy 9608 2020 CS refs (37) remain outside the scope.
+
+## Next task
+
+Continue the independent external component-inventory audit for Mathematics 9709 P1/P4 and Physics 9702 P1/P2/P3, 2020–2026. The 252/252 endpoint checks only prove that every component currently listed in the catalogue reaches the final question/task of its source QP; they do not prove that the catalogue includes every released session and variant.
+
+Investigate each examination year and session against independent public indexes and actual QP/MS file availability. Record a complete expected-vs-catalogued matrix, distinguish genuinely unavailable variants from skipped identifiers, and investigate the 2026 Physics P3 /36 question specifically. Do not change question-map data unless an exact released QP/MS source pair proves a catalogue omission.
