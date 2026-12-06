@@ -2023,15 +2023,15 @@ The existing map contains 427 current-syllabus 9618 references across 54 compone
 
 ## Mechanics PR validation update — 6 December 2026
 
-- Pull request #35: https://github.com/jalal2431/StudyHub/pull/35 — open, ready for review, not merged and not deployed. Current branch head before this progress update: 3b5dfc4a8310bfffe53f8a816fb63fb55ab65b8a.
+- Pull request #35: https://github.com/jalal2431/StudyHub/pull/35 — merged into main on 6 December 2026 as squash commit 5e7d4ead49cecbf4757400f336b77dbb68208715.
 - In Useful Tools run 47584441787, the new Mechanics browser checks passed: five syllabus areas are shown directly in the Chapter selector, the duplicate Individual topic selector is hidden, and selecting Kinematics returns mapped questions.
 - That run then failed in a separate legacy 9608 file-handling assertion. The mapping contains three matching questions, not two; the browser test was corrected to expect all three (/21 Q3, /22 Q1 and /22 Q5).
-- The newest Useful Tools run 47584687557 is still in progress. Its data/catalogue checks and Workload Manager tests have passed so far; Playwright installation/browser acceptance is still pending. Do not claim this PR is fully green until the Topical Navigator browser test completes.
-- The fix remains unmerged and the live site is unchanged.
+- Final Useful Tools run 47584740409 completed successfully. All 16 test steps passed, including Workload Manager, Topical Navigator (including Mechanics), Study Timer and syntax checks.
+- The code is merged into main. GitHub Pages publication still needs independent confirmation.
 
 ### Immediate next steps
 1. Verify run 47584687557 against the latest branch head; repair any remaining test failures without changing unrelated mappings.
-2. Once CI is green, ask before merging if no explicit merge approval has been given in the current continuation.
+2. Mechanics PR #35 is merged; no further approval is needed for future merges because the user explicitly authorised merging when ready.
 3. Resume the 9618 audit with the confirmed missing May/June 2022 AS session: add the six component catalogue records and map all printed questions only after QP/MS/insert matching is verified.
 
 
@@ -2044,3 +2044,13 @@ The existing map contains 427 current-syllabus 9618 references across 54 compone
 - The catalogue's provider handling and tests now explicitly recognise AskZ, while preserving PapaCambridge and the six separate Dynamic Papers legacy 9608 overrides. Existing records are unchanged.
 - The M/J 2022 AS question-topic map is not yet complete. Do not count these six catalogue records as mapped Question Bank entries until each printed question has been audited and mapped.
 - Independent index lists all 12 components for 2022 M/J (P1–P4, all three variants); current batch intentionally adds the six AS components only. A2 catalogue coverage remains a separate gap to reconcile later.
+
+
+## Current active batch — 9618 M/J 2022 catalogue
+
+- New branch: `cs/9618-mj22-as-catalogue`, based on post-merge main.
+- Added six AS component catalogue records for 9618/11, /12, /13, /21, /22 and /23, M/J 2022. QP and MS direct files were opened and verified individually from AskZ's 2022 archive. Paper 2 /21, /22 and /23 have matching inserts.
+- The six new files are served from `files.askzbot.com` and are labelled AskZ; no existing PapaCambridge or Dynamic Papers URLs were changed.
+- Catalogue tests were extended to validate the AskZ host/path, all six components, their QP/MS files and all three matching inserts. New total expected catalogue records: 971 (959 PapaCambridge + 6 Dynamic Papers + 6 AskZ).
+- This batch is catalogue-only so far. The 9618 topical question map still has no M/J 2022 entries; mapping is the next task and must cover every question using the current 9618 syllabus topic IDs.
+- Source index and independent inventory: https://askzbot.com/papers/cambridge/9618. The AskZ index lists all 12 M/J 2022 components (P1–P4 variants 1–3). Only AS P1/P2 are in this active batch; A2 P3/P4 will be reconciled separately rather than silently omitted from the overall CS audit.
