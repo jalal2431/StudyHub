@@ -45,4 +45,4 @@ It also now includes the missing current AS topic 9.3 Resistance and resistivity
 - Browser tests cover all five components and verify the direct QP links.
 - Workload Manager tests updated for 88 total AS topic entries (Maths 13, Physics 45, CS 30); browser test verifies the expanded Physics theory topic selector.
 - Static branch validation: 3,040 unique map records (Physics 1,858; Maths 624; CS 558), no duplicate keys or invalid topic IDs.
-- PR/CI/merge pending at audit creation; do not count these 67 references as live until the PR passes and merges.
+- PR #69 passed full regression/browser CI and merged to main as `ffb787f0b4212fb6419abc3135e38c08a16c81f6`. All 67 references are live in main.
