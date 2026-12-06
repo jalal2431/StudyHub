@@ -140,6 +140,21 @@ const server=http.createServer((req,res)=>{
   check(await page.locator(".tn-result").count()===8&&["9702/22/F/M/24 Q1","9702/22/F/M/24 Q8"].every(code=>fmPhysicsP2Text.includes(code)),"Physics Paper 2 F/M 2024 exposes all eight mapped structured questions");
   const fmPhysicsP2Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9702/22/F/M/24 Q1",exact:true})});
   check(await fmPhysicsP2Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m24_qp_22.pdf","Physics P2 F/M 2024 opens its matching direct QP");
+  await page.selectOption("#tn-session","s");
+  const mjPhysicsP2Text=await page.locator("#tn-question-results").textContent();
+  check(await page.locator(".tn-result").count()===20&&["9702/21/M/J/24 Q1","9702/22/M/J/24 Q1","9702/23/M/J/24 Q1"].every(code=>mjPhysicsP2Text.includes(code)),"Physics Paper 2 M/J 2024 exposes all 20 mapped questions across variants 21, 22 and 23");
+  for(const component of ["21","22","23"]){
+   const card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9702/"+component+"/M/J/24 Q1",exact:true})});
+   check(await card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_"+component+".pdf","Physics P2 M/J 2024 /"+component+" opens its matching direct QP");
+  }
+  await page.selectOption("#tn-session","w");
+  const onPhysicsP2Text=await page.locator("#tn-question-results").textContent();
+  check(await page.locator(".tn-result").count()===20&&["9702/21/O/N/24 Q1","9702/22/O/N/24 Q1","9702/23/O/N/24 Q1"].every(code=>onPhysicsP2Text.includes(code)),"Physics Paper 2 O/N 2024 exposes all 20 mapped questions across variants 21, 22 and 23");
+  for(const component of ["21","22","23"]){
+   const card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9702/"+component+"/O/N/24 Q1",exact:true})});
+   check(await card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_"+component+".pdf","Physics P2 O/N 2024 /"+component+" opens its matching direct QP");
+  }
+
   await page.selectOption("#tn-year","25");
   await page.selectOption("#tn-session","s");
   await page.selectOption("#tn-chapter","physics-as-1");
