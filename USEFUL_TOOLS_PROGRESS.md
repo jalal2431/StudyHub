@@ -2522,3 +2522,13 @@ This section supersedes earlier historical notes in this file that still describ
 - Current totals after merge: 2,342 mapped questions — Physics 1,411, Maths 419, CS 512; Full Paper Finder catalogue remains 1,022 components. The 2022 AS Maths batch adds 76 Pure 1 and 48 Mechanics 1 question references across 14 components.
 - Audit note: current 9618 AS map covers available 2021–2025 M/J and O/N Paper 1 and Paper 2 components, but does not yet include 2026 M/J. The 2026 M/J set has been confirmed released (13 August 2026), with P1 /11–/13 and P2 /21–/23 question papers and mark schemes.
 - Next: map the six released 2026 M/J 9618 AS components independently from their printed QPs, then audit remaining Maths and Physics gaps. Keep 9608 restricted to the agreed pre-2021 scope.
+
+
+## 2026 Computer Science 9618 AS May/June components mapped — 6 December 2026
+
+- Confirmed that Cambridge's May/June 2026 9618 series was released on 13 August 2026. The available set includes Paper 1 variants /11–/13 and Paper 2 variants /21–/23, each with a matching mark scheme; Paper 2 also has matching inserts.
+- Expanded the Full Paper Finder catalogue with all twelve 2026 Computer Science components across Papers 1–4 and all three variants, including the three Paper 2 inserts. Catalogue tests now allow 2026 and verify every QP/MS/insert URL.
+- Added 46 question-level syllabus references for the six AS components: P1 /11 (7), /12 (8), /13 (8); P2 /21 (9), /22 (6), /23 (8). Mappings were independently classified from printed QPs and cross-checked against the 2026 per-question topic summaries. No question wording or copyrighted paper content was copied.
+- Added data tests for exact sequential question coverage, valid syllabus topic IDs and direct QP links. Added browser acceptance checks for all 46 references and all six direct question-paper URLs.
+- Work is staged on vault/2026-cs-as-mj; full regression and browser validation pending. Expected totals after merge: 2,388 mapped questions — Physics 1,411, Maths 419, CS 558; Full Paper Finder catalogue expected to grow from 1,022 to 1,034 component records.
+- Next: audit the 2026 Physics and Maths papers for released sessions and available component coverage; then continue filling the verified gaps in older session variants. Preserve the agreed historical 9608 boundary.
