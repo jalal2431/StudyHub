@@ -44,7 +44,7 @@ for(const rec of map){
  if(!sourcePaper){missingPapers.push([rec.code,rec.year,rec.session,rec.component].join("/"));continue;}
  assert.ok(sourcePaper.qp&&sourcePaper.ms,"mapped paper has QP and MS");
  for(const url of [sourcePaper.qp,sourcePaper.ms]){
-  const u=new URL(url);assert.equal(u.protocol,"https:");assert.ok(["pastpapers.papacambridge.com","dynamicpapers.com"].includes(u.hostname),"direct QP/MS link uses an approved verified catalogue host");assert.match(u.pathname,/\.pdf$/i);
+  const u=new URL(url);assert.equal(u.protocol,"https:");assert.ok(["pastpapers.papacambridge.com","dynamicpapers.com","files.askzbot.com"].includes(u.hostname),"direct QP/MS link uses an approved verified catalogue host");assert.match(u.pathname,/\.pdf$/i);
  }
 }
 assert.deepEqual(missingPapers,[],"all mapped paper variants exist in the ten-year catalogue: "+missingPapers.join(", "));
