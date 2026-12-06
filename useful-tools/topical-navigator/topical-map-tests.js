@@ -826,6 +826,16 @@ for(const [sk,papersForSubject] of Object.entries(paperIds)){
 }
 const bySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
 assert.equal(bySubject.physics,830,"Physics map total includes 22 new 9702 2024 Paper 3 practical questions");
+const physicsP2_2024=[["s","21",7],["s","22",7],["s","23",6],["w","21",7],["w","22",6],["w","23",7]];
+for(const [session,component,count] of physicsP2_2024){
+ const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="24"&&r.session===session&&r.component===component);
+ assert.equal(rows.length,count,"9702/"+component+"/"+session+"/24 P2 has every numbered question mapped");
+ assert.deepEqual(rows.map(r=>Number(r.question)).sort((a,b)=>a-b),Array.from({length:count},(_,i)=>i+1),"9702/"+component+"/24 P2 question numbers are complete and sequential");
+ assert.ok(rows.every(r=>r.mappingLevel==="chapter"&&r.chapterIds.length>0&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_"+session+"24_qp_"+component+".pdf"),"9702/"+component+"/"+session+"/24 P2 uses chapter-level mappings and exact direct QP source");
+}
+const physicsP2_2024_all=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="24"&&["s","w"].includes(r.session)&&["21","22","23"].includes(r.component));
+assert.equal(physicsP2_2024_all.length,40,"all six M/J and O/N 2024 Physics P2 variants have 40 mapped questions");
+
 assert.equal(bySubject.maths,295,"Maths map total includes 22 new 9709 P4 O/N 2024 questions");
 for(const [component,count] of [["41",8],["42",7],["43",7]]){
  const rows=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.year==="24"&&r.session==="w"&&r.component===component);
