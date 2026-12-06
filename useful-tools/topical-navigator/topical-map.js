@@ -1542,6 +1542,28 @@ addChapterTopics("23","w","13","https://pastpapers.papacambridge.com/directories
  [9],[9],[10],[10],[10],[10],[10],[11],[11],[11]
 ]);
 
+// 2023 May/June Physics Paper 1 — all three variants, mapped independently.
+// Chapter classifications cross-check the printed QPs against the per-question
+// topic inventories; only chapter IDs and question references are stored.
+addChapterTopics("23","s","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_11.pdf",[
+ [1],[1],[1],[1],[2],[2],[3],[3],[3],[3],
+ [4],[4],[4],[4],[4],[5],[5],[6],[6],[7],
+ [7],[7],[7],[7],[8],[8],[8],[8],[8],[9],
+ [9],[9],[9],[10],[10],[10],[10],[11],[11],[11]
+]);
+addChapterTopics("23","s","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_12.pdf",[
+ [4],[1],[1],[1],[2],[2],[3],[3],[3],[3],
+ [4],[4],[4],[4],[5],[5],[5],[6],[6],[7],
+ [7],[7],[7],[7],[8],[8],[8],[8],[8],[9],
+ [9],[9],[10],[9],[10],[10],[10],[11],[11],[11]
+]);
+addChapterTopics("23","s","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_13.pdf",[
+ [1],[1],[1],[1],[2],[2],[3],[3],[3],[3],
+ [4],[4],[4],[4],[5],[5],[2],[6],[6],[7],
+ [7],[7],[7],[7],[8],[8],[8],[8],[8],[9],
+ [10],[9],[10],[10],[10],[10],[10],[11],[11],[11]
+]);
+
 var api={version:1,records:records};
 root.StudyHubTopicalQuestionMap=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
