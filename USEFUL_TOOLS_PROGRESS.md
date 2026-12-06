@@ -2605,7 +2605,7 @@ This section supersedes earlier historical notes in this file that still describ
 
 - **Mathematics 9709 AS:** Paper 1 (Pure Mathematics 1) and Paper 4 (Mechanics / M1).
 - **Physics 9702 AS:** Paper 1 (Multiple Choice), Paper 2 (AS Structured Questions), and Paper 3 (Advanced Practical Skills).
-- **Computer Science 9618 AS:** Paper 1 and Paper 2, within the current 9618 syllabus boundary. Existing 2022–2025 coverage is retained and should be audited for completeness; do not extend CS into 2020–2021 or chase the not-yet-released 2026 October series.
+- **Computer Science 9618 AS:** Paper 1 and Paper 2, within the current 9618 syllabus boundary. Existing 2022–2026 coverage is retained and should be audited for completeness; do not backfill legacy 9608 papers from 2020–2021. 2026 May/June is already included; October/November 2026 is not yet released.
 - **Sessions/years:** cover every available variant from 2020 through 2026, including Feb/March, May/June, and Oct/Nov where those sessions/components exist in the catalogue. For 2026, May/June is available and must be included; Oct/Nov 2026 papers are not yet released and are explicitly pending, not missing.
 - **Variant completeness is mandatory:** include every available component variant for every in-scope session. Do not stop after one or two variants or use a representative sample. Verify the official component inventory against the catalogue and the map; account for every QP variant and its question references.
 
@@ -2625,3 +2625,13 @@ This section supersedes earlier historical notes in this file that still describ
 - Distinguish “not yet released” (notably 2026 Oct/Nov at this checkpoint) from “available but unmapped”.
 - Keep this priority section current in every future handover/progress update; update it whenever scope changes.
 - Current verified starting point after PR #64: 2,697 map records (Physics 1,608; Maths 531; CS 558), 1,081 Paper Finder catalogue records. These are baseline totals, not proof that the AS scope is complete.
+
+
+### First AS coverage reconciliation — 6 December 2026
+
+- Added `question-vault/as-coverage-audit.md` as the detailed handover record for the strict Pakistan-first AS scope.
+- Compared the current catalogue and question map by subject, syllabus code, year, session and component. Found 67 currently catalogued Maths/Physics target components with zero question references: Maths 24 (P1/P4 gaps in 2020, 2021 and 2023); Physics 43 (P1/P2/P3 gaps mainly in 2020–2021, plus isolated 2022/2023 gaps). Existing CS 9618 P1/P2 records from 2022–2026 have no missing component in this comparison.
+- Critical catalogue correction identified: June 2020 was cancelled, but Cambridge later published QPs and MSs for most components. The 9709/11 and 9702/11 QP/MS direct PDFs were opened and verified; their mark schemes explicitly state that candidates did not sit those papers. These must be represented, if added, as **practice-only — exam cancelled**, never as a completed exam sitting. Candidate 2020 M/J component inventory is recorded in the audit and must be verified pair-by-pair before catalogue/map additions.
+- This is a reconciliation/audit update only. No production catalogue or question-map changes were made in this step.
+- Current baseline remains 2,697 mapped records (Physics 1,608; Maths 531; CS 558). The 67 gaps do not include the additional 2020 M/J practice papers not yet present in the catalogue.
+- Next active work: Maths P1/P4 gap closure first, with all variants per session; then Physics P1/P2/P3. Do not resume A2 work.
