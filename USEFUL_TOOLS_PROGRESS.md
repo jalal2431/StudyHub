@@ -2573,3 +2573,14 @@ This section supersedes earlier historical notes in this file that still describ
 - Current totals after merge: 2,654 mapped questions — Physics 1,608, Maths 488, CS 558; Full Paper Finder catalogue remains 1,081 components. The 2026 Physics AS P1/P2/P3 coverage now includes 160 P1 MCQs, 23 P2 structured questions and 14 P3 practical tasks.
 - Main-branch Useful Tools regression run `47646951235` completed successfully. GitHub Pages build and deployment run `47646977606` also completed successfully for progress-ledger commit `6bf7469045f68d2d4c89c5f3a3c73b359cf639ab`, which includes merged application commit `a964239a769d8145f8b64095c48b89deabb41e7c`; the 2026 Physics P2/P3 batch is therefore deployed to the GitHub Pages site.
 - Next: audit 2026 Physics Paper 4/5 and Maths P2/M2/Stats variants, then close older-session gaps in the three current syllabuses. Preserve the agreed 9608 historical boundary.
+
+
+## 2026 A2 / alternate-route inventory audit — 6 December 2026
+
+- Re-checked the current 2026 catalogue and topical-map scope from the latest main checkpoint `daac27c5d7e125ff19832ad47cc1efc90cf27a33`.
+- Confirmed 9702 May/June 2026 A2 inventory: Paper 4 variants /41–/44 (10 questions, 100 marks each) and Paper 5 variants /51–/54 (2 questions, 30 marks each). Question/topic inventories were cross-checked against PrepWithTee and Exam Science pages; see `question-vault/2026-a2-audit.md`.
+- Confirmed 9709 catalogue inventory: Paper 2 Pure Mathematics 2 /21,/22,/23,/25; Paper 5 Statistics 1 /51,/52,/53,/55; Paper 6 Statistics 2 /61,/62,/63,/65. Paper 4 remains Mechanics (M1); there is no separate M2 component in the current 9709 component structure.
+- Important scope finding: the current Physics workload-manager syllabus tree only models AS Papers 1/2 and practical Paper 3. The current Maths tree models Pure 1 and Mechanics, not Pure 2 or Statistics 1/2. These papers are in the Full Paper Finder catalogue but are not yet eligible for reliable topical mapping until their applicable syllabus topic trees are added.
+- Added `question-vault/2026-a2-audit.md` on branch `audit/2026-a2-paper-scope` (commit `dbe572c32264aa446fdb79ee3faa634d6957e2a5`). This is an audit record only; no production mapping changed.
+- Totals intentionally unchanged: 2,654 mapped references (Physics 1,608; Maths 488; CS 558), 1,081 catalogue components.
+- Next: add and validate the missing syllabus models before mapping 9702 A2 P4/P5 or 9709 P2/S1/S2. In parallel, audit older-session gaps only within the paper/topic trees already supported. Preserve the 9608 pre-2021 boundary.
