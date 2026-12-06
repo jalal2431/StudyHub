@@ -2909,3 +2909,9 @@ This section supersedes earlier historical notes in this file that still describ
 - Added `question-vault/2026-as-audit.md` with all 23 released AS components: Maths P1/P4 (8 components, 69 refs) and Physics P1/P2/P3 (15 components, 197 refs).
 - Total 2026 M/J AS references: 266. PR #60 verified 44 P1 + 25 Mechanics; PR #61 verified 160 Physics P1 MCQs; PR #62 verified 23 Physics P2 questions + 14 Physics P3 tasks. Exact catalogue QP/MS URLs and per-component final question/task numbers are listed.
 - 2026 O/N remains pending publication as of 6 December 2026; do not invent or add unreleased papers.
+
+
+## AS component review matrix created
+
+- Added `question-vault/2020-2026-as-component-matrix.md` with all 252 catalogue-listed AS components, exact QP/MS links, mapped counts, last mapped question and sequence status.
+- It is a review register, not a final-completeness certificate: each row still needs its last mapped question compared with the final question/task in the actual QP. Use it to complete the independent final-question audit without dropping regional variants.
