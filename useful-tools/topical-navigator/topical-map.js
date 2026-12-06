@@ -312,7 +312,7 @@ addTopics("maths","p1","9709","24","m","12","https://pastpapers.papacambridge.co
  {question:10,topicIds:["9709-p1-1.3","9709-p1-1.4"]},
  {question:11,topicIds:["9709-p1-1.7","9709-p1-1.8"]}
 ]);
-addTopics("maths","p1","9709","23","s","12","https://paperstreak.com/past/9709_s23_12",[
+addTopics("maths","p1","9709","23","s","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_qp_12.pdf",[
  {question:1,topicIds:["9709-p1-1.8"]},
  {question:2,topicIds:["9709-p1-1.6"]},
  {question:3,topicIds:["9709-p1-1.1"]},
@@ -2070,6 +2070,66 @@ addTopics("physics","p3","9702","26","s","37","https://pastpapers.papacambridge.
 addTopics("physics","p3","9702","26","s","38","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_38.pdf",[
  {question:1,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"]},
  {question:2,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]}
+]);
+
+
+ 
+// 2023 May/June Mathematics — Pure Mathematics 1 variants /11 and /13.
+// Question classifications cross-checked against the printed-paper topic inventories.
+addTopics("maths","p1","9709","23","s","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_qp_11.pdf",[
+ {question:1,topicIds:["9709-p1-1.5"]},
+ {question:2,topicIds:["9709-p1-1.6"]},
+ {question:3,topicIds:["9709-p1-1.2"]},
+ {question:4,topicIds:["9709-p1-1.4"]},
+ {question:5,topicIds:["9709-p1-1.7"]},
+ {question:6,topicIds:["9709-p1-1.6"]},
+ {question:7,topicIds:["9709-p1-1.5"]},
+ {question:8,topicIds:["9709-p1-1.2"]},
+ {question:9,topicIds:["9709-p1-1.7"]},
+ {question:10,topicIds:["9709-p1-1.7"]},
+ {question:11,topicIds:["9709-p1-1.7"]},
+ {question:12,topicIds:["9709-p1-1.3"]}
+]);
+addTopics("maths","p1","9709","23","s","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_qp_13.pdf",[
+ {question:1,topicIds:["9709-p1-1.2"]},
+ {question:2,topicIds:["9709-p1-1.2"]},
+ {question:3,topicIds:["9709-p1-1.6"]},
+ {question:4,topicIds:["9709-p1-1.5"]},
+ {question:5,topicIds:["9709-p1-1.3"]},
+ {question:6,topicIds:["9709-p1-1.4"]},
+ {question:7,topicIds:["9709-p1-1.2"]},
+ {question:8,topicIds:["9709-p1-1.6"]},
+ {question:9,topicIds:["9709-p1-1.7"]},
+ {question:10,topicIds:["9709-p1-1.7"]}
+]);
+
+// 2023 May/June Mathematics — Mechanics (Paper 4) variants /41–/43.
+addTopics("maths","p4","9709","23","s","41","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_qp_41.pdf",[
+ {question:1,topicIds:["9709-p4-4.2","9709-p4-4.3"]},
+ {question:2,topicIds:["9709-p4-4.2"]},
+ {question:3,topicIds:["9709-p4-4.2"]},
+ {question:4,topicIds:["9709-p4-4.2"]},
+ {question:5,topicIds:["9709-p4-4.1"]},
+ {question:6,topicIds:["9709-p4-4.1","9709-p4-4.4"]},
+ {question:7,topicIds:["9709-p4-4.5"]}
+]);
+addTopics("maths","p4","9709","23","s","42","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_qp_42.pdf",[
+ {question:1,topicIds:["9709-p4-4.5"]},
+ {question:2,topicIds:["9709-p4-4.2","9709-p4-4.3"]},
+ {question:3,topicIds:["9709-p4-4.1"]},
+ {question:4,topicIds:["9709-p4-4.2","9709-p4-4.5"]},
+ {question:5,topicIds:["9709-p4-4.4"]},
+ {question:6,topicIds:["9709-p4-4.2"]},
+ {question:7,topicIds:["9709-p4-4.2"]}
+]);
+addTopics("maths","p4","9709","23","s","43","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_qp_43.pdf",[
+ {question:1,topicIds:["9709-p4-4.2","9709-p4-4.3"]},
+ {question:2,topicIds:["9709-p4-4.5"]},
+ {question:3,topicIds:["9709-p4-4.1"]},
+ {question:4,topicIds:["9709-p4-4.2","9709-p4-4.5"]},
+ {question:5,topicIds:["9709-p4-4.2"]},
+ {question:6,topicIds:["9709-p4-4.2"]},
+ {question:7,topicIds:["9709-p4-4.5"]}
 ]);
 
 var api={version:1,records:records};

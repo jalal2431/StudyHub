@@ -2584,3 +2584,14 @@ This section supersedes earlier historical notes in this file that still describ
 - Added `question-vault/2026-a2-audit.md` and updated this ledger in PR #63; merged to `main` as commit `2842d540baeeab2f7f71b7717926457c232775e2`. This is an audit record only; no production mapping changed.
 - Totals intentionally unchanged: 2,654 mapped references (Physics 1,608; Maths 488; CS 558), 1,081 catalogue components.
 - Next: add and validate the missing syllabus models before mapping 9702 A2 P4/P5 or 9709 P2/S1/S2. In parallel, audit older-session gaps only within the paper/topic trees already supported. Preserve the 9608 pre-2021 boundary.
+
+
+## 2023 May/June Maths P1 and Mechanics gap closure — 6 December 2026
+
+- Audited the 2023 M/J Maths gaps against the actual catalogue and live map. The P1 /12 block already existed; P1 /11 and /13 plus all Mechanics /41–/43 were missing.
+- Opened the exact QP/MS pairs for /11, /13, /41, /42 and /43. Covers confirm the matching 9709 component, May/June 2023 session and maximum marks; printed question sequences were counted. Topic classifications were cross-checked against component question inventories.
+- Added 43 question-level mappings: P1 /11 (12) and /13 (10); Mechanics /41, /42 and /43 (7 each). Existing /12 (11) question/topic assignments were preserved, with its source corrected to the exact QP PDF. The complete 2023 M/J P1 batch now has 33 references and M1 has 21.
+- Added data assertions for sequential question numbering, topic IDs and exact direct QP sources; added browser acceptance for all 54 2023 M/J P1+M1 results and their five direct paper links.
+- Static in-tool validation of the updated map found 2,697 unique references with no missing workload paper/topic IDs: Physics 1,608; Maths 531; CS 558. Full Paper Finder remains 1,081 components.
+- Audit evidence: `question-vault/2023-maths-audit.md`. The source changes and tests are on branch `maths/2023-mj-p1-m1`; PR and CI verification are pending.
+- No production changes have been merged yet. Do not report the new 43 references as live until PR checks pass and the change is merged.
