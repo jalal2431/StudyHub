@@ -2136,17 +2136,17 @@ addTopics("maths","p4","9709","23","s","43","https://pastpapers.papacambridge.co
  
 // 2020 February/March Mathematics 9709 Paper 1 /12 — 12 questions, 75 marks.
 addTopics("maths","p1","9709","20","m","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m20_qp_12.pdf",[
- {question:1,topicIds:["9709-p1-1.2"]},
- {question:2,topicIds:["9709-p1-1.1"]},
+ {question:1,topicIds:["9709-p1-1.7"]},
+ {question:2,topicIds:["9709-p1-1.2"]},
  {question:3,topicIds:["9709-p1-1.8"]},
  {question:4,topicIds:["9709-p1-1.7"]},
  {question:5,topicIds:["9709-p1-1.5"]},
  {question:6,topicIds:["9709-p1-1.6"]},
  {question:7,topicIds:["9709-p1-1.4"]},
  {question:8,topicIds:["9709-p1-1.6"]},
- {question:9,topicIds:["9709-p1-1.2"]},
- {question:10,topicIds:["9709-p1-1.7"]},
- {question:11,topicIds:["9709-p1-1.5"]},
+ {question:9,topicIds:["9709-p1-1.1"]},
+ {question:10,topicIds:["9709-p1-1.1"]},
+ {question:11,topicIds:["9709-p1-1.1"]},
  {question:12,topicIds:["9709-p1-1.3"]}
 ]);
 
