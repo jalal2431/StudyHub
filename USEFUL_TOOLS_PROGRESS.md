@@ -2251,3 +2251,12 @@ This section supersedes earlier historical notes in this file that still describ
 - Added all eight questions to the existing AS Physics chapter tree: units/power/intensity; projectile motion and fluid forces; deformation/Young modulus; alpha decay and momentum; transverse/EM waves; double-slit interference and stationary waves; internal resistance and filament-lamp circuits; fundamental particles and radioactive decay.
 - Added map and browser assertions for eight sequential questions, exact QP source and direct opening.
 - Expected totals: 1,455 overall — Physics 648, Maths 295, CS 512. CI pending.
+
+
+## 2024 Physics P2 F/M batch merged — 6 December 2026
+
+- PR #43 merged into main as `e01ad33ab2496172149df26f4545d051e0b22aa5`.
+- Useful Tools regression run `47587909511` passed all 16 steps, including map/catalogue data checks, Workload Manager browser, Topical Navigator browser, Study Timer and syntax checks.
+- Added all eight questions from 9702/22 F/M 2024 to the AS Physics chapter map, with the exact direct QP source and matching MS cover verified.
+- Current totals: 1,455 mapped questions — Physics 648, Maths 295, CS 512; catalogue 971 component records.
+- Next: complete remaining 2024 Physics P1 F/M and O/N variants, then P3 practical variants. 2024 P2 F/M /22 is now covered; M/J and O/N P2 variants were already mapped.
