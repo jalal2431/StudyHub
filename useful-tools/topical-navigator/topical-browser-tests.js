@@ -580,6 +580,23 @@ await page.selectOption("#tn-subject","cs");
   check(await page.locator(".tn-result").count()===47&&physicsP2_2022Components.every(([session,component,count])=>physicsP2_2022Text.includes("9702/"+component+"/"+(session==="m"?"F/M":session==="s"?"M/J":"O/N")+"/22 Q1")&&physicsP2_2022Text.includes("9702/"+component+"/"+(session==="m"?"F/M":session==="s"?"M/J":"O/N")+"/22 Q"+count)),"Physics 2022 P2 exposes all 47 structured questions across seven catalogue components");
   check(physicsP2_2022Components.every(([session,component])=>physicsP2_2022Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_"+session+"22_qp_"+component+".pdf")),"all seven Physics 9702 2022 P2 components open their exact direct question papers");
 
+  await page.selectOption("#tn-subject","maths");
+  await page.selectOption("#tn-paper","p1");
+  await page.selectOption("#tn-year","22");
+  await page.selectOption("#tn-session","all");
+  const mathsP1_2022Text=await page.locator("#tn-question-results").textContent();
+  const mathsP1_2022Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  const mathsP1_2022Components=[["m","12",11],["s","11",10],["s","12",11],["s","13",11],["w","11",11],["w","12",11],["w","13",11]];
+  check(await page.locator(".tn-result").count()===76&&mathsP1_2022Components.every(([session,component,count])=>mathsP1_2022Text.includes("9709/"+component+"/"+(session==="m"?"F/M":session==="s"?"M/J":"O/N")+"/22 Q1")&&mathsP1_2022Text.includes("9709/"+component+"/"+(session==="m"?"F/M":session==="s"?"M/J":"O/N")+"/22 Q"+count)),"Maths 2022 P1 exposes all 76 questions across seven catalogue components");
+  check(mathsP1_2022Components.every(([session,component])=>mathsP1_2022Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_"+session+"22_qp_"+component+".pdf")),"all seven Maths 9709 2022 P1 variants open their exact direct question papers");
+
+  await page.selectOption("#tn-paper","p4");
+  const mathsP4_2022Text=await page.locator("#tn-question-results").textContent();
+  const mathsP4_2022Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  const mathsP4_2022Components=[["m","42",7],["s","41",7],["s","42",7],["s","43",7],["w","41",6],["w","42",7],["w","43",7]];
+  check(await page.locator(".tn-result").count()===48&&mathsP4_2022Components.every(([session,component,count])=>mathsP4_2022Text.includes("9709/"+component+"/"+(session==="m"?"F/M":session==="s"?"M/J":"O/N")+"/22 Q1")&&mathsP4_2022Text.includes("9709/"+component+"/"+(session==="m"?"F/M":session==="s"?"M/J":"O/N")+"/22 Q"+count)),"Maths 2022 M1 exposes all 48 questions across seven catalogue components");
+  check(mathsP4_2022Components.every(([session,component])=>mathsP4_2022Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_"+session+"22_qp_"+component+".pdf")),"all seven Maths 9709 2022 M1 variants open their exact direct question papers");
+
   await page.click("#tn-reset");
   check(await page.locator("#tn-subject").inputValue()==="maths"&&await page.locator("#tn-paper").inputValue()==="p1"&&await page.locator("#tn-component").count()===0&&await page.locator("#tn-question-type").count()===0,"reset restores defaults and no redundant filters are rendered");
   check(errors.length===0,"no navigator runtime errors: "+errors.join("; "));
