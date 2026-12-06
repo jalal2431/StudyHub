@@ -2834,3 +2834,14 @@ This section supersedes earlier historical notes in this file that still describ
 - Main map: 3,454 references — Physics 2,165; Maths 731; CS 558.
 - 2022 February/March AS scope is complete in the current catalogue: Maths P1 /12 and P4 /42; Physics P1 /12, P2 /22 and P3 /33. A2 Physics /42 and /52 remain excluded.
 - Post-merge main regression and Pages deployment are running; verify before claiming production site is updated.
+
+
+## 2023 October/November AS mapping batch — branch validation, PR pending
+
+- Added all catalogue-listed variants for the requested AS papers: Maths 9709 P1 /11,/12,/13 (33 questions), Mechanics P4 /41,/42,/43 (21 questions), and Physics 9702 P1 /12 (40 MCQs). Total: 94 new question references.
+- Exact QP/MS pairs checked for all seven components. All paper covers confirm the correct component and October/November 2023 session; Mechanics papers are 50 marks each, P1 papers 75 marks each, Physics MCQ 40 marks. The /43 Mechanics mark scheme notes that candidates received full marks for Q1 and Q2(a) because of a series-specific issue; the question map retains the published paper's question numbering and flags this in the audit.
+- Maths P1 question topics cross-checked against question-level inventories for each variant; Mechanics topic assignments checked against the question text and topic inventories. Physics P1 /12 has all 40 MCQs mapped to the current AS chapter tree, including legacy-era Particle Physics content.
+- Added data tests for exact question counts, sequential numbering, topic/chapter IDs, and exact direct QP source URLs. Added browser acceptance for all six Maths components and Physics /12; the navigator aggregates variants by session, so browser checks assert all expected component references and links in the combined results.
+- Static validation: 3,548 unique references (Physics 2,205; Maths 785; CS 558); all 94 new references have valid syllabus IDs and exact question-paper sources. No duplicate keys. JavaScript syntax checks pass for the changed data and test files.
+- Audit: `question-vault/2023-oct-nov-as-audit.md`. Branch `as/2023-oct-nov-maths-physics-gaps`; CI/PR/merge pending. Do not count these 94 references as live until CI passes and PR merges.
+- Next catalogue zero gaps: 2023 F/M Maths P1 /12, Maths P4 /42, Physics P1 /12; then continue 2024 onward. 2023 O/N other variants are mapped. Continue all AS variants, exclude A2 papers, and keep 2020 cancelled-series practice-only set separate.
