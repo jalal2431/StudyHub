@@ -1525,7 +1525,7 @@ addTopics("cs","p2","9608","20","w","23","https://dynamicpapers.com/wp-content/u
 
 // 2023 October/November Physics Paper 1 variant 11 — 40 MCQs.
 // Topic assignments checked question-by-question against the printed QP and syllabus.
-addChapterTopics("23","w","11","https://xtrapapers.co/papers/caie/as-and-a-level/physics-9702/2023-oct-nov/9702_w23_qp_11.pdf/raw",[
+addChapterTopics("23","w","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_11.pdf",[
  [1],[1],[1],[1],[2],[2],[3],[3],[4],[3],
  [4],[4],[4],[4],[5],[5],[5],[6],[6],[8],
  [7],[7],[7],[7],[8],[8],[8],[8],[8],[9],
