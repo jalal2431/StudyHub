@@ -76,8 +76,8 @@ const server=http.createServer((req,res)=>{
   check(await page.locator("#tn-paper option").nth(2).textContent().then(t=>t.includes("Paper 3")&&t.includes("Practical")),"Physics Paper 3 is labelled as practical");
   check(await page.locator("#tn-question-type").count()===0,"no separate Question Type control is rendered");
   check(await page.locator("#tn-chapter option").count()===12,"Physics Paper 1 exposes all eleven AS theory chapters");
-  check(await page.locator("#tn-topic option").count()===32,"Physics Paper 1 exposes all 31 individual AS theory topics");
-  check((await page.locator("#tn-syllabus-count").textContent()).includes("31 individual topics"),"Physics Paper 1 syllabus coverage count is visible");
+  check(await page.locator("#tn-topic option").count()===35,"Physics Paper 1 exposes all 34 individual AS theory topics, including the labelled legacy entries");
+  check((await page.locator("#tn-syllabus-count").textContent()).includes("34 individual topics"),"Physics Paper 1 syllabus coverage count is visible");
   await page.selectOption("#tn-chapter","physics-as-1");
   await page.selectOption("#tn-topic","9702-as-1.1");
   await page.selectOption("#tn-year","25");
