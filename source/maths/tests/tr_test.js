@@ -156,7 +156,7 @@ ok(await m.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth)
 ok(await m.evaluate(()=>[...document.querySelectorAll('[data-tool] svg')].every(s=>s.getBoundingClientRect().width<=window.innerWidth)),'tool graphs fit at 390px');
 await m.locator('[data-tool=transform]').screenshot({path:SHOT+'tr_mobile_transform.png'});
 const h=await open('maths/index.html');
-ok(await h.locator('#cards .card.soon').count()===3,'hub: 3 chapters in progress');
+ok(await h.locator('#cards .card.soon').count()===2,'hub: 2 chapters in progress');
 ok(await h.locator('#cards a[href="trigonometry.html"]').count()>=1,'hub: link to the Trigonometry chapter');
 ok(await h.evaluate(()=>FORMULAS.filter(f=>f.ch==='tr').length===9&&DEFS.filter(d=>d.ch==='tr').length===8),'hub: Trigonometry formulas (9) and definitions (8)');
 ok(h._errs.length===0,'hub no js errors '+h._errs);

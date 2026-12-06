@@ -1,0 +1,271 @@
+<section class="csec" id="intro">
+<h2>Before you start</h2>
+<p>This chapter is about patterns that run on and on. First, a pattern in <b>powers of a bracket</b>: what does \((a+b)^{10}\) look like when you multiply it out, without multiplying ten brackets? Then two pattern families that appear everywhere, from savings plans to bouncing balls: <b>arithmetic progressions</b> (add the same amount each time) and <b>geometric progressions</b> (multiply by the same amount each time).</p>
+<div class="note"><b>What the syllabus asks for.</b> Four skills, numbered 1.6.1 to 1.6.4 on this site: expand \((a+b)^n\) for a positive whole number \(n\); recognise arithmetic and geometric progressions; use the formulae for the \(n\)th term and the sum of the first \(n\) terms; and use the condition for a geometric progression to converge, with its sum to infinity. Questions often combine two of these, for example a binomial term whose coefficient is given, or two progressions in one problem.</div>
+<p><b>You will need</b> algebra with brackets and indices, solving linear and quadratic equations, and the idea of a sequence. <b>Calculator:</b> a scientific calculator. It has an <b>nCr</b> button, but you must still be able to show the working \(\dbinom{n}{r}\) in an exam. Non-exact answers go to 3 significant figures.</p>
+<p class="trap"><b>Term or sum?</b> Every progression question is either about <em>one term</em> (\(u_n\)) or about <em>adding terms up</em> (\(S_n\)). Underline which one is being asked before choosing a formula. Mixing them up is the most common way to lose marks in this chapter.</p>
+</section>
+
+<section class="csec" id="factorial">
+<h2>1.6.1 Factorials and \(\dbinom nr\)</h2>
+<p>The <b>factorial</b> \(n!\) is the product of the whole numbers from 1 up to \(n\): \(5!=5\times4\times3\times2\times1=120\). We define \(0!=1\). The number of ways to choose \(r\) items from \(n\) is</p>
+<p style="text-align:center">\(\dbinom nr={}^nC_r=\dfrac{n!}{r!\,(n-r)!}\).</p>
+<p>It simplifies a lot by cancelling: \(\dbinom83=\dfrac{8\times7\times6}{3\times2\times1}=56\). Write \(r\) numbers going down on top and \(r!\) underneath.</p>
+<ul>
+<li>\(\dbinom n0=\dbinom nn=1\) and \(\dbinom n1=n\).</li>
+<li><b>Symmetry:</b> \(\dbinom nr=\dbinom n{n-r}\), so \(\dbinom{10}{7}=\dbinom{10}{3}=120\). Use the smaller of \(r\) and \(n-r\).</li>
+<li><b>Pascal's triangle:</b> each entry is the sum of the two above it, \(\dbinom nr=\dbinom{n-1}{r-1}+\dbinom{n-1}{r}\). Row \(n\) has the values \(\dbinom n0,\dots,\dbinom nn\); for \(n=6\) it is \(1,6,15,20,15,6,1\). The row always sums to \(2^n\).</li>
+</ul>
+<div class="lab" data-tool="pascal"><h3>Pascal's triangle explorer</h3>
+<p class="sub">Choose a row \(n\) and a position \(r\). Check that the entry equals the formula, that the row is symmetric, and that the row sum is a power of 2.</p>
+<div class="ctl"><label for="pa-n">row n</label><input id="pa-n" type="range" min="0" max="10" step="1" value="6"><output id="pa-no"></output></div>
+<div class="ctl"><label for="pa-r">position r</label><input id="pa-r" type="range" min="0" max="10" step="1" value="2"><output id="pa-ro"></output></div>
+<svg id="pa-svg" viewBox="0 0 440 150" role="img" aria-label="One row of Pascal's triangle"></svg>
+<div id="pa-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="expand">
+<h2>1.6.1 Expanding \((a+b)^n\)</h2>
+<p>For a positive whole number \(n\),</p>
+<p style="text-align:center">\((a+b)^n=a^n+\dbinom n1a^{n-1}b+\dbinom n2a^{n-2}b^2+\cdots+b^n\).</p>
+<p>The <b>general term</b> (the one with \(b^r\)) is \(\dbinom nr\,a^{n-r}\,b^r\). Three things to check every time:</p>
+<ul>
+<li>the powers of \(a\) go down by one and the powers of \(b\) go up by one;</li>
+<li>in every term the two powers add up to \(n\);</li>
+<li>there are \(n+1\) terms.</li>
+</ul>
+<div class="ex"><div class="exh">Example 1: the simplest case</div>
+<p>Expand \((1+x)^5\). Here \(a=1\), \(b=x\), so the coefficients are just row 5 of Pascal's triangle.</p>
+<p>\((1+x)^5=1+5x+10x^2+10x^3+5x^4+x^5\).</p></div>
+<div class="ex"><div class="exh">Example 2: a number other than 1</div>
+<p>Expand \((2+x)^4\). The powers of 2 go down: \(2^4,2^3,2^2,2^1,2^0\).</p>
+<p>\((2+x)^4=16+4\cdot8\,x+6\cdot4\,x^2+4\cdot2\,x^3+x^4=16+32x+24x^2+8x^3+x^4\).</p></div>
+<div class="lab" data-tool="expand"><h3>Expansion builder</h3>
+<p class="sub">Choose \(a\), \(b\) and \(n\) for \((a+bx)^n\). Each term is shown as coefficient \(\times\) power of \(a\) \(\times\) power of \(bx\). Try a negative \(b\) and watch the signs alternate.</p>
+<div class="ctl"><label for="bx-a">a</label><input id="bx-a" type="range" min="-5" max="5" step="1" value="2"><output id="bx-ao"></output></div>
+<div class="ctl"><label for="bx-b">b</label><input id="bx-b" type="range" min="-5" max="5" step="1" value="-1"><output id="bx-bo"></output></div>
+<div class="ctl"><label for="bx-n">n</label><input id="bx-n" type="range" min="1" max="8" step="1" value="4"><output id="bx-no"></output></div>
+<div id="bx-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="brackets">
+<h2>1.6.1 Brackets, signs and products</h2>
+<p>Most mistakes come from the terms being something more complicated than a single letter. The cure is to <b>put each part in brackets, then power the whole bracket</b>.</p>
+<div class="ex"><div class="exh">Example 3: a negative term</div>
+<p>Expand \((1-3x)^4\) in ascending powers of \(x\). Here \(b=-3x\), so write each term as \(\dbinom4r(1)^{4-r}(-3x)^r\).</p>
+<p>\(1+4(-3x)+6(-3x)^2+4(-3x)^3+(-3x)^4=1-12x+54x^2-108x^3+81x^4\).</p>
+<p>The signs alternate because \(b\) is negative: odd powers of \(b\) give a minus.</p></div>
+<div class="ex"><div class="exh">Example 4: a number and a coefficient</div>
+<p>Expand \((3-2x)^5\). The whole of \(-2x\) is powered, including the 2 and the minus sign.</p>
+<p>\(243-810x+1080x^2-720x^3+240x^4-32x^5\). For instance the \(x^2\) term is \(\dbinom52 3^3(-2x)^2=10\times27\times4x^2=1080x^2\).</p></div>
+<p class="trap"><b>Power the whole term.</b> In \((3-2x)^5\) the coefficient of \(x^2\) is \(\dbinom52\cdot3^3\cdot(-2)^2\). Forgetting to square the 2, or the minus sign, is the classic error. Write the term in brackets before you simplify.</p>
+</section>
+
+<section class="csec" id="findcoef">
+<h2>1.6.1 Finding coefficients and unknowns</h2>
+<p>You rarely need the whole expansion. You pick out the one term you need with the general term.</p>
+<div class="ex"><div class="exh">Example 5: one coefficient</div>
+<p>Find the coefficient of \(x^3\) in \((2+5x)^6\).</p>
+<p>\(r=3\): \(\dbinom63\,2^{3}\,5^3=20\times8\times125=20\,000\).</p></div>
+<div class="ex"><div class="exh">Example 6: the term independent of \(x\)</div>
+<p>Find the term independent of \(x\) in \(\left(x^2+\dfrac2x\right)^6\).</p>
+<p>The general term is \(\dbinom6r(x^2)^{6-r}\left(\dfrac2x\right)^r=\dbinom6r2^r\,x^{12-2r-r}=\dbinom6r2^r\,x^{12-3r}\). The power of \(x\) is zero when \(12-3r=0\), so \(r=4\). The term is \(\dbinom64\,2^4=15\times16=240\).</p></div>
+<div class="lab" data-tool="coeff"><h3>Coefficient finder</h3>
+<p class="sub">Pick the type, then the numbers. In "independent term" mode the expression is \((x^p+c/x)^n\): the tool finds the value of \(r\) that makes the power of \(x\) zero, or tells you there is none.</p>
+<div class="ctl"><label for="co-m">type</label><select id="co-m"><option value="p">coefficient of x^r in (a + bx)^n</option><option value="i">term independent of x in (x^p + c/x)^n</option></select></div>
+<div class="ctl"><label for="co-a">a (or p)</label><input id="co-a" type="range" min="1" max="5" step="1" value="2"><output id="co-ao"></output></div>
+<div class="ctl"><label for="co-b">b (or c)</label><input id="co-b" type="range" min="-5" max="5" step="1" value="5"><output id="co-bo"></output></div>
+<div class="ctl"><label for="co-n">n</label><input id="co-n" type="range" min="2" max="10" step="1" value="6"><output id="co-no"></output></div>
+<div class="ctl"><label for="co-r">r</label><input id="co-r" type="range" min="0" max="10" step="1" value="3"><output id="co-ro"></output></div>
+<div id="co-out" class="outs" aria-live="polite"></div></div>
+<div class="ex"><div class="exh">Example 7: a product of brackets</div>
+<p>Find the coefficient of \(x^3\) in \((1+2x)(1-x)^5\).</p>
+<p>First \((1-x)^5=1-5x+10x^2-10x^3+5x^4-x^5\). The \(x^3\) term arises from two products: \(1\times(-10x^3)\) and \(2x\times10x^2\). The coefficient is \(-10+20=10\).</p>
+<p>Check with \(x^2\): \(1\times10+2\times(-5)=0\). The \(x^2\) term vanishes.</p></div>
+<div class="ex"><div class="exh">Example 8: an unknown in the bracket</div>
+<p>The coefficient of \(x^2\) in \((1+kx)(2-x)^6\) is \(240-192k\), because \((2-x)^6=64-192x+240x^2-\cdots\). Find \(k\) so that it is zero.</p>
+<p>\(240-192k=0\), so \(k=\dfrac{240}{192}=\dfrac54\).</p></div>
+<div class="ex"><div class="exh">Example 9: finding \(n\) or \(a\)</div>
+<p>(a) The coefficient of \(x^2\) in \((1+x)^n\) is 45. Find \(n\). \(\dbinom n2=45\), so \(n(n-1)=90\), which gives \(n=10\).</p>
+<p>(b) In \((1+ax)^7\) the coefficients of \(x\) and \(x^2\) are equal, with \(a\ne0\). \(7a=21a^2\), so \(a=\dfrac13\).</p></div>
+<div class="ex"><div class="exh">Example 10: a negative inside</div>
+<p>Find the term independent of \(x\) in \(\left(x^2-\dfrac2x\right)^9\). The power of \(x\) is \(18-3r\), zero when \(r=6\). The term is \(\dbinom96(-2)^6=84\times64=5376\).</p>
+<p class="note">Syllabus note: the term independent of \(x\) is a natural extension that appears in many Paper 1 style questions, but the syllabus text only names the expansion of \((a+b)^n\). Treat it as worth knowing.</p></div>
+</section>
+
+<section class="csec" id="recog">
+<h2>1.6.2 Is it an AP or a GP?</h2>
+<p>A sequence is a list of numbers \(u_1,u_2,u_3,\dots\)</p>
+<ul>
+<li>It is an <b>arithmetic progression (AP)</b> if the <b>difference</b> between consecutive terms is constant: \(d=u_{n+1}-u_n\).</li>
+<li>It is a <b>geometric progression (GP)</b> if the <b>ratio</b> of consecutive terms is constant: \(r=\dfrac{u_{n+1}}{u_n}\).</li>
+</ul>
+<p>A <b>series</b> is the terms added up. A progression can be neither (\(1,4,9,16\) has differences 3, 5, 7 and ratios 4, 2.25, 1.78). A constant sequence such as \(5,5,5,5\) is both (\(d=0\), \(r=1\)).</p>
+<p><b>Three consecutive terms</b> \(a,b,c\):</p>
+<ul><li>in AP when \(b-a=c-b\), that is \(2b=a+c\) (the middle term is the mean);</li>
+<li>in GP when \(\dfrac ba=\dfrac cb\), that is \(b^2=ac\).</li></ul>
+<div class="lab" data-tool="recog"><h3>Progression detector</h3>
+<p class="sub">Type four terms (whole numbers, decimals or fractions such as 1/2). The tool tests both the differences and the ratios.</p>
+<div class="ctl"><label for="rc-1">u1</label><input id="rc-1" type="text" value="3" size="6"><label for="rc-2">u2</label><input id="rc-2" type="text" value="6" size="6"></div>
+<div class="ctl"><label for="rc-3">u3</label><input id="rc-3" type="text" value="12" size="6"><label for="rc-4">u4</label><input id="rc-4" type="text" value="24" size="6"></div>
+<div id="rc-out" class="outs" aria-live="polite"></div></div>
+<div class="ex"><div class="exh">Example 11: classify</div>
+<p>\(3,7,11,15\): differences all 4, an AP. \(2,6,18,54\): ratios all 3, a GP. \(8,4,2,1\): ratios all \(\tfrac12\), a GP. \(10,7,4,1\): differences all \(-3\), an AP. \(5,5,5,5\): both. \(1,4,9,16\): neither.</p></div>
+<div class="ex"><div class="exh">Example 12: three terms with an unknown</div>
+<p>The terms \(x-2,\ x+1,\ 3x-1\) are in arithmetic progression. Find \(x\).</p>
+<p>\(2(x+1)=(x-2)+(3x-1)\), so \(2x+2=4x-3\) and \(x=\dfrac52\). The terms are \(\dfrac12,\ \dfrac72,\ \dfrac{13}2\), with \(d=3\).</p></div>
+</section>
+
+<section class="csec" id="nth">
+<h2>1.6.3 The \(n\)th term</h2>
+<p>For an AP with first term \(a\) and common difference \(d\): you have added \(d\) a total of \(n-1\) times by the \(n\)th term, so</p>
+<p style="text-align:center">\(u_n=a+(n-1)d\).</p>
+<p>For a GP with first term \(a\) and common ratio \(r\): multiplied \(n-1\) times, so</p>
+<p style="text-align:center">\(u_n=ar^{\,n-1}\).</p>
+<p>In both cases the thing that moves is \(n-1\), not \(n\). Pairs of conditions such as "third term 11, eighth term 31" give <b>simultaneous equations</b> in \(a\) and \(d\) (AP) or in \(a\) and \(r\) (GP, divide one equation by the other).</p>
+<div class="ex"><div class="exh">Example 13: AP term</div>
+<p>The AP \(5,8,11,\dots\) has \(a=5\), \(d=3\). The 20th term is \(5+19\times3=62\). The sum of the first 20 terms is \(\tfrac{20}2(2\times5+19\times3)=670\).</p></div>
+<div class="ex"><div class="exh">Example 14: two terms given</div>
+<p>An AP has 3rd term 11 and 8th term 31. Then \(a+2d=11\), \(a+7d=31\). Subtract: \(5d=20\), \(d=4\), \(a=3\). Check: \(3,7,11,\dots,31\).</p>
+<p>The sum of the first 10 terms is \(\tfrac{10}2(6+9\times4)=210\).</p></div>
+<div class="ex"><div class="exh">Example 15: GP term</div>
+<p>The GP \(3,6,12,\dots\) has \(r=2\). The 7th term is \(3\times2^6=192\). The first 7 terms sum to \(\dfrac{3(2^7-1)}{2-1}=381\).</p></div>
+<div class="ex"><div class="exh">Example 16: two GP terms given</div>
+<p>A GP has 2nd term 6 and 5th term 162. Divide: \(\dfrac{ar^4}{ar}=r^3=\dfrac{162}{6}=27\), so \(r=3\) and \(a=2\). Sum of the first 6 terms: \(\dfrac{2(3^6-1)}{3-1}=728\).</p></div>
+<div class="ex"><div class="exh">Example 17: the \(n\)th term from the sum</div>
+<p>The sum of the first \(n\) terms of a sequence is \(S_n=3n^2+2n\). Then for \(n\ge2\), \(u_n=S_n-S_{n-1}=6n-1\), and \(u_1=S_1=5\), which also fits \(6n-1\). It is an AP with \(d=6\).</p>
+<p class="trap">Always check \(u_1=S_1\) separately: the formula \(S_n-S_{n-1}\) only works from \(n=2\).</p></div>
+</section>
+
+<section class="csec" id="sums">
+<h2>1.6.3 Sums of APs and GPs</h2>
+<p>For an AP: \(S_n=\dfrac n2\bigl(2a+(n-1)d\bigr)=\dfrac n2(a+l)\), where \(l\) is the last term. The proof pairs the first and last term, the second and second-last, and so on: every pair has the same sum.</p>
+<p>For a GP: \(S_n=\dfrac{a(1-r^n)}{1-r}=\dfrac{a(r^n-1)}{r-1}\) for \(r\ne1\). Use whichever form has the positive denominator (\(r&lt;1\) first form, \(r&gt;1\) second). If \(r=1\) every term is \(a\) and \(S_n=na\).</p>
+<div class="lab" data-tool="apsum"><h3>AP: terms and sum</h3>
+<p class="sub">Vary \(a\), \(d\) and \(n\). The tool shows \(u_n\), both sum formulae and the pairing idea. The bars show the terms (negative terms hang below the line).</p>
+<div class="ctl"><label for="ap-a">a</label><input id="ap-a" type="range" min="-10" max="20" step="1" value="5"><output id="ap-ao"></output></div>
+<div class="ctl"><label for="ap-d">d</label><input id="ap-d" type="range" min="-6" max="6" step="1" value="3"><output id="ap-do"></output></div>
+<div class="ctl"><label for="ap-n">n</label><input id="ap-n" type="range" min="1" max="20" step="1" value="8"><output id="ap-no"></output></div>
+<svg id="ap-svg" viewBox="0 0 440 170" role="img" aria-label="Bar chart of the first terms of an arithmetic progression"></svg>
+<div id="ap-out" class="outs" aria-live="polite"></div></div>
+<div class="lab" data-tool="gpsum"><h3>GP: terms and sum</h3>
+<p class="sub">Vary \(a\), \(r\) and \(n\). Both forms of the sum formula are checked against adding the terms one by one.</p>
+<div class="ctl"><label for="gp-a">a</label><input id="gp-a" type="range" min="1" max="10" step="1" value="3"><output id="gp-ao"></output></div>
+<div class="ctl"><label for="gp-r">r</label><input id="gp-r" type="range" min="-3" max="3" step="0.5" value="2"><output id="gp-ro"></output></div>
+<div class="ctl"><label for="gp-n">n</label><input id="gp-n" type="range" min="1" max="12" step="1" value="7"><output id="gp-no"></output></div>
+<div id="gp-out" class="outs" aria-live="polite"></div></div>
+<div class="ex"><div class="exh">Example 18: a sum bigger than a target</div>
+<p>The AP \(7,11,15,\dots\) has \(S_n=\dfrac n2(14+4(n-1))=2n^2+5n\). Find the least \(n\) with \(S_n&gt;1000\).</p>
+<p>\(S_{21}=987\) is too small and \(S_{22}=1078\) works, so \(n=22\). Always show both neighbours.</p></div>
+<div class="lab" data-tool="thresh"><h3>How many terms until the total passes a target?</h3>
+<p class="sub">Choose an AP or a GP, the numbers and a target. The tool finds the least \(n\) by trying values, and shows \(S_{n-1}\) and \(S_n\) side by side.</p>
+<div class="ctl"><label for="th-t">type</label><select id="th-t"><option value="ap">AP (a, d)</option><option value="gp">GP (a, r)</option></select></div>
+<div class="ctl"><label for="th-a">a</label><input id="th-a" type="range" min="1" max="20" step="1" value="7"><output id="th-ao"></output></div>
+<div class="ctl"><label for="th-d">d or r</label><input id="th-d" type="range" min="0.5" max="9" step="0.5" value="4"><output id="th-do"></output></div>
+<div class="ctl"><label for="th-s">target</label><input id="th-s" type="range" min="50" max="3000" step="50" value="1000"><output id="th-so"></output></div>
+<div id="th-out" class="outs" aria-live="polite"></div></div>
+<div class="ex"><div class="exh">Example 19: counting terms</div>
+<p>How many terms does \(4+10+16+\cdots+100\) have, and what is the sum? The \(n\)th term is \(4+(n-1)6=100\), so \(n-1=16\) and \(n=17\). \(S_{17}=\tfrac{17}2(4+100)=884\).</p></div>
+<div class="ex"><div class="exh">Example 20: geometric threshold</div>
+<p>The GP with \(a=100\), \(r=0.9\). Find the least \(n\) so that \(S_n&gt;900\). \(S_n=1000(1-0.9^n)\). Then \(0.9^n&lt;0.1\), so \(n&gt;21.85\ldots\); trying values: \(S_{21}=890.58\) and \(S_{22}=901.52\). So \(n=22\).</p></div>
+<div class="ex"><div class="exh">Example 21: negative ratio</div>
+<p>\(8-4+2-1+\cdots\) has \(r=-\tfrac12\). The sum of the first 6 terms is \(\dfrac{8(1-(-\frac12)^6)}{1-(-\frac12)}=\dfrac{21}4=5.25\).</p></div>
+<div class="ex"><div class="exh">Example 22: money</div>
+<p>You save \$1000 in year 1 and each year 5% more than the year before. Total over 10 years: GP with \(a=1000\), \(r=1.05\). \(S_{10}=\dfrac{1000(1.05^{10}-1)}{0.05}=\$12\,577.89\), which is \$12 600 to 3 s.f.</p></div>
+</section>
+
+<section class="csec" id="inf">
+<h2>1.6.4 Sum to infinity</h2>
+<p>Add the terms of a GP forever. If the terms shrink fast enough, the running total settles on one number. That happens exactly when</p>
+<p style="text-align:center">\(|r|&lt;1\), that is \(-1&lt;r&lt;1\),</p>
+<p>and then</p>
+<p style="text-align:center">\(S_\infty=\dfrac{a}{1-r}\).</p>
+<p>Why: \(S_n=\dfrac{a(1-r^n)}{1-r}\), and when \(|r|&lt;1\) the power \(r^n\) tends to 0 as \(n\) grows. If \(|r|\ge1\) the terms do not shrink and there is no sum to infinity. The gap left over is \(S_\infty-S_n=\dfrac{ar^n}{1-r}\).</p>
+<div class="lab" data-tool="converge"><h3>Does it settle?</h3>
+<p class="sub">Change \(r\), then look at the running total. For \(|r|&lt;1\) it homes in on \(S_\infty\) (the dashed line). Choose how close you need to be and the tool finds the least number of terms.</p>
+<div class="ctl"><label for="cv-a">a</label><input id="cv-a" type="range" min="1" max="10" step="1" value="6"><output id="cv-ao"></output></div>
+<div class="ctl"><label for="cv-r">r</label><input id="cv-r" type="range" min="-1.5" max="1.5" step="0.05" value="0.6"><output id="cv-ro"></output></div>
+<div class="ctl"><label for="cv-e">gap below</label><select id="cv-e"><option value="0.1">0.1</option><option value="0.01" selected>0.01</option><option value="0.001">0.001</option></select></div>
+<svg id="cv-svg" viewBox="0 0 440 190" role="img" aria-label="Running total of a geometric series"></svg>
+<div id="cv-out" class="outs" aria-live="polite"></div></div>
+<div class="ex"><div class="exh">Example 23: the formula</div>
+<p>\(100+90+81+\cdots\) has \(r=0.9\): \(S_\infty=\dfrac{100}{0.1}=1000\). \(6-3+\tfrac32-\cdots\) has \(r=-\tfrac12\): \(S_\infty=\dfrac{6}{1.5}=4\).</p></div>
+<div class="ex"><div class="exh">Example 24: find \(r\) from \(S_\infty\)</div>
+<p>A GP has first term 6 and sum to infinity 9. \(\dfrac{6}{1-r}=9\), so \(1-r=\dfrac23\), \(r=\dfrac13\). The second term is \(6\times\dfrac13=2\).</p></div>
+<div class="ex"><div class="exh">Example 25: the range of \(x\)</div>
+<p>For what values of \(x\) does \(1+\dfrac{x-1}3+\left(\dfrac{x-1}3\right)^2+\cdots\) have a sum to infinity? \(r=\dfrac{x-1}3\) and \(|r|&lt;1\) means \(-3&lt;x-1&lt;3\), so \(-2&lt;x&lt;4\).</p></div>
+<div class="ex"><div class="exh">Example 26: the gap</div>
+<p>A bouncing ball dropped from 10 m rebounds to \(\tfrac35\) of its previous height each time. The total distance is the 10 m drop plus every rise and fall: \(10+2\times\dfrac{6}{1-\frac35}=10+30=40\) m. The rises form a GP with \(a=6\) and \(r=\tfrac35\), and each rise is followed by an equal fall, hence the factor 2.</p></div>
+</section>
+
+<section class="csec" id="recur">
+<h2>1.6.4 Recurring decimals</h2>
+<p>A recurring decimal is a GP in disguise. \(0.272727\ldots=0.27+0.0027+0.000027+\cdots\) has \(a=0.27\) and \(r=0.01\):</p>
+<p style="text-align:center">\(\dfrac{0.27}{1-0.01}=\dfrac{27}{99}=\dfrac3{11}\).</p>
+<p>If there are non-repeating digits first, as in \(0.4272727\ldots\), separate them: \(0.4+0.0272727\ldots\) and treat the repeating part as a GP.</p>
+<div class="lab" data-tool="recur"><h3>Recurring decimal to fraction</h3>
+<p class="sub">Type the digits that do not repeat (can be empty) and the digits that repeat. The tool uses the GP formula and then checks it by long division.</p>
+<div class="ctl"><label for="rd-p">non-repeating</label><input id="rd-p" type="text" value="4" size="6" maxlength="4"><label for="rd-b">repeating</label><input id="rd-b" type="text" value="27" size="6" maxlength="4"></div>
+<div id="rd-out" class="outs" aria-live="polite"></div></div>
+<div class="ex"><div class="exh">Example 27: with a non-repeating part</div>
+<p>\(0.4272727\ldots=\dfrac4{10}+\dfrac{3/11}{10}=\dfrac{4}{10}+\dfrac3{110}=\dfrac{47}{110}\).</p></div>
+</section>
+
+<section class="csec" id="worked">
+<h2>Worked chain</h2>
+<div class="ex"><div class="exh">Example 28: three numbers in GP</div>
+<p>Three numbers in geometric progression have sum 14 and product 64. Write them as \(\dfrac4r,\ 4,\ 4r\) after noting the middle number is 4 (since \(\dfrac ar\cdot a\cdot ar=a^3=64\)). Then \(\dfrac4r+4+4r=14\) gives \(2r^2-5r+2=0\), so \((2r-1)(r-2)=0\) and \(r=2\) or \(\tfrac12\). The numbers are 2, 4, 8 or 8, 4, 2.</p></div>
+<div class="ex"><div class="exh">Example 29: an AP whose terms form a GP</div>
+<p>The 2nd, 4th and 8th terms of an AP (with \(d\ne0\)) are in GP. Then \((a+3d)^2=(a+d)(a+7d)\), so \(2d^2-2ad=0\), giving \(a=d\). If the 2nd term is 6 then \(a=d=3\); the 20th term is \(3+19\times3=60\), and the GP \(6,12,24,\dots\) has \(S_5=186\).</p></div>
+<div class="ex"><div class="exh">Example 30: sum to infinity then a threshold</div>
+<p>A GP has first term 12 and sum to infinity 36. \(\dfrac{12}{1-r}=36\), so \(r=\dfrac23\). The 5th term is \(12\left(\dfrac23\right)^4=\dfrac{64}{27}=2.37\) (3 s.f.). The gap \(S_\infty-S_n=36\left(\dfrac23\right)^n\) is below 0.1 first when \(n=15\) (the gap is 0.1 or more for \(n=14\)).</p></div>
+</section>
+
+<section class="csec" id="traps">
+<h2>Exam traps</h2>
+<ul class="traps">
+<li><b>Power of the whole term.</b> In \((3-2x)^5\) the coefficient of \(x^2\) uses \((-2)^2=4\) and \(3^3\). Forgetting either power is the commonest binomial error.</li>
+<li><b>Wrong power of \(a\).</b> The power of \(a\) is \(n-r\), not \(r\), and not \(n\).</li>
+<li><b>Sign of a negative \(b\).</b> Odd powers give a minus, even powers a plus. \((-2)^3=-8\) but \(-2^3\) written carelessly may be read differently.</li>
+<li><b>Product of brackets.</b> Collect <em>every</em> pairing that gives the required power. Missing the second pairing is common.</li>
+<li><b>\(n\) versus \(n-1\).</b> \(u_n=a+(n-1)d\) and \(u_n=ar^{n-1}\): the \(n-1\) is not optional.</li>
+<li><b>Term versus sum.</b> If the question says "the 10th term" do not use \(S_{10}\).</li>
+<li><b>Sum to infinity without checking \(|r|&lt;1\).</b> For \(3+6+12+\cdots\) the formula would give \(-3\), which is nonsense. A sum to infinity does not exist when \(|r|\ge1\).</li>
+<li><b>"Least \(n\)" by rounding.</b> Show \(S_{n-1}\) and \(S_n\), or solve an inequality carefully (dividing by a number below 1 or taking logs of a fraction flips an inequality).</li>
+<li><b>Recurring decimal as \(\dfrac{45}{100}\).</b> \(0.4545\ldots\) is not \(0.45\). It is \(\dfrac{45}{99}=\dfrac5{11}\).</li>
+</ul>
+<div class="lab" data-tool="detective"><h3>Spot the mistake</h3>
+<p class="sub">Each solution has exactly one slip. Choose what went wrong, then see the corrected answer.</p>
+<div id="dt-case" class="note"></div>
+<div id="dt-opts" class="optlist"></div>
+<div class="row"><button class="btn g" id="dt-next">Next case</button><span id="dt-score" class="tag" role="status"></span></div>
+<div id="dt-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="practice">
+<h2>Practice</h2>
+<h3>Quick checks (multiple choice)</h3>
+<p class="sub">Choose an answer to see whether it is right. Your answers are counted for this chapter on the hub.</p>
+<div id="mcq"></div>
+<div id="mcq-score" class="note" role="status"></div>
+<h3>Structured questions</h3>
+<p class="sub">Original questions in the style of Paper 1. Write your own working first, then open each part. The M, A and B labels are this site's own convention, not an official mark scheme.</p>
+<div id="sqs"></div>
+</section>
+
+<section class="csec" id="cheat">
+<h2>Cheat sheet</h2>
+<div class="cheat">
+<ul>
+<li>\(\dbinom nr=\dfrac{n!}{r!(n-r)!}\); symmetry \(\dbinom nr=\dbinom n{n-r}\); row sums \(2^n\); \(0!=1\).</li>
+<li>\((a+b)^n=\sum\dbinom nr a^{n-r}b^r\): \(n+1\) terms; powers of \(a\) down, of \(b\) up, adding to \(n\). Put each part in brackets before powering.</li>
+<li>Term independent of \(x\): write the general term, make the power of \(x\) equal 0, solve for \(r\). Product of brackets: add every pairing.</li>
+<li>AP: \(u_n=a+(n-1)d\); \(S_n=\dfrac n2\bigl(2a+(n-1)d\bigr)=\dfrac n2(a+l)\); three terms \(a,b,c\) in AP if \(2b=a+c\).</li>
+<li>GP: \(u_n=ar^{n-1}\); \(S_n=\dfrac{a(1-r^n)}{1-r}\) \((r\ne1)\); three terms in GP if \(b^2=ac\).</li>
+<li>Sum to infinity: \(S_\infty=\dfrac a{1-r}\) only when \(|r|&lt;1\). Gap \(S_\infty-S_n=\dfrac{ar^n}{1-r}\).</li>
+<li>\(u_n=S_n-S_{n-1}\) for \(n\ge2\), and \(u_1=S_1\).</li>
+<li>Recurring decimal: first repeating block over \(10^k\) times \(\dfrac1{1-10^{-k}}\), i.e. block over \(99\ldots9\).</li>
+<li>Least \(n\): test values and show both neighbours. 3 s.f. unless exact.</li>
+</ul></div>
+<div class="row"><span id="bmslot"></span></div>
+</section>

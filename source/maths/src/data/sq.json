@@ -584,5 +584,135 @@
 "Triangle \\(OAB\\) is equilateral, so the chord is 6. Perimeter \\(=2\\pi+6=12.3\\) cm <b>(M1 A1)</b>."
 ]
 ]
+},
+{
+"ch": "se",
+"title": "A binomial product",
+"q": "This question is about the expansion of \\((2-x)^6\\) in ascending powers of \\(x\\).",
+"parts": [
+[
+"Find the first three terms.",
+3,
+"\\(\\dbinom60 2^6=64\\), \\(\\dbinom61 2^5(-x)=-192x\\), \\(\\dbinom62 2^4x^2=240x^2\\) <b>(B1 B1 B1)</b>. The expansion starts \\(64-192x+240x^2\\)."
+],
+[
+"Hence find, in terms of \\(k\\), the coefficient of \\(x^2\\) in the expansion of \\((1+kx)(2-x)^6\\).",
+2,
+"Two products give \\(x^2\\): \\(1\\times240x^2\\) and \\(kx\\times(-192x)\\) <b>(M1)</b>. Coefficient \\(=240-192k\\) <b>(A1)</b>."
+],
+[
+"Find the value of \\(k\\) for which this coefficient is zero.",
+2,
+"\\(240-192k=0\\) <b>(M1)</b>, so \\(k=\\dfrac{240}{192}=\\dfrac54\\) <b>(A1)</b>."
+],
+[
+"Using this value of \\(k\\), find the coefficient of \\(x^3\\) in the expansion of \\((1+kx)(2-x)^6\\).",
+3,
+"The \\(x^3\\) term of \\((2-x)^6\\) is \\(\\dbinom63 2^3(-x)^3=-160x^3\\) <b>(B1)</b>. Pairs: \\(1\\times(-160x^3)\\) and \\(kx\\times240x^2\\) <b>(M1)</b>. \\(-160+\\dfrac54\\times240=140\\) <b>(A1)</b>."
+]
+]
+},
+{
+"ch": "se",
+"title": "An arithmetic progression",
+"q": "An arithmetic progression has third term 17 and eighth term 42.",
+"parts": [
+[
+"Find the first term and the common difference.",
+4,
+"\\(a+2d=17\\) and \\(a+7d=42\\) <b>(B1 B1)</b>. Subtract: \\(5d=25\\) <b>(M1)</b>, so \\(d=5\\) and \\(a=7\\) <b>(A1)</b>."
+],
+[
+"Find the sum of the first 20 terms.",
+2,
+"\\(S_{20}=\\tfrac{20}{2}\\bigl(2\\times7+19\\times5\\bigr)=10\\times109=1090\\) <b>(M1 A1)</b>."
+],
+[
+"The sum of the first \\(n\\) terms exceeds 2000. Find the least possible value of \\(n\\).",
+4,
+"\\(S_n=\\dfrac n2\\bigl(14+5(n-1)\\bigr)=\\dfrac{n(5n+9)}{2}\\) <b>(M1)</b>. Solve \\(5n^2+9n-4000>0\\), or test values <b>(M1)</b>: \\(S_{27}=1944\\) and \\(S_{28}=2086\\) <b>(A1)</b>. So \\(n=28\\) <b>(A1)</b>. Both neighbouring values must be shown."
+]
+]
+},
+{
+"ch": "se",
+"title": "A geometric progression",
+"q": "A geometric progression has first term 27 and sum to infinity 40.5.",
+"parts": [
+[
+"Find the common ratio.",
+2,
+"\\(\\dfrac{27}{1-r}=40.5\\) <b>(M1)</b>, so \\(1-r=\\dfrac23\\) and \\(r=\\dfrac13\\) <b>(A1)</b>."
+],
+[
+"Find the fifth term.",
+2,
+"\\(u_5=27\\left(\\dfrac13\\right)^4=\\dfrac{27}{81}=\\dfrac13\\) <b>(M1 A1)</b>."
+],
+[
+"Find the sum of the first 6 terms, correct to 3 significant figures.",
+2,
+"\\(S_6=\\dfrac{27\\bigl(1-(1/3)^6\\bigr)}{1-\\frac13}=40.44\\ldots=40.4\\) <b>(M1 A1)</b>."
+],
+[
+"Find the least value of \\(n\\) for which the sum to infinity exceeds \\(S_n\\) by less than 0.01.",
+4,
+"\\(S_\\infty-S_n=40.5\\left(\\dfrac13\\right)^n\\) <b>(B1)</b>. Need \\(\\left(\\dfrac13\\right)^n<\\dfrac{0.01}{40.5}\\), that is \\(3^n>4050\\) <b>(M1)</b>. \\(3^7=2187\\) is too small and \\(3^8=6561\\) is big enough <b>(A1)</b>, so \\(n=8\\) <b>(A1)</b>."
+]
+]
+},
+{
+"ch": "se",
+"title": "Two progressions in one",
+"q": "The second, fourth and eighth terms of an arithmetic progression, in that order, are the first three terms of a geometric progression. The arithmetic progression has first term \\(a\\) and non-zero common difference \\(d\\).",
+"parts": [
+[
+"Show that \\(a=d\\).",
+4,
+"For three terms in geometric progression, \\(u_4^2=u_2u_8\\) <b>(M1)</b>: \\((a+3d)^2=(a+d)(a+7d)\\) <b>(M1)</b>. Expand: \\(a^2+6ad+9d^2=a^2+8ad+7d^2\\), so \\(2d^2-2ad=0\\), that is \\(d(d-a)=0\\) <b>(A1)</b>. Since \\(d\\ne0\\), \\(a=d\\) <b>(B1)</b>."
+],
+[
+"Given also that the second term of the arithmetic progression is 6, find its 20th term.",
+2,
+"\\(a+d=6\\) with \\(a=d\\) gives \\(a=d=3\\) <b>(M1)</b>. \\(u_{20}=3+19\\times3=60\\) <b>(A1)</b>."
+],
+[
+"Find the sum of the first 5 terms of the geometric progression.",
+3,
+"The terms are \\(6,12,24\\), so \\(r=2\\) <b>(B1)</b>. \\(S_5=\\dfrac{6(2^5-1)}{2-1}\\) <b>(M1)</b> \\(=186\\) <b>(A1)</b>."
+]
+]
+},
+{
+"ch": "se",
+"title": "Saving money",
+"q": "Ali saves \\$200 in the first month and increases the amount he saves by \\$15 each month. Bea saves \\$100 in the first month and increases the amount she saves by 8% each month.",
+"parts": [
+[
+"Find how much Ali saves in the 12th month.",
+2,
+"An arithmetic progression with \\(a=200\\), \\(d=15\\) <b>(M1)</b>: \\(200+11\\times15=\\$365\\) <b>(A1)</b>."
+],
+[
+"Find the total Ali saves in the first 12 months.",
+2,
+"\\(S_{12}=\\tfrac{12}{2}(400+11\\times15)=6\\times565=\\$3390\\) <b>(M1 A1)</b>."
+],
+[
+"Find how much Bea saves in the 12th month, correct to 3 significant figures.",
+2,
+"A geometric progression with \\(a=100\\), \\(r=1.08\\) <b>(M1)</b>: \\(100\\times1.08^{11}=233.16\\ldots=\\$233\\) <b>(A1)</b>."
+],
+[
+"Find the total Bea saves in the first 12 months, correct to 3 significant figures.",
+2,
+"\\(S_{12}=\\dfrac{100(1.08^{12}-1)}{0.08}=1897.7\\ldots=\\$1900\\) <b>(M1 A1)</b>."
+],
+[
+"State, with a reason, who has saved more in total after 12 months.",
+1,
+"Ali: \\(\\$3390>\\$1900\\). The geometric growth is slower at first; it overtakes later <b>(B1)</b>."
+]
+]
 }
 ]

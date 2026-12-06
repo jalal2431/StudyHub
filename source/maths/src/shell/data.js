@@ -41,6 +41,13 @@ const FORMULAS=[
 {ch:'cm',name:'Segment area',eq:'\\(\\tfrac12r^2(\\theta-\\sin\\theta)\\)',sym:'Sector area minus the area of the triangle ½r² sin θ.',units:'Area units',cond:'θ in radians. For θ > π the formula still works.',use:'Area between a chord and its arc.',mistake:'Adding the triangle instead of subtracting it.'},
 {ch:'cm',name:'Segment perimeter',eq:'\\(r\\theta+2r\\sin\\dfrac{\\theta}{2}\\)',sym:'The arc plus the chord.',units:'Length units',cond:'θ in radians.',use:'Perimeter of the region between a chord and its arc.',mistake:'Using two radii instead of the chord.'},
 {ch:'cm',name:'Area of a triangle',eq:'\\(\\tfrac12ab\\sin C\\)',sym:'a and b are two sides and C is the angle between them.',units:'Area units',cond:'C is the included angle.',use:'The triangle inside a sector or segment.',mistake:'Using an angle that is not between the two sides.'},
+{ch:'se',name:'Binomial expansion',eq:'\\((a+b)^n=\\sum_{r=0}^{n}\\dbinom nr a^{n-r}b^r\\)',sym:'n is a positive whole number; nCr = n!/(r!(n−r)!); the general term is nCr a^(n−r) b^r.',units:'None',cond:'n is a positive integer; n + 1 terms.',use:'Expanding a power of a bracket; picking out one coefficient or the term independent of x.',mistake:'Not powering the whole term, e.g. forgetting to square the 2 and the sign in (−2x)².'},
+{ch:'se',name:'nth term of an AP',eq:'\\(u_n=a+(n-1)d\\)',sym:'a first term, d common difference, n term number.',units:'Same as the terms',cond:'Constant difference between terms.',use:'Finding a particular term, or a and d from two given terms.',mistake:'Using n instead of n − 1.'},
+{ch:'se',name:'Sum of an AP',eq:'\\(S_n=\\dfrac n2\\bigl(2a+(n-1)d\\bigr)=\\dfrac n2(a+l)\\)',sym:'l is the last term.',units:'Same as the terms',cond:'AP.',use:'Adding the first n terms; finding the least n for a total.',mistake:'Confusing S_n (a sum) with u_n (one term), or forgetting the ½.'},
+{ch:'se',name:'nth term of a GP',eq:'\\(u_n=ar^{\\,n-1}\\)',sym:'a first term, r common ratio.',units:'Same as the terms',cond:'Constant ratio between terms.',use:'Finding a term, or r from two terms by dividing.',mistake:'Using r^n instead of r^(n−1).'},
+{ch:'se',name:'Sum of a GP',eq:'\\(S_n=\\dfrac{a(1-r^n)}{1-r}=\\dfrac{a(r^n-1)}{r-1}\\)',sym:'r is the common ratio.',units:'Same as the terms',cond:'r ≠ 1 (if r = 1, S_n = na).',use:'Adding the first n terms of a GP; compound growth totals.',mistake:'Dividing by r instead of by r − 1 (or 1 − r).'},
+{ch:'se',name:'Sum to infinity',eq:'\\(S_\\infty=\\dfrac a{1-r}\\)',sym:'a first term, r common ratio.',units:'Same as the terms',cond:'Only when |r| < 1.',use:'Total of a never-ending shrinking GP; recurring decimals; bouncing balls.',mistake:'Using it when |r| ≥ 1, where no sum exists.'},
+{ch:'se',name:'Term from the sum',eq:'\\(u_n=S_n-S_{n-1}\\ (n\\ge2),\\ u_1=S_1\\)',sym:'S_n is the sum of the first n terms.',units:'Same as the terms',cond:'n ≥ 2 for the difference; check u₁ separately.',use:'Finding the nth term when only S_n is given.',mistake:'Not checking that u₁ = S₁ fits the formula.'},
 ];
 const DEFS=[
 {ch:'q',term:'Completing the square',def:'Rewriting ax² + bx + c in the form a(x + p)² + q, where p and q are constants.',note:'The vertex of the graph is then (−p, q).'},
@@ -87,6 +94,13 @@ const DEFS=[
 {ch:'cm',term:'Subtend',def:'An arc subtends an angle at the centre when the radii to its end points form that angle.',note:'The angle subtended is θ = s/r.'},
 {ch:'cm',term:'Minor and major arc',def:'The shorter and the longer of the two arcs between two points on a circle.',note:'Angles greater than π radians belong to a major arc.'},
 {ch:'cm',term:'Full turn',def:'One complete rotation, 360° or 2π radians.',note:'A half-turn is 180° or π radians.'},
+{ch:'se',term:'Factorial',def:'n! is the product of the whole numbers from 1 to n, with 0! = 1.',note:'5! = 120.'},
+{ch:'se',term:'Binomial coefficient',def:'nCr = n!/(r!(n−r)!), the coefficient of a^(n−r) b^r in (a + b)^n.',note:'Symmetric: nCr = nC(n−r). Row n of Pascal\'s triangle.'},
+{ch:'se',term:'General term',def:'The term in the expansion of (a + b)^n that contains b^r: nCr a^(n−r) b^r.',note:'There are n + 1 terms.'},
+{ch:'se',term:'Arithmetic progression',def:'A sequence in which each term is found by adding the same number d, the common difference.',note:'Three terms a, b, c are in AP when 2b = a + c.'},
+{ch:'se',term:'Geometric progression',def:'A sequence in which each term is found by multiplying by the same number r, the common ratio.',note:'Three terms a, b, c are in GP when b² = ac.'},
+{ch:'se',term:'Series',def:'The sum of the terms of a sequence.',note:'S_n is the sum of the first n terms.'},
+{ch:'se',term:'Convergent series',def:'A series whose running total settles on a single value as more terms are added. A GP converges when |r| < 1.',note:'The value it settles on is the sum to infinity.'},
 ];
 const REARR={'Completed square form':'x = −b/2a ± √(…) comes from setting the bracket equal to a square root.','Vertex':'Line of symmetry: x = −b/2a.','Quadratic formula':'Derived by completing the square on ax² + bx + c = 0.','Discriminant':'Condition for equal roots: b² = 4ac.'};
 const SOURCES=[
