@@ -3268,3 +3268,46 @@ The six current map sequences have now been compared with the QP final questions
 3. Independently verify that every available AS component variant/session is included for each target year. Do not assume the current catalogue manifest is a complete Cambridge inventory. Investigate missing-looking component numbers such as 2026 Physics P3 /36 rather than guessing.
 4. Revisit 2026 O/N only when actual QP/MS files are released.
 5. Continue to preserve the current exact scope: Maths P1/P4 and Physics P1/P2/P3 for 2020–2026; CS 9618 P1/P2 for 2021–2026. No A2 expansion or unrelated tool development during this audit.
+
+
+# Follow-up checkpoint — 7 December 2026 (2021 CS source endpoints)
+
+## Confirmed main and deployment state
+
+- Main commit before this docs-only 2021 audit batch: `03b889c950cfb5c3f9f45488ef7ecde9d7baec14`.
+- PR #88 is merged and its GitHub Pages deployment and post-merge regression run both succeeded.
+- PR #89 is merged; GitHub Pages deployment run `47700922206` completed successfully for the PR #89 main commit.
+- No topical-map records changed in the 2021 endpoint audit.
+
+## 2021 CS 9618 P1/P2 source endpoint audit — completed
+
+- All six expected M/J/21 components (/11,/12,/13,/21,/22,/23) and all six O/N/21 components are present in the catalogue and current map.
+- All 12 QPs were checked through their final question-bearing page. The mapped last question matches each original paper.
+- All 12 exact matching MS covers were opened and checked: correct 9618 paper/component/session; maximum mark 75.
+- All six P2 insert files (M/J and O/N /21,/22,/23) were opened and their component/session identity checked.
+- M/J question totals: P1 /11=8, /12=8, /13=8; P2 /21=7, /22=8, /23=7. Total 46.
+- O/N question totals: P1 /11=8, /12=8, /13=8; P2 /21=6, /22=6, /23=6. Total 42.
+- **2021 total: 12 components, 88 question references.**
+- No mapping edits were necessary. Existing per-component tests already assert counts, sequential question numbers and QP source URLs for all 12 components.
+- New detailed evidence: `question-vault/2021-cs-source-endpoint-audit.md`.
+- `question-vault/2021-audit.md` has a new endpoint-reconciliation section.
+
+## Updated CS endpoint progress
+
+- 2021: 12/12 components source-endpoint checked; 88 references.
+- 2022: 12/12 components source-endpoint checked; 100 references (M/J 48 + O/N 52).
+- 2026 M/J: 6/6 components source-endpoint checked; 46 references.
+- 2023, 2024 and 2025 still require the same independent endpoint pass.
+- All-year external variant/session inventory check remains open. Existing component checks do not independently prove that catalogue inventory is exhaustive.
+
+## Current requested scope and counts remain unchanged
+
+- Mathematics 9709 P1/P4, 2020–2026; Physics 9702 P1/P2/P3, 2020–2026.
+- Computer Science 9618 P1/P2, 2021–2026 (exclude unreleased O/N/26).
+- Global map: 3,610 records (Maths 805; Physics 2,247; CS 558).
+- Requested current-syllabus scope: 3,573 records (Maths/Physics 3,052 + CS 9618 521). Legacy 9608 CS 2020's 37 records remain outside that scope.
+- Do not expand into A2 or unrelated features until this audit and inventory reconciliation are completed.
+
+## Next batch
+
+Continue CS 9618 2023 P1/P2 source-endpoint checks, but first verify the external component inventory for M/J and O/N and all available variants. Then compare each mapped last question with its exact QP and matching MS. Record source evidence before moving to 2024.
