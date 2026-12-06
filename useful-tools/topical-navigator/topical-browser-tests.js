@@ -43,7 +43,7 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-paper","p1");
   check((await page.locator("#tn-syllabus-count").textContent()).includes("8 syllabus topics"),"selected syllabus coverage count is visible");
   check(await page.locator(".tn-archive-card").count()>0,"ten-year paper catalogue populates full-paper archive");
-  check(await page.locator(".tn-result").count()===381,"default Maths P1 includes all mapped questions across the audited 2020–2026 variants, including the 2021 F/M /12 batch");
+  check(await page.locator(".tn-result").count()===415,"default Maths P1 includes all mapped questions across the audited 2020–2026 variants, including all three 2021 M/J variants");
   await page.selectOption("#tn-year","24");
   await page.selectOption("#tn-session","w");
   const onMathsP1Text=await page.locator("#tn-question-results").textContent();
@@ -808,6 +808,24 @@ await page.selectOption("#tn-subject","cs");
   const physicsP3FM21Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
   check(await page.locator(".tn-result").count()===2&&physicsP3FM21Text.includes("9702/33/F/M/21 Q1")&&physicsP3FM21Text.includes("9702/33/F/M/21 Q2"),"Physics P3 F/M 2021 exposes both practical tasks of /33");
   check(physicsP3FM21Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m21_qp_33.pdf"),"Physics P3 F/M 2021 opens exact /33 QP");
+
+
+  // 2021 M/J Maths P1: all three variants /11, /12, /13 (34 questions total).
+  await page.selectOption("#tn-subject","maths");
+  await page.selectOption("#tn-paper","p1");
+  await page.selectOption("#tn-year","21");
+  await page.selectOption("#tn-session","s");
+  const mathsP1MJ21Text=await page.locator("#tn-question-results").textContent();
+  const mathsP1MJ21Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  check(await page.locator(".tn-result").count()===34&&["11","12","13"].every(component=>mathsP1MJ21Text.includes("9709/"+component+"/M/J/21 Q1"))&&mathsP1MJ21Text.includes("9709/12/M/J/21 Q12"),"Maths P1 M/J 2021 exposes all 34 questions across /11, /12 and /13");
+  check(["11","12","13"].every(component=>mathsP1MJ21Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s21_qp_"+component+".pdf")),"all three Maths P1 M/J 2021 variants open their exact direct QPs");
+
+  // 2021 M/J Maths Mechanics: all three variants /41, /42, /43 (21 questions total).
+  await page.selectOption("#tn-paper","p4");
+  const mathsMechanicsMJ21Text=await page.locator("#tn-question-results").textContent();
+  const mathsMechanicsMJ21Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  check(await page.locator(".tn-result").count()===21&&["41","42","43"].every(component=>mathsMechanicsMJ21Text.includes("9709/"+component+"/M/J/21 Q1"))&&mathsMechanicsMJ21Text.includes("9709/41/M/J/21 Q7"),"Maths Mechanics M/J 2021 exposes all 21 questions across /41, /42 and /43");
+  check(["41","42","43"].every(component=>mathsMechanicsMJ21Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s21_qp_"+component+".pdf")),"all three Maths Mechanics M/J 2021 variants open their exact direct QPs");
 
   await page.click("#tn-reset");
   check(await page.locator("#tn-subject").inputValue()==="maths"&&await page.locator("#tn-paper").inputValue()==="p1"&&await page.locator("#tn-component").count()===0&&await page.locator("#tn-question-type").count()===0,"reset restores defaults and no redundant filters are rendered");
