@@ -253,6 +253,14 @@ PR #71 is merged. The 2021 M/J Physics set is complete across all 11 catalogue-l
 - 0/252 components are unmapped. Total mapped questions: 3,048 (Maths 803; Physics 2,245).
 - No duplicate question numbers and no internal numbering gaps: every component's map starts at Q1 and has a continuous sequence through its current highest mapped question.
 - Observed count distributions: Maths components 5–12; Physics P1 40 each, P2 5–8, P3 2 each. These are mapped counts, not a substitute for checking each QP's independently verified final question number.
-- A new regression guard ensures future changes cannot leave any of the 252 scoped catalogue components with zero mapped questions or internal numbering gaps.
+- PR #76 merged to main as `9d321310504df500ee380b00c933b01a987e4a97` after full regression/browser CI passed (run #47658764626). The new regression guard ensures future changes cannot leave any of the 252 scoped catalogue components with zero mapped questions, duplicate question numbers or internal numbering gaps.
 - Follow-up still required: independently verify the expected final question number for each of the 252 QPs. The structural audit alone cannot prove that no trailing question is missing.
 - 2020 M/J cancelled-series practice papers remain excluded from official-sitting totals; 2026 O/N remains pending publication.
+
+
+## PR #76 merge confirmation — catalogue-wide AS structural guard
+
+- PR #76 merged as `9d321310504df500ee380b00c933b01a987e4a97` after full CI passed (run #47658764626).
+- All 252 catalogue-listed AS components from 2020–2026 now have map references. Current AS map total remains 3,048 (Maths 803, Physics 2,245).
+- The merged test guards against zero-mapped components, duplicate question numbers and internal Q-number gaps.
+- A separate expected-final-question audit is still required to prove that every mapped component reaches the final question in its actual QP. Do not call this full per-question completeness yet.
