@@ -48,13 +48,13 @@ for(const rec of map){
  }
 }
 assert.deepEqual(missingPapers,[],"all mapped paper variants exist in the ten-year catalogue: "+missingPapers.join(", "));
-assert.equal(map.length,2149,"question map includes 2023 Physics references and six independently mapped 2022 Physics P1 variants");
+assert.equal(map.length,2171,"question map includes six 2022 Physics P1 variants and eleven 2022 P3 practical components");
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2").every(r=>r.mappingLevel==="chapter"),"Physics P1/P2 references are chapter-level AS theory mappings");
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p3").every(r=>r.mappingLevel==="topic"),"Physics P3 references use the existing practical-skill topic tree");
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"Maths P1 topic-level mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"CS P1 topic-level mappings are present");
 const countsBySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
-assert.deepEqual(countsBySubject,{physics:1342,maths:295,cs:512},"expanded question references include 240 new 2022 Physics P1 MCQs plus prior 2023 and P3 references");
+assert.deepEqual(countsBySubject,{physics:1364,maths:295,cs:512},"expanded question references include 240 new 2022 Physics P1 MCQs and 44 2022/2023 P3 practical questions");
 assert.ok(map.some(r=>r.subject==="maths"&&r.year==="23"&&r.component==="12"),"Maths 2023 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.year==="23"&&r.component==="12"),"CS 2023 Paper 12 topic mappings are present");
 const mj22Counts={"11":6,"12":9,"13":8,"21":8,"22":8,"23":9};
@@ -825,7 +825,7 @@ for(const [sk,papersForSubject] of Object.entries(paperIds)){
  }
 }
 const bySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
-assert.equal(bySubject.physics,1342,"Physics map total includes 240 new 2022 Physics P1 MCQs plus prior 2023 and P3 references");
+assert.equal(bySubject.physics,1364,"Physics map total includes 240 new 2022 Physics P1 MCQs and 44 2022/2023 P3 practical questions");
 const physicsP2_2024=[["s","21",7],["s","22",7],["s","23",6],["w","21",7],["w","22",6],["w","23",7]];
 for(const [session,component,count] of physicsP2_2024){
  const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="24"&&r.session===session&&r.component===component);
@@ -905,6 +905,17 @@ for(const [session,component] of physicsP3_2023){
 }
 const physicsP3_2023_all=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.code==="9702"&&r.year==="23");
 assert.equal(physicsP3_2023_all.length,22,"all eleven available 2023 Physics P3 components have 22 mapped practical questions");
+
+const physicsP3_2022=[["m","33"],["s","31"],["s","32"],["s","33"],["s","34"],["s","35"],["w","31"],["w","33"],["w","34"],["w","35"],["w","36"]];
+for(const [session,component] of physicsP3_2022){
+ const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.code==="9702"&&r.year==="22"&&r.session===session&&r.component===component);
+ assert.equal(rows.length,2,"9702/"+component+"/"+session+"/22 P3 has both practical questions mapped");
+ assert.deepEqual(rows.map(r=>Number(r.question)).sort((a,b)=>a-b),[1,2],"9702/"+component+"/"+session+"/22 P3 question numbers are complete");
+ assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.topicIds.includes("9702-p3-1.1")&&r.topicIds.length>=7&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_"+session+"22_qp_"+component+".pdf"),"9702/"+component+"/"+session+"/22 P3 uses practical-skill topics and exact direct QP source");
+}
+const physicsP3_2022_all=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.code==="9702"&&r.year==="22");
+assert.equal(physicsP3_2022_all.length,22,"all eleven available 2022 Physics P3 components have 22 mapped practical questions");
+
 
 
 for(const component of ["11","12","13"]){
