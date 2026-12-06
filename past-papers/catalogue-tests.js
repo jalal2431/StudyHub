@@ -18,7 +18,7 @@ for (const paper of papers) {
   if (paper.subject === 'cs' && Number(paper.year) < 21) assert.equal(paper.code, '9608', 'pre-2021 Computer Science uses legacy code');
   if (paper.subject === 'cs' && Number(paper.year) >= 21) assert.equal(paper.code, '9618', '2021 onward Computer Science uses current code');
   assert.match(paper.year, /^\d{2}$/, 'two-digit year');
-  assert.ok(['16','17','18','19','20','21','22','23','24','25'].includes(paper.year), 'indexed years are in the expanded multi-year set');
+  assert.ok(['16','17','18','19','20','21','22','23','24','25','26'].includes(paper.year), 'indexed years are in the expanded multi-year set');
   assert.ok(['s','w','m'].includes(paper.session), 'indexed session is a listed exam series');
   assert.match(paper.component, /^\d{2}$/, 'two-digit component');
   const dynamicLegacyPaper = paper.code === '9608' && paper.year === '20' && paper.session === 'w' && ['11','12','13','21','22','23'].includes(paper.component);
@@ -106,6 +106,15 @@ assert.ok(mj22CS.every(p => p.qp.includes('/2022-jun/qp-') && p.ms.includes('/20
 assert.ok(papers.some(p => p.subject === 'cs' && p.year === '23' && p.session === 'w' && p.component === '33'), 'Computer Science 2023 October/November is indexed');
 assert.ok(papers.some(p => p.subject === 'cs' && p.year === '24' && p.session === 'w' && p.component === '43'), 'Computer Science 2024 October/November is indexed');
 assert.ok(papers.some(p => p.subject === 'cs' && p.year === '25' && p.session === 'w' && p.component === '43'), 'Computer Science 2025 October/November is indexed');
+const csMJ26 = papers.filter(p => p.subject === 'cs' && p.code === '9618' && p.year === '26' && p.session === 's');
+assert.equal(csMJ26.length, 12, 'all twelve 9618 May/June 2026 components are indexed');
+assert.equal(csMJ26.map(p => p.component).sort().join(','), '11,12,13,21,22,23,31,32,33,41,42,43', '2026 Computer Science catalogue includes all four papers and all three variants');
+assert.ok(csMJ26.every(p => p.source === 'PapaCambridge' && p.qp.endsWith('/9618_s26_qp_'+p.component+'.pdf') && p.ms.endsWith('/9618_s26_ms_'+p.component+'.pdf')), 'all 2026 CS components use matching direct QP/MS PDFs');
+for (const component of ['21','22','23']) {
+ const paper = csMJ26.find(p => p.component === component);
+ assert.ok(paper && paper.insert && paper.insert.endsWith('/9618_s26_in_'+component+'.pdf'), '2026 CS Paper 2 component '+component+' has its matching insert PDF');
+}
+
 assert.ok(papers.some(p => p.subject === 'cs' && p.year === '21' && p.session === 'w' && p.component === '42'), 'Computer Science 2021 October/November is indexed');
 assert.ok(papers.some(p => p.subject === 'maths' && p.year === '20' && p.session === 'w' && p.component === '63'), 'Maths 2020 October/November is indexed');
 assert.ok(papers.some(p => p.subject === 'physics' && p.year === '20' && p.session === 'w' && p.component === '36'), 'Physics 2020 October/November practical variant is indexed');
@@ -127,4 +136,4 @@ assert.ok(htmlScriptHasCacheBust(), 'page cache-busts the updated catalogue scri
 assert.ok(!papers.some(p => p.year === '27'), 'unlisted future year 2027 is not fabricated');
 assert.ok(!fs.readFileSync('past-papers/index.html', 'utf8').includes('data-resource='), 'global resource type selector is removed');
 assert.ok(source.includes('These Computer Science papers use the retired Cambridge 9608 syllabus'), 'legacy syllabus disclaimer is rendered after old-code searches');
-console.log('Past-paper catalogue tests passed: ' + papers.length + ' direct PDF component records checked (1010 PapaCambridge, 6 verified Dynamic Papers legacy overrides, 6 verified AskZ 9618 M/J 2022 direct files).');
+console.log('Past-paper catalogue tests passed: ' + papers.length + ' direct PDF component records checked (1022 PapaCambridge, 6 verified Dynamic Papers legacy overrides, 6 verified AskZ 9618 M/J 2022 direct files).');

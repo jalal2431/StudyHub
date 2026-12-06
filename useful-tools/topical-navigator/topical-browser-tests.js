@@ -597,6 +597,23 @@ await page.selectOption("#tn-subject","cs");
   check(await page.locator(".tn-result").count()===48&&mathsP4_2022Components.every(([session,component,count])=>mathsP4_2022Text.includes("9709/"+component+"/"+(session==="m"?"F/M":session==="s"?"M/J":"O/N")+"/22 Q1")&&mathsP4_2022Text.includes("9709/"+component+"/"+(session==="m"?"F/M":session==="s"?"M/J":"O/N")+"/22 Q"+count)),"Maths 2022 M1 exposes all 48 questions across seven catalogue components");
   check(mathsP4_2022Components.every(([session,component])=>mathsP4_2022Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_"+session+"22_qp_"+component+".pdf")),"all seven Maths 9709 2022 M1 variants open their exact direct question papers");
 
+  await page.selectOption("#tn-subject","cs");
+  await page.selectOption("#tn-paper","p1");
+  await page.selectOption("#tn-year","26");
+  await page.selectOption("#tn-session","s");
+  const csP1_2026Text=await page.locator("#tn-question-results").textContent();
+  const csP1_2026Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  const csP1_2026Components=[["11",7],["12",8],["13",8]];
+  check(await page.locator(".tn-result").count()===23&&csP1_2026Components.every(([component,count])=>csP1_2026Text.includes("9618/"+component+"/M/J/26 Q1")&&csP1_2026Text.includes("9618/"+component+"/M/J/26 Q"+count)),"CS 2026 M/J Paper 1 exposes all 23 questions across variants 11, 12 and 13");
+  check(csP1_2026Components.every(([component])=>csP1_2026Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s26_qp_"+component+".pdf")),"all three CS 2026 Paper 1 variants open their exact direct question papers");
+
+  await page.selectOption("#tn-paper","p2");
+  const csP2_2026Text=await page.locator("#tn-question-results").textContent();
+  const csP2_2026Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  const csP2_2026Components=[["21",9],["22",6],["23",8]];
+  check(await page.locator(".tn-result").count()===23&&csP2_2026Components.every(([component,count])=>csP2_2026Text.includes("9618/"+component+"/M/J/26 Q1")&&csP2_2026Text.includes("9618/"+component+"/M/J/26 Q"+count)),"CS 2026 M/J Paper 2 exposes all 23 questions across variants 21, 22 and 23");
+  check(csP2_2026Components.every(([component])=>csP2_2026Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s26_qp_"+component+".pdf")),"all three CS 2026 Paper 2 variants open their exact direct question papers");
+
   await page.click("#tn-reset");
   check(await page.locator("#tn-subject").inputValue()==="maths"&&await page.locator("#tn-paper").inputValue()==="p1"&&await page.locator("#tn-component").count()===0&&await page.locator("#tn-question-type").count()===0,"reset restores defaults and no redundant filters are rendered");
   check(errors.length===0,"no navigator runtime errors: "+errors.join("; "));

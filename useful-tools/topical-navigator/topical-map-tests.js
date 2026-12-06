@@ -48,13 +48,13 @@ for(const rec of map){
  }
 }
 assert.deepEqual(missingPapers,[],"all mapped paper variants exist in the ten-year catalogue: "+missingPapers.join(", "));
-assert.equal(map.length,2342,"question map includes 2022 Physics and AS Mathematics P1/M1 coverage plus existing 2023–2025 references");
+assert.equal(map.length,2388,"question map includes 2022 Physics/Maths and 2026 9618 AS coverage plus existing references");
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2").every(r=>r.mappingLevel==="chapter"),"Physics P1/P2 references are chapter-level AS theory mappings");
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p3").every(r=>r.mappingLevel==="topic"),"Physics P3 references use the existing practical-skill topic tree");
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"Maths P1 topic-level mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"CS P1 topic-level mappings are present");
 const countsBySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
-assert.deepEqual(countsBySubject,{physics:1411,maths:419,cs:512},"expanded question references include 124 new 2022 AS Mathematics P1/M1 questions and prior Physics references");
+assert.deepEqual(countsBySubject,{physics:1411,maths:419,cs:558},"expanded question references include 46 new 2026 9618 AS questions");
 assert.ok(map.some(r=>r.subject==="maths"&&r.year==="23"&&r.component==="12"),"Maths 2023 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.year==="23"&&r.component==="12"),"CS 2023 Paper 12 topic mappings are present");
 const mj22Counts={"11":6,"12":9,"13":8,"21":8,"22":8,"23":9};
@@ -607,7 +607,7 @@ const csON11=map.filter(r=>r.subject==="cs"&&r.paperId==="p1"&&r.year==="25"&&r.
 assert.ok(csON11.find(r=>r.question==="8").topicIds.includes("9618-p1-7.1"),"O/N 9618/11 Q8 covers ethics and ownership");
 assert.ok(csON11.find(r=>r.question==="10").topicIds.includes("9618-p1-3.1"),"O/N 9618/11 Q10 covers hardware/output devices");
 
-assert.deepEqual(Array.from(new Set(map.map(r=>r.year))).sort(),["20","21","22","23","24","25"],"question map includes only years with matching paper files in the existing catalogue");
+assert.deepEqual(Array.from(new Set(map.map(r=>r.year))).sort(),["20","21","22","23","24","25","26"],"question map includes only years with matching paper files in the existing catalogue");
 assert.ok(map.some(r=>r.component==="23")&&map.some(r=>r.component==="21")&&map.some(r=>r.component==="22"),"map includes all available Paper 2 variants");
 assert.ok(map.some(r=>r.component==="12"&&r.year==="25"&&r.session==="s"),"map includes verified Paper 1 multiple-choice questions");
 
@@ -893,7 +893,7 @@ assert.equal(fm24p1.length,11,"9709/12 F/M/24 has all eleven questions mapped");
 assert.deepEqual(fm24p1.map(r=>Number(r.question)).sort((a,b)=>a-b),Array.from({length:11},(_,i)=>i+1),"9709/12 F/M/24 question numbers are complete and sequential");
 assert.ok(fm24p1.every(r=>r.mappingLevel==="topic"&&r.topicIds.length>0&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m24_qp_12.pdf"),"9709/12 F/M/24 uses topic-level mappings and exact direct QP source");
 
-assert.equal(bySubject.cs,512,"Computer Science map total includes the 48 mapped 9618 M/J 2022 questions");
+assert.equal(bySubject.cs,558,"Computer Science map total includes 46 new 2026 M/J AS questions");
 const physicsP2_2023=[["m","22",7],["s","21",7],["s","22",7],["s","23",7],["w","21",7],["w","22",7],["w","23",8]];
 for(const [session,component,count] of physicsP2_2023){
  const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="23"&&r.session===session&&r.component===component);
@@ -1020,6 +1020,16 @@ for(const [session,component,count] of physicsP2_2022){
 }
 const physicsP2_2022_all=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="22"&&["21","22","23"].includes(r.component));
 assert.equal(physicsP2_2022_all.length,47,"all seven 2022 Physics P2 components have 47 mapped structured questions");
+
+const csMJ26=[["p1","11",7],["p1","12",8],["p1","13",8],["p2","21",9],["p2","22",6],["p2","23",8]];
+for(const [paper,component,count] of csMJ26){
+ const rows=map.filter(r=>r.subject==="cs"&&r.paperId===paper&&r.code==="9618"&&r.year==="26"&&r.session==="s"&&r.component===component);
+ assert.equal(rows.length,count,"9618/"+component+"/M/J/26 has all "+count+" questions mapped");
+ assert.deepEqual(rows.map(r=>Number(r.question)).sort((a,b)=>a-b),Array.from({length:count},(_,i)=>i+1),"9618/"+component+"/M/J/26 question numbers are complete and sequential");
+ assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.topicIds.length>0&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s26_qp_"+component+".pdf"),"9618/"+component+"/M/J/26 uses valid topic IDs and its exact direct QP source");
+}
+assert.equal(map.filter(r=>r.subject==="cs"&&r.code==="9618"&&r.year==="26"&&r.session==="s").length,46,"all six 2026 M/J AS CS components have 46 mapped questions");
+
 
 
 
