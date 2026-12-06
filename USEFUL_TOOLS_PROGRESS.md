@@ -2473,3 +2473,12 @@ This section supersedes earlier historical notes in this file that still describ
 - Current catalogue count after merge: 1,022 component records (1,010 PapaCambridge, 6 verified Dynamic Papers legacy overrides, 6 verified AskZ 9618 M/J 2022 direct files). The question map was not changed in this catalogue-only batch; mapping 2022 Physics variants remains a follow-up.
 - GitHub Pages build and deployment workflow `47628546188` completed successfully for progress-ledger commit `afaee2aaf301463c84620a4ed37ad4217c1d7cdd`, which includes the merged catalogue commit `a991cf723a0cd5f0f1627e5db4589bf781b1915f`. The public Past Paper Finder route rendered successfully in a live browser read; full interactive filter verification remains covered by CI rather than claimed from that page read.
 - Next: continue the 2022 question-map audit across Physics, Maths and 9618 Computer Science, using verified papers and session inventories. Preserve the 2024/2025 maps and existing 9608 historical coverage.
+
+
+## 2022 Physics Paper 1 M/J and O/N variants mapped — 6 December 2026
+
+- Added all 240 question references across 9702/11, /12 and /13 in both May/June and October/November 2022. Each of the six 40-question variants has its own independently classified chapter sequence.
+- Printed QP covers confirm the matching 2022 session and Paper 1 Multiple Choice format; matching MS covers were checked for the available components. Paperstreak per-question topic inventories were used only as a cross-check, with chapter assignments made against the printed paper and the existing 11 AS Physics chapters.
+- Added map tests for complete sequential Q1–Q40 coverage, non-empty chapter IDs and exact direct QP sources for all six components. Added browser checks for all 240 results and all six direct links. Updated total reference and subject counts.
+- Work is staged on vault/2022-physics-p1-mj; full regression and browser validation pending. Expected totals after merge: 2,149 mapped questions — Physics 1,342, Maths 295, CS 512; Full Paper Finder catalogue remains 1,022 components.
+- Next: audit 2022 Physics Paper 2 and practical Paper 3, then continue the 2022 Maths and 9618 CS map gaps. Preserve existing 2024/2025 maps and the historical 9608 boundary.

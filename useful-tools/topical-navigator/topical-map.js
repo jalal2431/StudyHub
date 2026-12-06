@@ -1612,6 +1612,28 @@ addTopics("physics","p3","9702","23","w","36","https://pastpapers.papacambridge.
  {question:2,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]}
 ]);
 
+// 2022 Physics Paper 1 — May/June and October/November, all three variants.
+// Each sequence was independently classified from its printed QP; Paperstreak
+// question-topic inventories were used as a secondary cross-check only.
+addChapterTopics("22","s","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s22_qp_11.pdf",[
+ [1],[1],[1],[1],[2],[2],[3],[3],[3],[3],[4],[4],[4],[4],[4],[5],[5],[5],[6],[6],[7],[7],[7],[7],[7],[8],[8],[8],[8],[8],[9],[9],[9],[9],[10],[10],[10],[11],[11],[11]
+]);
+addChapterTopics("22","s","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s22_qp_12.pdf",[
+ [1],[1],[1],[1],[2],[2],[3],[3],[3],[3],[4],[4],[6],[4],[4],[5],[5],[5],[6],[6],[7],[7],[7],[7],[7],[8],[8],[8],[8],[8],[9],[9],[10],[9],[10],[10],[10],[11],[11],[11]
+]);
+addChapterTopics("22","s","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s22_qp_13.pdf",[
+ [1],[1],[1],[1],[1],[2],[2],[3],[3],[3],[3],[4],[4],[4],[4],[4],[5],[5],[5],[6],[6],[7],[7],[7],[7],[7],[8],[8],[8],[8],[8],[9],[9],[9],[9],[10],[10],[10],[11],[11]
+]);
+addChapterTopics("22","w","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w22_qp_11.pdf",[
+ [1],[9],[1],[1],[2],[2],[3],[3],[3],[3],[4],[4],[4],[4],[4],[6],[5],[5],[6],[6],[7],[7],[7],[7],[7],[8],[8],[8],[8],[8],[9],[9],[9],[10],[10],[10],[10],[11],[11],[11]
+]);
+addChapterTopics("22","w","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w22_qp_12.pdf",[
+ [1],[1],[1],[1],[2],[2],[2],[3],[3],[3],[3],[4],[4],[4],[4],[4],[5],[5],[5],[6],[6],[7],[7],[7],[7],[8],[8],[8],[8],[8],[9],[9],[9],[9],[10],[10],[10],[11],[11],[11]
+]);
+addChapterTopics("22","w","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w22_qp_13.pdf",[
+ [5],[1],[1],[1],[2],[2],[3],[3],[3],[3],[4],[4],[4],[4],[4],[5],[5],[5],[6],[6],[7],[7],[7],[7],[8],[8],[8],[8],[8],[9],[10],[9],[9],[10],[10],[10],[10],[11],[11],[11]
+]);
+
 var api={version:1,records:records};
 root.StudyHubTopicalQuestionMap=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
