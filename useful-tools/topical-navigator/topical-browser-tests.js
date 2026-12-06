@@ -230,7 +230,7 @@ const server=http.createServer((req,res)=>{
   check(await page.locator("#tn-chapter option").count()===4,"Physics Paper 3 exposes its practical syllabus chapters");
   check((await page.locator("#tn-archive-results").textContent()).includes("9702/33")&&!((await page.locator("#tn-archive-results").textContent()).includes("9702/22")),"Paper 3 archive contains practical papers only");
   const initialP3Matches=await page.locator(".tn-result").allTextContents();
-  check(initialP3Matches.length>0&&initialP3Matches.every(text=>text.includes("9702/3")&&/\/(?:24|25) Q[12]/.test(text)),"Paper 3 initial matches contain only verified 2024–2025 practical question references");
+  check(initialP3Matches.length>0&&initialP3Matches.every(text=>text.includes("9702/3")&&/\/(?:23|24|25) Q[12]/.test(text)),"Paper 3 initial matches contain only verified 2023–2025 practical question references");
   await page.selectOption("#tn-paper","p2");
   await page.selectOption("#tn-chapter","physics-as-1");
   await page.selectOption("#tn-topic","9702-as-1.1");
@@ -542,6 +542,16 @@ await page.selectOption("#tn-subject","cs");
   const physics23MjLinks=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
   check(await page.locator(".tn-result").count()===120&&["11","12","13"].every(component=>physics23MjText.includes("9702/"+component+"/M/J/23 Q1")&&physics23MjText.includes("9702/"+component+"/M/J/23 Q40")),"Physics 2023 M/J Paper 1 exposes all 120 questions across variants 11, 12 and 13");
   check(["11","12","13"].every(component=>physics23MjLinks.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_"+component+".pdf")),"all three Physics 9702 M/J/23 P1 variants open their matching direct question papers");
+
+  await page.selectOption("#tn-subject","physics");
+  await page.selectOption("#tn-paper","p3");
+  await page.selectOption("#tn-year","23");
+  await page.selectOption("#tn-session","all");
+  const physicsP3_2023Text=await page.locator("#tn-question-results").textContent();
+  const physicsP3_2023Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  const physicsP3_2023Components=[["m","33"],["s","31"],["s","32"],["s","33"],["s","34"],["s","35"],["w","31"],["w","33"],["w","34"],["w","35"],["w","36"]];
+  check(await page.locator(".tn-result").count()===22&&physicsP3_2023Components.every(([session,component])=>physicsP3_2023Text.includes("9702/"+component+"/"+(session==="m"?"F/M":session==="s"?"M/J":"O/N")+"/23 Q1")&&physicsP3_2023Text.includes("9702/"+component+"/"+(session==="m"?"F/M":session==="s"?"M/J":"O/N")+"/23 Q2")),"Physics 2023 Paper 3 exposes both practical questions across all eleven catalogue components");
+  check(physicsP3_2023Components.every(([session,component])=>physicsP3_2023Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_"+session+"23_qp_"+component+".pdf")),"all eleven Physics 9702 2023 P3 components open their exact direct question papers");
 
   await page.click("#tn-reset");
   check(await page.locator("#tn-subject").inputValue()==="maths"&&await page.locator("#tn-paper").inputValue()==="p1"&&await page.locator("#tn-component").count()===0&&await page.locator("#tn-question-type").count()===0,"reset restores defaults and no redundant filters are rendered");
