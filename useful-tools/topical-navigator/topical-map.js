@@ -114,7 +114,7 @@ addTopics("maths","p1","9709","25","w","12","https://pastpapers.papacambridge.co
  {question:9,topicIds:["9709-p1-1.7","9709-p1-1.2"]},
  {question:10,topicIds:["9709-p1-1.3","9709-p1-1.4"]}
 ]);
-addTopics("maths","p1","9709","24","s","12","https://paperstreak.com/past/9709_s24_12",[
+addTopics("maths","p1","9709","24","s","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_qp_12.pdf",[
  {question:1,topicIds:["9709-p1-1.6"]},
  {question:2,topicIds:["9709-p1-1.2"]},
  {question:3,topicIds:["9709-p1-1.5"]},
@@ -126,6 +126,33 @@ addTopics("maths","p1","9709","24","s","12","https://paperstreak.com/past/9709_s
  {question:9,topicIds:["9709-p1-1.7","9709-p1-1.8"]},
  {question:10,topicIds:["9709-p1-1.3","9709-p1-1.7"]}
 ]);
+addTopics("maths","p1","9709","24","s","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_qp_11.pdf",[
+ {question:1,topicIds:["9709-p1-1.1"]},
+ {question:2,topicIds:["9709-p1-1.2","9709-p1-1.5"]},
+ {question:3,topicIds:["9709-p1-1.6"]},
+ {question:4,topicIds:["9709-p1-1.7"]},
+ {question:5,topicIds:["9709-p1-1.5"]},
+ {question:6,topicIds:["9709-p1-1.2"]},
+ {question:7,topicIds:["9709-p1-1.4"]},
+ {question:8,topicIds:["9709-p1-1.6"]},
+ {question:9,topicIds:["9709-p1-1.8"]},
+ {question:10,topicIds:["9709-p1-1.3"]},
+ {question:11,topicIds:["9709-p1-1.7"]}
+]);
+addTopics("maths","p1","9709","24","s","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_qp_13.pdf",[
+ {question:1,topicIds:["9709-p1-1.6"]},
+ {question:2,topicIds:["9709-p1-1.5","9709-p1-1.2"]},
+ {question:3,topicIds:["9709-p1-1.4"]},
+ {question:4,topicIds:["9709-p1-1.5"]},
+ {question:5,topicIds:["9709-p1-1.7"]},
+ {question:6,topicIds:["9709-p1-1.8"]},
+ {question:7,topicIds:["9709-p1-1.6"]},
+ {question:8,topicIds:["9709-p1-1.3"]},
+ {question:9,topicIds:["9709-p1-1.7"]},
+ {question:10,topicIds:["9709-p1-1.6"]},
+ {question:11,topicIds:["9709-p1-1.1"]}
+]);
+
 addTopics("maths","p1","9709","23","s","12","https://paperstreak.com/past/9709_s23_12",[
  {question:1,topicIds:["9709-p1-1.8"]},
  {question:2,topicIds:["9709-p1-1.6"]},
