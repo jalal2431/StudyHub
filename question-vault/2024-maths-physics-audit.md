@@ -113,3 +113,11 @@ Scope: 9709 Mathematics P1/P4, followed by 9702 Physics P1/P2/P3. Do not duplica
 - Eleven questions mapped sequentially: arithmetic progression; trigonometric equation; binomial expansion; trigonometric equation; graph transformations; geometric progression; circular measure; completing the square; curve intersections and area by integration; circle geometry; differentiation and stationary points.
 
 - With 9709/11 O/N/24, the full verified 2024 O/N P1 set is /11, /12, /13 (32 questions). No /15 component is listed in the independent archive, so none was added.
+
+
+## 2024 Maths P1 completion — 6 December 2026
+
+- PR #39 merged as `b7422be160a9fca38c5bdcf84850c60ebfc347f8`; Useful Tools run `47586761228` passed all 16 steps.
+- O/N 2024 Paper 1 is now complete for the three verified components: 9709/11 (11 questions), /12 (10 questions), /13 (11 questions), 32 total. No /15 exists in the verified inventory.
+- Together with F/M /12 and M/J /11,/12,/13, 2024 P1 is mapped for all seven verified components, 75 questions total. Existing M/J /12 was re-sourced in place.
+- Current totals: 1,324 overall, Maths 252 / Physics 560 / CS 512.
