@@ -527,6 +527,8 @@ await page.selectOption("#tn-subject","cs");
 
 
   await page.selectOption("#tn-subject","physics");
+  await page.selectOption("#tn-year","21");
+  await page.selectOption("#tn-session","w");
   await page.selectOption("#tn-paper","p1");
   await page.selectOption("#tn-year","23");
   await page.selectOption("#tn-session","w");
