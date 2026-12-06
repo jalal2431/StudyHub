@@ -2400,3 +2400,13 @@ This section supersedes earlier historical notes in this file that still describ
 - Public archive search corroborates that O/N 2023 has matching QP and MS files for 9702/11, /12 and /13. The session inventory is also listed at https://www.papersdaddy.com/cambridge/a-level/physics-9702/2023-oct-nov and https://azpastpapers.com/past-papers/cie/asa-level/physics-9702/2023/.
 - Important limitation: the previous Paperstreak research still lacks full per-question topic inventories for O/N /11 and /13. The AIDE aggregate summary does not close this gap. Do not append mappings until each QP is inspected question-by-question, chapter IDs are checked against the syllabus, and the exact matching MS/QP covers are confirmed.
 - Next: finish inspecting 9702_w23_qp_11 (Q21–Q40), verify its matching MS cover, and build a 40-question chapter-level mapping from the actual questions. Then repeat independently for /13. Keep /12's existing mapping and do not duplicate it. Run map and browser tests only after adding complete, source-verified component batches.
+
+
+### 9702/11 O/N/23 paper-pair verification — 6 December 2026
+
+- Completed inspection of all 40 questions in the 9702/11 O/N/23 QP. The printed QP cover identifies Physics Paper 1 Multiple Choice, 9702/11, October/November 2023, 40 marks. The question sequence spans measurements, mechanics, moments, fluids, work/energy, deformation, waves/superposition, electricity/circuits and particle physics.
+- Opened the matching 9702/11 O/N/23 MS text/PDF. Its printed cover confirms the same syllabus/component/session and a maximum mark of 40; the answer key runs sequentially from Q1 to Q40. This verifies the paper pair and numbering, not the final topic map.
+- QP inspection source: https://xtrapapers.co/papers/caie/as-and-a-level/physics-9702/2023-oct-nov/9702_w23_qp_11.pdf/raw
+- Matching MS inspection source: https://dynamicpapers.com/paper/2015/09/9702_w23_ms_11/
+- No StudyHub question-map records were changed in this verification step. Before adding the 40 records, cross-check the proposed chapter assignments against the existing 9702 AS chapter tree and its syllabus descriptions; do not rely on aggregate topic counts alone.
+- Next: add and test the 40-question /11 mapping with exact direct QP URL, then repeat the same complete QP/MS and topic audit for /13. The existing /12 map must remain unchanged.
