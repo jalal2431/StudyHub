@@ -121,3 +121,27 @@ Scope: 9709 Mathematics P1/P4, followed by 9702 Physics P1/P2/P3. Do not duplica
 - O/N 2024 Paper 1 is now complete for the three verified components: 9709/11 (11 questions), /12 (10 questions), /13 (11 questions), 32 total. No /15 exists in the verified inventory.
 - Together with F/M /12 and M/J /11,/12,/13, 2024 P1 is mapped for all seven verified components, 75 questions total. Existing M/J /12 was re-sourced in place.
 - Current totals: 1,324 overall, Maths 252 / Physics 560 / CS 512.
+
+
+## 9709 Maths P4 2024 — first verified batch
+
+### 9709/42 F/M/24
+- QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m24_qp_42.pdf
+- MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m24_ms_42.pdf
+- Both covers confirm Paper 4 Mechanics, February/March 2024, maximum 50 marks.
+- Seven questions mapped: displacement-time graph; vertical projection; crate pulled up rough plane with power; coplanar force equilibrium; velocity function and acceleration; car/trailer on an incline using Newton's laws and work-energy; two particles on a rough incline with collision/coalescence.
+
+### 9709/41 M/J/24
+- QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_qp_41.pdf
+- MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_ms_41.pdf
+- Both covers confirm Paper 4 Mechanics, May/June 2024, maximum 50 marks.
+- Seven questions mapped: car velocity-time motion; force equilibrium; train work-energy up a hill; car/trailer acceleration and tension; bobsled motion with friction; velocity function and distance; vertical collision and subsequent motion.
+
+### 9709/43 M/J/24
+- QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_qp_43.pdf
+- MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_ms_43.pdf
+- Both covers confirm Paper 4 Mechanics, May/June 2024, maximum 50 marks.
+- Seven questions mapped: particle collision; particle in force equilibrium; constant-acceleration car; velocity function; van/trailer on a hill; cyclist power; particle moving over smooth/rough track sections.
+
+### Existing 9709/42 M/J/24
+- Existing seven question mappings were retained; the PaperStreak landing-page source was replaced with the exact direct QP PDF. No duplicate question IDs were created.
