@@ -995,12 +995,12 @@ assert.equal(physicsP1_2022_all.length,240,"all six 2022 M/J and O/N Physics P1 
 
 const physicsP2_2022=[["m","22",7],["s","21",7],["s","22",7],["s","23",7],["w","21",6],["w","22",7],["w","23",6]];
 for(const [session,component,count] of physicsP2_2022){
- const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p2"&&r.code==="9702"&&r.year==="22"&&r.session===session&&r.component===component);
+ const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="22"&&r.session===session&&r.component===component);
  assert.equal(rows.length,count,"9702/"+component+"/"+session+"/22 has all "+count+" structured questions mapped");
  assert.deepEqual(rows.map(r=>Number(r.question)).sort((a,b)=>a-b),Array.from({length:count},(_,i)=>i+1),"9702/"+component+"/"+session+"/22 question numbers are complete and sequential");
  assert.ok(rows.every(r=>r.mappingLevel==="chapter"&&r.chapterIds.length>0&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_"+session+"22_qp_"+component+".pdf"),"9702/"+component+"/"+session+"/22 uses chapter-level mappings and its exact direct QP source");
 }
-const physicsP2_2022_all=map.filter(r=>r.subject==="physics"&&r.paperId==="p2"&&r.code==="9702"&&r.year==="22");
+const physicsP2_2022_all=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="22"&&["21","22","23"].includes(r.component));
 assert.equal(physicsP2_2022_all.length,47,"all seven 2022 Physics P2 components have 47 mapped structured questions");
 
 
