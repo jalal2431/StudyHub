@@ -1129,7 +1129,9 @@ addTopics("cs","p1","9618","23","w","11","https://pastpapers.papacambridge.com/d
  {question:5,topicIds:["9618-p1-4.1"]},
  {question:6,topicIds:["9618-p1-5.1","9618-p1-5.2"]},
  {question:7,topicIds:["9618-p1-3.1"]},
- {question:8,topicIds:["9618-p1-4.1","9618-p1-4.2","9618-p1-4.3"]}
+ {question:8,topicIds:["9618-p1-4.1","9618-p1-4.2","9618-p1-4.3"]},
+ // Q9 covers feedback in control systems and embedded systems.
+ {question:9,topicIds:["9618-p1-3.1"]}
 ]);
 addTopics("cs","p1","9618","23","w","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_qp_12.pdf",[
  {question:1,topicIds:["9618-p1-3.1","9618-p1-3.2"]},
