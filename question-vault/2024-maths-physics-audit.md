@@ -92,3 +92,24 @@ Scope: 9709 Mathematics P1/P4, followed by 9702 Physics P1/P2/P3. Do not duplica
 ### 9709/12 F/M/24 — merged
 - PR #38 merged as `32f76ca5125c7fda363e784e9a58f40c6e57bc7f`; Useful Tools run `47586536724` passed all 16 steps.
 - All 11 questions mapped to existing P1 syllabus topics, with exact QP source and matching MS verified.
+
+
+### 9709/11 O/N/24
+- QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_qp_11.pdf
+- MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_ms_11.pdf
+- Both covers confirm Mathematics 9709/11, Paper 1 Pure Mathematics 1, October/November 2024, maximum 75 marks.
+- Eleven questions mapped sequentially to existing syllabus topics: binomial expansion; stationary point; circular measure; quadratic/function intersection; differentiation; circle geometry; tangent and area by integration; trigonometry; decreasing function; arithmetic/geometric series; quadratic function range and inverse transformations.
+- Added 11 topic-level references with exact direct QP source.
+
+
+### 9709/12 O/N/24
+- QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_qp_12.pdf
+- MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_ms_12.pdf
+- Ten questions mapped sequentially: trigonometric graph; arithmetic progression; differentiation by chord gradient; binomial expansion; inverse functions; circular measure; completing the square and area by integration; circle geometry; curve/line intersections; normal to a curve and monotonicity.
+
+### 9709/13 O/N/24
+- QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_qp_13.pdf
+- MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_ms_13.pdf
+- Eleven questions mapped sequentially: arithmetic progression; trigonometric equation; binomial expansion; trigonometric equation; graph transformations; geometric progression; circular measure; completing the square; curve intersections and area by integration; circle geometry; differentiation and stationary points.
+
+- With 9709/11 O/N/24, the full verified 2024 O/N P1 set is /11, /12, /13 (32 questions). No /15 component is listed in the independent archive, so none was added.
