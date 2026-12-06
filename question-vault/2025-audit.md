@@ -1,7 +1,7 @@
 # Question Vault — 2025 Coverage Audit
 
-Status: **in progress**  
-Working branch: `vault/2025-yearly-expansion`  
+Status: **completed — 2025 paper mapping reconciled and merged to main**  
+Evidence archive preserved from branch `vault/2025-yearly-expansion`; the branch itself is stale and is not to be merged wholesale.  
 Scope: Cambridge AS components requested for StudyHub — 9709 Maths P1/P4, 9702 Physics P1/P2/P3, and 9618 Computer Science P1/P2.
 
 ## Rules for adding a question reference
@@ -801,3 +801,14 @@ The existing catalogue generates deterministic PapaCambridge PDF filenames. Exis
 - Added eight topic-level references using existing 9618 Paper 2 syllabus IDs: Q1 library routines, subroutines, function headers and expressions; Q2 stepwise refinement, arrays and text files; Q3 stack ADT and record return type; Q4 parsing delimited strings into arrays; Q5 CASE tracing and loop logic; Q6 check-digit testing and validation; Q7 state-transition diagrams and structure charts; Q8 library-loan records, searching, archiving and file design.
 - No question wording or mark-scheme answers were copied into StudyHub.
 - Regression tests assert all eight question numbers, exact QP source, representative topic assignments and updated map totals. Browser acceptance now expects all 24 O/N Paper 2 questions across /21, /22 and /23 and checks the stack ADT filter.
+
+
+## Final preservation note — 6 December 2026
+
+This file is retained as the detailed evidence archive for the 2025 Maths, Physics and Computer Science mapping work. The older per-batch totals and branch SHAs above are historical snapshots; use the current root `USEFUL_TOOLS_PROGRESS.md` checkpoint and the live `topical-map.js` / tests for authoritative present-day counts.
+
+- The 2025 audit scope is complete for the mapped AS components recorded above.
+- A direct comparison of `vault/2025-yearly-expansion` with current `main` found no unique `addTopics` component batches on the old branch: every parsed branch batch key already exists on main. The old branch is 192 commits ahead and 67 behind, so do not merge it wholesale. Its mapping work is already represented on main; this audit document is preserved separately.
+- Current main after the 9618 M/J 2022 batch: 1,259 total mapped question references (Physics 560, Maths 187, CS 512); 971 catalogue component records. Current 9618 AS coverage is 475 questions across 60 component batches, 2021–2025.
+- PR #35 Mechanics selector fix and PR #36 9618 M/J 2022 AS batch are merged and validated. See the latest `USEFUL_TOOLS_PROGRESS.md`.
+- Next mapping scope is 2024 Maths 9709 and Physics 9702. Do not redo 2025 components marked complete above.
