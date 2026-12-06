@@ -2722,3 +2722,15 @@ This section supersedes earlier historical notes in this file that still describ
 - Important syllabus-model finding: the Cambridge 2019–2021 9702 syllabus explicitly includes **Electric fields** and **Particle and nuclear physics** in AS content. These topics are not represented in the current 2022–2027 AS Workload Manager chapter tree (where electric fields moved to A2 and particle physics is represented differently). Do not force-map these legacy AS questions into unrelated current chapters. Add a clearly labelled 2019–2021 legacy AS topic taxonomy or a separate legacy paper tree before mapping the 2020 cancelled papers.
 - The source audit has been researched but not added to production catalogue/map. Branch as/2020-june-practice-only-all-variants was created from main for the next implementation, but has no commits yet.
 - Main after PR #68 and ledger reconciliation: 41c2f5fb3c1e62528eaeb6b2bfdf9a8702e96fc5; map remains 2,973 (Physics 1,809; Maths 606; CS 558). Main regression run #47651017905 passed and Pages deployment run #47651048257 succeeded.
+
+
+### 2021 February/March AS batch — branch validation
+
+- Prepared all five catalogue-listed Pakistan-first AS variants: Maths 9709/12 P1 (11 questions) and /42 Mechanics (7); Physics 9702/12 P1 (40 MCQs), /22 P2 (7 structured questions) and /33 P3 (2 practical tasks).
+- Exact QP/MS files were opened and checked for subject, component, session and maximum marks. Note: the 9702/22 mark-scheme PDF has a generic 9702/COMP cover designation; the exact /22 MS URL and seven-question Paper 2 content were independently cross-checked against Paperstreak's component record.
+- Question topics mapped from the actual paper and question-level inventories. Maths P1 /12 topics were checked against the full question-by-question ExamPilot inventory; Mechanics /42 against Exam Science; Physics P1 /12 against Exam Science's full 40-row topic list; Physics P2 /22 against Paperstreak's per-question topic inventory; P3 both tasks inspected from the actual QP/MS.
+- Corrected the Physics AS Workload Manager topic tree while doing historical mapping: added missing current AS topic 9.3 Resistance and resistivity, plus explicit legacy AS 2019–2021 topics 9.4 Electric fields and field lines and 9.5 Uniform electric fields. The 2019–2021 syllabus includes electric fields in AS; these are labelled legacy to avoid implying they are in the current syllabus.
+- Added 67 references (Maths 18; Physics 49), sequential-question/topic-set/source assertions, Workload Manager structure assertions, and browser acceptance for all five components.
+- Static branch validation: 3,040 unique references (Physics 1,858; Maths 624; CS 558), zero duplicate keys, zero invalid topic IDs, all four updated test files parse.
+- Source audit: question-vault/2021-feb-march-as-audit.md. Branch as/2021-feb-march-all-variants; PR/CI/merge pending. Do not count these 67 references as live until CI passes and the PR merges.
+- Next official series after this batch: 2021 May/June, then 2021 October/November; keep all listed variants and AS-only scope.

@@ -135,3 +135,12 @@ The Cambridge 9702 syllabus for examination in 2019–2021 explicitly lists **El
 - Question-count inventory: verified as listed above.
 - Catalogue practiceOnly metadata, visible cancelled-series badge/notice, legacy AS taxonomy, question-level mappings and regression/browser tests: not yet implemented.
 - No production catalogue or map changes have been made for June 2020.
+
+
+## 2021 February/March AS coverage — PR #69 pending
+
+- Maths 9709/12 P1: 11 questions; Maths 9709/42 Mechanics: 7 questions.
+- Physics 9702/12 P1: 40 MCQs; 9702/22 P2: 7 questions; 9702/33 P3: 2 practical tasks.
+- Total: 67 question/task references across all five catalogue-listed components.
+- Added three Physics AS topic-tree entries: 9.3 Resistance and resistivity (current AS), 9.4 Electric fields and field lines (legacy AS 2019–2021), and 9.5 Uniform electric fields (legacy AS 2019–2021). The old syllabus includes electric fields in AS; the two legacy topics are explicitly labelled.
+- Static branch totals: 3,040 unique references (Physics 1,858; Maths 624; CS 558); no duplicate question keys or invalid topic IDs. Regression/browser tests pending PR checks.

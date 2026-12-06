@@ -87,6 +87,8 @@ async function until(fn,ms=7000){const start=Date.now();while(Date.now()-start<m
   check(await page.evaluate(id=>JSON.parse(localStorage.getItem("studyhub-workload-v1")).progress[id]._updatedAt.coverage>0,topic),"topic change records a merge timestamp");
 
   await page.selectOption("#wl-subject","physics");
+  await page.selectOption("#wl-paper","p1-p2");
+  check(await page.locator("[data-topic-row]").count()===34,"Physics theory syllabus shows all 34 topics, including resistance/resistivity and clearly labelled 2019–2021 legacy electric-field topics");
   await page.selectOption("#wl-paper","p3");
   check(await page.locator("[data-topic-row]").count()===11,"subject and paper filters show Physics practical topics");
 

@@ -77,7 +77,10 @@ var data={
      ]},
      {id:"physics-as-9",code:"9",title:"Electricity",topics:[
       {id:"9702-as-9.1",code:"9.1",title:"Electric current"},
-      {id:"9702-as-9.2",code:"9.2",title:"Potential difference and power"}
+      {id:"9702-as-9.2",code:"9.2",title:"Potential difference and power"},
+      {id:"9702-as-9.3",code:"9.3",title:"Resistance and resistivity"},
+      {id:"9702-as-9.4",code:"9.4",title:"Electric fields and field lines (legacy AS 2019–2021)"},
+      {id:"9702-as-9.5",code:"9.5",title:"Uniform electric fields (legacy AS 2019–2021)"}
      ]},
      {id:"physics-as-10",code:"10",title:"D.C. circuits",topics:[
       {id:"9702-as-10.1",code:"10.1",title:"Practical circuits"},
