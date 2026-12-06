@@ -860,7 +860,6 @@ await page.selectOption("#tn-subject","cs");
   await page.selectOption("#tn-year","21");
   await page.selectOption("#tn-session","w");
   await page.selectOption("#tn-chapter","all");
-  await page.selectOption("#tn-topic","all");
   const mathsP1ON21Text=await page.locator("#tn-question-results").textContent();
   const mathsP1ON21Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
   check(await page.locator(".tn-result").count()===32&&["11","12","13"].every(component=>mathsP1ON21Text.includes("9709/"+component+"/O/N/21 Q1")),"Maths P1 O/N 2021 exposes all 32 questions across /11, /12 and /13");
