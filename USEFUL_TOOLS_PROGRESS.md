@@ -2658,6 +2658,9 @@ This section supersedes earlier historical notes in this file that still describ
 - Added 56 question references, sequential question-number checks, exact topic-set assertions, exact QP-source checks and browser acceptance for all six variants and their direct QP links.
 - Static validation on branch: 2,812 unique references (Physics 1,655; Maths 599; CS 558), no duplicate keys and no invalid Workload Manager topic IDs.
 - Source audit: `question-vault/2020-october-maths-audit.md`. Overall gap audit updated to reflect this six-component batch.
-- This is branch `as/2020-october-maths-all-variants`; PR/CI/merge pending. Do not count these 56 references as live until regression/browser checks pass and the PR is merged.
-- After merge, the original 67 mapped-zero components should reduce by six more (to 58). This batch closes all six catalogue-listed 2020 O/N Maths AS components; it does not close 2020 O/N Physics or the separate cancelled June 2020 practice-paper inventory.
+- PR #66 merged to `main` as `a41e5b80a85c55a7705821f33ce29e2ff185cbc6` after the full Useful Tools regression/browser workflow passed (run #47649907050). The 56 references are now in `main`.
+- Post-merge, the original 67 mapped-zero components are reduced by nine total (three from PR #65 and six from PR #66), leaving 58 within the original catalogue comparison. This batch closes all six catalogue-listed 2020 O/N Maths AS components; it does not close 2020 O/N Physics or the separate cancelled June 2020 practice-paper inventory.
 - AS-only priority remains in force. Do not return to A2 work.
+
+
+- Latest verified main checkpoint after PR #66: map 2,812 records (Physics 1,655; Maths 599; CS 558). The 2020 O/N Maths six-variant set is now in main; full 2020 O/N Physics and remaining Maths gaps still need mapping.
