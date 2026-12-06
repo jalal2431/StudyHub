@@ -1,6 +1,6 @@
 # 9618 Computer Science — 2024 component audit
 
-Scope: existing 2024 Computer Science Paper 1 and Paper 2 topical mappings in StudyHub. This is a partial audit, not a claim that every 2024 session/variant is mapped.
+Scope: 2024 Cambridge 9618 current-syllabus AS Paper 1 and Paper 2 across both May/June and October/November. All twelve components (P1 /11–/13 and P2 /21–/23 in each session) are now mapped and have completed independent QP/MS endpoint review; see the final reconciliation section and the dedicated source-endpoint audit.
 
 ## Verified components
 
@@ -37,14 +37,9 @@ Scope: existing 2024 Computer Science Paper 1 and Paper 2 topical mappings in St
 - Question coverage: Q1 programming constructs, expressions and identifier documentation; Q2 flowchart algorithms and nested loops; Q3 record structures and arrays; Q4 input/selection and right-angle testing algorithm; Q5 syntax, logic and run-time error identification; Q6 string processing and fixed-width text-file sample storage; Q7 decomposition and state-transition modelling; Q8 staged file processing, comments and whitespace removal.
 - No question wording or mark-scheme answers copied into StudyHub.
 
-## Remaining 2024 coverage to investigate
+## Historical coverage notes (superseded)
 
-The current map contains only the two May/June components listed above. The following component families are not currently represented by a 2024 CS entry in `topical-map.js`; verify that each paper exists in the official catalogue before adding it:
-
-- Paper 1: all O/N variants /11, /12 and /13 have now been mapped.
-- Paper 2: O/N variants /21, /22 and /23.
-
-Do not infer availability from the numbering pattern. For each candidate, locate and inspect its exact QP and matching MS, plus an insert for Paper 2 when one is supplied.
+The chronological entries below preserve the earlier staged mapping record. Their interim statements about remaining components are historical. The completed status is recorded at the end of this file and in `2024-cs-source-endpoint-audit.md`.
 
 
 ## Additional May/June 2024 Paper 1 variants
@@ -130,3 +125,14 @@ The 2024 Computer Science Paper 1 O/N coverage is now /11 (8), /12 (9), /13 (9) 
 - Added eight topic-level mappings with exact QP source. No question wording or mark-scheme answers copied.
 
 The 2024 CS Paper 2 O/N coverage is now /21 (8), /22 (8), /23 (8) = **24 questions**. Together with M/J/24, all six Paper 2 components for 2024 now have 48 mapped questions. Combined 2024 CS coverage across both papers is **97 question references**.
+
+
+## Final source-endpoint reconciliation — 7 December 2026
+
+The independent component inventory check confirms the six 9618 AS components in both June and November 2024. Cambridge's official grade-threshold tables list P1 /11,/12,/13 and P2 /21,/22,/23, each with a 75-mark maximum, in both sessions. The exact QP/MS files are present in StudyHub for all twelve components, and the six Paper 2 inserts have matching cover identities.
+
+All twelve QPs were inspected through their final substantive question; the matching MS covers and final question sections were checked. Every mapped sequence matches the source endpoint. This includes M/J/24 9618/11, where Q7 appears on printed page 15 and Q8 continues on printed page 16; the matching MS also ends with Q8(a)/(b). O/N/24 9618/13 likewise includes Q9 after Q8, and the matching MS contains Q9(a)–Q9(d).
+
+**The complete 2024 total is 12 components and 97 question references**: M/J 47 (P1 23, P2 24) and O/N 50 (P1 26, P2 24). No topic-map data changes were needed. The per-component assertions already verify the individual counts, question sequences and exact QP sources; a new year-level aggregate assertion now protects the 97-record total.
+
+See [the dedicated 2024 CS source-endpoint audit](2024-cs-source-endpoint-audit.md) for the twelve-component QP/MS/insert crosswalk.
