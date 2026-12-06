@@ -1047,6 +1047,68 @@ addTopics("cs","p2","9618","22","w","23","https://pastpapers.papacambridge.com/d
 ]);
 
 
+// 2022 May/June — current 9618 AS session. QP/MS and Paper 2 inserts verified.
+addTopics("cs","p1","9618","22","s","11","https://files.askzbot.com/papers/cie/9618/2022-jun/qp-11.pdf",[
+ {question:1,topicIds:["9618-p1-1.1"]},
+ {question:2,topicIds:["9618-p1-3.1","9618-p1-3.2"]},
+ {question:3,topicIds:["9618-p1-6.1"]},
+ {question:4,topicIds:["9618-p1-8.1","9618-p1-8.2","9618-p1-8.3"]},
+ {question:5,topicIds:["9618-p1-5.2","9618-p1-7.1"]},
+ {question:6,topicIds:["9618-p1-4.1","9618-p1-4.2","9618-p1-4.3"]}
+]);
+addTopics("cs","p1","9618","22","s","12","https://files.askzbot.com/papers/cie/9618/2022-jun/qp-12.pdf",[
+ {question:1,topicIds:["9618-p1-1.2a","9618-p1-1.3"]},
+ {question:2,topicIds:["9618-p1-3.1"]},
+ {question:3,topicIds:["9618-p1-1.1","9618-p1-4.3"]},
+ {question:4,topicIds:["9618-p1-6.1"]},
+ {question:5,topicIds:["9618-p1-8.1","9618-p1-8.2","9618-p1-8.3"]},
+ {question:6,topicIds:["9618-p1-5.2"]},
+ {question:7,topicIds:["9618-p1-3.2"]},
+ {question:8,topicIds:["9618-p1-3.1"]},
+ {question:9,topicIds:["9618-p1-2.1"]}
+]);
+addTopics("cs","p1","9618","22","s","13","https://files.askzbot.com/papers/cie/9618/2022-jun/qp-13.pdf",[
+ {question:1,topicIds:["9618-p1-1.1","9618-p1-1.3"]},
+ {question:2,topicIds:["9618-p1-4.1"]},
+ {question:3,topicIds:["9618-p1-4.1","9618-p1-4.2","9618-p1-4.3"]},
+ {question:4,topicIds:["9618-p1-5.1"]},
+ {question:5,topicIds:["9618-p1-6.1","9618-p1-6.2"]},
+ {question:6,topicIds:["9618-p1-8.1","9618-p1-8.2","9618-p1-8.3"]},
+ {question:7,topicIds:["9618-p1-3.2"]},
+ {question:8,topicIds:["9618-p1-2.1"]}
+]);
+addTopics("cs","p2","9618","22","s","21","https://files.askzbot.com/papers/cie/9618/2022-jun/qp-21.pdf",[
+ {question:1,topicIds:["9618-p2-9.1","9618-p2-9.2","9618-p2-10.1","9618-p2-11.1","9618-p2-11.2"]},
+ {question:2,topicIds:["9618-p2-9.2","9618-p2-12.2"]},
+ {question:3,topicIds:["9618-p2-12.2"]},
+ {question:4,topicIds:["9618-p2-10.4"]},
+ {question:5,topicIds:["9618-p2-10.3","9618-p2-9.2"]},
+ {question:6,topicIds:["9618-p2-11.2"]},
+ {question:7,topicIds:["9618-p2-11.1","9618-p2-11.2"]},
+ {question:8,topicIds:["9618-p2-10.2","9618-p2-11.1","9618-p2-11.2","9618-p2-11.3","9618-p2-12.2"]}
+]);
+addTopics("cs","p2","9618","22","s","22","https://files.askzbot.com/papers/cie/9618/2022-jun/qp-22.pdf",[
+ {question:1,topicIds:["9618-p2-11.1","9618-p2-11.2","9618-p2-12.1","9618-p2-12.3"]},
+ {question:2,topicIds:["9618-p2-9.2"]},
+ {question:3,topicIds:["9618-p2-12.2"]},
+ {question:4,topicIds:["9618-p2-10.3","9618-p2-11.1"]},
+ {question:5,topicIds:["9618-p2-11.2"]},
+ {question:6,topicIds:["9618-p2-11.1","9618-p2-11.2","9618-p2-11.3"]},
+ {question:7,topicIds:["9618-p2-11.1","9618-p2-11.2","9618-p2-12.3"]},
+ {question:8,topicIds:["9618-p2-10.2","9618-p2-11.1","9618-p2-11.2","9618-p2-11.3"]}
+]);
+addTopics("cs","p2","9618","22","s","23","https://files.askzbot.com/papers/cie/9618/2022-jun/qp-23.pdf",[
+ {question:1,topicIds:["9618-p2-11.1","9618-p2-11.2"]},
+ {question:2,topicIds:["9618-p2-12.3"]},
+ {question:3,topicIds:["9618-p2-12.2"]},
+ {question:4,topicIds:["9618-p2-12.3"]},
+ {question:5,topicIds:["9618-p2-10.1","9618-p2-10.2","9618-p2-11.1"]},
+ {question:6,topicIds:["9618-p2-11.2"]},
+ {question:7,topicIds:["9618-p2-10.2","9618-p2-10.3","9618-p2-11.2"]},
+ {question:8,topicIds:["9618-p2-12.1"]},
+ {question:9,topicIds:["9618-p2-10.2","9618-p2-11.1","9618-p2-11.2","9618-p2-11.3"]}
+]);
+
 addTopics("cs","p1","9618","21","s","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_qp_11.pdf",[
  {question:1,topicIds:["9618-p1-1.1","9618-p1-1.2a","9618-p1-1.3","9618-p1-7.1"]},
  {question:2,topicIds:["9618-p1-5.1"]},

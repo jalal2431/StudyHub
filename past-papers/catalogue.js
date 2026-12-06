@@ -12,6 +12,23 @@ if (typeof window !== 'undefined') window.StudyHubPaperSubjects = SUBJECTS;
 // below use separately verified Dynamic Papers direct PDFs because those legacy files are unavailable at the primary URL.
 const PAPACAMBRIDGE_BASE='https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/';
 const DIRECT_FILE_OVERRIDES={"9608_w20_qp_11.pdf":"https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_qp_11.pdf","9608_w20_ms_11.pdf":"https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_ms_11.pdf","9608_w20_qp_12.pdf":"https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_qp_12.pdf","9608_w20_ms_12.pdf":"https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_ms_12.pdf","9608_w20_qp_13.pdf":"https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_qp_13.pdf","9608_w20_ms_13.pdf":"https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_ms_13.pdf","9608_w20_qp_21.pdf":"https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_qp_21.pdf","9608_w20_ms_21.pdf":"https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_ms_21.pdf","9608_w20_pm_21.pdf":"https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_pm_21.pdf","9608_w20_qp_22.pdf":"https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_qp_22.pdf","9608_w20_ms_22.pdf":"https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_ms_22.pdf","9608_w20_pm_22.pdf":"https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_pm_22.pdf?dl=1","9608_w20_qp_23.pdf":"https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_qp_23.pdf","9608_w20_ms_23.pdf":"https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_ms_23.pdf","9608_w20_pm_23.pdf":"https://dynamicpapers.com/wp-content/uploads/2015/09/9608_w20_pm_23.pdf"};
+const ASKZ_FILE_OVERRIDES={
+ "9618_s22_qp_11.pdf":"https://files.askzbot.com/papers/cie/9618/2022-jun/qp-11.pdf",
+ "9618_s22_ms_11.pdf":"https://files.askzbot.com/papers/cie/9618/2022-jun/ms-11.pdf",
+ "9618_s22_qp_12.pdf":"https://files.askzbot.com/papers/cie/9618/2022-jun/qp-12.pdf",
+ "9618_s22_ms_12.pdf":"https://files.askzbot.com/papers/cie/9618/2022-jun/ms-12.pdf",
+ "9618_s22_qp_13.pdf":"https://files.askzbot.com/papers/cie/9618/2022-jun/qp-13.pdf",
+ "9618_s22_ms_13.pdf":"https://files.askzbot.com/papers/cie/9618/2022-jun/ms-13.pdf",
+ "9618_s22_qp_21.pdf":"https://files.askzbot.com/papers/cie/9618/2022-jun/qp-21.pdf",
+ "9618_s22_ms_21.pdf":"https://files.askzbot.com/papers/cie/9618/2022-jun/ms-21.pdf",
+ "9618_s22_in_21.pdf":"https://files.askzbot.com/papers/cie/9618/2022-jun/in-21.pdf",
+ "9618_s22_qp_22.pdf":"https://files.askzbot.com/papers/cie/9618/2022-jun/qp-22.pdf",
+ "9618_s22_ms_22.pdf":"https://files.askzbot.com/papers/cie/9618/2022-jun/ms-22.pdf",
+ "9618_s22_in_22.pdf":"https://files.askzbot.com/papers/cie/9618/2022-jun/in-22.pdf",
+ "9618_s22_qp_23.pdf":"https://files.askzbot.com/papers/cie/9618/2022-jun/qp-23.pdf",
+ "9618_s22_ms_23.pdf":"https://files.askzbot.com/papers/cie/9618/2022-jun/ms-23.pdf",
+ "9618_s22_in_23.pdf":"https://files.askzbot.com/papers/cie/9618/2022-jun/in-23.pdf"
+};
 const MANIFESTS=[
  {subject:'maths',code:'9709',year:'24',session:'s',components:['11','12','13','21','22','23','31','32','33','41','42','43','51','52','53','61','62','63'],resources:['qp','ms']},
  {subject:'maths',code:'9709',year:'23',session:'s',components:['11','12','13','21','22','23','31','32','33','41','42','43','51','52','53','61','62','63'],resources:['qp','ms']},
@@ -35,6 +52,7 @@ const MANIFESTS=[
  {subject:'physics',code:'9702',year:'21',session:'w',components:['11','12','13','21','22','23','31','33','34','35','36','41','42','43','51','52','53'],resources:['qp','ms']},
  {subject:'cs',code:'9618',year:'21',session:'s',components:['11','12','13','21','22','23','31','32','33','41','42','43'],resources:['qp','ms'],inserts:['21','22','23']},
  {subject:'cs',code:'9618',year:'22',session:'w',components:['11','12','13','21','22','23','31','32','33','41','42','43'],resources:['qp','ms'],inserts:['21','22','23']},
+ {subject:'cs',code:'9618',year:'22',session:'s',components:['11','12','13','21','22','23'],resources:['qp','ms'],inserts:['21','22','23']},
  {subject:'cs',code:'9618',year:'23',session:'s',components:['11','12','13','21','22','23','31','32','33','41','42','43'],resources:['qp','ms'],inserts:['21','22','23']},
  {subject:'cs',code:'9618',year:'23',session:'w',components:['11','12','13','21','22','23','31','32','33','41','42','43'],resources:['qp','ms'],inserts:['21','22','23']},
  {subject:'cs',code:'9618',year:'24',session:'w',components:['11','12','13','21','22','23','31','32','33','41','42','43'],resources:['qp','ms'],inserts:['21','22','23']},
@@ -103,10 +121,15 @@ for(const manifest of MANIFESTS){
   const record={subject:manifest.subject,code:manifest.code,year:manifest.year,session:manifest.session,component,title,source:'PapaCambridge'};
   for(const kind of manifest.resources){
    const filename=manifest.code+'_'+manifest.session+manifest.year+'_'+kind+'_'+component+'.pdf';
-   record[kind]=DIRECT_FILE_OVERRIDES[filename]||PAPACAMBRIDGE_BASE+filename;
-   if(DIRECT_FILE_OVERRIDES[filename])record.source='Dynamic Papers';
+   record[kind]=ASKZ_FILE_OVERRIDES[filename]||DIRECT_FILE_OVERRIDES[filename]||PAPACAMBRIDGE_BASE+filename;
+   if(ASKZ_FILE_OVERRIDES[filename])record.source='AskZ';
+   else if(DIRECT_FILE_OVERRIDES[filename])record.source='Dynamic Papers';
   }
-  if(manifest.inserts?.includes(component))record.insert=PAPACAMBRIDGE_BASE+manifest.code+'_'+manifest.session+manifest.year+'_in_'+component+'.pdf';
+  if(manifest.inserts?.includes(component)){
+   const insertFilename=manifest.code+'_'+manifest.session+manifest.year+'_in_'+component+'.pdf';
+   record.insert=ASKZ_FILE_OVERRIDES[insertFilename]||PAPACAMBRIDGE_BASE+insertFilename;
+   if(ASKZ_FILE_OVERRIDES[insertFilename])record.source='AskZ';
+  }
   const prereleaseFilename=manifest.code+'_'+manifest.session+manifest.year+'_pm_'+component+'.pdf';
   if(DIRECT_FILE_OVERRIDES[prereleaseFilename]){record.prerelease=DIRECT_FILE_OVERRIDES[prereleaseFilename];record.source='Dynamic Papers';}
   CATALOGUE.push(record);
@@ -123,7 +146,7 @@ function search(e){if(e)e.preventDefault();const subject=$('subject').value,year
  const sessionLabel={s:'May / June',w:'October / November',m:'February / March',spec:'Specimen'}[session];
  $('result-summary').textContent=s.label+' · '+selectedCode+' · 20'+year+' · '+sessionLabel+' · '+(component==='all'?'All components':'Component '+component);
  const sessionCode={s:'M/J',w:'O/N',m:'F/M',spec:'Specimen'}[session];
- const officialCards=matches.map(p=>'<article class="pp-result" data-subject="'+p.subject+'"><div class="pp-result-top"><div><div class="pp-code">'+p.code+' / '+p.component+'</div><h3>'+p.title+'</h3></div><span class="pp-pill">'+sessionCode+' 20'+p.year+'</span></div><p>'+(p.source==='Dynamic Papers'?'Dynamic Papers · verified direct PDF files':'PapaCambridge · direct PDF files')+'</p><div class="pp-docs">'+resourceLinks(p)+'</div></article>').join('');
+ const officialCards=matches.map(p=>'<article class="pp-result" data-subject="'+p.subject+'"><div class="pp-result-top"><div><div class="pp-code">'+p.code+' / '+p.component+'</div><h3>'+p.title+'</h3></div><span class="pp-pill">'+sessionCode+' 20'+p.year+'</span></div><p>'+(p.source==='Dynamic Papers'?'Dynamic Papers · verified direct PDF files':p.source==='AskZ'?'AskZ · verified direct PDF files':'PapaCambridge · direct PDF files')+'</p><div class="pp-docs">'+resourceLinks(p)+'</div></article>').join('');
  const noDirect=matches.length?'':'<div class="pp-empty"><h3>No verified direct PDF for this selection yet</h3><p>StudyHub only lists a paper when it has a verified direct PDF URL. We will not send you to an archive page, folder, search result, sign-in screen or unverified redirect instead. Try another component or session, or check with your teacher for school-access resources.</p></div>';
  $('results').innerHTML=officialCards+noDirect+(subject==='cs'&&Number(year)<21?'<div class="pp-notice pp-legacy-note"><strong>Older syllabus notice:</strong> These Computer Science papers use the retired Cambridge 9608 syllabus (before 2021). They are provided for historical practice and may not match the current 9618 syllabus.</div>':'');
  $('result-summary').textContent+=' · '+matches.length+' component'+(matches.length===1?'':'s')+' with verified direct PDFs';

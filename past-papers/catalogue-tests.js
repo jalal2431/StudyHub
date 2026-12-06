@@ -22,7 +22,8 @@ for (const paper of papers) {
   assert.ok(['s','w','m'].includes(paper.session), 'indexed session is a listed exam series');
   assert.match(paper.component, /^\d{2}$/, 'two-digit component');
   const dynamicLegacyPaper = paper.code === '9608' && paper.year === '20' && paper.session === 'w' && ['11','12','13','21','22','23'].includes(paper.component);
-  assert.equal(paper.source, dynamicLegacyPaper ? 'Dynamic Papers' : 'PapaCambridge', 'source label matches the verified direct-file provider');
+  const askzCurrentPaper = paper.code === '9618' && paper.year === '22' && paper.session === 's' && ['11','12','13','21','22','23'].includes(paper.component);
+  assert.equal(paper.source, dynamicLegacyPaper ? 'Dynamic Papers' : askzCurrentPaper ? 'AskZ' : 'PapaCambridge', 'source label matches the verified direct-file provider');
   const key = [paper.subject, paper.year, paper.session, paper.component].join(':');
   assert.ok(!keys.has(key), 'no duplicate subject/session/component record');
   keys.add(key);
@@ -33,6 +34,9 @@ for (const paper of papers) {
       if (paper.source === 'Dynamic Papers') {
         assert.equal(url.hostname, 'dynamicpapers.com', 'legacy override uses Dynamic Papers');
         assert.ok(url.pathname.startsWith('/wp-content/uploads/2015/09/'));
+      } else if (paper.source === 'AskZ') {
+        assert.equal(url.hostname, 'files.askzbot.com', '2022 current-syllabus direct PDF uses verified AskZ file host');
+        assert.ok(url.pathname.startsWith('/papers/cie/9618/2022-jun/'));
       } else {
         assert.equal(url.hostname, 'pastpapers.papacambridge.com', 'primary catalogue uses PapaCambridge');
         assert.ok(url.pathname.includes('/directories/CAIE/CAIE-pastpapers/upload/'));
@@ -79,6 +83,11 @@ assert.ok(papers.some(p => p.subject === 'physics' && p.component === '35'), 'Ph
 assert.ok(papers.some(p => p.subject === 'cs' && p.component === '22' && p.insert?.endsWith('/9618_s24_in_22.pdf')), 'Computer Science insert uses direct PDF filename');
 assert.ok(papers.some(p => p.subject === 'cs' && p.year === '21' && p.session === 's' && p.component === '43'), 'Computer Science 9618 first examination year is indexed');
 assert.ok(papers.some(p => p.subject === 'cs' && p.year === '22' && p.session === 'w' && p.insert?.endsWith('/9618_w22_in_23.pdf')), 'Computer Science 2022 October/November insert is indexed');
+const mj22CS = papers.filter(p => p.subject === 'cs' && p.code === '9618' && p.year === '22' && p.session === 's');
+assert.equal(mj22CS.length, 6, 'all six 9618 May/June 2022 AS components are indexed');
+assert.ok(mj22CS.every(p => p.source === 'AskZ' && p.qp && p.ms), 'all six 9618 May/June 2022 components have verified direct QP and MS PDFs');
+assert.ok(mj22CS.filter(p => ['21','22','23'].includes(p.component)).every(p => p.insert && p.insert.includes('/2022-jun/in-')), 'all three 9618 May/June 2022 Paper 2 variants include their matching insert');
+assert.ok(mj22CS.every(p => p.qp.includes('/2022-jun/qp-') && p.ms.includes('/2022-jun/ms-')), 'May/June 2022 links use the matching session and component-specific direct files');
 assert.ok(papers.some(p => p.subject === 'cs' && p.year === '23' && p.session === 'w' && p.component === '33'), 'Computer Science 2023 October/November is indexed');
 assert.ok(papers.some(p => p.subject === 'cs' && p.year === '24' && p.session === 'w' && p.component === '43'), 'Computer Science 2024 October/November is indexed');
 assert.ok(papers.some(p => p.subject === 'cs' && p.year === '25' && p.session === 'w' && p.component === '43'), 'Computer Science 2025 October/November is indexed');
@@ -103,4 +112,4 @@ assert.ok(htmlScriptHasCacheBust(), 'page cache-busts the updated catalogue scri
 assert.ok(!papers.some(p => p.year === '27'), 'unlisted future year 2027 is not fabricated');
 assert.ok(!fs.readFileSync('past-papers/index.html', 'utf8').includes('data-resource='), 'global resource type selector is removed');
 assert.ok(source.includes('These Computer Science papers use the retired Cambridge 9608 syllabus'), 'legacy syllabus disclaimer is rendered after old-code searches');
-console.log('Past-paper catalogue tests passed: ' + papers.length + ' direct PDF component records checked (959 PapaCambridge, 6 verified Dynamic Papers legacy overrides).');
+console.log('Past-paper catalogue tests passed: ' + papers.length + ' direct PDF component records checked (959 PapaCambridge, 6 verified Dynamic Papers legacy overrides, 6 verified AskZ 9618 M/J 2022 direct files).');

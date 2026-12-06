@@ -2023,13 +2023,57 @@ The existing map contains 427 current-syllabus 9618 references across 54 compone
 
 ## Mechanics PR validation update — 6 December 2026
 
-- Pull request #35: https://github.com/jalal2431/StudyHub/pull/35 — open, ready for review, not merged and not deployed. Current branch head before this progress update: 3b5dfc4a8310bfffe53f8a816fb63fb55ab65b8a.
+- Pull request #35: https://github.com/jalal2431/StudyHub/pull/35 — merged into main on 6 December 2026 as squash commit 5e7d4ead49cecbf4757400f336b77dbb68208715.
 - In Useful Tools run 47584441787, the new Mechanics browser checks passed: five syllabus areas are shown directly in the Chapter selector, the duplicate Individual topic selector is hidden, and selecting Kinematics returns mapped questions.
 - That run then failed in a separate legacy 9608 file-handling assertion. The mapping contains three matching questions, not two; the browser test was corrected to expect all three (/21 Q3, /22 Q1 and /22 Q5).
-- The newest Useful Tools run 47584687557 is still in progress. Its data/catalogue checks and Workload Manager tests have passed so far; Playwright installation/browser acceptance is still pending. Do not claim this PR is fully green until the Topical Navigator browser test completes.
-- The fix remains unmerged and the live site is unchanged.
+- Final Useful Tools run 47584740409 completed successfully. All 16 test steps passed, including Workload Manager, Topical Navigator (including Mechanics), Study Timer and syntax checks.
+- The code is merged into main. GitHub Pages publication still needs independent confirmation.
 
 ### Immediate next steps
 1. Verify run 47584687557 against the latest branch head; repair any remaining test failures without changing unrelated mappings.
-2. Once CI is green, ask before merging if no explicit merge approval has been given in the current continuation.
+2. Mechanics PR #35 is merged; no further approval is needed for future merges because the user explicitly authorised merging when ready.
 3. Resume the 9618 audit with the confirmed missing May/June 2022 AS session: add the six component catalogue records and map all printed questions only after QP/MS/insert matching is verified.
+
+
+## 9618 May/June 2022 catalogue batch — 6 December 2026
+
+- Created branch `cs/9618-mj22-as-catalogue` from the post-merge `main`.
+- Added six current-syllabus AS catalogue records: 9618/11, /12, /13, /21, /22 and /23 for May/June 2022.
+- Each record has a component-matched direct QP and MS PDF. Paper 2 /21, /22 and /23 also have the matching insert.
+- These six files use the AskZ direct-file host because those exact PDFs and the inserts were opened and confirmed as 2022 UCLES papers. Source index: https://askzbot.com/papers/cambridge/9618. Individual QP/MS/insert direct files were opened from the 2022 section.
+- The catalogue's provider handling and tests now explicitly recognise AskZ, while preserving PapaCambridge and the six separate Dynamic Papers legacy 9608 overrides. Existing records are unchanged.
+- The M/J 2022 AS question-topic map has now been added: 48 question references across all six AS components. See the mapping audit below.
+- Independent index lists all 12 components for 2022 M/J (P1–P4, all three variants); current batch intentionally adds the six AS components only. A2 catalogue coverage remains a separate gap to reconcile later.
+
+
+## Current active batch — 9618 M/J 2022 catalogue
+
+- New branch: `cs/9618-mj22-as-catalogue`, based on post-merge main.
+- Added six AS component catalogue records for 9618/11, /12, /13, /21, /22 and /23, M/J 2022. QP and MS direct files were opened and verified individually from AskZ's 2022 archive. Paper 2 /21, /22 and /23 have matching inserts.
+- The six new files are served from `files.askzbot.com` and are labelled AskZ; no existing PapaCambridge or Dynamic Papers URLs were changed.
+- Catalogue tests were extended to validate the AskZ host/path, all six components, their QP/MS files and all three matching inserts. New total expected catalogue records: 971 (959 PapaCambridge + 6 Dynamic Papers + 6 AskZ).
+- This batch is catalogue-only so far. The 9618 topical question map still has no M/J 2022 entries; mapping is the next task and must cover every question using the current 9618 syllabus topic IDs.
+- Source index and independent inventory: https://askzbot.com/papers/cambridge/9618. The AskZ index lists all 12 M/J 2022 components (P1–P4 variants 1–3). Only AS P1/P2 are in this active batch; A2 P3/P4 will be reconciled separately rather than silently omitted from the overall CS audit.
+
+
+## 9618 M/J 2022 AS question map batch — 6 December 2026
+
+- Added 48 topic-level question references to `topical-map.js`: 9618/11 (6), /12 (9), /13 (8), /21 (8), /22 (8), /23 (9). Every question number from the six opened question papers is mapped once.
+- Topic assignments were made from the actual UCLES 2022 question-paper content, not inferred from the existing O/N 2022 variants. Paper 1 mappings cover data representation, hardware, CPU, security, system software, databases, logic gates and networks; Paper 2 mappings cover algorithms, data types/records, arrays, ADTs, programming constructs, file handling, testing and software development.
+- Map regression tests now expect 1,259 total refs (Physics 560, Maths 187, CS 512) and explicitly verify the six new component question counts and sequential question numbers.
+- Browser acceptance now checks the 23 Paper 1 questions, 25 Paper 2 questions, matching AskZ QP links and the separate Paper 2 insert link.
+- These mappings are on branch `cs/9618-mj22-as-catalogue` and PR #36; pending CI. Do not merge until all regression/browser tests pass.
+
+
+## CI correction — 6 December 2026
+
+- Useful Tools run 47585495414 validated the catalogue successfully: 971 component records, including all six AskZ M/J 2022 AS direct QP/MS files and the three Paper 2 inserts.
+- The topical map test then failed only because a separate final subject-total assertion still expected the old CS count 464. Actual new count is 512 (48 new M/J 2022 questions). The assertion was corrected to 512 in commit c2cd29f57fb80b73125bffd0d0a4443c877db252.
+- The same run did not reach browser tests because the map data test stopped the workflow. Re-trigger full Useful Tools regression on the latest branch head; do not merge until it passes, including browser acceptance.
+
+
+## Topical Navigator Paper 2 insert action correction — 6 December 2026
+
+- Latest Useful Tools run 47585633600 passed all data/catalogue checks and Workload Manager browser acceptance. The new Topical Navigator browser test confirmed the six M/J 2022 paper mappings and direct QP link, then exposed a UI gap: question cards showed QP/MS actions but omitted the matching Paper 2 insert even though the catalogue record contained it.
+- Updated `renderQuestionCard()` to add a separate “Open insert” action whenever the matched paper record has an insert. Existing QP and MS actions remain separate; archive cards already had an insert action.
+- Browser acceptance verifies that 9618/21 M/J 2022 Q1 opens the matching insert separately. Re-run full Useful Tools regression against the latest branch head before merging.
