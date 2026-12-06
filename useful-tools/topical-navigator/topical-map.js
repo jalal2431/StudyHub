@@ -2518,6 +2518,51 @@ addChapterTopics("22","m","12","https://pastpapers.papacambridge.com/directories
  [9],[9],[10],[10],[10],[10],[10],[11],[11],[11]
 ]);
 
+
+/* 2023 October/November AS completion: all three regional variants of Maths P1 and Mechanics, plus the Pakistan Physics P1 variant. */
+// 9709 Paper 1 Pure Mathematics 1: 11 questions per variant; question-level tags cross-checked against independent topic inventories.
+addTopics("maths","p1","9709","23","w","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w23_qp_11.pdf",[
+ {question:1,topicIds:["9709-p1-1.6"]},{question:2,topicIds:["9709-p1-1.1"]},{question:3,topicIds:["9709-p1-1.7"]},
+ {question:4,topicIds:["9709-p1-1.2"]},{question:5,topicIds:["9709-p1-1.5"]},{question:6,topicIds:["9709-p1-1.4"]},
+ {question:7,topicIds:["9709-p1-1.6"]},{question:8,topicIds:["9709-p1-1.4"]},{question:9,topicIds:["9709-p1-1.2"]},
+ {question:10,topicIds:["9709-p1-1.7"]},{question:11,topicIds:["9709-p1-1.3"]}
+]);
+addTopics("maths","p1","9709","23","w","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w23_qp_12.pdf",[
+ {question:1,topicIds:["9709-p1-1.6"]},{question:2,topicIds:["9709-p1-1.5"]},{question:3,topicIds:["9709-p1-1.3"]},
+ {question:4,topicIds:["9709-p1-1.4"]},{question:5,topicIds:["9709-p1-1.6"]},{question:6,topicIds:["9709-p1-1.7"]},
+ {question:7,topicIds:["9709-p1-1.5"]},{question:8,topicIds:["9709-p1-1.2"]},{question:9,topicIds:["9709-p1-1.4"]},
+ {question:10,topicIds:["9709-p1-1.7"]},{question:11,topicIds:["9709-p1-1.3"]}
+]);
+addTopics("maths","p1","9709","23","w","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w23_qp_13.pdf",[
+ {question:1,topicIds:["9709-p1-1.3"]},{question:2,topicIds:["9709-p1-1.3"]},{question:3,topicIds:["9709-p1-1.5"]},
+ {question:4,topicIds:["9709-p1-1.6"]},{question:5,topicIds:["9709-p1-1.6"]},{question:6,topicIds:["9709-p1-1.7"]},
+ {question:7,topicIds:["9709-p1-1.2"]},{question:8,topicIds:["9709-p1-1.7"]},{question:9,topicIds:["9709-p1-1.7"]},
+ {question:10,topicIds:["9709-p1-1.4"]},{question:11,topicIds:["9709-p1-1.8"]}
+]);
+// 9709 Paper 4 Mechanics: all seven questions in each variant.
+addTopics("maths","p4","9709","23","w","41","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w23_qp_41.pdf",[
+ {question:1,topicIds:["9709-p4-4.5"]},{question:2,topicIds:["9709-p4-4.4"]},{question:3,topicIds:["9709-p4-4.2"]},
+ {question:4,topicIds:["9709-p4-4.2","9709-p4-4.4"]},{question:5,topicIds:["9709-p4-4.1"]},
+ {question:6,topicIds:["9709-p4-4.2","9709-p4-4.4"]},{question:7,topicIds:["9709-p4-4.2"]}
+]);
+addTopics("maths","p4","9709","23","w","42","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w23_qp_42.pdf",[
+ {question:1,topicIds:["9709-p4-4.5"]},{question:2,topicIds:["9709-p4-4.1"]},{question:3,topicIds:["9709-p4-4.2","9709-p4-4.4"]},
+ {question:4,topicIds:["9709-p4-4.1","9709-p4-4.4"]},{question:5,topicIds:["9709-p4-4.2"]},
+ {question:6,topicIds:["9709-p4-4.4","9709-p4-4.5"]},{question:7,topicIds:["9709-p4-4.2"]}
+]);
+addTopics("maths","p4","9709","23","w","43","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w23_qp_43.pdf",[
+ {question:1,topicIds:["9709-p4-4.2"]},{question:2,topicIds:["9709-p4-4.3"]},{question:3,topicIds:["9709-p4-4.1","9709-p4-4.4"]},
+ {question:4,topicIds:["9709-p4-4.5"]},{question:5,topicIds:["9709-p4-4.1"]},
+ {question:6,topicIds:["9709-p4-4.2"]},{question:7,topicIds:["9709-p4-4.1","9709-p4-4.4"]}
+]);
+// 9702 Paper 1 Pakistan variant: 40 MCQs. Chapter tags follow the question content and legacy AS syllabus structure.
+addChapterTopics("23","w","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_12.pdf",[
+ [1],[1],[1],[4],[2],[2],[3],[3],[3],[3],
+ [4],[4],[4],[4],[5],[5],[5],[6],[6],[7],
+ [7],[7],[7],[7],[8],[8],[8],[8],[8],[9],
+ [9],[9],[10],[10],[10],[10],[10],[11],[11],[11]
+]);
+
 var api={version:1,records:records};
 root.StudyHubTopicalQuestionMap=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;

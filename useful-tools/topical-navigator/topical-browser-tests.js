@@ -43,7 +43,7 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-paper","p1");
   check((await page.locator("#tn-syllabus-count").textContent()).includes("8 syllabus topics"),"selected syllabus coverage count is visible");
   check(await page.locator(".tn-archive-card").count()>0,"ten-year paper catalogue populates full-paper archive");
-  check(await page.locator(".tn-result").count()===447,"default Maths P1 includes all mapped questions across the audited 2020–2026 variants, including all 2021 M/J and O/N variants");
+  check(await page.locator(".tn-result").count()===480,"default Maths P1 includes all mapped questions across the audited 2020–2026 variants, including all 2021 M/J and O/N and 2023 O/N variants");
   await page.selectOption("#tn-year","24");
   await page.selectOption("#tn-session","w");
   const onMathsP1Text=await page.locator("#tn-question-results").textContent();
@@ -914,6 +914,38 @@ await page.selectOption("#tn-subject","cs");
   const physicsP1FM22Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
   check(await page.locator(".tn-result").count()===40&&physicsP1FM22Text.includes("9702/12/F/M/22 Q1")&&physicsP1FM22Text.includes("9702/12/F/M/22 Q40"),"Physics P1 F/M 2022 exposes all 40 MCQs for variant /12");
   check(physicsP1FM22Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m22_qp_12.pdf"),"Physics P1 F/M 2022 /12 opens its exact direct question paper");
+
+
+
+  // 2023 O/N all Maths P1 and P4 variants; navigator intentionally aggregates the regional variants under one session filter.
+  await page.selectOption("#tn-subject","maths");
+  await page.selectOption("#tn-paper","p1");
+  await page.selectOption("#tn-year","23");
+  await page.selectOption("#tn-session","w");
+  await page.selectOption("#tn-chapter","all");
+  const mathsP1ON23Text=await page.locator("#tn-question-results").textContent();
+  const mathsP1ON23Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(els=>els.map(el=>el.getAttribute("href")));
+  check(await page.locator(".tn-result").count()===33&&["11","12","13"].every(component=>mathsP1ON23Text.includes("9709/"+component+"/O/N/23 Q11")),"Maths P1 O/N 2023 exposes all 33 questions across variants /11, /12 and /13");
+  check(["11","12","13"].every(component=>mathsP1ON23Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w23_qp_"+component+".pdf")),"all Maths P1 O/N 2023 variants open their exact direct QPs");
+
+  await page.selectOption("#tn-paper","p4");
+  await page.selectOption("#tn-chapter","all");
+  const mathsP4ON23Text=await page.locator("#tn-question-results").textContent();
+  const mathsP4ON23Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(els=>els.map(el=>el.getAttribute("href")));
+  check(await page.locator(".tn-result").count()===21&&["41","42","43"].every(component=>mathsP4ON23Text.includes("9709/"+component+"/O/N/23 Q7")),"Maths Mechanics O/N 2023 exposes all 21 questions across variants /41, /42 and /43");
+  check(["41","42","43"].every(component=>mathsP4ON23Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w23_qp_"+component+".pdf")),"all Maths Mechanics O/N 2023 variants open their exact direct QPs");
+
+  await page.selectOption("#tn-subject","physics");
+  await page.selectOption("#tn-paper","p1");
+  await page.selectOption("#tn-year","23");
+  await page.selectOption("#tn-session","w");
+  await page.selectOption("#tn-chapter","all");
+  const physicsP1ON23Text=await page.locator("#tn-question-results").textContent();
+  const physicsP1ON23Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(els=>els.map(el=>el.getAttribute("href")));
+  const physicsP1ON23Count=await page.locator(".tn-result").count();
+  const physicsP1ON23Filters=await Promise.all(["#tn-subject","#tn-paper","#tn-year","#tn-session","#tn-chapter"].map(selector=>page.locator(selector).inputValue()));
+  check(physicsP1ON23Count===120&&["11","12","13"].every(component=>physicsP1ON23Text.includes("9702/"+component+"/O/N/23 Q1")&&physicsP1ON23Text.includes("9702/"+component+"/O/N/23 Q40")),"Physics P1 O/N 2023 exposes all 120 MCQs across /11, /12 and /13; actual="+physicsP1ON23Count+" filters="+physicsP1ON23Filters.join("|"));
+  check(["11","12","13"].every(component=>physicsP1ON23Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_"+component+".pdf")),"all three Physics P1 O/N 2023 variants open their exact direct QPs");
 
   await page.click("#tn-reset");
   check(await page.locator("#tn-subject").inputValue()==="maths"&&await page.locator("#tn-paper").inputValue()==="p1"&&await page.locator("#tn-component").count()===0&&await page.locator("#tn-question-type").count()===0,"reset restores defaults and no redundant filters are rendered");
