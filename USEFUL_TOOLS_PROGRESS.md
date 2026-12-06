@@ -2894,3 +2894,11 @@ This section supersedes earlier historical notes in this file that still describ
 - Audit results remain 3,048 AS question references: Maths 803, Physics 2,245; 252 components (Maths 90, Physics 162); zero unmapped components; zero internal numbering gaps or duplicates.
 - Post-merge main regression #47658872611 and Pages deployment #47658871850 were queued; verify before claiming the production site is updated.
 - Next quality gate is per-QP expected final-question verification for all 252 components. Current structural guard cannot detect a missing final question after the highest mapped reference. Keep this limitation explicit. 2020 M/J cancelled practice set (17 pairs, 203 references) remains separate and unimplemented; 2026 O/N is pending publication.
+
+
+## 2022 AS source-count reconciliation — 6 December 2026
+
+- Added `question-vault/2022-as-maths-physics-audit.md`, reconciling all 39 catalogue-listed 2022 AS components: Maths P1/P4 (14 components, 124 refs) and Physics P1/P2/P3 (25 components, 349 refs).
+- Total 2022 AS question/task references: 473. Session totals reconcile: F/M 67, M/J 204, O/N 202.
+- Cross-checked component counts and final mapped question/task numbers against the merged batch PRs: #55 Physics P1, #56 Physics P3, #57 Physics P2, #58 Maths P1/P4, and #73 F/M Physics P1. Every mapped row's source URL matches its Paper Finder catalogue QP URL.
+- Post-merge regression after PR #76 passed (run #47658872611); the Pages deployment run #47658871850 was cancelled, so do not claim the current main checkpoint is live on GitHub Pages until a later deploy succeeds.
