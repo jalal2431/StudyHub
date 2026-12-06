@@ -2596,6 +2596,56 @@ addChapterTopics("23","m","12","https://pastpapers.papacambridge.com/directories
  [9],[9],[9],[10],[10],[10],[10],[11],[11],[11]
 ]);
 
+/*
+ * February/March 2026 AS gap closure — released Pakistan-region components.
+ * Exact QP/MS covers and final numbered questions were checked before mapping.
+ */
+
+// 9709/12 Pure Mathematics 1 — eleven questions.
+addTopics("maths","p1","9709","26","m","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m26_qp_12.pdf",[
+ {question:1,topicIds:["9709-p1-1.7"]},
+ {question:2,topicIds:["9709-p1-1.4"]},
+ {question:3,topicIds:["9709-p1-1.1"]},
+ {question:4,topicIds:["9709-p1-1.2"]},
+ {question:5,topicIds:["9709-p1-1.5"]},
+ {question:6,topicIds:["9709-p1-1.3"]},
+ {question:7,topicIds:["9709-p1-1.7","9709-p1-1.8"]},
+ {question:8,topicIds:["9709-p1-1.6"]},
+ {question:9,topicIds:["9709-p1-1.1"]},
+ {question:10,topicIds:["9709-p1-1.6"]},
+ {question:11,topicIds:["9709-p1-1.7","9709-p1-1.8"]}
+]);
+
+// 9709/42 Mechanics — seven questions.
+addTopics("maths","p4","9709","26","m","42","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m26_qp_42.pdf",[
+ {question:1,topicIds:["9709-p4-4.1","9709-p4-4.5"]},
+ {question:2,topicIds:["9709-p4-4.2"]},
+ {question:3,topicIds:["9709-p4-4.1"]},
+ {question:4,topicIds:["9709-p4-4.5"]},
+ {question:5,topicIds:["9709-p4-4.1","9709-p4-4.2","9709-p4-4.4"]},
+ {question:6,topicIds:["9709-p4-4.3"]},
+ {question:7,topicIds:["9709-p4-4.2"]}
+]);
+
+// 9702/12 Physics P1 — forty MCQs, classified against the existing AS theory chapters.
+addChapterTopics("26","m","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m26_qp_12.pdf",[
+ [1],[1],[1],[2],[2,7],[2,3],[2],[3],[3],[3],
+ [3],[3],[3],[4],[4],[4],[4],[5],[5],[5],
+ [5],[6],[6],[7],[7,8],[7],[7],[7],[8],[8],
+ [8],[9],[9],[9],[10],[10],[11],[11],[11],[11]
+]);
+
+// 9702/22 Physics P2 — seven structured questions.
+addChapterTopics("26","m","22","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m26_qp_22.pdf",[
+ [1,3],[3,4,5],[5],[2,3],[7,8],[9,10],[11]
+]);
+
+// 9702/33 Physics P3 — two practical investigations using the existing practical-skills taxonomy.
+addTopics("physics","p3","9702","26","m","33","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m26_qp_33.pdf",[
+ {question:1,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"]},
+ {question:2,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]}
+]);
+
 var api={version:1,records:records};
 root.StudyHubTopicalQuestionMap=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
