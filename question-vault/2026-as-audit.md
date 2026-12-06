@@ -1,6 +1,6 @@
 # 2026 May/June AS Maths and Physics question-count audit
 
-Date: 6 December 2026
+Date: 7 December 2026
 
 ## Scope
 
@@ -8,7 +8,7 @@ All currently released May/June 2026 variants in the requested AS scope:
 - Mathematics 9709 Paper 1 Pure Mathematics 1 and Paper 4 Mechanics.
 - Physics 9702 Paper 1 Multiple Choice, Paper 2 AS Structured Questions and Paper 3 Advanced Practical Skills.
 
-The catalogue contains 23 components and the topical map contains 266 question/task references.
+The catalogue contains 23 components and the corrected topical map contains 268 question/task references.
 
 ## Paper-by-paper expected counts
 
@@ -21,7 +21,7 @@ The catalogue contains 23 components and the topical map contains 266 question/t
 | 9709 | 41 | 6 | Q6 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_qp_41.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_ms_41.pdf) | Yes |
 | 9709 | 42 | 7 | Q7 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_qp_42.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_ms_42.pdf) | Yes |
 | 9709 | 43 | 7 | Q7 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_qp_43.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_ms_43.pdf) | Yes |
-| 9709 | 45 | 5 | Q5 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_qp_45.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_ms_45.pdf) | Yes |
+| 9709 | 45 | 7 | Q7 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_qp_45.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_ms_45.pdf) | Yes |
 | 9702 | 11 | 40 | Q40 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_11.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_11.pdf) | Yes |
 | 9702 | 12 | 40 | Q40 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_12.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_12.pdf) | Yes |
 | 9702 | 13 | 40 | Q40 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_13.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_13.pdf) | Yes |
@@ -43,11 +43,11 @@ The catalogue contains 23 components and the topical map contains 266 question/t
 | Paper | Components | References |
 |---|---:|---:|
 | Maths P1 | 4 | 44 |
-| Maths P4 Mechanics | 4 | 25 |
+| Maths P4 Mechanics | 4 | 27 |
 | Physics P1 | 4 | 160 |
 | Physics P2 | 4 | 23 |
 | Physics P3 | 7 | 14 |
-| **Total** | **23** | **266** |
+| **Total** | **23** | **268** |
 
 The totals reconcile with the merged mapping PRs:
 - PR #60: all 44 P1 and 25 Mechanics references (69 Maths).
@@ -75,3 +75,8 @@ The exact QP/MS pairs for all four M/J components were fetched. QP covers and la
 The existing regression assertions already check the exact per-component counts, sequential numbering, syllabus chapters and direct source URL. No map or test code change was needed.
 
 Exact source pairs: [9702/21 QP](https://dynamicpapers.com/wp-content/uploads/2026/11/9702%20Physics%20June%202026%20Question%20Paper%20%2021.pdf?dl=1) · [9702/21 MS](https://dynamicpapers.com/wp-content/uploads/2026/11/9702%20Physics%20June%202026%20Mark%20Scheme%20%2021.pdf?dl=1); [9702/22 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_22.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_22.pdf); [9702/23 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_23.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_23.pdf); [9702/24 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_24.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_24.pdf).
+
+
+## Final-question source verification — 7 December 2026
+
+The final May/June 2026 endpoint batch is documented in `question-vault/2026-maths-p4-physics-p1-p3-final-question-source-audit.md`. All four Maths P4, four Physics P1 and seven catalogue-listed Physics P3 QPs were checked against their final question/task pages and matching MS covers. All endpoints match after correcting 9709/45 from five mapped questions to seven (Q6 and Q7 were missing). The M/J 2026 total is therefore **268 references**, not 266: Maths 71 (P1 44 + P4 27), Physics 197 (P1 160 + P2 23 + P3 14).
