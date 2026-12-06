@@ -217,3 +217,12 @@ PR #71 is merged. The 2021 M/J Physics set is complete across all 11 catalogue-l
 - Special mark-scheme note: 9709/43/O/N/23 states all candidates were awarded full marks for Q1 and Q2(a) due to a series-specific issue. This does not alter the paper's question numbering or topical mapping.
 - Branch static totals: 3,548 (Physics 2,205; Maths 785; CS 558), no duplicate keys, all 94 new references use valid Workload Manager IDs.
 - Data tests cover 11/7/40 question counts, sequential numbering, topic/chapter assignments, and exact QP URLs. Browser tests verify all components and direct links in the session-filtered results. CI/PR pending; do not count as live until merged.
+
+
+## PR #74 merge confirmation — 2023 October/November AS
+
+- PR #74 merged to main as `7eaad88d3c9e6eded52a5b67a48a2f4eac9e6014` after the full regression/browser workflow passed (run #47657934667).
+- The 94 new references are live in main: Maths 54, Physics 40. Main map totals: 3,548 (Physics 2,205; Maths 785; CS 558).
+- 2023 O/N scoped catalogue components now have full question coverage: Maths P1 /11,/12,/13; Mechanics /41,/42,/43; Physics P1 /11,/12,/13. Physics /11 and /13 were pre-existing and /12 was the missing component added here.
+- Post-merge regression and Pages deployment were queued; verify before claiming production is live.
+- Remaining 2023 official-series zero-mapped components identified: 9709/12 P1 M/J/23 (11), 9709/42 Mechanics M/J/23 (7), 9702/12 P1 M/J/23 (40). These are the next batch.
