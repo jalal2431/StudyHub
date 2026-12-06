@@ -2424,3 +2424,13 @@ This section supersedes earlier historical notes in this file that still describ
 - Current totals after merge: 1,727 mapped questions — Physics 920, Maths 295, CS 512; Full Paper Finder catalogue remains 988 components. The new 40-question /11 batch is included in the Topical Navigator map and tested through the browser UI.
 - Merge is confirmed. GitHub Pages build and deployment workflow `47627063482` completed successfully for progress-ledger commit `de0621010f097458c759c31c9d82fdba7bbb27a9`, which includes the merged application commit `c80bba7869ee044dc84ee9c5d3373a4094318332`. A direct live-page fetch was unavailable in this environment, so visual/browser verification against the public URL is still not claimed.
 - Next: inspect and map 9702/13 O/N/23 independently; do not copy the /11 sequence. Then map verified 2023 P1 M/J variants and P3 components, followed by 2022 catalogue audit and question-map expansion. Keep 2024 mappings unchanged.
+
+
+## 2023 Physics Paper 1 O/N variant 13 mapped — 6 December 2026
+
+- Independently inspected all 40 questions in the printed 9702/13 O/N/23 QP and checked the matching 9702/13 O/N/23 mark-scheme cover. The QP identifies component 9702/13, Paper 1 Multiple Choice, October/November 2023, 40 questions and 40 marks; the matching MS confirms the same component/session and maximum mark.
+- Added 40 chapter-level question references using the existing 11 AS Physics chapter IDs. This /13 sequence was classified from its own prompts and differs from the /11 variant; no /11 sequence was copied.
+- Added map assertions for all 40 sequential questions, chapter-level assignments and the exact direct QP source. Added browser checks for Q1 and Q40 and the exact /13 QP link. Updated expected map totals and the combined 2023 Physics P1/P2 count.
+- QP inspection: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_13.pdf. Matching MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_ms_13.pdf.
+- Work is staged on `vault/2023-physics-p1-on-13`; full regression and browser validation pending. Expected totals after merge: 1,767 mapped questions — Physics 960, Maths 295, CS 512; catalogue remains 988 components.
+- Next: verify CI and merge if clean, then continue 2023 Physics P1 M/J variants and practical P3 coverage, followed by the 2022 catalogue audit. Preserve all existing maps and do not expand legacy 9608 beyond the agreed pre-2021 coverage.
