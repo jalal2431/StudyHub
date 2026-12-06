@@ -2123,3 +2123,10 @@ This section supersedes earlier historical notes in this file that still describ
 - Updated map regression tests to expect 1,281 total references (Physics 560, Maths 209, CS 512), verify 11 sequential questions in each new component, and verify the existing /12 source is now the exact QP.
 - Updated browser acceptance to check 32 2024 M/J P1 questions across /11, /12 and /13 and each matching direct QP link.
 - Pending CI. Next: finish the remaining verified 2024 Maths P1/P4 variants, then proceed to Physics 2024.
+
+
+## 2024 Maths P1 CI snapshot discrepancy — 6 December 2026
+
+- Useful Tools run 47586219825 failed at the final subject-total assertion, reporting expected Maths 187 vs actual Maths 209. Catalogue tests passed (971 records); earlier grade calculator and Workload Manager checks also passed.
+- Re-fetched `topical-map-tests.js` from the exact PR head commit `28a30dd563998b4841795cae45337bae3c4826d9`: the committed file at that SHA already expects Maths 209, and the branch file SHA is `4e9820219f63d37764cb66ba9dd6f31badb25387`. Thus the failure log and the file currently stored at the tested head disagree; no additional map edit is warranted until a fresh run on a new head confirms the actual checked-out file.
+- Re-trigger full Useful Tools regression after this progress-only commit. Do not merge PR #37 until the new run confirms map and browser checks on the latest head.
