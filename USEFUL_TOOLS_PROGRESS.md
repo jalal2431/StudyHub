@@ -2885,3 +2885,12 @@ This section supersedes earlier historical notes in this file that still describ
 - Added a regression guard to `topical-map-tests.js`: all 252 in-scope catalogue components must have references, no duplicate question numbers and continuous Q1..Qn numbering. CI/PR pending.
 - Important limitation: a continuous Q1..Qn sequence does not by itself prove that the highest mapped question equals the final question in the source paper. Continue a separate per-QP expected-final-question check, prioritising any component where the paper's total is not independently confirmed. Existing new-batch audits already cross-check exact counts; older batches still need a systematic final-question inventory.
 - 2020 May/June cancelled-series set remains separate and is not included in the 252 official sitting components. The 2026 October/November series is not yet in the available catalogue; add only after publication.
+
+
+## PR #76 merge checkpoint — catalogue-wide AS structural guard
+
+- PR #76 merged to main as `9d321310504df500ee380b00c933b01a987e4a97` after full regression/browser CI passed (run #47658764626).
+- New regression guard covers all 252 catalogue-listed AS components in the 2020–2026 scope. It asserts every component has references, question numbers are unique, and numbering is continuous from Q1 through the highest mapped question.
+- Audit results remain 3,048 AS question references: Maths 803, Physics 2,245; 252 components (Maths 90, Physics 162); zero unmapped components; zero internal numbering gaps or duplicates.
+- Post-merge main regression #47658872611 and Pages deployment #47658871850 were queued; verify before claiming the production site is updated.
+- Next quality gate is per-QP expected final-question verification for all 252 components. Current structural guard cannot detect a missing final question after the highest mapped reference. Keep this limitation explicit. 2020 M/J cancelled practice set (17 pairs, 203 references) remains separate and unimplemented; 2026 O/N is pending publication.
