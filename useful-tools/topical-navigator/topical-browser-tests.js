@@ -569,9 +569,9 @@ await page.selectOption("#tn-subject","cs");
   await page.selectOption("#tn-session","all");
   const physicsP1_2022Text=await page.locator("#tn-question-results").textContent();
   const physicsP1_2022Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
-  const physicsP1_2022Components=[["s","11"],["s","12"],["s","13"],["w","11"],["w","12"],["w","13"]];
-  check(await page.locator(".tn-result").count()===240&&physicsP1_2022Components.every(([session,component])=>physicsP1_2022Text.includes("9702/"+component+"/"+(session==="s"?"M/J":"O/N")+"/22 Q1")&&physicsP1_2022Text.includes("9702/"+component+"/"+(session==="s"?"M/J":"O/N")+"/22 Q40")),"Physics 2022 P1 exposes all 240 questions across six M/J and O/N variants");
-  check(physicsP1_2022Components.every(([session,component])=>physicsP1_2022Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_"+session+"22_qp_"+component+".pdf")),"all six Physics 9702 2022 P1 variants open their exact direct question papers");
+  const physicsP1_2022Components=[["m","12"],["s","11"],["s","12"],["s","13"],["w","11"],["w","12"],["w","13"]];
+  check(await page.locator(".tn-result").count()===280&&physicsP1_2022Components.every(([session,component])=>physicsP1_2022Text.includes("9702/"+component+"/"+(session==="m"?"F/M":session==="s"?"M/J":"O/N")+"/22 Q1")&&physicsP1_2022Text.includes("9702/"+component+"/"+(session==="m"?"F/M":session==="s"?"M/J":"O/N")+"/22 Q40")),"Physics 2022 P1 exposes all 280 questions across F/M, M/J and O/N variants");
+  check(physicsP1_2022Components.every(([session,component])=>physicsP1_2022Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_"+session+"22_qp_"+component+".pdf")),"all seven Physics 9702 2022 P1 variants open their exact direct question papers");
 
   await page.selectOption("#tn-paper","p2");
   await page.selectOption("#tn-year","22");
@@ -902,6 +902,18 @@ await page.selectOption("#tn-subject","cs");
   const physicsP3ON21Components=["31","33","34","35","36"];
   check(await page.locator(".tn-result").count()===10&&physicsP3ON21Components.every(component=>physicsP3ON21Text.includes("9702/"+component+"/O/N/21 Q1")&&physicsP3ON21Text.includes("9702/"+component+"/O/N/21 Q2")),"Physics P3 O/N 2021 exposes both practical tasks for all five variants, including /36");
   check(physicsP3ON21Components.every(component=>physicsP3ON21Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_"+component+".pdf")),"all five Physics P3 O/N 2021 variants open exact direct QPs");
+
+
+  // 2022 February/March Physics AS: Paper 1 /12 is the only published P1 variant in this session.
+  await page.selectOption("#tn-year","22");
+  await page.selectOption("#tn-session","m");
+  await page.selectOption("#tn-paper","p1");
+  await page.selectOption("#tn-chapter","all");
+  await page.selectOption("#tn-topic","all");
+  const physicsP1FM22Text=await page.locator("#tn-question-results").textContent();
+  const physicsP1FM22Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  check(await page.locator(".tn-result").count()===40&&physicsP1FM22Text.includes("9702/12/F/M/22 Q1")&&physicsP1FM22Text.includes("9702/12/F/M/22 Q40"),"Physics P1 F/M 2022 exposes all 40 MCQs for variant /12");
+  check(physicsP1FM22Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m22_qp_12.pdf"),"Physics P1 F/M 2022 /12 opens its exact direct question paper");
 
   await page.click("#tn-reset");
   check(await page.locator("#tn-subject").inputValue()==="maths"&&await page.locator("#tn-paper").inputValue()==="p1"&&await page.locator("#tn-component").count()===0&&await page.locator("#tn-question-type").count()===0,"reset restores defaults and no redundant filters are rendered");

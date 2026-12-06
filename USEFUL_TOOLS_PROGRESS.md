@@ -2814,3 +2814,15 @@ This section supersedes earlier historical notes in this file that still describ
 - Main map: 3,414 references — Physics 2,125; Maths 731; CS 558.
 - 2021 O/N AS coverage: Maths 52 references; Physics 149 references (120 P1, 19 P2, 10 P3). All catalogue-listed variants for the scoped papers are included.
 - Post-merge main regression and Pages deployment are running; verify before reporting the live site updated.
+
+
+## 2022 February/March AS batch — branch validation, PR pending
+
+- 2022 F/M inventory cross-check: the Physics session publishes P1 /12, P2 /22 and P3 /33 for AS, plus P4 /42 and P5 /52 for A2. Only the AS papers are in scope. The P2 /22 and P3 /33 records were already complete; Maths P1 /12 and Mechanics /42 were already complete.
+- Added the one missing scoped component: Physics 9702/12/F/M/22, all 40 MCQs.
+- Per-question chapter tags checked against Pastopic's 40-question inventory: Q1–4 physical quantities/units; Q5–6 kinematics; Q7–10 dynamics; Q11–14 forces/density/pressure; Q15–17 work/energy/power; Q18–19 deformation; Q20–23 waves; Q24–28 superposition; Q29–32 electricity; Q33–37 DC circuits; Q38–40 particle physics.
+- Exact QP and matching MS covers verified: 9702/12/F/M/22, Paper 1 Multiple Choice, February/March 2022, 40 marks; MS lists all Q1–Q40.
+- Static branch validation: 3,454 unique references (Physics 2,165; Maths 731; CS 558); all 40 new question numbers sequential and all Physics chapter IDs valid. Changed JavaScript files parse.
+- Added data assertions for all 40 question numbers, exact chapter sequence and exact QP URL, plus browser acceptance for /12 Q1–Q40 and its direct QP link.
+- Audit: question-vault/2022-feb-march-physics-p1-audit.md. Branch: as/2022-feb-march-physics-p1-12. PR/CI pending; do not count these 40 references as live until checks pass and the PR merges.
+- Next: 2022 May/June AS variants for Maths P1/P4 and Physics P1/P2/P3. Do not include A2 papers or expand CS beyond its already completed 2022 new-syllabus set.

@@ -2508,6 +2508,16 @@ addTopics("physics","p3","9702","21","w","34","https://pastpapers.papacambridge.
 addTopics("physics","p3","9702","21","w","35","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_35.pdf",[{question:1,topicIds:p3skills1},{question:2,topicIds:p3skills2}]);
 addTopics("physics","p3","9702","21","w","36","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_36.pdf",[{question:1,topicIds:p3skills1},{question:2,topicIds:p3skills2}]);
 
+
+/* 2022 February/March AS completion: only catalogue-listed Pakistan variant /12 was published for Physics Paper 1. */
+// 9702/12 has 40 MCQs; chapter assignments are checked against the per-question inventory.
+addChapterTopics("22","m","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m22_qp_12.pdf",[
+ [1],[1],[1],[1],[2],[2],[3],[3],[3],[3],
+ [4],[4],[4],[4],[5],[5],[5],[6],[6],[7],
+ [7],[7],[7],[8],[8],[8],[8],[8],[9],[9],
+ [9],[9],[10],[10],[10],[10],[10],[11],[11],[11]
+]);
+
 var api={version:1,records:records};
 root.StudyHubTopicalQuestionMap=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
