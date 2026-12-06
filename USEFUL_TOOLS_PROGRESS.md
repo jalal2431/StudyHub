@@ -2763,3 +2763,15 @@ This section supersedes earlier historical notes in this file that still describ
 - PR #70 merged all six 2021 M/J Maths variants: P1 /11 (11), /12 (12), /13 (11); Mechanics /41,/42,/43 (7 each). Added 55 question references. Regression/browser workflow passed (run #47652494730).
 - The 2021 M/J Physics set is the next batch: P1 /11,/12,/13; P2 /21,/22,/23; P3 /31,/32,/33,/34,/35. All 11 QP/MS pairs have been opened and checked for component/session identity; topic-level mapping is underway.
 - 2020 M/J cancelled-series practice set remains separate and not mapped, pending practice-only labelling and legacy syllabus handling.
+
+
+### 2021 May/June Physics AS batch — branch validation
+
+- Mapped all 11 catalogue-listed components: Physics P1 /11,/12,/13 (40 MCQs each); P2 /21,/22,/23 (6 questions each); P3 /31,/32,/33,/34,/35 (2 practical tasks each). All 11 variants included.
+- Opened and checked all 22 exact QP/MS PDFs for component and May/June 2021 session. P1 pairs are 40 marks each; P2 pairs are 60 marks each; P3 pairs are 40 marks each.
+- P1 question-level topics cross-checked against Exam Science full 40-question inventories for /11,/12,/13. P2 /21 and /22 cross-checked against Exam Science; /22 and /23 also against Paperstreak's question-level topic lists. P3 tasks inspected in all five QP/MS pairs and mapped to the practical-skill taxonomy.
+- Added 148 unique question/task references. The pre-existing /21 and /22 chapter-level placeholder records were upgraded in place to topic-level references with exact QP URLs (not duplicated). Static validation: 3,231 unique map records (Physics 1,994; Maths 679; CS 558), zero duplicate keys and zero invalid topic IDs.
+- Corrected 2021 F/M Physics P1/P2 topic sets after reconciling legacy syllabus topics. Workload Manager now includes the missing current AS topics 5.3 Work and efficiency, 5.4 Power, 4.4 Types of force (legacy AS 2019–2021), and 1.5 Measurement techniques (legacy AS 2019–2021), alongside 9.3 resistance/resistivity and 9.4/9.5 legacy electric fields. Physics has 49 topic entries; total Workload Manager topic entries 92.
+- Added exact count/topic/source assertions, browser acceptance for all 11 components, and Workload Manager/Topical Navigator selector-count tests. All changed test files parse; full CI pending.
+- Source audit: question-vault/2021-may-june-physics-audit.md. Branch as/2021-may-june-physics-all-variants; PR/CI/merge pending. Do not count these 148 references as live until checks pass and the PR merges.
+- Next official series: 2021 October/November Maths P1/P4 and Physics P1/P2/P3, all variants. Keep AS-only scope.
