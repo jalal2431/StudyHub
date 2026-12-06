@@ -2744,3 +2744,14 @@ This section supersedes earlier historical notes in this file that still describ
 - Initial catalogue-to-map zero-component gaps: 67 initially; 27 are now closed by PRs #65–#69, leaving 40 in the original catalogue comparison. Cancelled June 2020 practice papers remain a separate 17-component candidate set, pending a visible practice-only label and legacy syllabus handling.
 - Post-merge main regression run #47652193642 and Pages deployment #47652192754 were in progress/queued at checkpoint update; verify both before reporting deployment.
 - Next official series: 2021 May/June, then 2021 October/November. Preserve all variants and AS-only scope; do not return to A2 papers.
+
+
+### 2021 May/June Maths AS batch — branch validation
+
+- Mapped all six catalogue-listed AS components: Maths 9709 P1 /11 (11 questions), /12 (12), /13 (11); Mechanics P4 /41, /42, /43 (7 questions each).
+- Opened and checked all six exact QP/MS pairs for component, May/June 2021 session and maximum marks (P1 75; Mechanics 50).
+- P1 /11 topics cross-checked against the complete ExamPilot question-by-question audit and actual QP; /12 and /13 against Exam Science question lists and QPs. Mechanics all three variants cross-checked against Exam Science question-level topic tables.
+- Added 55 references (P1 34; Mechanics 21), sequential question-number and exact per-question topic-set assertions, direct QP URL checks, and browser acceptance for all six variants.
+- Static validation pending final branch check; expected total after this batch: 3,095 references (Physics 1,858; Maths 679; CS 558), with no new Physics/CS records.
+- Source audit: question-vault/2021-may-june-maths-audit.md. Branch as/2021-may-june-maths-all-variants; PR/CI/merge pending. Do not count these 55 references as live until CI passes and the PR merges.
+- Next: 2021 May/June Physics P1/P2/P3, all variants; then 2021 October/November Maths and Physics.
