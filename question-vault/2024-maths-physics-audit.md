@@ -281,7 +281,7 @@ Each QP is a 40-mark Advanced Practical Skills paper with Questions 1 and 2; eac
  
 ## 9702 Physics Paper 2 — 2024 source-link audit
 
-The 2024 topical map already contained all six M/J and O/N Paper 2 variants at chapter level (40 questions total). Their source fields previously used a generic Pastopic index URL. These have now been replaced by exact direct question-paper links:
+The 2024 topical map already contained all seven F/M, M/J and O/N Paper 2 variants at chapter level (48 questions total). Their source fields previously used a generic Pastopic index URL for the six M/J and O/N variants. Those six sources have now been replaced by exact direct question-paper links:
 - M/J: /21, /22, /23 — 9702_s24_qp_21.pdf, 9702_s24_qp_22.pdf, 9702_s24_qp_23.pdf.
 - O/N: /21, /22, /23 — 9702_w24_qp_21.pdf, 9702_w24_qp_22.pdf, 9702_w24_qp_23.pdf.
 - The matching MS filenames exist for all six components in the 2024 archives. The map still has 7 questions for /21, 7 for /22, 6 for /23 in M/J; and 7, 6, 7 respectively in O/N. The existing F/M /22 entry remains eight questions with its direct QP source.
@@ -293,4 +293,23 @@ The 2024 topical map already contained all six M/J and O/N Paper 2 variants at c
 - PR #47 merged as `0fb13b9557cd2fbfc256c2451a5586a0603f733c`; Useful Tools run `47589201773` passed all 16 steps.
 - All six M/J and O/N 2024 Physics Paper 2 mappings now use exact direct QP URLs instead of generic Pastopic index URLs. Existing question counts and chapter assignments preserved (40 questions total across /21,/22,/23 in both sessions).
 - Map tests verify sequential question numbers, non-empty chapter mappings and exact direct QP source per component. Browser tests verify all M/J and O/N results and direct links for each variant.
+
+
+## 2024 Physics P2 final-question source verification — 6 December 2026
+
+Fetched and visually inspected the QP cover and last substantive page for all seven F/M, M/J and O/N variants, plus the matching MS covers. QP/MS covers agree on session and component; each MS states a 60-mark maximum. All seven QP endpoints match the mapped counts already asserted by the data tests:
+
+| Session | Component | Last substantive QP page | Final question | Mapped count | Result |
+|---|---:|---:|---:|---:|---|
+| F/M 2024 | 22 | 16 of 16 | Q8 | 8 | Match |
+| M/J 2024 | 21 | 17 of 20 | Q7 | 7 | Match |
+| M/J 2024 | 22 | 16 of 16 | Q7 | 7 | Match |
+| M/J 2024 | 23 | 19 of 20 | Q6 | 6 | Match |
+| O/N 2024 | 21 | 15 of 16 | Q7 | 7 | Match |
+| O/N 2024 | 22 | 15 of 16 | Q6 | 6 | Match |
+| O/N 2024 | 23 | 16 of 16 | Q7 | 7 | Match |
+
+This verifies source endpoints for all seven catalogue-listed 2024 Physics P2 variants. It does not close the 252-component final-question audit.
+
+F/M /22 source pair: [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m24_qp_22.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m24_ms_22.pdf).
 - Current overall totals remain 1,637 — Physics 830, Maths 295, CS 512.

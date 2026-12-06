@@ -59,3 +59,19 @@ All 23 component pairs have exact direct QP/MS URLs in the catalogue. The merged
 ## Release boundary
 
 As of 6 December 2026, October/November 2026 AS question papers are not yet present in the available catalogue. Do not fabricate them or infer their availability. Add them only when the actual papers and matching mark schemes are published and verified.
+
+
+## Physics P2 final-question source check — 6 December 2026
+
+The exact QP/MS pairs for all four M/J components were fetched. QP covers and last substantive pages, and the matching MS covers, were visually checked. Each MS cover confirms the same component/session and 60 marks. All source endpoints match the mapped counts:
+
+| Component | Final substantive QP page | QP endpoint | Mapped count | Result |
+|---:|---:|---:|---:|---|
+| 21 | 15 of 16 | Q5 | 5 | Match |
+| 22 | 19 of 20 | Q6 | 6 | Match |
+| 23 | 13 of 16 | Q5 | 5 | Match |
+| 24 | 16 of 16 | Q7 | 7 | Match |
+
+The existing regression assertions already check the exact per-component counts, sequential numbering, syllabus chapters and direct source URL. No map or test code change was needed.
+
+Exact source pairs: [9702/21 QP](https://dynamicpapers.com/wp-content/uploads/2026/11/9702%20Physics%20June%202026%20Question%20Paper%20%2021.pdf?dl=1) · [9702/21 MS](https://dynamicpapers.com/wp-content/uploads/2026/11/9702%20Physics%20June%202026%20Mark%20Scheme%20%2021.pdf?dl=1); [9702/22 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_22.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_22.pdf); [9702/23 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_23.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_23.pdf); [9702/24 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_24.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_24.pdf).

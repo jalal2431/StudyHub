@@ -5,7 +5,7 @@ Generated: 6 December 2026
 This is the working review register for every currently catalogue-listed AS component in the agreed scope: 9709 P1/P4 and 9702 P1/P2/P3, 2020–2026. It records mapped count and last mapped question, not an assumed expected count. Compare the last mapped question with the actual final question/task in the linked QP before marking a component independently verified.
 
 - Components: 252
-- Mapped references: 3048
+- Mapped references: 3050
 - Components with continuous Q1..Qn sequence: 252
 - Components with a sequence issue: 0
 
@@ -125,8 +125,8 @@ This is the working review register for every currently catalogue-listed AS comp
 | 23 | M/J | 9702 | P1 | 11 | 40 | 40 | Continuous | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_11.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_ms_11.pdf) |
 | 23 | M/J | 9702 | P1 | 12 | 40 | 40 | Continuous | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_12.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_ms_12.pdf) |
 | 23 | M/J | 9702 | P1 | 13 | 40 | 40 | Continuous | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_13.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_ms_13.pdf) |
-| 23 | M/J | 9702 | P2 | 21 | 7 | 7 | Continuous | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_21.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_ms_21.pdf) |
-| 23 | M/J | 9702 | P2 | 22 | 7 | 7 | Continuous | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_22.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_ms_22.pdf) |
+| 23 | M/J | 9702 | P2 | 21 | 8 | 8 | Continuous | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_21.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_ms_21.pdf) |
+| 23 | M/J | 9702 | P2 | 22 | 8 | 8 | Continuous | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_22.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_ms_22.pdf) |
 | 23 | M/J | 9702 | P2 | 23 | 7 | 7 | Continuous | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_23.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_ms_23.pdf) |
 | 23 | M/J | 9702 | P3 Practical | 31 | 2 | 2 | Continuous | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_31.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_ms_31.pdf) |
 | 23 | M/J | 9702 | P3 Practical | 32 | 2 | 2 | Continuous | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_32.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_ms_32.pdf) |

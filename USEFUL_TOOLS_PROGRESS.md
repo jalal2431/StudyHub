@@ -2938,3 +2938,130 @@ This section supersedes earlier historical notes in this file that still describ
 - Post-merge main regression run #47659888165 also passed. The corresponding Pages deployment #47659887415 was cancelled; GitHub Pages is not verified live at this checkpoint.
 - The 252-component official AS scope now has a component matrix with direct QP/MS links and mapped counts. The data-test suite asserts full question counts/sequential numbering across the year/session batches; the 2021 O/N P2 variants were the last identified component-level count-test gap and now have explicit /21=6, /22=7, /23=6 assertions.
 - Outstanding boundary items: 2020 M/J cancelled practice-only set (17 components / 203 references) is not yet in the catalogue/map; 2026 O/N is not yet released. Keep both separate from the 252 released official-sitting components.
+
+
+## 2023 Physics P2 final-question verification and correction — 6 December 2026
+
+- Independently fetched the seven exact 2023 Physics P2 QP/MS pairs listed in the component matrix. Visually checked the printed QP and matching MS covers and the last substantive page of every QP.
+- Found that M/J 2023 9702/21 and /22 each end at Q8, while the map and prior regression assertion stopped at Q7. Added one chapter-level Q8 reference to each. /21 Q8 maps to dynamics and particle physics; /22 Q8 maps to particle physics.
+- The other five variants match their mapped final question: F/M /22=Q7; M/J /23=Q7; O/N /21=Q7, /22=Q7, /23=Q8. All seven printed MS covers match the corresponding QP session/component and show 60 maximum marks.
+- Updated the 2023 source audit, AS component matrix, structural totals and regression assertions. The matrix now records 3,050 AS references (Maths 803, Physics 2,247); 2023 M/J Physics P2 gains two references.
+- Topical Navigator data tests passed with 3,608 references (Physics 2,247; Maths 803; CS 558). Both changed JavaScript files pass `node --check`. No commit, push, merge or Pages deployment was performed.
+- Next: continue checking final QP endpoints against the remaining matrix rows, then validate and publish the accumulated branch changes. A continuous sequence still does not certify the final source question.
+
+
+## 2024 Physics P2 final-question source verification — 6 December 2026
+
+- Fetched all seven exact F/M, M/J and O/N 2024 Physics P2 QP/MS pairs. Visually checked each QP cover and last substantive page, and each matching MS cover for session, component and maximum marks.
+- Source endpoints agree with the existing mappings: F/M /22=Q8; M/J /21=Q7, /22=Q7, /23=Q6; O/N /21=Q7, /22=Q6, /23=Q7. The existing per-component data assertions already test these exact counts and Q1..Qn sequences; no map or test code change was needed.
+- Recorded the source verification in `question-vault/2024-maths-physics-audit.md`. This covers seven of 252 scoped AS components and does not certify the rest.
+- No content code changed for the 2024 endpoint check. The earlier 2023 Q8 correction passed the topical-map data test (3,608 refs) and JavaScript syntax checks; `git diff --check` is clean. Browser acceptance and live Pages were not rechecked in this source-audit batch. Next: publish the accumulated branch for GitHub CI, then review its results before merging and checking Pages.
+
+
+## 2023 Physics P1 final-question source verification — 6 December 2026
+
+- Fetched all seven exact QP/MS pairs for the 2023 Physics P1 variants. Visually checked each QP cover and final substantive page and each matching MS cover.
+- All seven QPs end at Q40 and all seven matching MS covers confirm the correct session/component and maximum 40 marks. Each existing 40-question map is complete at its source endpoint.
+- Added `question-vault/2023-physics-p1-final-question-source-audit.md`. Existing regression assertions already check sequential Q1–Q40 numbering and exact direct QP sources; no map or test code changed.
+- Together with the 2023 Physics P1/P2 and 2024 Physics P2 source audits, 21 of the 252 scoped AS components now have independent final-question endpoint confirmation. The other 231 still require this check.
+- GitHub publishing remains blocked by the local credential-helper/connector errors below. The 2023 P1 audit is an uncommitted working-tree change; code and earlier documentation are committed locally as `7e38f555`. No new commit was created for this documentation-only batch.
+
+
+## GitHub publish checkpoint — 6 December 2026
+
+- The owner authorized pushing and merging this work. Local commit `7e38f555` is on `audit/as-source-completeness-crosswalk`.
+- Branch push failed before authentication: Git's credential-helper process could not start because Windows denied creation of its MSYS named object. Direct GitHub/Composio tools also returned MCP transport errors; the credential manager could not read its saved credential store.
+- No push, PR creation, merge or deployment succeeded. Retry the publish flow when the GitHub connection or local credential-helper path works; do not ask for owner re-approval.
+
+
+## 2022 Physics P2 final-question source verification — 6 December 2026
+
+- Fetched all seven exact 2022 Physics P2 QP/MS pairs. Visually checked every QP cover and final substantive page and the matching MS cover.
+- All final questions match the mapped endpoints: F/M /22=Q7; M/J /21,/22,/23=Q7; O/N /21=Q6, /22=Q7, /23=Q6. Every MS cover confirms the same session/component and 60 maximum marks.
+- Recorded the source endpoint check in `question-vault/2022-as-maths-physics-audit.md`. The seven count and sequence assertions were already present; no map/test code changed.
+- The source endpoint audit now covers 28 of 252 components; 224 remain. Current AS map totals are unchanged at 3,050 (Maths 803, Physics 2,247).
+
+
+## 2021 Physics P2 final-question source verification — 6 December 2026
+
+- Fetched all seven exact 2021 Physics P2 QP/MS pairs. Visually checked each QP cover and last substantive page, and each matching MS cover.
+- All seven QP endpoints match the current mapped counts: F/M /22=Q7; M/J /21,/22,/23=Q6; O/N /21=Q6, /22=Q7, /23=Q6. All MS covers state 60 maximum marks.
+- Six MS covers identify the exact component. The F/M /22 MS is the catalogue-linked file but its printed cover says generic `9702/COMP`; its final Q7 section was checked against the /22 QP. This source-label nuance is recorded in `question-vault/2021-physics-p2-final-question-source-audit.md`.
+- The source endpoint audit now covers 35 of 252 scoped components; 217 remain. No map changes were needed for this batch.
+
+
+## 2026 Physics P2 final-question source verification — 6 December 2026
+
+- Fetched all four M/J 2026 Physics P2 QP/MS pairs. Visually checked every QP cover and final substantive page and each matching MS cover; the covers identify the same component/session and 60-mark maximum.
+- Source endpoints match the map: /21=Q5, /22=Q6, /23=Q5, /24=Q7. Existing data assertions already check exact per-component totals and sequential numbering; no code change was needed.
+- Recorded results and direct source pairs in `question-vault/2026-as-audit.md`. The endpoint audit now covers 39 of 252 scoped components; 213 remain. The 3,050 AS map total is unchanged.
+
+
+## 2025 Physics P2 final-question source verification - 6 December 2026
+
+- Fetched all nine 2025 Physics P2 QP/MS pairs. Visually checked every QP cover and final substantive page and every matching MS cover; all covers confirm the component/session and 60-mark maximum.
+- Endpoints match the current map: F/M /22=Q7; M/J /21=Q7, /22=Q7, /23=Q8, /24=Q7; O/N /21=Q6, /22=Q6, /23=Q6, /24=Q6. No map or test change was needed.
+- Recorded results in `question-vault/2025-audit.md`. The source endpoint audit now covers 48 of 252 components; 204 remain. The AS map remains at 3,050 references (Maths 803, Physics 2,247).
+
+
+## 2020 Physics P2 final-question source verification - 6 December 2026
+
+- Fetched all four catalogue-listed 2020 Physics P2 QP/MS pairs, then visually checked every QP cover and final substantive page and every matching MS cover. Each paired mark scheme confirms a 60-mark maximum.
+- Endpoints match the current map: F/M /22=Q7; O/N /21=Q8, /22=Q7, /23=Q7. No mapping or test changes were needed. This does not include the separate cancelled May/June 2020 practice-only collection.
+- Recorded results in `question-vault/2020-physics-p2-final-question-source-audit.md`. The source endpoint audit now covers 52 of 252 components; 200 remain. The AS map remains at 3,050 references (Maths 803, Physics 2,247).
+
+
+## 2020 Mathematics P1 final-question source verification - 6 December 2026
+
+- Fetched all four 2020 Mathematics P1 QP/MS pairs. Visually checked each QP cover and last numbered-question page, plus every matching MS cover and its 75-mark maximum. These QPs append unnumbered additional-answer pages, so the last question is on printed page 17, not the final physical PDF page.
+- Endpoints match the map: F/M /12=Q12; O/N /11=Q11, /12=Q11, /13=Q11. No mapping or test changes were needed. The F/M sitting is February/March and is separate from the cancelled May/June practice-only collection.
+- Recorded results in `question-vault/2020-maths-p1-final-question-source-audit.md`. The source endpoint audit now covers 56 of 252 components; 196 remain. The AS map remains at 3,050 references (Maths 803, Physics 2,247).
+
+
+## 2021 Mathematics P1 final-question source verification - 6 December 2026
+
+- Fetched all seven 2021 Mathematics P1 QP/MS pairs. Visually checked every QP cover, its final numbered-question pages, and each paired MS cover. All mark schemes confirm the matching component/session and 75-mark maximum.
+- Endpoints match the map: F/M /12=Q11; M/J /11=Q11, /12=Q12, /13=Q11; O/N /11=Q10, /12=Q12, /13=Q10. The PDFs may append unnumbered additional-answer sheets; those were excluded when identifying the final question.
+- Recorded results in `question-vault/2021-maths-p1-final-question-source-audit.md`. The source endpoint audit now covers 63 of 252 components; 189 remain. The AS map remains at 3,050 references (Maths 803, Physics 2,247). No map or test changes were needed.
+
+
+## 2022 Mathematics P1 final-question source verification - 6 December 2026
+
+- Fetched all seven 2022 Mathematics P1 QP/MS pairs. Visually checked each QP cover and final numbered-question pages and the matching MS cover. Every mark scheme confirms the component/session and 75-mark maximum.
+- Endpoints match the map: F/M /12=Q11; M/J /11=Q10, /12=Q11, /13=Q11; O/N /11=Q11, /12=Q11, /13=Q11. Any unnumbered additional-answer pages were excluded when identifying the final question.
+- Recorded results in `question-vault/2022-maths-p1-final-question-source-audit.md`. The source endpoint audit now covers 70 of 252 components; 182 remain. The AS map remains at 3,050 references (Maths 803, Physics 2,247). No map or test changes were needed.
+
+
+## 2023 Mathematics P1 final-question source verification - 6 December 2026
+
+- Fetched all seven 2023 Mathematics P1 QP/MS pairs. Visually checked all QP covers and final numbered-question pages and each matching MS cover. All mark schemes match the component/session and confirm a 75-mark maximum.
+- Endpoints match the map: F/M /12=Q11; M/J /11=Q12, /12=Q11, /13=Q10; O/N /11=Q11, /12=Q11, /13=Q11. QPs with unnumbered answer pages were checked at the final question-bearing pages.
+- Recorded results in `question-vault/2023-maths-p1-final-question-source-audit.md`. The source endpoint audit now covers 77 of 252 components; 175 remain. The AS map remains at 3,050 references (Maths 803, Physics 2,247). No map or test changes were needed.
+
+
+## 2024 Mathematics P1 final-question source verification - 6 December 2026
+
+- Fetched all seven 2024 Mathematics P1 QP/MS pairs. Visually checked every QP cover and final numbered-question pages and each paired MS cover; all identify the correct component/session and 75-mark maximum.
+- Endpoints match the map: F/M /12=Q11; M/J /11=Q11, /12=Q10, /13=Q11; O/N /11=Q11, /12=Q10, /13=Q11. Extra unnumbered answer pages were not treated as question endpoints.
+- Recorded results in `question-vault/2024-maths-p1-final-question-source-audit.md`. The source endpoint audit now covers 84 of 252 components; 168 remain. The AS map remains at 3,050 references (Maths 803, Physics 2,247). No map or test changes were needed.
+
+
+## 2025 Mathematics P1 final-question source verification - 6 December 2026
+
+- Fetched all nine 2025 Mathematics P1 QP/MS pairs. Visually checked each QP cover and final numbered-question pages and each matching MS cover; all confirm the correct component/session and a 75-mark maximum. Extra unnumbered answer pages were excluded from the endpoint.
+- Endpoints match the map: F/M /12=Q11; M/J /11=Q10, /12=Q11, /13=Q11, /15=Q10; O/N /11=Q11, /12=Q10, /13=Q11, /15=Q11.
+- Recorded results in `question-vault/2025-maths-p1-final-question-source-audit.md`. The source endpoint audit now covers 93 of 252 components; 159 remain. The AS map remains at 3,050 references (Maths 803, Physics 2,247). No map or test changes were needed.
+
+
+## 2026 Mathematics P1 final-question source verification - 6 December 2026
+
+- Fetched all four M/J 2026 Mathematics P1 QP/MS pairs. Visually checked the QP covers, final question-bearing pages and matching MS covers; all confirm the same component/session and a 75-mark maximum.
+- Endpoints match the map: /11=Q11, /12=Q10, /13=Q11, /15=Q12. The /12 PDF is a four-page condensed copy; its cover says 16 printed pages and the last PDF page visibly contains Q9 and Q10.
+- Recorded the source-format note in `question-vault/2026-maths-p1-final-question-source-audit.md`. The source endpoint audit now covers 97 of 252 components; 155 remain. The AS map remains at 3,050 references (Maths 803, Physics 2,247). No mapping or test changes were needed.
+
+
+## Current branch publish retry - 6 December 2026
+
+- The source-audit branch now ends at local commit `43f577bc` (`audit/as-source-completeness-crosswalk`). The source endpoint audit covers 97 of 252 components; 155 remain.
+- Retried `git push -u origin audit/as-source-completeness-crosswalk` after the documentation batches. Git Credential Manager could not start: Windows denied creation of its MSYS named object (`0xC0000022`), so Git could not prompt for GitHub credentials. The connected GitHub MCP also returned a transport error.
+- No push, pull request, merge or deployment succeeded. Keep the commits on this feature branch and retry when either the GitHub connector or local credential helper is available. The owner has already authorized publishing; no renewed approval is needed.

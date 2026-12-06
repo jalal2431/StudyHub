@@ -21,9 +21,9 @@ Computer Science is intentionally excluded from the 2020–2026 sweep; its curre
 | Physics components | 162 |
 | Components with at least one mapped question | 252 |
 | Zero-mapped components | 0 |
-| Total question references | 3,048 |
+| Total question references | 3,050 |
 | Maths references | 803 |
-| Physics references | 2,245 |
+| Physics references | 2,247 |
 | Duplicate question numbers | 0 |
 | Internal question-number gaps | 0 |
 
@@ -42,7 +42,7 @@ For every catalogue component, the map contains at least one reference; question
 | 2022 M/J | 17 | 53 | 151 | 204 |
 | 2022 O/N | 17 | 53 | 149 | 202 |
 | 2023 F/M | 5 | 18 | 49 | 67 |
-| 2023 M/J | 17 | 54 | 151 | 205 |
+| 2023 M/J | 17 | 54 | 153 | 207 |
 | 2023 O/N | 17 | 54 | 152 | 206 |
 | 2024 F/M | 5 | 18 | 50 | 68 |
 | 2024 M/J | 17 | 53 | 150 | 203 |
@@ -67,6 +67,10 @@ The counts above describe the current map. They are not yet an independent expec
 A continuous sequence from Q1 through Qn does not prove that Qn is the final question in the source paper. Therefore this audit confirms catalogue-component presence, uniqueness and internal numbering continuity, but does **not** yet certify the maximum question number against every one of the 252 source QPs.
 
 Next quality gate: build an independently verified per-component expected final-question inventory from the actual QPs/mark schemes and compare it against the map. Prioritise components whose expected final question number is not already recorded in a source audit or regression test.
+
+### Source-endpoint review update — 6 December 2026
+
+Exact QP endpoint reviews confirm 97 of 252 components: all seven 2023 Physics P1 variants; all seven 2023, 2024, 2022, 2021 and 2025 Physics P2 variants; all four 2026 Physics P2 variants; all four 2020 Physics P2 variants, all four 2020 Mathematics P1 variants, all seven 2021 through 2025 Mathematics P1 variants, and all four 2026 M/J Mathematics P1 variants. The M/J Physics P2 /21 and /22 gaps discovered in this review were corrected; current totals are 3,050 AS references (Maths 803, Physics 2,247). The remaining 155 components still need independent QP endpoint checks.
 
 ## Exclusions
 
