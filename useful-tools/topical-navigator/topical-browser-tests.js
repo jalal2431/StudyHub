@@ -106,7 +106,13 @@ const server=http.createServer((req,res)=>{
    check(await physicsP1MJ24V11.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_11.pdf","Physics P1 M/J 2024 /11 opens its matching direct QP");
    const physicsP1MJ24V13=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9702/13/M/J/24 Q1",exact:true})});
    check(await physicsP1MJ24V13.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_13.pdf","Physics P1 M/J 2024 /13 opens its matching direct QP");
+   await page.selectOption("#tn-session","m");
+   const physicsP1FM24Text=await page.locator("#tn-question-results").textContent();
+   check(await page.locator(".tn-result").count()===40&&physicsP1FM24Text.includes("9702/12/F/M/24 Q1")&&physicsP1FM24Text.includes("9702/12/F/M/24 Q40"),"Physics Paper 1 F/M 2024 exposes all 40 MCQs for variant 12");
+   const physicsP1FM24Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9702/12/F/M/24 Q1",exact:true})});
+   check(await physicsP1FM24Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m24_qp_12.pdf","Physics P1 F/M 2024 opens its matching direct QP");
    await page.selectOption("#tn-year","25");
+   await page.selectOption("#tn-session","s");
    await page.selectOption("#tn-chapter","physics-as-1");
    await page.selectOption("#tn-topic","9702-as-1.1");
    const p1Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9702/12/M/J/25 Q1",exact:true})});

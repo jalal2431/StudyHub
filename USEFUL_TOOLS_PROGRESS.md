@@ -2260,3 +2260,10 @@ This section supersedes earlier historical notes in this file that still describ
 - Added all eight questions from 9702/22 F/M 2024 to the AS Physics chapter map, with the exact direct QP source and matching MS cover verified.
 - Current totals: 1,455 mapped questions — Physics 648, Maths 295, CS 512; catalogue 971 component records.
 - Next: complete remaining 2024 Physics P1 F/M and O/N variants, then P3 practical variants. 2024 P2 F/M /22 is now covered; M/J and O/N P2 variants were already mapped.
+
+
+## 2024 Physics P1 F/M variant 12 — 6 December 2026
+
+- Verified exact QP and matching MS covers for 9702/12 F/M 2024. Both confirm Physics Paper 1 Multiple Choice, February/March 2024; the paper contains 40 questions.
+- Added all 40 MCQs at chapter level using the existing 11 AS Physics theory chapters. Topic distribution covers units/dimensional analysis, dynamics, kinematics, fluid forces/pressure, moments, work-energy, deformation, waves/superposition, electricity/circuits and particle physics.
+- Added sequential Q1–Q40, exact source and browser acceptance checks. Expected totals: 1,495 overall — Physics 688, Maths 295, CS 512. CI pending.
