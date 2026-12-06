@@ -2292,3 +2292,11 @@ This section supersedes earlier historical notes in this file that still describ
 - Added all 40 MCQs for each of 9702/11, /12 and /13 O/N 2024, 120 total, with chapter-level mappings and exact direct QP sources.
 - Current totals: 1,615 mapped questions — Physics 808, Maths 295, CS 512; catalogue 971 component records.
 - 2024 Physics P1 is now covered for F/M /12, M/J /11-/13 and O/N /11-/13 (280 MCQs total). 2024 P2 includes F/M /22 plus the already-mapped M/J and O/N components. Next: map 2024 P3 practical components, then continue expanding Physics P2/P3 and earlier available sessions.
+
+
+## 2024 Physics P3 practical batch — 6 December 2026
+
+- Verified the catalogue's 11 practical components: F/M /33; M/J /31,/32,/33,/34,/35; O/N /31,/33,/34,/35,/36. Opened each exact QP and matching MS; QPs show two practical questions and matching MS covers confirm 40-mark Paper 3 components.
+- Added both questions for all 11 components (22 references) using the existing practical-skills hierarchy: apparatus/measurement, data collection and quality, tables/graphs, interpretation, conclusions, uncertainty and evaluation. This follows the established 2025 P3 mapping structure and does not introduce new skill IDs.
+- Added map assertions for two sequential questions per component, practical-skill IDs and exact QP source. Browser checks cover F/M, M/J and O/N 2024 sessions and direct QP links.
+- Expected totals: 1,637 overall — Physics 830, Maths 295, CS 512. CI pending.
