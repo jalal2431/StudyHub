@@ -553,6 +553,15 @@ await page.selectOption("#tn-subject","cs");
   check(await page.locator(".tn-result").count()===22&&physicsP3_2023Components.every(([session,component])=>physicsP3_2023Text.includes("9702/"+component+"/"+(session==="m"?"F/M":session==="s"?"M/J":"O/N")+"/23 Q1")&&physicsP3_2023Text.includes("9702/"+component+"/"+(session==="m"?"F/M":session==="s"?"M/J":"O/N")+"/23 Q2")),"Physics 2023 Paper 3 exposes both practical questions across all eleven catalogue components");
   check(physicsP3_2023Components.every(([session,component])=>physicsP3_2023Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_"+session+"23_qp_"+component+".pdf")),"all eleven Physics 9702 2023 P3 components open their exact direct question papers");
 
+  await page.selectOption("#tn-paper","p3");
+  await page.selectOption("#tn-year","22");
+  await page.selectOption("#tn-session","all");
+  const physicsP3_2022Text=await page.locator("#tn-question-results").textContent();
+  const physicsP3_2022Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  const physicsP3_2022Components=[["m","33"],["s","31"],["s","32"],["s","33"],["s","34"],["s","35"],["w","31"],["w","33"],["w","34"],["w","35"],["w","36"]];
+  check(await page.locator(".tn-result").count()===22&&physicsP3_2022Components.every(([session,component])=>physicsP3_2022Text.includes("9702/"+component+"/"+(session==="m"?"F/M":session==="s"?"M/J":"O/N")+"/22 Q1")&&physicsP3_2022Text.includes("9702/"+component+"/"+(session==="m"?"F/M":session==="s"?"M/J":"O/N")+"/22 Q2")),"Physics 2022 Paper 3 exposes both practical questions across all eleven catalogue components");
+  check(physicsP3_2022Components.every(([session,component])=>physicsP3_2022Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_"+session+"22_qp_"+component+".pdf")),"all eleven Physics 9702 2022 P3 components open their exact direct question papers");
+
   await page.selectOption("#tn-paper","p1");
   await page.selectOption("#tn-year","22");
   await page.selectOption("#tn-session","all");
