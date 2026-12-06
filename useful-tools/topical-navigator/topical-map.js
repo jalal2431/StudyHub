@@ -2450,6 +2450,64 @@ addTopics("physics","p3","9702","21","s","33","https://pastpapers.papacambridge.
 addTopics("physics","p3","9702","21","s","34","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_qp_34.pdf",[{question:1,topicIds:p3skills1},{question:2,topicIds:p3skills2}]);
 addTopics("physics","p3","9702","21","s","35","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_qp_35.pdf",[{question:1,topicIds:p3skills1},{question:2,topicIds:p3skills2}]);
 
+
+/* 2021 October/November AS completion batch — every catalogue-listed Pakistan-relevant variant. */
+// Maths 9709 Paper 1: 10 + 12 + 10 questions across /11, /12 and /13.
+addTopics("maths","p1","9709","21","w","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w21_qp_11.pdf",[
+ {question:1,topicIds:["9709-p1-1.6"]},{question:2,topicIds:["9709-p1-1.1"]},{question:3,topicIds:["9709-p1-1.1"]},{question:4,topicIds:["9709-p1-1.6"]},{question:5,topicIds:["9709-p1-1.5"]},
+ {question:6,topicIds:["9709-p1-1.4"]},{question:7,topicIds:["9709-p1-1.3"]},{question:8,topicIds:["9709-p1-1.2"]},{question:9,topicIds:["9709-p1-1.7"]},{question:10,topicIds:["9709-p1-1.4"]}
+]);
+addTopics("maths","p1","9709","21","w","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w21_qp_12.pdf",[
+ {question:1,topicIds:["9709-p1-1.5"]},{question:2,topicIds:["9709-p1-1.2"]},{question:3,topicIds:["9709-p1-1.2"]},{question:4,topicIds:["9709-p1-1.3"]},{question:5,topicIds:["9709-p1-1.6"]},{question:6,topicIds:["9709-p1-1.6"]},
+ {question:7,topicIds:["9709-p1-1.4"]},{question:8,topicIds:["9709-p1-1.6"]},{question:9,topicIds:["9709-p1-1.7"]},{question:10,topicIds:["9709-p1-1.7"]},{question:11,topicIds:["9709-p1-1.7"]},{question:12,topicIds:["9709-p1-1.3"]}
+]);
+addTopics("maths","p1","9709","21","w","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w21_qp_13.pdf",[
+ {question:1,topicIds:["9709-p1-1.2"]},{question:2,topicIds:["9709-p1-1.6"]},{question:3,topicIds:["9709-p1-1.7"]},{question:4,topicIds:["9709-p1-1.6"]},{question:5,topicIds:["9709-p1-1.3"]},
+ {question:6,topicIds:["9709-p1-1.2"]},{question:7,topicIds:["9709-p1-1.5"]},{question:8,topicIds:["9709-p1-1.7"]},{question:9,topicIds:["9709-p1-1.3"]},{question:10,topicIds:["9709-p1-1.7"]}
+]);
+// Maths 9709 Paper 4 Mechanics: all three variants and all 20 questions.
+addTopics("maths","p4","9709","21","w","41","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w21_qp_41.pdf",[
+ {question:1,topicIds:["9709-p4-4.2"]},{question:2,topicIds:["9709-p4-4.3","9709-p4-4.5"]},{question:3,topicIds:["9709-p4-4.1"]},{question:4,topicIds:["9709-p4-4.1","9709-p4-4.4"]},
+ {question:5,topicIds:["9709-p4-4.5"]},{question:6,topicIds:["9709-p4-4.2","9709-p1-1.7"]},{question:7,topicIds:["9709-p4-4.2","9709-p4-4.4","9709-p4-4.5"]}
+]);
+addTopics("maths","p4","9709","21","w","42","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w21_qp_42.pdf",[
+ {question:1,topicIds:["9709-p4-4.2"]},{question:2,topicIds:["9709-p4-4.1","9709-p4-4.4"]},{question:3,topicIds:["9709-p4-4.5","9709-p4-4.4"]},{question:4,topicIds:["9709-p4-4.2","9709-p1-1.7"]},
+ {question:5,topicIds:["9709-p4-4.5"]},{question:6,topicIds:["9709-p4-4.1"]},{question:7,topicIds:["9709-p4-4.1","9709-p4-4.2","9709-p4-4.4"]}
+]);
+addTopics("maths","p4","9709","21","w","43","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w21_qp_43.pdf",[
+ {question:1,topicIds:["9709-p4-4.3","9709-p4-4.4","9709-p4-4.5"]},{question:2,topicIds:["9709-p4-4.1"]},{question:3,topicIds:["9709-p4-4.5"]},
+ {question:4,topicIds:["9709-p4-4.5"]},{question:5,topicIds:["9709-p4-4.2","9709-p1-1.7"]},{question:6,topicIds:["9709-p4-4.1","9709-p4-4.2","9709-p4-4.4"]}
+]);
+// Physics 9702 Paper 1: all 120 MCQs, classified against the question-level topic inventory.
+addChapterTopics("21","w","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_11.pdf",[
+ [1],[1],[1],[7],[1],[2],[2],[3],[3],[3],
+ [4],[4],[4],[4],[5],[4],[5],[5],[6],[6],
+ [7],[7],[8],[7],[7],[8],[8],[8],[8],[9],
+ [9],[9],[10],[9],[9],[10],[10],[10],[11],[11]
+]);
+addChapterTopics("21","w","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_12.pdf",[
+ [1],[1],[2],[7],[1],[2],[2],[3],[3],[3],
+ [4],[4],[4],[4],[4],[5],[5],[5],[5],[5],
+ [6],[6],[7],[8],[7],[7],[8],[8],[8],[8],
+ [9],[9],[9],[10],[9],[10],[10],[10],[11],[11]
+]);
+addChapterTopics("21","w","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_13.pdf",[
+ [1],[1],[1],[7],[1],[2],[2],[3],[3],[3],
+ [4],[4],[4],[4],[4],[4],[5],[5],[5],[6],
+ [6],[7],[7],[8],[7],[7],[8],[8],[8],[8],
+ [9],[9],[9],[10],[9],[10],[10],[11],[11],[11]
+]);
+// Paper 2 /22 already had Q1 and Q3–Q7; the paper and mark scheme confirm Q2 is the electric-field question.
+addTopics("physics","p1-p2","9702","21","w","22","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_22.pdf",[
+ {question:2,topicIds:["9702-as-9.4","9702-as-9.5"]}
+]);
+// Paper 3: October/November 2021 had /31, /33, /34, /35 and /36. All five variants have two practical tasks.
+addTopics("physics","p3","9702","21","w","31","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_31.pdf",[{question:1,topicIds:p3skills1},{question:2,topicIds:p3skills2}]);
+addTopics("physics","p3","9702","21","w","33","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_33.pdf",[{question:1,topicIds:p3skills1},{question:2,topicIds:p3skills2}]);
+addTopics("physics","p3","9702","21","w","34","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_34.pdf",[{question:1,topicIds:p3skills1},{question:2,topicIds:p3skills2}]);
+addTopics("physics","p3","9702","21","w","35","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_35.pdf",[{question:1,topicIds:p3skills1},{question:2,topicIds:p3skills2}]);
+addTopics("physics","p3","9702","21","w","36","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_36.pdf",[{question:1,topicIds:p3skills1},{question:2,topicIds:p3skills2}]);
+
 var api={version:1,records:records};
 root.StudyHubTopicalQuestionMap=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
