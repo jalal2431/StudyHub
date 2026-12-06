@@ -2865,3 +2865,12 @@ This section supersedes earlier historical notes in this file that still describ
 - Data tests assert exact counts, sequential question numbers, topic/chapter IDs and direct QP URLs; browser tests verify all three F/M components and direct links.
 - Static validation on branch: 3,606 unique records (Physics 2,245; Maths 803; CS 558), no duplicate question keys and no invalid syllabus IDs in the 58 new records. Syntax checks pass.
 - Audit: `question-vault/2023-feb-march-as-audit.md`. Branch `as/2023-feb-march-three-gaps`; PR/CI/merge pending. Do not count the 58 as live until checks pass and merge.
+
+
+## PR #75 merge checkpoint — 6 December 2026
+
+- PR #75 merged to main as `555f4f6cd6db2edc8ff4b8013f7b99bafddbb2ec` after full regression/browser CI passed (run #47658363745).
+- Added the final three 2023 F/M AS gaps: Maths P1 /12 (11), Mechanics /42 (7), Physics P1 /12 (40). 58 new references are now live in main.
+- Main map: 3,606 unique references — Physics 2,245; Maths 803; CS 558. PR tests assert exact counts, sequential question numbering, valid topic/chapter IDs and direct QP sources; browser tests verify the three components and direct links.
+- Post-merge main regression #47658507908 and Pages deployment #47658507031 were in progress at checkpoint creation. Verify before claiming production site updated.
+- Next: run a fresh, exhaustive 2020–2026 catalogue-to-map audit for the requested AS scope (Maths P1/P4, Physics P1/P2/P3). Identify zero-mapped and partially mapped components, then close remaining gaps without adding A2. Computer Science remains 2022+ only. Treat 2020 M/J as cancelled-series practice-only, not a real exam sitting.
