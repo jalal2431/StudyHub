@@ -740,6 +740,18 @@ await page.selectOption("#tn-subject","cs");
   check(await page.locator(".tn-result").count()===22&&physicsP2ON20Components.every(([component,count])=>physicsP2ON20Text.includes("9702/"+component+"/O/N/20 Q1")&&physicsP2ON20Text.includes("9702/"+component+"/O/N/20 Q"+count)),"Physics P2 O/N 2020 exposes all 22 questions across variants /21, /22 and /23");
   check(physicsP2ON20Components.every(([component])=>physicsP2ON20Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_qp_"+component+".pdf")),"all three Physics P2 O/N 2020 variants open their exact direct question papers");
 
+
+  // 2020 O/N Physics P3: all five practical variants and both tasks per variant.
+  await page.selectOption("#tn-subject","physics");
+  await page.selectOption("#tn-paper","p3");
+  await page.selectOption("#tn-year","20");
+  await page.selectOption("#tn-session","w");
+  const physicsP3ON20Text=await page.locator("#tn-question-results").textContent();
+  const physicsP3ON20Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  const physicsP3ON20Components=["31","33","34","35","36"];
+  check(await page.locator(".tn-result").count()===10&&physicsP3ON20Components.every(component=>physicsP3ON20Text.includes("9702/"+component+"/O/N/20 Q1")&&physicsP3ON20Text.includes("9702/"+component+"/O/N/20 Q2")),"Physics P3 O/N 2020 exposes both practical tasks across all five variants /31, /33, /34, /35 and /36");
+  check(physicsP3ON20Components.every(component=>physicsP3ON20Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_qp_"+component+".pdf")),"all five Physics P3 O/N 2020 variants open their exact direct question papers");
+
   await page.click("#tn-reset");
   check(await page.locator("#tn-subject").inputValue()==="maths"&&await page.locator("#tn-paper").inputValue()==="p1"&&await page.locator("#tn-component").count()===0&&await page.locator("#tn-question-type").count()===0,"reset restores defaults and no redundant filters are rendered");
   check(errors.length===0,"no navigator runtime errors: "+errors.join("; "));
