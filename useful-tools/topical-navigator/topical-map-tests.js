@@ -1048,6 +1048,8 @@ for(const [paper,component,count] of csMJ26){
  assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.topicIds.length>0&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s26_qp_"+component+".pdf"),"9618/"+component+"/M/J/26 uses valid topic IDs and its exact direct QP source");
 }
 assert.equal(map.filter(r=>r.subject==="cs"&&r.code==="9618"&&r.year==="26"&&r.session==="s").length,46,"all six 2026 M/J AS CS components have 46 mapped questions");
+const csMJ26Inventory=map.filter(r=>r.subject==="cs"&&r.code==="9618"&&r.year==="26"&&r.session==="s"&&["p1","p2"].includes(r.paperId));
+assert.deepEqual([...new Set(csMJ26Inventory.map(r=>r.component))].sort(),["11","12","13","21","22","23"],"2026 M/J CS AS inventory contains exactly P1 /11-/13 and P2 /21-/23");
 
 const physicsP1MJ26=[["11",40],["12",40],["13",40],["14",40]];
 for(const [component,count] of physicsP1MJ26){
