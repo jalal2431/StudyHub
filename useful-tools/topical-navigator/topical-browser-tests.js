@@ -43,7 +43,7 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-paper","p1");
   check((await page.locator("#tn-syllabus-count").textContent()).includes("8 syllabus topics"),"selected syllabus coverage count is visible");
   check(await page.locator(".tn-archive-card").count()>0,"ten-year paper catalogue populates full-paper archive");
-  check(await page.locator(".tn-result").count()===324,"default Maths P1 includes all mapped questions across audited 2022–2026 variants, including the new 2023 M/J variants");
+  check(await page.locator(".tn-result").count()===336,"default Maths P1 includes all mapped questions across the audited 2020–2026 variants");
   await page.selectOption("#tn-year","24");
   await page.selectOption("#tn-session","w");
   const onMathsP1Text=await page.locator("#tn-question-results").textContent();
@@ -674,6 +674,32 @@ await page.selectOption("#tn-subject","cs");
   const mathsM1_2023Components=["41","42","43"];
   check(await page.locator(".tn-result").count()===21&&mathsM1_2023Components.every(component=>mathsM1_2023Text.includes("9709/"+component+"/M/J/23 Q1")&&mathsM1_2023Text.includes("9709/"+component+"/M/J/23 Q7")),"Maths 2023 M/J Mechanics exposes all 21 questions across variants 41–43");
   check(mathsM1_2023Components.every(component=>mathsM1_2023Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_qp_"+component+".pdf")),"all three Maths 2023 M/J Mechanics variants open their exact direct question papers");
+
+
+  // 2020 F/M AS coverage: verify every question and exact paper route for the first audited Maths/Physics batch.
+  await page.selectOption("#tn-subject","maths");
+  await page.selectOption("#tn-paper","p1");
+  await page.selectOption("#tn-year","20");
+  await page.selectOption("#tn-session","m");
+  const mathsP1FM20Text=await page.locator("#tn-question-results").textContent();
+  const mathsP1FM20Card=page.locator(".tn-result").filter({hasText:"9709/12/F/M/20 Q1"});
+  check(await page.locator(".tn-result").count()===12&&mathsP1FM20Text.includes("9709/12/F/M/20 Q12"),"Maths P1 F/M 2020 exposes all 12 questions for variant /12");
+  check(await mathsP1FM20Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m20_qp_12.pdf","Maths P1 F/M 2020 /12 opens its exact direct question paper");
+
+  await page.selectOption("#tn-subject","physics");
+  await page.selectOption("#tn-paper","p1");
+  await page.selectOption("#tn-year","20");
+  await page.selectOption("#tn-session","m");
+  const physicsP1FM20Text=await page.locator("#tn-question-results").textContent();
+  const physicsP1FM20Card=page.locator(".tn-result").filter({hasText:"9702/12/F/M/20 Q1"});
+  check(await page.locator(".tn-result").count()===40&&physicsP1FM20Text.includes("9702/12/F/M/20 Q40"),"Physics P1 F/M 2020 exposes all 40 MCQs for variant /12");
+  check(await physicsP1FM20Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m20_qp_12.pdf","Physics P1 F/M 2020 /12 opens its exact direct question paper");
+
+  await page.selectOption("#tn-paper","p2");
+  const physicsP2FM20Text=await page.locator("#tn-question-results").textContent();
+  const physicsP2FM20Card=page.locator(".tn-result").filter({hasText:"9702/22/F/M/20 Q1"});
+  check(await page.locator(".tn-result").count()===7&&physicsP2FM20Text.includes("9702/22/F/M/20 Q7"),"Physics P2 F/M 2020 exposes all seven structured questions for variant /22");
+  check(await physicsP2FM20Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m20_qp_22.pdf","Physics P2 F/M 2020 /22 opens its exact direct question paper");
 
   await page.click("#tn-reset");
   check(await page.locator("#tn-subject").inputValue()==="maths"&&await page.locator("#tn-paper").inputValue()==="p1"&&await page.locator("#tn-component").count()===0&&await page.locator("#tn-question-type").count()===0,"reset restores defaults and no redundant filters are rendered");
