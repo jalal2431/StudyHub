@@ -2874,3 +2874,14 @@ This section supersedes earlier historical notes in this file that still describ
 - Main map: 3,606 unique references — Physics 2,245; Maths 803; CS 558. PR tests assert exact counts, sequential question numbering, valid topic/chapter IDs and direct QP sources; browser tests verify the three components and direct links.
 - Post-merge main regression #47658507908 and Pages deployment #47658507031 were in progress at checkpoint creation. Verify before claiming production site updated.
 - Next: run a fresh, exhaustive 2020–2026 catalogue-to-map audit for the requested AS scope (Maths P1/P4, Physics P1/P2/P3). Identify zero-mapped and partially mapped components, then close remaining gaps without adding A2. Computer Science remains 2022+ only. Treat 2020 M/J as cancelled-series practice-only, not a real exam sitting.
+
+
+## 2020–2026 AS catalogue-wide structural audit — branch pending
+
+- Compared the current topical map against every catalogue-listed component in the requested AS scope: Maths P1/P4 and Physics P1/P2/P3, years 2020–2026. 252 components total (Maths 90, Physics 162).
+- Every one of the 252 components has at least one mapped question reference: zero zero-mapped components.
+- These components contain 3,048 question references (Maths 803; Physics 2,245). Each component's mapped question numbers start at Q1 and are continuous through the highest mapped number; no duplicate question numbers or internal sequence gaps were found.
+- Physics distribution: P1 all 40 questions for each variant; P3 both practical tasks for each variant; P2 components contain 5–8 mapped questions. Maths P1 components contain 10–12 references; Mechanics components contain 5–8 references. These are observed map counts, not yet an independent expected-question-count comparison for every paper.
+- Added a regression guard to `topical-map-tests.js`: all 252 in-scope catalogue components must have references, no duplicate question numbers and continuous Q1..Qn numbering. CI/PR pending.
+- Important limitation: a continuous Q1..Qn sequence does not by itself prove that the highest mapped question equals the final question in the source paper. Continue a separate per-QP expected-final-question check, prioritising any component where the paper's total is not independently confirmed. Existing new-batch audits already cross-check exact counts; older batches still need a systematic final-question inventory.
+- 2020 May/June cancelled-series set remains separate and is not included in the 252 official sitting components. The 2026 October/November series is not yet in the available catalogue; add only after publication.
