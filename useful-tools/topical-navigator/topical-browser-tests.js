@@ -874,6 +874,8 @@ await page.selectOption("#tn-subject","cs");
 
   // 2021 O/N Physics AS: 120 MCQs, the omitted /22 Q2, and all five P3 practical variants.
   await page.selectOption("#tn-subject","physics");
+  await page.selectOption("#tn-year","21");
+  await page.selectOption("#tn-session","w");
   await page.selectOption("#tn-paper","p1");
   await page.selectOption("#tn-chapter","all");
   await page.selectOption("#tn-topic","all");
