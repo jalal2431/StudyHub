@@ -176,3 +176,21 @@ Scope: 9709 Mathematics P1/P4, followed by 9702 Physics P1/P2/P3. Do not duplica
 - Added all 22 questions for 9709/41, /42 and /43 O/N 2024.
 - 2024 Maths P1 and P4 are now complete across the verified F/M, M/J and O/N components. Next subject: 9702 Physics 2024.
 - Current totals: 1,367 overall — Maths 295, Physics 560, CS 512.
+
+
+## 9702 Physics Paper 1 — May/June 2024 first batch
+
+### 9702/11 M/J/24
+- QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_11.pdf
+- MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_ms_11.pdf
+- Both covers confirm Physics 9702/11, Paper 1 Multiple Choice, May/June 2024, 40 questions / 40 marks; MS lists Q1–Q40.
+- All 40 questions mapped across the 11 AS theory chapters: physical quantities/units; kinematics; dynamics; forces/pressure; work/energy; deformation; waves; superposition; electricity; DC circuits; particle physics.
+
+### 9702/13 M/J/24
+- QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_13.pdf
+- MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_ms_13.pdf
+- Both covers confirm Physics 9702/13, Paper 1 Multiple Choice, May/June 2024, 40 questions / 40 marks; MS lists Q1–Q40.
+- All 40 questions mapped across the same 11 AS theory chapters.
+
+### Existing 9702/12 M/J/24
+- Existing 40 chapter-level mappings retained; source updated in place to exact direct QP URL `9702_s24_qp_12.pdf`. No duplicate keys.
