@@ -164,7 +164,7 @@ const server=http.createServer((req,res)=>{
   check(await fmPhysicsP2_23Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m23_qp_22.pdf","Physics P2 F/M 2023 opens its matching direct QP");
   await page.selectOption("#tn-session","s");
   const mjPhysicsP2_23=await page.locator("#tn-question-results").textContent();
-  check(await page.locator(".tn-result").count()===21&&["9702/21/M/J/23 Q1","9702/22/M/J/23 Q1","9702/23/M/J/23 Q1"].every(code=>mjPhysicsP2_23.includes(code)),"Physics P2 M/J 2023 exposes all 21 mapped questions across variants 21, 22 and 23");
+  check(await page.locator(".tn-result").count()===23&&["9702/21/M/J/23 Q1","9702/22/M/J/23 Q1","9702/23/M/J/23 Q1"].every(code=>mjPhysicsP2_23.includes(code)),"Physics P2 M/J 2023 exposes all 23 mapped questions across variants 21, 22 and 23");
   for(const component of ["21","22","23"]){
    const card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9702/"+component+"/M/J/23 Q1",exact:true})});
    check(await card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_"+component+".pdf","Physics P2 M/J 2023 /"+component+" opens its matching direct QP");
