@@ -158,3 +158,13 @@ PR #69 is merged. The 67 references are live in main. The initial zero-mapped co
 
 
 PR #70 is merged; the 55 2021 M/J Maths references are live in main. Next in chronological order is the complete 2021 M/J Physics P1/P2/P3 set, including all 11 catalogue-listed variants.
+
+
+## 2021 May/June Physics AS coverage — PR #71 pending
+
+- Physics P1: /11,/12,/13 — 40 MCQs each (120).
+- Physics P2: /21,/22,/23 — 6 structured questions each (18).
+- Physics P3: /31,/32,/33,/34,/35 — 2 practical tasks each (10).
+- Total: 148 question/task references across all 11 catalogue-listed components. All QP/MS pairs checked; P1/P2 question-topic inventories cross-checked and P3 practical skill mappings checked against papers/mark schemes.
+- The pre-existing /21 and /22 P2 chapter-level placeholder records were upgraded in place to topic-level mapping; no duplicate references were added.
+- Static branch totals: 3,231 (Physics 1,994; Maths 679; CS 558), no duplicate keys or invalid topic IDs. Workload Manager totals 92 topic entries (Physics49, Maths13, CS30). CI pending.
