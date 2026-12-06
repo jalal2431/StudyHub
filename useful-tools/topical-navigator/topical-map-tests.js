@@ -1044,7 +1044,8 @@ for(const [component,count] of physicsP2_2026){
  const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="26"&&r.session==="s"&&r.component===component);
  assert.equal(rows.length,count,"9702/"+component+"/M/J/26 P2 has "+count+" mapped questions");
  assert.deepEqual(rows.map(r=>Number(r.question)).sort((a,b)=>a-b),Array.from({length:count},(_,i)=>i+1),"9702/"+component+"/M/J/26 P2 question numbers are complete and sequential");
- assert.ok(rows.every(r=>r.mappingLevel==="chapter"&&r.chapterIds.length>0&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_"+component+".pdf"),"9702/"+component+"/M/J/26 P2 uses chapter-level tags and exact direct QP source");
+ const expectedSource=component==="21"?"https://dynamicpapers.com/wp-content/uploads/2026/11/9702%20Physics%20June%202026%20Question%20Paper%20%2021.pdf?dl=1":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_"+component+".pdf";
+ assert.ok(rows.every(r=>r.mappingLevel==="chapter"&&r.chapterIds.length>0&&r.source===expectedSource),"9702/"+component+"/M/J/26 P2 uses chapter-level tags and its catalogue-matching direct QP source");
 }
 assert.equal(map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="26"&&r.session==="s"&&["21","22","23","24"].includes(r.component)).length,23,"all four 2026 Physics P2 components have 23 mapped questions");
 
