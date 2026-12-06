@@ -1863,6 +1863,67 @@ addTopics("maths","p4","9709","22","w","43","https://pastpapers.papacambridge.co
  {question:7,topicIds:["9709-p4-4.1"]}
 ]);
 
+// 2026 May/June 9618 AS components — mapped independently from the printed QPs.
+// Question-level syllabus tags are based on each paper's actual numbered questions.
+addTopics("cs","p1","9618","26","s","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s26_qp_11.pdf",[
+ {question:1,topicIds:["9618-p1-1.1"]},
+ {question:2,topicIds:["9618-p1-5.2"]},
+ {question:3,topicIds:["9618-p1-4.2"]},
+ {question:4,topicIds:["9618-p1-8.1","9618-p1-8.2","9618-p1-8.3"]},
+ {question:5,topicIds:["9618-p1-1.2a"]},
+ {question:6,topicIds:["9618-p1-3.2"]},
+ {question:7,topicIds:["9618-p1-2.1"]}
+]);
+addTopics("cs","p1","9618","26","s","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s26_qp_12.pdf",[
+ {question:1,topicIds:["9618-p1-1.2a"]},
+ {question:2,topicIds:["9618-p1-6.2"]},
+ {question:3,topicIds:["9618-p1-8.1","9618-p1-8.2","9618-p1-8.3"]},
+ {question:4,topicIds:["9618-p1-1.2b"]},
+ {question:5,topicIds:["9618-p1-1.1"]},
+ {question:6,topicIds:["9618-p1-3.1","9618-p1-2.1"]},
+ {question:7,topicIds:["9618-p1-5.1","9618-p1-5.2"]},
+ {question:8,topicIds:["9618-p1-3.2"]}
+]);
+addTopics("cs","p1","9618","26","s","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s26_qp_13.pdf",[
+ {question:1,topicIds:["9618-p1-6.2"]},
+ {question:2,topicIds:["9618-p1-3.2"]},
+ {question:3,topicIds:["9618-p1-1.2a","9618-p1-1.2b"]},
+ {question:4,topicIds:["9618-p1-8.1","9618-p1-8.2","9618-p1-8.3"]},
+ {question:5,topicIds:["9618-p1-5.1"]},
+ {question:6,topicIds:["9618-p1-1.1"]},
+ {question:7,topicIds:["9618-p1-4.2"]},
+ {question:8,topicIds:["9618-p1-3.1"]}
+]);
+addTopics("cs","p2","9618","26","s","21","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s26_qp_21.pdf",[
+ {question:1,topicIds:["9618-p2-11.2"]},
+ {question:2,topicIds:["9618-p2-10.1"]},
+ {question:3,topicIds:["9618-p2-12.1"]},
+ {question:4,topicIds:["9618-p2-9.2"]},
+ {question:5,topicIds:["9618-p2-11.3"]},
+ {question:6,topicIds:["9618-p2-10.3"]},
+ {question:7,topicIds:["9618-p2-10.4"]},
+ {question:8,topicIds:["9618-p2-9.2"]},
+ {question:9,topicIds:["9618-p2-10.1"]}
+]);
+addTopics("cs","p2","9618","26","s","22","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s26_qp_22.pdf",[
+ {question:1,topicIds:["9618-p2-11.1","9618-p2-11.2","9618-p2-11.3"]},
+ {question:2,topicIds:["9618-p2-9.1"]},
+ {question:3,topicIds:["9618-p2-10.3","9618-p2-9.2"]},
+ {question:4,topicIds:["9618-p2-10.4"]},
+ {question:5,topicIds:["9618-p2-9.2","9618-p2-10.2"]},
+ {question:6,topicIds:["9618-p2-10.2"]}
+]);
+addTopics("cs","p2","9618","26","s","23","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s26_qp_23.pdf",[
+ {question:1,topicIds:["9618-p2-11.2"]},
+ {question:2,topicIds:["9618-p2-10.1"]},
+ {question:3,topicIds:["9618-p2-12.1"]},
+ {question:4,topicIds:["9618-p2-9.2"]},
+ {question:5,topicIds:["9618-p2-10.3"]},
+ {question:6,topicIds:["9618-p2-10.4"]},
+ {question:7,topicIds:["9618-p2-9.2"]},
+ {question:8,topicIds:["9618-p2-10.1"]}
+]);
+
 var api={version:1,records:records};
 root.StudyHubTopicalQuestionMap=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
