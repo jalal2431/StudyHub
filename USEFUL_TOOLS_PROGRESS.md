@@ -2300,3 +2300,10 @@ This section supersedes earlier historical notes in this file that still describ
 - Added both questions for all 11 components (22 references) using the existing practical-skills hierarchy: apparatus/measurement, data collection and quality, tables/graphs, interpretation, conclusions, uncertainty and evaluation. This follows the established 2025 P3 mapping structure and does not introduce new skill IDs.
 - Added map assertions for two sequential questions per component, practical-skill IDs and exact QP source. Browser checks cover F/M, M/J and O/N 2024 sessions and direct QP links.
 - Expected totals: 1,637 overall — Physics 830, Maths 295, CS 512. CI pending.
+
+
+## 2024 Physics P3 browser regression correction — 6 December 2026
+
+- Useful Tools run `47588686999` passed data/catalogue checks and Workload Manager browser tests, then failed at the old initial Paper 3 browser assertion. That assertion only allowed `/25` references, but this PR correctly adds `/24` practical papers to the default archive.
+- Updated the initial P3 acceptance check to allow the verified 2024 and 2025 question-reference years while still requiring valid 9702 Paper 3 Q1/Q2 records. This is a stale browser expectation, not a map or source error.
+- Re-run the full Useful Tools workflow on the new branch head before merging PR #46.
