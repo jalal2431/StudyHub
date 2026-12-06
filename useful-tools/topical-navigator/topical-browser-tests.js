@@ -792,6 +792,8 @@ await page.selectOption("#tn-subject","cs");
   // 2021 F/M Physics P1, P2 and P3: all catalogue-listed variants.
   await page.selectOption("#tn-subject","physics");
   await page.selectOption("#tn-paper","p1");
+  await page.selectOption("#tn-year","21");
+  await page.selectOption("#tn-session","m");
   const physicsP1FM21Text=await page.locator("#tn-question-results").textContent();
   const physicsP1FM21Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
   check(await page.locator(".tn-result").count()===40&&physicsP1FM21Text.includes("9702/12/F/M/21 Q1")&&physicsP1FM21Text.includes("9702/12/F/M/21 Q40"),"Physics P1 F/M 2021 exposes all 40 MCQs of /12");
