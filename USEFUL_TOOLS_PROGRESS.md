@@ -2734,3 +2734,13 @@ This section supersedes earlier historical notes in this file that still describ
 - Static branch validation: 3,040 unique references (Physics 1,858; Maths 624; CS 558), zero duplicate keys, zero invalid topic IDs, all four updated test files parse.
 - Source audit: question-vault/2021-feb-march-as-audit.md. Branch as/2021-feb-march-all-variants; PR/CI/merge pending. Do not count these 67 references as live until CI passes and the PR merges.
 - Next official series after this batch: 2021 May/June, then 2021 October/November; keep all listed variants and AS-only scope.
+
+
+## Post-PR #69 AS checkpoint — 6 December 2026
+
+- Main map: 3,040 references — Physics 1,858; Maths 624; Computer Science 558.
+- PR #69 merged all five 2021 F/M AS components (Maths P1/P4 and Physics P1/P2/P3), adding 67 question/task references. Full regression/browser workflow passed (run #47652106463).
+- Physics Workload Manager now has 45 topic entries: the missing current AS 9.3 Resistance and resistivity plus clearly labelled legacy-AS electric-field topics 9.4 and 9.5. This avoids forcing old-syllabus electric-field questions into unrelated current topics.
+- Initial catalogue-to-map zero-component gaps: 67 initially; 27 are now closed by PRs #65–#69, leaving 40 in the original catalogue comparison. Cancelled June 2020 practice papers remain a separate 17-component candidate set, pending a visible practice-only label and legacy syllabus handling.
+- Post-merge main regression run #47652193642 and Pages deployment #47652192754 were in progress/queued at checkpoint update; verify both before reporting deployment.
+- Next official series: 2021 May/June, then 2021 October/November. Preserve all variants and AS-only scope; do not return to A2 papers.
