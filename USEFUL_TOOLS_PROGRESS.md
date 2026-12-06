@@ -3067,3 +3067,10 @@ This section supersedes earlier historical notes in this file that still describ
 - The PR's Useful Tools workflow run `47675317940` failed only in the Topical Navigator browser acceptance. The exact failure is the M/J 2023 Physics P2 result count: the browser test expected 21, while the merged, source-audited map now includes Q8 for /21 and /22 in addition to its previous 21 questions, for 23 total across /21–/23. Map data regression passed and already asserts those two added Q8 mappings.
 - Follow-up PR #79 (`fix/2023-physics-p2-browser-count`) corrected the stale expected total to 23 and was merged at `86381661ba645be75909cd61cadbb1648510239e`. Its PR regression workflow `47676886131` passed; the post-merge `main` workflow `47677056635` also passed.
 - Checked the live GitHub Pages site after merge. The deployed Topical Navigator `topical-map.js` includes both M/J 2023 Physics P2 Q8 mappings (/21 and /22), confirming the corrected map is live.
+
+
+## 2020 Physics P1 final-question source verification - 6 December 2026
+
+- Fetched all four catalogue-linked 2020 Physics P1 QP/MS pairs and visually checked each QP cover, final question-bearing page and matching MS cover.
+- All four papers contain 40 questions and 40 marks; each final numbered question is Q40 and matches the map's 40 references: F/M /12; O/N /11, /12 and /13. The O/N /11 PDF places Q39–Q40 above copyright acknowledgements on printed page 20. The O/N /12 paper has a blank page after Q40. F/M means February/March; cancelled M/J 2020 remains separate.
+- Recorded exact source links and final-page positions in `question-vault/2020-physics-p1-final-question-source-audit.md`. The source endpoint audit now covers 101 of 252 components; 151 remain. No map or regression-test changes were needed.
