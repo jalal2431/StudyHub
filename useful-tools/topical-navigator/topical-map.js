@@ -2132,6 +2132,40 @@ addTopics("maths","p4","9709","23","s","43","https://pastpapers.papacambridge.co
  {question:7,topicIds:["9709-p4-4.5"]}
 ]);
 
+
+ 
+// 2020 February/March Mathematics 9709 Paper 1 /12 — 12 questions, 75 marks.
+addTopics("maths","p1","9709","20","m","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m20_qp_12.pdf",[
+ {question:1,topicIds:["9709-p1-1.2"]},
+ {question:2,topicIds:["9709-p1-1.1"]},
+ {question:3,topicIds:["9709-p1-1.8"]},
+ {question:4,topicIds:["9709-p1-1.7"]},
+ {question:5,topicIds:["9709-p1-1.5"]},
+ {question:6,topicIds:["9709-p1-1.6"]},
+ {question:7,topicIds:["9709-p1-1.4"]},
+ {question:8,topicIds:["9709-p1-1.6"]},
+ {question:9,topicIds:["9709-p1-1.2"]},
+ {question:10,topicIds:["9709-p1-1.7"]},
+ {question:11,topicIds:["9709-p1-1.5"]},
+ {question:12,topicIds:["9709-p1-1.3"]}
+]);
+
+// 2020 February/March Physics 9702 Paper 1 /12 — 40 MCQs.
+// Historical topic labels are mapped to the current AS Workload Manager chapter IDs.
+addChapterTopics("20","m","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m20_qp_12.pdf",[
+ [1],[1],[1],[1],[1],[3],[2],[3],[2],[3],
+ [3],[4],[4],[5],[5],[5],[5],[5],[6],[6],
+ [7],[7],[7],[7],[8],[7],[7],[7],[7],[9],
+ [9],[10],[10],[10],[10],[10],[10],[11],[11],[11]
+]);
+
+// 2020 February/March Physics 9702 Paper 2 /22 — 7 structured questions.
+// Question-to-chapter assignments follow the verified paper question inventory.
+addChapterTopics("20","m","22","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m20_qp_22.pdf",[
+ [1],[7],[5],[7],[10],[9],[11]
+]);
+
+
 var api={version:1,records:records};
 root.StudyHubTopicalQuestionMap=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
