@@ -19,7 +19,7 @@ A static comparison of `past-papers/catalogue.js` with `useful-tools/topical-nav
 | Year/session | Missing P1 | Missing P4 (Mechanics) |
 |---|---|---|
 | 2020 F/M (`m`) | /12 | /42 |
-| 2020 O/N (`w`) | /11, /12, /13 | /41, /42, /43 |
+| 2020 O/N (`w`) | Complete in PR #66: /11 (12), /12 (11), /13 (11) | Complete in PR #66: /41 (7), /42 (8), /43 (7) |
 | 2021 F/M (`m`) | /12 | /42 |
 | 2021 M/J (`s`) | /11, /12, /13 | /41, /42, /43 |
 | 2021 O/N (`w`) | /11, /12, /13 | /41, /42, /43 |
@@ -79,7 +79,7 @@ A component is complete only when all of the following are true:
 ## Status at audit creation
 
 - Current main-branch map baseline: 2,697 records (Physics 1,608; Maths 531; CS 558).
-- The 67 missing components above are a catalogue-to-map gap count only; they do not include the additional 2020 M/J cancelled-series practice papers not yet in the catalogue.
+- The initial 67 missing components were a catalogue-to-map gap count only. The first 2020 F/M batch has merged (three mapped components); the six 2020 O/N Maths components are mapped on PR #66, pending CI/merge. The current remaining count after PR #65 is 64; after PR #66 merges it will be 58. This count does not include the additional 2020 M/J cancelled-series practice papers not yet in the catalogue.
 - The 2020 M/J papers are to be added only after pair-by-pair source verification and clear practice-only labelling.
 - No question-map or catalogue production changes were made by this audit.
 
