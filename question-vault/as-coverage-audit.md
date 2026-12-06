@@ -167,7 +167,7 @@ PR #70 is merged; the 55 2021 M/J Maths references are live in main. Next in chr
 - Physics P3: /31,/32,/33,/34,/35 — 2 practical tasks each (10).
 - Total: 148 question/task references across all 11 catalogue-listed components. All QP/MS pairs checked; P1/P2 question-topic inventories cross-checked and P3 practical skill mappings checked against papers/mark schemes.
 - The pre-existing /21 and /22 P2 chapter-level placeholder records were upgraded in place to topic-level mapping; no duplicate references were added.
-- Static branch totals: 3,231 (Physics 1,994; Maths 679; CS 558), no duplicate keys or invalid topic IDs. Workload Manager totals 92 topic entries (Physics49, Maths13, CS30). CI pending.
+- Static branch totals: 3,231 (Physics 1,994; Maths 679; CS 558), no duplicate keys or invalid topic IDs. Workload Manager totals 92 topic entries (Physics49, Maths13, CS30). PR #71 merged as `e62bb5cd52816ce4245bdcdf95dd951a0e52c9bb`; branch regression passed (run #47653286981), and post-merge regression passed (run #47653391848). Pages deploy run #47653390668 was cancelled; verify a later deployment before claiming live.
 
 
 PR #71 is merged. The 2021 M/J Physics set is complete across all 11 catalogue-listed variants. The original zero-mapped component gap count is now 23 (excluding the separate cancelled 2020 M/J practice set).
