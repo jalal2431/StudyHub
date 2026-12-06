@@ -2334,3 +2334,11 @@ This section supersedes earlier historical notes in this file that still describ
 - Added sequential numbering, chapter-level mapping and exact source assertions for all six components; browser checks now verify all 20 M/J results, all 20 O/N results and the six matching direct QP links. F/M /22 remains unchanged.
 - Current totals remain 1,637 mapped questions — Physics 830, Maths 295, CS 512; catalogue 971 component records.
 - Next Physics priority: expand earlier 2023 and 2022 papers where catalogue entries exist, audit missing catalogue components, and preserve exact QP sources and regression/browser coverage. Continue Maths after the 2024 Physics audit.
+
+ 
+## 2023 Physics May/June catalogue gap found and fixed — 6 December 2026
+
+- A catalogue audit found that Physics 9702 May/June 2023 was missing entirely, even though the 2023 February/March and October/November sessions were present. This would have hidden an entire 17-component session from the Full Paper Finder.
+- Added the verified M/J 2023 component set: P1 /11,/12,/13; P2 /21,/22,/23; P3 /31,/32,/33,/34,/35; P4 /41,/42,/43; P5 /51,/52,/53. The matching QP and MS filenames are available in the public Cambridge paper archives.
+- Added catalogue regression assertions for the exact 17-component inventory and matching direct QP/MS filenames. The catalogue increases from 971 to 988 component records (PapaCambridge records from 959 to 976); question-map totals are unchanged in this catalogue-only change.
+- This is a verified catalogue completeness correction. Next: map the 2023 Physics P2 and other useful components against the newly exposed catalogue entries, with exact sources and tests.
