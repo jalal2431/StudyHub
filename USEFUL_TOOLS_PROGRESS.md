@@ -2775,3 +2775,13 @@ This section supersedes earlier historical notes in this file that still describ
 - Added exact count/topic/source assertions, browser acceptance for all 11 components, and Workload Manager/Topical Navigator selector-count tests. All changed test files parse; full CI pending.
 - Source audit: question-vault/2021-may-june-physics-audit.md. Branch as/2021-may-june-physics-all-variants; PR/CI/merge pending. Do not count these 148 references as live until checks pass and the PR merges.
 - Next official series: 2021 October/November Maths P1/P4 and Physics P1/P2/P3, all variants. Keep AS-only scope.
+
+
+## Post-PR #71 AS checkpoint — 6 December 2026
+
+- Main map: 3,231 references — Physics 1,994; Maths 679; Computer Science 558.
+- PR #71 merged all 11 2021 M/J Physics components: P1 /11,/12,/13 (120 MCQs); P2 /21,/22,/23 (18 structured questions); P3 /31,/32,/33,/34,/35 (10 practical tasks). Added 136 new unique records and upgraded 12 existing P2 placeholders, for 148 fully mapped references in this series. Regression/browser workflow passed (run #47653286981).
+- Physics Workload Manager now has 49 topics (including the missing current AS work/efficiency, power, resistance/resistivity and labelled legacy 2019–2021 measurements, types of force and electric-field topics). Total Workload Manager topics: 92.
+- Initial catalogue-to-map zero-component gaps: 67 initially; 44 closed by PRs #65–#71, leaving 23 in the original catalogue comparison. Cancelled June 2020 practice papers remain a separate 17-component candidate set, not yet mapped or added to Paper Finder.
+- Main regression run #47653391848 and Pages deployment #47653390668 were in progress at checkpoint; verify both before reporting deployment.
+- Next official series: 2021 October/November Maths P1/P4 and Physics P1/P2/P3, all catalogue-listed variants. Keep AS-only scope.
