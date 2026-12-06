@@ -89,6 +89,13 @@ function addTopics(subject,paperId,code,year,session,component,source,questions)
   records.push({subject:subject,paperId:paperId,code:code,year:year,session:session,component:component,question:String(q.question),chapterIds:[],topicIds:q.topicIds,mappingLevel:"topic",source:source});
  });
 }
+// 2024 February/March Physics Paper 1 variant 12 — 40 MCQs; exact QP/MS covers verified.
+addChapterTopics("24","m","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m24_qp_12.pdf",[
+ [1],[3],[1],[3],[2],[2],[2],[3],[2],[4],
+ [4],[4],[4],[4],[3],[5],[4],[5],[5],[3,5],
+ [6],[6],[6],[7],[7],[7],[7],[7],[8],[8],
+ [8],[9],[10],[10],[10],[9],[9],[11],[11],[11]
+]);
 addTopics("maths","p1","9709","25","s","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_12.pdf",[
  {question:1,topicIds:["9709-p1-1.2"]},
  {question:2,topicIds:["9709-p1-1.1"]},
