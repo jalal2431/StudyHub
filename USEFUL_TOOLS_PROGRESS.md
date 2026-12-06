@@ -2348,3 +2348,12 @@ This section supersedes earlier historical notes in this file that still describ
 
 - Initial run `47589419113` failed only in the new catalogue assertion: `assert.deepEqual` compared an array created inside the VM context with a host-realm array. The printed actual and expected component lists were identical; this was a cross-realm prototype mismatch, not a catalogue-content mismatch.
 - Changed the assertion to compare the sorted component list as a comma-joined string, while retaining the exact 17-component inventory and matching QP/MS direct filename checks. Re-run the full workflow before merging PR #48.
+
+
+## 2023 Physics May/June catalogue gap merged — 6 December 2026
+
+- PR #48 merged into main as `37455a846744b639f571a4fbf715ab251cd8c1f8`.
+- Useful Tools workflow run `47589480094` passed all 16 checks after correcting a cross-realm assertion in the new catalogue test.
+- Added the missing Physics 9702 May/June 2023 session with all 17 available components: P1 /11-/13, P2 /21-/23, P3 /31-/35, P4 /41-/43 and P5 /51-/53. The QP/MS file inventory was independently cross-checked against public archives.
+- Full Paper Finder catalogue now contains 988 direct-PDF component records (976 PapaCambridge, 6 Dynamic Papers legacy overrides, 6 AskZ 9618 M/J 2022 files). Question-map totals remain 1,637 — Physics 830, Maths 295, CS 512.
+- New finding: 2023 M/J was a missing Physics session, not an unavailable session. Continue by adding topic references for newly exposed 2023 Physics papers, starting with P2, then audit P1/P3/P4/P5 and older years. Do not assume catalogue omissions are true exam-session omissions.
