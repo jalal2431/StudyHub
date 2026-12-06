@@ -630,7 +630,7 @@ await page.selectOption("#tn-subject","cs");
   const mathsM1_2026Text=await page.locator("#tn-question-results").textContent();
   const mathsM1_2026Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
   const mathsM1_2026Components=[["41",6],["42",7],["43",7],["45",5]];
-  check(await page.locator(".tn-result").count()===25&&mathsM1_2026Components.every(([component,count])=>mathsM1_2026Text.includes("9709/"+component+"/M/J/26 Q1")&&mathsM1_2026Text.includes("9709/"+component+"/M/J/26 Q"+count)),"Maths 2026 M/J M1 exposes all 25 questions across four variants");
+  check(await page.locator(".tn-result").count()===27&&mathsM1_2026Components.every(([component,count])=>mathsM1_2026Text.includes("9709/"+component+"/M/J/26 Q1")&&mathsM1_2026Text.includes("9709/"+component+"/M/J/26 Q"+count)),"Maths 2026 M/J M1 exposes all 27 questions across four variants");
   check(mathsM1_2026Components.every(([component])=>mathsM1_2026Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_qp_"+component+".pdf")),"all four Maths 2026 M1 variants open their exact direct question papers");
 
   await page.selectOption("#tn-subject","physics");
