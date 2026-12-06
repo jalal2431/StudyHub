@@ -2664,3 +2664,16 @@ This section supersedes earlier historical notes in this file that still describ
 
 
 - Latest verified main checkpoint after PR #66: map 2,812 records (Physics 1,655; Maths 599; CS 558). The 2020 O/N Maths six-variant set is now in main; full 2020 O/N Physics and remaining Maths gaps still need mapping.
+
+
+### 2020 October/November Physics P1 + P2 all-variant batch — branch validation
+
+- Prepared all six missing 9702 O/N/20 theory components: P1 /11, /12, /13 (40 MCQs each) and P2 /21 (8 questions), /22 (7), /23 (7).
+- Exact QP/MS pairs were checked for every component. The /12 QP was verified through an alternate PDF host because the PapaCambridge QP endpoint did not render in the source checker; its matching PapaCambridge MS cover was verified. The map retains the catalogue's exact PapaCambridge QP link.
+- Question classifications were cross-checked against per-component Exam Science inventories. Historical full-syllabus topic codes were translated into current AS Workload Manager chapter IDs; multi-topic chapter tags are retained where the inventory lists them.
+- Added 142 references, sequential question-number assertions, exact chapter-set assertions, exact QP-source assertions and browser acceptance for all six variants and all 142 questions.
+- Static validation on branch: 2,954 unique references (Physics 1,797; Maths 599; CS 558), no duplicate keys and no invalid Workload Manager chapter IDs.
+- Source audit: `question-vault/2020-physics-on-audit.md`; overall reconciliation updated.
+- Branch: `as/2020-physics-p1-p2-all-variants`. PR/CI/merge pending. Do not count these 142 as live until regression/browser checks pass and the PR merges.
+- The 2020 O/N Physics P3 practical variants (/31, /33, /34, /35, /36) remain unmapped and are not included in this batch. The 2020 O/N Physics session is not complete until all five P3 variants are mapped.
+- Do not resume A2 work.
