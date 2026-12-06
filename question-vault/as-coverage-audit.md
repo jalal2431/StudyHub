@@ -264,3 +264,11 @@ PR #71 is merged. The 2021 M/J Physics set is complete across all 11 catalogue-l
 - All 252 catalogue-listed AS components from 2020–2026 now have map references. Current AS map total remains 3,048 (Maths 803, Physics 2,245).
 - The merged test guards against zero-mapped components, duplicate question numbers and internal Q-number gaps.
 - A separate expected-final-question audit is still required to prove that every mapped component reaches the final question in its actual QP. Do not call this full per-question completeness yet.
+
+
+## 2022 per-component source-count reconciliation
+
+- New audit: `question-vault/2022-as-maths-physics-audit.md`.
+- All 39 catalogue-listed 2022 AS components are reconciled: Maths 124 refs (14 components), Physics 349 refs (25 components), 473 total.
+- Session totals: F/M 67, M/J 204, O/N 202. Per-component mapped counts and exact catalogue QP/MS links are listed in the audit.
+- The batch PRs (#55–#58 and #73) assert the exact expected counts and sequential numbering for their covered components.
