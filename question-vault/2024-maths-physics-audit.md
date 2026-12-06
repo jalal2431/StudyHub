@@ -201,3 +201,12 @@ Scope: 9709 Mathematics P1/P4, followed by 9702 Physics P1/P2/P3. Do not duplica
 - PR #42 merged as `13edc3f7a5497ff20abe6af2a1afcb1331530ee0`; Useful Tools run `47587675804` passed all 16 steps.
 - 9702/11 and /13 M/J 2024 each have 40 MCQs mapped; existing /12 has 40 and now points to the direct QP. Total 120 P1 references for M/J 2024.
 - Current totals: 1,447 overall — Physics 640, Maths 295, CS 512.
+
+
+## 9702 Physics Paper 2 — F/M 2024
+
+### 9702/22 F/M/24
+- QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m24_qp_22.pdf
+- MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m24_ms_22.pdf
+- Both covers confirm Physics 9702/22, Paper 2 AS Structured Questions, February/March 2024, maximum 60 marks. The QP contains eight numbered questions.
+- All eight questions mapped at chapter level: physical quantities/power/intensity; projectile motion and fluid forces; deformation and Young modulus; alpha decay/momentum; transverse waves and EM spectrum; double-slit interference/stationary waves; potential difference/internal resistance/circuit; fundamental particles/radioactive decay.

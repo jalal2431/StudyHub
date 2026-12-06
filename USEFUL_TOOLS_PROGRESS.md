@@ -2243,3 +2243,11 @@ This section supersedes earlier historical notes in this file that still describ
 - The 2024 M/J Physics P1 set now has 120 mapped MCQs across /11,/12,/13.
 - Current totals: 1,447 mapped questions — Physics 640, Maths 295, CS 512; catalogue 971 component records.
 - Next: add 9702/22 F/M 2024 Paper 2, then continue the remaining 2024 Physics P1/P2/P3 variants. P3 practical skills remain a separate mapping scope.
+
+
+## 2024 Physics P2 F/M 2024 — 6 December 2026
+
+- Verified the 9702/22 F/M 2024 QP and matching MS covers: Paper 2 AS Structured Questions, February/March 2024, 60 marks. The QP contains eight numbered questions.
+- Added all eight questions to the existing AS Physics chapter tree: units/power/intensity; projectile motion and fluid forces; deformation/Young modulus; alpha decay and momentum; transverse/EM waves; double-slit interference and stationary waves; internal resistance and filament-lamp circuits; fundamental particles and radioactive decay.
+- Added map and browser assertions for eight sequential questions, exact QP source and direct opening.
+- Expected totals: 1,455 overall — Physics 648, Maths 295, CS 512. CI pending.
