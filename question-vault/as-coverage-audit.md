@@ -245,3 +245,14 @@ PR #71 is merged. The 2021 M/J Physics set is complete across all 11 catalogue-l
 - This closes the three zero-mapped 2023 F/M components identified in the catalogue audit.
 - Post-merge regression #47658507908 and Pages deployment #47658507031 were running; verify before claiming production site is updated.
 - Next action is a full 2020–2026 AS coverage audit against every available catalogue component, including partial mapping checks.
+
+
+## 2020–2026 catalogue-wide AS structural coverage audit — PR pending
+
+- Scope: every catalogue-listed Maths P1/P4 and Physics P1/P2/P3 component from 2020 through 2026. Total 252 components: Maths 90, Physics 162.
+- 0/252 components are unmapped. Total mapped questions: 3,048 (Maths 803; Physics 2,245).
+- No duplicate question numbers and no internal numbering gaps: every component's map starts at Q1 and has a continuous sequence through its current highest mapped question.
+- Observed count distributions: Maths components 5–12; Physics P1 40 each, P2 5–8, P3 2 each. These are mapped counts, not a substitute for checking each QP's independently verified final question number.
+- A new regression guard ensures future changes cannot leave any of the 252 scoped catalogue components with zero mapped questions or internal numbering gaps.
+- Follow-up still required: independently verify the expected final question number for each of the 252 QPs. The structural audit alone cannot prove that no trailing question is missing.
+- 2020 M/J cancelled-series practice papers remain excluded from official-sitting totals; 2026 O/N remains pending publication.
