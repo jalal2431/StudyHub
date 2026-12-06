@@ -942,7 +942,9 @@ await page.selectOption("#tn-subject","cs");
   await page.selectOption("#tn-chapter","all");
   const physicsP1ON23Text=await page.locator("#tn-question-results").textContent();
   const physicsP1ON23Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(els=>els.map(el=>el.getAttribute("href")));
-  check(await page.locator(".tn-result").count()===40&&physicsP1ON23Text.includes("9702/12/O/N/23 Q1")&&physicsP1ON23Text.includes("9702/12/O/N/23 Q40"),"Physics P1 O/N 2023 /12 exposes all 40 MCQs");
+  const physicsP1ON23Count=await page.locator(".tn-result").count();
+  const physicsP1ON23Filters=await Promise.all(["#tn-subject","#tn-paper","#tn-year","#tn-session","#tn-chapter"].map(selector=>page.locator(selector).inputValue()));
+  check(physicsP1ON23Count===40&&physicsP1ON23Text.includes("9702/12/O/N/23 Q1")&&physicsP1ON23Text.includes("9702/12/O/N/23 Q40"),"Physics P1 O/N 2023 /12 exposes all 40 MCQs; actual="+physicsP1ON23Count+" filters="+physicsP1ON23Filters.join("|")+" sample="+physicsP1ON23Text.slice(0,240));
   check(physicsP1ON23Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_12.pdf"),"Physics P1 O/N 2023 /12 opens its exact direct QP");
 
   await page.click("#tn-reset");
