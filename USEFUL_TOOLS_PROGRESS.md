@@ -2342,3 +2342,9 @@ This section supersedes earlier historical notes in this file that still describ
 - Added the verified M/J 2023 component set: P1 /11,/12,/13; P2 /21,/22,/23; P3 /31,/32,/33,/34,/35; P4 /41,/42,/43; P5 /51,/52,/53. The matching QP and MS filenames are available in the public Cambridge paper archives.
 - Added catalogue regression assertions for the exact 17-component inventory and matching direct QP/MS filenames. The catalogue increases from 971 to 988 component records (PapaCambridge records from 959 to 976); question-map totals are unchanged in this catalogue-only change.
 - This is a verified catalogue completeness correction. Next: map the 2023 Physics P2 and other useful components against the newly exposed catalogue entries, with exact sources and tests.
+
+
+## 2023 M/J catalogue regression fix — 6 December 2026
+
+- Initial run `47589419113` failed only in the new catalogue assertion: `assert.deepEqual` compared an array created inside the VM context with a host-realm array. The printed actual and expected component lists were identical; this was a cross-realm prototype mismatch, not a catalogue-content mismatch.
+- Changed the assertion to compare the sorted component list as a comma-joined string, while retaining the exact 17-component inventory and matching QP/MS direct filename checks. Re-run the full workflow before merging PR #48.
