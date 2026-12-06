@@ -2686,3 +2686,18 @@ This section supersedes earlier historical notes in this file that still describ
 - Catalogue-to-map gaps from the initial 67 comparison: 20 components now closed by PRs #65, #66 and #67; 47 remain within the original catalogue. Separate 2020 M/J cancelled-series practice papers are not included in this count.
 - Remaining active scope continues to be Maths P1/P4 and Physics P1/P2/P3 only, every variant, 2020–2026. CS 9618 P1/P2 2022–2026 remains audit-only for any overlooked variant/question; no legacy 9608 backfill.
 - Next priority: close the remaining 2020 F/M gaps (Maths P4 /42 and Physics P3 /33, with exact QP/MS pair verification), then 2020 M/J cancelled-series practice-paper catalogue decision/coverage, then continue chronologically with 2021 variants. No A2 work.
+
+
+### 2020 February/March final AS gaps — branch validation
+
+- Completed the two deferred catalogue components from the 2020 F/M first batch:
+  - Maths 9709 Paper 4 Mechanics /42: all 7 questions, 50 marks.
+  - Physics 9702 Paper 3 Advanced Practical Skills /33: both practical tasks, 40 marks.
+- Verified the exact QP/MS pairs. Maths /42 QP/MS covers show 9709/42, Mechanics, February/March 2020, maximum 50. Physics /33 QP/MS covers show 9702/33, Advanced Practical Skills 1, March 2020, maximum 40. The QP body was inspected for every numbered question/task.
+- Maths question-topic assignments cross-checked against the question-by-question inventory and paper body: power; constant acceleration; friction/limiting equilibrium; work-energy; forces/equilibrium; connected particles, acceleration and momentum; variable acceleration.
+- Physics P3 task mappings use the established practical-skill taxonomy and were checked against the actual experiment and the matching mark scheme: rod oscillations / data table / graph / gradient / intercept for Q1; coil magnetic-field investigation / measurements / uncertainty / comparison / limitations and improvements for Q2.
+- Added 9 references, exact sequential-number assertions, topic/skill-set assertions, direct-QP URL assertions, and browser acceptance for both components.
+- Static validation on branch: 2,973 unique records (Physics 1,809; Maths 606; CS 558), no duplicate keys and no invalid Workload Manager topic IDs.
+- Source audit: `question-vault/2020-march-final-gaps-audit.md`.
+- Branch: `as/2020-march-final-physics-maths-gaps`; PR/CI/merge pending. Do not count the 9 new references as live until regression/browser checks pass and the PR merges.
+- With this batch, the initial 2020 F/M gaps in Maths P4 /42 and Physics P3 /33 are covered. No A2 work.
