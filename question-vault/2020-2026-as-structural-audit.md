@@ -21,9 +21,9 @@ Computer Science is intentionally excluded from the 2020–2026 sweep; its curre
 | Physics components | 162 |
 | Components with at least one mapped question | 252 |
 | Zero-mapped components | 0 |
-| Total question references | 3,048 |
+| Total question references | 3,050 |
 | Maths references | 803 |
-| Physics references | 2,245 |
+| Physics references | 2,247 |
 | Duplicate question numbers | 0 |
 | Internal question-number gaps | 0 |
 
@@ -42,7 +42,7 @@ For every catalogue component, the map contains at least one reference; question
 | 2022 M/J | 17 | 53 | 151 | 204 |
 | 2022 O/N | 17 | 53 | 149 | 202 |
 | 2023 F/M | 5 | 18 | 49 | 67 |
-| 2023 M/J | 17 | 54 | 151 | 205 |
+| 2023 M/J | 17 | 54 | 153 | 207 |
 | 2023 O/N | 17 | 54 | 152 | 206 |
 | 2024 F/M | 5 | 18 | 50 | 68 |
 | 2024 M/J | 17 | 53 | 150 | 203 |

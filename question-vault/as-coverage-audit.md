@@ -279,3 +279,11 @@ PR #71 is merged. The 2021 M/J Physics set is complete across all 11 catalogue-l
 - PR #77 adds full count assertions for 2021 O/N Physics P2 /21 (6), /22 (7), /23 (6); it merged and CI passed.
 - Post-merge main regression #47659888165 passed; Pages deployment #47659887415 was cancelled.
 - The 2020 M/J cancelled practice-only set remains outside the official 252-component scope; 2026 O/N is awaiting publication.
+
+
+## 2023 Physics P2 source-endpoint correction — 6 December 2026
+
+- A source-level review of all seven 2023 Physics P2 variants found that M/J /21 and /22 both end at Q8, although the map and previous component assertions stopped at Q7.
+- Added the two missing Q8 mappings and exact count assertions. The other five variants' final question numbers match their mapped endpoints.
+- Current AS total is 3,050 references (Maths 803; Physics 2,247) across the same 252 components. See `question-vault/2023-physics-p2-final-question-source-audit.md` and the refreshed component matrix.
+- The wider expected-final-question audit remains open for the other components. A continuous Q1..Qn sequence cannot establish that n is the source paper's last question.

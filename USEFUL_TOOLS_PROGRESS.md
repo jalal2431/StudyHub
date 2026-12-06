@@ -2938,3 +2938,21 @@ This section supersedes earlier historical notes in this file that still describ
 - Post-merge main regression run #47659888165 also passed. The corresponding Pages deployment #47659887415 was cancelled; GitHub Pages is not verified live at this checkpoint.
 - The 252-component official AS scope now has a component matrix with direct QP/MS links and mapped counts. The data-test suite asserts full question counts/sequential numbering across the year/session batches; the 2021 O/N P2 variants were the last identified component-level count-test gap and now have explicit /21=6, /22=7, /23=6 assertions.
 - Outstanding boundary items: 2020 M/J cancelled practice-only set (17 components / 203 references) is not yet in the catalogue/map; 2026 O/N is not yet released. Keep both separate from the 252 released official-sitting components.
+
+
+## 2023 Physics P2 final-question verification and correction — 6 December 2026
+
+- Independently fetched the seven exact 2023 Physics P2 QP/MS pairs listed in the component matrix. Visually checked the printed QP and matching MS covers and the last substantive page of every QP.
+- Found that M/J 2023 9702/21 and /22 each end at Q8, while the map and prior regression assertion stopped at Q7. Added one chapter-level Q8 reference to each. /21 Q8 maps to dynamics and particle physics; /22 Q8 maps to particle physics.
+- The other five variants match their mapped final question: F/M /22=Q7; M/J /23=Q7; O/N /21=Q7, /22=Q7, /23=Q8. All seven printed MS covers match the corresponding QP session/component and show 60 maximum marks.
+- Updated the 2023 source audit, AS component matrix, structural totals and regression assertions. The matrix now records 3,050 AS references (Maths 803, Physics 2,247); 2023 M/J Physics P2 gains two references.
+- Topical Navigator data tests passed with 3,608 references (Physics 2,247; Maths 803; CS 558). Both changed JavaScript files pass `node --check`. No commit, push, merge or Pages deployment was performed.
+- Next: continue checking final QP endpoints against the remaining matrix rows, then validate and publish the accumulated branch changes. A continuous sequence still does not certify the final source question.
+
+
+## 2024 Physics P2 final-question source verification — 6 December 2026
+
+- Fetched all seven exact F/M, M/J and O/N 2024 Physics P2 QP/MS pairs. Visually checked each QP cover and last substantive page, and each matching MS cover for session, component and maximum marks.
+- Source endpoints agree with the existing mappings: F/M /22=Q8; M/J /21=Q7, /22=Q7, /23=Q6; O/N /21=Q7, /22=Q6, /23=Q7. The existing per-component data assertions already test these exact counts and Q1..Qn sequences; no map or test code change was needed.
+- Recorded the source verification in `question-vault/2024-maths-physics-audit.md`. This covers seven of 252 scoped AS components and does not certify the rest.
+- No content code changed for the 2024 endpoint check. The earlier 2023 Q8 correction passed the topical-map data test (3,608 refs) and JavaScript syntax checks; `git diff --check` is clean. Browser acceptance and live Pages were not rechecked in this source-audit batch. Next: publish the accumulated branch for GitHub CI, then review its results before merging and checking Pages.
