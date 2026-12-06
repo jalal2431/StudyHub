@@ -48,13 +48,13 @@ for(const rec of map){
  }
 }
 assert.deepEqual(missingPapers,[],"all mapped paper variants exist in the ten-year catalogue: "+missingPapers.join(", "));
-assert.equal(map.length,2457,"question map includes 2022 Physics/Maths and 2026 CS and Maths AS coverage plus existing references");
+assert.equal(map.length,2617,"question map includes 2022 Physics/Maths and 2026 CS/Maths plus 2026 Physics P1 coverage");
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2").every(r=>r.mappingLevel==="chapter"),"Physics P1/P2 references are chapter-level AS theory mappings");
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p3").every(r=>r.mappingLevel==="topic"),"Physics P3 references use the existing practical-skill topic tree");
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"Maths P1 topic-level mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"CS P1 topic-level mappings are present");
 const countsBySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
-assert.deepEqual(countsBySubject,{physics:1411,maths:488,cs:558},"expanded question references include 69 new 2026 AS Maths P1/M1 questions");
+assert.deepEqual(countsBySubject,{physics:1571,maths:488,cs:558},"expanded question references include 160 new 2026 Physics P1 MCQs");
 assert.ok(map.some(r=>r.subject==="maths"&&r.year==="23"&&r.component==="12"),"Maths 2023 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.year==="23"&&r.component==="12"),"CS 2023 Paper 12 topic mappings are present");
 const mj22Counts={"11":6,"12":9,"13":8,"21":8,"22":8,"23":9};
@@ -825,7 +825,7 @@ for(const [sk,papersForSubject] of Object.entries(paperIds)){
  }
 }
 const bySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
-assert.equal(bySubject.physics,1411,"Physics map total includes 240 new 2022 Physics P1 MCQs, 47 2022 P2 questions and 44 P3 practical questions");
+assert.equal(bySubject.physics,1571,"Physics map total includes 160 new 2026 P1 MCQs plus prior 2022–2025 mappings");
 const physicsP2_2024=[["s","21",7],["s","22",7],["s","23",6],["w","21",7],["w","22",6],["w","23",7]];
 for(const [session,component,count] of physicsP2_2024){
  const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="24"&&r.session===session&&r.component===component);
@@ -1029,6 +1029,16 @@ for(const [paper,component,count] of csMJ26){
  assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.topicIds.length>0&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s26_qp_"+component+".pdf"),"9618/"+component+"/M/J/26 uses valid topic IDs and its exact direct QP source");
 }
 assert.equal(map.filter(r=>r.subject==="cs"&&r.code==="9618"&&r.year==="26"&&r.session==="s").length,46,"all six 2026 M/J AS CS components have 46 mapped questions");
+
+const physicsP1MJ26=[["11",40],["12",40],["13",40],["14",40]];
+for(const [component,count] of physicsP1MJ26){
+ const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="26"&&r.session==="s"&&r.component===component);
+ assert.equal(rows.length,count,"9702/"+component+"/M/J/26 P1 has all 40 MCQs mapped");
+ assert.deepEqual(rows.map(r=>Number(r.question)).sort((a,b)=>a-b),Array.from({length:count},(_,i)=>i+1),"9702/"+component+"/M/J/26 P1 question numbers are complete and sequential");
+ assert.ok(rows.every(r=>r.mappingLevel==="chapter"&&r.chapterIds.length>0&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_"+component+".pdf"),"9702/"+component+"/M/J/26 P1 uses chapter-level mapping and exact direct QP source");
+}
+assert.equal(map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="26"&&r.session==="s"&&["11","12","13","14"].includes(r.component)).length,160,"all four 2026 Physics P1 variants have 160 mapped MCQs");
+
 
 const mathsP1MJ26=[["11",11],["12",10],["13",11],["15",12]];
 for(const [component,count] of mathsP1MJ26){
