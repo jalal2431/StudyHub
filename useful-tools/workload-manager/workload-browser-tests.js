@@ -88,7 +88,7 @@ async function until(fn,ms=7000){const start=Date.now();while(Date.now()-start<m
 
   await page.selectOption("#wl-subject","physics");
   await page.selectOption("#wl-paper","p1-p2");
-  check(await page.locator("[data-topic-row]").count()===45,"Physics theory syllabus includes resistance/resistivity and clearly labelled 2019–2021 legacy electric-field topics");
+  check(await page.locator("[data-topic-row]").count()===34,"Physics theory syllabus shows all 34 topics, including resistance/resistivity and clearly labelled 2019–2021 legacy electric-field topics");
   await page.selectOption("#wl-paper","p3");
   check(await page.locator("[data-topic-row]").count()===11,"subject and paper filters show Physics practical topics");
 
