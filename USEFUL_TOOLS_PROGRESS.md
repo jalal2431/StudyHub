@@ -2364,3 +2364,13 @@ This section supersedes earlier historical notes in this file that still describ
 - Added all seven catalogue-verified 2023 P2 components: F/M /22; M/J /21,/22,/23; O/N /21,/22,/23. Mapped 50 question references across the existing AS theory chapter hierarchy, with exact direct QP URLs.
 - Map tests verify each paper's sequential question numbering, non-empty chapter mappings and exact direct source. Browser tests verify the F/M seven-question result, M/J 21-question result, O/N 22-question result and direct QP links for all seven components.
 - Expected new totals: 1,687 overall — Physics 880, Maths 295, CS 512. Full regression pending.
+
+
+## 2023 Physics P2 mapping batch merged — 6 December 2026
+
+- PR #49 merged into main as `f7753da5e11b821f9eb6f586f82f0c6d7aaa23d5`.
+- Useful Tools workflow run `47589678710` passed all 16 checks, including catalogue/map regression, Workload Manager browser, Topical Navigator browser, Study Timer and JavaScript syntax checks.
+- Added all seven available 2023 Physics P2 components: F/M /22; M/J /21,/22,/23; O/N /21,/22,/23. This adds 50 chapter-level question references with exact direct QP URLs.
+- Map assertions verify sequential question numbers, non-empty chapter assignments and exact QP source for all seven components. Browser checks verify all 7 F/M, 21 M/J and 22 O/N results and all seven direct QP links.
+- Current totals: 1,687 mapped questions — Physics 880, Maths 295, CS 512; Full Paper Finder catalogue 988 components.
+- Next: map the 2023 Physics P1 components (F/M /12, M/J /11-/13, O/N /11-/13) and practical P3 components, then continue 2022 and Maths. Audit every catalogue row against independent archives before assuming missing sessions do not exist.
