@@ -527,7 +527,7 @@ await page.selectOption("#tn-subject","cs");
 
 
   await page.selectOption("#tn-subject","physics");
-  await page.selectOption("#tn-paper","p1-p2");
+  await page.selectOption("#tn-paper","p1");
   await page.selectOption("#tn-year","23");
   await page.selectOption("#tn-session","w");
   const physics23OnText=await page.locator("#tn-question-results").textContent();
