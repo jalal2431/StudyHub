@@ -43,7 +43,7 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-paper","p1");
   check((await page.locator("#tn-syllabus-count").textContent()).includes("8 syllabus topics"),"selected syllabus coverage count is visible");
   check(await page.locator(".tn-archive-card").count()>0,"ten-year paper catalogue populates full-paper archive");
-  check(await page.locator(".tn-result").count()===336,"default Maths P1 includes all mapped questions across the audited 2020–2026 variants");
+  check(await page.locator(".tn-result").count()===370,"default Maths P1 includes all mapped questions across the audited 2020–2026 variants");
   await page.selectOption("#tn-year","24");
   await page.selectOption("#tn-session","w");
   const onMathsP1Text=await page.locator("#tn-question-results").textContent();
@@ -700,6 +700,25 @@ await page.selectOption("#tn-subject","cs");
   const physicsP2FM20Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9702/22/F/M/20 Q1",exact:true})});
   check(await page.locator(".tn-result").count()===7&&physicsP2FM20Text.includes("9702/22/F/M/20 Q7"),"Physics P2 F/M 2020 exposes all seven structured questions for variant /22");
   check(await physicsP2FM20Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m20_qp_22.pdf","Physics P2 F/M 2020 /22 opens its exact direct question paper");
+
+
+  // 2020 O/N Maths must expose every variant, not a representative subset.
+  await page.selectOption("#tn-subject","maths");
+  await page.selectOption("#tn-paper","p1");
+  await page.selectOption("#tn-year","20");
+  await page.selectOption("#tn-session","w");
+  const mathsP1ON20Text=await page.locator("#tn-question-results").textContent();
+  const mathsP1ON20Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  const mathsP1ON20Components=[["11",12],["12",11],["13",11]];
+  check(await page.locator(".tn-result").count()===34&&mathsP1ON20Components.every(([component,count])=>mathsP1ON20Text.includes("9709/"+component+"/O/N/20 Q1")&&mathsP1ON20Text.includes("9709/"+component+"/O/N/20 Q"+count)),"Maths P1 O/N 2020 exposes all 34 questions across variants /11, /12 and /13");
+  check(mathsP1ON20Components.every(([component])=>mathsP1ON20Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w20_qp_"+component+".pdf")),"all three Maths P1 O/N 2020 variants open their exact direct question papers");
+
+  await page.selectOption("#tn-paper","p4");
+  const mathsP4ON20Text=await page.locator("#tn-question-results").textContent();
+  const mathsP4ON20Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  const mathsP4ON20Components=[["41",7],["42",8],["43",7]];
+  check(await page.locator(".tn-result").count()===22&&mathsP4ON20Components.every(([component,count])=>mathsP4ON20Text.includes("9709/"+component+"/O/N/20 Q1")&&mathsP4ON20Text.includes("9709/"+component+"/O/N/20 Q"+count)),"Maths Mechanics O/N 2020 exposes all 22 questions across variants /41, /42 and /43");
+  check(mathsP4ON20Components.every(([component])=>mathsP4ON20Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w20_qp_"+component+".pdf")),"all three Maths Mechanics O/N 2020 variants open their exact direct question papers");
 
   await page.click("#tn-reset");
   check(await page.locator("#tn-subject").inputValue()==="maths"&&await page.locator("#tn-paper").inputValue()==="p1"&&await page.locator("#tn-component").count()===0&&await page.locator("#tn-question-type").count()===0,"reset restores defaults and no redundant filters are rendered");
