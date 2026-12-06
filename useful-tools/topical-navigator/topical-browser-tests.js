@@ -230,7 +230,7 @@ const server=http.createServer((req,res)=>{
   check(await page.locator("#tn-chapter option").count()===4,"Physics Paper 3 exposes its practical syllabus chapters");
   check((await page.locator("#tn-archive-results").textContent()).includes("9702/33")&&!((await page.locator("#tn-archive-results").textContent()).includes("9702/22")),"Paper 3 archive contains practical papers only");
   const initialP3Matches=await page.locator(".tn-result").allTextContents();
-  check(initialP3Matches.length>0&&initialP3Matches.every(text=>text.includes("9702/3")&&/\/(?:22|23|24|25) Q[12]/.test(text)),"Paper 3 initial matches contain only verified 2022–2025 practical question references");
+  check(initialP3Matches.length>0&&initialP3Matches.every(text=>text.includes("9702/3")&&/\/(?:22|23|24|25|26) Q[12]/.test(text)),"Paper 3 initial matches contain only verified 2022–2026 practical question references");
   await page.selectOption("#tn-paper","p2");
   await page.selectOption("#tn-chapter","physics-as-1");
   await page.selectOption("#tn-topic","9702-as-1.1");
@@ -640,6 +640,22 @@ await page.selectOption("#tn-subject","cs");
   const physicsP1_2026Components=["11","12","13","14"];
   check(await page.locator(".tn-result").count()===160&&physicsP1_2026Components.every(component=>physicsP1_2026Text.includes("9702/"+component+"/M/J/26 Q1")&&physicsP1_2026Text.includes("9702/"+component+"/M/J/26 Q40")),"Physics 2026 M/J P1 exposes all 160 MCQs across variants 11–14");
   check(physicsP1_2026Components.every(component=>physicsP1_2026Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_"+component+".pdf")),"all four Physics 2026 P1 variants open their exact direct question papers");
+
+  await page.selectOption("#tn-paper","p2");
+  await page.selectOption("#tn-year","26");
+  await page.selectOption("#tn-session","s");
+  const physicsP2_2026Text=await page.locator("#tn-question-results").textContent();
+  const physicsP2_2026Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  const physicsP2_2026Components=[["21",5],["22",6],["23",5],["24",7]];
+  check(await page.locator(".tn-result").count()===23&&physicsP2_2026Components.every(([component,count])=>physicsP2_2026Text.includes("9702/"+component+"/M/J/26 Q1")&&physicsP2_2026Text.includes("9702/"+component+"/M/J/26 Q"+count)),"Physics 2026 M/J P2 exposes all 23 questions across variants 21–24");
+  check(physicsP2_2026Links.includes("https://dynamicpapers.com/wp-content/uploads/2026/11/9702%20Physics%20June%202026%20Question%20Paper%20%2021.pdf?dl=1")&&physicsP2_2026Components.filter(([component])=>component!=="21").every(([component])=>physicsP2_2026Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_"+component+".pdf")),"all four Physics 2026 P2 variants open their catalogue-verified direct question papers");
+
+  await page.selectOption("#tn-paper","p3");
+  const physicsP3_2026Text=await page.locator("#tn-question-results").textContent();
+  const physicsP3_2026Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  const physicsP3_2026Components=["31","32","33","34","35","37","38"];
+  check(await page.locator(".tn-result").count()===14&&physicsP3_2026Components.every(component=>physicsP3_2026Text.includes("9702/"+component+"/M/J/26 Q1")&&physicsP3_2026Text.includes("9702/"+component+"/M/J/26 Q2")),"Physics 2026 M/J P3 exposes both practical tasks across all seven variants");
+  check(physicsP3_2026Components.every(component=>physicsP3_2026Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_"+component+".pdf")),"all seven Physics 2026 P3 variants open their exact direct question papers");
 
   await page.click("#tn-reset");
   check(await page.locator("#tn-subject").inputValue()==="maths"&&await page.locator("#tn-paper").inputValue()==="p1"&&await page.locator("#tn-component").count()===0&&await page.locator("#tn-question-type").count()===0,"reset restores defaults and no redundant filters are rendered");

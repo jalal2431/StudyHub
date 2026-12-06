@@ -2560,3 +2560,13 @@ This section supersedes earlier historical notes in this file that still describ
 - The 2026 P1 map uses question-by-question topic classification at chapter level, including cross-chapter assignments where needed. Regression checks verify sequential Q1–Q40 coverage and exact direct QP sources for each variant; browser checks verify all 160 filtered results and four paper links.
 - Pages deployment for the merged application commit must be checked after the next main deployment run.
 - Next: map 2026 Physics P2 variants /21–/24 and P3 practical variants /31–/35, /37 and /38, then continue with 2026 Maths and Physics older-session gaps. Preserve the historical 9608 boundary.
+
+
+## 2026 May/June Physics AS Paper 2 and Paper 3 mapped — 6 December 2026
+
+- Added all 23 structured-question references across the four released 9702 Paper 2 variants: /21 (5 questions), /22 (6), /23 (5) and /24 (7). Each question is tagged to relevant AS Physics chapter(s) from the printed question breakdowns; multi-chapter questions retain cross-topic chapter links.
+- Added both practical tasks for all seven released Paper 3 components: /31–/35, /37 and /38, for 14 practical-question references. Practical tasks use the existing Paper 3 skill taxonomy rather than theory chapters.
+- Printed QP metadata and matching catalogue files were cross-checked. Exact direct QP URLs are used for all eleven components. Exam Science topic breakdowns and PrepWithTee's /21 question inventory were used as classification cross-checks.
+- Added data regression checks for each component's exact question count, sequential numbering, chapter/topic IDs and direct QP URL. Added browser acceptance tests for all 37 results and all eleven direct paper links.
+- Work is staged on vault/2026-physics-as-p2-p3; full regression and browser validation pending. Expected totals after merge: 2,654 mapped questions — Physics 1,608, Maths 488, CS 558; Full Paper Finder catalogue remains 1,081 components.
+- Next: audit 2026 Physics Paper 4/5 and Maths P2/M2/Stats variants, then close older-session gaps in the three current syllabuses. Preserve the agreed 9608 historical boundary.
