@@ -1450,7 +1450,7 @@ assert.equal(fm26PhysicsP3.length,2,"9702/33/F/M/26 has both practical tasks");
 assert.deepEqual(fm26PhysicsP3.map(r=>Number(r.question)),[1,2],"9702/33/F/M/26 practical task numbers are sequential");
 assert.ok(fm26PhysicsP3.every(r=>r.mappingLevel==="topic"&&r.topicIds.length>0&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m26_qp_33.pdf"),"9702/33/F/M/26 has P3 skill-topic IDs and exact QP source");
 
-const fm26Scope=map.filter(r=>r.year==="26"&&r.session==="m"&&((r.subject==="maths"&&["12","42"].includes(r.component))||(r.subject==="physics"&&["12","22","33"].includes(r.component)));
+const fm26Scope=map.filter(r=>r.year==="26"&&r.session==="m"&&((r.subject==="maths"&&["12","42"].includes(r.component))||(r.subject==="physics"&&["12","22","33"].includes(r.component))));
 assert.equal(fm26Scope.length,67,"the five F/M/26 AS components contribute exactly 67 mapped questions");
 assert.equal(new Set(fm26Scope.map(r=>[r.subject,r.code,r.paperId,r.component].join("/"))).size,5,"F/M/26 AS inventory contains only Maths /12,/42 and Physics /12,/22,/33");
 
