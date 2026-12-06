@@ -40,8 +40,10 @@ Historical topic codes were mapped to the current AS Workload Manager chapters. 
 - Browser tests assert all 142 results across the six variants and the correct direct QP link for each variant.
 - Static validation on the branch: 2,954 unique map records (Physics 1,797; Maths 599; CS 558), no duplicate keys and no invalid Workload Manager paper/chapter IDs.
 
-## Explicit remaining gap
+## Paper 3 practical mappings added
 
-2020 O/N Physics P3 variants /31, /33, /34, /35 and /36 (two practical tasks each) are not mapped in this batch. Do not mark the 2020 O/N Physics session complete until all five practical variants have been source-verified, mapped and tested.
+All five P3 variants are included in the same PR: /31, /33, /34, /35 and /36, two tasks each. Their exact QP/MS pairs were verified; for /33, the PapaCambridge MS endpoint was unavailable, so the exact 9702_w20_ms_33 PDF was verified from an alternate mirror. The map uses the catalogue's direct PapaCambridge QP link.
 
-PR/CI/merge status is pending at audit creation.
+The current practical-skills taxonomy is applied consistently to the two task styles: Q1 (data collection, measurement, table/graph presentation, graph interpretation) and Q2 (data collection, measurement, recording, conclusions, uncertainty, limitations and improvements). Data tests assert both task skill sets for all five variants, and browser tests assert all ten tasks and all five direct QP links.
+
+The full 2020 O/N Physics AS set is now represented in the proposed PR across P1, P2 and P3: 152 question/task references across all 11 catalogue components. PR/CI/merge is pending; do not count these as live until checks pass and the PR merges.
