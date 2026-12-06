@@ -96,6 +96,25 @@ addChapterTopics("24","m","12","https://pastpapers.papacambridge.com/directories
  [6],[6],[6],[7],[7],[7],[7],[7],[8],[8],
  [8],[9],[10],[10],[10],[9],[9],[11],[11],[11]
 ]);
+// 2024 October/November Physics Paper 1 variants 11, 12 and 13 — 40 MCQs each.
+addChapterTopics("24","w","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_11.pdf",[
+ [1],[1],[1],[1],[2],[2],[3,5],[4],[3],[3],
+ [3],[3],[2],[2],[4],[4],[4],[5],[6],[6],
+ [6],[6],[6],[7],[7],[7],[8],[8],[7],[8],
+ [10],[10],[9],[10],[10],[10],[10],[11],[11],[11]
+]);
+addChapterTopics("24","w","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_12.pdf",[
+ [1],[5],[1],[2],[2],[2],[3],[3],[3],[3],
+ [4],[4],[4],[4],[5],[5],[5],[5],[6],[6],
+ [6],[6],[7],[7],[7],[7],[7],[8],[8],[8],
+ [8],[9],[9],[9],[10],[10],[10],[11],[11],[11]
+]);
+addChapterTopics("24","w","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_13.pdf",[
+ [1],[1],[1],[2],[4],[4],[2],[3],[3],[3],
+ [3],[4],[4],[4],[4],[4],[5],[5],[6],[5],
+ [6],[6],[6],[7],[7],[7],[7],[8],[8],[8],
+ [9],[9],[10],[9],[10],[10],[10],[11],[11],[11]
+]);
 addTopics("maths","p1","9709","25","s","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_12.pdf",[
  {question:1,topicIds:["9709-p1-1.2"]},
  {question:2,topicIds:["9709-p1-1.1"]},
