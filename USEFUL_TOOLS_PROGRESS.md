@@ -3215,3 +3215,56 @@ CI, PR and production deployment are **not yet confirmed** for this branch. Do n
 - Keep cancelled papers and legacy 9608 CS separate from official current-syllabus counts.
 - Do not silently change totals. Update the master ledger and relevant audit/matrix together after each meaningful batch.
 - Keep work in small reviewable batches. No long, unfocused coding session and no unnecessary feature work.
+
+
+# Follow-up audit checkpoint — 7 December 2026 (PR #88 and 2022 CS reconciliation)
+
+This checkpoint supersedes the earlier "Branch in progress" status for the 2026 M/J final-endpoint work. PR #88 has been merged.
+
+## Latest confirmed main state
+
+- Main commit: `fcb3d9a190507c8481e9c29cfb4fd8be220ffb12`.
+- PR #88 merged: [2026 M/J Maths P4 /45 question mapping and endpoint audit](https://github.com/jalal2431/StudyHub/pull/88).
+- PR regression CI passed after correcting an outdated browser assertion (the 2026 Mechanics results changed from 25 to 27).
+- Post-merge Useful Tools regression and GitHub Pages deployment were queued at the last check; their final statuses must be polled before reporting live production status.
+
+## PR #88 completed work
+
+- Added the two omitted 9709/45 M/J/26 references: Q6 and Q7.
+- Updated map, unit/regression assertions and browser acceptance expectations.
+- Recorded source-endpoint checks for the final 15 M/J/26 Maths P4 / Physics P1 / Physics P3 components.
+- Corrected the M/J/26 M/P reference total from 266 to **268**.
+- Reconciled the 2020–2026 M/P matrix and structural audit.
+- The 252/252 source endpoint count is for components already listed in the M/P catalogue. It is not proof that the catalogue includes every available released variant.
+
+## 2022 Computer Science M/J reconciliation — completed, no duplicate mapping changes
+
+The existing 2022 audit had a stale opening statement claiming that M/J/22 was absent from the catalogue. Actual main-branch code contradicted that claim: `past-papers/catalogue.js` already contained the six M/J/22 9618 P1/P2 components and their QP/MS/insert links; `topical-map.js` contained all 48 question references; and map/browser tests already exercised the session.
+
+The six current map sequences have now been compared with the QP final questions:
+- 9618/11 P1: 6 mapped; final Q6.
+- 9618/12 P1: 9 mapped; final Q9.
+- 9618/13 P1: 8 mapped; final Q8.
+- 9618/21 P2: 8 mapped; final Q8.
+- 9618/22 P2: 8 mapped; final Q8.
+- 9618/23 P2: 9 mapped; final Q9.
+- Total: **6 components, 48 references**, continuous from Q1 through the actual final question.
+- Matching MS files and P2 inserts /21,/22,/23 are present in the catalogue. Cambridge's June 2022 threshold table lists all six components with maximum raw mark 75.
+- No mapping changes were needed. Only audit documentation is being corrected.
+- Detailed evidence: `question-vault/2022-mj22-cs-source-endpoint-audit.md`.
+- Historical yearly record corrected: `question-vault/2022-audit.md`.
+- 2022 overall current-syllabus P1/P2 totals: M/J 48 + O/N 52 = **100 references across 12 components**.
+
+## Current global counts after PR #88 (unchanged by 2022 docs-only reconciliation)
+
+- Global map: **3,610** references (Maths 805; Physics 2,247; CS 558).
+- Requested current-syllabus scope: **3,573** references (Maths/Physics 3,052 + CS 9618 2021–2026 521).
+- CS 9618 requested scope: **66 components / 521 references**. The 37 additional CS references in the global map are legacy 9608 2020 and are not included in the requested 9618 scope.
+
+## Still open
+
+1. Poll post-merge CI and GitHub Pages deployment for commit `fcb3d9a190507c8481e9c29cfb4fd8be220ffb12`; do not say live until deployment is green.
+2. Continue the source-final-question audit for CS 9618 components in 2021, 2023, 2024 and 2025. The 2022 M/J and O/N batches are now documented; 2026 M/J endpoint checks are complete.
+3. Independently verify that every available AS component variant/session is included for each target year. Do not assume the current catalogue manifest is a complete Cambridge inventory. Investigate missing-looking component numbers such as 2026 Physics P3 /36 rather than guessing.
+4. Revisit 2026 O/N only when actual QP/MS files are released.
+5. Continue to preserve the current exact scope: Maths P1/P4 and Physics P1/P2/P3 for 2020–2026; CS 9618 P1/P2 for 2021–2026. No A2 expansion or unrelated tool development during this audit.
