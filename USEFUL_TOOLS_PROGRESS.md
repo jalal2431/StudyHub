@@ -2316,3 +2316,11 @@ This section supersedes earlier historical notes in this file that still describ
 - Added both practical questions for all 11 verified 9702 2024 P3 components: F/M /33; M/J /31–/35; O/N /31,/33,/34,/35,/36. Total 22 new question references mapped to existing P3 practical-skills topics.
 - Current totals: 1,637 mapped questions — Physics 830, Maths 295, CS 512; catalogue 971 component records.
 - 2024 Physics P1 coverage: F/M /12, M/J /11-/13, O/N /11-/13. 2024 P3: all 11 available catalogue components. Next priority: verify and map 2024 Physics P2 variants comprehensively, then work backwards through 2023/2022 and fill any catalogue gaps. Do not invent unavailable component variants.
+
+ 
+## 2024 Physics Paper 2 direct-source verification — 6 December 2026
+
+- The six M/J and O/N 2024 P2 mappings were already present in the chapter map (40 questions total), but their source field resolved through the generic Pastopic index. Replaced those six generic sources with exact direct QP PDFs, preserving the existing chapter assignments and question counts.
+- Verified the 2024 catalogue inventory: M/J /21,/22,/23 and O/N /21,/22,/23. Public archive listings show matching QP/MS filenames for all six. Question text was checked for representative papers including M/J /21,/22 and O/N /21,/22,/23; the maps preserve the existing syllabus chapter assignments rather than duplicating paper wording.
+- Added sequential question-number, chapter-level, exact-source assertions for all six components and browser acceptance for all 40 questions plus direct QP links for each variant. The eight-question F/M /22 entry remains unchanged.
+- This is a source-link correction, not a question-count expansion: total remains 1,637 (Physics 830, Maths 295, CS 512). Full regression pending.
