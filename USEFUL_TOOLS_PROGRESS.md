@@ -2225,3 +2225,11 @@ This section supersedes earlier historical notes in this file that still describ
 - Current totals: 1,367 mapped questions — Physics 560, Maths 295, CS 512; catalogue 971 component records.
 - **2024 Maths P1 and P4 are now mapped for all verified 2024 sessions/components in the current catalogue:** P1 F/M /12; M/J /11,/12,/13; O/N /11,/12,/13. P4 F/M /42; M/J /41,/42,/43; O/N /41,/42,/43. Existing 2024 records were preserved and re-sourced where they previously pointed to PaperStreak.
 - Next priority: begin 2024 Physics 9702 P1/P2/P3 mapping, starting with May/June components and then F/M and O/N. Keep P3 practical skills mapped separately from theory topics.
+
+
+## 2024 Physics P1 M/J first batch — 6 December 2026
+
+- Verified exact QP and matching MS covers for 9702/11 M/J 2024 and 9702/13 M/J 2024. Both are 40-question Paper 1 MCQ components; the mark schemes list Q1–Q40. The existing 9702/12 M/J 2024 40-question map was retained and its source updated to the exact direct QP URL.
+- Added chapter-level mappings for all 40 questions in /11 and all 40 in /13, using the existing 11 AS Physics chapter IDs. Added map tests for sequential numbering, chapter assignments, exact direct sources, and 120 total M/J 2024 P1 MCQs across /11,/12,/13.
+- Browser acceptance checks all 120 results and direct QP links for /11 and /13.
+- Expected totals: 1,447 overall — Physics 640, Maths 295, CS 512. CI pending.
