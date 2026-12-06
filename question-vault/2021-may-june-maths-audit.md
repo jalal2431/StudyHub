@@ -39,4 +39,4 @@ All six pairs were opened and their component/session/maximum-mark covers checke
 - Added 34 P1 references and 21 Mechanics references.
 - Data tests assert exact component counts, sequential question numbers, exact per-question topic IDs and exact direct QP source URLs.
 - Browser tests verify all 34 P1 results across /11,/12,/13 and all 21 Mechanics results across /41,/42,/43, including direct QP links.
-- Expected static totals on branch: 3,095 (Physics 1,858; Maths 679; CS 558). PR/CI/merge pending; do not count these references as live until all checks pass.
+- Expected static totals on branch: 3,095 (Physics 1,858; Maths 679; CS 558). PR #70 passed full regression/browser CI and merged to main as `81773e7484ee395c3f88cb7629f612685be7c607`. All 55 references are live in main.
