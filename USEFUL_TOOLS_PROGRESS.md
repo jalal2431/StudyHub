@@ -3124,3 +3124,11 @@ This section supersedes earlier historical notes in this file that still describ
 - The 33 components contain 453 existing references. During the full catalogue crosswalk, five other in-scope component groups were found pointing to archive pages instead of the exact catalogue QP PDF: Physics P2 O/N/21 /21–/23 and CS M/J/25 P1 /12 and P2 /21. Their map sources are corrected to exact QP PDFs, and the regression suite now asserts exact catalogue-QP source equality across the complete requested scope.
 - The M/P source-endpoint review advances from 197/252 to 230/252, leaving 22 for endpoint confirmation; the crosswalk confirms all 66 catalogue-listed 9618 P1/P2 components from 2021–2026 excluding O/N 2026 have sequential references and exact sources after those corrections.
 - Topical-map data tests and past-paper catalogue tests pass after the source corrections. No question classifications or reference counts changed.
+
+
+## 2024 Physics P1 final-question source verification — 7 December 2026
+
+- Checked the cover and final numbered question in each of the seven 2024 Physics 9702 Paper 1 QPs. F/M /12, M/J /11–/13 and O/N /11–/13 all end at Q40, matching the existing 40-question map for each component.
+- Recorded exact QP/MS pairs and physical PDF pages in `question-vault/2024-physics-p1-final-question-source-audit.md`. The audit notes blank/copyright pages that follow or share the Q40 page.
+- No mapping or test changes were needed. Independent Maths/Physics source-endpoint confirmation advances from 230/252 to 237/252, leaving 15 components: 2026 M/J Maths P4 and Physics P1/P3.
+- Paper-source crosswalk currently confirms 3,571 question references across all 318 in-scope catalogue components. CS 9618 P1/P2 remains complete for all 66 listed components from 2021–2026 M/J/O/N, excluding unreleased O/N 2026.
