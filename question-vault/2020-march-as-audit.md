@@ -34,10 +34,15 @@ Question-to-topic/chapter classifications were checked against the Exam Science 
 - Data tests assert exact component counts, sequential question numbering, valid topic/chapter IDs and exact QP source URLs.
 - Browser tests assert all 59 filtered results and the matching direct QP link for each component.
 - Static in-tool validation: 2,756 unique map records; Physics 1,655, Maths 543, CS 558; no duplicate keys and no missing Workload Manager paper/chapter/topic IDs.
-- Full GitHub Actions regression/browser workflow is still pending at the time this audit is prepared.
+- Full GitHub Actions regression/browser workflow passed in run #47649630676.
 
 ## Explicitly deferred, not counted
 
 - Maths 9709/42 F/M/20: MS cover verified, but the direct QP could not be independently opened in this source-verification pass.
 - Physics 9702/33 F/M/20: QP cover verified, but the matching direct MS could not be independently opened.
 - These two components must remain unmapped until exact QP/MS pairs are confirmed.
+
+
+## Merge result
+
+PR #65 was merged into `main` as commit `b6f79465dbedc187f5caa2f6ad59d058452123e8`. The 59 question references are now production-map entries; the post-merge total is 2,756.
