@@ -252,3 +252,11 @@ Scope: 9709 Mathematics P1/P4, followed by 9702 Physics P1/P2/P3. Do not duplica
 - MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_ms_13.pdf
 - MS cover confirms Paper 1 Multiple Choice, October/November 2024, maximum 40; mark scheme lists Q1–Q40.
 - Forty MCQs mapped across the 11 AS Physics chapters.
+
+
+## 9702 Physics P1 O/N merge update — 6 December 2026
+
+- PR #45 merged as `cfe2c330297fabcd6b26ace5f7d678af6ac730e9`; Useful Tools run `47588410599` passed all 16 steps.
+- Added 40 MCQs each for 9702/11, /12 and /13 O/N 2024. The matching mark schemes confirm Q1–Q40 and maximum 40 marks for each component.
+- 2024 P1 coverage now includes F/M /12, M/J /11-/13 and O/N /11-/13: 280 references.
+- Current totals: 1,615 overall — Physics 808, Maths 295, CS 512.
