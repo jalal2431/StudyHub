@@ -3051,3 +3051,10 @@ This section supersedes earlier historical notes in this file that still describ
 - Fetched all nine 2025 Mathematics P1 QP/MS pairs. Visually checked each QP cover and final numbered-question pages and each matching MS cover; all confirm the correct component/session and a 75-mark maximum. Extra unnumbered answer pages were excluded from the endpoint.
 - Endpoints match the map: F/M /12=Q11; M/J /11=Q10, /12=Q11, /13=Q11, /15=Q10; O/N /11=Q11, /12=Q10, /13=Q11, /15=Q11.
 - Recorded results in `question-vault/2025-maths-p1-final-question-source-audit.md`. The source endpoint audit now covers 93 of 252 components; 159 remain. The AS map remains at 3,050 references (Maths 803, Physics 2,247). No map or test changes were needed.
+
+
+## 2026 Mathematics P1 final-question source verification - 6 December 2026
+
+- Fetched all four M/J 2026 Mathematics P1 QP/MS pairs. Visually checked the QP covers, final question-bearing pages and matching MS covers; all confirm the same component/session and a 75-mark maximum.
+- Endpoints match the map: /11=Q11, /12=Q10, /13=Q11, /15=Q12. The /12 PDF is a four-page condensed copy; its cover says 16 printed pages and the last PDF page visibly contains Q9 and Q10.
+- Recorded the source-format note in `question-vault/2026-maths-p1-final-question-source-audit.md`. The source endpoint audit now covers 97 of 252 components; 155 remain. The AS map remains at 3,050 references (Maths 803, Physics 2,247). No mapping or test changes were needed.
