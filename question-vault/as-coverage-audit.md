@@ -171,3 +171,14 @@ PR #70 is merged; the 55 2021 M/J Maths references are live in main. Next in chr
 
 
 PR #71 is merged. The 2021 M/J Physics set is complete across all 11 catalogue-listed variants. The original zero-mapped component gap count is now 23 (excluding the separate cancelled 2020 M/J practice set).
+
+
+## 2021 October/November AS coverage — PR pending
+
+- Maths 9709 P1: /11 (10 questions), /12 (12), /13 (10) — 32 total.
+- Maths 9709 P4 Mechanics: /41 (7), /42 (7), /43 (6) — 20 total.
+- Physics 9702 P1: /11,/12,/13 — 40 MCQs each (120).
+- Physics 9702 P2: /21 (6), /22 (7), /23 (6). The /22 Q2 electric-field question was missing and is now added; this closes the 7-question sequence.
+- Physics 9702 P3: /31,/33,/34,/35,/36 — two tasks each (10). /36 was already in the catalogue manifest but its component label was missing; the Paper Finder label is fixed.
+- 183 new references (Maths 52; Physics 131). The full 2021 O/N scoped set has 201 references including 18 pre-existing Physics P2 entries.
+- Exact QP/MS pairs checked for all 15 scoped components. Branch static totals: 3,414 (Physics 2,125; Maths 731; CS 558), no duplicate keys or invalid syllabus IDs. PR/CI pending.
