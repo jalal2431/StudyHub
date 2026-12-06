@@ -1707,6 +1707,162 @@ addChapterTopics("22","w","23","https://pastpapers.papacambridge.com/directories
  [1],[2,3],[4,5,6],[7,8],[9,10],[11]
 ]);
 
+// 2022 Mathematics AS Pure 1 and Mechanics 1 — all available catalogue components.
+// Per-question topic IDs are assigned from printed papers, cross-checked against
+// the question-topic inventories; only references and syllabus metadata are stored.
+addTopics("maths","p1","9709","22","m","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m22_qp_12.pdf",[
+  {question:1,topicIds:["9709-p1-1.8"]},
+ {question:2,topicIds:["9709-p1-1.3"]},
+ {question:3,topicIds:["9709-p1-1.6"]},
+ {question:4,topicIds:["9709-p1-1.6"]},
+ {question:5,topicIds:["9709-p1-1.1","9709-p1-1.2"]},
+ {question:6,topicIds:["9709-p1-1.3"]},
+ {question:7,topicIds:["9709-p1-1.5"]},
+ {question:8,topicIds:["9709-p1-1.3","9709-p1-1.8"]},
+ {question:9,topicIds:["9709-p1-1.1","9709-p1-1.2"]},
+ {question:10,topicIds:["9709-p1-1.4"]},
+ {question:11,topicIds:["9709-p1-1.7"]}
+]);
+addTopics("maths","p1","9709","22","s","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s22_qp_11.pdf",[
+  {question:1,topicIds:["9709-p1-1.1"]},
+ {question:2,topicIds:["9709-p1-1.6"]},
+ {question:3,topicIds:["9709-p1-1.6","9709-p1-1.1"]},
+ {question:4,topicIds:["9709-p1-1.5"]},
+ {question:5,topicIds:["9709-p1-1.4"]},
+ {question:6,topicIds:["9709-p1-1.2"]},
+ {question:7,topicIds:["9709-p1-1.3","9709-p1-1.8"]},
+ {question:8,topicIds:["9709-p1-1.2","9709-p1-1.5"]},
+ {question:9,topicIds:["9709-p1-1.3"]},
+ {question:10,topicIds:["9709-p1-1.7","9709-p1-1.8"]}
+]);
+addTopics("maths","p1","9709","22","s","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s22_qp_12.pdf",[
+  {question:1,topicIds:["9709-p1-1.6"]},
+ {question:2,topicIds:["9709-p1-1.6"]},
+ {question:3,topicIds:["9709-p1-1.8"]},
+ {question:4,topicIds:["9709-p1-1.6"]},
+ {question:5,topicIds:["9709-p1-1.3"]},
+ {question:6,topicIds:["9709-p1-1.8"]},
+ {question:7,topicIds:["9709-p1-1.4"]},
+ {question:8,topicIds:["9709-p1-1.3"]},
+ {question:9,topicIds:["9709-p1-1.7"]},
+ {question:10,topicIds:["9709-p1-1.2","9709-p1-1.7"]},
+ {question:11,topicIds:["9709-p1-1.5"]}
+]);
+addTopics("maths","p1","9709","22","s","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s22_qp_13.pdf",[
+  {question:1,topicIds:["9709-p1-1.6"]},
+ {question:2,topicIds:["9709-p1-1.5"]},
+ {question:3,topicIds:["9709-p1-1.6"]},
+ {question:4,topicIds:["9709-p1-1.2"]},
+ {question:5,topicIds:["9709-p1-1.1","9709-p1-1.5"]},
+ {question:6,topicIds:["9709-p1-1.1","9709-p1-1.2"]},
+ {question:7,topicIds:["9709-p1-1.3"]},
+ {question:8,topicIds:["9709-p1-1.7","9709-p1-1.8"]},
+ {question:9,topicIds:["9709-p1-1.4"]},
+ {question:10,topicIds:["9709-p1-1.7","9709-p1-1.8"]},
+ {question:11,topicIds:["9709-p1-1.7"]}
+]);
+addTopics("maths","p1","9709","22","w","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w22_qp_11.pdf",[
+  {question:1,topicIds:["9709-p1-1.1"]},
+ {question:2,topicIds:["9709-p1-1.7","9709-p1-1.8"]},
+ {question:3,topicIds:["9709-p1-1.7"]},
+ {question:4,topicIds:["9709-p1-1.6"]},
+ {question:5,topicIds:["9709-p1-1.4"]},
+ {question:6,topicIds:["9709-p1-1.5"]},
+ {question:7,topicIds:["9709-p1-1.6"]},
+ {question:8,topicIds:["9709-p1-1.7","9709-p1-1.2"]},
+ {question:9,topicIds:["9709-p1-1.1","9709-p1-1.2"]},
+ {question:10,topicIds:["9709-p1-1.8","9709-p1-1.7"]},
+ {question:11,topicIds:["9709-p1-1.3"]}
+]);
+addTopics("maths","p1","9709","22","w","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w22_qp_12.pdf",[
+  {question:1,topicIds:["9709-p1-1.3"]},
+ {question:2,topicIds:["9709-p1-1.6"]},
+ {question:3,topicIds:["9709-p1-1.1","9709-p1-1.5"]},
+ {question:4,topicIds:["9709-p1-1.6"]},
+ {question:5,topicIds:["9709-p1-1.2"]},
+ {question:6,topicIds:["9709-p1-1.1"]},
+ {question:7,topicIds:["9709-p1-1.5"]},
+ {question:8,topicIds:["9709-p1-1.8","9709-p1-1.7"]},
+ {question:9,topicIds:["9709-p1-1.2"]},
+ {question:10,topicIds:["9709-p1-1.4"]},
+ {question:11,topicIds:["9709-p1-1.1","9709-p1-1.8","9709-p1-1.7"]}
+]);
+addTopics("maths","p1","9709","22","w","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w22_qp_13.pdf",[
+  {question:1,topicIds:["9709-p1-1.5"]},
+ {question:2,topicIds:["9709-p1-1.1","9709-p1-1.2"]},
+ {question:3,topicIds:["9709-p1-1.6"]},
+ {question:4,topicIds:["9709-p1-1.7"]},
+ {question:5,topicIds:["9709-p1-1.2"]},
+ {question:6,topicIds:["9709-p1-1.5"]},
+ {question:7,topicIds:["9709-p1-1.7","9709-p1-1.8"]},
+ {question:8,topicIds:["9709-p1-1.4"]},
+ {question:9,topicIds:["9709-p1-1.6"]},
+ {question:10,topicIds:["9709-p1-1.3","9709-p1-1.8","9709-p1-1.4"]},
+ {question:11,topicIds:["9709-p1-1.3"]}
+]);
+addTopics("maths","p4","9709","22","m","42","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m22_qp_42.pdf",[
+  {question:1,topicIds:["9709-p4-4.5"]},
+ {question:2,topicIds:["9709-p4-4.2"]},
+ {question:3,topicIds:["9709-p4-4.5","9709-p4-4.3"]},
+ {question:4,topicIds:["9709-p4-4.5"]},
+ {question:5,topicIds:["9709-p4-4.1"]},
+ {question:6,topicIds:["9709-p4-4.2"]},
+ {question:7,topicIds:["9709-p4-4.1","9709-p4-4.4"]}
+]);
+addTopics("maths","p4","9709","22","s","41","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s22_qp_41.pdf",[
+  {question:1,topicIds:["9709-p4-4.2"]},
+ {question:2,topicIds:["9709-p4-4.3"]},
+ {question:3,topicIds:["9709-p4-4.1"]},
+ {question:4,topicIds:["9709-p4-4.1"]},
+ {question:5,topicIds:["9709-p4-4.5","9709-p4-4.3"]},
+ {question:6,topicIds:["9709-p4-4.2"]},
+ {question:7,topicIds:["9709-p4-4.4"]}
+]);
+addTopics("maths","p4","9709","22","s","42","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s22_qp_42.pdf",[
+  {question:1,topicIds:["9709-p4-4.4","9709-p4-4.5"]},
+ {question:2,topicIds:["9709-p4-4.1"]},
+ {question:3,topicIds:["9709-p4-4.3","9709-p4-4.2"]},
+ {question:4,topicIds:["9709-p4-4.2"]},
+ {question:5,topicIds:["9709-p4-4.1"]},
+ {question:6,topicIds:["9709-p4-4.5"]},
+ {question:7,topicIds:["9709-p4-4.2"]}
+]);
+addTopics("maths","p4","9709","22","s","43","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s22_qp_43.pdf",[
+  {question:1,topicIds:["9709-p4-4.4"]},
+ {question:2,topicIds:["9709-p4-4.2"]},
+ {question:3,topicIds:["9709-p4-4.2"]},
+ {question:4,topicIds:["9709-p4-4.1"]},
+ {question:5,topicIds:["9709-p4-4.5"]},
+ {question:6,topicIds:["9709-p4-4.3","9709-p4-4.1"]},
+ {question:7,topicIds:["9709-p4-4.2"]}
+]);
+addTopics("maths","p4","9709","22","w","41","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w22_qp_41.pdf",[
+  {question:1,topicIds:["9709-p4-4.1"]},
+ {question:2,topicIds:["9709-p4-4.4"]},
+ {question:3,topicIds:["9709-p4-4.5"]},
+ {question:4,topicIds:["9709-p4-4.1","9709-p4-4.3","9709-p4-4.2"]},
+ {question:5,topicIds:["9709-p4-4.2"]},
+ {question:6,topicIds:["9709-p4-4.3","9709-p4-4.1","9709-p4-4.5"]}
+]);
+addTopics("maths","p4","9709","22","w","42","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w22_qp_42.pdf",[
+  {question:1,topicIds:["9709-p4-4.5"]},
+ {question:2,topicIds:["9709-p4-4.1","9709-p4-4.3"]},
+ {question:3,topicIds:["9709-p4-4.1"]},
+ {question:4,topicIds:["9709-p4-4.5"]},
+ {question:5,topicIds:["9709-p4-4.3","9709-p4-4.2"]},
+ {question:6,topicIds:["9709-p4-4.4","9709-p4-4.2"]},
+ {question:7,topicIds:["9709-p4-4.2"]}
+]);
+addTopics("maths","p4","9709","22","w","43","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w22_qp_43.pdf",[
+  {question:1,topicIds:["9709-p4-4.2"]},
+ {question:2,topicIds:["9709-p4-4.5"]},
+ {question:3,topicIds:["9709-p4-4.1"]},
+ {question:4,topicIds:["9709-p4-4.2"]},
+ {question:5,topicIds:["9709-p4-4.2"]},
+ {question:6,topicIds:["9709-p4-4.5"]},
+ {question:7,topicIds:["9709-p4-4.1"]}
+]);
+
 var api={version:1,records:records};
 root.StudyHubTopicalQuestionMap=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;

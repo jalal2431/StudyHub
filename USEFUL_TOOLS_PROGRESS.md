@@ -2509,3 +2509,13 @@ This section supersedes earlier historical notes in this file that still describ
 - Current totals after merge: 2,218 mapped questions — Physics 1,411, Maths 295, CS 512; Full Paper Finder catalogue remains 1,022 components. 2022 Physics P1, P2 and P3 are now mapped for all available M/J and O/N components, plus F/M where available.
 - Pages deployment for the latest application commit is pending; verify the latest Pages workflow before claiming the 2022 P2 map is live.
 - Next: audit the 2022 Maths and 9618 Computer Science question-map coverage and fill verified gaps. Preserve existing 2024/2025 maps and the historical 9608 boundary.
+
+
+## 2022 AS Mathematics P1 and M1 variants mapped — 6 December 2026
+
+- Added all 124 question references for the seven 2022 Pure Mathematics 1 components (F/M /12, M/J /11–/13, O/N /11–/13) and seven Mechanics 1 components (F/M /42, M/J /41–/43, O/N /41–/43).
+- P1 contributes 76 questions (M/J /11 has 10; the other six components have 11 each). M1 contributes 48 questions (O/N /41 has 6; the other six have 7 each).
+- Topic assignments were checked against the printed question papers and cross-checked with per-question topic inventories. Exact direct QP sources and matching catalogue MS entries were verified for all 14 components.
+- Added data tests for expected question counts, sequential numbering, topic IDs and exact direct QP sources. Added browser acceptance checks for all 124 results and all 14 direct QP links.
+- Work is staged on vault/2022-maths-as-p1-m1; full regression and browser validation pending. Expected totals after merge: 2,342 mapped questions — Physics 1,411, Maths 419, CS 512; Full Paper Finder catalogue remains 1,022 components.
+- Next: audit remaining 2022 Maths components and verify 9618 CS coverage is complete for the new syllabus. Keep 9608 restricted to the agreed pre-2021 scope.
