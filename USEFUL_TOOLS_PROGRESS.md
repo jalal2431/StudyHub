@@ -2324,3 +2324,13 @@ This section supersedes earlier historical notes in this file that still describ
 - Verified the 2024 catalogue inventory: M/J /21,/22,/23 and O/N /21,/22,/23. Public archive listings show matching QP/MS filenames for all six. Question text was checked for representative papers including M/J /21,/22 and O/N /21,/22,/23; the maps preserve the existing syllabus chapter assignments rather than duplicating paper wording.
 - Added sequential question-number, chapter-level, exact-source assertions for all six components and browser acceptance for all 40 questions plus direct QP links for each variant. The eight-question F/M /22 entry remains unchanged.
 - This is a source-link correction, not a question-count expansion: total remains 1,637 (Physics 830, Maths 295, CS 512). Full regression pending.
+
+
+## 2024 Physics P2 exact-source correction merged — 6 December 2026
+
+- PR #47 merged into main as `0fb13b9557cd2fbfc256c2451a5586a0603f733c`.
+- Useful Tools workflow run `47589201773` passed all 16 checks, including question-map/catalogue validation, Workload Manager browser acceptance, Topical Navigator browser acceptance, Study Timer browser acceptance and JavaScript syntax checks.
+- Corrected the six existing M/J and O/N 2024 Physics P2 components (/21, /22, /23 in each session): replaced generic Pastopic index sources with exact direct QP URLs. Existing chapter assignments and all 40 question references were preserved.
+- Added sequential numbering, chapter-level mapping and exact source assertions for all six components; browser checks now verify all 20 M/J results, all 20 O/N results and the six matching direct QP links. F/M /22 remains unchanged.
+- Current totals remain 1,637 mapped questions — Physics 830, Maths 295, CS 512; catalogue 971 component records.
+- Next Physics priority: expand earlier 2023 and 2022 papers where catalogue entries exist, audit missing catalogue components, and preserve exact QP sources and regression/browser coverage. Continue Maths after the 2024 Physics audit.
