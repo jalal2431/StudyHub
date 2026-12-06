@@ -2267,3 +2267,12 @@ This section supersedes earlier historical notes in this file that still describ
 - Verified exact QP and matching MS covers for 9702/12 F/M 2024. Both confirm Physics Paper 1 Multiple Choice, February/March 2024; the paper contains 40 questions.
 - Added all 40 MCQs at chapter level using the existing 11 AS Physics theory chapters. Topic distribution covers units/dimensional analysis, dynamics, kinematics, fluid forces/pressure, moments, work-energy, deformation, waves/superposition, electricity/circuits and particle physics.
 - Added sequential Q1–Q40, exact source and browser acceptance checks. Expected totals: 1,495 overall — Physics 688, Maths 295, CS 512. CI pending.
+
+
+## 2024 Physics P1 F/M batch merged — 6 December 2026
+
+- PR #44 merged into main as `9cd42168d53e919433e534d1e4e3bb55694071e6`.
+- Useful Tools run `47588164760` passed all 16 steps, including data/catalogue, Workload Manager browser, Topical Navigator browser, Study Timer and syntax checks.
+- Added all 40 MCQs from 9702/12 F/M 2024 with chapter-level mappings and exact direct QP source.
+- Current totals: 1,495 mapped questions — Physics 688, Maths 295, CS 512; catalogue 971 component records.
+- 2024 Physics P1 coverage now includes F/M /12 and M/J /11,/12,/13. O/N /11,/12,/13 remain to map. 2024 P2 includes F/M /22 plus the already-mapped M/J/O/N variants. P3 practical components remain uncompleted.
