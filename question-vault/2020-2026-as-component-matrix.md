@@ -4,12 +4,12 @@ Generated: 7 December 2026
 
 This is the working review register for every currently catalogue-listed AS component in the agreed scope: 9709 P1/P4 and 9702 P1/P2/P3, 2020–2026. It records mapped count and last mapped question, not an assumed expected count. Compare the last mapped question with the actual final question/task in the linked QP before marking a component independently verified.
 
-- Components: 252
-- Mapped references: 3052
-- Components with continuous Q1..Qn sequence: 252
+- Components: 257
+- Mapped references: 3119
+- Components with continuous Q1..Qn sequence: 257
 - Components with a sequence issue: 0
-- Independently source-endpoint checked: 252/252 catalogue-listed components (completed 7 December 2026)
-- Remaining endpoint checks within this 252-component matrix: 0
+- Independently source-endpoint checked: 257/257 catalogue-listed components (including five verified February/March 2026 additions)
+- Remaining endpoint checks within this 257-component matrix: 0
 - Separate open question: verify that the catalogue inventory itself contains every available released variant.
 
 | Year | Session | Syllabus | Paper | Component | Mapped count | Last mapped Q | Sequence | Direct source pair |
@@ -243,6 +243,11 @@ This is the working review register for every currently catalogue-listed AS comp
 | 25 | O/N | 9702 | P3 Practical | 36 | 2 | 2 | Continuous | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_36.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_36.pdf) |
 | 25 | O/N | 9702 | P3 Practical | 37 | 2 | 2 | Continuous | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_37.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_37.pdf) |
 | 25 | O/N | 9702 | P3 Practical | 38 | 2 | 2 | Continuous | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_38.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_38.pdf) |
+| 26 | F/M | 9709 | P1 | 12 | 11 | 11 | Continuous | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m26_qp_12.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m26_ms_12.pdf) |
+| 26 | F/M | 9709 | P4 Mechanics | 42 | 7 | 7 | Continuous | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m26_qp_42.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m26_ms_42.pdf) |
+| 26 | F/M | 9702 | P1 | 12 | 40 | 40 | Continuous | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m26_qp_12.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m26_ms_12.pdf) |
+| 26 | F/M | 9702 | P2 | 22 | 7 | 7 | Continuous | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m26_qp_22.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m26_ms_22.pdf) |
+| 26 | F/M | 9702 | P3 Practical | 33 | 2 | 2 | Continuous | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m26_qp_33.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m26_ms_33.pdf) |
 | 26 | M/J | 9709 | P1 | 11 | 11 | 11 | Continuous | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_qp_11.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_ms_11.pdf) |
 | 26 | M/J | 9709 | P1 | 12 | 10 | 10 | Continuous | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_qp_12.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_ms_12.pdf) |
 | 26 | M/J | 9709 | P1 | 13 | 11 | 11 | Continuous | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_qp_13.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_ms_13.pdf) |

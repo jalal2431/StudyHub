@@ -3492,3 +3492,52 @@ PR #93 merged. PR regression run `47707254457`, post-merge Useful Tools regressi
 Continue the independent external component-inventory audit for Mathematics 9709 P1/P4 and Physics 9702 P1/P2/P3, 2020–2026. The 252/252 endpoint checks only prove that every component currently listed in the catalogue reaches the final question/task of its source QP; they do not prove that the catalogue includes every released session and variant.
 
 Investigate each examination year and session against independent public indexes and actual QP/MS file availability. Record a complete expected-vs-catalogued matrix, distinguish genuinely unavailable variants from skipped identifiers, and investigate the 2026 Physics P3 /36 question specifically. Do not change question-map data unless an exact released QP/MS source pair proves a catalogue omission.
+
+
+# 2026 February/March AS gap closure — branch checkpoint (7 December 2026)
+
+This is a verified development batch on branch `audit/add-2026-fm-as-maths-physics`. It is not merged or live until PR checks, merge and GitHub Pages deployment are confirmed.
+
+## Five released AS components previously missing — added
+
+The 2026 February/March papers were released and were absent from the catalogue before this batch. Exact QP/MS pairs were opened and checked through their last question/task. Added only the requested AS components:
+
+| Subject/paper | Component | Questions/tasks | Final item | Maximum |
+|---|---:|---:|---:|---:|
+| Maths 9709 P1 | /12 | 11 | Q11 | 75 |
+| Maths 9709 P4 | /42 | 7 | Q7 | 50 |
+| Physics 9702 P1 | /12 | 40 | Q40 | 40 |
+| Physics 9702 P2 | /22 | 7 | Q7 | 60 |
+| Physics 9702 P3 | /33 | 2 | Task 2 | 40 |
+| **Total** | **5 components** | **67 references** |  |  |
+
+## Branch changes
+
+- `past-papers/catalogue.js`: added the five exact F/M/26 QP/MS pairs; no A2 components added.
+- `useful-tools/topical-navigator/topical-map.js`: mapped 18 Maths and 49 Physics questions/tasks using existing syllabus topic/chapter taxonomies.
+- `useful-tools/topical-navigator/topical-map-tests.js`: updated totals and added exact source, count, sequential-number and component inventory assertions.
+- `useful-tools/topical-navigator/topical-browser-tests.js`: default Maths P1 expectation raised from 491 to 502 and added direct-PDF/browser checks for all five F/M/26 components.
+- `question-vault/2020-2026-as-component-matrix.md`: added the five components and updated component/reference/endpoint totals.
+- `question-vault/2026-fm-maths-physics-source-inventory-audit.md`: source-pair/endpoint and topic coverage record.
+- `question-vault/2026-as-audit.md`: links this F/M addition separately from the already audited M/J session.
+- This master progress checkpoint.
+
+## Corrected totals after these additions
+
+- New references: 67 (Maths 18; Physics 49).
+- New 2026 F/M components: 5.
+- 2020–2026 Maths/Physics matrix: **257 components / 3,119 references**.
+- Global Topical Navigator: **3,678 references** (Maths 823; Physics 2,296; CS 559).
+- User's requested current-syllabus total: **3,641 references** (Maths/Physics 3,119 + CS 9618 522). The 37 legacy 9608 references remain outside this scope.
+- 2026 M/J Maths/Physics remains 23 components / 268 refs.
+- 2026 F/M Maths/Physics is now 5 components / 67 refs.
+- Combined released 2026 Maths/Physics: **28 components / 335 refs**.
+- O/N/26 remains pending release; do not add placeholders.
+
+## CI and deployment status
+
+Pending. The map and browser tests are added but have not yet been run by GitHub Actions for this branch. Do not describe these changes as merged or live until the complete regression workflow passes, the PR is merged, and GitHub Pages deployment succeeds.
+
+## Next step after this batch
+
+Continue the independent external component-inventory comparison for all requested Maths 9709 P1/P4 and Physics 9702 P1/P2/P3 years/sessions. The 257/257 matrix endpoint status confirms endpoints only for currently catalogued papers; it is not proof that the catalogue inventory is globally exhaustive.

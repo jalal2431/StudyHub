@@ -80,3 +80,23 @@ Exact source pairs: [9702/21 QP](https://dynamicpapers.com/wp-content/uploads/20
 ## Final-question source verification — 7 December 2026
 
 The final May/June 2026 endpoint batch is documented in `question-vault/2026-maths-p4-physics-p1-p3-final-question-source-audit.md`. All four Maths P4, four Physics P1 and seven catalogue-listed Physics P3 QPs were checked against their final question/task pages and matching MS covers. All endpoints match after correcting 9709/45 from five mapped questions to seven (Q6 and Q7 were missing). The M/J 2026 total is therefore **268 references**, not 266: Maths 71 (P1 44 + P4 27), Physics 197 (P1 160 + P2 23 + P3 14).
+
+
+## February/March 2026 AS additions — 7 December 2026
+
+A separate inventory pass identified five released F/M/26 AS components missing from the earlier catalogue matrix. All five exact QPs and their matching MSs were opened; paper identity, session, maximum mark and final numbered question/task were checked.
+
+| Syllabus | Component | Mapped questions/tasks | Final QP item | QP | Matching MS |
+|---|---:|---:|---:|---|---|
+| 9709 P1 | /12 | 11 | Q11 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m26_qp_12.pdf) | [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m26_ms_12.pdf) |
+| 9709 P4 | /42 | 7 | Q7 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m26_qp_42.pdf) | [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m26_ms_42.pdf) |
+| 9702 P1 | /12 | 40 | Q40 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m26_qp_12.pdf) | [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m26_ms_12.pdf) |
+| 9702 P2 | /22 | 7 | Q7 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m26_qp_22.pdf) | [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m26_ms_22.pdf) |
+| 9702 P3 | /33 | 2 | Task 2 | [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m26_qp_33.pdf) | [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m26_ms_33.pdf) |
+| **Total** | **5 components** | **67 references** |  | **5 QPs** | **5 MSs** |
+
+The detailed question-level topic and practical-skill assignments are in [the dedicated F/M/26 source audit](2026-fm-maths-physics-source-inventory-audit.md).
+
+The earlier table in this file remains the May/June-specific inventory: 23 components and 268 references. Combining F/M and M/J, the released 2026 AS Maths/Physics scope now has **28 components and 335 references** (F/M 67 + M/J 268). October/November 2026 remains pending release and is not included.
+
+The full 2020–2026 Maths/Physics matrix now contains **257 catalogue-listed components and 3,119 mapped references**. This supersedes the earlier 252/3,052 matrix totals in the opening May/June-only summary; it does not change the 23-component May/June table above.
