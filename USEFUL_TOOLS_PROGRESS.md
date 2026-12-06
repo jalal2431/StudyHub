@@ -2485,3 +2485,12 @@ This section supersedes earlier historical notes in this file that still describ
 - Current totals after merge: 2,149 mapped questions — Physics 1,342, Maths 295, CS 512; Full Paper Finder catalogue remains 1,022 components. The new 2022 Physics P1 batch contributes 240 references across six M/J and O/N variants.
 - Pages deployment for the latest application commit is pending; verify the latest Pages workflow before claiming the 2022 map is live.
 - Next: audit 2022 Physics Paper 2 and practical Paper 3, then continue the 2022 Maths and 9618 CS map gaps. Preserve existing 2024/2025 maps and the historical 9608 boundary.
+
+
+## 2022 Physics Paper 3 practical components mapped — 6 December 2026
+
+- Added both practical questions for all eleven 2022 catalogue components: F/M /33; M/J /31–/35; O/N /31 and /33–/36. The printed QPs show two practical tasks per component, and each reference links to its exact direct QP PDF.
+- The experiments differ by variant (including liquid density, spring systems, circuits, oscillations, resistivity, stability and balancing). The two questions are tagged against the existing practical-skill outcomes, not forced into the 11 theory chapters.
+- Added data tests for Q1/Q2, practical topic IDs and exact sources across all eleven components. Added browser checks for all 22 references and all eleven direct QP links. Updated map totals.
+- Work is staged on vault/2022-physics-p3-practical; full regression and browser validation pending. Expected totals after merge: 2,171 mapped questions — Physics 1,364, Maths 295, CS 512; Full Paper Finder catalogue remains 1,022 components.
+- Next: audit 2022 Physics Paper 2 question mapping, then continue 2022 Maths and 9618 CS map gaps. Preserve existing 2024/2025 mappings and the historical 9608 boundary.
