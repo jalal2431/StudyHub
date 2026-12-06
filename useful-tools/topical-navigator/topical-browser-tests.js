@@ -43,8 +43,13 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-paper","p1");
   check((await page.locator("#tn-syllabus-count").textContent()).includes("8 syllabus topics"),"selected syllabus coverage count is visible");
   check(await page.locator(".tn-archive-card").count()>0,"ten-year paper catalogue populates full-paper archive");
-  check(await page.locator(".tn-result").count()===139,"default Maths P1 includes all mapped questions across audited 2023–2025 plus the two new 2024 May/June variants");
+  check(await page.locator(".tn-result").count()===150,"default Maths P1 includes all mapped questions across audited 2023–2025 plus the three verified 2024 sessions/variants");
   await page.selectOption("#tn-year","24");
+  await page.selectOption("#tn-session","m");
+  const fmMathsP1Text=await page.locator("#tn-question-results").textContent();
+  check(await page.locator(".tn-result").count()===11&&fmMathsP1Text.includes("9709/12/F/M/24 Q1"),"Maths P1 February/March 2024 exposes all eleven mapped questions for variant 12");
+  const fmMathsP1Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9709/12/F/M/24 Q1",exact:true})});
+  check(await fmMathsP1Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m24_qp_12.pdf","Maths P1 February/March 2024 opens its matching direct question paper");
   await page.selectOption("#tn-session","s");
   const mathsP1M24Text=await page.locator("#tn-question-results").textContent();
   check(await page.locator(".tn-result").count()===32&&["9709/11/M/J/24 Q1","9709/12/M/J/24 Q1","9709/13/M/J/24 Q1"].every(code=>mathsP1M24Text.includes(code))&&!mathsP1M24Text.includes("9709/15/M/J/24"),"Maths P1 May/June 2024 shows the three verified variants and all 32 mapped questions");
