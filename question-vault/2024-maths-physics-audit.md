@@ -270,3 +270,10 @@ Verified catalogue inventory and matching QP/MS for 11 components:
 - O/N: /31, /33, /34, /35, /36
 
 Each QP is a 40-mark Advanced Practical Skills paper with Questions 1 and 2; each matching MS confirms the component/session and 40 marks. All 22 questions were mapped to the existing P3 practical skills (apparatus and measurement, data collection/quality, tables/graphs, graph interpretation, conclusions, uncertainty and evaluation). Exact direct QP URLs are stored on each record; no new practical syllabus IDs were invented.
+
+
+## 2024 Physics P3 merge update — 6 December 2026
+
+- PR #46 merged as `d114b481d2ee710b22e683e6b0832843d96c8b17`; Useful Tools run `47588836142` passed all 16 steps.
+- Added both questions for 11 verified 2024 components (22 references): F/M /33; M/J /31–/35; O/N /31,/33,/34,/35,/36. Mappings use existing practical-skill topic IDs and exact direct QP sources.
+- Current totals: 1,637 overall — Physics 830, Maths 295, CS 512.
