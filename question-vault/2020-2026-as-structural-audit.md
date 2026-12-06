@@ -77,3 +77,8 @@ Exact QP endpoint reviews confirm 101 of 252 components: all four 2020 Physics P
 - May/June 2020 was cancelled. The 17 candidate AS paper/mark-scheme pairs are a separate practice-only set and must never be presented as a real exam sitting.
 - October/November 2026 is not yet present in the available catalogue; include it only once papers are published.
 - A2 Maths and Physics papers are outside this current priority.
+
+
+### 2020 Maths P4 and Physics P3 source-endpoint update — 6 December 2026
+
+Ten additional exact QP endpoints were visually checked against their matching MS covers: 2020 F/M and O/N Maths 9709 Paper 4 (four components) and Physics 9702 Paper 3 (six components). All endpoints agree with mapped totals, including O/N 9709/42 Q8. Source endpoint confirmation is now 111/252 components; 141 remain. See `question-vault/2020-maths-p4-physics-p3-final-question-source-audit.md` for every direct source pair and page.

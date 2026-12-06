@@ -3074,3 +3074,12 @@ This section supersedes earlier historical notes in this file that still describ
 - Fetched all four catalogue-linked 2020 Physics P1 QP/MS pairs and visually checked each QP cover, final question-bearing page and matching MS cover.
 - All four papers contain 40 questions and 40 marks; each final numbered question is Q40 and matches the map's 40 references: F/M /12; O/N /11, /12 and /13. The O/N /11 PDF places Q39–Q40 above copyright acknowledgements on printed page 20. The O/N /12 paper has a blank page after Q40. F/M means February/March; cancelled M/J 2020 remains separate.
 - Recorded exact source links and final-page positions in `question-vault/2020-physics-p1-final-question-source-audit.md`. The source endpoint audit now covers 101 of 252 components; 151 remain. No map or regression-test changes were needed.
+
+
+## 2020 Maths P4 and Physics P3 final-question source verification — 6 December 2026
+
+- Fetched ten catalogue-linked QP/MS pairs for 2020 F/M and O/N Maths 9709 Paper 4 and Physics 9702 Paper 3. Visually checked each QP cover and final question-bearing page and each matching MS cover for component, session and maximum marks.
+- Endpoints match the map: Maths P4 F/M /42=Q7; O/N /41=Q7, /42=Q8, /43=Q7. Physics P3 F/M /33 and O/N /31,/33,/34,/35,/36 each end at practical task Q2; each task paper totals 20 marks.
+- Recorded direct QP/MS pairs and final PDF page numbers in `question-vault/2020-maths-p4-physics-p3-final-question-source-audit.md`. No mapping or regression-test change was needed.
+- The independent source endpoint audit now covers 111/252 Maths/Physics components; 141 remain. The map tests passed with 3,608 references (Physics 2,247; Maths 803; CS 558), and catalogue tests passed for 1,081 direct PDF records.
+- Next batch: 2021 Maths P4 and Physics P1/P3, then continue chronologically. Computer Science 9618 P1/P2 (2021–2026) remains part of the user's requested total and must be reported separately from this 252-component Maths/Physics audit.
