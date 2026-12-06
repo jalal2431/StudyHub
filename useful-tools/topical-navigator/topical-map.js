@@ -2240,6 +2240,41 @@ addTopics("maths","p4","9709","20","w","43","https://pastpapers.papacambridge.co
  {question:7,topicIds:["9709-p4-4.2","9709-p4-4.4","9709-p4-4.1"]}
 ]);
 
+
+
+// 2020 October/November Physics 9702 Paper 1 — all three MCQ variants.
+// Historical syllabus topic tags are mapped to the current AS chapter taxonomy.
+addChapterTopics("20","w","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_qp_11.pdf",[
+ [1],[1],[1],[1,7],[1],[2],[2],[3,5],[3],[3,5],
+ [9],[4],[4],[4],[5],[5],[5],[3,5],[6],[6],
+ [7],[7],[7,8],[7],[7],[8],[8],[8],[8],[9],
+ [9],[10],[10],[10],[10],[10],[10],[11],[11],[11]
+]);
+addChapterTopics("20","w","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_qp_12.pdf",[
+ [1],[1],[1],[1],[1],[2],[2],[3],[2,3],[3],
+ [3],[4],[4],[4],[4],[5],[5],[5],[5],[6],
+ [6],[7],[7],[7],[7],[7],[8],[8],[8],[8],
+ [9],[9],[10],[10],[10],[10],[10],[10],[11],[11]
+]);
+addChapterTopics("20","w","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_qp_13.pdf",[
+ [1],[1],[1],[1],[1],[2],[2],[3],[3],[3],
+ [4],[4],[4],[4],[4],[5],[5],[5],[5],[6],
+ [6],[7],[7],[7],[7],[7],[8],[8],[8],[8],
+ [9],[9],[10],[10],[10],[10],[10],[10],[11],[11]
+]);
+
+// 2020 October/November Physics 9702 Paper 2 — all three AS structured variants.
+addChapterTopics("20","w","21","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_qp_21.pdf",[
+ [1,3,4],[2,5],[3,5],[1,6],[7],[8],[10],[5,9,10,11]
+]);
+addChapterTopics("20","w","22","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_qp_22.pdf",[
+ [1],[4],[6],[1],[7],[10],[11]
+]);
+addChapterTopics("20","w","23","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_qp_23.pdf",[
+ [1,7],[1,4],[2,3],[5,6],[1,7,8],[10],[9,11]
+]);
+
+
 var api={version:1,records:records};
 root.StudyHubTopicalQuestionMap=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
