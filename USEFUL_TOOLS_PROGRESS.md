@@ -2902,3 +2902,10 @@ This section supersedes earlier historical notes in this file that still describ
 - Total 2022 AS question/task references: 473. Session totals reconcile: F/M 67, M/J 204, O/N 202.
 - Cross-checked component counts and final mapped question/task numbers against the merged batch PRs: #55 Physics P1, #56 Physics P3, #57 Physics P2, #58 Maths P1/P4, and #73 F/M Physics P1. Every mapped row's source URL matches its Paper Finder catalogue QP URL.
 - Post-merge regression after PR #76 passed (run #47658872611); the Pages deployment run #47658871850 was cancelled, so do not claim the current main checkpoint is live on GitHub Pages until a later deploy succeeds.
+
+
+## 2026 May/June AS source-count reconciliation — 6 December 2026
+
+- Added `question-vault/2026-as-audit.md` with all 23 released AS components: Maths P1/P4 (8 components, 69 refs) and Physics P1/P2/P3 (15 components, 197 refs).
+- Total 2026 M/J AS references: 266. PR #60 verified 44 P1 + 25 Mechanics; PR #61 verified 160 Physics P1 MCQs; PR #62 verified 23 Physics P2 questions + 14 Physics P3 tasks. Exact catalogue QP/MS URLs and per-component final question/task numbers are listed.
+- 2026 O/N remains pending publication as of 6 December 2026; do not invent or add unreleased papers.
