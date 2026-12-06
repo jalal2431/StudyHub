@@ -79,3 +79,11 @@ Scope: 9709 Mathematics P1/P4, followed by 9702 Physics P1/P2/P3. Do not duplica
 - PR #37 is merged as `31f48604ceb9f6e918e1ddd96b6814164d5f6006`; run `47586369865` passed all 16 Useful Tools regression steps.
 - 9709/11 and /13 M/J 2024 each have all 11 questions mapped. Existing /12 M/J 2024 has its exact QP source corrected in place, with its 10 mappings preserved.
 - Current totals: Maths 209, Physics 560, CS 512 (1,281 overall).
+
+
+### 9709/12 F/M/24
+- QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m24_qp_12.pdf
+- MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m24_ms_12.pdf
+- Both covers confirm Mathematics 9709/12, Paper 1 Pure Mathematics 1, February/March 2024, maximum 75 marks.
+- Eleven questions mapped: differentiation; trigonometric transformations; integration; trigonometric identity; normal to curve; binomial expansion; quadratic/discriminant and intersections; arithmetic progression; composite functions; circle tangent and circular measure; differentiation and area by integration.
+- Added 11 topic-level references with sequential question numbers and exact QP source. No existing key was overwritten.
