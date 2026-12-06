@@ -286,3 +286,11 @@ The 2024 topical map already contained all six M/J and O/N Paper 2 variants at c
 - O/N: /21, /22, /23 — 9702_w24_qp_21.pdf, 9702_w24_qp_22.pdf, 9702_w24_qp_23.pdf.
 - The matching MS filenames exist for all six components in the 2024 archives. The map still has 7 questions for /21, 7 for /22, 6 for /23 in M/J; and 7, 6, 7 respectively in O/N. The existing F/M /22 entry remains eight questions with its direct QP source.
 - Added assertions for sequential numbering, non-empty chapter mappings, exact direct QP URLs, and browser checks for all 40 M/J/O/N results and all six direct QP links.
+
+
+## 2024 Physics P2 exact-source correction merged — 6 December 2026
+
+- PR #47 merged as `0fb13b9557cd2fbfc256c2451a5586a0603f733c`; Useful Tools run `47589201773` passed all 16 steps.
+- All six M/J and O/N 2024 Physics Paper 2 mappings now use exact direct QP URLs instead of generic Pastopic index URLs. Existing question counts and chapter assignments preserved (40 questions total across /21,/22,/23 in both sessions).
+- Map tests verify sequential question numbers, non-empty chapter mappings and exact direct QP source per component. Browser tests verify all M/J and O/N results and direct links for each variant.
+- Current overall totals remain 1,637 — Physics 830, Maths 295, CS 512.
