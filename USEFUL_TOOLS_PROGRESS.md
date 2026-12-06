@@ -2845,3 +2845,12 @@ This section supersedes earlier historical notes in this file that still describ
 - Static validation: 3,548 unique references (Physics 2,205; Maths 785; CS 558); all 94 new references have valid syllabus IDs and exact question-paper sources. No duplicate keys. JavaScript syntax checks pass for the changed data and test files.
 - Audit: `question-vault/2023-oct-nov-as-audit.md`. Branch `as/2023-oct-nov-maths-physics-gaps`; CI/PR/merge pending. Do not count these 94 references as live until CI passes and PR merges.
 - Next catalogue zero gaps: 2023 F/M Maths P1 /12, Maths P4 /42, Physics P1 /12; then continue 2024 onward. 2023 O/N other variants are mapped. Continue all AS variants, exclude A2 papers, and keep 2020 cancelled-series practice-only set separate.
+
+
+## PR #74 merge checkpoint — 6 December 2026
+
+- PR #74 merged to main as `7eaad88d3c9e6eded52a5b67a48a2f4eac9e6014` after full regression/browser CI passed (run #47657934667).
+- Added 94 2023 O/N references: Maths P1 /11,/12,/13 (33), Mechanics /41,/42,/43 (21), Physics P1 /12 (40). Existing Physics P1 /11 and /13 references were preserved; the browser test confirms all 120 questions across all three variants.
+- Main map: 3,548 unique references — Physics 2,205; Maths 785; Computer Science 558. PR data tests validate exact question totals, sequential numbering, topic/chapter IDs and direct QP URLs; browser tests validate all six Maths variants and all three Physics P1 variants.
+- PR #74 branch CI passed (run #47657934667). Post-merge main regression #47658025428 and Pages deployment #47658024371 were queued at checkpoint creation; verify before marking the production site updated.
+- Next identified catalogue-to-map gaps: 2023 May/June Maths P1 /12 (11 questions), Mechanics P4 /42 (7), and Physics P1 /12 (40). These are the remaining zero-mapped components from the 2023 official-series comparison. Continue 2023 M/J next, then repeat a full catalogue-to-map gap audit for all 2020–2026 AS variants. Keep A2 out and 2020 cancelled-series papers practice-only.
