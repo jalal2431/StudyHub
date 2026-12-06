@@ -956,7 +956,7 @@ for(const component of ["11","12","13"]){
  assert.deepEqual(rows.map(r=>Number(r.question)).sort((a,b)=>a-b),Array.from({length:40},(_,i)=>i+1),"9702/"+component+"/M/J/23 question numbers are complete and sequential");
  assert.ok(rows.every(r=>r.mappingLevel==="chapter"&&r.chapterIds.length>0&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_"+component+".pdf"),"9702/"+component+"/M/J/23 uses chapter-level mappings and its exact direct QP source");
 }
-const physicsP1MJ23=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="23"&&r.session==="s");
+const physicsP1MJ23=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="23"&&r.session==="s"&&["11","12","13"].includes(r.component));
 assert.equal(physicsP1MJ23.length,120,"all three 9702 M/J/23 Paper 1 variants have 120 mapped MCQs");
 assert.notDeepEqual(physicsP1MJ23.filter(r=>r.component==="11").map(r=>r.chapterIds[0]),physicsP1MJ23.filter(r=>r.component==="12").map(r=>r.chapterIds[0]),"9702 M/J/23 variants retain independently classified chapter sequences");
 assert.notDeepEqual(physicsP1MJ23.filter(r=>r.component==="12").map(r=>r.chapterIds[0]),physicsP1MJ23.filter(r=>r.component==="13").map(r=>r.chapterIds[0]),"9702 M/J/23 variants retain independently classified chapter sequences");
