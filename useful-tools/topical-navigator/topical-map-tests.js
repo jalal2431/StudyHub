@@ -48,7 +48,7 @@ for(const rec of map){
  }
 }
 assert.deepEqual(missingPapers,[],"all mapped paper variants exist in the ten-year catalogue: "+missingPapers.join(", "));
-assert.equal(map.length,2697,"question map includes the 2023 M/J Maths P1 and Mechanics batches plus prior verified references");
+assert.equal(map.length,2756,"question map includes the 2020 F/M AS batch and the 2023 M/J Maths P1 and Mechanics batches");
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2").every(r=>r.mappingLevel==="chapter"),"Physics P1/P2 references are chapter-level AS theory mappings");
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p3").every(r=>r.mappingLevel==="topic"),"Physics P3 references use the existing practical-skill topic tree");
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"Maths P1 topic-level mappings are present");
@@ -1098,5 +1098,19 @@ for(const [component,count] of mathsM1MJ23){
  assert.deepEqual(rows.map(r=>Number(r.question)).sort((a,b)=>a-b),Array.from({length:count},(_,i)=>i+1),"9709/"+component+"/M/J/23 Mechanics question numbers are complete and sequential");
  assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.topicIds.length>0&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_qp_"+component+".pdf"),"9709/"+component+"/M/J/23 Mechanics uses valid topic IDs and exact QP source");
 }
+
+
+const mathsP1FM20=map.filter(r=>r.subject==="maths"&&r.code==="9709"&&r.paperId==="p1"&&r.year==="20"&&r.session==="m"&&r.component==="12");
+assert.equal(mathsP1FM20.length,12,"9709/12/F/M/20 has all twelve mapped questions");
+assert.deepEqual(mathsP1FM20.map(r=>Number(r.question)).sort((a,b)=>a-b),Array.from({length:12},(_,i)=>i+1),"9709/12/F/M/20 question numbers are sequential");
+assert.ok(mathsP1FM20.every(r=>r.mappingLevel==="topic"&&r.topicIds.length>0&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m20_qp_12.pdf"),"9709/12/F/M/20 uses valid P1 topic IDs and exact direct QP");
+const physicsP1FM20=map.filter(r=>r.subject==="physics"&&r.code==="9702"&&r.paperId==="p1-p2"&&r.year==="20"&&r.session==="m"&&r.component==="12");
+assert.equal(physicsP1FM20.length,40,"9702/12/F/M/20 has all forty MCQs mapped");
+assert.deepEqual(physicsP1FM20.map(r=>Number(r.question)).sort((a,b)=>a-b),Array.from({length:40},(_,i)=>i+1),"9702/12/F/M/20 MCQ question numbers are sequential");
+assert.ok(physicsP1FM20.every(r=>r.mappingLevel==="chapter"&&r.chapterIds.length>0&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m20_qp_12.pdf"),"9702/12/F/M/20 uses valid AS chapter IDs and exact direct QP");
+const physicsP2FM20=map.filter(r=>r.subject==="physics"&&r.code==="9702"&&r.paperId==="p1-p2"&&r.year==="20"&&r.session==="m"&&r.component==="22");
+assert.equal(physicsP2FM20.length,7,"9702/22/F/M/20 has all seven structured questions mapped");
+assert.deepEqual(physicsP2FM20.map(r=>Number(r.question)).sort((a,b)=>a-b),Array.from({length:7},(_,i)=>i+1),"9702/22/F/M/20 structured question numbers are sequential");
+assert.ok(physicsP2FM20.every(r=>r.mappingLevel==="chapter"&&r.chapterIds.length>0&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m20_qp_22.pdf"),"9702/22/F/M/20 uses valid AS chapter IDs and exact direct QP");
 
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
