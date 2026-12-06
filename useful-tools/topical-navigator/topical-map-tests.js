@@ -48,13 +48,13 @@ for(const rec of map){
  }
 }
 assert.deepEqual(missingPapers,[],"all mapped paper variants exist in the ten-year catalogue: "+missingPapers.join(", "));
-assert.equal(map.length,1637,"question map includes all eleven 9702 2024 Paper 3 variants");
+assert.equal(map.length,1687,"question map includes all seven 9702 2023 Paper 2 components");
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2").every(r=>r.mappingLevel==="chapter"),"Physics P1/P2 references are chapter-level AS theory mappings");
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p3").every(r=>r.mappingLevel==="topic"),"Physics P3 references use the existing practical-skill topic tree");
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"Maths P1 topic-level mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"CS P1 topic-level mappings are present");
 const countsBySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
-assert.deepEqual(countsBySubject,{physics:830,maths:295,cs:512},"expanded question references include 22 new 9702 2024 Paper 3 practical questions");
+assert.deepEqual(countsBySubject,{physics:880,maths:295,cs:512},"expanded question references include 50 new 9702 2023 Paper 2 questions");
 assert.ok(map.some(r=>r.subject==="maths"&&r.year==="23"&&r.component==="12"),"Maths 2023 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.year==="23"&&r.component==="12"),"CS 2023 Paper 12 topic mappings are present");
 const mj22Counts={"11":6,"12":9,"13":8,"21":8,"22":8,"23":9};
@@ -825,7 +825,7 @@ for(const [sk,papersForSubject] of Object.entries(paperIds)){
  }
 }
 const bySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
-assert.equal(bySubject.physics,830,"Physics map total includes 22 new 9702 2024 Paper 3 practical questions");
+assert.equal(bySubject.physics,880,"Physics map total includes 50 new 9702 2023 Paper 2 questions");
 const physicsP2_2024=[["s","21",7],["s","22",7],["s","23",6],["w","21",7],["w","22",6],["w","23",7]];
 for(const [session,component,count] of physicsP2_2024){
  const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="24"&&r.session===session&&r.component===component);
@@ -876,6 +876,16 @@ assert.deepEqual(fm24p1.map(r=>Number(r.question)).sort((a,b)=>a-b),Array.from({
 assert.ok(fm24p1.every(r=>r.mappingLevel==="topic"&&r.topicIds.length>0&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m24_qp_12.pdf"),"9709/12 F/M/24 uses topic-level mappings and exact direct QP source");
 
 assert.equal(bySubject.cs,512,"Computer Science map total includes the 48 mapped 9618 M/J 2022 questions");
+const physicsP2_2023=[["m","22",7],["s","21",7],["s","22",7],["s","23",7],["w","21",7],["w","22",7],["w","23",8]];
+for(const [session,component,count] of physicsP2_2023){
+ const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="23"&&r.session===session&&r.component===component);
+ assert.equal(rows.length,count,"9702/"+component+"/"+session+"/23 P2 has every numbered question mapped");
+ assert.deepEqual(rows.map(r=>Number(r.question)).sort((a,b)=>a-b),Array.from({length:count},(_,i)=>i+1),"9702/"+component+"/23 P2 question numbers are complete and sequential");
+ assert.ok(rows.every(r=>r.mappingLevel==="chapter"&&r.chapterIds.length>0&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_"+session+"23_qp_"+component+".pdf"),"9702/"+component+"/"+session+"/23 P2 uses chapter-level mappings and exact direct QP source");
+}
+const physicsP2_2023_all=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="23"&&["m","s","w"].includes(r.session));
+assert.equal(physicsP2_2023_all.length,50,"all seven available 2023 Physics P2 components have 50 mapped questions");
+
 const physicsP3_2024=[["m","33"],["s","31"],["s","32"],["s","33"],["s","34"],["s","35"],["w","31"],["w","33"],["w","34"],["w","35"],["w","36"]];
 for(const [session,component] of physicsP3_2024){
  const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.code==="9702"&&r.year==="24"&&r.session===session&&r.component===component);
