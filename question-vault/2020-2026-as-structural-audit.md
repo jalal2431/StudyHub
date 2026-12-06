@@ -99,3 +99,10 @@ Eighteen exact QP endpoints were visually checked against their existing questio
 ### 2024 Maths P4 and Physics P3 source-endpoint update — 7 December 2026
 
 Eighteen exact QP endpoint pages were visually checked against the existing map: seven catalogue-listed Maths 9709 Paper 4 components and eleven Physics 9702 Paper 3 components across 2024 F/M, M/J and O/N. Every endpoint matches; Maths O/N /41 ends at Q8 and the other six Mechanics papers end at Q7, while all practical papers end at Q2. The cumulative independent Maths/Physics source endpoint review is 197/252, with 55 remaining. The 2024 P1 and P2 endpoints were previously audited. Full direct source pairs and PDF pages: `question-vault/2024-maths-p4-physics-p3-final-question-source-audit.md`.
+
+
+### 2025 Maths P4 and Physics P1/P3 endpoint and exact-source audit — 7 December 2026
+
+Thirty-three exact 2025 QP endpoints were visually checked against the existing maps: nine Maths 9709 Paper 4, nine Physics 9702 Paper 1 and fifteen Physics 9702 Paper 3 components. All match; the independent Maths/Physics source-endpoint review advances to **230/252**, leaving 22. Details and direct source pairs: `question-vault/2025-maths-p4-physics-p1-p3-final-question-source-audit.md`.
+
+A catalogue-to-map crosswalk also covered every requested record: all 252 Maths/Physics components and all 66 catalogue-listed CS 9618 P1/P2 components (2021–2026 except O/N 2026). It found five source-URL mismatches in the existing maps (9702 P2 O/N/21 /21–/23 and 9618 M/J/25 /12 P1 and /21 P2). These 33 records now point to the exact catalogue QP PDFs. The remaining 3,571 in-scope references have complete sequential question numbers and exact catalogue QP sources; a regression assertion now enforces that crosswalk.

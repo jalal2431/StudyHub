@@ -3115,3 +3115,12 @@ This section supersedes earlier historical notes in this file that still describ
 - All endpoints agree with the map: Maths P4 ends at Q7 except O/N /41, which ends at Q8; each Physics P3 paper ends at task Q2. The 2024 P1 and P2 endpoint checks already existed, so they were not repeated.
 - No mapping or test change was needed. Cumulative Maths/Physics endpoint confirmation advances from 179/252 to 197/252, leaving 55 components.
 - Next: verify 2025 Maths P4 and Physics P1/P3. Continue the separate 2021–2026 CS 9618 P1/P2 reconciliation.
+
+
+## 2025 Maths P4 and Physics P1/P3 endpoint audit — 7 December 2026
+
+- Visually checked the final question/task pages in all 33 catalogue-listed 2025 QPs: nine Maths 9709 Paper 4 components, nine Physics 9702 Paper 1 variants and fifteen Physics 9702 Paper 3 practical variants. Their exact QP/MS pairs, final item numbers and physical PDF pages are recorded in `question-vault/2025-maths-p4-physics-p1-p3-final-question-source-audit.md`.
+- All endpoints match the current map: Mechanics ends at Q6–Q8 depending on component, Physics P1 at Q40 and Physics P3 at task Q2. The three P1 PDFs placing Q40 after copyright text and the O/N /45 Mechanics unnumbered answer page are called out in the audit.
+- The 33 components contain 453 existing references. During the full catalogue crosswalk, five other in-scope component groups were found pointing to archive pages instead of the exact catalogue QP PDF: Physics P2 O/N/21 /21–/23 and CS M/J/25 P1 /12 and P2 /21. Their map sources are corrected to exact QP PDFs, and the regression suite now asserts exact catalogue-QP source equality across the complete requested scope.
+- The M/P source-endpoint review advances from 197/252 to 230/252, leaving 22 for endpoint confirmation; the crosswalk confirms all 66 catalogue-listed 9618 P1/P2 components from 2021–2026 excluding O/N 2026 have sequential references and exact sources after those corrections.
+- Topical-map data tests and past-paper catalogue tests pass after the source corrections. No question classifications or reference counts changed.

@@ -43,6 +43,10 @@ for(const rec of map){
  const sourcePaper=papers.find(p=>p.subject===rec.subject&&p.code===rec.code&&p.year===rec.year&&p.session===rec.session&&p.component===rec.component);
  if(!sourcePaper){missingPapers.push([rec.code,rec.year,rec.session,rec.component].join("/"));continue;}
  assert.ok(sourcePaper.qp&&sourcePaper.ms,"mapped paper has QP and MS");
+ const targetMap=(rec.code==="9709"&&rec.subject==="maths"&&["p1","p4"].includes(rec.paperId)&&Number(rec.year)>=20&&Number(rec.year)<=26)
+  ||(rec.code==="9702"&&rec.subject==="physics"&&Number(rec.year)>=20&&Number(rec.year)<=26&&((rec.paperId==="p1-p2"&&["11","12","13","14","21","22","23","24"].includes(rec.component))||(rec.paperId==="p3"&&["31","32","33","34","35","36","37","38"].includes(rec.component))))
+  ||(rec.code==="9618"&&rec.subject==="cs"&&["p1","p2"].includes(rec.paperId)&&Number(rec.year)>=21&&Number(rec.year)<=26&&!(rec.year==="26"&&rec.session==="w"));
+ if(targetMap)assert.equal(rec.source,sourcePaper.qp,"in-scope mapping points to the catalogue's exact question-paper PDF");
  for(const url of [sourcePaper.qp,sourcePaper.ms]){
   const u=new URL(url);assert.equal(u.protocol,"https:");assert.ok(["pastpapers.papacambridge.com","dynamicpapers.com","files.askzbot.com"].includes(u.hostname),"direct QP/MS link uses an approved verified catalogue host");assert.match(u.pathname,/\.pdf$/i);
  }
