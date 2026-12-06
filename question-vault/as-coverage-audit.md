@@ -149,9 +149,12 @@ The Cambridge 9702 syllabus for examination in 2019–2021 explicitly lists **El
 PR #69 is merged. The 67 references are live in main. The initial zero-mapped component count is now 40 remaining (excluding the separate 2020 M/J cancelled-series practice set).
 
 
-## 2021 May/June Maths AS coverage — PR #70 pending
+## 2021 May/June Maths AS coverage — PR #70 merged
 
 - Maths 9709 P1: /11 (11 questions), /12 (12), /13 (11) — all three variants.
 - Maths 9709 P4 Mechanics: /41, /42, /43 — 7 questions each, all three variants.
 - Total: 55 new question references. QP/MS pairs checked; topic mappings cross-checked against question-level inventories and the actual papers.
-- Branch static totals expected: 3,095 (Physics 1,858; Maths 679; CS 558); regression/browser checks pending.
+- Main totals after merge: 3,095 (Physics 1,858; Maths 679; CS 558). Full regression/browser workflow passed (run #47652494730); PR #70 merged as `81773e7484ee395c3f88cb7629f612685be7c607`.
+
+
+PR #70 is merged; the 55 2021 M/J Maths references are live in main. Next in chronological order is the complete 2021 M/J Physics P1/P2/P3 set, including all 11 catalogue-listed variants.
