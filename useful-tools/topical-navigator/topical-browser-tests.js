@@ -43,7 +43,7 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-paper","p1");
   check((await page.locator("#tn-syllabus-count").textContent()).includes("8 syllabus topics"),"selected syllabus coverage count is visible");
   check(await page.locator(".tn-archive-card").count()>0,"ten-year paper catalogue populates full-paper archive");
-  check(await page.locator(".tn-result").count()===415,"default Maths P1 includes all mapped questions across the audited 2020–2026 variants, including all three 2021 M/J variants");
+  check(await page.locator(".tn-result").count()===447,"default Maths P1 includes all mapped questions across the audited 2020–2026 variants, including all 2021 M/J and O/N variants");
   await page.selectOption("#tn-year","24");
   await page.selectOption("#tn-session","w");
   const onMathsP1Text=await page.locator("#tn-question-results").textContent();
@@ -527,6 +527,8 @@ await page.selectOption("#tn-subject","cs");
 
 
   await page.selectOption("#tn-subject","physics");
+  await page.selectOption("#tn-year","21");
+  await page.selectOption("#tn-session","w");
   await page.selectOption("#tn-paper","p1");
   await page.selectOption("#tn-year","23");
   await page.selectOption("#tn-session","w");
@@ -852,6 +854,54 @@ await page.selectOption("#tn-subject","cs");
   const physicsP3MJ21Components=["31","32","33","34","35"];
   check(await page.locator(".tn-result").count()===10&&physicsP3MJ21Components.every(component=>physicsP3MJ21Text.includes("9702/"+component+"/M/J/21 Q1")&&physicsP3MJ21Text.includes("9702/"+component+"/M/J/21 Q2")),"Physics P3 M/J 2021 exposes both practical tasks for all five variants /31–/35");
   check(physicsP3MJ21Components.every(component=>physicsP3MJ21Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_qp_"+component+".pdf")),"all five Physics P3 M/J 2021 variants open their exact direct QPs");
+
+
+  // 2021 O/N Maths AS: all three Pure 1 and all three Mechanics variants.
+  await page.selectOption("#tn-subject","maths");
+  await page.selectOption("#tn-paper","p1");
+  await page.selectOption("#tn-year","21");
+  await page.selectOption("#tn-session","w");
+  await page.selectOption("#tn-chapter","all");
+  const mathsP1ON21Text=await page.locator("#tn-question-results").textContent();
+  const mathsP1ON21Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  check(await page.locator(".tn-result").count()===32&&["11","12","13"].every(component=>mathsP1ON21Text.includes("9709/"+component+"/O/N/21 Q1")),"Maths P1 O/N 2021 exposes all 32 questions across /11, /12 and /13");
+  check(["11","12","13"].every(component=>mathsP1ON21Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w21_qp_"+component+".pdf")),"all three Maths P1 O/N 2021 variants open exact direct QPs");
+  await page.selectOption("#tn-paper","p4");
+  const mathsP4ON21Text=await page.locator("#tn-question-results").textContent();
+  const mathsP4ON21Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  check(await page.locator(".tn-result").count()===20&&["41","42","43"].every(component=>mathsP4ON21Text.includes("9709/"+component+"/O/N/21 Q1")),"Maths Mechanics O/N 2021 exposes all 20 questions across /41, /42 and /43");
+  check(["41","42","43"].every(component=>mathsP4ON21Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w21_qp_"+component+".pdf")),"all three Maths Mechanics O/N 2021 variants open exact direct QPs");
+
+  // 2021 O/N Physics AS: 120 MCQs, the omitted /22 Q2, and all five P3 practical variants.
+  await page.selectOption("#tn-subject","physics");
+  await page.selectOption("#tn-year","21");
+  await page.selectOption("#tn-session","w");
+  await page.selectOption("#tn-paper","p1");
+  await page.selectOption("#tn-chapter","all");
+  await page.selectOption("#tn-topic","all");
+  const physicsP1ON21Text=await page.locator("#tn-question-results").textContent();
+  const physicsP1ON21Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  const physicsP1ON21Count=await page.locator(".tn-result").count();
+  const physicsP1ON21Filters=await Promise.all(["#tn-subject","#tn-paper","#tn-year","#tn-session","#tn-chapter","#tn-topic"].map(selector=>page.locator(selector).inputValue()));
+  check(physicsP1ON21Count===120,"Physics P1 O/N 2021 exposes 120 MCQ references; actual="+physicsP1ON21Count+" filters="+physicsP1ON21Filters.join("|")+" sample="+physicsP1ON21Text.slice(0,180));
+  check(["11","12","13"].every(component=>physicsP1ON21Text.includes("9702/"+component+"/O/N/21 Q40")),"Physics P1 O/N 2021 exposes Q40 for each of /11, /12 and /13");
+  check(["11","12","13"].every(component=>physicsP1ON21Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_"+component+".pdf")),"all three Physics P1 O/N 2021 variants open exact direct QPs");
+  await page.selectOption("#tn-paper","p2");
+  await page.selectOption("#tn-chapter","all");
+  await page.selectOption("#tn-topic","all");
+  const physicsP2ON21Text=await page.locator("#tn-question-results").textContent();
+  const physicsP2ON21Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  check(await page.locator(".tn-result").count()===19&&["21","22","23"].every(component=>physicsP2ON21Text.includes("9702/"+component+"/O/N/21 Q1"))&&physicsP2ON21Text.includes("9702/22/O/N/21 Q7"),"Physics P2 O/N 2021 exposes all 19 structured questions across /21, /22 and /23");
+  check(["21","22","23"].every(component=>physicsP2ON21Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_"+component+".pdf")),"all three Physics P2 O/N 2021 variants open exact direct QPs");
+  check(physicsP2ON21Text.includes("9702/22/O/N/21 Q2"),"Physics P2 /22 O/N 2021 includes the previously omitted electric-field Q2");
+  await page.selectOption("#tn-paper","p3");
+  await page.selectOption("#tn-chapter","all");
+  await page.selectOption("#tn-topic","all");
+  const physicsP3ON21Text=await page.locator("#tn-question-results").textContent();
+  const physicsP3ON21Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  const physicsP3ON21Components=["31","33","34","35","36"];
+  check(await page.locator(".tn-result").count()===10&&physicsP3ON21Components.every(component=>physicsP3ON21Text.includes("9702/"+component+"/O/N/21 Q1")&&physicsP3ON21Text.includes("9702/"+component+"/O/N/21 Q2")),"Physics P3 O/N 2021 exposes both practical tasks for all five variants, including /36");
+  check(physicsP3ON21Components.every(component=>physicsP3ON21Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_"+component+".pdf")),"all five Physics P3 O/N 2021 variants open exact direct QPs");
 
   await page.click("#tn-reset");
   check(await page.locator("#tn-subject").inputValue()==="maths"&&await page.locator("#tn-paper").inputValue()==="p1"&&await page.locator("#tn-component").count()===0&&await page.locator("#tn-question-type").count()===0,"reset restores defaults and no redundant filters are rendered");
