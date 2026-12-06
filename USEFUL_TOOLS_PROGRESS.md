@@ -2930,3 +2930,11 @@ This section supersedes earlier historical notes in this file that still describ
 - Added explicit complete-count assertions for all 2021 O/N Physics P2 variants: /21 Q1–Q6, /22 Q1–Q7, /23 Q1–Q6. The special legacy electric-fields Q2 in /22 remains separately tested.
 - No map data changed; the existing 19 references were already present. This closes a test-coverage gap in the independent final-question audit.
 - Continue auditing older component counts and 2020 M/J cancelled practice-only papers; keep the latter separate from real exam sittings.
+
+
+## Latest validation checkpoint — 6 December 2026
+
+- PR #77 (2021 O/N Physics P2 complete-count assertions) merged as `d32e084012e1a8007e165744988e8c15fda80389`; full regression/browser CI passed (run #47659767444).
+- Post-merge main regression run #47659888165 also passed. The corresponding Pages deployment #47659887415 was cancelled; GitHub Pages is not verified live at this checkpoint.
+- The 252-component official AS scope now has a component matrix with direct QP/MS links and mapped counts. The data-test suite asserts full question counts/sequential numbering across the year/session batches; the 2021 O/N P2 variants were the last identified component-level count-test gap and now have explicit /21=6, /22=7, /23=6 assertions.
+- Outstanding boundary items: 2020 M/J cancelled practice-only set (17 components / 203 references) is not yet in the catalogue/map; 2026 O/N is not yet released. Keep both separate from the 252 released official-sitting components.
