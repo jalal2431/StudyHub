@@ -2070,3 +2070,10 @@ The existing map contains 427 current-syllabus 9618 references across 54 compone
 - Useful Tools run 47585495414 validated the catalogue successfully: 971 component records, including all six AskZ M/J 2022 AS direct QP/MS files and the three Paper 2 inserts.
 - The topical map test then failed only because a separate final subject-total assertion still expected the old CS count 464. Actual new count is 512 (48 new M/J 2022 questions). The assertion was corrected to 512 in commit c2cd29f57fb80b73125bffd0d0a4443c877db252.
 - The same run did not reach browser tests because the map data test stopped the workflow. Re-trigger full Useful Tools regression on the latest branch head; do not merge until it passes, including browser acceptance.
+
+
+## Topical Navigator Paper 2 insert action correction — 6 December 2026
+
+- Latest Useful Tools run 47585633600 passed all data/catalogue checks and Workload Manager browser acceptance. The new Topical Navigator browser test confirmed the six M/J 2022 paper mappings and direct QP link, then exposed a UI gap: question cards showed QP/MS actions but omitted the matching Paper 2 insert even though the catalogue record contained it.
+- Updated `renderQuestionCard()` to add a separate “Open insert” action whenever the matched paper record has an insert. Existing QP and MS actions remain separate; archive cards already had an insert action.
+- Browser acceptance verifies that 9618/21 M/J 2022 Q1 opens the matching insert separately. Re-run full Useful Tools regression against the latest branch head before merging.
