@@ -2406,7 +2406,7 @@ This section supersedes earlier historical notes in this file that still describ
 
 - Completed inspection of all 40 questions in the 9702/11 O/N/23 QP. The printed QP cover identifies Physics Paper 1 Multiple Choice, 9702/11, October/November 2023, 40 marks. The question sequence spans measurements, mechanics, moments, fluids, work/energy, deformation, waves/superposition, electricity/circuits and particle physics.
 - Opened the matching 9702/11 O/N/23 MS text/PDF. Its printed cover confirms the same syllabus/component/session and a maximum mark of 40; the answer key runs sequentially from Q1 to Q40. This verifies the paper pair and numbering, not the final topic map.
-- QP inspection source: https://xtrapapers.co/papers/caie/as-and-a-level/physics-9702/2023-oct-nov/9702_w23_qp_11.pdf/raw
+- QP inspection source: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_11.pdf
 - Matching MS inspection source: https://dynamicpapers.com/paper/2015/09/9702_w23_ms_11/
 - No StudyHub question-map records were changed in this verification step. Before adding the 40 records, cross-check the proposed chapter assignments against the existing 9702 AS chapter tree and its syllabus descriptions; do not rely on aggregate topic counts alone.
 - Next: add and test the 40-question /11 mapping with exact direct QP URL, then repeat the same complete QP/MS and topic audit for /13. The existing /12 map must remain unchanged.
@@ -2418,6 +2418,6 @@ This section supersedes earlier historical notes in this file that still describ
 - Completed a question-by-question inspection of the 9702/11 October/November 2023 question paper. Its printed cover confirms component 9702/11, Paper 1 Multiple Choice, October/November 2023, 40 questions and 40 marks. The matching 9702_w23_ms_11 mark-scheme cover confirms the same component/session and 40-mark maximum.
 - Added 40 chapter-level references using the existing 11 AS Physics chapter IDs. Each question was classified from its actual prompt: physical quantities/units, kinematics, dynamics, forces and moments, work-energy, deformation, waves, superposition, electricity, circuits and particle physics. No question wording or answer content is copied into StudyHub.
 - Added data-regression assertions for all 40 sequential questions, chapter-level IDs and the exact QP source. Added browser acceptance checks for the Q1–Q40 range and the direct paper link.
-- QP inspection: https://xtrapapers.co/papers/caie/as-and-a-level/physics-9702/2023-oct-nov/9702_w23_qp_11.pdf/raw. Matching MS cover and numbering: https://dynamicpapers.com/paper/2015/09/9702_w23_ms_11/.
+- QP inspection: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_11.pdf. Matching MS cover and numbering: https://dynamicpapers.com/paper/2015/09/9702_w23_ms_11/.
 - Work is isolated on branch `vault/2023-physics-p1-on-11`; not yet merged or deployed. Expected totals after merge: 1,727 mapped questions — Physics 920, Maths 295, CS 512; catalogue remains 988 components. CI must pass before merge.
 - Next: inspect and map 9702/13 O/N/23 independently; do not copy the /11 sequence. Then map the verified 2023 P1 M/J variants and P3 components, followed by 2022 catalogue audit and question-map expansion. Keep the 2024 mappings unchanged.
