@@ -312,7 +312,7 @@ addTopics("maths","p1","9709","24","m","12","https://pastpapers.papacambridge.co
  {question:10,topicIds:["9709-p1-1.3","9709-p1-1.4"]},
  {question:11,topicIds:["9709-p1-1.7","9709-p1-1.8"]}
 ]);
-addTopics("maths","p1","9709","23","s","12","https://paperstreak.com/past/9709_s23_12",[
+addTopics("maths","p1","9709","23","s","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_qp_12.pdf",[
  {question:1,topicIds:["9709-p1-1.8"]},
  {question:2,topicIds:["9709-p1-1.6"]},
  {question:3,topicIds:["9709-p1-1.1"]},
