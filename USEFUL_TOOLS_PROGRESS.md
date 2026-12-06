@@ -2233,3 +2233,13 @@ This section supersedes earlier historical notes in this file that still describ
 - Added chapter-level mappings for all 40 questions in /11 and all 40 in /13, using the existing 11 AS Physics chapter IDs. Added map tests for sequential numbering, chapter assignments, exact direct sources, and 120 total M/J 2024 P1 MCQs across /11,/12,/13.
 - Browser acceptance checks all 120 results and direct QP links for /11 and /13.
 - Expected totals: 1,447 overall — Physics 640, Maths 295, CS 512. CI pending.
+
+
+## 2024 Physics P1 M/J batch merged — 6 December 2026
+
+- PR #42 merged into main as `13edc3f7a5497ff20abe6af2a1afcb1331530ee0`.
+- Useful Tools regression run `47587675804` passed all 16 steps, including map data, Workload Manager browser, Topical Navigator browser, Study Timer and syntax checks.
+- Added 40 chapter-level MCQ references each for 9702/11 and /13 M/J 2024; retained the existing 40-question /12 map and updated its source to the exact direct QP PDF.
+- The 2024 M/J Physics P1 set now has 120 mapped MCQs across /11,/12,/13.
+- Current totals: 1,447 mapped questions — Physics 640, Maths 295, CS 512; catalogue 971 component records.
+- Next: add 9702/22 F/M 2024 Paper 2, then continue the remaining 2024 Physics P1/P2/P3 variants. P3 practical skills remain a separate mapping scope.
