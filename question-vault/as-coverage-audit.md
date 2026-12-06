@@ -82,3 +82,22 @@ A component is complete only when all of the following are true:
 - The 67 missing components above are a catalogue-to-map gap count only; they do not include the additional 2020 M/J cancelled-series practice papers not yet in the catalogue.
 - The 2020 M/J papers are to be added only after pair-by-pair source verification and clear practice-only labelling.
 - No question-map or catalogue production changes were made by this audit.
+
+
+## 2020 February/March first mapping batch — prepared on branch `as/2020-march-initial`
+
+Three previously unmapped catalogue components now have question-level records in the proposed change:
+
+| Subject/paper | Component | Questions | Status |
+|---|---:|---:|---|
+| Maths 9709 P1 | /12 | 12 | Mapped; exact QP/MS covers verified |
+| Physics 9702 P1 | /12 | 40 | Mapped; exact QP/MS covers verified |
+| Physics 9702 P2 | /22 | 7 | Mapped; exact QP/MS covers verified |
+
+- New references: 59. Existing map totals on this branch: 2,756 (Physics 1,655; Maths 543; CS 558).
+- Topic classifications: Exam Science question-by-question inventories; Physics historical topic labels were mapped to the current AS chapter taxonomy rather than inventing old-numbered topic IDs that do not exist in the current Workload Manager.
+- Direct QP/MS checks: 9709_m20_qp_12.pdf + ms_12.pdf; 9702_m20_qp_12.pdf + ms_12.pdf; 9702_m20_qp_22.pdf + ms_22.pdf.
+- Regression additions: sequential question-number assertions, valid chapter/topic ID assertions, exact QP source assertions, and browser checks for all 59 results and the direct QP links.
+- Static structural validation found no duplicate question keys and no missing Workload Manager paper/chapter/topic IDs.
+- Two other F/M/20 components remain deferred in this first batch: Maths 9709/42 because the direct QP could not be independently opened during source verification (the MS cover is verified); Physics 9702/33 because the matching direct MS could not be independently opened. Do not count either as mapped or verified.
+- After these three additions merge, the original 67 mapped-zero catalogue components should reduce to 64; the separate 17 candidate June 2020 cancelled-series practice components remain outside the catalogue until their pairs and status label are verified.

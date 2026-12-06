@@ -48,13 +48,13 @@ for(const rec of map){
  }
 }
 assert.deepEqual(missingPapers,[],"all mapped paper variants exist in the ten-year catalogue: "+missingPapers.join(", "));
-assert.equal(map.length,2697,"question map includes the 2023 M/J Maths P1 and Mechanics batches plus prior verified references");
+assert.equal(map.length,2756,"question map includes the 2020 F/M AS batch and the 2023 M/J Maths P1 and Mechanics batches");
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2").every(r=>r.mappingLevel==="chapter"),"Physics P1/P2 references are chapter-level AS theory mappings");
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p3").every(r=>r.mappingLevel==="topic"),"Physics P3 references use the existing practical-skill topic tree");
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"Maths P1 topic-level mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"CS P1 topic-level mappings are present");
 const countsBySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
-assert.deepEqual(countsBySubject,{physics:1608,maths:531,cs:558},"expanded references include the 2023 M/J Maths P1 and Mechanics batches");
+assert.deepEqual(countsBySubject,{physics:1655,maths:543,cs:558},"expanded references include the 2020 F/M Physics P1/P2 and Maths P1 additions");
 assert.ok(map.some(r=>r.subject==="maths"&&r.year==="23"&&r.component==="12"),"Maths 2023 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.year==="23"&&r.component==="12"),"CS 2023 Paper 12 topic mappings are present");
 const mj22Counts={"11":6,"12":9,"13":8,"21":8,"22":8,"23":9};
@@ -825,7 +825,7 @@ for(const [sk,papersForSubject] of Object.entries(paperIds)){
  }
 }
 const bySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
-assert.equal(bySubject.physics,1608,"Physics map total includes 160 2026 P1 MCQs, 23 P2 questions and 14 P3 practical tasks plus prior mappings");
+assert.equal(bySubject.physics,1655,"Physics map total includes the 2020 F/M P1/P2 additions and the existing 2026 P1/P2/P3 references");
 const physicsP2_2024=[["s","21",7],["s","22",7],["s","23",6],["w","21",7],["w","22",6],["w","23",7]];
 for(const [session,component,count] of physicsP2_2024){
  const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="24"&&r.session===session&&r.component===component);
@@ -836,7 +836,7 @@ for(const [session,component,count] of physicsP2_2024){
 const physicsP2_2024_all=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="24"&&["s","w"].includes(r.session)&&["21","22","23"].includes(r.component));
 assert.equal(physicsP2_2024_all.length,40,"all six M/J and O/N 2024 Physics P2 variants have 40 mapped questions");
 
-assert.equal(bySubject.maths,531,"Maths map total includes the 2023 M/J P1 and Mechanics additions");
+assert.equal(bySubject.maths,543,"Maths map total includes the 2020 F/M P1 addition and the 2023 M/J P1 and Mechanics additions");
 for(const [component,count] of [["41",8],["42",7],["43",7]]){
  const rows=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.year==="24"&&r.session==="w"&&r.component===component);
  assert.equal(rows.length,count,"9709/"+component+"/O/N/24 has every numbered question mapped");
@@ -1098,5 +1098,20 @@ for(const [component,count] of mathsM1MJ23){
  assert.deepEqual(rows.map(r=>Number(r.question)).sort((a,b)=>a-b),Array.from({length:count},(_,i)=>i+1),"9709/"+component+"/M/J/23 Mechanics question numbers are complete and sequential");
  assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.topicIds.length>0&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_qp_"+component+".pdf"),"9709/"+component+"/M/J/23 Mechanics uses valid topic IDs and exact QP source");
 }
+
+
+const mathsP1FM20=map.filter(r=>r.subject==="maths"&&r.code==="9709"&&r.paperId==="p1"&&r.year==="20"&&r.session==="m"&&r.component==="12");
+assert.equal(mathsP1FM20.length,12,"9709/12/F/M/20 has all twelve mapped questions");
+assert.deepEqual(mathsP1FM20.map(r=>Number(r.question)).sort((a,b)=>a-b),Array.from({length:12},(_,i)=>i+1),"9709/12/F/M/20 question numbers are sequential");
+assert.ok(mathsP1FM20.every(r=>r.mappingLevel==="topic"&&r.topicIds.length>0&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m20_qp_12.pdf"),"9709/12/F/M/20 uses valid P1 topic IDs and exact direct QP");
+assert.deepEqual(mathsP1FM20.map(r=>r.topicIds[0]),["9709-p1-1.7","9709-p1-1.2","9709-p1-1.8","9709-p1-1.7","9709-p1-1.5","9709-p1-1.6","9709-p1-1.4","9709-p1-1.6","9709-p1-1.1","9709-p1-1.1","9709-p1-1.1","9709-p1-1.3"],"9709/12/F/M/20 question-to-topic assignments match the question inventory");
+const physicsP1FM20=map.filter(r=>r.subject==="physics"&&r.code==="9702"&&r.paperId==="p1-p2"&&r.year==="20"&&r.session==="m"&&r.component==="12");
+assert.equal(physicsP1FM20.length,40,"9702/12/F/M/20 has all forty MCQs mapped");
+assert.deepEqual(physicsP1FM20.map(r=>Number(r.question)).sort((a,b)=>a-b),Array.from({length:40},(_,i)=>i+1),"9702/12/F/M/20 MCQ question numbers are sequential");
+assert.ok(physicsP1FM20.every(r=>r.mappingLevel==="chapter"&&r.chapterIds.length>0&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m20_qp_12.pdf"),"9702/12/F/M/20 uses valid AS chapter IDs and exact direct QP");
+const physicsP2FM20=map.filter(r=>r.subject==="physics"&&r.code==="9702"&&r.paperId==="p1-p2"&&r.year==="20"&&r.session==="m"&&r.component==="22");
+assert.equal(physicsP2FM20.length,7,"9702/22/F/M/20 has all seven structured questions mapped");
+assert.deepEqual(physicsP2FM20.map(r=>Number(r.question)).sort((a,b)=>a-b),Array.from({length:7},(_,i)=>i+1),"9702/22/F/M/20 structured question numbers are sequential");
+assert.ok(physicsP2FM20.every(r=>r.mappingLevel==="chapter"&&r.chapterIds.length>0&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m20_qp_22.pdf"),"9702/22/F/M/20 uses valid AS chapter IDs and exact direct QP");
 
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
