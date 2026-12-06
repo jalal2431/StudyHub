@@ -87,3 +87,8 @@ Scope: 9709 Mathematics P1/P4, followed by 9702 Physics P1/P2/P3. Do not duplica
 - Both covers confirm Mathematics 9709/12, Paper 1 Pure Mathematics 1, February/March 2024, maximum 75 marks.
 - Eleven questions mapped: differentiation; trigonometric transformations; integration; trigonometric identity; normal to curve; binomial expansion; quadratic/discriminant and intersections; arithmetic progression; composite functions; circle tangent and circular measure; differentiation and area by integration.
 - Added 11 topic-level references with sequential question numbers and exact QP source. No existing key was overwritten.
+
+
+### 9709/12 F/M/24 — merged
+- PR #38 merged as `32f76ca5125c7fda363e784e9a58f40c6e57bc7f`; Useful Tools run `47586536724` passed all 16 steps.
+- All 11 questions mapped to existing P1 syllabus topics, with exact QP source and matching MS verified.
