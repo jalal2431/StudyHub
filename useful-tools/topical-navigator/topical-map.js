@@ -2421,18 +2421,19 @@ addTopics("physics","p1-p2","9702","21","s","13","https://pastpapers.papacambrid
  {question:31,topicIds:["9702-as-9.4"]},{question:32,topicIds:["9702-as-9.5"]},{question:33,topicIds:["9702-as-9.1"]},{question:34,topicIds:["9702-as-10.1"]},{question:35,topicIds:["9702-as-10.2"]},
  {question:36,topicIds:["9702-as-10.1"]},{question:37,topicIds:["9702-as-10.2"]},{question:38,topicIds:["9702-as-10.3"]},{question:39,topicIds:["9702-as-3.3"]},{question:40,topicIds:["9702-as-11.2"]}
 ]);
-addTopics("physics","p1-p2","9702","21","s","21","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_qp_21.pdf",[
- {question:1,topicIds:["9702-as-4.3"]},{question:2,topicIds:["9702-as-5.4"]},{question:3,topicIds:["9702-as-2.1"]},
- {question:4,topicIds:["9702-as-7.1"]},{question:5,topicIds:["9702-as-10.2"]},{question:6,topicIds:["9702-as-11.1"]}
-]);
-addTopics("physics","p1-p2","9702","21","s","22","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_qp_22.pdf",[
- {question:1,topicIds:["9702-as-1.4","9702-as-4.2","9702-as-4.3","9702-as-6.1","9702-as-6.2","9702-as-5.2"]},
- {question:2,topicIds:["9702-as-2.1","9702-as-3.1","9702-as-3.2","9702-as-3.3","9702-as-4.4"]},
- {question:3,topicIds:["9702-as-5.1","9702-as-5.2","9702-as-2.1"]},
- {question:4,topicIds:["9702-as-7.1","9702-as-7.4","9702-as-8.1","9702-as-8.3"]},
- {question:5,topicIds:["9702-as-9.1","9702-as-9.2","9702-as-9.3"]},
- {question:6,topicIds:["9702-as-9.1","9702-as-9.4","9702-as-9.5","9702-as-11.1","9702-as-11.2"]}
-]);
+
+const physicsP2MJ21TopicSets={
+ "21":[["9702-as-4.3"],["9702-as-5.4"],["9702-as-2.1"],["9702-as-7.1"],["9702-as-10.2"],["9702-as-11.1"]],
+ "22":[["9702-as-1.4","9702-as-4.2","9702-as-4.3","9702-as-6.1","9702-as-6.2","9702-as-5.2"],["9702-as-2.1","9702-as-3.1","9702-as-3.2","9702-as-3.3","9702-as-4.4"],["9702-as-5.1","9702-as-5.2","9702-as-2.1"],["9702-as-7.1","9702-as-7.4","9702-as-8.1","9702-as-8.3"],["9702-as-9.1","9702-as-9.2","9702-as-9.3"],["9702-as-9.1","9702-as-9.4","9702-as-9.5","9702-as-11.1","9702-as-11.2"]]
+};
+for(const record of records){
+ if(record.subject==="physics"&&record.paperId==="p1-p2"&&record.year==="21"&&record.session==="s"&&physicsP2MJ21TopicSets[record.component]){
+  record.topicIds=physicsP2MJ21TopicSets[record.component][Number(record.question)-1];
+  record.chapterIds=[];
+  record.mappingLevel="topic";
+  record.source="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_qp_"+record.component+".pdf";
+ }
+}
 addTopics("physics","p1-p2","9702","21","s","23","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_qp_23.pdf",[
  {question:1,topicIds:["9702-as-1.4","9702-as-1.1"]},
  {question:2,topicIds:["9702-as-2.1","9702-as-3.2"]},
