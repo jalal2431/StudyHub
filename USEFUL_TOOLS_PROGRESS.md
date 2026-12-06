@@ -177,7 +177,8 @@ Papers 1 and 2 share the existing AS theory syllabus tree and Workload Manager r
 Validation required: browser tests for all three Physics paper choices, paper-specific result references, archive components, accurate result headings, and absence of a redundant control. Question-bank expansion remains explicitly on hold pending user approval.
 
 
-Validation result — 6 December 2026:- Latest Topical Navigator Playwright suite passed on code commit `36c600c66874aedc410d79ccc4175b5f808c3fef` (workflow run `47563958568`). It checks direct Physics Paper 1/2/3 selection, paper-specific verified question matches and full-paper archive, exact matching PDF URLs, correct results context labels, the shared AS syllabus routing for P1/P2, and that no Question Type control exists.
+Validation result — 6 December 2026:
+- Latest Topical Navigator Playwright suite passed on code commit `36c600c66874aedc410d79ccc4175b5f808c3fef` (workflow run `47563958568`). It checks direct Physics Paper 1/2/3 selection, paper-specific verified question matches and full-paper archive, exact matching PDF URLs, correct results context labels, the shared AS syllabus routing for P1/P2, and that no Question Type control exists.
 - Full Useful Tools regression workflow completed successfully. Maths and Computer Science paper selection tests also passed; Workload Manager and Study Timer browser suites passed.
 - Paper 1 question mappings are retained where they exist; Paper 3 does not display fabricated question-level matches. The question-bank expansion is not started and remains pending user confirmation.
 
@@ -357,6 +358,7 @@ Current work remains in draft PR #34, branch `vault/2025-yearly-expansion`; do n
   - 4.4 Newton's laws of motion
   - 4.5 Energy, work and power
 - Exact component evidence and topic classifications are in `question-vault/2025-audit.md`.
+
 ### Current code/test totals
 - Question map: 392 records total — Physics 217, Maths 138, CS 37.
 - Maths P1 2025 is fully mapped for all listed variants (see prior checkpoint).
@@ -535,7 +537,8 @@ Current PR #34 remains draft, unmerged and undeployed.
 
 ### Current code/test totals
 - Question map: 601 records — Physics 377, Maths 187, CS 37.
-- Exact map tests assert Q1–Q40 and exact QP source for Physics P1 F/M /12, M/J /11, /13 and /14.- Browser checks the chapter-1 result sets for all four May/June variants and the February/March /12 paper.
+- Exact map tests assert Q1–Q40 and exact QP source for Physics P1 F/M /12, M/J /11, /13 and /14.
+- Browser checks the chapter-1 result sets for all four May/June variants and the February/March /12 paper.
 - Latest branch HEAD: `20b2596f96206787e6b0b9c692e1e55684374a96`.
 - Latest code commit: `72067f4458e714091981c8c3a3dc684852da08e3`.
 - Workflow run `47567446545` is in progress for the latest code commit. The subsequent audit-doc-only commit does not change tested code. Earlier runs were cancelled by later commits; inspect the current run before claiming success.
@@ -714,7 +717,8 @@ Current PR #34 remains draft, unmerged and undeployed.
 5. Complete CS P1/P2 2025 after Physics. Do not start 2024 until the full 2025 inventory is reconciled.
 6. Update this file and the audit after each batch with exact SHA, workflow state, totals and next component.
 
-### Do not repeat completed work- Maths P1/P4 2025 complete.
+### Do not repeat completed work
+- Maths P1/P4 2025 complete.
 - Physics P1 2025 complete for all listed variants.
 - Physics P2 F/M /22 and M/J /21 complete. Do not append duplicates.
 
@@ -894,6 +898,7 @@ Current PR #34 remains draft, unmerged and undeployed.
 - O/N /21 (6) and /24 (6) re-audited in place; /22 (6) and /23 (6) newly mapped.
 - Exact QP and matching MS covers checked for all listed components. Existing /22, /23, /21, /24 records were updated in place where present; no duplicates. Exact QP URLs and chapter classifications are recorded in the audit.
 - Physics P2 is now complete for the listed 2025 inventory.
+
 ### Current code/test totals
 - Question map: 754 records — Physics 530, Maths 187, CS 37.
 - Exact map tests assert full question-number sequences and exact QP sources for all newly added/re-audited Physics P2 variants.
@@ -1072,7 +1077,8 @@ Current PR #34 remains draft, unmerged and undeployed.
 - Workflow run `47569410825` is in progress on the latest code/test commit. Earlier runs were cancelled by later commits, not failures. Check this run's full logs before claiming validation passed.
 
 ### Exact next actions
-1. Check run `47569410825` and inspect map/browser logs.2. Finish Physics P3 M/J/25 variants 37 and 38.
+1. Check run `47569410825` and inspect map/browser logs.
+2. Finish Physics P3 M/J/25 variants 37 and 38.
 3. Then map Physics P3 O/N/25 variants 31, 33, 34, 35, 36, 37 and 38.
 4. Complete CS P1/P2 2025 after Physics P3; do not start 2024 until all 2025 components are reconciled.
 5. Update this file and the audit after each batch with exact SHA, CI status, totals and next component.
@@ -1252,6 +1258,7 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 
 
 ## Verified Physics P3 O/N 2025 batch — 6 December 2026
+
 - Audited the actual PR branch `vault/2025-yearly-expansion` (PR #34), not the similarly named feature branch.
 - Confirmed O/N Mechanics variants 41, 42, 43 and 45 were already complete; no duplicate mapping was added.
 - Opened the exact QP and matching MS PDFs for Physics 9702/35, /36, /37 and /38, O/N 2025. Mapped both printed questions for each component to the existing Paper 3 practical-skills syllabus IDs.
@@ -1430,7 +1437,8 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Added eight topic-level mappings using existing Paper 2 syllabus IDs: expressions/data types, testing/IDE debugging, flowcharts, records and arrays, file handling, searching, check-digit algorithms, state-transition and structure charts, and library-loan record/program design.
 - Updated 2025 audit and Topical Navigator data/browser tests. New expected total: **850 references** — Physics 560, Maths 187, Computer Science 103. CS P2 O/N/25 /21 now has eight mapped questions.
 - Exact QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_qp_21.pdf
-- Exact MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_ms_21.pdf- Exact insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_in_21.pdf
+- Exact MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_ms_21.pdf
+- Exact insert: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w25_in_21.pdf
 - Validation completed: CI run `47576390635` and Pages run `47576389716` both succeeded; see the validation section below.
 
 
@@ -1608,6 +1616,7 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Exact QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_qp_12.pdf
 - Exact MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s23_ms_12.pdf
 - CI and Pages deployment for this audit batch are pending verification.
+
 
 - CI correction for the 2023 CS source audit: run `47578224790` passed map/data validation and Workload Manager browser tests, then the Topical Navigator browser test failed because the new 2023 M/J check left the year selector at 2023 before switching only the session to O/N/2024. The test was therefore querying O/N/2023 while expecting O/N/2024. Reset the year selector to 2024 before switching session to `w`; no map data or expected counts changed. Rerun full CI.
 
@@ -1788,7 +1797,8 @@ The earlier "connection interrupted" messages have no diagnostic detail availabl
 - Catalogue review: `past-papers/catalogue.js` lists 2021 CS 9618 M/J and O/N, with Paper 1 /11-/13 and Paper 2 /21-/23. This batch covers M/J Paper 1 only.
 - Verified exact 9618/11, /12 and /13 M/J/21 QP and matching MS. All QP/MS covers confirm Paper 1 Theory Fundamentals, May/June 2021, maximum mark 75. Inspected all eight questions per component against the corresponding MS.
 - Added 24 topic-level mappings: /11 and /13 cover bitmap graphics/compression/number representation/copyright, OS/utility software, CPU registers/instruction sets/assembly/bit shifts, peer-to-peer networks/routers/WWW, embedded systems and control, validation, databases and logic gates; /12 covers databases, ethics/AI/licensing, logic circuits, processor assembly/bitwise operations, CPU/cloud/IP addressing, ASCII/Unicode, libraries/translators/IDE debugging and data security/privacy.
-- Added data regression assertions for all 24 question numbers, exact QP sources and representative classification checks. Added browser acceptance for all 24 M/J/21 P1 results and the instruction-set topic filter across all three variants.- Created `question-vault/2021-audit.md` with exact QP/MS links and question-level coverage notes. Updated landing badge to **1110 mapped question references**.
+- Added data regression assertions for all 24 question numbers, exact QP sources and representative classification checks. Added browser acceptance for all 24 M/J/21 P1 results and the instruction-set topic filter across all three variants.
+- Created `question-vault/2021-audit.md` with exact QP/MS links and question-level coverage notes. Updated landing badge to **1110 mapped question references**.
 - New expected totals: **1110** — Physics 560, Maths 187, Computer Science 363. CI and Pages for this batch are pending verification.
 - Exact QP/MS pairs: /11 https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_qp_11.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_ms_11.pdf ; /12 https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_qp_12.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_ms_12.pdf ; /13 https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_qp_13.pdf ; https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s21_ms_13.pdf.
 
@@ -1968,6 +1978,7 @@ The user's latest instruction explicitly changes the active work priority. This 
 - Focused fix on branch fix/math-p4-chapter-selector: treat both Maths P1 and P4 as flat syllabus-topic selectors, expose the eight P1 areas / five Mechanics areas in the main Chapter selector, and hide the redundant Individual topic selector for both.
 - Browser acceptance now asserts all five Mechanics chapter choices and verifies that selecting Kinematics filters to mapped questions.
 - This branch is not merged or deployed. Run the dedicated Useful Tools workflow and general regression workflow against the exact branch head before considering release.
+
 ### Next actions
 1. Finish and validate the Mechanics selector fix; update this checkpoint with exact commit and CI results.
 2. Audit the full current 9618 reference inventory by year/session/paper/component, compare the map with the ten-year catalogue, and record every missing variant. Verify exact QP/MS and every printed question before adding records.
@@ -2147,6 +2158,7 @@ This section supersedes earlier historical notes in this file that still describ
 
 
 ## 2024 Maths P1 F/M 2024 batch merged — 6 December 2026
+
 - PR #38 merged into main as `32f76ca5125c7fda363e784e9a58f40c6e57bc7f`.
 - Useful Tools run `47586536724` passed all 16 steps, including the map data check, Workload Manager browser tests, Topical Navigator browser tests, Study Timer and syntax checks.
 - Added 11 topic-level references for 9709/12 F/M 2024, with the exact direct QP source and matching MS cover verified.
@@ -2325,6 +2337,7 @@ This section supersedes earlier historical notes in this file that still describ
 
  
 ## 2023 Physics May/June catalogue gap found and fixed — 6 December 2026
+
 - A catalogue audit found that Physics 9702 May/June 2023 was missing entirely, even though the 2023 February/March and October/November sessions were present. This would have hidden an entire 17-component session from the Full Paper Finder.
 - Added the verified M/J 2023 component set: P1 /11,/12,/13; P2 /21,/22,/23; P3 /31,/32,/33,/34,/35; P4 /41,/42,/43; P5 /51,/52,/53. The matching QP and MS filenames are available in the public Cambridge paper archives.
 - Added catalogue regression assertions for the exact 17-component inventory and matching direct QP/MS filenames. The catalogue increases from 971 to 988 component records (PapaCambridge records from 959 to 976); question-map totals are unchanged in this catalogue-only change.
@@ -2504,7 +2517,8 @@ This section supersedes earlier historical notes in this file that still describ
 - P1 contributes 76 questions (M/J /11 has 10; the other six components have 11 each). M1 contributes 48 questions (O/N /41 has 6; the other six have 7 each).
 - Topic assignments were checked against the printed question papers and cross-checked with per-question topic inventories. Exact direct QP sources and matching catalogue MS entries were verified for all 14 components.
 - Added data tests for expected question counts, sequential numbering, topic IDs and exact direct QP sources. Added browser acceptance checks for all 124 results and all 14 direct QP links.
-- PR #58 merged to main as commit `63dd4d4d52ee0ab27d9832b86b4d8ffd0543e3a6` after Useful Tools regression run `47630109377` passed. Data/map validation, catalogue tests, Workload Manager browser tests, Topical Navigator browser tests, Study Timer browser tests and syntax checks all passed.- The first browser attempt found a stale default Maths P1 total (182); updated it to 258 to include the 76 newly mapped 2022 P1 questions. The corrected full browser suite passed. No production mappings needed correction.
+- PR #58 merged to main as commit `63dd4d4d52ee0ab27d9832b86b4d8ffd0543e3a6` after Useful Tools regression run `47630109377` passed. Data/map validation, catalogue tests, Workload Manager browser tests, Topical Navigator browser tests, Study Timer browser tests and syntax checks all passed.
+- The first browser attempt found a stale default Maths P1 total (182); updated it to 258 to include the 76 newly mapped 2022 P1 questions. The corrected full browser suite passed. No production mappings needed correction.
 - Current totals after merge: 2,342 mapped questions — Physics 1,411, Maths 419, CS 512; Full Paper Finder catalogue remains 1,022 components. The 2022 AS Maths batch adds 76 Pure 1 and 48 Mechanics 1 question references across 14 components.
 - Audit note: current 9618 AS map covers available 2021–2025 M/J and O/N Paper 1 and Paper 2 components, but does not yet include 2026 M/J. The 2026 M/J set has been confirmed released (13 August 2026), with P1 /11–/13 and P2 /21–/23 question papers and mark schemes.
 - Next: map the six released 2026 M/J 9618 AS components independently from their printed QPs, then audit remaining Maths and Physics gaps. Keep 9608 restricted to the agreed pre-2021 scope.
@@ -2683,7 +2697,8 @@ This section supersedes earlier historical notes in this file that still describ
 - Maths question-topic assignments cross-checked against the question-by-question inventory and paper body: power; constant acceleration; friction/limiting equilibrium; work-energy; forces/equilibrium; connected particles, acceleration and momentum; variable acceleration.
 - Physics P3 task mappings use the established practical-skill taxonomy and were checked against the actual experiment and the matching mark scheme: rod oscillations / data table / graph / gradient / intercept for Q1; coil magnetic-field investigation / measurements / uncertainty / comparison / limitations and improvements for Q2.
 - Added 9 references, exact sequential-number assertions, topic/skill-set assertions, direct-QP URL assertions, and browser acceptance for both components.
-- Static validation on branch: 2,973 unique records (Physics 1,809; Maths 606; CS 558), no duplicate keys and no invalid Workload Manager topic IDs.- Source audit: `question-vault/2020-march-final-gaps-audit.md`.
+- Static validation on branch: 2,973 unique records (Physics 1,809; Maths 606; CS 558), no duplicate keys and no invalid Workload Manager topic IDs.
+- Source audit: `question-vault/2020-march-final-gaps-audit.md`.
 - PR #68 passed the full regression/browser workflow (run #47650926240) and merged to `main` as `aacdc1cba709ccf65559f50f9b3df95ceadc6910`. All 9 new references are now in `main`.
 - With this batch, the initial 2020 F/M gaps in Maths P4 /42 and Physics P3 /33 are covered. No A2 work.
 
@@ -2862,6 +2877,7 @@ This section supersedes earlier historical notes in this file that still describ
 
 
 ## 2020–2026 AS catalogue-wide structural audit — branch pending
+
 - Compared the current topical map against every catalogue-listed component in the requested AS scope: Maths P1/P4 and Physics P1/P2/P3, years 2020–2026. 252 components total (Maths 90, Physics 162).
 - Every one of the 252 components has at least one mapped question reference: zero zero-mapped components.
 - These components contain 3,048 question references (Maths 803; Physics 2,245). Each component's mapped question numbers start at Q1 and are continuous through the highest mapped number; no duplicate question numbers or internal sequence gaps were found.
@@ -3042,6 +3058,7 @@ This section supersedes earlier historical notes in this file that still describ
 - Fetched all four M/J 2026 Mathematics P1 QP/MS pairs. Visually checked the QP covers, final question-bearing pages and matching MS covers; all confirm the same component/session and a 75-mark maximum.
 - Endpoints match the map: /11=Q11, /12=Q10, /13=Q11, /15=Q12. The /12 PDF is a four-page condensed copy; its cover says 16 printed pages and the last PDF page visibly contains Q9 and Q10.
 - Recorded the source-format note in `question-vault/2026-maths-p1-final-question-source-audit.md`. The source endpoint audit now covers 97 of 252 components; 155 remain. The AS map remains at 3,050 references (Maths 803, Physics 2,247). No mapping or test changes were needed.
+
 
 ## Source-audit publication and CI follow-up - 6 December 2026
 
