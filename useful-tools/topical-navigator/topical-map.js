@@ -2012,6 +2012,21 @@ addTopics("maths","p4","9709","26","s","45","https://pastpapers.papacambridge.co
  {question:5,topicIds:["9709-p4-4.2"]}
 ]);
 
+// 2026 May/June Physics Paper 1 — all 160 MCQs across four variants.
+// Chapter tags follow the question-by-question topic classifications; multi-chapter questions retain both chapters.
+addChapterTopics("26","s","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_11.pdf",[
+ [1],[1],[1],[1],[2],[2],[2],[2],[3],[1,3],[3],[3],[4],[4],[4],[1],[5],[2,5],[5],[6],[6],[6],[7],[7],[7],[7],[8],[8],[8],[8],[9],[9],[9],[9],[10],[10],[9,10],[11],[11],[11]
+]);
+addChapterTopics("26","s","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_12.pdf",[
+ [1],[1],[4],[1],[2],[2],[2],[2],[3],[3],[3],[3],[4],[4],[4],[4],[5],[5],[6],[6],[6],[7],[7],[7],[7],[8],[8],[8],[8],[9],[9],[9],[9],[10],[10],[10],[10],[11],[11],[11]
+]);
+addChapterTopics("26","s","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_13.pdf",[
+ [1],[1],[1],[1],[3],[2],[2],[3],[3],[3],[3],[4],[4],[4],[4],[5],[5],[5],[6],[6],[6],[6],[7],[7],[7],[7],[8],[8],[8],[8],[9],[9],[9],[9],[10],[10],[10],[11],[11],[11]
+]);
+addChapterTopics("26","s","14","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_14.pdf",[
+ [1],[1],[1],[1],[2],[2],[2],[3],[3],[3],[3],[4],[4],[4],[4],[5],[2],[5],[6],[6],[6],[6],[7],[7],[7],[7],[7],[8],[8],[8],[8],[9],[9],[9],[10],[10],[10],[11],[11],[11]
+]);
+
 var api={version:1,records:records};
 root.StudyHubTopicalQuestionMap=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
