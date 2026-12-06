@@ -939,4 +939,9 @@ const mathsP1M24V12=mathsP1M24.filter(r=>r.component==="12");
 assert.equal(mathsP1M24V12.length,10,"existing 9709/12 M/J/24 mapping is retained and re-sourced, not duplicated");
 assert.ok(mathsP1M24V12.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_qp_12.pdf"),"existing 9709/12 M/J/24 mapping now uses the exact direct QP URL");
 
+const physicsP1ON23V11=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="23"&&r.session==="w"&&r.component==="11");
+assert.equal(physicsP1ON23V11.length,40,"9702/11 O/N/23 has all forty MCQs mapped");
+assert.deepEqual(physicsP1ON23V11.map(r=>Number(r.question)).sort((a,b)=>a-b),Array.from({length:40},(_,i)=>i+1),"9702/11 O/N/23 question numbers are complete and sequential");
+assert.ok(physicsP1ON23V11.every(r=>r.mappingLevel==="chapter"&&r.chapterIds.length>0&&r.source==="https://xtrapapers.co/papers/caie/as-and-a-level/physics-9702/2023-oct-nov/9702_w23_qp_11.pdf/raw"),"9702/11 O/N/23 uses chapter-level mappings and its exact direct QP source");
+
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
