@@ -78,4 +78,4 @@ The direct PapaCambridge QP/MS files are the Paper Finder resources. For the two
 - No duplicate question keys or invalid Workload Manager chapter/topic IDs.
 - Data tests assert exact question counts, sequential question numbering, topic/chapter IDs and exact QP sources.
 - Browser tests cover all six Maths variants, all three Physics P1 variants, the missing Physics P2 /22 Q2, and all five Physics P3 variants including /36.
-- Branch: as/2021-oct-nov-as-variants. PR/CI pending. These 183 records are not live until the PR passes and merges.
+- PR #72 passed full regression/browser CI and merged to main as `f75458851dabb8d578cacf8c0800832d940fcd72`. All 183 references are live in main.
