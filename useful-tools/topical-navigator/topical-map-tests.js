@@ -52,14 +52,14 @@ for(const rec of map){
  }
 }
 assert.deepEqual(missingPapers,[],"all mapped paper variants exist in the ten-year catalogue: "+missingPapers.join(", "));
-assert.equal(map.length,3608,"question map includes the verified missing Q8 mappings for two 2023 M/J Physics P2 components");
+assert.equal(map.length,3610,"question map includes the verified 2023 Physics P2 Q8 mappings and 2026 Maths P4 /45 Q6-Q7 corrections");
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2").every(r=>r.mappingLevel==="chapter"||r.mappingLevel==="topic"),"Physics P1/P2 references use valid AS theory chapter- or topic-level mappings");
 assert.ok(map.some(r=>r.subject==="physics"&&r.year==="21"&&r.session==="m"&&r.component==="12"&&r.topicIds.includes("9702-as-9.4")),"legacy 2019–2021 electric-field AS topics are explicitly represented");
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p3").every(r=>r.mappingLevel==="topic"),"Physics P3 references use the existing practical-skill topic tree");
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"Maths P1 topic-level mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"CS P1 topic-level mappings are present");
 const countsBySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
-assert.deepEqual(countsBySubject,{physics:2247,maths:803,cs:558},"expanded references include the two source-verified 2023 M/J Physics P2 Q8 mappings");
+assert.deepEqual(countsBySubject,{physics:2247,maths:805,cs:558},"subject totals include source-verified 2023 Physics P2 and 2026 Maths P4 additions");
 assert.ok(map.some(r=>r.subject==="maths"&&r.year==="23"&&r.component==="12"),"Maths 2023 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.year==="23"&&r.component==="12"),"CS 2023 Paper 12 topic mappings are present");
 const mj22Counts={"11":6,"12":9,"13":8,"21":8,"22":8,"23":9};
@@ -841,7 +841,7 @@ for(const [session,component,count] of physicsP2_2024){
 const physicsP2_2024_all=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="24"&&["s","w"].includes(r.session)&&["21","22","23"].includes(r.component));
 assert.equal(physicsP2_2024_all.length,40,"all six M/J and O/N 2024 Physics P2 variants have 40 mapped questions");
 
-assert.equal(bySubject.maths,803,"Maths map total includes 2023 F/M P1 /12 and P4 /42 plus earlier AS batches");
+assert.equal(bySubject.maths,805,"Maths map total includes the source-verified 2026 M/J P4 /45 Q6-Q7 additions");
 for(const [component,count] of [["41",8],["42",7],["43",7]]){
  const rows=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.year==="24"&&r.session==="w"&&r.component===component);
  assert.equal(rows.length,count,"9709/"+component+"/O/N/24 has every numbered question mapped");
@@ -1075,14 +1075,14 @@ for(const [component,count] of mathsP1MJ26){
  assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.topicIds.length>0&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_qp_"+component+".pdf"),"9709/"+component+"/M/J/26 P1 uses valid topic IDs and exact QP source");
 }
 assert.equal(map.filter(r=>r.subject==="maths"&&r.paperId==="p1"&&r.code==="9709"&&r.year==="26"&&r.session==="s").length,44,"all four 2026 M/J P1 components have 44 mapped questions");
-const mathsM1MJ26=[["41",6],["42",7],["43",7],["45",5]];
+const mathsM1MJ26=[["41",6],["42",7],["43",7],["45",7]];
 for(const [component,count] of mathsM1MJ26){
  const rows=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.code==="9709"&&r.year==="26"&&r.session==="s"&&r.component===component);
  assert.equal(rows.length,count,"9709/"+component+"/M/J/26 M1 has "+count+" mapped questions");
  assert.deepEqual(rows.map(r=>Number(r.question)).sort((a,b)=>a-b),Array.from({length:count},(_,i)=>i+1),"9709/"+component+"/M/J/26 M1 question numbers are complete");
  assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.topicIds.length>0&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_qp_"+component+".pdf"),"9709/"+component+"/M/J/26 M1 uses valid topic IDs and exact QP source");
 }
-assert.equal(map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.code==="9709"&&r.year==="26"&&r.session==="s").length,25,"all four 2026 M/J M1 components have 25 mapped questions");
+assert.equal(map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.code==="9709"&&r.year==="26"&&r.session==="s").length,27,"all four 2026 M/J M1 components have 27 mapped questions, including /45 Q6-Q7");
 
 
 
