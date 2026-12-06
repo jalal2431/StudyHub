@@ -1404,4 +1404,20 @@ assert.deepEqual(fm23PhysicsP1.map(r=>Number(r.question)),Array.from({length:40}
 assert.deepEqual(fm23PhysicsP1.map(r=>r.chapterIds),fm23PhysicsChapters.map(n=>["physics-as-"+n]),"9702/12/F/M/23 chapter assignments match the question-level inventory");
 assert.ok(fm23PhysicsP1.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m23_qp_12.pdf"),"9702/12/F/M/23 has exact direct QP source and chapter-level mapping");
 
+
+const scopedASCatalogue=papers.filter(p=>Number(p.year)>=20&&Number(p.year)<=26&&(
+ (p.subject==="maths"&&["11","12","13","15","41","42","43","45"].includes(p.component))||
+ (p.subject==="physics"&&["11","12","13","14","21","22","23","24","31","32","33","34","35","36","37","38"].includes(p.component))
+));
+assert.equal(scopedASCatalogue.length,252,"the 2020–2026 AS audit covers every currently catalogued Maths P1/P4 and Physics P1/P2/P3 component");
+for(const paper of scopedASCatalogue){
+ const paperId=paper.subject==="maths"?(paper.component.startsWith("1")?"p1":"p4"):(paper.component.startsWith("1")||paper.component.startsWith("2")?"p1-p2":"p3");
+ const rows=map.filter(r=>r.subject===paper.subject&&r.code===paper.code&&r.year===paper.year&&r.session===paper.session&&r.component===paper.component&&r.paperId===paperId);
+ const label=paper.code+"/"+paper.component+"/"+paper.session+"/"+paper.year;
+ assert.ok(rows.length>0,label+" has at least one mapped question reference");
+ const questionNumbers=rows.map(r=>Number(r.question)).sort((a,b)=>a-b);
+ assert.equal(new Set(questionNumbers).size,questionNumbers.length,label+" has no duplicate question numbers");
+ assert.deepEqual(questionNumbers,Array.from({length:questionNumbers.length},(_,i)=>i+1),label+" has continuous question numbering from Q1 to its highest mapped question");
+}
+
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
