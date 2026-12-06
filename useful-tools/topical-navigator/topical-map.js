@@ -56,7 +56,7 @@ add("2021","w","23","oct-nov",[[4],[1,5],[1,4],[2],[7,8],[9,10]]);
 
 add("2025","s","12","may-june",[[1],[1],[4],[1],[7],[2],[3],[2],[3],[3],[3],[3],[3],[4],[4],[4],[4],[5],[5],[5],[6],[6],[6],[8],[7],[7],[7],[7],[8],[8],[8],[9],[9],[9],[10],[10],[10],[11],[11],[11]],"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_12.pdf");
 add("2025","w","12","oct-nov",[[4],[1],[1],[1],[2],[2],[2],[4],[3],[3],[3],[3],[4],[4],[4],[4],[5],[5],[5],[5],[6],[6],[6],[7],[7],[7],[7],[8],[8],[8],[8],[9],[9],[9],[10],[10],[10],[11],[11],[11]],"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_12.pdf");
-add("2024","s","12","may-june",[[1],[1],[3],[2],[2],[2],[3],[3],[3],[3],[4],[4],[4],[5],[5],[5],[5],[6],[6],[6],[7],[8],[8],[7],[7],[8],[8],[8],[9],[10],[9],[9],[9],[10],[10],[10],[11],[11],[11],[11]]);
+add("2024","s","12","may-june",[[1],[1],[3],[2],[2],[2],[3],[3],[3],[3],[4],[4],[4],[5],[5],[5],[5],[6],[6],[6],[7],[8],[8],[7],[7],[8],[8],[8],[9],[10],[9],[9],[9],[10],[10],[10],[11],[11],[11],[11]],"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_12.pdf");
 
 
 function addChapterTopics(year,session,component,source,questions){
@@ -70,6 +70,19 @@ function addChapterTopics(year,session,component,source,questions){
   });
  });
 }
+// 2024 May/June Paper 1 variants 11 and 13 — 40 MCQs each; QP/MS covers verified.
+addChapterTopics("24","s","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_11.pdf",[
+ [1],[1],[1],[2],[1],[1],[2],[2],[3],[3],
+ [4],[3],[3],[4],[4],[4],[5],[5],[7],[5],
+ [6],[6],[6],[7],[7],[8],[7],[7],[7],[8],
+ [9],[9],[10],[10],[10],[10],[11],[11],[11],[11]
+]);
+addChapterTopics("24","s","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_13.pdf",[
+ [1],[1],[1],[5],[2],[3],[3],[3],[3],[4],
+ [4],[4],[4],[4],[5],[5],[5],[5],[6],[6],
+ [6],[7],[7],[7],[7],[7],[8],[8],[8],[9],
+ [9],[10],[9],[10],[10],[10],[10],[11],[11],[11]
+]);
 function addTopics(subject,paperId,code,year,session,component,source,questions){
  questions.forEach(function(q){
   records.push({subject:subject,paperId:paperId,code:code,year:year,session:session,component:component,question:String(q.question),chapterIds:[],topicIds:q.topicIds,mappingLevel:"topic",source:source});
