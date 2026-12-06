@@ -70,7 +70,7 @@ Next quality gate: build an independently verified per-component expected final-
 
 ### Source-endpoint review update — 6 December 2026
 
-Exact QP endpoint reviews confirm 63 of 252 components: all seven 2023 Physics P1 variants; all seven 2023, 2024, 2022, 2021 and 2025 Physics P2 variants; all four 2026 Physics P2 variants; all four 2020 Physics P2 variants, all four 2020 Mathematics P1 variants, and all seven 2021 Mathematics P1 variants. The 2023 M/J Physics P2 /21 and /22 gaps discovered in this review were corrected; current totals are 3,050 AS references (Maths 803, Physics 2,247). The remaining 189 components still need independent QP endpoint checks.
+Exact QP endpoint reviews confirm 70 of 252 components: all seven 2023 Physics P1 variants; all seven 2023, 2024, 2022, 2021 and 2025 Physics P2 variants; all four 2026 Physics P2 variants; all four 2020 Physics P2 variants, all four 2020 Mathematics P1 variants, and all seven 2021 and 2022 Mathematics P1 variants. The 2023 M/J Physics P2 /21 and /22 gaps discovered in this review were corrected; current totals are 3,050 AS references (Maths 803, Physics 2,247). The remaining 182 components still need independent QP endpoint checks.
 
 ## Exclusions
 

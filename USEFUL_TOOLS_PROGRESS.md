@@ -3023,3 +3023,10 @@ This section supersedes earlier historical notes in this file that still describ
 - Fetched all seven 2021 Mathematics P1 QP/MS pairs. Visually checked every QP cover, its final numbered-question pages, and each paired MS cover. All mark schemes confirm the matching component/session and 75-mark maximum.
 - Endpoints match the map: F/M /12=Q11; M/J /11=Q11, /12=Q12, /13=Q11; O/N /11=Q10, /12=Q12, /13=Q10. The PDFs may append unnumbered additional-answer sheets; those were excluded when identifying the final question.
 - Recorded results in `question-vault/2021-maths-p1-final-question-source-audit.md`. The source endpoint audit now covers 63 of 252 components; 189 remain. The AS map remains at 3,050 references (Maths 803, Physics 2,247). No map or test changes were needed.
+
+
+## 2022 Mathematics P1 final-question source verification - 6 December 2026
+
+- Fetched all seven 2022 Mathematics P1 QP/MS pairs. Visually checked each QP cover and final numbered-question pages and the matching MS cover. Every mark scheme confirms the component/session and 75-mark maximum.
+- Endpoints match the map: F/M /12=Q11; M/J /11=Q10, /12=Q11, /13=Q11; O/N /11=Q11, /12=Q11, /13=Q11. Any unnumbered additional-answer pages were excluded when identifying the final question.
+- Recorded results in `question-vault/2022-maths-p1-final-question-source-audit.md`. The source endpoint audit now covers 70 of 252 components; 182 remain. The AS map remains at 3,050 references (Maths 803, Physics 2,247). No map or test changes were needed.
