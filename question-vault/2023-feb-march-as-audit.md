@@ -74,4 +74,4 @@ All 40 MCQs were classified from their question content using the current AS cha
 - Data tests assert counts, sequential question numbers, topic/chapter IDs and exact QP source URLs.
 - Browser tests verify all three components under the February/March 2023 filters and their exact direct QP links.
 - Static branch totals: 3,606 unique references (Physics 2,245; Maths 803; CS 558), no duplicate keys, no invalid IDs in the new records.
-- PR/CI/merge pending. Do not count the 58 references as live until the PR passes and merges.
+- PR #75 passed full regression/browser CI (run #47658363745) and merged to main as `555f4f6cd6db2edc8ff4b8013f7b99bafddbb2ec`. All 58 references are live in main.
