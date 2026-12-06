@@ -79,7 +79,7 @@ A component is complete only when all of the following are true:
 ## Status at audit creation
 
 - Current main-branch map baseline: 2,697 records (Physics 1,608; Maths 531; CS 558).
-- The initial 67 missing components were a catalogue-to-map gap count only. The first 2020 F/M batch has merged (three mapped components), and the six 2020 O/N Maths components have merged in PR #66. The remaining count within the original catalogue comparison was 58 after PR #66; all eleven 2020 O/N Physics P1/P2/P3 components have merged in PR #67. The remaining count within the original catalogue comparison was 47 after PR #67; PR #68 now closes two further components, leaving 45. This does not include the additional 2020 M/J cancelled-series practice papers not yet in the catalogue.
+- The initial 67 missing components were a catalogue-to-map gap count only. The first 2020 F/M batch has merged (three mapped components), and the six 2020 O/N Maths components have merged in PR #66. The remaining count within the original catalogue comparison was 58 after PR #66; all eleven 2020 O/N Physics P1/P2/P3 components have merged in PR #67. The remaining count within the original catalogue comparison was 47 after PR #67; PR #68 now closes two further components, leaving 45 after PR #68. This does not include the additional 2020 M/J cancelled-series practice papers not yet in the catalogue.
 - The 2020 M/J papers are to be added only after pair-by-pair source verification and clear practice-only labelling.
 - No question-map or catalogue production changes were made by this audit.
 
@@ -103,9 +103,9 @@ Three previously unmapped catalogue components now have question-level records i
 - PR #65 has merged these three additions to main. The original 67 mapped-zero catalogue components are now reduced to 64; the separate 17 candidate June 2020 cancelled-series practice components remain outside the catalogue until their pairs and status label are verified.
 
 
-## 2020 February/March final two gaps — PR #68 pending
+## 2020 February/March final two gaps — PR #68 merged
 
 - Maths 9709/42: 7 questions, 50 marks; exact QP/MS pair verified; topic tags cross-checked against question-level inventory.
 - Physics 9702/33: 2 practical tasks, 40 marks; exact QP/MS pair verified; both tasks mapped using the P3 practical-skill taxonomy.
 - Added 9 references and browser/data assertions. Branch static totals: 2,973 (Physics 1,809; Maths 606; CS 558), no duplicate question keys or invalid syllabus IDs.
-- Do not count as live until PR #68 CI passes and it merges.
+- PR #68 merged to main as `aacdc1cba709ccf65559f50f9b3df95ceadc6910` after full regression/browser workflow passed (run #47650926240). Both components are now live in the question map.
