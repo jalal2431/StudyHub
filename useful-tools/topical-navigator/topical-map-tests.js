@@ -52,14 +52,14 @@ for(const rec of map){
  }
 }
 assert.deepEqual(missingPapers,[],"all mapped paper variants exist in the ten-year catalogue: "+missingPapers.join(", "));
-assert.equal(map.length,3610,"question map includes the verified 2023 Physics P2 Q8 mappings and 2026 Maths P4 /45 Q6-Q7 corrections");
+assert.equal(map.length,3611,"question map includes the verified 2023 Physics P2 and 9618 CS P1 /11 Q9 mappings plus 2026 Maths P4 /45 Q6-Q7");
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2").every(r=>r.mappingLevel==="chapter"||r.mappingLevel==="topic"),"Physics P1/P2 references use valid AS theory chapter- or topic-level mappings");
 assert.ok(map.some(r=>r.subject==="physics"&&r.year==="21"&&r.session==="m"&&r.component==="12"&&r.topicIds.includes("9702-as-9.4")),"legacy 2019–2021 electric-field AS topics are explicitly represented");
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p3").every(r=>r.mappingLevel==="topic"),"Physics P3 references use the existing practical-skill topic tree");
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"Maths P1 topic-level mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"CS P1 topic-level mappings are present");
 const countsBySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
-assert.deepEqual(countsBySubject,{physics:2247,maths:805,cs:558},"subject totals include source-verified 2023 Physics P2 and 2026 Maths P4 additions");
+assert.deepEqual(countsBySubject,{physics:2247,maths:805,cs:559},"subject totals include the source-verified 2023 CS P1 /11 O/N Q9 addition");
 assert.ok(map.some(r=>r.subject==="maths"&&r.year==="23"&&r.component==="12"),"Maths 2023 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.year==="23"&&r.component==="12"),"CS 2023 Paper 12 topic mappings are present");
 const mj22Counts={"11":6,"12":9,"13":8,"21":8,"22":8,"23":9};
@@ -389,11 +389,12 @@ assert.ok(csMJ23P1V13.find(r=>r.question==="6").topicIds.includes("9618-p1-6.1")
 
 
 const csON23P1V11=map.filter(r=>r.subject==="cs"&&r.paperId==="p1"&&r.year==="23"&&r.session==="w"&&r.component==="11");
-assert.equal(csON23P1V11.length,8,"9618/11/O/N/23 has eight mapped questions");
-assert.deepEqual(csON23P1V11.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7","8"],"all eight CS P1 /11 O/N/23 questions are mapped exactly once");
+assert.equal(csON23P1V11.length,9,"9618/11/O/N/23 has all nine source-verified questions mapped");
+assert.deepEqual(csON23P1V11.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7","8","9"],"all nine CS P1 /11 O/N/23 questions are mapped exactly once");
 assert.ok(csON23P1V11.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_w23_qp_11.pdf"),"CS P1 /11 O/N/23 mappings use topic-level classification and exact QP source");
 assert.ok(csON23P1V11.find(r=>r.question==="3").topicIds.includes("9618-p1-8.3"),"CS P1 /11 O/N/23 Q3 covers SQL");
 assert.ok(csON23P1V11.find(r=>r.question==="8").topicIds.includes("9618-p1-4.3"),"CS P1 /11 O/N/23 Q8 covers addressing modes");
+assert.ok(csON23P1V11.find(r=>r.question==="9").topicIds.includes("9618-p1-3.1"),"CS P1 /11 O/N/23 Q9 covers control-system feedback and embedded systems");
 const csON23P1V12=map.filter(r=>r.subject==="cs"&&r.paperId==="p1"&&r.year==="23"&&r.session==="w"&&r.component==="12");
 assert.equal(csON23P1V12.length,9,"9618/12/O/N/23 has nine mapped questions");
 assert.deepEqual(csON23P1V12.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7","8","9"],"all nine CS P1 /12 O/N/23 questions are mapped exactly once");
@@ -898,7 +899,7 @@ assert.equal(fm24p1.length,11,"9709/12 F/M/24 has all eleven questions mapped");
 assert.deepEqual(fm24p1.map(r=>Number(r.question)).sort((a,b)=>a-b),Array.from({length:11},(_,i)=>i+1),"9709/12 F/M/24 question numbers are complete and sequential");
 assert.ok(fm24p1.every(r=>r.mappingLevel==="topic"&&r.topicIds.length>0&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m24_qp_12.pdf"),"9709/12 F/M/24 uses topic-level mappings and exact direct QP source");
 
-assert.equal(bySubject.cs,558,"Computer Science map total includes 46 new 2026 M/J AS questions");
+assert.equal(bySubject.cs,559,"Computer Science map total includes 46 new 2026 M/J AS questions and 9618/11 O/N/23 Q9");
 const physicsP2_2023=[["m","22",7],["s","21",8],["s","22",8],["s","23",7],["w","21",7],["w","22",7],["w","23",8]];
 for(const [session,component,count] of physicsP2_2023){
  const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="23"&&r.session===session&&r.component===component);
