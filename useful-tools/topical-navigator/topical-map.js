@@ -2298,6 +2298,24 @@ addTopics("physics","p3","9702","20","w","36","https://pastpapers.papacambridge.
  {question:2,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]}
 ]);
 
+
+/* 2020 February/March AS completion batch: previously missing catalogue components. */
+// 9709/42 Mechanics: all seven questions, topic labels cross-checked against the paper and question-level index.
+addTopics("maths","p4","9709","20","m","42","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m20_qp_42.pdf",[
+ {question:1,topicIds:["9709-p4-4.5"]},
+ {question:2,topicIds:["9709-p4-4.2","9709-p4-4.1"]},
+ {question:3,topicIds:["9709-p4-4.5"]},
+ {question:4,topicIds:["9709-p4-4.2"]},
+ {question:5,topicIds:["9709-p4-4.1"]},
+ {question:6,topicIds:["9709-p4-4.4","9709-p4-4.2","9709-p4-4.3"]},
+ {question:7,topicIds:["9709-p4-4.2"]}
+]);
+// 9702/33 Advanced Practical Skills: two tasks, classified with the established P3 practical-skill taxonomy.
+addTopics("physics","p3","9702","20","m","33","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m20_qp_33.pdf",[
+ {question:1,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"]},
+ {question:2,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]}
+]);
+
 var api={version:1,records:records};
 root.StudyHubTopicalQuestionMap=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;

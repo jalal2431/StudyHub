@@ -752,6 +752,27 @@ await page.selectOption("#tn-subject","cs");
   check(await page.locator(".tn-result").count()===10&&physicsP3ON20Components.every(component=>physicsP3ON20Text.includes("9702/"+component+"/O/N/20 Q1")&&physicsP3ON20Text.includes("9702/"+component+"/O/N/20 Q2")),"Physics P3 O/N 2020 exposes both practical tasks across all five variants /31, /33, /34, /35 and /36");
   check(physicsP3ON20Components.every(component=>physicsP3ON20Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_qp_"+component+".pdf")),"all five Physics P3 O/N 2020 variants open their exact direct question papers");
 
+
+  // 2020 F/M Maths Mechanics: all seven questions of the /42 component.
+  await page.selectOption("#tn-subject","maths");
+  await page.selectOption("#tn-paper","p4");
+  await page.selectOption("#tn-year","20");
+  await page.selectOption("#tn-session","m");
+  const mathsP4FM20Text=await page.locator("#tn-question-results").textContent();
+  const mathsP4FM20Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  check(await page.locator(".tn-result").count()===7&&mathsP4FM20Text.includes("9709/42/F/M/20 Q1")&&mathsP4FM20Text.includes("9709/42/F/M/20 Q7"),"Maths Mechanics F/M 2020 exposes all seven questions of variant /42");
+  check(mathsP4FM20Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m20_qp_42.pdf"),"Maths Mechanics F/M 2020 /42 opens its exact direct question paper");
+
+  // 2020 F/M Physics P3: both practical tasks for component /33.
+  await page.selectOption("#tn-subject","physics");
+  await page.selectOption("#tn-paper","p3");
+  await page.selectOption("#tn-year","20");
+  await page.selectOption("#tn-session","m");
+  const physicsP3FM20Text=await page.locator("#tn-question-results").textContent();
+  const physicsP3FM20Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  check(await page.locator(".tn-result").count()===2&&physicsP3FM20Text.includes("9702/33/F/M/20 Q1")&&physicsP3FM20Text.includes("9702/33/F/M/20 Q2"),"Physics P3 F/M 2020 exposes both practical tasks of variant /33");
+  check(physicsP3FM20Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m20_qp_33.pdf"),"Physics P3 F/M 2020 /33 opens its exact direct question paper");
+
   await page.click("#tn-reset");
   check(await page.locator("#tn-subject").inputValue()==="maths"&&await page.locator("#tn-paper").inputValue()==="p1"&&await page.locator("#tn-component").count()===0&&await page.locator("#tn-question-type").count()===0,"reset restores defaults and no redundant filters are rendered");
   check(errors.length===0,"no navigator runtime errors: "+errors.join("; "));
