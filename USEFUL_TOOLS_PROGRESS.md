@@ -2130,3 +2130,10 @@ This section supersedes earlier historical notes in this file that still describ
 - Useful Tools run 47586219825 failed at the final subject-total assertion, reporting expected Maths 187 vs actual Maths 209. Catalogue tests passed (971 records); earlier grade calculator and Workload Manager checks also passed.
 - Re-fetched `topical-map-tests.js` from the exact PR head commit `28a30dd563998b4841795cae45337bae3c4826d9`: the committed file at that SHA already expects Maths 209, and the branch file SHA is `4e9820219f63d37764cb66ba9dd6f31badb25387`. Thus the failure log and the file currently stored at the tested head disagree; no additional map edit is warranted until a fresh run on a new head confirms the actual checked-out file.
 - Re-trigger full Useful Tools regression after this progress-only commit. Do not merge PR #37 until the new run confirms map and browser checks on the latest head.
+
+
+## 2024 Maths P1 CI correction — 6 December 2026
+
+- Runs 47586219825 and 47586320836 both exposed the same stale assertion in `countsBySubject` at line 57: it still expected Maths 187 even though the new map correctly contains 209. The later `bySubject.maths` assertion had already been updated; the earlier `countsBySubject` assertion was missed.
+- Corrected the remaining assertion to Physics 560 / Maths 209 / CS 512. Catalogue tests passed in both runs (971 component records); no map data change is needed for this correction.
+- Trigger the complete Useful Tools workflow again on the latest branch head; browser acceptance has not run yet because the map test stopped the workflow.
