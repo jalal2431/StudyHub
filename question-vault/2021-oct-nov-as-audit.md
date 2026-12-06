@@ -86,3 +86,9 @@ The direct PapaCambridge QP/MS files are the Paper Finder resources. For the two
 - Added explicit assertions for all three P2 components: /21 has Q1–Q6, /22 has Q1–Q7, /23 has Q1–Q6.
 - The special /22 Q2 legacy electric-field mapping remains separately asserted.
 - No new question records were required; this PR closes a missing full-component test assertion.
+
+
+## PR #77 merge confirmation
+
+- PR #77 merged as `d32e084012e1a8007e165744988e8c15fda80389` after CI passed (run #47659767444).
+- Full P2 sequences now have explicit assertions: /21 six questions, /22 seven, /23 six. No question-map data changed.
