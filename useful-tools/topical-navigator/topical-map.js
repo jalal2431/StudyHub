@@ -2348,7 +2348,8 @@ addTopics("physics","p1-p2","9702","21","m","22","https://pastpapers.papacambrid
  {question:3,topicIds:["9702-as-5.1","9702-as-5.2","9702-as-2.1"]},
  {question:4,topicIds:["9702-as-7.1","9702-as-7.4","9702-as-8.1","9702-as-8.3"]},
  {question:5,topicIds:["9702-as-9.1","9702-as-9.2","9702-as-9.3"]},
- {question:6,topicIds:["9702-as-9.1","9702-as-9.4","9702-as-9.5","9702-as-11.1","9702-as-11.2"]}
+ {question:6,topicIds:["9702-as-9.1","9702-as-9.4","9702-as-9.5","9702-as-11.1","9702-as-11.2"]},
+ {question:7,topicIds:["9702-as-11.1","9702-as-11.2"]}
 ]);
 addTopics("physics","p3","9702","21","m","33","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m21_qp_33.pdf",[
  {question:1,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"]},
