@@ -533,7 +533,7 @@ await page.selectOption("#tn-subject","cs");
   const physics23OnText=await page.locator("#tn-question-results").textContent();
   check(physics23OnText.includes("9702/11/O/N/23 Q1")&&physics23OnText.includes("9702/11/O/N/23 Q40"),"Physics 2023 O/N Paper 1 variant 11 exposes the complete Q1–Q40 mapped range");
   const physics23OnLinks=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
-  check(physics23OnLinks.includes("https://xtrapapers.co/papers/caie/as-and-a-level/physics-9702/2023-oct-nov/9702_w23_qp_11.pdf/raw"),"Physics 9702/11 O/N/23 opens its exact direct question paper");
+  check(physics23OnLinks.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_11.pdf"),"Physics 9702/11 O/N/23 opens its exact direct question paper");
 
   await page.click("#tn-reset");
   check(await page.locator("#tn-subject").inputValue()==="maths"&&await page.locator("#tn-paper").inputValue()==="p1"&&await page.locator("#tn-component").count()===0&&await page.locator("#tn-question-type").count()===0,"reset restores defaults and no redundant filters are rendered");
