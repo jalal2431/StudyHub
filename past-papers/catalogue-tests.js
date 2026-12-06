@@ -68,7 +68,7 @@ assert.ok(papers.some(p => p.subject === 'maths' && p.year === '22' && p.session
 assert.ok(papers.some(p => p.subject === 'physics' && p.year === '24' && p.session === 'w' && p.component === '36'), 'Physics 2024 Oct/Nov variant 36 is indexed');
 assert.ok(papers.some(p => p.subject === 'physics' && p.year === '23' && p.session === 'w' && p.component === '36'), 'Physics 2023 Oct/Nov variant 36 is indexed');
 const physicsMJ23=papers.filter(p=>p.subject==="physics"&&p.code==="9702"&&p.year==="23"&&p.session==="s");
-assert.deepEqual(physicsMJ23.map(p=>p.component).sort(),["11","12","13","21","22","23","31","32","33","34","35","41","42","43","51","52","53"],"all 17 verified 2023 M/J Physics components are indexed");
+assert.equal(physicsMJ23.map(p=>p.component).sort().join(","),"11,12,13,21,22,23,31,32,33,34,35,41,42,43,51,52,53","all 17 verified 2023 M/J Physics components are indexed");
 assert.ok(physicsMJ23.every(p=>p.source==="PapaCambridge"&&p.qp.endsWith("/9702_s23_qp_"+p.component+".pdf")&&p.ms.endsWith("/9702_s23_ms_"+p.component+".pdf")),"2023 M/J Physics components use matching direct QP/MS PDFs");
 
 assert.ok(papers.some(p => p.subject === 'maths' && p.year === '25' && p.session === 'w' && p.component === '65'), 'Maths 2025 October/November variant 65 is indexed');
