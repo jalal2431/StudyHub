@@ -2155,3 +2155,12 @@ This section supersedes earlier historical notes in this file that still describ
 - Added all 11 printed questions to the existing Maths P1 topic tree, using the exact direct QP source `9709_m24_qp_12.pdf`.
 - Added exact question-sequence, topic-level and QP-source assertions; browser acceptance checks the 11 results and exact direct QP link.
 - Expected totals after this batch: 1,292 overall — Physics 560, Maths 220, CS 512. CI pending.
+
+
+## 2024 Maths P1 F/M 2024 batch merged — 6 December 2026
+
+- PR #38 merged into main as `32f76ca5125c7fda363e784e9a58f40c6e57bc7f`.
+- Useful Tools run `47586536724` passed all 16 steps, including the map data check, Workload Manager browser tests, Topical Navigator browser tests, Study Timer and syntax checks.
+- Added 11 topic-level references for 9709/12 F/M 2024, with the exact direct QP source and matching MS cover verified.
+- Current totals: 1,292 mapped questions — Physics 560, Maths 220, CS 512; catalogue 971 component records.
+- Next: complete remaining 2024 Maths P1 O/N variants, then 2024 Maths P4, then Physics 2024.
