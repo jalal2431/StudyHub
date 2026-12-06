@@ -194,3 +194,10 @@ Scope: 9709 Mathematics P1/P4, followed by 9702 Physics P1/P2/P3. Do not duplica
 
 ### Existing 9702/12 M/J/24
 - Existing 40 chapter-level mappings retained; source updated in place to exact direct QP URL `9702_s24_qp_12.pdf`. No duplicate keys.
+
+
+## 9702 Physics P1 M/J merge update — 6 December 2026
+
+- PR #42 merged as `13edc3f7a5497ff20abe6af2a1afcb1331530ee0`; Useful Tools run `47587675804` passed all 16 steps.
+- 9702/11 and /13 M/J 2024 each have 40 MCQs mapped; existing /12 has 40 and now points to the direct QP. Total 120 P1 references for M/J 2024.
+- Current totals: 1,447 overall — Physics 640, Maths 295, CS 512.
