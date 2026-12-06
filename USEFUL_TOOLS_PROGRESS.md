@@ -3494,9 +3494,9 @@ Continue the independent external component-inventory audit for Mathematics 9709
 Investigate each examination year and session against independent public indexes and actual QP/MS file availability. Record a complete expected-vs-catalogued matrix, distinguish genuinely unavailable variants from skipped identifiers, and investigate the 2026 Physics P3 /36 question specifically. Do not change question-map data unless an exact released QP/MS source pair proves a catalogue omission.
 
 
-# 2026 February/March AS gap closure — branch checkpoint (7 December 2026)
+# 2026 February/March AS gap closure — merged and deployed (7 December 2026)
 
-This is a verified development batch on branch `audit/add-2026-fm-as-maths-physics`. It is not merged or live until PR checks, merge and GitHub Pages deployment are confirmed.
+This batch was developed on branch `audit/add-2026-fm-as-maths-physics` and merged to main in PR #95 as commit `2f3b219fbbeba14506c3fd2828039ba34ce6994b`. PR checks, both post-merge regression workflows and GitHub Pages deployment all succeeded.
 
 ## Five released AS components previously missing — added
 
@@ -3536,8 +3536,27 @@ The 2026 February/March papers were released and were absent from the catalogue 
 
 ## CI and deployment status
 
-Pending. The map and browser tests are added but have not yet been run by GitHub Actions for this branch. Do not describe these changes as merged or live until the complete regression workflow passes, the PR is merged, and GitHub Pages deployment succeeds.
+PR #95 merged. PR regression run `47709735209`, post-merge Useful Tools regression run `47709859881`, StudyHub regression/exam-reference run `47709860138`, and GitHub Pages deployment `47709858935` all completed successfully. The five F/M/26 AS components and 67 references are live.
 
 ## Next step after this batch
 
 Continue the independent external component-inventory comparison for all requested Maths 9709 P1/P4 and Physics 9702 P1/P2/P3 years/sessions. The 257/257 matrix endpoint status confirms endpoints only for currently catalogued papers; it is not proof that the catalogue inventory is globally exhaustive.
+
+
+## Post-merge confirmation — PR #95 (7 December 2026)
+
+- Main commit: `2f3b219fbbeba14506c3fd2828039ba34ce6994b`.
+- PR #95 merged successfully.
+- PR regression run `47709735209`: success.
+- Post-merge Useful Tools regression run `47709859881`: success.
+- StudyHub regression and exam-reference run `47709860138`: success.
+- GitHub Pages deployment `47709858935`: success.
+- Five new F/M/26 AS components are deployed; the 2026 F/M missing-session gap is closed.
+- Current global map: **3,678 references** (Maths 823; Physics 2,296; CS 559).
+- Current requested-scope total: **3,641 references** (Maths/Physics 3,119 + 9618 CS 522; the 37 legacy 9608 refs remain excluded).
+- 2020–2026 Maths/Physics matrix: **257 catalogue-listed components / 3,119 refs**, with source endpoints checked for all 257.
+- Combined released 2026 Maths/Physics: **28 components / 335 refs** (F/M 5/67 + M/J 23/268). O/N/26 remains pending Cambridge release.
+
+## Next priority
+
+Resume the independent external all-variant inventory audit for Maths 9709 P1/P4 and Physics 9702 P1/P2/P3 across 2020–2026. The 257/257 endpoint figure is not proof of an exhaustive external inventory: compare each year's released sessions and component identifiers against independent inventories, then exact QP/MS availability. Do not change data unless a real released component is proven missing. Keep the A2 expansion out of scope.
