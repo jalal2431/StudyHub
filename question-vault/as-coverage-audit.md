@@ -109,3 +109,29 @@ Three previously unmapped catalogue components now have question-level records i
 - Physics 9702/33: 2 practical tasks, 40 marks; exact QP/MS pair verified; both tasks mapped using the P3 practical-skill taxonomy.
 - Added 9 references and browser/data assertions. Branch static totals: 2,973 (Physics 1,809; Maths 606; CS 558), no duplicate question keys or invalid syllabus IDs.
 - PR #68 merged to main as `aacdc1cba709ccf65559f50f9b3df95ceadc6910` after full regression/browser workflow passed (run #47650926240). Both components are now live in the question map.
+
+
+## 2020 May/June cancelled-series AS practice set — source verification complete, mapping pending
+
+Cambridge cancelled the May/June 2020 examination series. The exact QP/MS pairs below have been checked for the correct subject, component and May/June 2020 session. The matching mark schemes explicitly say candidates did not sit the June 2020 papers and that the files were published for teaching and learning. If these papers are added, they must carry a prominent **practice-only — exam cancelled** notice in both Paper Finder and Topical Navigator.
+
+### Candidate components (17 pairs)
+
+- Maths 9709 P1: /11, /12, /13 — 11 questions each.
+- Maths 9709 P4 Mechanics: /41 (7 questions), /42 (6), /43 (7).
+- Physics 9702 P1: /11, /12, /13 — 40 questions each.
+- Physics 9702 P2: /21 (6 questions), /22 (7), /23 (7).
+- Physics 9702 P3: /31, /32, /33, /34, /35 — two practical tasks each.
+
+Total expected references/tasks: 203 (Maths 53; Physics 150). All variants in this candidate set are included; do not reduce to a single regional variant.
+
+### Important legacy syllabus issue
+
+The Cambridge 9702 syllabus for examination in 2019–2021 explicitly lists **Electric fields** and **Particle and nuclear physics** among AS Level topics (syllabus overview pp. 9–10). The current 2022–2027 Workload Manager AS chapter tree does not model the old syllabus in the same way. Before mapping these 2020 papers, add a separate, clearly labelled legacy AS topic taxonomy for the 2019–2021 syllabus. Do not map legacy questions to unrelated modern chapters merely to satisfy current validation.
+
+### Status
+
+- QP/MS pair verification: complete for all 17 candidate components.
+- Question-count inventory: verified as listed above.
+- Catalogue practiceOnly metadata, visible cancelled-series badge/notice, legacy AS taxonomy, question-level mappings and regression/browser tests: not yet implemented.
+- No production catalogue or map changes have been made for June 2020.
