@@ -236,3 +236,12 @@ PR #71 is merged. The 2021 M/J Physics set is complete across all 11 catalogue-l
 - Exact QP/MS pairs checked; Maths topics mapped question-by-question, Mechanics questions tagged to all applicable subtopics, Physics MCQs mapped to AS chapters.
 - 58 references added. Static branch totals: 3,606 (Physics 2,245; Maths 803; CS 558), no duplicate keys, no invalid IDs in new records.
 - Data and browser acceptance added. PR/CI/merge pending; not live until merged.
+
+
+## PR #75 merge confirmation — 2023 February/March AS
+
+- PR #75 merged to main as `555f4f6cd6db2edc8ff4b8013f7b99bafddbb2ec` after full regression/browser CI passed (run #47658363745).
+- The 58 new references are live in main: Maths 18, Physics 40. Main totals: 3,606 (Physics 2,245; Maths 803; CS 558).
+- This closes the three zero-mapped 2023 F/M components identified in the catalogue audit.
+- Post-merge regression #47658507908 and Pages deployment #47658507031 were running; verify before claiming production site is updated.
+- Next action is a full 2020–2026 AS coverage audit against every available catalogue component, including partial mapping checks.
