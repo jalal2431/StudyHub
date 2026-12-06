@@ -825,7 +825,7 @@ for(const [sk,papersForSubject] of Object.entries(paperIds)){
  }
 }
 const bySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
-assert.equal(bySubject.physics,880,"Physics map total includes 50 new 9702 2023 Paper 2 questions");
+assert.equal(bySubject.physics,920,"Physics map total includes 50 new 9702 2023 Paper 2 questions and 40 2023 Physics P1 MCQs");
 const physicsP2_2024=[["s","21",7],["s","22",7],["s","23",6],["w","21",7],["w","22",6],["w","23",7]];
 for(const [session,component,count] of physicsP2_2024){
  const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="24"&&r.session===session&&r.component===component);
