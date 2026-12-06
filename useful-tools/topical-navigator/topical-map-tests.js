@@ -884,7 +884,7 @@ for(const [session,component,count] of physicsP2_2023){
  assert.ok(rows.every(r=>r.mappingLevel==="chapter"&&r.chapterIds.length>0&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_"+session+"23_qp_"+component+".pdf"),"9702/"+component+"/"+session+"/23 P2 uses chapter-level mappings and exact direct QP source");
 }
 const physicsP2_2023_all=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="23"&&["m","s","w"].includes(r.session));
-assert.equal(physicsP2_2023_all.length,50,"all seven available 2023 Physics P2 components have 50 mapped questions");
+assert.equal(physicsP2_2023_all.length,90,"all seven available 2023 Physics P2 components plus 9702/11 O/N/23 P1 have 90 mapped questions");
 
 const physicsP3_2024=[["m","33"],["s","31"],["s","32"],["s","33"],["s","34"],["s","35"],["w","31"],["w","33"],["w","34"],["w","35"],["w","36"]];
 for(const [session,component] of physicsP3_2024){
