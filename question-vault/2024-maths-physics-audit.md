@@ -224,3 +224,10 @@ Scope: 9709 Mathematics P1/P4, followed by 9702 Physics P1/P2/P3. Do not duplica
 - MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m24_ms_12.pdf
 - Both covers confirm Physics 9702/12, Paper 1 Multiple Choice, February/March 2024; QP and MS list Q1–Q40.
 - All 40 MCQs mapped across the 11 AS theory chapters. Question-level chapter mapping includes base units/dimensional analysis, Newton's laws, kinematics, projectile motion, fluids, moments/equilibrium, power/work/energy, deformation, waves, superposition, electricity/circuits and particle physics.
+
+
+## 9702 Physics P1 F/M merge update — 6 December 2026
+
+- PR #44 merged as `9cd42168d53e919433e534d1e4e3bb55694071e6`; Useful Tools run `47588164760` passed all 16 steps.
+- Added all 40 questions in 9702/12 F/M/24 with chapter-level mapping and exact direct QP source.
+- Current totals: 1,495 overall — Physics 688, Maths 295, CS 512.
