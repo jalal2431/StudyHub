@@ -46,4 +46,9 @@ All five P3 variants are included in the same PR: /31, /33, /34, /35 and /36, tw
 
 The current practical-skills taxonomy is applied consistently to the two task styles: Q1 (data collection, measurement, table/graph presentation, graph interpretation) and Q2 (data collection, measurement, recording, conclusions, uncertainty, limitations and improvements). Data tests assert both task skill sets for all five variants, and browser tests assert all ten tasks and all five direct QP links.
 
-The full 2020 O/N Physics AS set is now represented in the proposed PR across P1, P2 and P3: 152 question/task references across all 11 catalogue components. PR/CI/merge is pending; do not count these as live until checks pass and the PR merges.
+The full 2020 O/N Physics AS set is now represented in the proposed PR across P1, P2 and P3: 152 question/task references across all 11 catalogue components. PR #67 merged to `main` as `deba7550a339dca3c74fd6192d5c9d5c7c63f6ae` after the full regression/browser workflow passed (run #47650534818). All 152 references are now in the production map.
+
+
+## Merge result
+
+PR #67 merged all 2020 O/N Physics P1/P2/P3 mappings into main. Current map total: 2,964 records.
