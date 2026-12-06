@@ -2179,3 +2179,13 @@ This section supersedes earlier historical notes in this file that still describ
 - Added all ten questions from 9709/12 O/N 2024 and all eleven questions from 9709/13 O/N 2024. Exact QP/MS covers for both confirm the matching Mathematics 9709 P1 component and October/November 2024 session.
 - Combined with the already mapped /11 O/N component, all three verified O/N P1 variants now have 32 mapped questions. The independent session inventory does not list /15, and regression tests assert that no /15 mapping is invented.
 - Added sequential-question, exact-source and browser link assertions for /12 and /13. Expected totals: 1,324 overall — Physics 560, Maths 252, CS 512. CI pending.
+
+
+## 2024 Maths P1 O/N batch merged — 6 December 2026
+
+- PR #39 merged into main as `b7422be160a9fca38c5bdcf84850c60ebfc347f8`.
+- Useful Tools run `47586761228` passed all 16 steps, including map data, Workload Manager browser, Topical Navigator browser, Study Timer and syntax checks.
+- Added 32 question references across 9709/11 (11), /12 (10) and /13 (11) O/N 2024. The exact QP/MS covers were checked and each question has a topic-level mapping and direct QP source. No /15 variant was added because it is not listed in the verified series inventory.
+- Current totals: 1,324 mapped questions — Physics 560, Maths 252, CS 512; catalogue 971 component records.
+- 2024 Maths P1 coverage now includes F/M /12, M/J /11-/13, and O/N /11-/13. The existing 2024 M/J /12 mapping was re-sourced in place.
+- Next: 2024 Maths P4 Mechanics variants, then 2024 Physics P1/P2/P3.
