@@ -82,3 +82,7 @@ Exact QP endpoint reviews confirm 101 of 252 components: all four 2020 Physics P
 ### 2020 Maths P4 and Physics P3 source-endpoint update — 6 December 2026
 
 Ten additional exact QP endpoints were visually checked against their matching MS covers: 2020 F/M and O/N Maths 9709 Paper 4 (four components) and Physics 9702 Paper 3 (six components). All endpoints agree with mapped totals, including O/N 9709/42 Q8. Source endpoint confirmation is now 111/252 components; 141 remain. See `question-vault/2020-maths-p4-physics-p3-final-question-source-audit.md` for every direct source pair and page.
+
+### 2021 Maths P4 and Physics P1/P3 source-endpoint update — 6 December 2026
+
+Twenty-five further exact QP endpoints were checked against their matching MS covers: seven Maths P4, seven Physics P1 and eleven Physics P3 components from all catalogue-listed 2021 sessions. Each endpoint matches the current per-question map. Independent Maths/Physics endpoint confirmation is now 136/252 components; 116 remain. Details and direct source pairs are in `question-vault/2021-maths-p4-physics-p1-p3-final-question-source-audit.md`.
