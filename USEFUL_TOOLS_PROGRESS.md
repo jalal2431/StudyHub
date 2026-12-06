@@ -3058,3 +3058,10 @@ This section supersedes earlier historical notes in this file that still describ
 - Fetched all four M/J 2026 Mathematics P1 QP/MS pairs. Visually checked the QP covers, final question-bearing pages and matching MS covers; all confirm the same component/session and a 75-mark maximum.
 - Endpoints match the map: /11=Q11, /12=Q10, /13=Q11, /15=Q12. The /12 PDF is a four-page condensed copy; its cover says 16 printed pages and the last PDF page visibly contains Q9 and Q10.
 - Recorded the source-format note in `question-vault/2026-maths-p1-final-question-source-audit.md`. The source endpoint audit now covers 97 of 252 components; 155 remain. The AS map remains at 3,050 references (Maths 803, Physics 2,247). No mapping or test changes were needed.
+
+
+## Current branch publish retry - 6 December 2026
+
+- The source-audit branch now ends at local commit `43f577bc` (`audit/as-source-completeness-crosswalk`). The source endpoint audit covers 97 of 252 components; 155 remain.
+- Retried `git push -u origin audit/as-source-completeness-crosswalk` after the documentation batches. Git Credential Manager could not start: Windows denied creation of its MSYS named object (`0xC0000022`), so Git could not prompt for GitHub credentials. The connected GitHub MCP also returned a transport error.
+- No push, pull request, merge or deployment succeeded. Keep the commits on this feature branch and retry when either the GitHub connector or local credential helper is available. The owner has already authorized publishing; no renewed approval is needed.
