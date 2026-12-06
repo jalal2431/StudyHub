@@ -2208,3 +2208,10 @@ This section supersedes earlier historical notes in this file that still describ
 - Preserved the existing seven 9709/42 M/J 2024 mappings and replaced their PaperStreak source with the exact direct QP PDF.
 - Current totals: 1,345 mapped questions — Physics 560, Maths 273, CS 512; catalogue 971 component records.
 - Next: complete 9709 P4 O/N 2024 /41, /42, /43; then begin 9702 Physics 2024.
+
+
+## 2024 Maths P4 O/N variants mapped — 6 December 2026
+
+- Added all questions from 9709/41 O/N 2024 (8), /42 (7) and /43 (7), 22 total. Exact QP/MS covers were opened for each component and the questions were mapped to the five existing Mechanics syllabus areas.
+- Browser acceptance now checks all 22 results and exact direct QP links for each variant. Map tests verify sequential question numbers, topic-level IDs and exact sources.
+- Expected totals: 1,367 overall — Physics 560, Maths 295, CS 512. CI pending.

@@ -200,6 +200,15 @@ const server=http.createServer((req,res)=>{
   check(await page.locator(".tn-result").count()===7&&(await page.locator("#tn-question-results").textContent()).includes("9709/42/F/M/24 Q1"),"Maths Mechanics F/M 2024 has seven mapped questions");
   const mechanicsFM24=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9709/42/F/M/24 Q1",exact:true})});
   check(await mechanicsFM24.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m24_qp_42.pdf","Maths Mechanics F/M 2024 opens its matching direct QP");
+  await page.selectOption("#tn-session","w");
+  const mechanicsON24Text=await page.locator("#tn-question-results").textContent();
+  check(await page.locator(".tn-result").count()===22&&["9709/41/O/N/24 Q1","9709/42/O/N/24 Q1","9709/43/O/N/24 Q1"].every(code=>mechanicsON24Text.includes(code)),"Maths Mechanics O/N 2024 shows all 22 questions across variants 41, 42 and 43");
+  const mechanicsON24V41=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9709/41/O/N/24 Q1",exact:true})});
+  check(await mechanicsON24V41.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_qp_41.pdf","Maths Mechanics O/N 2024 /41 opens its matching direct QP");
+  const mechanicsON24V42=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9709/42/O/N/24 Q1",exact:true})});
+  check(await mechanicsON24V42.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_qp_42.pdf","Maths Mechanics O/N 2024 /42 opens its matching direct QP");
+  const mechanicsON24V43=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9709/43/O/N/24 Q1",exact:true})});
+  check(await mechanicsON24V43.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_qp_43.pdf","Maths Mechanics O/N 2024 /43 opens its matching direct QP");
   await page.selectOption("#tn-session","s");
   await page.selectOption("#tn-year","25");
   const mjMechanicsText=await page.locator("#tn-question-results").textContent();
