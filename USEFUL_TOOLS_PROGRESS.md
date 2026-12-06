@@ -2450,3 +2450,12 @@ This section supersedes earlier historical notes in this file that still describ
 - Current totals after merge: 1,887 mapped questions — Physics 1,080, Maths 295, CS 512; Full Paper Finder catalogue remains 988 components. 2023 Physics P1 coverage now includes F/M /12, M/J /11-/13 and O/N /11,/13, with 200 question refs across the five mapped P1 components.
 - GitHub Pages build and deployment workflow `47627631240` completed successfully for progress-ledger commit `d3148d4c8f5e6e9974029adb5762a91ae2eaa18f`, which includes the merged M/J application commit `edf09947f136189ab774ce400192407467533b69`. A direct live-page fetch was unavailable, so public-site visual verification is not claimed.
 - Next: continue 2023 Physics P3 practical variants and then audit 2022 coverage. Keep the 2024 maps unchanged and do not expand 9608 beyond the agreed pre-2021 scope.
+
+
+## 2023 Physics Paper 3 practical components mapped — 6 December 2026
+
+- Added both practical questions for all eleven 2023 catalogue components: F/M /33; M/J /31–/35; O/N /31 and /33–/36. Each QP is independently linked to its exact direct PDF; no unavailable component was invented.
+- Inspected each printed QP and its matching MS cover. The papers cover different practical investigations (including equilibrium, pendulums, circuits, resistivity and motion); the two question records are tagged to the practical-skill outcomes rather than forced into the 11 theory chapters.
+- Added data tests for both question numbers, practical topic IDs, exact sources and all 22 references. Added browser acceptance checks for all 11 component/session labels and direct QP links. Updated overall subject and map totals.
+- Work is staged on vault/2023-physics-p3-practical; full regression and browser validation pending. Expected totals after merge: 1,909 mapped questions — Physics 1,102, Maths 295, CS 512; catalogue remains 988 components.
+- Next: validate CI and merge if clean, then audit the 2022 question map/catalogue for gaps. Keep all 2024/2025 maps unchanged and do not expand 9608 beyond the agreed pre-2021 scope.
