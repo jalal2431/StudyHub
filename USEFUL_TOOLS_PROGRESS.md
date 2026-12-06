@@ -2595,3 +2595,33 @@ This section supersedes earlier historical notes in this file that still describ
 - Static in-tool validation of the updated map found 2,697 unique references with no missing workload paper/topic IDs: Physics 1,608; Maths 531; CS 558. Full Paper Finder remains 1,081 components.
 - Audit evidence: `question-vault/2023-maths-audit.md`. PR #64 merged to `main` as `bece5e0192e0d7d51b6cf277a4eab4839d7ea2a4` after the full Useful Tools regression and browser workflow passed (run #47648548564).
 - The new 43 references and the corrected /12 direct QP source are now in `main`. GitHub Pages deployment verification is pending.
+
+
+## Priority reset — AS Pakistan-first coverage only (6 December 2026)
+
+**This section overrides every older “Next” item above. Do not resume A2 / full-A-level expansion until the AS coverage target below is complete and audited.**
+
+### Active scope (strict)
+
+- **Mathematics 9709 AS:** Paper 1 (Pure Mathematics 1) and Paper 4 (Mechanics / M1).
+- **Physics 9702 AS:** Paper 1 (Multiple Choice), Paper 2 (AS Structured Questions), and Paper 3 (Advanced Practical Skills).
+- **Computer Science 9618 AS:** Paper 1 and Paper 2, within the current 9618 syllabus boundary. Existing 2022–2025 coverage is retained and should be audited for completeness; do not extend CS into 2020–2021 or chase the not-yet-released 2026 October series.
+- **Sessions/years:** cover every available variant from 2020 through 2026, including Feb/March, May/June, and Oct/Nov where those sessions/components exist in the catalogue. For 2026, May/June is available and must be included; Oct/Nov 2026 papers are not yet released and are explicitly pending, not missing.
+- **Variant completeness is mandatory:** include every available component variant for every in-scope session. Do not stop after one or two variants or use a representative sample. Verify the official component inventory against the catalogue and the map; account for every QP variant and its question references.
+
+### Work sequence
+
+1. Complete **Maths 9709 P1 + P4** for all available 2020–2026 variants.
+2. Complete **Physics 9702 P1 + P2 + P3** for all available 2020–2026 variants.
+3. Audit existing **CS 9618 P1 + P2** coverage (2022–2025) for every available variant and every question; fill only verified gaps.
+4. Run a final component-by-component reconciliation: catalogue QPs vs mapped component variants vs sequential question numbers vs question counts/marks vs topic IDs and direct QP/MS sources. The target is zero unexplained omissions within the stated scope.
+5. Only after all five AS paper groups are complete and reconciled, revisit full A-level papers (Physics P4/P5, Maths P2/P5/P6, and other A2 papers).
+
+### Guardrails
+
+- Do not spend time adding Physics P4/P5 or Maths P2/P5/P6 now. The 2026 A2 inventory audit remains useful documentation only; it is not an active development task.
+- Do not confuse 9709 Paper 4 Mechanics (M1) with an M2 component.
+- Do not claim an entire year/session is complete from a partial variant set.
+- Distinguish “not yet released” (notably 2026 Oct/Nov at this checkpoint) from “available but unmapped”.
+- Keep this priority section current in every future handover/progress update; update it whenever scope changes.
+- Current verified starting point after PR #64: 2,697 map records (Physics 1,608; Maths 531; CS 558), 1,081 Paper Finder catalogue records. These are baseline totals, not proof that the AS scope is complete.
