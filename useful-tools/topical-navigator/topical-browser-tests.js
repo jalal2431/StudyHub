@@ -76,8 +76,8 @@ const server=http.createServer((req,res)=>{
   check(await page.locator("#tn-paper option").nth(2).textContent().then(t=>t.includes("Paper 3")&&t.includes("Practical")),"Physics Paper 3 is labelled as practical");
   check(await page.locator("#tn-question-type").count()===0,"no separate Question Type control is rendered");
   check(await page.locator("#tn-chapter option").count()===12,"Physics Paper 1 exposes all eleven AS theory chapters");
-  check(await page.locator("#tn-topic option").count()===35,"Physics Paper 1 exposes all 34 individual AS theory topics, including the labelled legacy entries");
-  check((await page.locator("#tn-syllabus-count").textContent()).includes("34 individual topics"),"Physics Paper 1 syllabus coverage count is visible");
+  check(await page.locator("#tn-topic option").count()===39,"Physics Paper 1 exposes all 38 individual AS theory topics, including the labelled legacy entries");
+  check((await page.locator("#tn-syllabus-count").textContent()).includes("38 individual topics"),"Physics Paper 1 syllabus coverage count is visible");
   await page.selectOption("#tn-chapter","physics-as-1");
   await page.selectOption("#tn-topic","9702-as-1.1");
   await page.selectOption("#tn-year","25");
@@ -230,7 +230,7 @@ const server=http.createServer((req,res)=>{
   check(await page.locator("#tn-chapter option").count()===4,"Physics Paper 3 exposes its practical syllabus chapters");
   check((await page.locator("#tn-archive-results").textContent()).includes("9702/33")&&!((await page.locator("#tn-archive-results").textContent()).includes("9702/22")),"Paper 3 archive contains practical papers only");
   const initialP3Matches=await page.locator(".tn-result").allTextContents();
-  check(initialP3Matches.length>0&&initialP3Matches.every(text=>text.includes("9702/3")&&/\/(?:22|23|24|25|26) Q[12]/.test(text)),"Paper 3 initial matches contain only verified 2022–2026 practical question references");
+  check(initialP3Matches.length>0&&initialP3Matches.every(text=>text.includes("9702/3")&&/\/(?:21|22|23|24|25|26) Q[12]/.test(text)),"Paper 3 initial matches contain only verified 2021–2026 practical question references");
   await page.selectOption("#tn-paper","p2");
   await page.selectOption("#tn-chapter","physics-as-1");
   await page.selectOption("#tn-topic","9702-as-1.1");
@@ -826,6 +826,32 @@ await page.selectOption("#tn-subject","cs");
   const mathsMechanicsMJ21Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
   check(await page.locator(".tn-result").count()===21&&["41","42","43"].every(component=>mathsMechanicsMJ21Text.includes("9709/"+component+"/M/J/21 Q1"))&&mathsMechanicsMJ21Text.includes("9709/41/M/J/21 Q7"),"Maths Mechanics M/J 2021 exposes all 21 questions across /41, /42 and /43");
   check(["41","42","43"].every(component=>mathsMechanicsMJ21Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s21_qp_"+component+".pdf")),"all three Maths Mechanics M/J 2021 variants open their exact direct QPs");
+
+
+  // 2021 M/J Physics P1: all 3 variants and all 120 MCQs.
+  await page.selectOption("#tn-subject","physics");
+  await page.selectOption("#tn-paper","p1");
+  await page.selectOption("#tn-year","21");
+  await page.selectOption("#tn-session","s");
+  const physicsP1MJ21Text=await page.locator("#tn-question-results").textContent();
+  const physicsP1MJ21Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  check(await page.locator(".tn-result").count()===120&&["11","12","13"].every(component=>physicsP1MJ21Text.includes("9702/"+component+"/M/J/21 Q1")&&physicsP1MJ21Text.includes("9702/"+component+"/M/J/21 Q40")),"Physics P1 M/J 2021 exposes all 120 MCQs across /11, /12 and /13");
+  check(["11","12","13"].every(component=>physicsP1MJ21Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_qp_"+component+".pdf")),"all three Physics P1 M/J 2021 variants open their exact direct QPs");
+
+  // 2021 M/J Physics P2: all 3 variants and all 18 structured questions.
+  await page.selectOption("#tn-paper","p2");
+  const physicsP2MJ21Text=await page.locator("#tn-question-results").textContent();
+  const physicsP2MJ21Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  check(await page.locator(".tn-result").count()===18&&["21","22","23"].every(component=>physicsP2MJ21Text.includes("9702/"+component+"/M/J/21 Q1")&&physicsP2MJ21Text.includes("9702/"+component+"/M/J/21 Q6")),"Physics P2 M/J 2021 exposes all 18 questions across /21, /22 and /23");
+  check(["21","22","23"].every(component=>physicsP2MJ21Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_qp_"+component+".pdf")),"all three Physics P2 M/J 2021 variants open their exact direct QPs");
+
+  // 2021 M/J Physics P3: all five practical variants and all ten tasks.
+  await page.selectOption("#tn-paper","p3");
+  const physicsP3MJ21Text=await page.locator("#tn-question-results").textContent();
+  const physicsP3MJ21Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  const physicsP3MJ21Components=["31","32","33","34","35"];
+  check(await page.locator(".tn-result").count()===10&&physicsP3MJ21Components.every(component=>physicsP3MJ21Text.includes("9702/"+component+"/M/J/21 Q1")&&physicsP3MJ21Text.includes("9702/"+component+"/M/J/21 Q2")),"Physics P3 M/J 2021 exposes both practical tasks for all five variants /31–/35");
+  check(physicsP3MJ21Components.every(component=>physicsP3MJ21Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_qp_"+component+".pdf")),"all five Physics P3 M/J 2021 variants open their exact direct QPs");
 
   await page.click("#tn-reset");
   check(await page.locator("#tn-subject").inputValue()==="maths"&&await page.locator("#tn-paper").inputValue()==="p1"&&await page.locator("#tn-component").count()===0&&await page.locator("#tn-question-type").count()===0,"reset restores defaults and no redundant filters are rendered");
