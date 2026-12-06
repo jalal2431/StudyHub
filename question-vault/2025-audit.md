@@ -831,3 +831,33 @@ All nine 2025 Physics P2 question papers were checked at the cover and final sub
 | O/N 2025 | 24 | 15 of 16 | Q6 | 6 | Match |
 
 No mapped-count changes were required.
+
+
+## Final Computer Science AS source-endpoint reconciliation — 7 December 2026
+
+The 2025 CS 9618 AS P1/P2 catalogue and map have now been independently checked across both released sessions. Cambridge's official June 2025 and November 2025 grade-threshold tables list the six AS components /11,/12,/13,/21,/22,/23, each with a 75-mark maximum, in both sessions. The exact QP and matching MS files are present for all twelve components, and all six P2 inserts are accounted for.
+
+All twelve QPs were checked through the last numbered question, and the matching MS ending agrees with that final question. Every existing mapped sequence runs from Q1 through that source endpoint. There are no missing final questions or extra terminal records in this 2025 batch.
+
+| Session | Component | Paper | Mapped sequence | Final QP/MS question |
+|---|---|---|---:|---:|
+| M/J/25 | /11 | P1 | 8 | Q8 |
+| M/J/25 | /12 | P1 | 7 | Q7 |
+| M/J/25 | /13 | P1 | 7 | Q7 |
+| M/J/25 | /21 | P2 | 7 | Q7 |
+| M/J/25 | /22 | P2 | 7 | Q7 |
+| M/J/25 | /23 | P2 | 7 | Q7 |
+| O/N/25 | /11 | P1 | 10 | Q10 |
+| O/N/25 | /12 | P1 | 11 | Q11 |
+| O/N/25 | /13 | P1 | 8 | Q8 |
+| O/N/25 | /21 | P2 | 8 | Q8 |
+| O/N/25 | /22 | P2 | 8 | Q8 |
+| O/N/25 | /23 | P2 | 8 | Q8 |
+
+2025 total: **12 components and 96 question references**. May/June has 43 references (P1 22, P2 21); October/November has 53 (P1 29, P2 24).
+
+All six P2 insert identities are verified. The O/N/25 /23 insert's PapaCambridge URL was inaccessible through the direct document viewer; the exact four-page insert was instead opened from the alternate PDF copy at Dynamic Papers, where its cover and internal footer identify 9618/23/INSERT/O/N/25. The catalogue link is left unchanged.
+
+No topical-map records needed to be added or removed. The per-component assertions already verify counts, continuous question numbers, topic mapping and exact QP sources. A new year-level test now asserts 96 references across 12 distinct session/paper/component keys.
+
+See [the dedicated 2025 CS source-endpoint audit](2025-cs-source-endpoint-audit.md) for the full QP/MS/insert crosswalk and source-access note.
