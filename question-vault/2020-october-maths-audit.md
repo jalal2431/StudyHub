@@ -36,4 +36,9 @@ All multi-topic tags listed for each question are preserved in the map rather th
 - Data tests assert exact question counts, sequential numbering, per-question topic sets, valid syllabus topic IDs and direct QP URLs.
 - Browser acceptance checks assert all 56 results across all six variants and exact direct QP links.
 - Static validation on the branch: 2,812 unique map records (Physics 1,655; Maths 599; CS 558), no duplicate keys and no invalid Workload Manager topic IDs.
-- PR/CI status is pending at audit creation; do not mark these references live until checks pass and the change merges.
+- GitHub Actions regression/browser workflow passed in run #47649907050.
+
+
+## Merge result
+
+PR #66 merged into `main` as commit `a41e5b80a85c55a7705821f33ce29e2ff185cbc6`. All 56 question references are now in the production map. Current total: 2,812 records.
