@@ -2672,8 +2672,17 @@ This section supersedes earlier historical notes in this file that still describ
 - Exact QP/MS pairs were checked for every component. The /12 QP was verified through an alternate PDF host because the PapaCambridge QP endpoint did not render in the source checker; its matching PapaCambridge MS cover was verified. The map retains the catalogue's exact PapaCambridge QP link.
 - Question classifications were cross-checked against per-component Exam Science inventories. Historical full-syllabus topic codes were translated into current AS Workload Manager chapter IDs; multi-topic chapter tags are retained where the inventory lists them.
 - Added 152 references: 142 P1/P2 question references plus 10 P3 practical-task references. Data tests assert sequential question numbers, exact chapter/skill sets, exact QP sources, and browser acceptance for all eleven variants and all 152 references.
-- Static validation on branch: 2,964 unique references (Physics 1,807; Maths 599; CS 558), no duplicate keys and no invalid Workload Manager chapter IDs.
+- Static validation before merge: 2,964 unique references (Physics 1,807; Maths 599; CS 558), no duplicate keys and no invalid Workload Manager chapter IDs.
 - Source audit: `question-vault/2020-physics-on-audit.md`; overall reconciliation updated.
-- Branch: `as/2020-physics-p1-p2-all-variants`. PR/CI/merge pending. Do not count these 142 as live until regression/browser checks pass and the PR merges.
-- All five 2020 O/N Physics P3 variants are now included in this PR, using the current practical-skills taxonomy: Q1 maps measurement/data collection, table/graph and graph interpretation skills; Q2 maps measurement/data collection, recording, conclusions, uncertainty, limitations and improvements. The session is mapped across all 11 catalogue components, subject to CI and merge.
+- PR #67 merged to `main` as `deba7550a339dca3c74fd6192d5c9d5c7c63f6ae` after the full regression/browser workflow passed (run #47650534818). All 152 references (142 P1/P2 + 10 P3) are now in `main`.
+- All five 2020 O/N Physics P3 variants were included in PR #67, using the current practical-skills taxonomy: Q1 maps measurement/data collection, table/graph and graph interpretation skills; Q2 maps measurement/data collection, recording, conclusions, uncertainty, limitations and improvements. The session is now mapped across all 11 catalogue components in main.
 - Do not resume A2 work.
+
+
+## Post-PR #67 AS checkpoint — 6 December 2026
+
+- Main map: 2,964 references — Physics 1,807; Maths 599; Computer Science 558.
+- PR #67 completed all 2020 O/N Physics AS variants: P1 /11,/12,/13; P2 /21,/22,/23; P3 /31,/33,/34,/35,/36. All 152 question/task references are merged and regression/browser tested.
+- Catalogue-to-map gaps from the initial 67 comparison: 20 components now closed by PRs #65, #66 and #67; 47 remain within the original catalogue. Separate 2020 M/J cancelled-series practice papers are not included in this count.
+- Remaining active scope continues to be Maths P1/P4 and Physics P1/P2/P3 only, every variant, 2020–2026. CS 9618 P1/P2 2022–2026 remains audit-only for any overlooked variant/question; no legacy 9608 backfill.
+- Next priority: close the remaining 2020 F/M gaps (Maths P4 /42 and Physics P3 /33, with exact QP/MS pair verification), then 2020 M/J cancelled-series practice-paper catalogue decision/coverage, then continue chronologically with 2021 variants. No A2 work.
