@@ -1330,6 +1330,13 @@ for(const [component,expected] of Object.entries(physicsP1ON21Specs)){
  assert.deepEqual(rows.map(r=>r.chapterIds),expected.map(n=>["physics-as-"+n]),"9702/"+component+"/O/N/21 chapter tags match the question-level topic inventory");
  assert.ok(rows.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_"+component+".pdf"),"9702/"+component+"/O/N/21 has exact QP source and chapter mapping");
 }
+
+const physicsP2ON21Specs={"21":6,"22":7,"23":6};
+for(const [component,count] of Object.entries(physicsP2ON21Specs)){
+ const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="21"&&r.session==="w"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,count,"9702/"+component+"/O/N/21 has all "+count+" P2 questions");
+ assert.deepEqual(rows.map(r=>Number(r.question)),Array.from({length:count},(_,i)=>i+1),"9702/"+component+"/O/N/21 question numbers are complete and sequential");
+}
 const physicsP2ON22=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="21"&&r.session==="w"&&r.component==="22"&&r.question==="2");
 assert.equal(physicsP2ON22.length,1,"9702/22/O/N/21 question 2 was not omitted");
 assert.deepEqual(physicsP2ON22[0].topicIds,["9702-as-9.4","9702-as-9.5"],"9702/22/O/N/21 Q2 maps to both legacy electric-field topics");
