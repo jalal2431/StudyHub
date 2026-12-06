@@ -36,7 +36,7 @@ for (const paper of papers) {
       if (paper.source === 'Dynamic Papers') {
         assert.equal(url.hostname, 'dynamicpapers.com', 'verified Dynamic Papers override uses its direct PDF host');
         if (dynamicLegacyPaper) assert.ok(url.pathname.startsWith('/wp-content/uploads/2015/09/'));
-        if (dynamicPhysicsMS21) assert.match(decodeURIComponent(url.pathname), /^\/wp-content\/uploads\/2026\/11\/9702 Physics June 2026 (?:Question Paper|Mark Scheme) 21\.pdf$/);
+        if (dynamicPhysicsMS21) assert.match(decodeURIComponent(url.pathname), /^\/wp-content\/uploads\/2026\/11\/9702 Physics June 2026 (?:Question Paper|Mark Scheme)\s+21\.pdf$/);
       } else if (paper.source === 'AskZ') {
         assert.equal(url.hostname, 'files.askzbot.com', '2022 current-syllabus direct PDF uses verified AskZ file host');
         assert.ok(url.pathname.startsWith('/papers/cie/9618/2022-jun/'));
