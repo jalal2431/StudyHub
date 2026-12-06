@@ -89,3 +89,12 @@ Total added in this batch: **22 question references** across the three M/J/21 Pa
 - Added six topic-level mappings with exact QP source. No question wording or mark-scheme answers copied.
 
 The O/N/21 Paper 2 batch adds **18 question references**. All six 2021 CS Paper 2 variants across M/J and O/N now have **40 question references** (M/J 22 + O/N 18). Combined with 2021 Paper 1 (48), all 2021 CS Paper 1 and Paper 2 components now total **88 question references**.
+
+
+## Final source-endpoint recheck — 7 December 2026
+
+The current 2021 P1/P2 map has been independently checked against the final numbered question in all 12 QPs (six M/J and six O/N variants). Every map sequence matches its actual QP endpoint: M/J P1 /11-/13 end at Q8, P2 /21-/23 end at Q7/Q8/Q7; O/N P1 /11-/13 end at Q8, P2 /21-/23 end at Q6. Each exact matching MS cover was checked (75 marks), and all six P2 inserts are present with matching component/session identities.
+
+No map changes were needed. Current 2021 total remains **88 references across 12 components** (M/J 46; O/N 42). The old mapping batches and their topic-level classifications are preserved as originally documented above.
+
+See [the 2021 CS source-endpoint audit](2021-cs-source-endpoint-audit.md) for the full component-by-component QP, MS and insert crosswalk.
