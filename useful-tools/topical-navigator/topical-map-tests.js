@@ -1302,7 +1302,7 @@ const mathsP1ON21Specs={
 for(const [component,expected] of Object.entries(mathsP1ON21Specs)){
  const rows=map.filter(r=>r.subject==="maths"&&r.paperId==="p1"&&r.year==="21"&&r.session==="w"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
  assert.equal(rows.length,expected.length,"9709/"+component+"/O/N/21 has every Pure 1 question");
- assert.deepEqual(rows.map(r=>Number(r.question),Array.from({length:expected.length},(_,i)=>i+1),"9709/"+component+"/O/N/21 question numbers are sequential");
+ assert.deepEqual(rows.map(r=>Number(r.question)),Array.from({length:expected.length},(_,i)=>i+1),"9709/"+component+"/O/N/21 question numbers are sequential");
  assert.deepEqual(rows.map(r=>r.topicIds),expected,"9709/"+component+"/O/N/21 topic IDs match the question-level inventory");
  assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w21_qp_"+component+".pdf"),"9709/"+component+"/O/N/21 has exact QP source and topic-level mappings");
 }
