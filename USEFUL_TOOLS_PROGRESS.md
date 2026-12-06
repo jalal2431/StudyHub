@@ -2077,3 +2077,37 @@ The existing map contains 427 current-syllabus 9618 references across 54 compone
 - Latest Useful Tools run 47585633600 passed all data/catalogue checks and Workload Manager browser acceptance. The new Topical Navigator browser test confirmed the six M/J 2022 paper mappings and direct QP link, then exposed a UI gap: question cards showed QP/MS actions but omitted the matching Paper 2 insert even though the catalogue record contained it.
 - Updated `renderQuestionCard()` to add a separate “Open insert” action whenever the matched paper record has an insert. Existing QP and MS actions remain separate; archive cards already had an insert action.
 - Browser acceptance verifies that 9618/21 M/J 2022 Q1 opens the matching insert separately. Re-run full Useful Tools regression against the latest branch head before merging.
+
+
+## Authoritative checkpoint — 6 December 2026 (after PR #36 merge)
+
+This section supersedes earlier historical notes in this file that still describe the May/June 2022 AS gap, PR #35/#36 as unmerged, or the old map/catalogue totals.
+
+### Merged milestones
+- PR #35 — Maths Paper 4 Mechanics selector fix — merged as `5e7d4ead49cecbf4757400f336b77dbb68208715`. The five Mechanics syllabus areas appear as the primary Chapter choices; duplicate topic selector hidden for Maths P4. The Useful Tools run `47584740409` passed all 16 steps.
+- PR #36 — 9618 May/June 2022 AS catalogue and question map — merged as `62aff1fc6dec9fa9b1e45b8a7dc4372def519139`.
+- PR #36 Useful Tools run `47585791653` completed successfully. Catalogue data tests, topical map tests, Workload Manager browser acceptance, Topical Navigator browser acceptance (including the new M/J 2022 question/insert actions), Study Timer browser acceptance and syntax checks all passed.
+
+### Current authoritative counts
+- Topical Question Bank: **1,259** mapped question references — Physics 560, Maths 187, Computer Science 512.
+- Computer Science breakdown: **475 current 9618 AS references** + **37 legacy 9608 references**. The 9608 references remain separately labelled as legacy and stop at 2020 in the current mapped slice.
+- Current 9618 AS map has **60 component batches**: all six AS components (/11, /12, /13, /21, /22, /23) for both May/June and October/November series from 2021 through 2025. This includes the 48 M/J 2022 questions added in PR #36.
+- Paper catalogue: **971 component records** (959 PapaCambridge + 6 Dynamic Papers legacy overrides + 6 AskZ 9618 M/J 2022 records). The 2022 M/J AS records have component-matched direct QP/MS files and separate inserts for /21, /22 and /23.
+- Useful Tools landing badge updated to 1,259 mapped question references and 971 paper records.
+- The Topical Navigator question cards now expose a separate “Open insert” link whenever the matching paper record includes an insert; QP and MS remain separate actions.
+
+### Current-syllabus CS audit status
+- **9618 AS Paper 1/Paper 2 question mapping, 2021–2025: complete against the currently available 10 series.** The current map has one topic-level record per printed question in each of the 60 AS component papers.
+- **9608 legacy:** retain as historical practice only; do not expand beyond 2021 or mix 9608 IDs into the 9618 map.
+- **A2 catalogue gap still to verify:** the AskZ inventory page lists six 9618 M/J 2022 A2 components (/31, /32, /33, /41, /42, /43), but direct files for those entries were not individually accessible through the index parser during this audit. Do not invent direct URLs or mark them catalogued until the QP/MS files are individually opened and verified. The current Workload Manager syllabus tree for CS is AS-only; A2 topical mapping would require a separately audited A2 syllabus tree before adding P3/P4 question references.
+- AskZ inventory source: https://askzbot.com/papers/cambridge/9618. It currently lists 277 files across nine series (2021–2025), with 2026 entries embargoed.
+
+### Deployment status
+- Both PRs are merged to GitHub `main`.
+- The GitHub Pages URL could not be independently opened by the web check during this session. Do not claim that the live site has updated until a successful live check or Pages deployment confirmation is obtained.
+
+### Next work priority
+1. Close the A2 9618 M/J 2022 catalogue gap only if all six QP/MS direct files can be individually verified. Do not create unverified links.
+2. Keep the current 9618 AS mapping stable; do not rewrite or duplicate the 475 mapped current-syllabus question references.
+3. Move on to Mathematics 9709 and Physics 9702 question-reference expansion, as the user requested. Preserve the existing map, verify exact QP/MS and every question before adding, and update this file after each meaningful batch.
+4. Recheck GitHub Pages deployment independently when possible; code merge and live deployment are separate states.
