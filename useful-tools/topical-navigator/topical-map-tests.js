@@ -1350,4 +1350,36 @@ assert.deepEqual(physicsP1FM22.map(r=>Number(r.question)),Array.from({length:40}
 assert.deepEqual(physicsP1FM22.map(r=>r.chapterIds),physicsP1FM22Chapters.map(n=>["physics-as-"+n]),"9702/12/F/M/22 chapter tags match the question-level topic inventory");
 assert.ok(physicsP1FM22.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m22_qp_12.pdf"),"9702/12/F/M/22 has exact QP source and chapter-level mapping");
 
+
+const on23Maths={
+ "11":[1.6,1.1,1.7,1.2,1.5,1.4,1.6,1.4,1.2,1.7,1.3],
+ "12":[1.6,1.5,1.3,1.4,1.6,1.7,1.5,1.2,1.4,1.7,1.3],
+ "13":[1.3,1.3,1.5,1.6,1.6,1.7,1.2,1.7,1.7,1.4,1.8]
+};
+for(const [component,topics] of Object.entries(on23Maths)){
+ const rows=map.filter(r=>r.subject==="maths"&&r.paperId==="p1"&&r.year==="23"&&r.session==="w"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,11,"9709/"+component+"/O/N/23 has all 11 P1 questions");
+ assert.deepEqual(rows.map(r=>Number(r.question)),Array.from({length:11},(_,i)=>i+1),"9709/"+component+"/O/N/23 questions are sequential");
+ assert.deepEqual(rows.map(r=>r.topicIds),topics.map(n=>["9709-p1-"+n.toFixed(1)]),"9709/"+component+"/O/N/23 P1 topic assignments match the verified topic inventory");
+ assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w23_qp_"+component+".pdf"),"9709/"+component+"/O/N/23 P1 has exact direct QP source and topic IDs");
+}
+const on23Mechanics={
+ "41":[[4.5],[4.4],[4.2],[4.2,4.4],[4.1],[4.2,4.4],[4.2]],
+ "42":[[4.5],[4.1],[4.2,4.4],[4.1,4.4],[4.2],[4.4,4.5],[4.2]],
+ "43":[[4.2],[4.3],[4.1,4.4],[4.5],[4.1],[4.2],[4.1,4.4]]
+};
+for(const [component,topics] of Object.entries(on23Mechanics)){
+ const rows=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.year==="23"&&r.session==="w"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,7,"9709/"+component+"/O/N/23 has all 7 Mechanics questions");
+ assert.deepEqual(rows.map(r=>Number(r.question)),Array.from({length:7},(_,i)=>i+1),"9709/"+component+"/O/N/23 questions are sequential");
+ assert.deepEqual(rows.map(r=>r.topicIds),topics.map(ns=>ns.map(n=>"9709-p4-"+n.toFixed(1))),"9709/"+component+"/O/N/23 Mechanics tags match the paper question topics");
+ assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w23_qp_"+component+".pdf"),"9709/"+component+"/O/N/23 Mechanics has exact direct QP source and topic IDs");
+}
+const on23Physics=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="23"&&r.session==="w"&&r.component==="12").sort((a,b)=>Number(a.question)-Number(b.question));
+const on23PhysicsChapters=[1,1,1,4,2,2,3,3,3,3,4,4,4,4,5,5,5,6,6,7,7,7,7,7,8,8,8,8,8,9,9,9,10,10,10,10,10,11,11,11];
+assert.equal(on23Physics.length,40,"9702/12/O/N/23 has all 40 MCQs");
+assert.deepEqual(on23Physics.map(r=>Number(r.question)),Array.from({length:40},(_,i)=>i+1),"9702/12/O/N/23 question numbers are sequential");
+assert.deepEqual(on23Physics.map(r=>r.chapterIds),on23PhysicsChapters.map(n=>["physics-as-"+n]),"9702/12/O/N/23 chapter tags match the question-level topic inventory");
+assert.ok(on23Physics.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_12.pdf"),"9702/12/O/N/23 has exact direct QP source and chapter-level mapping");
+
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
