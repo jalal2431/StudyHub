@@ -3344,7 +3344,7 @@ This note records a focused, source-verified update in branch `audit/2023-cs-sou
 - `question-vault/2023-audit.md`: correct stale /11 count and record source-endpoint completion.
 - This master progress ledger.
 
-CI, PR and deployment status: pending. Continue only after reviewing the branch diff and test results.
+PR #91 merged as `f72028f76870187c0d448877409efc2906b20ba5`. PR regression run `47702037141` passed; post-merge regression run `47702148606` passed; GitHub Pages deployment `47702147768` succeeded. The corrected Q9 mapping is live. Continue from the next CS year only after checking the current main branch.
 
 ## Next audit work
 
@@ -3353,3 +3353,17 @@ CI, PR and deployment status: pending. Continue only after reviewing the branch 
 3. Continue the endpoint pass for 2024 CS 9618 P1/P2, auditing external inventory, each exact QP endpoint, matching MS cover and P2 inserts.
 4. After CS 2023–2025, perform a cross-year external component-inventory audit. Then return to any unresolved Maths/Physics catalogue-inventory questions, including the 2026 Physics P3 /36 investigation.
 5. Keep the current paper scope unchanged; do not add A2 papers or unrelated features.
+
+
+## Post-merge confirmation — PR #91 (7 December 2026)
+
+- Main commit: `f72028f76870187c0d448877409efc2906b20ba5`.
+- PR #91 merged successfully.
+- PR regression run `47702037141`: success.
+- Post-merge Useful Tools regression run `47702148606`: success.
+- GitHub Pages deployment run `47702147768`: success.
+- The 9618/11/O/N/23 Q9 mapping and updated tests are deployed.
+- Current global map: 3,611 references (Maths 805, Physics 2,247, CS 559).
+- Current requested-scope total: 3,574 (Maths/Physics 3,052 plus CS 9618 2021–2026 522).
+- 2023 CS AS P1/P2 source-endpoint audit: 12/12 components, 95 references, with one missing question found and corrected.
+- Next focused batch: 2024 CS 9618 P1/P2 source endpoints and variant/session cross-check. The full external component inventory audit is still open across the requested years.
