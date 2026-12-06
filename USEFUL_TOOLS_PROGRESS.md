@@ -2643,6 +2643,9 @@ This section supersedes earlier historical notes in this file that still describ
 - Opened and checked the exact QP/MS covers for all three pairs. Maths P1 uses topic-level IDs; historical Physics question classifications are translated to the current AS Workload Manager chapter IDs, avoiding invalid old full-syllabus topic numbering.
 - Added data assertions for exact counts, sequential question numbering, valid syllabus IDs and direct QP sources; added browser acceptance checks for all 59 references and all three direct QP links. Static validation on the branch: 2,756 unique references, no duplicate keys, no invalid paper/chapter/topic IDs.
 - Source audit: `question-vault/2020-march-as-audit.md`. Updated overall reconciliation: `question-vault/as-coverage-audit.md`.
-- Still on branch `as/2020-march-initial`; PR/CI/merge pending. Do not count the 59 as live until regression/browser checks pass and the PR is merged.
+- PR #65 merged to `main` as `b6f79465dbedc187f5caa2f6ad59d058452123e8` after the full Useful Tools regression/browser workflow passed (run #47649630676). The 59 references are now in `main`.
 - Deferred in this first batch: Maths 9709/42 F/M/20 (QP could not be independently opened, although its MS cover was checked) and Physics 9702/33 F/M/20 (matching MS could not be independently opened). Continue only after exact source-pair verification.
 - Do not touch A2 paper mapping; continue the AS-first scope only.
+
+
+- Post-merge baseline after PR #65: 2,756 mapped references (Physics 1,655; Maths 543; CS 558). Three of the original 67 mapped-zero catalogue components are now mapped, leaving 64 within the original catalogue comparison. The June 2020 cancelled-series practice-paper inventory remains separate and is not counted as catalogue coverage.
