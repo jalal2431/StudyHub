@@ -43,8 +43,13 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-paper","p1");
   check((await page.locator("#tn-syllabus-count").textContent()).includes("8 syllabus topics"),"selected syllabus coverage count is visible");
   check(await page.locator(".tn-archive-card").count()>0,"ten-year paper catalogue populates full-paper archive");
-  check(await page.locator(".tn-result").count()===150,"default Maths P1 includes all mapped questions across audited 2023–2025 plus the three verified 2024 sessions/variants");
+  check(await page.locator(".tn-result").count()===161,"default Maths P1 includes all mapped questions across audited 2023–2025 plus the 2024 F/M, M/J and O/N components mapped so far");
   await page.selectOption("#tn-year","24");
+  await page.selectOption("#tn-session","w");
+  const onMathsP1Text=await page.locator("#tn-question-results").textContent();
+  check(await page.locator(".tn-result").count()===11&&onMathsP1Text.includes("9709/11/O/N/24 Q1"),"Maths P1 October/November 2024 exposes all eleven mapped questions for variant 11");
+  const onMathsP1Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9709/11/O/N/24 Q1",exact:true})});
+  check(await onMathsP1Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_qp_11.pdf","Maths P1 O/N 2024 opens its matching direct question paper");
   await page.selectOption("#tn-session","m");
   const fmMathsP1Text=await page.locator("#tn-question-results").textContent();
   check(await page.locator(".tn-result").count()===11&&fmMathsP1Text.includes("9709/12/F/M/24 Q1"),"Maths P1 February/March 2024 exposes all eleven mapped questions for variant 12");
