@@ -43,7 +43,7 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-paper","p1");
   check((await page.locator("#tn-syllabus-count").textContent()).includes("8 syllabus topics"),"selected syllabus coverage count is visible");
   check(await page.locator(".tn-archive-card").count()>0,"ten-year paper catalogue populates full-paper archive");
-  check(await page.locator(".tn-result").count()===491,"default Maths P1 includes all mapped questions across the audited 2020–2026 variants, including 2023 F/M and O/N variants");
+  check(await page.locator(".tn-result").count()===502,"default Maths P1 includes all mapped questions across the audited 2020–2026 variants, including the newly added 2026 F/M /12 paper");
   await page.selectOption("#tn-year","24");
   await page.selectOption("#tn-session","w");
   const onMathsP1Text=await page.locator("#tn-question-results").textContent();
@@ -975,6 +975,49 @@ await page.selectOption("#tn-subject","cs");
   const fm23PhysicsP1Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(els=>els.map(el=>el.getAttribute("href")));
   check(await page.locator(".tn-result").count()===40&&fm23PhysicsP1Text.includes("9702/12/F/M/23 Q1")&&fm23PhysicsP1Text.includes("9702/12/F/M/23 Q40"),"Physics P1 F/M 2023 /12 exposes all 40 MCQs");
   check(fm23PhysicsP1Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m23_qp_12.pdf"),"Physics P1 F/M 2023 /12 opens its exact direct QP");
+
+  // February/March 2026 AS gap closure: all five released P1/P2/P3 components.
+  await page.selectOption("#tn-subject","maths");
+  await page.selectOption("#tn-paper","p1");
+  await page.selectOption("#tn-year","26");
+  await page.selectOption("#tn-session","m");
+  await page.selectOption("#tn-chapter","all");
+  const fm26MathsP1Text=await page.locator("#tn-question-results").textContent();
+  check(await page.locator(".tn-result").count()===11&&["9709/12/F/M/26 Q1","9709/12/F/M/26 Q11"].every(code=>fm26MathsP1Text.includes(code)),"Maths P1 F/M 2026 /12 exposes all eleven questions");
+  const fm26MathsP1Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9709/12/F/M/26 Q1",exact:true})});
+  check(await fm26MathsP1Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m26_qp_12.pdf","Maths P1 F/M 2026 /12 opens its exact QP");
+  await page.selectOption("#tn-paper","p4");
+  await page.selectOption("#tn-chapter","all");
+  const fm26MathsP4Text=await page.locator("#tn-question-results").textContent();
+  check(await page.locator(".tn-result").count()===7&&["9709/42/F/M/26 Q1","9709/42/F/M/26 Q7"].every(code=>fm26MathsP4Text.includes(code)),"Maths Mechanics F/M 2026 /42 exposes all seven questions");
+  const fm26MathsP4Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9709/42/F/M/26 Q1",exact:true})});
+  check(await fm26MathsP4Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m26_qp_42.pdf","Maths Mechanics F/M 2026 /42 opens its exact QP");
+
+  await page.selectOption("#tn-subject","physics");
+  await page.selectOption("#tn-paper","p1");
+  await page.selectOption("#tn-year","26");
+  await page.selectOption("#tn-session","m");
+  await page.selectOption("#tn-chapter","all");
+  await page.selectOption("#tn-topic","all");
+  const fm26PhysicsP1Text=await page.locator("#tn-question-results").textContent();
+  check(await page.locator(".tn-result").count()===40&&["9702/12/F/M/26 Q1","9702/12/F/M/26 Q40"].every(code=>fm26PhysicsP1Text.includes(code)),"Physics P1 F/M 2026 /12 exposes all forty MCQs");
+  const fm26PhysicsP1Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9702/12/F/M/26 Q1",exact:true})});
+  check(await fm26PhysicsP1Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m26_qp_12.pdf","Physics P1 F/M 2026 /12 opens its exact QP");
+
+  await page.selectOption("#tn-paper","p2");
+  await page.selectOption("#tn-chapter","all");
+  const fm26PhysicsP2Text=await page.locator("#tn-question-results").textContent();
+  check(await page.locator(".tn-result").count()===7&&["9702/22/F/M/26 Q1","9702/22/F/M/26 Q7"].every(code=>fm26PhysicsP2Text.includes(code)),"Physics P2 F/M 2026 /22 exposes all seven structured questions");
+  const fm26PhysicsP2Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9702/22/F/M/26 Q1",exact:true})});
+  check(await fm26PhysicsP2Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m26_qp_22.pdf","Physics P2 F/M 2026 /22 opens its exact QP");
+
+  await page.selectOption("#tn-paper","p3");
+  await page.selectOption("#tn-chapter","physics-p3-1");
+  await page.selectOption("#tn-topic","all");
+  const fm26PhysicsP3Text=await page.locator("#tn-question-results").textContent();
+  check(await page.locator(".tn-result").count()===2&&["9702/33/F/M/26 Q1","9702/33/F/M/26 Q2"].every(code=>fm26PhysicsP3Text.includes(code)),"Physics P3 F/M 2026 /33 exposes both practical tasks");
+  const fm26PhysicsP3Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9702/33/F/M/26 Q1",exact:true})});
+  check(await fm26PhysicsP3Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m26_qp_33.pdf","Physics P3 F/M 2026 /33 opens its exact QP");
 
   await page.click("#tn-reset");
   check(await page.locator("#tn-subject").inputValue()==="maths"&&await page.locator("#tn-paper").inputValue()==="p1"&&await page.locator("#tn-component").count()===0&&await page.locator("#tn-question-type").count()===0,"reset restores defaults and no redundant filters are rendered");
