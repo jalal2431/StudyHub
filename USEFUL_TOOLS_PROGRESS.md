@@ -2793,3 +2793,16 @@ This section supersedes earlier historical notes in this file that still describ
 - Main regression run #47653391848 completed successfully.
 - Pages deployment run #47653390668 was cancelled; do not claim the Pages site is updated until a later deployment succeeds.
 - Main map after merge: 3,231 references (Physics 1,994; Maths 679; CS 558).
+
+
+## 2021 October/November AS batch — branch validation, PR pending
+
+- Scope remains AS only: Maths 9709 P1/P4 and Physics 9702 P1/P2/P3. No A2 Maths P2/P3 or Physics P4/P5 was added.
+- Added 183 question/task references: Maths P1 /11 (10), /12 (12), /13 (10); Mechanics /41 (7), /42 (7), /43 (6); Physics P1 /11,/12,/13 (40 each); Physics P2 /22 Q2 (the previously missing electric-field question); Physics P3 /31,/33,/34,/35,/36 (2 practical tasks each).
+- Existing Physics P2 /21 and /23 (6 each) and /22 Q1,Q3–Q7 (6 records) were preserved; the missing /22 Q2 now completes that paper's 7-question sequence.
+- All 15 relevant QP/MS pairs (6 Maths, 4 Physics theory, 5 Physics practical) were checked for exact component/session identity and paper structure. The /36 mark scheme was verified through a second official-paper mirror because the PapaCambridge PDF endpoint returned an access error in the web reader; the catalogue's direct file URL is retained.
+- Found a catalogue presentation omission: 9702/36/O/N/21 was present in the manifest but absent from the Physics component-name lookup, so Paper Finder labelled it generically. Added the missing 36 → Advanced Practical Skills label and a regression assertion.
+- Static branch validation: 3,414 unique references (Physics 2,125; Maths 731; CS 558); 201 references in the 2021 O/N scoped set, including the 18 pre-existing P2 questions plus 183 new records. Zero duplicate keys or invalid Workload Manager IDs. All changed JavaScript files parse.
+- Data tests now assert exact question counts, sequential question numbers, chapter/topic assignments and direct QP URLs. Browser tests cover all 6 Maths components, 3 Physics P1 variants, the repaired P2 /22 Q2, and all 5 P3 variants including /36.
+- Audit: question-vault/2021-oct-nov-as-audit.md. Branch: as/2021-oct-nov-as-variants. PR/CI pending; do not count the 183 new records as live until CI passes and the PR merges.
+- Next official series after this merge: 2022 February/March and May/June AS components, all catalogue-listed variants. Continue excluding A2 papers and keep the cancelled 2020 M/J practice set separate.
