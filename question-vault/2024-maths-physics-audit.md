@@ -1,0 +1,74 @@
+# StudyHub 2024 Maths and Physics Question Mapping Audit
+
+Status: **in progress**
+Branch: `vault/2024-yearly-expansion`
+Scope: 9709 Mathematics P1/P4, followed by 9702 Physics P1/P2/P3. Do not duplicate completed 2025 components or existing 2024 mappings.
+
+## Rules
+- Open the exact question paper and matching mark scheme; confirm the component, paper, session and year on both covers.
+- Count every numbered question and map each question to one or more existing Workload Manager topic IDs.
+- Store the exact direct QP PDF URL in each map record.
+- Re-audit existing records in place when their source is a landing page or a generic URL; never append a duplicate key.
+- Update the map, data tests, browser acceptance, this audit and USEFUL_TOOLS_PROGRESS.md after each coherent batch.
+
+## 9709 Mathematics — Paper 1, May/June 2024
+
+### 9709/11 M/J/24
+- QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_qp_11.pdf
+- MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_ms_11.pdf
+- Both covers confirm Mathematics 9709/11, Paper 1 Pure Mathematics 1, May/June 2024, 75 marks.
+- Eleven numbered questions mapped:
+  1. Quadratics — completing the square and solving.
+  2. Functions and trigonometry — transformations of a sine curve.
+  3. Series — binomial expansion.
+  4. Differentiation — gradient from function values/chord data.
+  5. Trigonometry — identity and equation solving.
+  6. Functions — inverse function and graph.
+  7. Circular measure — sectors, perimeter and area.
+  8. Series — arithmetic progression.
+  9. Integration — volume of revolution.
+  10. Coordinate geometry — circle and tangent.
+  11. Differentiation — intervals where a function is decreasing.
+- Map record count: 11, questions 1–11 sequential, topic-level.
+
+### 9709/12 M/J/24
+- QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_qp_12.pdf
+- MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_ms_12.pdf
+- Both covers confirm Mathematics 9709/12, Paper 1 Pure Mathematics 1, May/June 2024, 75 marks.
+- Existing ten-question map retained. The old source was a PaperStreak landing page; it has been replaced with the exact direct QP PDF URL. No duplicate records were added.
+
+### 9709/13 M/J/24
+- QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_qp_13.pdf
+- MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_ms_13.pdf
+- Both covers confirm Mathematics 9709/13, Paper 1 Pure Mathematics 1, May/June 2024, 75 marks.
+- Eleven numbered questions mapped:
+  1. Series — binomial expansion.
+  2. Trigonometry and functions — trigonometric graph and equation.
+  3. Circular measure — sector geometry.
+  4. Trigonometry — identity and equation solving.
+  5. Differentiation — stationary point.
+  6. Integration — recovering a curve from its derivative.
+  7. Series — arithmetic progression.
+  8. Coordinate geometry — circle and tangents.
+  9. Differentiation — tangent to a curve.
+  10. Series — geometric progression.
+  11. Quadratics — completing the square and range.
+- Map record count: 11, questions 1–11 sequential, topic-level.
+
+### Verified session inventory
+- The AskZ 9709 archive lists M/J 2024 P1 components /11, /12 and /13; it does not list /15. Do not invent a /15 mapping.
+- Inventory: https://askzbot.com/papers/cambridge/9709
+- M/J 2024 index: https://e2alearning.com/past-papers/caie/as-a-level/9709/2024/mj
+
+## Current 2024 map batch
+- Added: 9709/11 M/J/24 (11 questions), 9709/13 M/J/24 (11 questions).
+- Re-sourced in place: existing 9709/12 M/J/24 (10 questions).
+- Net addition: 22 references; no duplicate records.
+- Expected current totals after this batch: 1,281 overall — Physics 560, Maths 209, Computer Science 512.
+- CI is pending; see USEFUL_TOOLS_PROGRESS.md for the current workflow run and exact branch head.
+
+## Next
+1. Finish verified 9709 P1 F/M and O/N 2024 variants.
+2. Finish 9709 P4 F/M, M/J and O/N 2024 variants, preserving existing /42 M/J records.
+3. Continue 9702 Physics P1/P2/P3 2024, including practical-skill mapping for P3.
+4. Do not start 2023 until all verified 2024 components are reconciled.
