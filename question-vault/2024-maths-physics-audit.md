@@ -152,3 +152,19 @@ Scope: 9709 Mathematics P1/P4, followed by 9702 Physics P1/P2/P3. Do not duplica
 - PR #40 merged as `b4d49521a0a97e1563bc4d18679709e28d743581`; Useful Tools run `47587071317` passed all 16 steps.
 - Added seven questions each for /42 F/M, /41 M/J and /43 M/J 2024. Existing /42 M/J retained and re-sourced.
 - Current totals: 1,345 overall — Maths 273, Physics 560, CS 512.
+
+
+### 9709/41 O/N/24
+- QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_qp_41.pdf
+- MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_ms_41.pdf
+- Eight questions mapped: pulley system; energy down smooth/rough plane; coplanar force equilibrium; bus velocity-time journey; vertical collision/coalescence; equilibrium on rough inclined plane; engine power and resistance; acceleration function and distance.
+
+### 9709/42 O/N/24
+- QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_qp_42.pdf
+- MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_ms_42.pdf
+- Seven questions mapped: velocity-time motion; work-energy on a rough plane; cyclist power on a hill; particle/string equilibrium; vertical collision; piecewise acceleration; connected particles on a rough inclined plane.
+
+### 9709/43 O/N/24
+- QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_qp_43.pdf
+- MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_ms_43.pdf
+- Seven questions mapped: work-energy; coplanar force equilibrium; engine power and acceleration uphill; particle collision; limiting equilibrium on a rough horizontal plane; velocity-time motion; connected particles over a pulley.
