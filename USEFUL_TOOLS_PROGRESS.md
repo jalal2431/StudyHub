@@ -2664,3 +2664,16 @@ This section supersedes earlier historical notes in this file that still describ
 
 
 - Latest verified main checkpoint after PR #66: map 2,812 records (Physics 1,655; Maths 599; CS 558). The 2020 O/N Maths six-variant set is now in main; full 2020 O/N Physics and remaining Maths gaps still need mapping.
+
+
+### 2020 October/November Physics P1 + P2 all-variant batch — branch validation
+
+- Prepared all eleven missing 9702 O/N/20 AS components: P1 /11, /12, /13 (40 MCQs each), P2 /21 (8), /22 (7), /23 (7), and P3 /31, /33, /34, /35, /36 (two practical tasks each).
+- Exact QP/MS pairs were checked for every component. The /12 QP was verified through an alternate PDF host because the PapaCambridge QP endpoint did not render in the source checker; its matching PapaCambridge MS cover was verified. The map retains the catalogue's exact PapaCambridge QP link.
+- Question classifications were cross-checked against per-component Exam Science inventories. Historical full-syllabus topic codes were translated into current AS Workload Manager chapter IDs; multi-topic chapter tags are retained where the inventory lists them.
+- Added 152 references: 142 P1/P2 question references plus 10 P3 practical-task references. Data tests assert sequential question numbers, exact chapter/skill sets, exact QP sources, and browser acceptance for all eleven variants and all 152 references.
+- Static validation on branch: 2,964 unique references (Physics 1,807; Maths 599; CS 558), no duplicate keys and no invalid Workload Manager chapter IDs.
+- Source audit: `question-vault/2020-physics-on-audit.md`; overall reconciliation updated.
+- Branch: `as/2020-physics-p1-p2-all-variants`. PR/CI/merge pending. Do not count these 142 as live until regression/browser checks pass and the PR merges.
+- All five 2020 O/N Physics P3 variants are now included in this PR, using the current practical-skills taxonomy: Q1 maps measurement/data collection, table/graph and graph interpretation skills; Q2 maps measurement/data collection, recording, conclusions, uncertainty, limitations and improvements. The session is mapped across all 11 catalogue components, subject to CI and merge.
+- Do not resume A2 work.

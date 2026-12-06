@@ -720,6 +720,38 @@ await page.selectOption("#tn-subject","cs");
   check(await page.locator(".tn-result").count()===22&&mathsP4ON20Components.every(([component,count])=>mathsP4ON20Text.includes("9709/"+component+"/O/N/20 Q1")&&mathsP4ON20Text.includes("9709/"+component+"/O/N/20 Q"+count)),"Maths Mechanics O/N 2020 exposes all 22 questions across variants /41, /42 and /43");
   check(mathsP4ON20Components.every(([component])=>mathsP4ON20Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w20_qp_"+component+".pdf")),"all three Maths Mechanics O/N 2020 variants open their exact direct question papers");
 
+
+  // 2020 O/N Physics P1: all 3 MCQ variants and all 120 questions.
+  await page.selectOption("#tn-subject","physics");
+  await page.selectOption("#tn-paper","p1");
+  await page.selectOption("#tn-year","20");
+  await page.selectOption("#tn-session","w");
+  const physicsP1ON20Text=await page.locator("#tn-question-results").textContent();
+  const physicsP1ON20Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  const physicsP1ON20Components=["11","12","13"];
+  check(await page.locator(".tn-result").count()===120&&physicsP1ON20Components.every(component=>physicsP1ON20Text.includes("9702/"+component+"/O/N/20 Q1")&&physicsP1ON20Text.includes("9702/"+component+"/O/N/20 Q40")),"Physics P1 O/N 2020 exposes all 120 MCQs across variants /11, /12 and /13");
+  check(physicsP1ON20Components.every(component=>physicsP1ON20Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_qp_"+component+".pdf")),"all three Physics P1 O/N 2020 variants open their exact direct question papers");
+
+  // 2020 O/N Physics P2: all 3 structured variants and all 22 questions.
+  await page.selectOption("#tn-paper","p2");
+  const physicsP2ON20Text=await page.locator("#tn-question-results").textContent();
+  const physicsP2ON20Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  const physicsP2ON20Components=[["21",8],["22",7],["23",7]];
+  check(await page.locator(".tn-result").count()===22&&physicsP2ON20Components.every(([component,count])=>physicsP2ON20Text.includes("9702/"+component+"/O/N/20 Q1")&&physicsP2ON20Text.includes("9702/"+component+"/O/N/20 Q"+count)),"Physics P2 O/N 2020 exposes all 22 questions across variants /21, /22 and /23");
+  check(physicsP2ON20Components.every(([component])=>physicsP2ON20Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_qp_"+component+".pdf")),"all three Physics P2 O/N 2020 variants open their exact direct question papers");
+
+
+  // 2020 O/N Physics P3: all five practical variants and both tasks per variant.
+  await page.selectOption("#tn-subject","physics");
+  await page.selectOption("#tn-paper","p3");
+  await page.selectOption("#tn-year","20");
+  await page.selectOption("#tn-session","w");
+  const physicsP3ON20Text=await page.locator("#tn-question-results").textContent();
+  const physicsP3ON20Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  const physicsP3ON20Components=["31","33","34","35","36"];
+  check(await page.locator(".tn-result").count()===10&&physicsP3ON20Components.every(component=>physicsP3ON20Text.includes("9702/"+component+"/O/N/20 Q1")&&physicsP3ON20Text.includes("9702/"+component+"/O/N/20 Q2")),"Physics P3 O/N 2020 exposes both practical tasks across all five variants /31, /33, /34, /35 and /36");
+  check(physicsP3ON20Components.every(component=>physicsP3ON20Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_qp_"+component+".pdf")),"all five Physics P3 O/N 2020 variants open their exact direct question papers");
+
   await page.click("#tn-reset");
   check(await page.locator("#tn-subject").inputValue()==="maths"&&await page.locator("#tn-paper").inputValue()==="p1"&&await page.locator("#tn-component").count()===0&&await page.locator("#tn-question-type").count()===0,"reset restores defaults and no redundant filters are rendered");
   check(errors.length===0,"no navigator runtime errors: "+errors.join("; "));
