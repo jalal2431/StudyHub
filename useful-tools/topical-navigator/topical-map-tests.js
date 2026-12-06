@@ -48,14 +48,14 @@ for(const rec of map){
  }
 }
 assert.deepEqual(missingPapers,[],"all mapped paper variants exist in the ten-year catalogue: "+missingPapers.join(", "));
-assert.equal(map.length,3095,"question map includes all 2021 M/J Maths P1 and Mechanics variants");
+assert.equal(map.length,3243,"question map includes all 2021 M/J Physics P1/P2/P3 variants");
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2").every(r=>r.mappingLevel==="chapter"||r.mappingLevel==="topic"),"Physics P1/P2 references use valid AS theory chapter- or topic-level mappings");
 assert.ok(map.some(r=>r.subject==="physics"&&r.year==="21"&&r.session==="m"&&r.component==="12"&&r.topicIds.includes("9702-as-9.4")),"legacy 2019–2021 electric-field AS topics are explicitly represented");
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p3").every(r=>r.mappingLevel==="topic"),"Physics P3 references use the existing practical-skill topic tree");
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"Maths P1 topic-level mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"CS P1 topic-level mappings are present");
 const countsBySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
-assert.deepEqual(countsBySubject,{physics:1858,maths:679,cs:558},"expanded references include all six 2021 M/J Maths P1 and Mechanics variants");
+assert.deepEqual(countsBySubject,{physics:2006,maths:679,cs:558},"expanded references include all eleven 2021 M/J Physics P1/P2/P3 variants");
 assert.ok(map.some(r=>r.subject==="maths"&&r.year==="23"&&r.component==="12"),"Maths 2023 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.year==="23"&&r.component==="12"),"CS 2023 Paper 12 topic mappings are present");
 const mj22Counts={"11":6,"12":9,"13":8,"21":8,"22":8,"23":9};
@@ -826,7 +826,7 @@ for(const [sk,papersForSubject] of Object.entries(paperIds)){
  }
 }
 const bySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
-assert.equal(bySubject.physics,1858,"Physics map total includes the 2021 F/M P1/P2/P3 batch plus all existing AS references");
+assert.equal(bySubject.physics,2006,"Physics map total includes all 2021 M/J P1/P2/P3 variants plus the earlier AS batches");
 const physicsP2_2024=[["s","21",7],["s","22",7],["s","23",6],["w","21",7],["w","22",6],["w","23",7]];
 for(const [session,component,count] of physicsP2_2024){
  const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="24"&&r.session===session&&r.component===component);
@@ -1216,14 +1216,14 @@ assert.equal(mathsP4FM21Rows.length,7,"9709/42 F/M/21 contains all seven Mechani
 assert.deepEqual(mathsP4FM21Rows.map(r=>r.topicIds),mathsP4FM21Expected,"9709/42 F/M/21 topic assignments match the question-level inventory");
 assert.ok(mathsP4FM21Rows.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m21_qp_42.pdf"),"9709/42 F/M/21 has the exact QP source");
 
-const physicsP1FM21Expected=[["9702-as-1.1"],["9702-as-1.2"],["9702-as-1.4"],["9702-as-1.1"],["9702-as-1.3"],["9702-as-2.1"],["9702-as-2.1"],["9702-as-3.1"],["9702-as-3.2"],["9702-as-3.3"],["9702-as-4.1"],["9702-as-4.2"],["9702-as-4.3"],["9702-as-4.3"],["9702-as-5.1"],["9702-as-5.2"],["9702-as-5.2"],["9702-as-4.3"],["9702-as-6.1"],["9702-as-6.2"],["9702-as-7.1"],["9702-as-7.2"],["9702-as-7.1"],["9702-as-7.3"],["9702-as-7.4"],["9702-as-8.1"],["9702-as-8.2"],["9702-as-8.3"],["9702-as-8.4"],["9702-as-9.4"],["9702-as-9.5"],["9702-as-9.1"],["9702-as-9.2"],["9702-as-9.3"],["9702-as-9.3"],["9702-as-10.1"],["9702-as-10.2"],["9702-as-10.3"],["9702-as-11.1"],["9702-as-11.2"]];
+const physicsP1FM21Expected=[["9702-as-1.1"],["9702-as-1.2"],["9702-as-1.4"],["9702-as-1.5"],["9702-as-1.3"],["9702-as-2.1"],["9702-as-2.1"],["9702-as-3.1"],["9702-as-3.2"],["9702-as-3.3"],["9702-as-4.4"],["9702-as-4.1"],["9702-as-4.2"],["9702-as-4.3"],["9702-as-5.1"],["9702-as-5.3"],["9702-as-5.2"],["9702-as-5.4"],["9702-as-6.1"],["9702-as-6.2"],["9702-as-7.1"],["9702-as-7.2"],["9702-as-7.1"],["9702-as-7.3"],["9702-as-7.4"],["9702-as-8.1"],["9702-as-8.2"],["9702-as-8.3"],["9702-as-8.4"],["9702-as-9.4"],["9702-as-9.5"],["9702-as-9.1"],["9702-as-9.2"],["9702-as-9.3"],["9702-as-9.3"],["9702-as-10.1"],["9702-as-10.2"],["9702-as-10.3"],["9702-as-11.1"],["9702-as-11.2"]];
 const physicsP1FM21Rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="21"&&r.session==="m"&&r.component==="12").sort((a,b)=>Number(a.question)-Number(b.question));
 assert.equal(physicsP1FM21Rows.length,40,"9702/12 F/M/21 contains all 40 MCQs");
 assert.deepEqual(physicsP1FM21Rows.map(r=>Number(r.question)),Array.from({length:40},(_,i)=>i+1),"9702/12 F/M/21 question numbers are sequential");
 assert.deepEqual(physicsP1FM21Rows.map(r=>r.topicIds),physicsP1FM21Expected,"9702/12 F/M/21 topic assignments match the question-level inventory and legacy-AS labels");
 assert.ok(physicsP1FM21Rows.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m21_qp_12.pdf"),"9702/12 F/M/21 has the exact QP source");
 
-const physicsP2FM21Expected=[["9702-as-1.4","9702-as-2.1","9702-as-3.1","9702-as-3.3"],["9702-as-5.1","9702-as-5.2","9702-as-3.2"],["9702-as-6.1","9702-as-6.2","9702-as-5.2","9702-as-4.3"],["9702-as-8.1"],["9702-as-7.3"],["9702-as-10.2","9702-as-9.1","9702-as-9.2","9702-as-9.3"],["9702-as-11.1","9702-as-11.2"]];
+const physicsP2FM21Expected=[["9702-as-1.4","9702-as-4.2","9702-as-4.3","9702-as-6.1","9702-as-6.2","9702-as-5.2"],["9702-as-2.1","9702-as-3.1","9702-as-3.2","9702-as-3.3","9702-as-4.4"],["9702-as-5.1","9702-as-5.2","9702-as-2.1"],["9702-as-7.1","9702-as-7.4","9702-as-8.1","9702-as-8.3"],["9702-as-9.1","9702-as-9.2","9702-as-9.3"],["9702-as-9.1","9702-as-9.4","9702-as-9.5","9702-as-11.1","9702-as-11.2"],["9702-as-11.1","9702-as-11.2"]];
 const physicsP2FM21Rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="21"&&r.session==="m"&&r.component==="22").sort((a,b)=>Number(a.question)-Number(b.question));
 assert.equal(physicsP2FM21Rows.length,7,"9702/22 F/M/21 contains all seven structured questions");
 assert.deepEqual(physicsP2FM21Rows.map(r=>r.topicIds),physicsP2FM21Expected,"9702/22 F/M/21 topic assignments match the question-level inventory");
@@ -1258,6 +1258,39 @@ for(const [component,expected] of Object.entries(mathsMechanicsMJ21Specs)){
  assert.deepEqual(rows.map(r=>Number(r.question)),[1,2,3,4,5,6,7],"9709/"+component+"/M/J/21 question numbers are sequential");
  assert.deepEqual(rows.map(r=>r.topicIds),expected,"9709/"+component+"/M/J/21 topic IDs match the question inventory");
  assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s21_qp_"+component+".pdf"),"9709/"+component+"/M/J/21 has valid topic IDs and exact QP URL");
+}
+
+
+const physicsP1MJ21Specs={
+ "11":[["9702-as-1.1"],["9702-as-1.2"],["9702-as-1.4"],["9702-as-1.5"],["9702-as-1.3"],["9702-as-2.1"],["9702-as-2.1"],["9702-as-3.1"],["9702-as-3.1"],["9702-as-3.3"],["9702-as-4.4"],["9702-as-4.1"],["9702-as-4.1"],["9702-as-4.3"],["9702-as-5.1"],["9702-as-5.3"],["9702-as-5.1"],["9702-as-5.4"],["9702-as-6.1"],["9702-as-6.2"],["9702-as-7.1"],["9702-as-7.2"],["9702-as-7.1"],["9702-as-7.3"],["9702-as-7.4"],["9702-as-8.1"],["9702-as-8.2"],["9702-as-8.3"],["9702-as-8.4"],["9702-as-3.1"],["9702-as-3.1"],["9702-as-9.1"],["9702-as-9.1"],["9702-as-9.3"],["9702-as-10.1"],["9702-as-10.2"],["9702-as-10.2"],["9702-as-10.3"],["9702-as-11.1"],["9702-as-11.2"]],
+ "12":[["9702-as-1.1"],["9702-as-1.2"],["9702-as-1.4"],["9702-as-1.5"],["9702-as-1.3"],["9702-as-2.1"],["9702-as-2.1"],["9702-as-3.1"],["9702-as-3.2"],["9702-as-3.3"],["9702-as-4.4"],["9702-as-4.1"],["9702-as-4.2"],["9702-as-4.3"],["9702-as-5.1"],["9702-as-5.3"],["9702-as-5.3"],["9702-as-5.4"],["9702-as-6.1"],["9702-as-6.2"],["9702-as-7.1"],["9702-as-7.2"],["9702-as-7.1"],["9702-as-7.3"],["9702-as-7.4"],["9702-as-8.1"],["9702-as-8.2"],["9702-as-8.3"],["9702-as-8.4"],["9702-as-9.5"],["9702-as-9.5"],["9702-as-9.1"],["9702-as-9.2"],["9702-as-9.3"],["9702-as-9.3"],["9702-as-10.1"],["9702-as-10.2"],["9702-as-10.3"],["9702-as-11.1"],["9702-as-11.2"]],
+ "13":[["9702-as-1.1"],["9702-as-1.2"],["9702-as-1.4"],["9702-as-1.5"],["9702-as-1.3"],["9702-as-2.1"],["9702-as-2.1"],["9702-as-3.1"],["9702-as-3.2"],["9702-as-3.3"],["9702-as-4.4"],["9702-as-4.1"],["9702-as-4.1"],["9702-as-4.1"],["9702-as-4.3"],["9702-as-5.2"],["9702-as-5.3"],["9702-as-5.1"],["9702-as-5.4"],["9702-as-6.1"],["9702-as-6.2"],["9702-as-7.1"],["9702-as-7.1"],["9702-as-7.1"],["9702-as-7.3"],["9702-as-7.4"],["9702-as-8.1"],["9702-as-8.2"],["9702-as-8.3"],["9702-as-8.4"],["9702-as-9.4"],["9702-as-9.5"],["9702-as-9.1"],["9702-as-10.1"],["9702-as-10.2"],["9702-as-10.1"],["9702-as-10.2"],["9702-as-10.3"],["9702-as-3.3"],["9702-as-11.2"]]
+};
+for(const [component,expected] of Object.entries(physicsP1MJ21Specs)){
+ const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="21"&&r.session==="s"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,40,"9702/"+component+"/M/J/21 has all 40 P1 MCQs");
+ assert.deepEqual(rows.map(r=>Number(r.question)),Array.from({length:40},(_,i)=>i+1),"9702/"+component+"/M/J/21 question numbers are sequential");
+ assert.deepEqual(rows.map(r=>r.topicIds),expected,"9702/"+component+"/M/J/21 topic IDs match the question-level inventory");
+ assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_qp_"+component+".pdf"),"9702/"+component+"/M/J/21 has valid topic IDs and exact QP URL");
+}
+const physicsP2MJ21Specs={
+ "21":[["9702-as-4.3"],["9702-as-5.4"],["9702-as-2.1"],["9702-as-7.1"],["9702-as-10.2"],["9702-as-11.1"]],
+ "22":[["9702-as-1.4","9702-as-4.2","9702-as-4.3","9702-as-6.1","9702-as-6.2","9702-as-5.2"],["9702-as-2.1","9702-as-3.1","9702-as-3.2","9702-as-3.3","9702-as-4.4"],["9702-as-5.1","9702-as-5.2","9702-as-2.1"],["9702-as-7.1","9702-as-7.4","9702-as-8.1","9702-as-8.3"],["9702-as-9.1","9702-as-9.2","9702-as-9.3"],["9702-as-9.1","9702-as-9.4","9702-as-9.5","9702-as-11.1","9702-as-11.2"]],
+ "23":[["9702-as-1.4","9702-as-1.1"],["9702-as-2.1","9702-as-3.2"],["9702-as-4.1","9702-as-6.2"],["9702-as-8.1","9702-as-8.3"],["9702-as-9.2","9702-as-9.3"],["9702-as-11.2","9702-as-11.1","9702-as-9.5"]]
+};
+for(const [component,expected] of Object.entries(physicsP2MJ21Specs)){
+ const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="21"&&r.session==="s"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,6,"9702/"+component+"/M/J/21 has all six P2 questions");
+ assert.deepEqual(rows.map(r=>Number(r.question)),[1,2,3,4,5,6],"9702/"+component+"/M/J/21 question numbers are sequential");
+ assert.deepEqual(rows.map(r=>r.topicIds),expected,"9702/"+component+"/M/J/21 topic IDs match the question-level inventory");
+ assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_qp_"+component+".pdf"),"9702/"+component+"/M/J/21 has valid topic IDs and exact QP URL");
+}
+for(const component of ["31","32","33","34","35"]){
+ const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.year==="21"&&r.session==="s"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,2,"9702/"+component+"/M/J/21 has both practical tasks");
+ assert.deepEqual(rows.map(r=>Number(r.question)),[1,2],"9702/"+component+"/M/J/21 task numbers are sequential");
+ assert.deepEqual(rows.map(r=>r.topicIds),[p3SkillsQ1,p3SkillsQ2],"9702/"+component+"/M/J/21 uses both practical-skill sets");
+ assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_qp_"+component+".pdf"),"9702/"+component+"/M/J/21 has valid practical skill IDs and exact QP URL");
 }
 
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
