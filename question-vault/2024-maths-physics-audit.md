@@ -277,3 +277,12 @@ Each QP is a 40-mark Advanced Practical Skills paper with Questions 1 and 2; eac
 - PR #46 merged as `d114b481d2ee710b22e683e6b0832843d96c8b17`; Useful Tools run `47588836142` passed all 16 steps.
 - Added both questions for 11 verified 2024 components (22 references): F/M /33; M/J /31–/35; O/N /31,/33,/34,/35,/36. Mappings use existing practical-skill topic IDs and exact direct QP sources.
 - Current totals: 1,637 overall — Physics 830, Maths 295, CS 512.
+
+ 
+## 9702 Physics Paper 2 — 2024 source-link audit
+
+The 2024 topical map already contained all six M/J and O/N Paper 2 variants at chapter level (40 questions total). Their source fields previously used a generic Pastopic index URL. These have now been replaced by exact direct question-paper links:
+- M/J: /21, /22, /23 — 9702_s24_qp_21.pdf, 9702_s24_qp_22.pdf, 9702_s24_qp_23.pdf.
+- O/N: /21, /22, /23 — 9702_w24_qp_21.pdf, 9702_w24_qp_22.pdf, 9702_w24_qp_23.pdf.
+- The matching MS filenames exist for all six components in the 2024 archives. The map still has 7 questions for /21, 7 for /22, 6 for /23 in M/J; and 7, 6, 7 respectively in O/N. The existing F/M /22 entry remains eight questions with its direct QP source.
+- Added assertions for sequential numbering, non-empty chapter mappings, exact direct QP URLs, and browser checks for all 40 M/J/O/N results and all six direct QP links.
