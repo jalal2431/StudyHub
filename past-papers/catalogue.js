@@ -76,6 +76,8 @@ const MANIFESTS=[
  {subject:'cs',code:'9618',year:'21',session:'w',components:['11','12','13','21','22','23','31','32','41','42'],resources:['qp','ms'],inserts:['21','22','23']}
 
  ,
+ {subject:'maths',code:'9709',year:'26',session:'m',components:['12','42'],resources:['qp','ms']},
+ {subject:'physics',code:'9702',year:'26',session:'m',components:['12','22','33'],resources:['qp','ms']},
  {subject:'maths',code:'9709',year:'25',session:'m',components:['12','22','32','42','52','62'],resources:['qp','ms']},
  {subject:'maths',code:'9709',year:'24',session:'m',components:['12','22','32','42','52','62'],resources:['qp','ms']},
  {subject:'maths',code:'9709',year:'23',session:'m',components:['12','22','32','42','52','62'],resources:['qp','ms']},
