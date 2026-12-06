@@ -1,0 +1,47 @@
+# 2020 October/November Physics AS P1 + P2 all-variant audit — 6 December 2026
+
+## Scope
+
+All six catalogue-listed 2020 O/N theory components in the AS Physics scope:
+- Paper 1 Multiple Choice: 9702/11, /12, /13 (40 MCQs each, 40 marks).
+- Paper 2 AS Structured: 9702/21 (8 questions), /22 (7), /23 (7), 60 marks each.
+
+Paper 3 practical variants are not included in this batch and remain a separate required part of completing the 2020 O/N Physics session.
+
+## QP/MS verification
+
+Exact component, session and mark-scheme covers were checked for all six QP/MS pairs:
+- 9702/11: [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_qp_11.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_ms_11.pdf)
+- 9702/12: [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_qp_12.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_ms_12.pdf)
+- 9702/13: [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_qp_13.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_ms_13.pdf)
+- 9702/21: [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_qp_21.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_ms_21.pdf)
+- 9702/22: [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_qp_22.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_ms_22.pdf)
+- 9702/23: [QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_qp_23.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_ms_23.pdf)
+
+The /12 QP endpoint at PapaCambridge did not render in the source checker. The same exact 9702_w20_qp_12 PDF was verified via the PMT mirror, and the matching PapaCambridge MS was opened. The map retains the existing catalogue's PapaCambridge QP link.
+
+## Topic/chapter inventory sources
+
+- [9702/11 O/N/20](https://www.examsci.com/past-papers/cie-ial/physics/9702-paper-1/2020-october-november-9702-11/)
+- [9702/12 O/N/20](https://www.examsci.com/past-papers/cie-ial/physics/9702-paper-1/2020-october-november-9702-12/)
+- [9702/13 O/N/20](https://www.examsci.com/past-papers/cie-ial/physics/9702-paper-1/2020-october-november-9702-13/)
+- [9702/21 O/N/20](https://www.examsci.com/past-papers/cie-ial/physics/9702-paper-2/2020-october-november-9702-21/)
+- [9702/22 O/N/20](https://www.examsci.com/past-papers/cie-ial/physics/9702-paper-2/2020-october-november-9702-22/)
+- [9702/23 O/N/20](https://www.examsci.com/past-papers/cie-ial/physics/9702-paper-2/2020-october-november-9702-23/)
+
+Historical topic codes were mapped to the current AS Workload Manager chapters. For P1 and P2, multi-topic classifications were retained where the component inventory identified more than one topic.
+
+## Mappings and tests
+
+- P1: 120 references across /11, /12 and /13.
+- P2: 22 references across /21 (8), /22 (7), /23 (7).
+- Total: 142 new question references.
+- Data tests assert exact per-component counts, sequential numbering, exact chapter-ID sets, valid AS chapter IDs and exact QP source URLs.
+- Browser tests assert all 142 results across the six variants and the correct direct QP link for each variant.
+- Static validation on the branch: 2,954 unique map records (Physics 1,797; Maths 599; CS 558), no duplicate keys and no invalid Workload Manager paper/chapter IDs.
+
+## Explicit remaining gap
+
+2020 O/N Physics P3 variants /31, /33, /34, /35 and /36 (two practical tasks each) are not mapped in this batch. Do not mark the 2020 O/N Physics session complete until all five practical variants have been source-verified, mapped and tested.
+
+PR/CI/merge status is pending at audit creation.
