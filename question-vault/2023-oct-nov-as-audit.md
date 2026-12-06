@@ -52,4 +52,4 @@ All 40 MCQs are mapped to the 2022–2027 Workload Manager AS chapter tree. The 
 - Data assertions cover exact question counts, sequential question numbers, topic/chapter IDs, mapping granularity and direct QP sources.
 - Browser tests verify all 33 Maths P1, all 21 Mechanics and all 40 Physics P1 references appear for the session filters, and that every expected variant has its direct QP link.
 - Static branch totals: 3,548 unique records (Physics 2,205; Maths 785; CS 558); no duplicate keys; all new IDs validated.
-- PR/CI/merge pending. These references are not live until CI passes and the PR merges.
+- PR #74 passed full regression/browser CI (run #47657934667) and merged to main as `7eaad88d3c9e6eded52a5b67a48a2f4eac9e6014`. All 94 references are live in main.
