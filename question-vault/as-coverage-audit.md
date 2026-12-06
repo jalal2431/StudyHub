@@ -30,7 +30,7 @@ A static comparison of `past-papers/catalogue.js` with `useful-tools/topical-nav
 
 | Year/session | Missing P1 | Missing P2 | Missing P3 |
 |---|---|---|---|
-| 2020 F/M (`m`) | /12 | /22 | /33 |
+| 2020 F/M (`m`) | /12 mapped in PR #65 | /22 mapped in PR #65 | /33 mapped in PR #68 |
 | 2020 O/N (`w`) | /11, /12, /13 | /21, /22, /23 | /31, /33, /34, /35, /36 |
 | 2021 F/M (`m`) | /12 | /22 | /33 |
 | 2021 M/J (`s`) | /11, /12, /13 | /23 | /31, /32, /33, /34, /35 |
@@ -79,7 +79,7 @@ A component is complete only when all of the following are true:
 ## Status at audit creation
 
 - Current main-branch map baseline: 2,697 records (Physics 1,608; Maths 531; CS 558).
-- The initial 67 missing components were a catalogue-to-map gap count only. The first 2020 F/M batch has merged (three mapped components), and the six 2020 O/N Maths components have merged in PR #66. The remaining count within the original catalogue comparison was 58 after PR #66; all eleven 2020 O/N Physics P1/P2/P3 components have merged in PR #67. The remaining count within the original catalogue comparison is now 47. This does not include the additional 2020 M/J cancelled-series practice papers not yet in the catalogue. This does not include the additional 2020 M/J cancelled-series practice papers not yet in the catalogue. This count does not include the additional 2020 M/J cancelled-series practice papers not yet in the catalogue.
+- The initial 67 missing components were a catalogue-to-map gap count only. The first 2020 F/M batch has merged (three mapped components), and the six 2020 O/N Maths components have merged in PR #66. The remaining count within the original catalogue comparison was 58 after PR #66; all eleven 2020 O/N Physics P1/P2/P3 components have merged in PR #67. The remaining count within the original catalogue comparison was 47 after PR #67; PR #68 now closes two further components, leaving 45. This does not include the additional 2020 M/J cancelled-series practice papers not yet in the catalogue.
 - The 2020 M/J papers are to be added only after pair-by-pair source verification and clear practice-only labelling.
 - No question-map or catalogue production changes were made by this audit.
 
@@ -101,3 +101,11 @@ Three previously unmapped catalogue components now have question-level records i
 - Static structural validation found no duplicate question keys and no missing Workload Manager paper/chapter/topic IDs.
 - Two other F/M/20 components remain deferred in this first batch: Maths 9709/42 because the direct QP could not be independently opened during source verification (the MS cover is verified); Physics 9702/33 because the matching direct MS could not be independently opened. Do not count either as mapped or verified.
 - PR #65 has merged these three additions to main. The original 67 mapped-zero catalogue components are now reduced to 64; the separate 17 candidate June 2020 cancelled-series practice components remain outside the catalogue until their pairs and status label are verified.
+
+
+## 2020 February/March final two gaps — PR #68 pending
+
+- Maths 9709/42: 7 questions, 50 marks; exact QP/MS pair verified; topic tags cross-checked against question-level inventory.
+- Physics 9702/33: 2 practical tasks, 40 marks; exact QP/MS pair verified; both tasks mapped using the P3 practical-skill taxonomy.
+- Added 9 references and browser/data assertions. Branch static totals: 2,973 (Physics 1,809; Maths 606; CS 558), no duplicate question keys or invalid syllabus IDs.
+- Do not count as live until PR #68 CI passes and it merges.
