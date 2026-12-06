@@ -74,9 +74,9 @@ addChapterTopics("24","w","23","https://pastpapers.papacambridge.com/directories
 // 2021
 add("2021","s","21","may-june",[[1,4],[2,3,5],[3,4,5],[7,8],[9,10],[11]]);
 add("2021","s","22","may-june",[[1,4,6],[2,3],[2,5],[7,8],[9,10],[11]]);
-add("2021","w","21","oct-nov",[[1,4],[3,5],[6],[7],[9,10],[11]]);
-add("2021","w","22","oct-nov",[[1,9],null,[5],[7],[8],[9,10],[3,11]]);
-add("2021","w","23","oct-nov",[[4],[1,5],[1,4],[2],[7,8],[9,10]]);
+add("2021","w","21","oct-nov",[[1,4],[3,5],[6],[7],[9,10],[11]],"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_21.pdf");
+add("2021","w","22","oct-nov",[[1,9],null,[5],[7],[8],[9,10],[3,11]],"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_22.pdf");
+add("2021","w","23","oct-nov",[[4],[1,5],[1,4],[2],[7,8],[9,10]],"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_23.pdf");
 
 add("2025","s","12","may-june",[[1],[1],[4],[1],[7],[2],[3],[2],[3],[3],[3],[3],[3],[4],[4],[4],[4],[5],[5],[5],[6],[6],[6],[8],[7],[7],[7],[7],[8],[8],[8],[9],[9],[9],[10],[10],[10],[11],[11],[11]],"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_12.pdf");
 add("2025","w","12","oct-nov",[[4],[1],[1],[1],[2],[2],[2],[4],[3],[3],[3],[3],[4],[4],[4],[4],[5],[5],[5],[5],[6],[6],[6],[7],[7],[7],[7],[8],[8],[8],[8],[9],[9],[9],[10],[10],[10],[11],[11],[11]],"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_12.pdf");
@@ -325,7 +325,7 @@ addTopics("maths","p1","9709","23","s","12","https://pastpapers.papacambridge.co
  {question:10,topicIds:["9709-p1-1.3"]},
  {question:11,topicIds:["9709-p1-1.7"]}
 ]);
-addTopics("cs","p1","9618","25","s","12","https://paperstreak.com/past/9618_s25_12",[
+addTopics("cs","p1","9618","25","s","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_qp_12.pdf",[
  {question:1,topicIds:["9618-p1-4.1"]},
  {question:2,topicIds:["9618-p1-1.1"]},
  {question:3,topicIds:["9618-p1-7.1"]},
@@ -363,7 +363,7 @@ addTopics("cs","p2","9618","24","s","22","https://pastpapers.papacambridge.com/d
  {question:7,topicIds:["9618-p2-9.1","9618-p2-11.3","9618-p2-12.2"]},
  {question:8,topicIds:["9618-p2-9.2","9618-p2-10.1","9618-p2-10.3","9618-p2-11.1","9618-p2-11.2","9618-p2-11.3","9618-p2-12.2"]}
 ]);
-addTopics("cs","p2","9618","25","s","21","https://paperstreak.com/past/9618_s25_21",[
+addTopics("cs","p2","9618","25","s","21","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9618_s25_qp_21.pdf",[
  {question:1,topicIds:["9618-p2-10.1","9618-p2-9.2","9618-p2-9.1"]},
  {question:2,topicIds:["9618-p2-12.3","9618-p2-11.1"]},
  {question:3,topicIds:["9618-p2-11.1"]},
