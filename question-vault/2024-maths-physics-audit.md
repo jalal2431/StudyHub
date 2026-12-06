@@ -145,3 +145,10 @@ Scope: 9709 Mathematics P1/P4, followed by 9702 Physics P1/P2/P3. Do not duplica
 
 ### Existing 9709/42 M/J/24
 - Existing seven question mappings were retained; the PaperStreak landing-page source was replaced with the exact direct QP PDF. No duplicate question IDs were created.
+
+
+## 9709 Maths P4 F/M + M/J merge update — 6 December 2026
+
+- PR #40 merged as `b4d49521a0a97e1563bc4d18679709e28d743581`; Useful Tools run `47587071317` passed all 16 steps.
+- Added seven questions each for /42 F/M, /41 M/J and /43 M/J 2024. Existing /42 M/J retained and re-sourced.
+- Current totals: 1,345 overall — Maths 273, Physics 560, CS 512.
