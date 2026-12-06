@@ -3413,3 +3413,44 @@ Continue with 2025 CS 9618 AS P1/P2:
 5. Update tests, source audit and progress ledger in a reviewable PR.
 
 The cross-year external inventory check remains open for all requested subjects/years. The 2020–2026 Maths/Physics result currently certifies endpoints for 252 catalogue-listed components only, not exhaustive variant inventory.
+
+
+# Current audit checkpoint — 7 December 2026 (2025 CS source endpoints complete; PR pending)
+
+The following 2025 CS endpoint work is on branch `audit/2025-cs-source-endpoint-reconciliation`. It must not be described as merged or live until PR validation, merge and GitHub Pages deployment have all succeeded.
+
+## 2025 Computer Science 9618 AS P1/P2 — source-endpoint audit complete
+
+- Cambridge official June 2025 and November 2025 grade-threshold tables list P1 /11,/12,/13 and P2 /21,/22,/23 in each session; all six have a 75-mark maximum.
+- All twelve catalogue QP/MS pairs were checked; their component and session identities match.
+- All twelve QPs were inspected through their final numbered question, and all twelve matching MS endings reach the same final question.
+- All six Paper 2 inserts were verified. Five were opened from their PapaCambridge PDF URLs. O/N/25 /23 was opened as a four-page alternate PDF copy because the direct PapaCambridge document viewer did not load it; its cover/footer identify 9618/23/INSERT/O/N/25. The catalogue URL has not been changed.
+- May/June final questions and mapped counts: P1 /11 Q8 (8), /12 Q7 (7), /13 Q7 (7); P2 /21 Q7 (7), /22 Q7 (7), /23 Q7 (7). Total 43.
+- October/November final questions and mapped counts: P1 /11 Q10 (10), /12 Q11 (11), /13 Q8 (8); P2 /21 Q8 (8), /22 Q8 (8), /23 Q8 (8). Total 53.
+- **2025 total: 12 components, 96 references.** Each mapped sequence is continuous Q1–Qn, has topic-level IDs and points to the exact QP URL.
+- No mapping data changes were required.
+- Detailed evidence: `question-vault/2025-cs-source-endpoint-audit.md`.
+- Historical year audit reconciled: `question-vault/2025-audit.md`.
+- Added permanent tests for 96 references / 12 distinct components and session totals 43 + 53.
+
+## Expected map totals (unchanged)
+
+- Global topical map: **3,611** references (Maths 805, Physics 2,247, CS 559).
+- Requested current-syllabus scope: **3,574** (Maths/Physics 3,052 + CS 9618 2021–2026 522).
+- 2025 CS currently has 96 references; this audit changes no question data.
+
+## Current branch files
+
+- `question-vault/2025-cs-source-endpoint-audit.md`: new 12-component QP/MS/insert crosswalk.
+- `question-vault/2025-audit.md`: final CS source-endpoint reconciliation appended.
+- `useful-tools/topical-navigator/topical-map-tests.js`: 2025 aggregate/session/component assertions.
+- This master progress ledger.
+
+PR, CI and deployment are pending. Do not describe the audit doc/test changes as merged or live until they pass.
+
+## Next focused work after PR #93
+
+1. Perform the all-year external component-inventory reconciliation for Computer Science 9618 2021–2026. The 2021–2025 endpoint checks now cover every catalogue-listed CS component; 2026 M/J is separately endpoint checked. Still independently verify that no released session or variant is absent.
+2. Recheck O/N/26 availability only if actual 2026 QP/MS files are published; do not add placeholders.
+3. Turn to the Maths/Physics all-variant catalogue inventory audit. The 252/252 endpoint claim covers catalogue-listed papers only. Verify session/variant availability independently, investigate missing-looking identifiers (including 2026 Physics P3 /36), and only then report inventory completeness.
+4. Preserve current exact scope and keep A2 components out of the navigator until the AS audit has been independently reviewed.

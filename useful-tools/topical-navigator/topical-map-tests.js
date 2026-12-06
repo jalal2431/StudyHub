@@ -314,6 +314,14 @@ assert.ok(csON23.find(r=>r.question==="3").topicIds.includes("9618-p2-10.4"),"CS
 assert.ok(csON23.find(r=>r.question==="6").topicIds.includes("9618-p2-12.3"),"CS P2 /23 O/N Q6 covers test planning");
 assert.ok(csON23.find(r=>r.question==="8").topicIds.includes("9618-p2-10.1"),"CS P2 /23 O/N Q8 covers records and data types");
 
+const cs2025AS=map.filter(r=>r.subject==="cs"&&r.code==="9618"&&r.year==="25"&&["p1","p2"].includes(r.paperId));
+assert.equal(cs2025AS.length,96,"all twelve 2025 current-syllabus CS P1/P2 components total 96 question references");
+assert.equal(new Set(cs2025AS.map(r=>[r.session,r.paperId,r.component].join("/"))).size,12,"2025 CS P1/P2 endpoint audit covers six components in both M/J and O/N sessions");
+const cs2025MJA=cs2025AS.filter(r=>r.session==="s");
+const cs2025ONA=cs2025AS.filter(r=>r.session==="w");
+assert.equal(cs2025MJA.length,43,"2025 M/J CS P1/P2 totals 43 question references");
+assert.equal(cs2025ONA.length,53,"2025 O/N CS P1/P2 totals 53 question references");
+
 
 const csMJ24P2V21=map.filter(r=>r.subject==="cs"&&r.paperId==="p2"&&r.year==="24"&&r.session==="s"&&r.component==="21");
 assert.equal(csMJ24P2V21.length,8,"9618/21/M/J/24 has eight mapped questions");
