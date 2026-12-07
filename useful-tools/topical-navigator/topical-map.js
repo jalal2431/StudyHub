@@ -2404,17 +2404,17 @@ addTopics("maths","p4","9709","21","s","43","https://pastpapers.papacambridge.co
 addTopics("physics","p1-p2","9702","21","s","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_qp_11.pdf",[
  {question:1,topicIds:["9702-as-1.1"]},{question:2,topicIds:["9702-as-1.2"]},{question:3,topicIds:["9702-as-1.4"]},{question:4,topicIds:["9702-as-1.5"]},{question:5,topicIds:["9702-as-1.3"]},
  {question:6,topicIds:["9702-as-2.1"]},{question:7,topicIds:["9702-as-2.1"]},{question:8,topicIds:["9702-as-3.1"]},{question:9,topicIds:["9702-as-3.1"]},{question:10,topicIds:["9702-as-3.3"]},
- {question:11,topicIds:["9702-as-4.4"]},{question:12,topicIds:["9702-as-4.1"]},{question:13,topicIds:["9702-as-4.1"]},{question:14,topicIds:["9702-as-4.3"]},{question:15,topicIds:["9702-as-5.1"]},
- {question:16,topicIds:["9702-as-5.3"]},{question:17,topicIds:["9702-as-5.1"]},{question:18,topicIds:["9702-as-5.4"]},{question:19,topicIds:["9702-as-6.1"]},{question:20,topicIds:["9702-as-6.2"]},
- {question:21,topicIds:["9702-as-7.1"]},{question:22,topicIds:["9702-as-7.2"]},{question:23,topicIds:["9702-as-7.1"]},{question:24,topicIds:["9702-as-7.3"]},{question:25,topicIds:["9702-as-7.4"]},
- {question:26,topicIds:["9702-as-8.1"]},{question:27,topicIds:["9702-as-8.2"]},{question:28,topicIds:["9702-as-8.3"]},{question:29,topicIds:["9702-as-8.4"]},{question:30,topicIds:["9702-as-3.1"]},
- {question:31,topicIds:["9702-as-3.1"]},{question:32,topicIds:["9702-as-9.1"]},{question:33,topicIds:["9702-as-9.1"]},{question:34,topicIds:["9702-as-9.3"]},{question:35,topicIds:["9702-as-10.1"]},
+ {question:11,topicIds:["9702-as-4.4","9702-as-9.4","9702-as-9.5"]},{question:12,topicIds:["9702-as-4.1"]},{question:13,topicIds:["9702-as-4.1"]},{question:14,topicIds:["9702-as-4.3"]},{question:15,topicIds:["9702-as-5.1"]},
+ {question:16,topicIds:["9702-as-5.3"]},{question:17,topicIds:["9702-as-5.1"]},{question:18,topicIds:["9702-as-5.4"]},{question:19,topicIds:["9702-as-6.2"]},{question:20,topicIds:["9702-as-6.2"]},
+ {question:21,topicIds:["9702-as-7.1"]},{question:22,topicIds:["9702-as-7.2"]},{question:23,topicIds:["9702-as-8.1"]},{question:24,topicIds:["9702-as-7.3"]},{question:25,topicIds:["9702-as-7.4"]},
+ {question:26,topicIds:["9702-as-8.1"]},{question:27,topicIds:["9702-as-8.2"]},{question:28,topicIds:["9702-as-8.3"]},{question:29,topicIds:["9702-as-8.4"]},{question:30,topicIds:["9702-as-3.1","9702-as-9.4"]},
+ {question:31,topicIds:["9702-as-4.4","9702-as-9.4","9702-as-9.5"]},{question:32,topicIds:["9702-as-9.1"]},{question:33,topicIds:["9702-as-9.1","9702-as-9.2"]},{question:34,topicIds:["9702-as-9.3"]},{question:35,topicIds:["9702-as-10.1"]},
  {question:36,topicIds:["9702-as-10.2"]},{question:37,topicIds:["9702-as-10.2"]},{question:38,topicIds:["9702-as-10.3"]},{question:39,topicIds:["9702-as-11.1"]},{question:40,topicIds:["9702-as-11.2"]}
 ]);
 addTopics("physics","p1-p2","9702","21","s","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_qp_12.pdf",[
  {question:1,topicIds:["9702-as-1.1"]},{question:2,topicIds:["9702-as-1.2"]},{question:3,topicIds:["9702-as-1.4"]},{question:4,topicIds:["9702-as-1.5"]},{question:5,topicIds:["9702-as-1.3"]},
  {question:6,topicIds:["9702-as-2.1"]},{question:7,topicIds:["9702-as-2.1"]},{question:8,topicIds:["9702-as-3.1"]},{question:9,topicIds:["9702-as-3.2"]},{question:10,topicIds:["9702-as-3.3"]},
- {question:11,topicIds:["9702-as-4.4"]},{question:12,topicIds:["9702-as-4.1"]},{question:13,topicIds:["9702-as-4.2"]},{question:14,topicIds:["9702-as-4.3"]},{question:15,topicIds:["9702-as-5.1"]},
+ {question:11,topicIds:["9702-as-9.4","9702-as-9.5"]},{question:12,topicIds:["9702-as-4.1"]},{question:13,topicIds:["9702-as-4.2"]},{question:14,topicIds:["9702-as-4.3"]},{question:15,topicIds:["9702-as-5.1"]},
  {question:16,topicIds:["9702-as-5.3"]},{question:17,topicIds:["9702-as-5.3"]},{question:18,topicIds:["9702-as-5.4"]},{question:19,topicIds:["9702-as-6.1"]},{question:20,topicIds:["9702-as-6.2"]},
  {question:21,topicIds:["9702-as-7.1"]},{question:22,topicIds:["9702-as-7.2"]},{question:23,topicIds:["9702-as-7.1"]},{question:24,topicIds:["9702-as-7.3"]},{question:25,topicIds:["9702-as-7.4"]},
  {question:26,topicIds:["9702-as-8.1"]},{question:27,topicIds:["9702-as-8.2"]},{question:28,topicIds:["9702-as-8.3"]},{question:29,topicIds:["9702-as-8.4"]},{question:30,topicIds:["9702-as-9.5"]},
@@ -2425,11 +2425,11 @@ addTopics("physics","p1-p2","9702","21","s","13","https://pastpapers.papacambrid
  {question:1,topicIds:["9702-as-1.1"]},{question:2,topicIds:["9702-as-1.2"]},{question:3,topicIds:["9702-as-1.4"]},{question:4,topicIds:["9702-as-1.5"]},{question:5,topicIds:["9702-as-1.3"]},
  {question:6,topicIds:["9702-as-2.1"]},{question:7,topicIds:["9702-as-2.1"]},{question:8,topicIds:["9702-as-3.1"]},{question:9,topicIds:["9702-as-3.2"]},{question:10,topicIds:["9702-as-3.3"]},
  {question:11,topicIds:["9702-as-4.4"]},{question:12,topicIds:["9702-as-4.1"]},{question:13,topicIds:["9702-as-4.1"]},{question:14,topicIds:["9702-as-4.1"]},{question:15,topicIds:["9702-as-4.3"]},
- {question:16,topicIds:["9702-as-5.2"]},{question:17,topicIds:["9702-as-5.3"]},{question:18,topicIds:["9702-as-5.1"]},{question:19,topicIds:["9702-as-5.4"]},{question:20,topicIds:["9702-as-6.1"]},
+ {question:16,topicIds:["9702-as-6.2"]},{question:17,topicIds:["9702-as-5.3"]},{question:18,topicIds:["9702-as-5.1"]},{question:19,topicIds:["9702-as-5.4"]},{question:20,topicIds:["9702-as-6.1"]},
  {question:21,topicIds:["9702-as-6.2"]},{question:22,topicIds:["9702-as-7.1"]},{question:23,topicIds:["9702-as-7.1"]},{question:24,topicIds:["9702-as-7.1"]},{question:25,topicIds:["9702-as-7.3"]},
  {question:26,topicIds:["9702-as-7.4"]},{question:27,topicIds:["9702-as-8.1"]},{question:28,topicIds:["9702-as-8.2"]},{question:29,topicIds:["9702-as-8.3"]},{question:30,topicIds:["9702-as-8.4"]},
- {question:31,topicIds:["9702-as-9.4"]},{question:32,topicIds:["9702-as-9.5"]},{question:33,topicIds:["9702-as-9.1"]},{question:34,topicIds:["9702-as-10.1"]},{question:35,topicIds:["9702-as-10.2"]},
- {question:36,topicIds:["9702-as-10.1"]},{question:37,topicIds:["9702-as-10.2"]},{question:38,topicIds:["9702-as-10.3"]},{question:39,topicIds:["9702-as-3.3"]},{question:40,topicIds:["9702-as-11.2"]}
+ {question:31,topicIds:["9702-as-9.4","9702-as-9.5"]},{question:32,topicIds:["9702-as-9.5"]},{question:33,topicIds:["9702-as-9.1"]},{question:34,topicIds:["9702-as-10.1"]},{question:35,topicIds:["9702-as-10.2"]},
+ {question:36,topicIds:["9702-as-10.1"]},{question:37,topicIds:["9702-as-10.2"]},{question:38,topicIds:["9702-as-10.3"]},{question:39,topicIds:["9702-as-3.3","9702-as-11.1"]},{question:40,topicIds:["9702-as-11.2"]}
 ]);
 
 const physicsP2MJ21TopicSets={
