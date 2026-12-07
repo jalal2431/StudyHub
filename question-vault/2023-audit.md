@@ -172,3 +172,8 @@ The 2023 question-level review has completed **28/39 components**: all five F/M 
 ## Question-level follow-up — 7 December 2026 (updated)
 
 The 2023 question-level review has completed **34/39 components**: all five F/M components, all 17 M/J components, and 12/17 O/N components. O/N now includes Maths P1/P4 (six), Physics P1 (three) and Physics P2 (three). The Physics P2 batch reviewed all 22 questions across 9702/21,/22,/23 and corrected chapter coverage in /21 Q1,Q2,Q3,Q5,Q6; /22 Q1,Q2,Q3,Q6; /23 Q3,Q6,Q7. Exact ordered question/chapter assertions cover all 22 entries and direct QP URLs. See [2023 question-level verification](2023-question-level-verification.md). Only O/N Physics P3 (five variants) remains. This does not change the 39-component external inventory or 480-reference totals.
+
+
+## Final question-level closure — 7 December 2026
+
+The 2023 question-level review is now **39/39 components complete**: F/M 5/5, M/J 17/17 and O/N 17/17. The final batch reviewed all five O/N Physics P3 variants (/31,/33,/34,/35,/36), covering ten practical tasks. Their distinct experimental contexts were checked against the Cambridge QPs and matching mark schemes; exact assertions cover both practical tasks, their skill arrays and direct QP sources. Together with the completed Maths P1/P4, Physics P1 and Physics P2 reviews, every requested 2023 AS component has been checked at question/task level. See [2023 question-level verification](2023-question-level-verification.md). The external component inventory remains 39 components / 480 mapped references.
