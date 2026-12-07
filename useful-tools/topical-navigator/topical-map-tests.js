@@ -1618,6 +1618,34 @@ assert.deepEqual(fm23PhysicsP1.map(r=>r.chapterIds),fm23PhysicsChapters.map(n=>[
 assert.ok(fm23PhysicsP1.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m23_qp_12.pdf"),"9702/12/F/M/23 has exact direct QP source and chapter-level mapping");
 
 
+// Compare normalized, sorted key strings so the assertion reports exact inventory differences.
+const expected2020ASKeys=["maths/9709/m/12","maths/9709/m/42","physics/9702/m/12","physics/9702/m/22","physics/9702/m/33","maths/9709/w/11","maths/9709/w/12","maths/9709/w/13","maths/9709/w/41","maths/9709/w/42","maths/9709/w/43","physics/9702/w/11","physics/9702/w/12","physics/9702/w/13","physics/9702/w/21","physics/9702/w/22","physics/9702/w/23","physics/9702/w/31","physics/9702/w/33","physics/9702/w/34","physics/9702/w/35","physics/9702/w/36"].sort();
+const inScope2020Catalogue=papers.filter(p=>p.year==="20"&&(
+ (p.subject==="maths"&&((p.session==="m"&&["12","42"].includes(p.component))||(p.session==="w"&&["11","12","13","41","42","43"].includes(p.component))))||
+ (p.subject==="physics"&&((p.session==="m"&&["12","22","33"].includes(p.component))||(p.session==="w"&&["11","12","13","21","22","23","31","33","34","35","36"].includes(p.component))))
+));
+const actual2020CatalogueKeys=inScope2020Catalogue.map(p=>[p.subject,p.code,p.session,p.component].join("/")).sort();
+assert.equal(actual2020CatalogueKeys.join("|"),expected2020ASKeys.join("|"),"2020 catalogue exactly matches the 22 official in-scope AS components; cancelled June session and unrelated papers are excluded");
+assert.ok(inScope2020Catalogue.every(p=>typeof p.qp==="string"&&p.qp.includes("970")&&typeof p.ms==="string"&&p.ms.includes("970")),"all 22 official 2020 AS catalogue components have both QP and matching MS URLs");
+const inScope2020Map=map.filter(r=>r.year==="20"&&(
+ (r.subject==="maths"&&((r.session==="m"&&["12","42"].includes(r.component))||(r.session==="w"&&["11","12","13","41","42","43"].includes(r.component))))||
+ (r.subject==="physics"&&((r.session==="m"&&["12","22","33"].includes(r.component))||(r.session==="w"&&["11","12","13","21","22","23","31","33","34","35","36"].includes(r.component))))
+));
+const actual2020MapKeys=[...new Set(inScope2020Map.map(r=>[r.subject,r.code,r.session,r.component].join("/")))].sort();
+assert.equal(actual2020MapKeys.join("|"),expected2020ASKeys.join("|"),"2020 topical map exactly matches all 22 official in-scope AS components");
+assert.equal(inScope2020Map.length,276,"2020 AS map contains 276 question/task references across all official F/M and O/N components");
+assert.equal(inScope2020Map.filter(r=>r.session==="m").length,68,"2020 F/M AS map contains 68 references");
+assert.equal(inScope2020Map.filter(r=>r.session==="w").length,208,"2020 O/N AS map contains 208 references");
+assert.equal(inScope2020Map.filter(r=>r.session==="s").length,0,"cancelled M/J/20 has no official-exam AS question references");
+for(const p of inScope2020Catalogue){
+ const key=[p.subject,p.code,p.session,p.component].join("/");
+ const rows=inScope2020Map.filter(r=>[r.subject,r.code,r.session,r.component].join("/")===key);
+ assert.ok(rows.length>0,key+" has mapped question/task references");
+ const qs=rows.map(r=>Number(r.question)).sort((a,b)=>a-b);
+ assert.equal(new Set(qs).size,qs.length,key+" has no duplicate question/task numbers");
+ assert.deepEqual(qs,Array.from({length:qs.length},(_,i)=>i+1),key+" has continuous question/task numbering");
+}
+
 const scopedASCatalogue=papers.filter(p=>Number(p.year)>=20&&Number(p.year)<=26&&(
  (p.subject==="maths"&&["11","12","13","15","41","42","43","45"].includes(p.component))||
  (p.subject==="physics"&&["11","12","13","14","21","22","23","24","31","32","33","34","35","36","37","38"].includes(p.component))

@@ -3782,3 +3782,44 @@ This checkpoint is on branch `audit/2021-external-as-inventory-reconciliation`. 
 ## Next focused batch
 
 Continue external inventory reconciliation for **2020** only, for 9709 P1/P4 and 9702 P1/P2/P3. June 2020 was cancelled; do not add it as an official sitting. Check any other official 2020 examination session from Cambridge's own grade-threshold tables before changing catalogue or map records, and keep any practice-only papers clearly separated from released examination material.
+
+
+# 2020 external AS component inventory reconciled — 7 December 2026
+
+## Official inventory cross-check — complete
+
+- Compared Cambridge's February/March and October/November 2020 9709 Mathematics and 9702 Physics grade-threshold component tables with StudyHub's catalogue and topical map.
+- Cambridge cancelled the May/June 2020 international examination series in every country. It is excluded from the official-paper inventory; no official M/J/20 components or placeholders are added.
+- Expected requested-AS inventory: **5 F/M + 17 O/N = 22 components**.
+- F/M/20: Maths 9709 /12 and /42; Physics 9702 /12, /22 and /33.
+- O/N/20: Maths 9709 P1 /11,/12,/13 and P4 /41,/42,/43; Physics 9702 P1 /11,/12,/13, P2 /21,/22,/23 and P3 /31,/33,/34,/35,/36.
+- Catalogue: all **22/22** expected entries have both QP and matching MS URLs; no extra or missing in-scope component.
+- Topical map: exact same **22/22** component keys; no map-only keys or catalogue/map set differences.
+- Mapped references: **68 F/M + 208 O/N = 276** (Maths 75; Physics 201).
+- The O/N Physics P3 set is /31,/33,/34,/35,/36. Do not add /32; it is not listed in the November 2020 threshold table. The F/M practical is /33.
+- Dedicated evidence: `question-vault/2020-external-component-inventory-audit.md`.
+- Matrix updated: `question-vault/2020-2026-as-component-matrix.md`.
+- Regression tests assert the exact 22-key catalogue and map inventories, both QP/MS URLs for every catalogue row, the 276 total, 68/208 session totals, no cancelled M/J references, and continuous question/task numbering.
+- Existing year-specific mapping tests continue to verify the per-component question counts and direct QP sources. This inventory audit does not claim that sequential numbering alone proves endpoint correctness.
+
+## Aggregate project totals unchanged
+
+- Global map: **3,678** references (Maths 823; Physics 2,296; CS 559).
+- Requested current-syllabus total: **3,641** (Maths/Physics 3,119 + CS 9618 522).
+- 2020 requested Maths/Physics inventory: **22 components / 276 references**.
+- No catalogue or question-map records were added or removed in this external-inventory pass.
+
+## Files changed
+
+- `question-vault/2020-external-component-inventory-audit.md`: official session/component crosswalk and QP/MS source-pair register.
+- `question-vault/2020-2026-as-component-matrix.md`: final year inventory result and completion status.
+- `useful-tools/topical-navigator/topical-map-tests.js`: exact 2020 catalogue/map inventory and session-total regression guards.
+- This master progress ledger.
+
+## Overall external inventory status
+
+The requested 2020–2026 AS external component inventory comparison is now complete: 2020 (22), 2021 (39), 2022 (39), 2023 (39), 2024 (39), 2025 (51), and 2026 released F/M + M/J (28). These counts total **257 components**. The 2026 O/N/26 QP/MS files were not yet released at the time of this checkpoint and are not represented by placeholders. The all-years inventory result does not change the distinction between official component inventory, QP/MS endpoint checks, and question-level content verification.
+
+## Next focused work
+
+Perform one final cross-year audit of the 2020–2026 matrix and regression assumptions: independently sum the year/session counts, check the 257 component keys against catalogue and topical map, verify no cancelled or unreleased session has leaked into the official inventory, and reconcile the 2026 release boundary. Then record a single consolidated completion report and confirm CI, merge, post-merge regression and GitHub Pages deployment.
