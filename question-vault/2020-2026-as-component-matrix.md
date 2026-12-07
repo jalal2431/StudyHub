@@ -595,3 +595,8 @@ The 9702/35/M/J/25 QP/MS confirms that Q2 includes practical skill 1.4: candidat
 ## O/N 2025 Maths P1 completion
 
 All four O/N/25 Maths P1 variants (/11,/12,/13,/15) are reviewed: **43 questions**. Corrected /15 Q4 to include trigonometry (1.5) as well as circular measure (1.4), supported by the published MS's use of the sine area formula for the rhombus. Exact ordered assertions cover all questions. Overall 2025 question-level progress is **26/51 components and 315/609 references**; O/N is **4/23 components and 43/269 references**. See question-vault/2025-question-level-verification.md.
+
+
+## O/N 2025 Maths P4 completion
+
+All four O/N/25 Mechanics variants (/41,/42,/43,/45) are reviewed: **28 questions**. Expanded /42 Q3 and Q7 with kinematics (4.2), /45 Q3 with forces and equilibrium (4.1), and /45 Q5 with kinematics (4.2), based on the methods shown in the published MS. Exact ordered assertions cover all questions. Overall 2025 question-level progress is **30/51 components and 343/609 references**; O/N is **8/23 components and 71/269 references**. See question-vault/2025-question-level-verification.md.
