@@ -549,3 +549,8 @@ All three M/J 2025 Maths P1 variants are now reviewed: /11 (10 questions), /12 (
 ## 2025 M/J Maths P1 and P4 progress
 
 All three M/J 2025 Maths P1 variants (32 questions) and all three Maths P4 variants (21 questions) are now reviewed: **6/17 components and 53 references**. P4 corrections: /41 Q1,Q4,Q5,Q6; /42 Q2,Q5; /43 Q1,Q2,Q5,Q6. Exact ordered assertions cover every P1/P4 question. Overall 2025 progress is **11/51 components and 120/609 references**. See `question-vault/2025-question-level-verification.md`.
+
+
+## 2025 M/J Maths and Physics P1/P4 progress
+
+M/J 2025 now has all Maths P1/P4 variants reviewed (53 questions) and all three Physics P1 variants reviewed (120 MCQs): **9/17 components and 173 references**. Physics P1 corrections: /11 Q19; /12 Q3,Q7,Q10,Q13,Q24; /13 Q11. Exact ordered assertions cover every question across all nine completed components. Overall 2025 progress is **14/51 components and 240/609 references**. See `question-vault/2025-question-level-verification.md`.
