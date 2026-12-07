@@ -4309,3 +4309,13 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Added exact ordered chapter-array assertions for all 40 questions, complete sequential numbering, chapter-level classification and direct QP source.
 - Full question-by-question mapping and QP/MS/syllabus links: `question-vault/2025-question-level-verification.md`.
 - 2025 progress: **3/51 components and 58/609 references**. F/M: **3/5 components and 58/67 references**. Remaining F/M components: Physics P2 /22 and Physics P3 /33.
+
+
+## F/M 2025 Physics P2 /22 question-level review — 8 December 2026
+
+- Reviewed all seven structured questions in 9702/22/F/M/25 against the Cambridge QP and matching published MS.
+- Corrected Q4 to chapters 7+8 (wave equation/wavelength and stationary-wave superposition); corrected Q7 to chapters 3+11 (momentum conservation and particle physics).
+- Q1 (1+4), Q2 (4), Q3 (2+3+5), Q5 (7) and Q6 (9) were checked and retained.
+- Added exact ordered chapter-array assertions for all seven questions, complete numbering, chapter-level classification and exact direct QP source.
+- Full question-by-question mapping and QP/MS/syllabus links: `question-vault/2025-question-level-verification.md`.
+- 2025 progress: **4/51 components and 65/609 references**. F/M: **4/5 components and 65/67 references**. Only F/M Physics P3 /33 (two practical tasks) remains.
