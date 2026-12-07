@@ -861,3 +861,12 @@ All six P2 insert identities are verified. The O/N/25 /23 insert's PapaCambridge
 No topical-map records needed to be added or removed. The per-component assertions already verify counts, continuous question numbers, topic mapping and exact QP sources. A new year-level test now asserts 96 references across 12 distinct session/paper/component keys.
 
 See [the dedicated 2025 CS source-endpoint audit](2025-cs-source-endpoint-audit.md) for the full QP/MS/insert crosswalk and source-access note.
+
+
+## External component inventory reconciliation — 7 December 2026
+
+The 2025 external inventory has now been compared with Cambridge's official March, June and November grade-threshold tables for 9709 Mathematics and 9702 Physics. The expected requested-AS inventory is five F/M components, 23 M/J components and 23 O/N components: **51 total**. All 51 have QP/MS catalogue entries and matching map keys, covering **609 references** (67 F/M, 273 M/J, 269 O/N).
+
+Physics P3 is session-specific: Cambridge lists /31,/32,/33,/34,/35,/37,/38 for June, and /31,/33,/34,/35,/36,/37,/38 for November. The StudyHub catalogue and map mirror those distinct lists exactly. Do not omit November /36 or add June /36; do not carry June /32 into November.
+
+Detailed official sources, expected component lists and reconciliation counts are in [the 2025 external component inventory audit](2025-external-component-inventory-audit.md). Existing QP/MS final-question checks remain recorded in the 2020–2026 component matrix; this external-inventory pass required no catalogue or map data edits.
