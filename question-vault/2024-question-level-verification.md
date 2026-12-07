@@ -425,3 +425,38 @@ All other topic assignments were checked and retained.
 Exact ordered topic-array assertions now cover all 10 questions, sequential numbering, topic-level classification and the direct QP source URL. The /13 variant and all three P4 variants remain pending.
 
 2024 progress: **30/39 components and 432/475 references** (F/M 5/5, M/J 17/17, O/N Physics P1 3/3, Physics P2 3/3 and Maths P1 /11,/12 2/3).
+
+
+## O/N 2024 Maths P1 /13 question-level review — 7 December 2026
+
+Reviewed all 11 questions in Cambridge 9709/13/O/N/24 against the question paper and matching published mark scheme. Two topic assignments were expanded after checking the actual mathematical steps required:
+
+- **Q8:** topics 1.1 + 1.2 (Quadratics; Functions). Completing the square identifies the quadratic's vertex/restricted domain, then the question uses the inverse function and composition.
+- **Q9:** topics 1.1 + 1.2 + 1.8 (Quadratics; Functions; Integration). The curve intersections require solving the resulting quadratic factor, and the shaded area requires integration between the two functions.
+
+All other topic assignments were checked and retained.
+
+### Ordered question-to-topic mapping
+
+| Question | P1 topic | Coverage checked |
+|---|---|---|
+| Q1 | 1.6 — Series | Arithmetic progression and nth term |
+| Q2 | 1.5 — Trigonometry | Exact trigonometric equation |
+| Q3 | 1.6 — Series | Binomial expansion and coefficients |
+| Q4 | 1.5 — Trigonometry | Trigonometric equation using a quadratic substitution |
+| Q5 | 1.2 — Functions | Graph transformations and function notation |
+| Q6 | 1.6 — Series | Convergent geometric progression and sum to infinity |
+| Q7 | 1.4 — Circular measure | Sector area and perimeter of a composite plate |
+| Q8 | 1.1 + 1.2 — Quadratics; Functions | Completing the square, inverse function and composition |
+| Q9 | 1.1 + 1.2 + 1.8 — Quadratics; Functions; Integration | Curve intersections and area between two curves |
+| Q10 | 1.3 — Coordinate geometry | Circle through two points, centre and equation |
+| Q11 | 1.7 — Differentiation | First and second derivatives, stationary point and nature |
+
+### Source pair
+
+- [9709/13 October/November 2024 question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_qp_13.pdf)
+- [9709/13 October/November 2024 published mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_ms_13.pdf)
+
+Exact ordered topic-array assertions now cover all 11 questions, sequential numbering, topic-level classification and the direct QP source URL. With /11 and /12 already reviewed, **all three O/N/24 Maths P1 variants are now question-level reviewed: 32/32 questions**.
+
+2024 progress: **31/39 components and 443/475 references**. O/N 2024 now has Physics P1 three variants, Physics P2 three variants and Maths P1 three variants complete; Maths P4 and Physics P3 remain pending.
