@@ -63,9 +63,9 @@ addChapterTopics("23","w","23","https://pastpapers.papacambridge.com/directories
 ]);
 // 2024
 // 2024 Physics Paper 2 variants: exact direct question-paper URLs, matching the existing chapter assignments.
-addChapterTopics("24","s","21","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_21.pdf",[[1,3],[2],[3],[6],[7,8],[9,10],[11]]);
-addChapterTopics("24","s","22","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_22.pdf",[[1,5,7],[2,3],[9],[5,6],[9,10],[7,8],[11]]);
-addChapterTopics("24","s","23","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_23.pdf",[[1,3,4],[2,5],[6],[7,8],[10],[11]]);
+addChapterTopics("24","s","21","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_21.pdf",[[1,3,4],[2],[2,3],[6],[7,8],[9,10],[11]]);
+addChapterTopics("24","s","22","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_22.pdf",[[1,5,7],[2,3],[5,6,9],[4,5,6],[9,10],[7,8],[11]]);
+addChapterTopics("24","s","23","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_23.pdf",[[1,3,4],[2,5],[5,6],[7,8],[9,10],[11]]);
 addChapterTopics("24","w","21","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_21.pdf",[[1,4],[2,3,5],[5],[6],[11],[8],[10]]);
 addChapterTopics("24","w","22","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_22.pdf",[[1,3,4],[2,3],[4,6],[7,8],[9,10],[3,11]]);
 addChapterTopics("24","w","23","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_23.pdf",[[2],[3,5],[4],[6],[7,8],[9,10],[11]]);
@@ -83,7 +83,7 @@ add("2025","w","12","oct-nov",[[4],[1],[1],[1],[2],[2],[2],[4],[3],[3],[3],[3],[
 add("2024","s","12","may-june",[[1],[1],[3],[2],[2],[2],[3],[3],[3],[3],[4],[4],[4],[5],[5],[5],[5],[6],[6],[6],[7],[8],[8],[7],[7],[8],[8],[8],[9],[10],[9],[9],[9],[10],[10],[10],[11],[11],[11],[11]],"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_12.pdf");
 
 
-add("2024","m","22","feb-march",[[1,5],[2,3,4],[6],[3,11],[7],[8],[9,10],[11]],"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m24_qp_22.pdf");
+add("2024","m","22","feb-march",[[1,5,7],[2,3,4],[6],[3,11],[7],[8],[9,10],[11]],"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m24_qp_22.pdf");
 function addChapterTopics(year,session,component,source,questions){
  questions.forEach(function(chapters,index){
   if(!chapters)return;
