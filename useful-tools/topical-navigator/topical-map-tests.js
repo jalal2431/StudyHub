@@ -1624,14 +1624,14 @@ const inScope2020Catalogue=papers.filter(p=>p.year==="20"&&(
  (p.subject==="physics"&&((p.session==="m"&&["12","22","33"].includes(p.component))||(p.session==="w"&&["11","12","13","21","22","23","31","33","34","35","36"].includes(p.component))))
 ));
 const actual2020CatalogueKeys=inScope2020Catalogue.map(p=>[p.subject,p.code,p.session,p.component].join("/")).sort();
-assert.deepEqual(actual2020CatalogueKeys,expected2020ASKeys,"2020 catalogue exactly matches the 22 official in-scope AS components; cancelled June session and unrelated papers are excluded");
+assert.equal(actual2020CatalogueKeys.join("|"),expected2020ASKeys.join("|"),"2020 catalogue exactly matches the 22 official in-scope AS components; cancelled June session and unrelated papers are excluded");
 assert.ok(inScope2020Catalogue.every(p=>typeof p.qp==="string"&&p.qp.includes("970")&&typeof p.ms==="string"&&p.ms.includes("970")),"all 22 official 2020 AS catalogue components have both QP and matching MS URLs");
 const inScope2020Map=map.filter(r=>r.year==="20"&&(
  (r.subject==="maths"&&((r.session==="m"&&["12","42"].includes(r.component))||(r.session==="w"&&["11","12","13","41","42","43"].includes(r.component))))||
  (r.subject==="physics"&&((r.session==="m"&&["12","22","33"].includes(r.component))||(r.session==="w"&&["11","12","13","21","22","23","31","33","34","35","36"].includes(r.component))))
 ));
 const actual2020MapKeys=[...new Set(inScope2020Map.map(r=>[r.subject,r.code,r.session,r.component].join("/")))].sort();
-assert.deepEqual(actual2020MapKeys,expected2020ASKeys,"2020 topical map exactly matches all 22 official in-scope AS components");
+assert.equal(actual2020MapKeys.join("|"),expected2020ASKeys.join("|"),"2020 topical map exactly matches all 22 official in-scope AS components");
 assert.equal(inScope2020Map.length,276,"2020 AS map contains 276 question/task references across all official F/M and O/N components");
 assert.equal(inScope2020Map.filter(r=>r.session==="m").length,68,"2020 F/M AS map contains 68 references");
 assert.equal(inScope2020Map.filter(r=>r.session==="w").length,208,"2020 O/N AS map contains 208 references");
