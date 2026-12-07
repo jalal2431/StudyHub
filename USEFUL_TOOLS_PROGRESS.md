@@ -4359,3 +4359,23 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Cambridge's /42 published MS notes that all candidates received full marks for Q4 and Q5 due to a series-specific issue and the MS was not used by examiners; the map follows the printed task requirements.
 - Full question-by-question mapping and QP/MS links: `question-vault/2025-question-level-verification.md`.
 - 2025 progress: **11/51 components and 120/609 references**. F/M is 5/5 and 67/67; M/J is 6/17 and 53 references.
+
+
+## M/J 2025 Physics P1 /11,/12,/13 closure — 8 December 2026
+
+- Reviewed all 120 MCQs across 9702/11,/12,/13 against the Cambridge QPs and published MS.
+- Corrections: /11 Q19 adds chapter 3 alongside chapter 5; /12 Q3 adds 1 alongside 4, Q7 adds 2 alongside 3, Q10 and Q13 add 5 alongside 3, Q24 adds 7 alongside 8; /13 Q11 adds 11 alongside 3.
+- Checked and retained all other assignments, including /13 Q19 in chapter 5 for kinetic energy.
+- Added exact ordered chapter-array assertions for all 120 questions, sequential numbering, chapter-level classification and exact direct QP sources.
+- Full final chapter sequences and QP/MS links: `question-vault/2025-question-level-verification.md`.
+- 2025 progress: **14/51 components and 240/609 references**. F/M remains 5/5 and 67/67; M/J is 9/17 and 173 references.
+
+
+## M/J 2025 Physics P2/P3 closure — 8 December 2026
+
+- Reviewed all 22 structured questions across 9702/21,/22,/23 against Cambridge QPs and published MS; retained existing chapter assignments and added exact ordered regression assertions.
+- Reviewed all 10 practical tasks across 9702/31–/35 against Cambridge QPs and published MS.
+- Corrected 9702/33 Q2 by adding practical skill 3.4: the printed question explicitly asks candidates to identify limitations/uncertainties and propose improvements. Other P3 skill arrays were checked and retained.
+- Added exact ordered P2 chapter-array assertions for all 22 questions and P3 skill-array assertions for both tasks in each of five variants, including sequential numbering, mapping level and exact direct QP source.
+- Full mapping rationale and all QP/MS links: `question-vault/2025-question-level-verification.md`.
+- M/J 2025 is now **17/17 components and 205/205 references**. Overall 2025 progress is **22/51 components and 272/609 references**. Next session: O/N 2025.

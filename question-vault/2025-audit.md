@@ -909,3 +909,13 @@ Both remaining M/J Maths P1 variants are now reviewed against their QP/MS pairs:
 ## M/J 2025 Maths P4 /41, /42 and /43 question-level review
 
 All three Mechanics variants are reviewed: 9709/41, /42 and /43, **21 questions total**. Ten mapping corrections were made: /41 Q1,Q4,Q5,Q6; /42 Q2,Q5; /43 Q1,Q2,Q5,Q6. These correct Newton's laws versus momentum tagging and add omitted force-resolution coverage. Exact ordered assertions cover all 21 questions, sequential numbering, topic-level mapping and exact QP sources. Cambridge's /42 MS states that all candidates received full marks for Q4 and Q5 due to a series-specific issue; classifications are based on the printed questions. Full rationale and source pairs are in [2025 question-level verification](2025-question-level-verification.md). M/J progress is **6/17 components and 53 references**; overall 2025 progress is **11/51 and 120/609**.
+
+
+## M/J 2025 Physics P1 /11,/12,/13 question-level review
+
+All three M/J Physics P1 variants are reviewed: **120/120 MCQs**. Corrections: /11 Q19 adds chapter 3 to chapter 5; /12 Q3 adds 1 to 4, Q7 adds 2 to 3, Q10 and Q13 add 5 to 3, Q24 adds 7 to 8; /13 Q11 adds 11 to 3. Exact ordered assertions cover all 120 questions, complete numbering, chapter-level mapping and direct QP sources. Full final chapter sequences and QP/MS links are in [2025 question-level verification](2025-question-level-verification.md). M/J progress is **9/17 components and 173 references**; overall 2025 progress is **14/51 and 240/609**.
+
+
+## M/J 2025 Physics P2 and P3 closure
+
+Physics P2 /21,/22,/23: all **22/22 structured questions** reviewed; current chapter assignments were retained and exact ordered assertions added. Physics P3 /31–/35: all **10/10 practical tasks** reviewed; added skill 3.4 to /33 Q2 because the task explicitly asks for limitations and improvements. Exact assertions cover all P2 questions and both practical tasks in all five P3 variants. Full mappings and Cambridge QP/MS source pairs are in [2025 question-level verification](2025-question-level-verification.md). M/J 2025 is now **17/17 components and 205/205 references**; overall 2025 is **22/51 and 272/609**.

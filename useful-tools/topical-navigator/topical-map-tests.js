@@ -2474,4 +2474,69 @@ for(const [component,expected] of Object.entries(mj25MathsP4Expected)){
 }
 assert.equal(Object.values(mj25MathsP4Expected).reduce((n,rows)=>n+rows.length,0),21,"M/J 2025 Mechanics review covers all 21 questions across /41,/42,/43");
 
+
+/* M/J 2025 Physics P1: exact chapter arrays for all 120 MCQs. */
+const mj25PhysicsP1Expected={
+ "11":[
+  [1],[1],[1],[1],[2],[2],[2],[2],[3],[3],
+  [3],[5],[4],[4],[4],[4],[5],[5],[3,5],[5],
+  [6],[6],[6],[7],[7],[7],[7],[7],[8],[8],
+  [8],[9],[9],[10],[10],[10],[10],[11],[11],[11]
+ ],
+ "12":[
+  [1],[1],[1,4],[1],[7],[2],[2,3],[2],[3],[3,5],
+  [3],[3],[3,5],[4],[4],[4],[4],[5],[5],[5],
+  [6],[6],[6],[7,8],[7],[7],[7],[7],[8],[8],
+  [8],[9],[9],[9],[10],[10],[10],[11],[11],[11]
+ ],
+ "13":[
+  [1],[9],[1],[1],[2],[2],[2],[3],[3],[3],
+  [3,11],[4],[4],[4],[4],[5],[5],[5],[5],[6],
+  [6],[6],[7],[7],[7],[7],[8],[8],[8],[8],
+  [9],[9],[9],[10],[10],[10],[10],[11],[11],[11]
+ ]
+};
+for(const [component,expected] of Object.entries(mj25PhysicsP1Expected)){
+ const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="25"&&r.session==="s"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,40,"9702/"+component+"/M/J/25 has all 40 Physics P1 MCQs mapped");
+ assert.deepEqual(rows.map(r=>Number(r.question)),Array.from({length:40},(_,i)=>i+1),"9702/"+component+"/M/J/25 MCQ numbering is complete and sequential");
+ assert.deepEqual(rows.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1)))),expected,"9702/"+component+"/M/J/25 chapter assignments match the reviewed QP/MS");
+ assert.ok(rows.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_"+component+".pdf"),"9702/"+component+"/M/J/25 uses chapter-level tags and exact direct QP source");
+}
+assert.equal(Object.values(mj25PhysicsP1Expected).reduce((n,rows)=>n+rows.length,0),120,"M/J 2025 Physics P1 review covers all 120 MCQs across /11,/12,/13");
+
+
+/* M/J 2025 Physics P2: exact chapter arrays for all structured questions. */
+const mj25PhysicsP2Expected={
+ "21":[[2,5],[4,6],[5,10],[8],[7],[9,10],[11]],
+ "22":[[1,2,5],[4],[7,8],[3,5],[6],[9,10],[11]],
+ "23":[[2,5],[4,6],[5],[3,5],[7],[8],[9,10],[11]]
+};
+for(const [component,expected] of Object.entries(mj25PhysicsP2Expected)){
+ const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="25"&&r.session==="s"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,expected.length,"9702/"+component+"/M/J/25 has every structured question mapped");
+ assert.deepEqual(rows.map(r=>Number(r.question)),Array.from({length:expected.length},(_,i)=>i+1),"9702/"+component+"/M/J/25 question numbering is complete and sequential");
+ assert.deepEqual(rows.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1)))),expected,"9702/"+component+"/M/J/25 chapter assignments match the reviewed QP/MS");
+ assert.ok(rows.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_"+component+".pdf"),"9702/"+component+"/M/J/25 uses chapter-level tags and exact direct QP source");
+}
+assert.equal(Object.values(mj25PhysicsP2Expected).reduce((n,rows)=>n+rows.length,0),22,"M/J 2025 Physics P2 review covers all 22 structured questions across /21,/22,/23");
+
+
+/* M/J 2025 Physics P3: exact practical-skill arrays for both tasks in all five variants. */
+const mj25PhysicsP3Expected={
+ "31":[["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"],["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]],
+ "32":[["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"],["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]],
+ "33":[["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"],["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]],
+ "34":[["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"],["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]],
+ "35":[["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"],["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]]
+};
+for(const [component,expected] of Object.entries(mj25PhysicsP3Expected)){
+ const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.code==="9702"&&r.year==="25"&&r.session==="s"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,2,"9702/"+component+"/M/J/25 has both practical tasks mapped");
+ assert.deepEqual(rows.map(r=>Number(r.question)),[1,2],"9702/"+component+"/M/J/25 task numbering is complete");
+ assert.deepEqual(rows.map(r=>r.topicIds),expected,"9702/"+component+"/M/J/25 practical-skill assignments match the reviewed QP/MS");
+ assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_"+component+".pdf"),"9702/"+component+"/M/J/25 uses skill-level tags and exact direct QP source");
+}
+assert.equal(Object.values(mj25PhysicsP3Expected).reduce((n,rows)=>n+rows.length,0),10,"M/J 2025 Physics P3 review covers all 10 practical tasks across /31–/35");
+
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
