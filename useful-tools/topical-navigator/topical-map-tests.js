@@ -2146,4 +2146,20 @@ for(const [component,expected] of Object.entries(mj24PhysicsP2Expected)){
 }
 assert.equal(Object.values(mj24PhysicsP2Expected).reduce((n,rows)=>n+rows.length,0),20,"2024 M/J Physics P2 review covers all 20 questions across /21,/22,/23");
 
+
+/* 2024 May/June Physics P1 /11,/12,/13: all 120 MCQs checked against QP/MS pairs. */
+const mj24PhysicsP1Expected={
+ "11":[[1],[1],[1],[2],[1],[1],[2],[2],[3],[3],[4],[3],[3],[4],[4],[4],[5],[5],[7],[5],[6],[6],[6],[7],[7],[8],[7],[7],[7],[8],[9],[9],[10],[10],[10],[10],[11],[11],[11],[11]],
+ "12":[[1],[1],[3],[2],[2],[2],[3],[3],[3],[3,5],[4],[4],[4],[5],[5],[5],[5],[6],[6],[6],[7],[8],[8],[7],[7],[8],[8],[8],[9],[10],[9],[9],[9],[10],[10],[10],[11],[11],[11],[11]],
+ "13":[[1],[1],[1,6],[5],[2],[3],[3],[3],[3],[4],[4],[4],[4],[4],[5],[5],[5],[5],[6],[6],[6],[7],[7],[7],[7],[7],[7],[8],[8],[9],[9],[10],[9],[10],[10],[10],[10],[11],[11],[11]]
+};
+for(const [component,expected] of Object.entries(mj24PhysicsP1Expected)){
+ const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="24"&&r.session==="s"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,40,"9702/"+component+"/M/J/24 P1 has all 40 MCQs mapped");
+ assert.deepEqual(rows.map(r=>Number(r.question)),Array.from({length:40},(_,i)=>i+1),"9702/"+component+"/M/J/24 P1 question numbering is complete and sequential");
+ assert.deepEqual(rows.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1)))),expected,"9702/"+component+"/M/J/24 P1 chapter assignments match the reviewed QP");
+ assert.ok(rows.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_"+component+".pdf"),"9702/"+component+"/M/J/24 P1 uses chapter-level tags and exact direct QP source");
+}
+assert.equal(Object.values(mj24PhysicsP1Expected).reduce((n,rows)=>n+rows.length,0),120,"2024 M/J Physics P1 review covers all 120 MCQs across /11,/12,/13");
+
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
