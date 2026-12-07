@@ -4085,3 +4085,12 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Added exact ordered chapter-array regression assertions for all 23 questions, including complete numbering, exact chapter sets, chapter-level mapping and direct QP URLs.
 - Full findings and all three QP/MS source pairs: `question-vault/2023-question-level-verification.md`.
 - 2023 progress: F/M 5/5 + M/J Physics P2 3/17 = **8/39** components. M/J Maths P1/P4 (six), Physics P1 (three), Physics P3 (five), and all O/N components remain pending. External inventory and 480-reference totals are unchanged.
+
+
+## 2023 May/June Physics P3 question-level review — 7 December 2026
+
+- Completed all five M/J/23 Physics P3 variants: /31,/32,/33,/34,/35, covering 10 practical tasks.
+- Reviewed the distinct experiment contexts in all five QPs. The shared Q1 measurement/table/graph/analysis skill array and Q2 measurement/uncertainty/conclusion/evaluation skill array correctly represent the task structure; no map-array change was needed.
+- Added exact ordered practical-skill assertions for both tasks in every variant, including question numbering, skill arrays, mapping level and direct QP URL.
+- Full task-by-task descriptions and all five QP/MS source pairs: `question-vault/2023-question-level-verification.md`.
+- 2023 progress: F/M 5/5 + M/J Physics P2 3/17 + M/J Physics P3 5/17 = **13/39** components. M/J Maths P1/P4 (six), Physics P1 (three), and all O/N components remain pending. External inventory and 480-reference totals are unchanged.
