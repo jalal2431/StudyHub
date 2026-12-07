@@ -443,16 +443,15 @@ Reviewed all 10 practical tasks across the five variants against their Cambridge
 | 9702/32 | LDR circuit; current against distance graph | Rubber-cord oscillations with two cord lengths | Includes 1.4 and 3.4 |
 | 9702/33 | Electrical circuit; voltage against wire length graph | Oscillating chain of paper clips and modelling-clay masses | Includes 1.4 and 3.4 after correction |
 | 9702/34 | Pendulum period against combined rod lengths | Steel balls falling through water; compare times for two ball diameters | Includes 1.4 and 3.4 |
-| 9702/35 | Magnet oscillation period against displacement | Suspended cardboard sheet; centre of gravity and displacement | Includes 3.4 |
+| 9702/35 | Magnet oscillation period against displacement | Suspended cardboard sheet; centre of gravity and displacement | Includes 1.4 and 3.4 |
 
 All Q1 tasks retain the same ordered skills:
 `1.1, 1.2, 1.3, 1.4, 2.1, 2.2, 2.3, 3.1`.
 
 Final Q2 skills:
-- /31, /32, /33 and /34: `1.1, 1.2, 1.3, 1.4, 2.2, 3.2, 3.3, 3.4`.
-- /35: `1.1, 1.2, 1.3, 2.2, 3.2, 3.3, 3.4`.
+- All five variants /31–/35: `1.1, 1.2, 1.3, 1.4, 2.2, 3.2, 3.3, 3.4`.
 
-**Correction:** 9702/33 Q2 includes skill 1.4 because the task asks candidates to assess data quality using repeated trials and the stated percentage uncertainty, as well as skill 3.4 for identifying limitations and proposing improvements. The earlier test expectation omitted 1.4 and has been corrected; the topical map already contained both skills. Exact ordered practical-skill assertions now cover both tasks in all five variants, task numbering, skill-level classification and direct QP source.
+**Regression follow-up:** The exact QP/MS pairs confirm that Q2 in /33 and /35 also require skill 1.4. In /33, candidates repeat measurements and assess two k values against the stated 15% uncertainty; in /35, candidates estimate uncertainty in y and compare two k values against the stated 20% uncertainty. Both questions also require skill 3.4 for limitations and improvements. The topical map already contained 1.4 and 3.4 in both variants; the stale regression expectations and this summary are now aligned. Exact ordered practical-skill assertions now cover both tasks in all five variants, task numbering, skill-level classification and direct QP source.
 
 ### Cambridge QP/MS source pairs
 
