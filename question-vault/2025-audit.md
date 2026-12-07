@@ -918,7 +918,7 @@ All three M/J Physics P1 variants are reviewed: **120/120 MCQs**. Corrections: /
 
 ## M/J 2025 Physics P2 and P3 closure
 
-Physics P2 /21,/22,/23: all **22/22 structured questions** reviewed; current chapter assignments were retained and exact ordered assertions added. Physics P3 /31–/35: all **10/10 practical tasks** reviewed; added skill 3.4 to /33 Q2 because the task explicitly asks for limitations and improvements. Exact assertions cover all P2 questions and both practical tasks in all five P3 variants. Full mappings and Cambridge QP/MS source pairs are in [2025 question-level verification](2025-question-level-verification.md). M/J 2025 is now **17/17 components and 205/205 references**; overall 2025 is **22/51 and 272/609**.
+Physics P2 /21,/22,/23: all **22/22 structured questions** reviewed; current chapter assignments were retained and exact ordered assertions added. Physics P3 /31–/35: all **10/10 practical tasks** reviewed; added skill 3.4 to /33 Q2 because the task explicitly asks for limitations and improvements. Exact assertions cover all P2 questions and both practical tasks in all five P3 variants. Full mappings and Cambridge QP/MS source pairs are in [2025 question-level verification](2025-question-level-verification.md). M/J 2025 reviewed subset is **17/23 components and 205/273 references**. Six official M/J components remain pending: 9709/15, 9709/45, 9702/14, 9702/24, 9702/37 and 9702/38.; overall 2025 is **22/51 and 272/609**.
 
 
 ## Regression follow-up — F/M 2025 Physics P3 /33 Q2
@@ -939,3 +939,12 @@ All four official O/N/25 Mechanics variants are reviewed against their exact QP/
 ## O/N 2025 Physics P3 /31,/33,/34,/35,/36,/37,/38 question-level review
 
 All seven O/N/25 Physics P3 variants are reviewed: **14 practical tasks**. Q1 in each variant uses the common measurement/table/graph/gradient skill set. Q2 in each variant uses the common measurement/uncertainty/conclusion/evaluation skill set. Corrected Q2 in /33 and /34 to include 3.4 because the published MS explicitly marks both limitations and improvements; 1.4 was already present for uncertainty and data-quality assessment. Exact assertions cover all 14 tasks, task numbering, practical-skill tags and direct QP sources. Full arrays and all QP/MS pairs are in [2025 question-level verification](2025-question-level-verification.md). O/N progress is now **19/23 components and 109/269 references**; combined 2025 progress is **41/51 components and 381/609 references**. Only O/N Physics P1 remains.
+
+
+## O/N 2025 Physics P1 /11,/12,/13,/14 question-level review
+
+All four official O/N/25 Physics P1 variants are reviewed against their exact QP/MS pairs: **160/160 MCQs**. The existing chapter assignments were retained. Exact ordered assertions cover all questions, sequential numbering, chapter-level tags and direct QP sources. Full arrays and all source pairs are in [2025 question-level verification](2025-question-level-verification.md).
+
+## Reconciled 2025 inventory and remaining M/J work — 8 December 2026
+
+The full external inventory is **51 components and 609 references**. F/M is 5/5 (67), M/J is **17/23 (205/273)**, and O/N is **23/23 (269/269)**. Overall question-level progress is **45/51 components and 541/609 references**. Six official M/J components remain pending: 9709/15, 9709/45, 9702/14, 9702/24, 9702/37 and 9702/38. These six M/J components account for the remaining 68 references; they are still in scope and must be reviewed before 2025 is closed.
