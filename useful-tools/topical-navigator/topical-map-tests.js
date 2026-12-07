@@ -832,7 +832,7 @@ assert.equal(physicsMJ25P3V33.length,2,"9702/33/M/J/25 has two mapped practical 
 assert.deepEqual(physicsMJ25P3V33.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2"],"both May/June Paper 3 variant 33 questions are mapped exactly once");
 assert.ok(physicsMJ25P3V33.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_33.pdf"),"May/June Paper 3 variant 33 uses topic-level mapping and exact QP source");
 assert.ok(physicsMJ25P3V33.find(r=>r.question==="1").topicIds.includes("9702-p3-2.3")&&physicsMJ25P3V33.find(r=>r.question==="1").topicIds.includes("9702-p3-3.1"),"May/June Paper 3 variant 33 Q1 includes graph construction and analysis");
-assert.ok(physicsMJ25P3V33.find(r=>r.question==="2").topicIds.includes("9702-p3-3.3")&&!physicsMJ25P3V33.find(r=>r.question==="2").topicIds.includes("9702-p3-3.4"),"May/June Paper 3 variant 33 Q2 includes uncertainty without an unsupported evaluation tag");
+assert.ok(physicsMJ25P3V33.find(r=>r.question==="2").topicIds.includes("9702-p3-3.3")&&physicsMJ25P3V33.find(r=>r.question==="2").topicIds.includes("9702-p3-3.4"),"May/June Paper 3 variant 33 Q2 includes uncertainty and the explicitly requested limitations/improvements evaluation");
 
 const physicsMJ25P3V34=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.year==="25"&&r.session==="s"&&r.component==="34");
 assert.equal(physicsMJ25P3V34.length,2,"9702/34/M/J/25 has two mapped practical questions");
