@@ -4433,3 +4433,13 @@ A post-merge regression run exposed that the F/M /33 Q2 skill array still omitte
 - Added exact ordered regression assertions for all 28 questions, complete numbering, topic-level classification and direct QP sources.
 - Full ordered arrays, correction rationale and all QP/MS pairs are in question-vault/2025-question-level-verification.md.
 - 2025 progress: F/M 5/5 components /67 refs; M/J 17/17 /205; O/N 8/23 /71. Overall **30/51 components and 343/609 references**. Remaining O/N: Physics P1 /11,/12,/13,/14; Physics P2 /21,/22,/23,/24; Physics P3 /31,/33,/34,/35,/36,/37,/38.
+
+
+## O/N 2025 Physics P3 question-level review — 8 December 2026
+
+- Reviewed 9702/31,/33,/34,/35,/36,/37,/38 O/N/25 against their exact QP and matching published MS: **14/14 practical tasks**.
+- Q1 in all variants retains the measurement/table/graph/gradient skill set; Q2 in all variants uses measurement, uncertainty/data quality, conclusion, limitations and improvements.
+- Added skill 3.4 to Q2 for /33 and /34. The published mark schemes explicitly assess limitations in (g)(i) and improvements in (g)(ii); 1.4 was already included for uncertainty/data-quality assessment.
+- Added exact ordered regression assertions for all 14 tasks, complete task numbering, practical-skill tags and exact direct QP sources.
+- Full skill arrays and all seven QP/MS source pairs are in question-vault/2025-question-level-verification.md.
+- 2025 progress: F/M 5/5 /67 refs; M/J 17/17 /205; O/N 19/23 /109. Overall **41/51 components and 381/609 references**. Only O/N Physics P1 /11,/12,/13,/14 remains.
