@@ -79,3 +79,30 @@ Q1's existing practical-skill mapping was retained. Q2's skill array was correct
 ## Status boundary
 
 The F/M/21 question-level batch is reviewed for all five official components. The other 34 components in the 2021 external inventory (M/J and O/N) remain pending. The Q16 gas-work classification is explicitly provisional.
+
+
+## May/June 2021 Physics P1 — question-level corrections
+
+The three printed M/J/21 MCQ papers (9702/11, /12 and /13) and their matching mark schemes were reviewed. All three QP/MS pairs identify the correct component and 40-mark total.
+
+| Component | Question | Correction | Reason |
+|---|---:|---|---|
+| 9702/11 | 11 | Add 9.4 and 9.5 alongside 4.4 | Charged oil drop between plates: electric field plus gravitational/force context |
+| 9702/11 | 19 | 6.1 → 6.2 | Spring constants from force-extension graphs test elastic behaviour/Hooke's law |
+| 9702/11 | 23 | 7.1 → 8.1 | The question explicitly uses a stationary sound wave |
+| 9702/11 | 30 | Add 9.4 alongside 3.1 | Proton acceleration caused by electric field strength |
+| 9702/11 | 31 | Add 4.4, 9.4 and 9.5 | Charged oil drop between parallel plates; gravitational and electric forces |
+| 9702/11 | 33 | Add 9.2 alongside 9.1 | Energy transferred to a battery from a current-time graph requires p.d./power context |
+| 9702/12 | 11 | 4.4 → 9.4, 9.5 | Identifying electric vs gravitational field and charge sign |
+| 9702/13 | 16 | 5.2 → 6.2 | Change in elastic potential energy of a spring |
+| 9702/13 | 31 | Add 9.5 alongside 9.4 | Electric field strength in a uniform field |
+| 9702/13 | 39 | Add 11.1 alongside 3.3 | Alpha-particle/nucleus recoil uses particle/nuclear physics as well as momentum |
+
+The other reviewed M/J/21 Physics P1 assignments were retained. The regression suite asserts the full 40-question ordered topic arrays for all three variants.
+
+Sources:
+- [9702/11 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_qp_11.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_ms_11.pdf)
+- [9702/12 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_qp_12.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_ms_12.pdf)
+- [9702/13 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_qp_13.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_ms_13.pdf)
+
+This completes only the three M/J/21 Physics P1 variants. The M/J Physics P2 and P3 variants remain to be checked.
