@@ -2150,10 +2150,10 @@ addTopics("maths","p1","9709","20","m","12","https://pastpapers.papacambridge.co
  {question:6,topicIds:["9709-p1-1.6"]},
  {question:7,topicIds:["9709-p1-1.4"]},
  {question:8,topicIds:["9709-p1-1.6"]},
- {question:9,topicIds:["9709-p1-1.1"]},
- {question:10,topicIds:["9709-p1-1.1"]},
- {question:11,topicIds:["9709-p1-1.1"]},
- {question:12,topicIds:["9709-p1-1.3"]}
+ {question:9,topicIds:["9709-p1-1.1","9709-p1-1.2"]},
+ {question:10,topicIds:["9709-p1-1.7","9709-p1-1.8"]},
+ {question:11,topicIds:["9709-p1-1.1","9709-p1-1.5"]},
+ {question:12,topicIds:["9709-p1-1.1","9709-p1-1.3"]}
 ]);
 
 // 2020 February/March Physics 9702 Paper 1 /12 — 40 MCQs.
