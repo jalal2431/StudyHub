@@ -1739,7 +1739,7 @@ const fm22MathsP4Expected=[
  ["9709-p4-4.4","9709-p4-4.5"],
  ["9709-p4-4.1"],
  ["9709-p4-4.2"],
- ["9709-p4-4.1","9709-p4-4.2","9709-p4-4.4","9709-p4-4.5"]
+ ["9709-p4-4.1","9709-p4-4.2","9709-p4-4.3","9709-p4-4.4","9709-p4-4.5"]
 ];
 const fm22MathsP4Rows=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.code==="9709"&&r.year==="22"&&r.session==="m"&&r.component==="42").sort((a,b)=>Number(a.question)-Number(b.question));
 assert.equal(fm22MathsP4Rows.length,7,"9709/42/F/M/22 Mechanics has all seven questions");
