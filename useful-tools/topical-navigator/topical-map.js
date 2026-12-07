@@ -379,7 +379,7 @@ addTopics("maths","p4","9709","24","s","42","https://pastpapers.papacambridge.co
  {question:4,topicIds:["9709-p4-4.1","9709-p4-4.5"]},
  {question:5,topicIds:["9709-p4-4.1"]},
  {question:6,topicIds:["9709-p4-4.2","9709-p4-4.3","9709-p4-4.5"]},
- {question:7,topicIds:["9709-p4-4.4","9709-p4-4.5"]}
+ {question:7,topicIds:["9709-p4-4.1","9709-p4-4.4","9709-p4-4.5"]}
 ]);
 
 addTopics("maths","p4","9709","24","m","42","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m24_qp_42.pdf",[
@@ -396,18 +396,18 @@ addTopics("maths","p4","9709","24","s","41","https://pastpapers.papacambridge.co
  {question:2,topicIds:["9709-p4-4.1"]},
  {question:3,topicIds:["9709-p4-4.5"]},
  {question:4,topicIds:["9709-p4-4.4","9709-p4-4.5"]},
- {question:5,topicIds:["9709-p4-4.1","9709-p4-4.4","9709-p4-4.5"]},
+ {question:5,topicIds:["9709-p4-4.1","9709-p4-4.2","9709-p4-4.4","9709-p4-4.5"]},
  {question:6,topicIds:["9709-p4-4.2"]},
- {question:7,topicIds:["9709-p4-4.2","9709-p4-4.3","9709-p4-4.4"]}
+ {question:7,topicIds:["9709-p4-4.2","9709-p4-4.3"]}
 ]);
 addTopics("maths","p4","9709","24","s","43","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_qp_43.pdf",[
  {question:1,topicIds:["9709-p4-4.3"]},
  {question:2,topicIds:["9709-p4-4.1"]},
  {question:3,topicIds:["9709-p4-4.2"]},
  {question:4,topicIds:["9709-p4-4.2"]},
- {question:5,topicIds:["9709-p4-4.4","9709-p4-4.5"]},
- {question:6,topicIds:["9709-p4-4.5"]},
- {question:7,topicIds:["9709-p4-4.1","9709-p4-4.2","9709-p4-4.5"]}
+ {question:5,topicIds:["9709-p4-4.2","9709-p4-4.4","9709-p4-4.5"]},
+ {question:6,topicIds:["9709-p4-4.1","9709-p4-4.4","9709-p4-4.5"]},
+ {question:7,topicIds:["9709-p4-4.1","9709-p4-4.2","9709-p4-4.4","9709-p4-4.5"]}
 ]);
 addTopics("maths","p4","9709","24","w","41","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_qp_41.pdf",[
  {question:1,topicIds:["9709-p4-4.4"]},
