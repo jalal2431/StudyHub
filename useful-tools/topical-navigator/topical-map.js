@@ -1714,7 +1714,7 @@ addChapterTopics("22","w","23","https://pastpapers.papacambridge.com/directories
 // the question-topic inventories; only references and syllabus metadata are stored.
 addTopics("maths","p1","9709","22","m","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m22_qp_12.pdf",[
   {question:1,topicIds:["9709-p1-1.8"]},
- {question:2,topicIds:["9709-p1-1.1","9709-p1-1.3"]},
+ {question:2,topicIds:["9709-p1-1.1"]},
  {question:3,topicIds:["9709-p1-1.6"]},
  {question:4,topicIds:["9709-p1-1.6"]},
  {question:5,topicIds:["9709-p1-1.1","9709-p1-1.2"]},
