@@ -291,7 +291,7 @@ The February/March and May/June 2026 component sets have now been independently 
 
 For June 2026 Physics P3, Cambridge lists /31,/32,/33,/34,/35,/37,/38. It does not list /36, so the seven-component catalogue/map is the expected inventory; no /36 placeholder is appropriate. June 2026 Maths P1 /11,/12,/13,/15 and P4 /41,/42,/43,/45 also match the official component list.
 
-Evidence and exact Cambridge threshold-table links: `question-vault/2026-external-component-inventory-audit.md`. The remaining older-year external inventory audit is 2020–2021; 257/257 continues to mean all currently catalogue-listed endpoints were checked, not that every older year's external variant inventory is complete.
+Evidence and exact Cambridge threshold-table links: `question-vault/2026-external-component-inventory-audit.md`. The remaining older-year external inventory audit is 2020; 257/257 continues to mean all currently catalogue-listed endpoints were checked, not that every older year's external variant inventory is complete.
 ## External inventory cross-check — 2025
 
 Cambridge's official 9709 and 9702 grade-threshold tables for March, June and November 2025 have been compared with the StudyHub catalogue and topical map. The expected requested-AS inventory is 5 F/M + 23 M/J + 23 O/N = **51 components**. All 51 QP/MS pairs and map keys are present, covering **609 references** (67 + 273 + 269 by session).
