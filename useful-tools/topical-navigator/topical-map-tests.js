@@ -2206,4 +2206,20 @@ for(const component of ["31","32","33","34","35"]){
 }
 assert.equal(["31","32","33","34","35"].length*2,10,"2024 M/J Physics P3 review covers all 10 practical tasks across five variants");
 
+
+/* 2024 October/November Physics P2 /21,/22,/23 question-level chapter review. */
+const on24PhysicsP2Expected={
+ "21":[[1,4],[2,3,5],[5,9],[6],[11],[7,8],[9,10]],
+ "22":[[1,3,4],[2,3,5],[4,6],[7,8],[9,10],[3,5,11]],
+ "23":[[2],[3,5],[4],[6],[7,8],[9,10],[11]]
+};
+for(const [component,expected] of Object.entries(on24PhysicsP2Expected)){
+ const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="24"&&r.session==="w"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,expected.length,"9702/"+component+"/O/N/24 P2 has every numbered question mapped");
+ assert.deepEqual(rows.map(r=>Number(r.question)),Array.from({length:expected.length},(_,i)=>i+1),"9702/"+component+"/O/N/24 P2 question numbering is complete and sequential");
+ assert.deepEqual(rows.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1)))),expected,"9702/"+component+"/O/N/24 P2 chapter assignments match the reviewed QP/MS");
+ assert.ok(rows.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_"+component+".pdf"),"9702/"+component+"/O/N/24 P2 uses chapter-level tags and exact direct QP source");
+}
+assert.equal(Object.values(on24PhysicsP2Expected).reduce((n,rows)=>n+rows.length,0),20,"2024 O/N Physics P2 review covers all 20 questions across /21,/22,/23");
+
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");

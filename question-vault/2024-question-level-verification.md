@@ -211,3 +211,32 @@ The complete M/J 2024 batch is now **17/17 components** complete, covering 203 q
 ## Updated 2024 progress checkpoint
 
 Question-level verification is complete for F/M 2024 (5/5 components, 68 references) and M/J 2024 (17/17 components, 203 references). Combined: **22/39 components and 271/475 references**. O/N 2024 remains pending. The 39-component external inventory is unchanged.
+
+
+## October/November 2024 Physics P2 — completed 3/3 variants
+
+All three O/N Physics P2 variants were reviewed against their Cambridge QPs and matching MS: 9702/21 (7 questions), /22 (6 questions) and /23 (7 questions), **20 questions total**.
+
+### Final question-to-chapter mapping
+
+| Component | Ordered question chapter assignments |
+|---|---|
+| 9702/21 | Q1: 1,4; Q2: 2,3,5; Q3: 5,9; Q4: 6; Q5: 11; Q6: 7,8; Q7: 9,10 |
+| 9702/22 | Q1: 1,3,4; Q2: 2,3,5; Q3: 4,6; Q4: 7,8; Q5: 9,10; Q6: 3,5,11 |
+| 9702/23 | Q1: 2; Q2: 3,5; Q3: 4; Q4: 6; Q5: 7,8; Q6: 9,10; Q7: 11 |
+
+### Map corrections
+
+- **9702/21:** Q3 expands to chapters 5,9 for lifting work/power/efficiency and the motor-coil resistivity/current calculation; Q6 expands to 7,8 for microwave wave properties and double-slit interference; Q7 expands to 9,10 for electrical quantities and D.C. series/parallel circuits.
+- **9702/22:** Q2 expands to 2,3,5 for momentum/acceleration, motion down the slope and braking work/kinetic energy; Q6 expands to 3,5,11 for decay, momentum conservation and alpha-particle kinetic energy.
+- **9702/23:** all existing assignments were checked and retained.
+
+Exact ordered chapter-array assertions cover all 20 questions, complete sequential numbering, chapter-level mapping and direct QP source for each variant.
+
+### Cambridge QP/MS source pairs
+
+- [9702/21 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_21.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_ms_21.pdf)
+- [9702/22 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_22.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_ms_22.pdf)
+- [9702/23 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_23.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_ms_23.pdf)
+
+O/N 2024 question-level progress is **3/17 components** (Physics P2 three variants, 20 questions). Combined 2024 progress is **25/39 components and 291/475 references**; the remaining O/N Maths P1/P4 and Physics P1/P3 components are pending.

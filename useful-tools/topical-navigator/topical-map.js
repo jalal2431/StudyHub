@@ -66,8 +66,8 @@ addChapterTopics("23","w","23","https://pastpapers.papacambridge.com/directories
 addChapterTopics("24","s","21","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_21.pdf",[[1,3,4],[2],[2,3],[6],[7,8],[9,10],[11]]);
 addChapterTopics("24","s","22","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_22.pdf",[[1,5,7],[2,3],[5,6,9],[4,5,6],[9,10],[7,8],[11]]);
 addChapterTopics("24","s","23","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_23.pdf",[[1,3,4],[2,5],[5,6],[7,8],[9,10],[11]]);
-addChapterTopics("24","w","21","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_21.pdf",[[1,4],[2,3,5],[5],[6],[11],[8],[10]]);
-addChapterTopics("24","w","22","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_22.pdf",[[1,3,4],[2,3],[4,6],[7,8],[9,10],[3,11]]);
+addChapterTopics("24","w","21","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_21.pdf",[[1,4],[2,3,5],[5,9],[6],[11],[7,8],[9,10]]);
+addChapterTopics("24","w","22","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_22.pdf",[[1,3,4],[2,3,5],[4,6],[7,8],[9,10],[3,5,11]]);
 addChapterTopics("24","w","23","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_23.pdf",[[2],[3,5],[4],[6],[7,8],[9,10],[11]]);
 // 2023
 // 2022

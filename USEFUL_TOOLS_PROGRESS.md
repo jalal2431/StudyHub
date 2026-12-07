@@ -4178,3 +4178,12 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Completed all five M/J/24 Physics P3 variants (/31,/32,/33,/34,/35), covering 10 practical tasks. Confirmed shared Q1 graph-analysis and Q2 uncertainty/conclusion/evaluation skill sets against the QP/MS pairs; added exact assertions for both tasks in every variant.
 - 2024 M/J question-level review is now **17/17 components and 203/203 references**. F/M remains 5/5 components and 68 references. Combined 2024 progress is **22/39 components and 271/475 references**. O/N/24 remains pending.
 - Full report, mappings, rationale and all Cambridge QP/MS pairs: `question-vault/2024-question-level-verification.md`.
+
+
+## O/N 2024 Physics P2 question-level review — 7 December 2026
+
+- Completed all three O/N/24 Physics P2 variants: 9702/21 (7 questions), /22 (6), /23 (7) = **20/20 questions**.
+- Corrected /21 Q3 to chapters 5+9, Q6 to 7+8, Q7 to 9+10; corrected /22 Q2 to 2+3+5 and Q6 to 3+5+11. /23 classifications were checked and retained.
+- Added exact ordered chapter-array assertions for all 20 questions, complete numbering, chapter-level mapping and exact direct QP sources.
+- Full mapping and Cambridge QP/MS pairs: `question-vault/2024-question-level-verification.md`.
+- 2024 question-level progress: F/M 5/5 components (68 references), M/J 17/17 (203 references), O/N Physics P2 3/17 (20 questions). Combined **25/39 components and 291/475 references**. Remaining O/N Maths P1/P4 and Physics P1/P3 are pending.
