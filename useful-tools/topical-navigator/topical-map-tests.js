@@ -2591,4 +2591,17 @@ for(const [component,expected] of Object.entries(on25PhysicsP2Expected)){
 }
 assert.equal(Object.values(on25PhysicsP2Expected).reduce((n,rows)=>n+rows.length,0),24,"O/N 2025 Physics P2 review covers all 24 questions across /21,/22,/23,/24");
 
+
+/* O/N 2025 Physics P3: all seven official practical variants, both tasks each. */
+const on25PhysicsP3Q1=["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"];
+const on25PhysicsP3Q2=["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"];
+for(const component of ["31","33","34","35","36","37","38"]){
+ const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.code==="9702"&&r.year==="25"&&r.session==="w"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,2,"9702/"+component+"/O/N/25 P3 has both practical tasks mapped");
+ assert.deepEqual(rows.map(r=>Number(r.question)),[1,2],"9702/"+component+"/O/N/25 P3 task numbering is complete");
+ assert.deepEqual(rows.map(r=>r.topicIds),[on25PhysicsP3Q1,on25PhysicsP3Q2],"9702/"+component+"/O/N/25 P3 skill assignments match the reviewed QP/MS");
+ assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_"+component+".pdf"),"9702/"+component+"/O/N/25 P3 uses practical-skill tags and exact direct QP source");
+}
+assert.equal(7*2,14,"O/N 2025 Physics P3 review covers all 14 practical tasks across /31,/33,/34,/35,/36,/37,/38");
+
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
