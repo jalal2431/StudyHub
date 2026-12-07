@@ -934,3 +934,8 @@ All four official O/N/25 Maths P1 variants are reviewed against their QP/MS pair
 ## O/N 2025 Maths P4 /41,/42,/43,/45 question-level review
 
 All four official O/N/25 Mechanics variants are reviewed against their exact QP/MS pairs: **28 questions**. Four topic-coverage expansions were made: /42 Q3 adds 4.2, /42 Q7 adds 4.2, /45 Q3 adds 4.1, and /45 Q5 adds 4.2. Exact ordered regression assertions cover all 28 questions, complete numbering, topic-level classification and direct QP sources. Full arrays and rationale are in [2025 question-level verification](2025-question-level-verification.md). O/N progress is now **8/23 components and 71/269 references**; combined 2025 progress is **30/51 components and 343/609 references**.
+
+
+## O/N 2025 Physics P3 /31,/33,/34,/35,/36,/37,/38 question-level review
+
+All seven O/N/25 Physics P3 variants are reviewed: **14 practical tasks**. Q1 in each variant uses the common measurement/table/graph/gradient skill set. Q2 in each variant uses the common measurement/uncertainty/conclusion/evaluation skill set. Corrected Q2 in /33 and /34 to include 3.4 because the published MS explicitly marks both limitations and improvements; 1.4 was already present for uncertainty and data-quality assessment. Exact assertions cover all 14 tasks, task numbering, practical-skill tags and direct QP sources. Full arrays and all QP/MS pairs are in [2025 question-level verification](2025-question-level-verification.md). O/N progress is now **19/23 components and 109/269 references**; combined 2025 progress is **41/51 components and 381/609 references**. Only O/N Physics P1 remains.
