@@ -1954,4 +1954,21 @@ for(const [component,expected] of Object.entries(mj23PhysicsP2Specs)){
  assert.ok(rows.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_"+component+".pdf"),"9702/"+component+"/M/J/23 P2 uses chapter-level tags and its exact direct QP source");
 }
 
+
+
+/* 2023 May/June Physics P3 practical-skill review.
+ * Q1 tasks in all five variants use measurement, tabulation, graphing, line analysis
+ * and derived-constant/conclusion skills. Q2 tasks use measurement, uncertainty,
+ * calculation, evidence-based conclusions and evaluation skills.
+ */
+const mj23PhysicsP3Q1=["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"];
+const mj23PhysicsP3Q2=["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"];
+for(const component of ["31","32","33","34","35"]){
+ const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.code==="9702"&&r.year==="23"&&r.session==="s"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,2,"9702/"+component+"/M/J/23 P3 has both practical tasks");
+ assert.deepEqual(rows.map(r=>Number(r.question)),[1,2],"9702/"+component+"/M/J/23 P3 task numbering is complete");
+ assert.deepEqual(rows.map(r=>r.topicIds),[mj23PhysicsP3Q1,mj23PhysicsP3Q2],"9702/"+component+"/M/J/23 P3 skill arrays match the assessed practical tasks");
+ assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_"+component+".pdf"),"9702/"+component+"/M/J/23 P3 uses practical-skill tags and its exact direct QP source");
+}
+
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
