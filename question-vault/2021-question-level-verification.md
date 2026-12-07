@@ -106,3 +106,59 @@ Sources:
 - [9702/13 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_qp_13.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_ms_13.pdf)
 
 This completes only the three M/J/21 Physics P1 variants. The M/J Physics P2 and P3 variants remain to be checked.
+
+
+## May/June 2021 Physics P2 — question-level corrections
+
+All three M/J/21 structured papers (9702/21, /22 and /23) and their matching mark schemes were reviewed. Each component has the expected six structured questions and matching 60-mark paper total.
+
+| Component | Question | Correct topic IDs | Main coverage |
+|---|---:|---|---|
+| 9702/21 | 1 | 1.3, 4.3 | Measurement uncertainty, density and pressure |
+| 9702/21 | 2 | 2.1, 3.1, 3.2, 4.4, 5.3, 5.4 | Motion, changing resistive force, work and power |
+| 9702/21 | 3 | 3.3, 4.1, 4.2, 5.1, 5.2 | Momentum, moments/equilibrium and energy |
+| 9702/21 | 4 | 7.1, 7.4, 8.2, 8.4 | Progressive/EM waves, diffraction and grating |
+| 9702/21 | 5 | 9.1, 9.2, 9.3, 10.1, 10.2, 10.3 | Current, p.d., resistance, circuit laws and potentiometer |
+| 9702/21 | 6 | 9.4, 9.5, 11.1, 11.2 | Electric fields and particle physics |
+| 9702/22 | 1 | 1.4, 4.1, 4.2, 4.3 | Scalars/vectors, equilibrium, moments, density and pressure |
+| 9702/22 | 2 | 2.1, 3.1, 3.2, 3.3, 4.4 | Kinematics, Newton's laws, momentum and drag |
+| 9702/22 | 3 | 2.1, 4.4, 5.1, 5.2, 5.3 | Projectile motion, friction, energy and work |
+| 9702/22 | 4 | 7.1, 7.4, 8.3 | Progressive/EM waves and interference |
+| 9702/22 | 5 | 9.1, 9.2, 9.3, 10.1 | Current, p.d., resistance and internal resistance |
+| 9702/22 | 6 | 9.1, 9.4, 9.5, 11.1, 11.2 | Alpha-particle current, electric fields and particle physics |
+| 9702/23 | 1 | 1.1, 1.4 | Physical quantities and vectors |
+| 9702/23 | 2 | 2.1, 3.1, 3.2, 4.4 | Kinematics, dynamics, terminal speed and drag |
+| 9702/23 | 3 | 4.1, 4.2, 6.2 | Moments, equilibrium and elastic behaviour |
+| 9702/23 | 4 | 7.1, 7.4, 8.3 | Progressive/EM waves and interference |
+| 9702/23 | 5 | 9.1, 9.2, 9.3, 10.1 | Current, p.d., resistance and internal resistance |
+| 9702/23 | 6 | 9.4, 9.5, 11.1, 11.2 | Electric fields and particle physics |
+
+The previous map had major omissions and unrelated tags, especially in /21 Q1–Q6 and /22 Q1–Q6. Exact ordered topic arrays are now asserted for all 18 structured questions.
+
+## May/June 2021 Physics P3 — practical-skill verification
+
+All five M/J/21 practical variants (9702/31, /32, /33, /34 and /35) were checked against their question papers and matching mark schemes. No skill-map change was needed:
+
+- Q1 in each variant includes apparatus/measurement work, a data table, graphing and gradient/intercept analysis.
+- Q2 in each variant includes measurement, calculated values, uncertainty, conclusion and an explicit limitations/improvements evaluation. Therefore the shared P3.3.4 tag remains valid for all five variants.
+
+This check is variant-specific; it does not assume that every session's P3 Q2 has the same evaluation requirements.
+
+## May/June 2021 Physics status
+
+The M/J/21 Physics P1, P2 and P3 components are now question-level reviewed. The M/J Maths P1/P4 components and all October/November 2021 components remain pending.
+
+
+### May/June 2021 Physics P2/P3 source set
+
+**Physics P2**
+- [9702/21 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_qp_21.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_ms_21.pdf)
+- [9702/22 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_qp_22.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_ms_22.pdf)
+- [9702/23 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_qp_23.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_ms_23.pdf)
+
+**Physics P3**
+- [9702/31 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_qp_31.pdf) · [MS](https://dynamicpapers.com/paper/2015/09/9702_s21_ms_31/)
+- [9702/32 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_qp_32.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_ms_32.pdf)
+- [9702/33 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_qp_33.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_ms_33.pdf)
+- [9702/34 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_qp_34.pdf) · [MS](https://dynamicpapers.com/paper/2015/09/9702_s21_ms_34/)
+- [9702/35 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_qp_35.pdf) · [MS](https://dynamicpapers.com/paper/2015/09/9702_s21_ms_35/)
