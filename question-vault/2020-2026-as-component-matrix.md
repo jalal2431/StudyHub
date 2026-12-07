@@ -305,4 +305,11 @@ Cambridge's official 9709 and 9702 March, June and November 2024 grade-threshold
 
 Physics P3 is session-specific: March /33; June /31,/32,/33,/34,/35; November /31,/33,/34,/35,/36. June /36 and November /32 are not expected variants.
 
-Evidence and official Cambridge table links: `question-vault/2024-external-component-inventory-audit.md`. 2023–2020 external inventory checks remain open.
+Evidence and official Cambridge table links: `question-vault/2024-external-component-inventory-audit.md`. The remaining 2020–2022 external inventory checks remain open.
+## External inventory cross-check — 2023
+
+Cambridge's official 9709 and 9702 March, June and November 2023 grade-threshold tables list **39** in-scope AS components: 5 F/M, 17 M/J and 17 O/N. StudyHub contains matching QP/MS pairs for all 39, and the topical map has the exact same 39 keys, with **480 references** (67 + 207 + 206).
+
+Physics P3 is session-specific: March /33; June /31,/32,/33,/34,/35; November /31,/33,/34,/35,/36. The catalogue and map match those lists exactly.
+
+Evidence and official Cambridge table links: `question-vault/2023-external-component-inventory-audit.md`. The remaining external inventory audit is 2020–2022.
