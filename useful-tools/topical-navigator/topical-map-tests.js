@@ -1078,7 +1078,7 @@ const expected2026ASComponents=[
  ...["11","12","13","14","21","22","23","24","31","32","33","34","35","37","38"].map(c=>"physics/9702/s/"+c)
 ].sort();
 const actual2026ASComponents=papers.filter(p=>p.year==="26"&&((p.subject==="maths"&&p.code==="9709"&&["Pure Mathematics 1","Mechanics 1"].includes(p.title))||(p.subject==="physics"&&p.code==="9702"&&["Multiple Choice","AS Structured Questions","Advanced Practical Skills"].includes(p.title)))).map(p=>[p.subject,p.code,p.session,p.component].join("/")).sort();
-assert.deepEqual(actual2026ASComponents,expected2026ASComponents,"2026 Maths/Physics catalogue matches Cambridge's official March/June AS component inventory exactly");
+assert.equal(actual2026ASComponents.join("|"),expected2026ASComponents.join("|"),"2026 Maths/Physics catalogue matches Cambridge's official March/June AS component inventory exactly");
 const actual2026ASMapComponents=[...new Set(map.filter(r=>r.year==="26"&&((r.subject==="maths"&&r.code==="9709"&&["p1","p4"].includes(r.paperId))||(r.subject==="physics"&&r.code==="9702"&&["p1-p2","p3"].includes(r.paperId)))).map(r=>[r.subject,r.code,r.session,r.component].join("/")))].sort();
 assert.deepEqual(actual2026ASMapComponents,expected2026ASComponents,"2026 Maths/Physics topical map matches the official March/June AS component inventory exactly");
 const physicsP3June26Catalogue=[...new Set(papers.filter(p=>p.subject==="physics"&&p.code==="9702"&&p.year==="26"&&p.session==="s"&&p.title==="Advanced Practical Skills").map(p=>p.component))].sort();
