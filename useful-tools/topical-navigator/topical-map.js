@@ -2275,13 +2275,13 @@ addChapterTopics("20","w","13","https://pastpapers.papacambridge.com/directories
 
 // 2020 October/November Physics 9702 Paper 2 — all three AS structured variants.
 addChapterTopics("20","w","21","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_qp_21.pdf",[
- [1,3,4],[2,5],[3,5],[1,6],[7],[8],[10],[5,9,10,11]
+ [1,4],[2,5],[3,5],[1,6],[7],[8],[9,10],[9,11]
 ]);
 addChapterTopics("20","w","22","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_qp_22.pdf",[
- [1],[4],[6],[1],[7],[10],[11]
+ [1,2],[2,3,4],[3,5,6],[4],[8],[9,10],[9,11]
 ]);
 addChapterTopics("20","w","23","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_qp_23.pdf",[
- [1,7],[1,4],[2,3],[5,6],[1,7,8],[10],[9,11]
+ [1,7],[4],[2,3],[5,6],[7,8],[9,10],[9,11]
 ]);
 
 
