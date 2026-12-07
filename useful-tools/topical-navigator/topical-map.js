@@ -44,7 +44,7 @@ addChapterTopics("23","m","22","https://pastpapers.papacambridge.com/directories
  [1,2],[2,3,5,6],[4],[3,5],[7,8],[9,10],[11]
 ]);
 addChapterTopics("23","s","21","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_21.pdf",[
- [1],[4,5,6],[3],[4],[7,8],[9],[10],[3,11]
+ [1],[2,4,5,6],[3],[4],[7,8],[9],[10],[3,11]
 ]);
 addChapterTopics("23","s","22","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_22.pdf",[
  [1],[2,4,5],[3,5],[6],[7,8],[9],[10],[11]
