@@ -41,7 +41,7 @@ addChapterTopics("25","m","12","https://pastpapers.papacambridge.com/directories
 // 2023 Physics Paper 2 — all seven available catalogue components.
 // Chapter assignments are based on the printed question topics; only metadata and question numbers are stored.
 addChapterTopics("23","m","22","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m23_qp_22.pdf",[
- [1,2],[4,6],[5],[3],[7,8],[9],[11]
+ [1,2],[2,3,5,6],[4],[3,5],[7,8],[9,10],[11]
 ]);
 addChapterTopics("23","s","21","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_21.pdf",[
  [1,7],[5,6],[3],[1,4],[7,8],[9],[11],[3,11]
@@ -2584,13 +2584,13 @@ addTopics("maths","p1","9709","23","m","12","https://pastpapers.papacambridge.co
 ]);
 // 9709/42 Mechanics: all seven questions, including genuinely mixed mechanics topics.
 addTopics("maths","p4","9709","23","m","42","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m23_qp_42.pdf",[
- {question:1,topicIds:["9709-p4-4.2","9709-p4-4.5","9709-p4-4.4"]},
- {question:2,topicIds:["9709-p4-4.2","9709-p4-4.4"]},
+ {question:1,topicIds:["9709-p4-4.1","9709-p4-4.2","9709-p4-4.4","9709-p4-4.5"]},
+ {question:2,topicIds:["9709-p4-4.2"]},
  {question:3,topicIds:["9709-p4-4.2"]},
- {question:4,topicIds:["9709-p4-4.5","9709-p4-4.4"]},
+ {question:4,topicIds:["9709-p4-4.1","9709-p4-4.4","9709-p4-4.5"]},
  {question:5,topicIds:["9709-p4-4.1"]},
  {question:6,topicIds:["9709-p4-4.1","9709-p4-4.4"]},
- {question:7,topicIds:["9709-p4-4.2","9709-p4-4.5","9709-p4-4.3"]}
+ {question:7,topicIds:["9709-p4-4.2","9709-p4-4.3","9709-p4-4.5"]}
 ]);
 // 9702/12 Physics P1: all 40 MCQs, mapped to the current AS chapter tree.
 addChapterTopics("23","m","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m23_qp_12.pdf",[

@@ -4065,3 +4065,14 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Added exact ordered regression assertions for all six Maths P1/P4 components, all three 40-question Physics P1 components, all three Physics P2 components, and all five Physics P3 variants.
 - Report: `question-vault/2022-question-level-verification.md`.
 - Combined 2022 progress: F/M 5/5 + M/J 17/17 + O/N 17/17 = **39/39** components. The complete 2022 AS question-level review is closed.
+
+
+## 2023 February/March question-level review — 7 December 2026
+
+- Completed all five F/M AS components: Maths P1 /12 and P4 /42; Physics P1 /12, P2 /22 and P3 /33.
+- Maths P1 /12 (11 questions) and Physics P1 /12 (40 questions) retain their existing topic/chapter mappings; exact ordered assertions added.
+- Mechanics P4 /42 corrections: Q1 add Forces and equilibrium (4.1); Q2 remove unsupported Newton's laws (4.4); Q4 add Forces and equilibrium (4.1).
+- Physics P2 /22 corrections: Q2 -> chapters 2,3,5,6; Q3 -> chapter 4; Q4 -> chapters 3,5; Q6 -> chapters 9,10.
+- Physics P3 /33 Q1 wooden-rod graph investigation and Q2 sugar-solution uncertainty/evaluation task match the existing practical-skill arrays; exact assertions added.
+- Report: `question-vault/2023-question-level-verification.md`.
+- 2023 progress: F/M 5/5; M/J and O/N remain pending. **5/39** components have question-level review.

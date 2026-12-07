@@ -163,3 +163,7 @@ Cambridge's official March, June and November 2023 grade-threshold tables establ
 Physics P3 differs by session: F/M /33; M/J /31,/32,/33,/34,/35; O/N /31,/33,/34,/35,/36. June /36 and November /32 are not expected components in those respective sessions.
 
 See [the dedicated 2023 external component inventory audit](2023-external-component-inventory-audit.md) for the six official Cambridge sources, mark maxima and all 39 QP/MS pairs. This independent inventory pass required no catalogue or topical-map data changes.
+
+## Question-level follow-up — 7 December 2026
+
+The 2023 February/March question-level batch is complete at **5/5 components** (Maths P1 /12 and P4 /42; Physics P1 /12, P2 /22 and P3 /33). The full report, question-level corrections and regression coverage are in [2023 question-level verification](2023-question-level-verification.md). May/June and October/November remain pending. This does not change the 39-component external inventory or 480-reference totals.
