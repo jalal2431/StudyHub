@@ -153,9 +153,14 @@ The first five 2024 AS Maths/Physics components are now reviewed question-by-que
 The Physics map was corrected in four places:
 - 9702/12 Q34: single-resistor power calculation is chapter 9 Electricity, not chapter 10 D.C. circuits.
 - 9702/12 Q35: internal resistance and a variable-resistor circuit requires chapters 9 and 10.
-- 9702/22 Q1: SI base units and power/intensity calculation require chapters 1 and 5; chapter 7 was removed.
+- 9702/22 Q1: rechecked and retained chapters 1, 5 and 7 for SI units, power/efficiency and light-wave intensity.
 - 9702/22 Q7: potential difference, internal resistance and filament-lamp circuit require chapters 9 and 10.
 
 Maths P1/P4 classifications and Physics P3 /33 practical-skill arrays were checked and retained. Exact ordered regression assertions cover all five components, complete question/task numbering, classification level and exact direct QP sources.
 
 See [2024 question-level verification](2024-question-level-verification.md) for the full question-to-topic/chapter mapping, P3 skill details, correction rationale and all five Cambridge QP/MS pairs. The full 2024 external inventory remains **39 components / 475 mapped references**; this milestone closes only F/M/24.
+
+
+## M/J 2024 Physics P2 question-level review — 7 December 2026
+
+All three M/J/24 Physics P2 variants are reviewed: 9702/21 (7 questions), /22 (7) and /23 (6), **20 questions total**. Corrections: /21 Q1 adds chapter 4 and Q3 adds chapter 2; /22 Q3 expands to chapters 5,6,9 and Q4 to 4,5,6; /23 Q3 expands to 5,6 and Q5 to 9,10. Exact assertions cover all questions and direct QP sources. See [2024 question-level verification](2024-question-level-verification.md). M/J progress is 3/17 components; F/M remains 5/5. O/N is not yet question-level audited.
