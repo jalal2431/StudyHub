@@ -348,3 +348,8 @@ Evidence and source links: `question-vault/2020-external-component-inventory-aud
 The seven year-level external audits reconcile to **257 expected components** and **3,119 mapped references** for the requested released AS Maths/Physics scope: 2020 (22 / 276), 2021 (39 / 471), 2022 (39 / 473), 2023 (39 / 480), 2024 (39 / 475), 2025 (51 / 609), and 2026 released F/M + M/J (28 / 335). The catalogue and topical map match each year's expected component set. M/J/20 was cancelled; O/N/26 remained unreleased at the 7 December 2026 checkpoint. See the year-specific external inventory reports for exact component lists and source tables.
 
 PR #102 merged as `d05dbe9b8e41dff67c6986317f1e446ffffdf0a7`. PR regression run `47859708083`, post-merge regression run `47859942632`, and GitHub Pages deployment run `47859940699` all succeeded.
+
+
+## 2020 question-level verification status — 7 December 2026
+
+All 22 official 2020 components have been inspected against their individual QPs and matching MSs, including all 17 O/N variants and all five F/M variants. The 2020 question-level report is `question-vault/2020-question-level-verification.md`. Several incomplete or incorrect topic crosswalks were corrected and exact ordered regression assertions were added. One classification remains explicitly provisional: 9702/12/F/M/20 Q14 (work done on a gas), pending expert interpretation of the 2019–2021 AS/A Level syllabus boundary. This question-level review is separate from the completed 22-component external inventory reconciliation.
