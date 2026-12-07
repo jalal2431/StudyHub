@@ -289,3 +289,64 @@ Exact ordered topic-array assertions cover all 11 questions, complete numbering,
 - F/M: **5/5 components and 67/67 references** reviewed.
 - M/J: **3/17 components and 32 references** reviewed (Maths P1 /11,/12,/13).
 - Overall 2025: **8/51 components and 99/609 references** reviewed.
+
+
+## M/J 2025 Maths P4 /41, /42 and /43 — reviewed
+
+All 21 questions across 9709/41, /42 and /43 were reviewed against their Cambridge QPs and matching published MS. Ten topic assignments were corrected to distinguish Newton's laws (4.3) from momentum (4.4), and to include the relevant force-resolution/kinematics topics.
+
+### 9709/41 — final question mapping
+
+| Q | Final P4 topic tag(s) | Assessed focus |
+|---:|---|---|
+| Q1 | 4.1 + 4.3 | Rough inclined plane, friction and Newton's second law |
+| Q2 | 4.1 | Resolving three coplanar forces and resultant direction |
+| Q3 | 4.2 | Piecewise velocity-time graph and distance/time |
+| Q4 | 4.3 + 4.5 | Lorry acceleration from engine power/resistance; power balance uphill |
+| Q5 | 4.4 + 4.5 | Momentum and kinetic energy of colliding particles |
+| Q6 | 4.1 + 4.3 + 4.5 | Two inclined planes, force resolution, Newton's laws and work-energy |
+| Q7 | 4.2 | Variable acceleration, velocity and displacement |
+
+Corrections: Q1 replaces 4.4 with 4.3; Q4 replaces 4.4 with 4.3; Q5 replaces 4.3 with 4.4; Q6 replaces 4.4 with 4.3.
+
+### 9709/42 — final question mapping
+
+| Q | Final P4 topic tag(s) | Assessed focus |
+|---:|---|---|
+| Q1 | 4.2 + 4.5 | Constant speed, work done by an angled force and power |
+| Q2 | 4.4 + 4.5 | Coalescing collision, conservation of momentum and kinetic-energy loss |
+| Q3 | 4.1 | Equilibrium of a suspended particle under three forces |
+| Q4 | 4.2 | Velocity-time graph, uniform acceleration/deceleration and total distance |
+| Q5 | 4.1 + 4.2 + 4.3 | Three-particle string system, friction, Newton's laws and post-break kinematics |
+| Q6 | 4.2 | Differentiate velocity to find its maximum, then integrate for distance |
+| Q7 | 4.5 | Energy method for motion up and down a rough inclined plane |
+
+Corrections: Q2 replaces 4.3 with 4.4; Q5 replaces 4.4 with 4.3 and retains force resolution and kinematics. Cambridge's published /42 MS notes that all candidates received full marks for Q4 and Q5 due to a series-specific issue and that the MS was not used by examiners; topic mapping remains based on the printed question content.
+
+### 9709/43 — final question mapping
+
+| Q | Final P4 topic tag(s) | Assessed focus |
+|---:|---|---|
+| Q1 | 4.4 + 4.5 | Collision, conservation of momentum and largest kinetic-energy loss |
+| Q2 | 4.3 | Newton's second law for a van and trailer connected by a tow-bar |
+| Q3 | 4.2 | Velocity-time graph, displacement, return motion and acceleration |
+| Q4 | 4.1 | Equilibrium of three forces at a point and resolving tensions |
+| Q5 | 4.3 + 4.5 | Engine power, resistance, Newton's laws and motion uphill |
+| Q6 | 4.1 + 4.5 | Rough waterslide, normal reaction/friction and work-energy |
+| Q7 | 4.2 | Variable acceleration and total distance from displacement function |
+
+Corrections: Q1 replaces 4.3 with 4.4; Q2 replaces 4.4 with 4.3; Q5 replaces 4.4 with 4.3; Q6 adds 4.1 alongside 4.5.
+
+Exact ordered topic-array regression assertions now cover all 21 questions, sequential numbering, topic-level classification and the exact direct QP source for each variant.
+
+### Cambridge QP/MS source pairs
+
+- [9709/41 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_41.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_ms_41.pdf)
+- [9709/42 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_42.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_ms_42.pdf)
+- [9709/43 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_43.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_ms_43.pdf)
+
+### Updated 2025 progress
+
+- F/M: **5/5 components and 67/67 references** reviewed.
+- M/J: **6/17 components and 53 references** reviewed (Maths P1 and P4, all three variants each).
+- Overall 2025: **11/51 components and 120/609 references** reviewed.
