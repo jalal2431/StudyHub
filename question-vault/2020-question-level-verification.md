@@ -1,0 +1,81 @@
+# 2020 AS Physics question-level verification — first batch
+
+Audit checkpoint: 7 December 2026
+
+## Scope completed in this batch
+
+This batch independently reviewed the printed February/March 2020 question papers for:
+- 9702/12 — Physics Paper 1 Multiple Choice (40 questions)
+- 9702/22 — Physics Paper 2 AS Structured Questions (7 numbered questions)
+
+The matching March 2020 mark-scheme PDFs were opened and their syllabus/component headers and maximum marks confirmed. The question-level classifications below were checked against the printed question content, not merely inferred from the existing map.
+
+## Sources
+
+- [9702/12 F/M/20 question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m20_qp_12.pdf)
+- [9702/12 F/M/20 mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m20_ms_12.pdf)
+- [9702/22 F/M/20 question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m20_qp_22.pdf)
+- [9702/22 F/M/20 mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m20_ms_22.pdf)
+- [Cambridge 9702 syllabus for examination in 2019, 2020 and 2021](https://mes.govmu.org/mes/2020/pdf/9702_y19-21_sy.pdf)
+
+## Crosswalk principle
+
+The 2020 papers use the 2019–2021 Physics syllabus, not the 2025–2027 syllabus. The legacy AS topic groups include physical quantities, measurement techniques, kinematics, dynamics, forces, work/energy/power, deformation, waves, superposition, electric fields, current electricity, D.C. circuits, and particle/nuclear physics. StudyHub's current workload tree has a consolidated 11-chapter structure. The question map therefore uses a deliberate content crosswalk to current chapter IDs; it must preserve multiple chapters when different parts of a structured question assess different areas.
+
+## Corrections made
+
+### 9702/12 F/M/20 — 40 MCQs
+
+The prior mapping had several chapter shifts and single-chapter assignments that obscured what the question actually tested. The crosswalk now records:
+
+| Questions | Current AS chapter IDs | Content basis |
+|---|---|---|
+| 1–5 | 1 | Measurement, SI prefixes, scalar/vector quantities, uncertainty and measurement techniques |
+| 6 | 3 | Resultant force during projectile motion |
+| 7 | 2 | Uniform acceleration |
+| 8 | 3 | Resultant force and apparent weight |
+| 9 | 2, 3 | Motion graphs plus acceleration/resultant force |
+| 10 | 3 | Momentum and elastic collision |
+| 11 | 9 | Electric-field versus gravitational-field action on a particle |
+| 12–13 | 4 | Moments and equilibrium |
+| 14–18 | 5 | Work, energy, power and energy transfer |
+| 19–20 | 6 | Stress/strain and force–extension behaviour |
+| 21–25 | 7 | Progressive waves, sound, Doppler effect and electromagnetic spectrum |
+| 26–29 | 8 | Stationary waves, diffraction, interference and diffraction grating |
+| 30–32 | 9 | Electric fields and electric current |
+| 33 | 9, 10 | Power in resistors within a circuit |
+| 34 | 9 | Resistance and resistivity |
+| 35–36 | 9, 10 | E.m.f., internal resistance and circuit behaviour |
+| 37 | 10 | Potential divider |
+| 38–40 | 11 | Nuclear scattering, decay and particle composition |
+
+The specific changes correct the earlier assignment of Q25 to superposition, Q26–29 to waves, Q32 to D.C. circuits, and Q34 to D.C. circuits. Q9, Q33, Q35 and Q36 now retain multiple relevant chapters.
+
+**Review flag:** Q14 asks about work done on a gas at constant pressure. The formula appears on the 2019–2021 formula sheet, while the old syllabus classifies ideal gases as A Level-only. The current chapter-5 crosswalk is retained provisionally because this question is present in the AS paper, but its precise legacy-syllabus classification needs a separate expert review. Do not treat this one assignment as settled.
+
+### 9702/22 F/M/20 — 7 structured questions
+
+The previous map only retained one chapter per numbered question, even where later parts clearly test additional syllabus areas. The corrected multi-chapter assignments are:
+
+| Question | Current AS chapter IDs | Content basis |
+|---|---|---|
+| 1 | 1 | SI base quantities, pendulum measurement and uncertainty |
+| 2 | 2, 3, 5, 7 | Doppler effect; vertical motion; acceleration; gravitational potential energy |
+| 3 | 4, 5, 6 | Pressure; work; stress and strain energy |
+| 4 | 7, 8 | Progressive waves, diffraction and coherent waves/grating |
+| 5 | 9, 10 | Resistance/resistivity and circuit behaviour |
+| 6 | 9, 11 | Uniform electric field and nuclear composition |
+| 7 | 11 | Fundamental particles and proton decay |
+
+## Regression changes
+
+- The 9702/12 F/M/20 test now asserts all 40 exact chapter sets in question order, including multi-chapter mappings.
+- The 9702/22 F/M/20 test now asserts the full seven-question multi-chapter crosswalk.
+- Existing checks still require continuous question numbering and the exact direct QP URL for every mapped row.
+- No catalogue entries, paper links, question wording or mark-scheme content were added or changed.
+
+## Status boundary
+
+This is a first batch, not a claim that all 2020 papers have passed question-level review. Remaining 2020 components include Maths P1 /12 and P4 /42 in F/M, Physics P3 /33 in F/M, and all 17 O/N components. Later years remain pending in the question-level audit.
+
+Next: review 9709/12 and 9709/42 F/M/20 against their printed papers and exact topic crosswalk, then review 9702/33 F/M/20 practical tasks.
