@@ -899,3 +899,8 @@ A dedicated [2025 question-level verification report](2025-question-level-verifi
 ## M/J 2025 Maths P1 /11 question-level review
 
 9709/11/M/J/25 is reviewed against its QP/MS pair: **10/10 questions**. All existing assignments were checked and retained: Q1 1.5; Q2 1.7+1.8; Q3 1.6; Q4 1.8; Q5 1.6; Q6 1.1+1.3; Q7 1.7; Q8 1.3; Q9 1.4; Q10 1.2. Exact ordered assertions cover all 10 questions, sequential numbering, topic-level mapping and direct QP source. Full mapping and source pair are in [2025 question-level verification](2025-question-level-verification.md). 2025 progress is **6/51 components and 78/609 references**; M/J progress is **1/17 components and 11 references**.
+
+
+## M/J 2025 Maths P1 /12 and /13 question-level review
+
+Both remaining M/J Maths P1 variants are now reviewed against their QP/MS pairs: /12 has 11 questions and /13 has 11. Corrections: /12 Q2 adds coordinate geometry (1.3); /13 Q7 adds integration (1.8), and /13 Q10 adds functions/transformations (1.2). Exact ordered assertions cover all 22 questions, sequential numbering, topic-level mapping and direct QP sources. Note: Cambridge's /12 MS states all candidates received full marks for Q6 due to a series-specific issue; the question remains classified as integration based on the printed task. Full mappings and source pairs are in [2025 question-level verification](2025-question-level-verification.md). M/J Maths P1 is now **3/3 variants and 32 questions**; overall 2025 progress is **8/51 components and 99/609 references**.
