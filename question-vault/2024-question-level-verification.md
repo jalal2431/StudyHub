@@ -425,3 +425,36 @@ All other topic assignments were checked and retained.
 Exact ordered topic-array assertions now cover all 10 questions, sequential numbering, topic-level classification and the direct QP source URL. The /13 variant and all three P4 variants remain pending.
 
 2024 progress: **30/39 components and 432/475 references** (F/M 5/5, M/J 17/17, O/N Physics P1 3/3, Physics P2 3/3 and Maths P1 /11,/12 2/3).
+
+
+## O/N 2024 Maths P4 /41 question-level review — 7 December 2026
+
+Reviewed all 8 questions in Cambridge 9709/41/O/N/24 against the question paper and matching published mark scheme. Three topic assignments were refined after checking the actual solution methods:
+
+- **Q1:** corrected from topic 4.4 to 4.3 (Newton's laws). The mark scheme explicitly applies Newton's second law to the two connected particles; no momentum principle is used.
+- **Q5:** removed topic 4.3, retaining 4.2 + 4.4 (Kinematics; Momentum). The collision time and heights use constant-acceleration kinematics, and the coalescence uses conservation of momentum.
+- **Q7:** corrected from topic 4.4 to 4.3 + 4.5 (Newton's laws; Work, energy and power). The car's power determines driving force, and Newton's second law determines acceleration; the problem is not a momentum question.
+
+Q2 retains 4.1 + 4.5 because friction/force context and work-energy are both required. All remaining assignments were checked and retained.
+
+### Ordered question-to-topic mapping
+
+| Question | P4 topic | Coverage checked |
+|---|---|---|
+| Q1 | 4.3 — Newton's laws of motion | Connected particles, acceleration and string tension |
+| Q2 | 4.1 + 4.5 — Forces and equilibrium; Work, energy and power | Sliding down a rough incline, energy change and friction |
+| Q3 | 4.1 — Forces and equilibrium | Three coplanar forces in equilibrium |
+| Q4 | 4.2 — Kinematics of motion in a straight line | Bus velocity-time graph and constant acceleration/deceleration |
+| Q5 | 4.2 + 4.4 — Kinematics; Momentum | Vertical projection, collision/coalescence and subsequent motion |
+| Q6 | 4.1 — Forces and equilibrium | Rough inclined plane, friction and limiting equilibrium |
+| Q7 | 4.3 + 4.5 — Newton's laws; Work, energy and power | Engine power, resistive force, acceleration and climbing a hill |
+| Q8 | 4.2 — Kinematics of motion in a straight line | Time-dependent acceleration and displacement between rest points |
+
+### Source pair
+
+- [9709/41 October/November 2024 question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_qp_41.pdf)
+- [9709/41 October/November 2024 published mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_ms_41.pdf)
+
+Exact ordered topic-array assertions now cover all 8 questions, sequential numbering, topic-level classification and the direct QP source URL. The /42 and /43 variants remain pending.
+
+2024 progress: **31/39 components and 440/475 references** (F/M 5/5, M/J 17/17, O/N Physics P1 3/3, Physics P2 3/3, Maths P1 /11,/12 2/3 and Maths P4 /41 1/3).
