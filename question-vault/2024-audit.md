@@ -179,3 +179,10 @@ All 17 M/J/24 components are now question-level reviewed: Maths P1 (three varian
 ## O/N 2024 Physics P2 question-level review — 7 December 2026
 
 All three O/N/24 Physics P2 variants (/21,/22,/23) are reviewed: **20 questions**. Corrections: /21 Q3,Q6,Q7; /22 Q2,Q6. /23 was checked and retained. Exact assertions cover all questions, sequential numbering, chapter-level tags and direct QP sources. See [2024 question-level verification](2024-question-level-verification.md). O/N progress is 3/17 components; combined F/M + M/J + O/N 2024 progress is 25/39 components and 291/475 references.
+
+
+## O/N 2024 Physics P1 /11 question-level review — 7 December 2026
+
+Completed the 40 MCQs in 9702/11. The QP and matching published MS were checked; the current chapter assignments were retained after review. Exact ordered regression assertions cover all 40 questions, chapter-level mapping and direct QP URL. See [2024 question-level verification](2024-question-level-verification.md) for the ordered Q1–Q40 chapter map and Cambridge source pair.
+
+2024 progress is now **26/39 components and 331/475 references**: F/M 5/5 (68), M/J 17/17 (203), O/N Physics P2 three components (20) and Physics P1 /11 (40). O/N Maths P1/P4, Physics P1 /12,/13 and Physics P3 remain pending.
