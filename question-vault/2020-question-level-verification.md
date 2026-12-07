@@ -198,3 +198,31 @@ The three printed O/N/20 structured papers (9702/21, /22 and /23) and their matc
 9702/21 Q4 retains chapters 1 and 6 because the question tests both measurement precision and deformation/Young modulus. 9702/23 Q1 retains chapters 1 and 7 because it combines electromagnetic-wave quantities with percentage uncertainty in a calculated energy. The remaining question sets in these P2 variants were checked and retained.
 
 The regression suite now asserts the full ordered multi-chapter sets for every question in all three variants. No catalogue entries, paper URLs, question wording or mark-scheme content changed.
+
+
+## October/November 2020 Physics P3 — practical-skill verification
+
+All five O/N/20 practical papers (9702/31, /33, /34, /35 and /36) and their matching mark schemes were checked. Each QP/MS pair identifies the same component and a maximum of 40 marks.
+
+The existing task-level skill assignments were retained after checking both tasks in every variant:
+
+- **Q1 in all five variants:** apparatus setup, measurement, collection of six data sets, table construction, raw/derived values, graph plotting, line of best fit, gradient and intercept. The existing shared Q1 skill array is appropriate.
+- **Q2 in all five variants:** apparatus setup, measurements and repeated readings, raw/calculated values, uncertainty, testing the suggested relationship and evaluation. The existing shared Q2 skill array is appropriate.
+
+A key cross-check: 9702/31 Q2's mark scheme includes sources of uncertainty/limitations and improvements even though these are not visible in the first extracted QP page range. The same evaluation requirement is explicit in the /33, /34, /35 and /36 Q2 papers. Therefore P3.3.4 correctly remains tagged for all five O/N variants; no skill-map change was made.
+
+### O/N/20 practical source set
+
+- [9702/31 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_qp_31.pdf) · [9702/31 MS](https://www.exampaperspractice.co.uk/wp-content/uploads/567864-november-2020-mark-scheme-paper-31.pdf)
+- [9702/33 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_qp_33.pdf) · [9702/33 MS](https://dynamicpapers.com/paper/2015/09/9702_w20_ms_33/)
+- [9702/34 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_qp_34.pdf) · [9702/34 MS](https://papers.xtremepape.rs/CAIE/AS%20and%20A%20Level/Physics%20%289702%29/9702_w20_ms_34.pdf)
+- [9702/35 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_qp_35.pdf) · [9702/35 MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_ms_35.pdf)
+- [9702/36 QP — Cambridge](https://www.cambridgeinternational.org/Images/644901-november-2020-question-paper-36.pdf) · [9702/36 MS — Cambridge](https://www.cambridgeinternational.org/Images/644898-november-2020-mark-scheme-paper-36.pdf)
+
+## 2020 question-level audit closure
+
+All 22 official 2020 components in scope have now been inspected question-by-question: five F/M components and 17 O/N components. The question-level report records all corrections and the P3 no-change verification. The 2020 M/J series was cancelled and contributes no components.
+
+**One issue remains explicitly open:** 9702/12/F/M/20 Q14 asks about work done on a gas. The chapter-5 mapping is provisional because the legacy 2019–2021 syllabus places ideal gases at A Level, although the question appears in the AS paper and the relevant formula is on the formula sheet. This needs expert syllabus interpretation; it is not silently marked resolved.
+
+2020 status: component coverage and question-level inspection complete; one documented classification exception remains open.
