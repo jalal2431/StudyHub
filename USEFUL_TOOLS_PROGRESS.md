@@ -4103,3 +4103,12 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Corrected Mechanics topic tags: /41 Q1,Q2,Q7; /42 Q2,Q4,Q5,Q7; /43 Q1,Q2,Q4,Q6,Q7. Full question-level findings and all six Cambridge QP/MS pairs are in `question-vault/2023-question-level-verification.md`.
 - Added exact ordered topic-array regression assertions for all 54 questions, complete numbering, topic-level mapping and exact direct QP URLs.
 - 2023 progress: F/M 5/5 + M/J Physics P2 3/17 + Physics P3 5/17 + Maths P1/P4 6/17 = **19/39** components. Only M/J Physics P1 (three components) and all O/N components remain pending. External inventory and 480-reference totals are unchanged.
+
+
+## 2023 May/June Physics P1 question-level review — 7 December 2026
+
+- Completed all three M/J/23 Physics P1 variants: 9702/11,/12,/13, covering **120 MCQs**.
+- Corrected 9702/12 Q32 to Electricity (resistivity); corrected 9702/13 Q17 to Work, energy and power, and Q31/Q33 to Electricity.
+- Added exact ordered chapter-array regression assertions for all 120 questions, including complete numbering, one chapter tag per question, chapter-level mapping and exact direct QP URL.
+- Full findings, rationale, official QP/MS source pairs and secondary topic-index comparison: `question-vault/2023-question-level-verification.md`.
+- **All May/June 2023 question-level review is now complete: 17/17 components** (Maths P1/P4 six; Physics P1/P2/P3 eleven). Combined 2023 progress is **22/39** components after F/M 5/5. Only O/N 2023 (17 components) remains. External inventory and 480-reference totals are unchanged.
