@@ -924,3 +924,8 @@ Physics P2 /21,/22,/23: all **22/22 structured questions** reviewed; current cha
 ## Regression follow-up — F/M 2025 Physics P3 /33 Q2
 
 A post-merge regression run exposed that the F/M /33 Q2 skill array still omitted 3.4, even though the question explicitly asks for limitations/uncertainties and improvements. Reopened the exact QP/MS pair: Q2(f)(i) asks for four sources of uncertainty or limitations and Q2(f)(ii) asks for four improvements. The map now includes `9702-p3-3.4` alongside the existing measurement, data-processing, conclusion and uncertainty skills. The existing exact-array regression assertion is retained and should now pass. This is a mapping correction only; the component/reference totals are unchanged.
+
+
+## O/N 2025 Maths P1 /11,/12,/13,/15 question-level review
+
+All four official O/N/25 Maths P1 variants are reviewed against their QP/MS pairs: **43 questions**. The only mapping correction is /15 Q4, expanded from circular measure (1.4) to circular measure plus trigonometry (1.4+1.5), because the mark scheme calculates the rhombus area using the sine area formula. Exact ordered assertions cover all 43 questions, sequential numbering, topic-level mapping and direct QP sources. Full arrays and all source pairs are in [2025 question-level verification](2025-question-level-verification.md). O/N progress is now **4/23 components and 43/269 references**; combined 2025 progress is **26/51 components and 315/609 references**.
