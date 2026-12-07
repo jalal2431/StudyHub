@@ -490,3 +490,36 @@ All other topic assignments were checked and retained.
 Exact ordered topic-array assertions now cover all 7 questions, sequential numbering, topic-level classification and the direct QP source URL. The /43 variant remains pending.
 
 2024 progress: **32/39 components and 447/475 references** (F/M 5/5, M/J 17/17, O/N Physics P1 3/3, Physics P2 3/3, Maths P1 /11,/12 2/3 and Maths P4 /41,/42 2/3).
+
+
+## O/N 2024 Maths P4 /43 question-level review — 7 December 2026
+
+Reviewed all 7 questions in Cambridge 9709/43/O/N/24 against the question paper and matching published mark scheme. Four topic assignments were corrected after checking the official marking methods:
+
+- **Q3:** expanded to topics 4.1 + 4.3 + 4.5 (Forces and equilibrium; Newton's laws; Work, energy and power). The car's power is found from the driving force and speed; the acceleration part uses Newton's second law.
+- **Q4:** corrected to topics 4.4 + 4.5 (Momentum; Work, energy and power). The mark scheme explicitly uses conservation of momentum and compares kinetic energy before and after collision.
+- **Q5:** corrected to topics 4.1 + 4.3 (Forces and equilibrium; Newton's laws). Part (a) is limiting equilibrium with friction; part (b) explicitly applies Newton's second law.
+- **Q7:** corrected to topics 4.2 + 4.3 (Kinematics; Newton's laws). The connected particles require Newton's second law for tension/acceleration and kinematics for the times and subsequent motion.
+
+Q1, Q2 and Q6 were checked and retained.
+
+### Ordered question-to-topic mapping
+
+| Question | P4 topic | Coverage checked |
+|---|---|---|
+| Q1 | 4.5 — Work, energy and power | Work done against resistance and change in kinetic energy |
+| Q2 | 4.1 — Forces and equilibrium | Resultant of coplanar forces and equilibrium |
+| Q3 | 4.1 + 4.3 + 4.5 — Forces; Newton's laws; Work, energy and power | Power of a car on a slope and acceleration at reduced power |
+| Q4 | 4.4 + 4.5 — Momentum; Work, energy and power | Collision momentum and kinetic-energy loss |
+| Q5 | 4.1 + 4.3 — Forces and equilibrium; Newton's laws | Friction, limiting equilibrium and acceleration |
+| Q6 | 4.2 — Kinematics of motion in a straight line | Velocity-time graph, acceleration and total distance |
+| Q7 | 4.2 + 4.3 — Kinematics; Newton's laws | Connected particles, tension, acceleration and motion after string slackens |
+
+### Source pair
+
+- [9709/43 October/November 2024 question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_qp_43.pdf)
+- [9709/43 October/November 2024 published mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_ms_43.pdf)
+
+Exact ordered topic-array assertions now cover all 7 questions, sequential numbering, topic-level classification and the direct QP source URL. With /41 and /42 already reviewed, **all three O/N/24 Maths P4 variants are now question-level reviewed: 22/22 questions**.
+
+2024 progress: **33/39 components and 454/475 references**. O/N 2024 now has Physics P1/P2, Maths P1/P4 fully reviewed; Physics P3 remains pending.
