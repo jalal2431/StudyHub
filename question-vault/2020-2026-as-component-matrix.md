@@ -382,4 +382,9 @@ All **39/39** catalogue-listed AS components across February/March, May/June and
 
 ## 2022 February/March question-level status — 7 December 2026
 
-The five F/M AS components in scope have been question-level reviewed: 9709/12 (11 questions), 9709/42 (7), 9702/12 (40), 9702/22 (7) and 9702/33 (2 practical tasks). Five mapping corrections were made: Maths P1 Q2; Mechanics Q3, Q4 and Q7; Physics P2 Q6. Physics P1's 40-question chapter sequence and Physics P3's two-task skill sets were retained after review. Exact tests and source details are in `question-vault/2022-question-level-verification.md`. The 2022 F/M batch is 5/5; M/J and O/N 2022 remain pending.
+The five F/M AS components in scope have been question-level reviewed: 9709/12 (11 questions), 9709/42 (7), 9702/12 (40), 9702/22 (7) and 9702/33 (2 practical tasks). Five mapping corrections were made: Maths P1 Q2; Mechanics Q3, Q4 and Q7; Physics P2 Q6. Physics P1's 40-question chapter sequence and Physics P3's two-task skill sets were retained after review. Exact tests and source details are in `question-vault/2022-question-level-verification.md`. At this earlier checkpoint, only the F/M batch was closed; the subsequent M/J completion is recorded in the section below.
+
+
+## 2022 May/June question-level status — 7 December 2026
+
+All 17 M/J AS components have been question-level reviewed: Maths P1/P4 (six), Physics P1 (three), Physics P2 (three) and Physics P3 (five). The review corrected Maths P1 /12 Q5,Q11; Mechanics /41 Q2,Q5,Q7, /42 Q1,Q3 and /43 Q1,Q5,Q6; Physics P1 /11's missing 40th entry and topic sequence, /12 Q4,Q13,Q26,Q33,Q34 and /13 Q10,Q16; and Physics P2 /22 Q2,Q5 and /23 Q1,Q5. Physics P2 /21 and all P3 variants were confirmed without map changes. Exact tests and source details are in `question-vault/2022-question-level-verification.md`. Combined 2022 progress is **22/39** components; all 17 O/N components remain pending.
