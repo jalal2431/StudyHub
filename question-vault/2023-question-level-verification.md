@@ -120,3 +120,31 @@ Official source pairs:
 - Secondary per-question topical cross-check: [NotesBazar 9702 question-by-topic index](https://www.notesbazar.in/cambridge/a-level/physics-9702-past-papers-by-topic). Its chapter groupings were treated as corroborating evidence, not a substitute for reading the Cambridge QPs/MS.
 
 The three M/J P2 components are now question-level reviewed at **3/3**. The remaining M/J components are Maths P1/P4 (six), Physics P1 (three) and Physics P3 (five); O/N remains pending. The 2023 external inventory and 480-reference total are unchanged.
+
+
+## May/June 2023 Physics Paper 3 — completed 5/5 variants
+
+All five M/J P3 variants (/31,/32,/33,/34,/35) were reviewed at task level against their printed Cambridge question papers. Each has two practical tasks. The existing skill arrays were retained because the five Q1 tasks all assess measurement, tabulation, graph construction, best-fit analysis and derived constants/conclusions, while the five Q2 tasks assess measurement, uncertainty, calculations, evidence-based conclusions and evaluation. Added exact regression assertions for both tasks in every variant: 10 tasks total, each tied to its exact direct QP URL.
+
+| Component | Q1 experiment and assessed work | Q2 experiment and assessed work |
+|---|---|---|
+| 9702/31 | Balanced metre rule with single/connected springs; repeated measurements, table, graph of extension ratio against position, gradient/intercept and constants | Wooden-strip oscillation compared with a pendulum; timing, length difference, percentage uncertainty, testing a relationship and deriving (g) |
+| 9702/32 | Equilibrium position of a metre rule supported by springs; angle/position readings, graph of (cos\theta) against position, gradient/intercept and spring constant | Flywheel; dimensions, timing, uncertainty, calculated constants and testing the proposed (T^2)-to-inertia relationship |
+| 9702/33 | Pendulum; repeated period/length readings, table, graph of (T^3) against (L^2), gradient/intercept and constants | Card equilibrium/centre-of-gravity investigation; dimensions, plumb-line measurements, percentage uncertainty and testing a relationship |
+| 9702/34 | Oscillating wooden rod with added masses; period readings, table, graph of (T^2) against (M^2), gradient/intercept and constants | Thermal expansion of plastic pipes; length and temperature measurements, displacement uncertainty, calculated constants, relationship check and procedural limitations |
+| 9702/35 | Electrical circuit with wire length varied; paired current readings, calculated products/reciprocals, graph, gradient/intercept and constants | Pendulum with two cylinders; diameter/length and period measurements, uncertainty, period differences, relationship check and procedural limitations |
+
+The skill arrays remain:
+- Q1: `1.1, 1.2, 1.3, 1.4, 2.1, 2.2, 2.3, 3.1`.
+- Q2: `1.1, 1.2, 1.3, 1.4, 2.2, 3.2, 3.3, 3.4`.
+
+This follows the project Paper 3 content map: Q1 emphasizes measurement, presentation and analysis/conclusions; Q2 places greater emphasis on evaluation and analysis/conclusions. The task-specific source papers were checked before retaining the shared skill arrays.
+
+Official Cambridge source papers and matching mark schemes:
+- [9702/31 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_31.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_ms_31.pdf)
+- [9702/32 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_32.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_ms_32.pdf)
+- [9702/33 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_33.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_ms_33.pdf)
+- [9702/34 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_34.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_ms_34.pdf)
+- [9702/35 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_35.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_ms_35.pdf)
+
+M/J Physics P3 is now complete at **5/5 variants**. Together with the three M/J Physics P2 components and the five F/M components, 2023 question-level progress is **13/39** components. M/J Maths P1/P4 (six) and Physics P1 (three), plus all O/N components, remain pending. The 39-component external inventory and 480-reference total are unchanged.
