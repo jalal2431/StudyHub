@@ -4393,3 +4393,11 @@ A post-merge regression run exposed that the F/M /33 Q2 skill array still omitte
 - Final corrected arrays: /41 Q1 4.4, Q5 4.2+4.3, Q7 4.4+4.5; /42 Q3 4.1+4.4+4.5, Q5 4.2+4.3, Q7 4.1+4.2+4.4; /43 Q3 4.1+4.4+4.5, Q4 4.3+4.5, Q5 4.1+4.4, Q7 4.2+4.4.
 - Added exact ordered regression assertions for all 22 questions and corrected the detailed 2024 verification report and audit notes.
 - Mapping-only correction; 2024 totals remain **39/39 components and 475/475 references**. PR for this correction is audit/2024-on-maths-p4-review; CI must pass before merge.
+
+
+## M/J 2025 Physics P1 /13 regression fixture correction — 8 December 2026
+
+- Reopened the exact 9702/13/M/J/25 QP and matching published MS after the regression suite exposed a stale expected array.
+- Confirmed Q27 = chapter 7 (electromagnetic spectrum), Q31 = chapter 8 (interference), and Q34 = chapter 9 (wire resistivity).
+- The topical map already held those assignments; updated the older test expectation and corrected the printed sequence in the 2025 verification report. This was a test/documentation correction, not a mapping change.
+- The same CI run had already validated the other Workload Manager, calculator and past-paper catalogue tests; the topical map assertion was the failing check.
