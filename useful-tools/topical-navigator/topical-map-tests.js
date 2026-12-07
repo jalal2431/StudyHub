@@ -2318,4 +2318,19 @@ assert.deepEqual(on24MathsP4V42.map(r=>Number(r.question)),Array.from({length:7}
 assert.deepEqual(on24MathsP4V42.map(r=>r.topicIds),on24MathsP4V42Expected,"9709/42/O/N/24 Maths P4 topic assignments match the reviewed QP/MS");
 assert.ok(on24MathsP4V42.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_qp_42.pdf"),"9709/42/O/N/24 Maths P4 uses topic-level tags and exact direct QP source");
 
+
+/* O/N 2024 Maths P4 /43: exact reviewed syllabus-topic assignment for all 7 questions. */
+const on24MathsP4V43Expected=[
+ ["9709-p4-4.5"],["9709-p4-4.1"],
+ ["9709-p4-4.1","9709-p4-4.3","9709-p4-4.5"],
+ ["9709-p4-4.4","9709-p4-4.5"],
+ ["9709-p4-4.1","9709-p4-4.3"],["9709-p4-4.2"],
+ ["9709-p4-4.2","9709-p4-4.3"]
+];
+const on24MathsP4V43=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.code==="9709"&&r.year==="24"&&r.session==="w"&&r.component==="43").sort((a,b)=>Number(a.question)-Number(b.question));
+assert.equal(on24MathsP4V43.length,7,"9709/43/O/N/24 Maths P4 has all 7 questions mapped");
+assert.deepEqual(on24MathsP4V43.map(r=>Number(r.question)),Array.from({length:7},(_,i)=>i+1),"9709/43/O/N/24 Maths P4 question numbering is complete and sequential");
+assert.deepEqual(on24MathsP4V43.map(r=>r.topicIds),on24MathsP4V43Expected,"9709/43/O/N/24 Maths P4 topic assignments match the reviewed QP/MS");
+assert.ok(on24MathsP4V43.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_qp_43.pdf"),"9709/43/O/N/24 Maths P4 uses topic-level tags and exact direct QP source");
+
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
