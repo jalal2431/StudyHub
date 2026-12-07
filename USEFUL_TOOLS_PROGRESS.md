@@ -3893,7 +3893,7 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Corrected two over-tags: 9709/12 Q11 is Functions + Trigonometry (not Coordinate Geometry); 9709/13 Q11 is Coordinate Geometry only (not Trigonometry).
 - Updated exact expected topic arrays for all three variants; all other P1 tags in this first O/N Maths batch were reviewed and retained.
 - Report: `question-vault/2020-question-level-verification.md`.
-- PR #104 is merged as `3fff19e`; final PR CI run `47862208893` passed. Main's post-merge workflows are still running at checkpoint.
+- PR #104 merged as `3fff19e` (CI run `47862208893` passed); PR #105 merged as `240bd76` (CI run `47863244690` passed).
 - Next: question-level audit of O/N/20 Maths P4 variants /41, /42, /43; then Physics P1/P2/P3. O/N/20 is not complete until all 17 components are reviewed.
 
 
@@ -3904,3 +3904,13 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Updated the exact O/N/20 P4 variant topic arrays in the regression suite.
 - The O/N/20 Maths P1 and P4 review is now complete for all six official variants (three P1 and three P4). Physics O/N/20 remains to be reviewed across P1/P2/P3 (11 components).
 - Report: `question-vault/2020-question-level-verification.md`.
+
+
+## October/November 2020 Physics P1 first review — 7 December 2026
+
+- Reviewed the three O/N/20 Physics MCQ QPs 9702/11, /12 and /13 and matching mark schemes.
+- Corrected chapter crosswalks for current electricity vs D.C. circuits in /11 Q32–34 and /13 Q33–36; corrected /12 Q10 (momentum + energy), Q24 (sound + stationary-wave resonance), Q33 (current), Q34–35 (electricity + circuit context) and Q36 (internal resistance).
+- Updated exact 40-question expected chapter arrays for all three variants. The O/N/20 Physics P1 question-level batch is now covered by explicit regression assertions.
+- Report: `question-vault/2020-question-level-verification.md`.
+- PR #105 merged as `240bd76`; its CI run `47863244690` passed.
+- Next: review the 3 O/N/20 Physics P2 structured variants, then all 5 Physics P3 practical variants. Do not close 2020 until all 17 O/N components have been reviewed.
