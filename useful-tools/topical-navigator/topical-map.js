@@ -552,7 +552,7 @@ addTopics("maths","p1","9709","25","w","15","https://pastpapers.papacambridge.co
  {question:1,topicIds:["9709-p1-1.3"]},
  {question:2,topicIds:["9709-p1-1.6"]},
  {question:3,topicIds:["9709-p1-1.1"]},
- {question:4,topicIds:["9709-p1-1.4"]},
+ {question:4,topicIds:["9709-p1-1.4","9709-p1-1.5"]},
  {question:5,topicIds:["9709-p1-1.1"]},
  {question:6,topicIds:["9709-p1-1.5"]},
  {question:7,topicIds:["9709-p1-1.7"]},
