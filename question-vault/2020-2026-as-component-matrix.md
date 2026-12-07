@@ -298,7 +298,7 @@ Cambridge's official 9709 and 9702 grade-threshold tables for March, June and No
 
 The 9702 P3 variant sets are different by session: M/J /31,/32,/33,/34,/35,/37,/38; O/N /31,/33,/34,/35,/36,/37,/38. The catalogue and map match both sets exactly. In particular, /36 is expected in O/N but not M/J, while /32 is expected in M/J but not O/N.
 
-Evidence and official Cambridge threshold-table links: `question-vault/2025-external-component-inventory-audit.md`. The remaining older-year external inventory audit is 2020–2023.
+Evidence and official Cambridge threshold-table links: `question-vault/2025-external-component-inventory-audit.md`. The remaining older-year external inventory audit is 2020–2022.
 ## External inventory cross-check — 2024
 
 Cambridge's official 9709 and 9702 March, June and November 2024 grade-threshold tables list **39** in-scope AS components: 5 F/M, 17 M/J and 17 O/N. StudyHub contains matching QP/MS pairs for all 39, and the topical map has the exact same 39 component keys, with **475 references** (68 + 203 + 204).
