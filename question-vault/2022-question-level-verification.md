@@ -95,12 +95,20 @@ Eight questions had missing or incorrect topic tags:
 - **9702/11:** the map contained 39 entries rather than 40. Rebuilt the full 40-question sequence; the missing entry had shifted later topic assignments, including the Waves/Superposition ordering.
 - **9702/12:** corrected Q4 to Kinematics (2), Q13 to Forces, density and pressure (4), Q26 to Waves (7), and Q33–Q34 to Electricity (9).
 - **9702/13:** corrected Q10 to Kinematics (2) and Q16 to Work, energy and power (5).
+- **9702/21:** all seven existing chapter assignments match the printed QP: Q1 Kinematics/Dynamics (2,3); Q2 Forces, density and pressure (4); Q3 Forces and Work, energy and power (4,5); Q4 Deformation of solids (6); Q5 Waves/Superposition (7,8); Q6 Electricity/D.C. circuits (9,10); Q7 Particle physics (11). No mapping change was needed.
 - **9702/22 Q2:** corrected to Forces, density and pressure (chapter 4) only; removed unsupported Work and Deformation tags.
 - **9702/22 Q5:** corrected to Superposition (chapter 8) only; removed the unsupported Waves tag.
 - **9702/23 Q1:** corrected to Physical quantities and units (chapter 1) only; removed the unsupported Forces tag.
 - **9702/23 Q5:** corrected to Waves (chapter 7) only; removed the unsupported Superposition tag.
 
-P2 /21 and all five M/J P3 variants (/31–/35) are deliberately left pending this separate question-level review.
+### Physics P3 practical skills
+
+All five May/June variants (/31–/35) were checked against their printed QPs. Their existing skill arrays are retained:
+
+- **Q1 in each variant:** observation and measurement, six data sets, a results table, graph plotting, best-fit line, gradient/intercept and derived constants.
+- **Q2 in each variant:** practical measurements, uncertainty estimates, calculated quantities, comparison against uncertainty, limitations and improvements.
+
+Variant /34 was checked directly as well: Q1 is a circuit investigation requiring a table and graph of reciprocal quantities; Q2 compares two liquids using measured forces/times, calculated constants, uncertainty and evaluation. Its tasks match the existing Q1/Q2 skill sets.
 
 ## M/J regression coverage
 
@@ -108,7 +116,7 @@ Added exact ordered topic/chapter arrays and sequential-number assertions for al
 
 ## Updated 2022 status boundary
 
-The February/March batch is complete at 5/5 components. The May/June batch now has 11/17 components reviewed (six Maths P1/P4, three Physics P1 and two Physics P2). Combined 2022 progress is **16/39 components**. The six outstanding M/J components are Physics P2 /21 and P3 /31–/35; all 17 October/November components remain pending. External inventory totals are unchanged.
+The February/March batch is complete at 5/5 components. The May/June batch is now complete at **17/17 components**: six Maths P1/P4, three Physics P1, three Physics P2 and five Physics P3. Combined 2022 progress is **22/39 components**. All 17 October/November components remain pending. External inventory totals are unchanged.
 
 ### May/June source papers and mark schemes
 
@@ -119,4 +127,6 @@ The February/March batch is complete at 5/5 components. The May/June batch now h
 - [9709/42 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s22_qp_42.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s22_ms_42.pdf)
 - [9709/43 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s22_qp_43.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s22_ms_43.pdf)
 - [9702/11 topic inventory](https://pastopic.com/cambridge/physics-9702/papers/2022/may-june/11) · [9702/12](https://pastopic.com/cambridge/physics-9702/papers/2022/may-june/12) · [9702/13](https://pastopic.com/cambridge/physics-9702/papers/2022/may-june/13)
+- [9702/21 QP](https://pastpapers.co/caie/A-Level/Physics-9702/2022-May-June/9702_s22_qp_21.pdf) · [MS](https://pastpapers.co/caie/A-Level/Physics-9702/2022-May-June/9702_s22_ms_21.pdf)
 - [9702/22 topic inventory](https://pastopic.com/cambridge/physics-9702/papers/2022/may-june/22) · [9702/23](https://pastopic.com/cambridge/physics-9702/papers/2022/may-june/23)
+- [9702/31–35 QPs](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s22_qp_31.pdf), [32](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s22_qp_32.pdf), [33](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s22_qp_33.pdf), [34](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s22_qp_34.pdf), [35](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s22_qp_35.pdf)
