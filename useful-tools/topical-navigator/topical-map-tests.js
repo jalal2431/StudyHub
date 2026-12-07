@@ -1934,4 +1934,24 @@ const fm23PhysicsP3Q2=["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","
  assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m23_qp_33.pdf"),"9702/33/F/M/23 P3 uses practical-skill tags and exact QP source");
 }
 
+
+
+/* 2023 May/June Physics P2 question-level review.
+ * Exact chapter sets are cross-checked against the printed QPs, matching MS methods,
+ * and the independent per-question topic index. These assertions intentionally cover
+ * all three variants, including each multi-topic structured question.
+ */
+const mj23PhysicsP2Specs={
+ "21":[[1],[4,5,6],[3],[4],[7,8],[9],[10],[3,11]],
+ "22":[[1],[2,4,5],[3,5],[6],[7,8],[9],[10],[11]],
+ "23":[[1,2],[3,4],[3,5],[7,8],[9,10],[6],[11]]
+};
+for(const [component,expected] of Object.entries(mj23PhysicsP2Specs)){
+ const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="23"&&r.session==="s"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,expected.length,"9702/"+component+"/M/J/23 P2 has every numbered question");
+ assert.deepEqual(rows.map(r=>Number(r.question)),Array.from({length:expected.length},(_,i)=>i+1),"9702/"+component+"/M/J/23 P2 question numbering is complete and sequential");
+ assert.deepEqual(rows.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1)))),expected,"9702/"+component+"/M/J/23 P2 chapter assignments match the source review");
+ assert.ok(rows.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_"+component+".pdf"),"9702/"+component+"/M/J/23 P2 uses chapter-level tags and its exact direct QP source");
+}
+
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
