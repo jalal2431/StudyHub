@@ -4415,3 +4415,12 @@ A post-merge regression run exposed that the F/M /33 Q2 skill array still omitte
 - Reopened the exact 9702/35/M/J/25 QP and published MS after CI exposed the old expected array.
 - Q2 includes 1.4 (estimate uncertainty in y and assess whether two k values agree within the stated 20% uncertainty) and 3.4 (identify limitations and improvements).
 - The topical map already contained both skills; corrected the exact regression expectation and updated the 2025 report so all five M/J P3 variants now list the same Q2 skill set. No mapping or inventory totals changed.
+
+
+## O/N 2025 Maths P1 question-level review — 8 December 2026
+
+- Reviewed 9709/11,/12,/13,/15 O/N/25 against each exact QP and matching published MS: **43/43 questions**.
+- Corrected 9709/15 Q4 from topic 1.4 alone to 1.4+1.5. The QP uses a circular sector and rhombus; the MS explicitly applies arc/sector formulae and the sine area formula for the rhombus.
+- Added exact ordered regression assertions for all 43 questions, sequential numbering, topic-level classification and exact direct QP sources.
+- Full ordered arrays, multi-topic rationale and all four QP/MS pairs are in question-vault/2025-question-level-verification.md.
+- 2025 progress: F/M 5/5 components /67 references; M/J 17/17 /205; O/N 4/23 /43. Overall **26/51 components and 315/609 references**. Remaining O/N: Maths P4 /41,/42,/43,/45; Physics P1 /11,/12,/13,/14; Physics P2 /21,/22,/23,/24; Physics P3 /31,/33,/34,/35,/36,/37,/38.
