@@ -228,3 +228,64 @@ Exact ordered topic-array assertions now cover all 10 questions, complete sequen
 - M/J: **1/17 components and 11 references** reviewed.
 - Overall 2025: **6/51 components and 78/609 references** reviewed.
 - Completed M/J component: Maths P1 /11.
+
+
+## M/J 2025 Maths P1 /12 — reviewed
+
+Reviewed all 11 questions in 9709/12/M/J/25 against the published QP and MS. One incomplete cross-topic assignment was corrected.
+
+| Q | Final P1 topic tag(s) | Assessed focus |
+|---:|---|---|
+| Q1 | 1.2 | Function graph transformations |
+| Q2 | 1.1 + 1.3 | Solve a quadratic formed by intersecting an implicit curve and a straight line |
+| Q3 | 1.6 | Binomial expansion and a specified coefficient |
+| Q4 | 1.7 | Related rates using differentiation and the chain rule |
+| Q5 | 1.5 | Trigonometric function range, sketch and number of solutions |
+| Q6 | 1.8 | Definite integration and area between a curve and a line |
+| Q7 | 1.5 | Trigonometric identity and equation solving |
+| Q8 | 1.3 + 1.4 | Circle equation/intersections, angle in radians and segment area |
+| Q9 | 1.7 + 1.8 | Second derivative, stationary points, integration to recover the curve and a normal |
+| Q10 | 1.6 | Arithmetic and geometric progressions |
+| Q11 | 1.1 + 1.2 | Completing the square, inverse function and composite function |
+
+**Correction:** Q2 now includes coordinate geometry (1.3) as well as quadratics (1.1), because the printed task is an intersection of a curve and a line. Q6 remains tagged as integration (1.8); Cambridge's published MS notes that a series-specific issue meant all candidates received full marks for Q6 and the published MS was not used by examiners. The printed question itself still clearly assesses area by integration.
+
+Exact ordered topic-array assertions cover all 11 questions, complete numbering, topic-level classification and direct QP source.
+
+**Cambridge source pair**
+
+- [9709/12 M/J 2025 question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_12.pdf)
+- [9709/12 M/J 2025 published mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_ms_12.pdf)
+
+## M/J 2025 Maths P1 /13 — reviewed
+
+Reviewed all 11 questions in 9709/13/M/J/25 against the published QP and MS. Two incomplete multi-topic assignments were corrected.
+
+| Q | Final P1 topic tag(s) | Assessed focus |
+|---:|---|---|
+| Q1 | 1.7 | Tangent to a curve using differentiation |
+| Q2 | 1.5 + 1.6 | Geometric progression with trigonometric terms and sum to infinity |
+| Q3 | 1.8 | Definite integration and evaluation of a constant |
+| Q4 | 1.6 | Binomial expansion |
+| Q5 | 1.5 | Trigonometric equation |
+| Q6 | 1.6 | Arithmetic progression and sum |
+| Q7 | 1.7 + 1.8 | Differentiation to find decreasing intervals, then integration to recover the curve |
+| Q8 | 1.4 | Sector angle, arc/perimeter and area |
+| Q9 | 1.3 | Coordinate geometry, perpendicular vectors/gradients and tangent to a circle |
+| Q10 | 1.2 + 1.7 | Stationary points and second derivative; translation/reflection of the curve |
+| Q11 | 1.1 + 1.2 | Quadratic range and composite functions |
+
+**Corrections:** Q7 now includes integration (1.8), because part (b) requires recovering the curve from its derivative. Q10 now includes functions/transformations (1.2) alongside differentiation (1.7), because the final part translates and reflects the curve and asks for the transformed equation.
+
+Exact ordered topic-array assertions cover all 11 questions, complete numbering, topic-level classification and direct QP source.
+
+**Cambridge source pair**
+
+- [9709/13 M/J 2025 question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_13.pdf)
+- [9709/13 M/J 2025 published mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_ms_13.pdf)
+
+### Updated 2025 progress
+
+- F/M: **5/5 components and 67/67 references** reviewed.
+- M/J: **3/17 components and 32 references** reviewed (Maths P1 /11,/12,/13).
+- Overall 2025: **8/51 components and 99/609 references** reviewed.
