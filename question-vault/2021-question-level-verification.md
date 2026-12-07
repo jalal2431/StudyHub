@@ -265,3 +265,52 @@ Sources:
 - [9709/43 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w21_qp_43.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w21_ms_43.pdf)
 
 This completes the six O/N/21 Maths P1/P4 components. The 11 O/N/21 Physics P1/P2/P3 components remain pending.
+
+
+## October/November 2021 Physics P2 — question-level chapter review
+
+All three O/N/21 AS Structured Question papers (9702/21, /22 and /23) and their matching mark schemes were checked. The 19-question chapter inventory was cross-checked against the question papers and Pastopic's per-question topic listings.
+
+- **9702/21:** all six questions match the existing chapter assignments: Q1 physical quantities/forces; Q2 dynamics/work-energy; Q3 deformation; Q4 waves; Q5 electricity/DC circuits; Q6 particle physics.
+- **9702/22:** all seven questions match the existing chapter assignments. Q2 is the electric-field question and retains its more specific legacy topic mapping, 9.4 and 9.5.
+- **9702/23:** Q4 was under-mapped. The question follows an alpha particle through a uniform electric field and assesses kinematics as well as electric fields. Added chapter 9 (Electricity/electric fields) alongside chapter 2 (Kinematics). The other five question chapter sets match the inventory.
+- Exact ordered chapter-array regression assertions now cover all 19 questions, including each component's direct QP URL. The special /22 Q2 topic-level assertion remains in place.
+
+Sources:
+- [9702/21 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_21.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_ms_21.pdf)
+- [9702/22 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_22.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_ms_22.pdf)
+- [9702/23 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_23.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_ms_23.pdf)
+
+This closes the three O/N/21 Physics P2 components. O/N/21 Physics P1 (three variants) and P3 (five variants) remain pending; do not mark the O/N Physics batch or the full 2021 year complete.
+
+
+## October/November 2021 Physics P1 — question-level chapter cross-check
+
+The three O/N/21 Multiple Choice papers (9702/11, /12 and /13) were checked against their direct question papers and Pastopic's per-question topic inventories. The existing 40-question chapter arrays for each variant match the independent question lists exactly; no P1 mapping changes were required. Exact ordered arrays, sequential numbering and direct QP URLs are already asserted in `useful-tools/topical-navigator/topical-map-tests.js`.
+
+Sources:
+- [9702/11 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_11.pdf) · [Pastopic question inventory](https://pastopic.com/cambridge/physics-9702/papers/2021/oct-nov/11)
+- [9702/12 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_12.pdf) · [Pastopic question inventory](https://pastopic.com/cambridge/physics-9702/papers/2021/oct-nov/12)
+- [9702/13 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_13.pdf) · [Pastopic question inventory](https://pastopic.com/cambridge/physics-9702/papers/2021/oct-nov/13)
+
+Together with the completed P2 review above, six of the eleven O/N/21 Physics components are now question-level checked. The five P3 variants (/31, /33, /34, /35, /36) remain pending; do not mark O/N Physics or the full 2021 year complete.
+
+
+## October/November 2021 Physics P3 — practical-skill review
+
+All five O/N/21 Paper 3 variants (/31, /33, /34, /35 and /36) were reviewed at both task level against their question papers. Each contains two practical tasks, and the existing task-specific skill sets match the requirements:
+
+- **Question 1** in all five variants requires apparatus setup and measurement, multiple data sets, a results table, calculated columns, a plotted graph and gradient/intercept analysis (where specified). The existing `p3skills1` set covers P3.1.1–1.4, P3.2.1–2.3 and P3.3.1.
+- **Question 2** in all five variants requires measurements and calculated values, uncertainty estimates, testing a suggested relationship, and evaluation through limitations and improvements. The existing `p3skills2` set covers P3.1.1–1.4, P3.2.2 and P3.3.2–3.4.
+- The five component records already use the correct two-task numbering, topic-level mapping, and exact direct QP URLs. Regression tests assert the two ordered skill arrays and exact source URL for every component. No P3 mapping changes were needed.
+
+Sources:
+- [9702/31 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_31.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_ms_31.pdf)
+- [9702/33 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_33.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_ms_33.pdf)
+- [9702/34 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_34.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_ms_34.pdf)
+- [9702/35 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_35.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_ms_35.pdf)
+- [9702/36 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_36.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_ms_36.pdf)
+
+## 2021 question-level audit closeout
+
+All 39 catalogue-listed AS components across F/M, M/J and O/N 2021 have now been question-level checked: 5 F/M + 17 M/J + 17 O/N. The O/N closeout includes six Maths components, three Physics P1 components, three Physics P2 components and five Physics P3 components. The only mapping correction found in this O/N Physics batch was 9702/23 Q4, now tagged to both Kinematics and Electric fields. Exact regression tests cover the reviewed question arrays, topic assignments, sequential numbering and source URLs. This closes the 2021 question-level audit; it does not change the separate external component-inventory totals.
