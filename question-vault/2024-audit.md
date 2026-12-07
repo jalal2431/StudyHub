@@ -145,3 +145,17 @@ Cambridge's official March, June and November 2024 grade-threshold tables establ
 Physics P3 differs by session: F/M /33; M/J /31,/32,/33,/34,/35; O/N /31,/33,/34,/35,/36. Cambridge does not list June /36 or November /32 for these sessions.
 
 See [the dedicated 2024 external component inventory audit](2024-external-component-inventory-audit.md) for the official component tables, mark maxima and all 39 direct QP/MS pairs. The inventory pass did not require catalogue or map data edits.
+
+## F/M 2024 question-level verification — 7 December 2026
+
+The first five 2024 AS Maths/Physics components are now reviewed question-by-question against their Cambridge QPs and matching MS: Maths P1 /12 (11), Maths Mechanics P4 /42 (7), Physics P1 /12 (40), Physics P2 /22 (8) and Physics P3 /33 (two practical tasks). This is **68/68 question/task references across 5/5 F/M components**.
+
+The Physics map was corrected in four places:
+- 9702/12 Q34: single-resistor power calculation is chapter 9 Electricity, not chapter 10 D.C. circuits.
+- 9702/12 Q35: internal resistance and a variable-resistor circuit requires chapters 9 and 10.
+- 9702/22 Q1: SI base units and power/intensity calculation require chapters 1 and 5; chapter 7 was removed.
+- 9702/22 Q7: potential difference, internal resistance and filament-lamp circuit require chapters 9 and 10.
+
+Maths P1/P4 classifications and Physics P3 /33 practical-skill arrays were checked and retained. Exact ordered regression assertions cover all five components, complete question/task numbering, classification level and exact direct QP sources.
+
+See [2024 question-level verification](2024-question-level-verification.md) for the full question-to-topic/chapter mapping, P3 skill details, correction rationale and all five Cambridge QP/MS pairs. The full 2024 external inventory remains **39 components / 475 mapped references**; this milestone closes only F/M/24.
