@@ -248,3 +248,26 @@ Cambridge QP/MS pairs:
 The direct 9709/41 QP PDF did not render in the PDF reader during this pass. Its question text was checked through [CIE Buddy's public QP/MS rendering](https://ciebuddy.com/mark-schemes/9709/w23-41), with the matching Cambridge mark scheme used to verify the methods. Secondary topic lists: [9709/11](https://prepwithtee.com/yearly/a-level/mathematics-9709/2023/9709-11-oct-nov), [9709/12](https://prepwithtee.com/yearly/a-level/mathematics-9709/2023/9709-12-oct-nov), [9709/13](https://prepwithtee.com/yearly/a-level/mathematics-9709/2023/9709-13-oct-nov), [9709/41](https://prepwithtee.com/yearly/a-level/mathematics-9709/2023/9709-41-oct-nov), [9709/42](https://prepwithtee.com/yearly/a-level/mathematics-9709/2023/9709-42-oct-nov), [9709/43](https://prepwithtee.com/yearly/a-level/mathematics-9709/2023/9709-43-oct-nov). Secondary labels were treated as corroboration; the Cambridge question and mark-scheme methods determine the final tags.
 
 O/N Maths P1/P4 is now complete at **6/6 components**. Across 2023, question-level progress is **28/39 components**: F/M 5/5, M/J 17/17, O/N Maths P1/P4 6/17. The remaining O/N components are Physics P1 (three), Physics P2 (three) and Physics P3 (five), matching the official variant list. The external inventory remains 39 components / 480 mapped references.
+
+
+## October/November 2023 Physics Paper 1 — completed 3/3 variants
+
+All 120 O/N Physics P1 map entries across 9702/11,/12,/13 were reviewed against the official question papers, with the independent per-question topic inventory used as a secondary cross-check. Exact chapter-array regression assertions now cover all 40 questions in each component.
+
+### Corrections
+
+- **9702/11:** Q9 moved from Forces/density/pressure to Dynamics (terminal velocity); Q20 moved from Superposition to Waves (phase difference in a progressive wave); Q32 moved from D.C. circuits to Electricity (I–V characteristic/resistance).
+- **9702/12:** no chapter reassignment was needed after checking the official 40-question paper and matching mark scheme; the existing chapter map was retained.
+- **9702/13:** Q1 moved to Physical quantities and units (estimating a wavelength); Q2 moved to Physical quantities and units (SI prefixes); Q4 moved to Physical quantities and units (vector addition); Q9 moved to Dynamics (terminal velocity); Q33 moved from D.C. circuits to Electricity (thermistor resistance).
+
+The topic-count cross-checks are consistent with the final chapter assignments. The official question papers determine the classifications; the third-party topic pages are corroborating evidence only.
+
+### Official Cambridge source papers and matching mark schemes
+
+- [9702/11 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_11.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_ms_11.pdf)
+- [9702/12 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_12.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_ms_12.pdf)
+- [9702/13 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_13.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_ms_13.pdf)
+
+Secondary topic cross-checks: [9702/11](https://revizona.com/a-level/physics-9702/past-papers/9702-11-o-n-23/), [9702/12](https://revizona.com/a-level/physics-9702/past-papers/9702-12-o-n-23/), and [9702/13](https://revizona.com/a-level/physics-9702/past-papers/9702-13-o-n-23/).
+
+O/N Physics P1 is now complete at **3/3 components**. The 2023 O/N session has **9/17** components reviewed at question level (Maths P1/P4 six; Physics P1 three). Combined 2023 progress is **31/39 components**: F/M 5/5, M/J 17/17, O/N 9/17. Remaining O/N Physics: P2 three components and P3 five variants. The external inventory remains 39 components / 480 mapped references.
