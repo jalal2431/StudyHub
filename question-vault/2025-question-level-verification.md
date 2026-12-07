@@ -469,3 +469,39 @@ All 17 in-scope M/J 2025 components are now reviewed: Maths P1/P4 (53 questions)
 ## Regression follow-up — F/M 2025 Physics P3 /33 Q2
 
 A post-merge regression run exposed that the F/M /33 Q2 skill array still omitted 3.4, even though the question explicitly asks for limitations/uncertainties and improvements. Reopened the exact QP/MS pair: Q2(f)(i) asks for four sources of uncertainty or limitations and Q2(f)(ii) asks for four improvements. The map now includes `9702-p3-3.4` alongside the existing measurement, data-processing, conclusion and uncertainty skills. The existing exact-array regression assertion is retained and should now pass. This is a mapping correction only; the component/reference totals are unchanged.
+
+
+## O/N 2025 Maths P1 /11, /12, /13 and /15 — reviewed
+
+All four official October/November 2025 Pure Mathematics 1 variants were checked against their exact Cambridge QPs and matching published MS: **43/43 questions**. The existing assignments were retained except for /15 Q4, which was expanded to include trigonometry alongside circular measure.
+
+| Component | Ordered question → final topic assignments |
+|---|---|
+| 9709/11 | Q1 1.1; Q2 1.5+1.6; Q3 1.6; Q4 1.1+1.2; Q5 1.5; Q6 1.2; Q7 1.4+1.7; Q8 1.8; Q9 1.6; Q10 1.3; Q11 1.7 |
+| 9709/12 | Q1 1.1; Q2 1.6; Q3 1.2; Q4 1.7+1.8; Q5 1.7+1.8; Q6 1.5; Q7 1.3; Q8 1.6; Q9 1.7+1.2; Q10 1.3+1.4 |
+| 9709/13 | Q1 1.6; Q2 1.5; Q3 1.7; Q4 1.6; Q5 1.4; Q6 1.2; Q7 1.2; Q8 1.3+1.7; Q9 1.8; Q10 1.1+1.2; Q11 1.7 |
+| 9709/15 | Q1 1.3; Q2 1.6; Q3 1.1; Q4 1.4+1.5; Q5 1.1; Q6 1.5; Q7 1.7; Q8 1.8; Q9 1.6; Q10 1.2; Q11 1.7+1.8 |
+
+### Confirmed multi-topic coverage and correction
+
+- **9709/11 Q2:** geometric progression uses both trigonometry (common ratio cos θ) and series.
+- **9709/11 Q7:** changing circular area requires circular measure and differentiation.
+- **9709/12 Q4 and Q5:** derivative information and curve/area reconstruction require differentiation and integration.
+- **9709/12 Q9:** monotonicity uses differentiation; inverse/composite-function domain uses functions.
+- **9709/12 Q10:** circle geometry and sector/angle-area methods use coordinate geometry and circular measure.
+- **9709/13 Q8:** circle/tangent geometry is coordinate geometry; the published MS also provides an implicit-differentiation alternative, so both 1.3 and 1.7 are retained.
+- **9709/15 Q4:** corrected from 1.4 alone to **1.4+1.5**. The MS uses the circular arc/sector formula and the area of the rhombus via (\frac12 ab\sin C), so the question assesses circular measure and trigonometry.
+- **9709/15 Q11:** tangent construction uses differentiation; transformed shaded-region area uses integration.
+
+### Cambridge QP/MS source pairs
+
+- [9709/11 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_11.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_ms_11.pdf)
+- [9709/12 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_12.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_ms_12.pdf)
+- [9709/13 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_13.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_ms_13.pdf)
+- [9709/15 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_15.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_ms_15.pdf)
+
+Exact ordered assertions cover all 43 questions, sequential numbering, topic-level classification and direct QP sources.
+
+### Updated 2025 question-level progress
+
+F/M remains **5/5 components and 67/67 references**; M/J remains **17/17 components and 205/205 references**; O/N is now **4/23 components and 43/269 references**. Overall 2025 progress is **26/51 components and 315/609 references**. The remaining O/N 2025 components are Maths P4 (four variants), Physics P1 (four), Physics P2 (four) and Physics P3 (seven).
