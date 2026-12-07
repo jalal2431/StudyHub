@@ -689,6 +689,10 @@ const physicsFM25P2V2=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&
 assert.equal(physicsFM25P2V2.length,7,"9702/22/F/M/25 has seven mapped structured questions");
 assert.deepEqual(physicsFM25P2V2.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7"],"all February/March Physics P2 questions are mapped exactly once");
 assert.ok(physicsFM25P2V2.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m25_qp_22.pdf"),"February/March Physics P2 maps to the exact source QP");
+assert.deepEqual(physicsFM25P2V2.sort((a,b)=>Number(a.question)-Number(b.question)).map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1)))),[
+ [1,4],[4],[2,3,5],[7,8],[7],[9],[3,11]
+],"9702/22/F/M/25 chapter assignments match the reviewed QP/MS question by question");
+assert.ok(physicsFM25P2V2.every(r=>r.mappingLevel==="chapter"),"9702/22/F/M/25 uses chapter-level mapping");
 
 const physicsMJ25P2V1=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="25"&&r.session==="s"&&r.component==="21");
 assert.equal(physicsMJ25P2V1.length,7,"9702/21/M/J/25 has seven mapped structured questions");
