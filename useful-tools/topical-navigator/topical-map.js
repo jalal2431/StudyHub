@@ -689,7 +689,7 @@ addTopics("maths","p4","9709","25","w","45","https://pastpapers.papacambridge.co
 /* May/June 2025 Physics Paper 1 variant 11 — 40 MCQs; exact QP/MS covers checked. */
 addChapterTopics("25","s","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_11.pdf",[
  [1],[1],[1],[1],[2],[2],[2],[2],[3],[3],
- [3],[5],[4],[4],[4],[4],[5],[5],[5],[5],
+ [3],[5],[4],[4],[4],[4],[5],[5],[3,5],[5],
  [6],[6],[6],[7],[7],[7],[7],[7],[8],[8],
  [8],[9],[9],[10],[10],[10],[10],[11],[11],[11]
 ]);
@@ -698,7 +698,7 @@ addChapterTopics("25","s","11","https://pastpapers.papacambridge.com/directories
 /* May/June 2025 Physics Paper 1 variant 13 — 40 MCQs; exact QP/MS covers checked. */
 addChapterTopics("25","s","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_13.pdf",[
  [1],[9],[1],[1],[2],[2],[2],[3],[3],[3],
- [3],[4],[4],[4],[4],[5],[5],[5],[5],[6],
+ [3,11],[4],[4],[4],[4],[5],[5],[5],[5],[6],
  [6],[6],[6],[7],[7],[7],[7],[8],[8],[8],
  [8],[9],[9],[9],[10],[10],[10],[11],[11],[11]
 ]);
