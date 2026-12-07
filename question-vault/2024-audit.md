@@ -214,3 +214,10 @@ Completed all 11 questions in 9709/11. The existing topic assignments were check
 Completed all 10 questions in 9709/12. Corrected Q1 to topic 1.5 only (no differentiation) and Q10 to topics 1.7+1.8 (normal and integration to recover the function). Exact ordered regression assertions cover all 10 questions, topic-level mappings and direct QP URL. See [2024 question-level verification](2024-question-level-verification.md).
 
 2024 progress is now **30/39 components and 432/475 references**: F/M 5/5 (68), M/J 17/17 (203), O/N Physics P1/P2 six components (140) and Maths P1 /11,/12 two components (21). O/N Maths P1 /13, P4 /41,/42,/43 and Physics P3 remain pending.
+
+
+## O/N 2024 Maths P1 /13 question-level review — 7 December 2026
+
+Completed all 11 questions in 9709/13. Expanded Q8 to topics 1.1+1.2 for quadratics and inverse/composite functions, and Q9 to topics 1.1+1.2+1.8 for quadratic factorisation, curve intersections and area. Exact ordered regression assertions cover all 11 questions, topic-level mappings and direct QP URL. See [2024 question-level verification](2024-question-level-verification.md).
+
+All three O/N 2024 Maths P1 variants are now complete: **32/32 questions**. 2024 progress is **31/39 components and 443/475 references**: F/M 5/5 (68), M/J 17/17 (203), O/N Physics P1/P2 six components (140) and Maths P1 three components (32). O/N Maths P4 /41,/42,/43 and Physics P3 remain pending.
