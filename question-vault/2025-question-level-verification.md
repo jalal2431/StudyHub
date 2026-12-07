@@ -67,3 +67,72 @@ The exact ordered regression test now checks all seven question topic arrays, se
 - Overall 2025: **2/51 components and 18/609 references** reviewed.
 - Completed: Maths P1 /12 (11 questions), Maths P4 /42 (7 questions).
 - Remaining F/M components: Physics P1 /12, Physics P2 /22 and Physics P3 /33.
+
+
+## F/M 2025 Physics P1 /12 — reviewed
+
+Reviewed all 40 questions in Cambridge 9702/12/F/M/25 against the published QP and matching MS, then checked chapter assignments against the Cambridge 9702 syllabus for 2025–2027. Three existing tags were corrected; the remaining assignments were checked and retained.
+
+| Q | Final chapter tag(s) | Assessed focus |
+|---:|---|---|
+| 1 | 5 | Work as a scalar quantity |
+| 2 | 1 | Systematic measurement error |
+| 3 | 2 + 3 | Acceleration from a velocity–time graph; resultant force and mass |
+| 4 | 2 | Constant-acceleration take-off |
+| 5 | 2 | Projectile motion and speed through the flight |
+| 6 | 3 | Principle of conservation of momentum |
+| 7 | 3 | Two-dimensional momentum in an inelastic collision |
+| 8 | 3 | Weight/gravitational force while the spacecraft accelerates |
+| 9 | 4 | Centre of gravity and turning effects |
+| 10 | 4 | Density, weight and upthrust |
+| 11 | 4 | Equilibrium of forces in a rod frame |
+| 12 | 1 | Percentage uncertainty in calculated density |
+| 13 | 4 | Support reactions and equilibrium of a uniform plank |
+| 14 | 5 | Derivation of power = force × velocity |
+| 15 | 5 | Conservation of energy on a slope |
+| 16 | 5 | Work done by a constant force |
+| 17 | 5 | Useful power and efficiency in a hydroelectric system |
+| 18 | 2 + 5 | Projectile velocity components and kinetic energy at maximum height |
+| 19 | 6 | Elastic deformation |
+| 20 | 6 | Stress and cross-sectional area |
+| 21 | 6 | Elastic potential energy from a force–extension graph |
+| 22 | 7 | Transverse nature of electromagnetic waves |
+| 23 | 7 | Infrared wavelength range |
+| 24 | 7 | Doppler effect for sound |
+| 25 | 7 | Phase difference in a progressive wave |
+| 26 | 7 | Polarisation and Malus's law |
+| 27 | 8 | Coherence and two-source interference |
+| 28 | 8 | Diffraction and gap width |
+| 29 | 8 | Diffraction grating |
+| 30 | 9 | Charge-carrier rate and drift speed |
+| 31 | 9 | Resistivity and wire dimensions |
+| 32 | 10 | Thermistor resistance and power in a circuit |
+| 33 | 9 | Current, charge and number of electrons |
+| 34 | 10 | Circuit components and sound-emitting symbols |
+| 35 | 10 | Current at a junction and charge transfer |
+| 36 | 10 | E.m.f., internal resistance and terminal p.d. |
+| 37 | 11 | Baryon composition |
+| 38 | 3 + 11 | Momentum conservation in proton emission |
+| 39 | 11 | Quark change in beta-plus decay |
+| 40 | 11 | Charge of a charm quark |
+
+### Corrections made
+
+- **Q1:** changed chapter 1 to chapter 5. The assessed scalar is work, not a measurement/units quantity.
+- **Q18:** added chapter 2 alongside chapter 5 because the calculation uses the horizontal component of projectile velocity at maximum height as well as kinetic energy.
+- **Q38:** added chapter 3 alongside chapter 11. The context is particle physics/proton emission, while the recoil relationship requires conservation of linear momentum.
+
+Q26 remains chapter 7: the official 2025–2027 syllabus places polarisation and Malus's law in topic 7.5. Q27–Q29 remain chapter 8 for interference, diffraction and diffraction grating. Exact ordered chapter-array regression assertions now cover all 40 questions, complete numbering, chapter-level mapping and the direct QP source.
+
+**Cambridge source pair**
+
+- [9702/12 F/M 2025 question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m25_qp_12.pdf)
+- [9702/12 F/M 2025 published mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m25_ms_12.pdf)
+- [Cambridge 9702 syllabus, 2025–2027](https://www.cambridgeinternational.org/Images/664565-2025-2027-syllabus.pdf)
+
+### Updated 2025 progress
+
+- F/M: **3/5 components and 58/67 references** reviewed.
+- Overall 2025: **3/51 components and 58/609 references** reviewed.
+- Completed F/M: Maths P1 /12 (11), Maths P4 /42 (7), Physics P1 /12 (40).
+- Remaining F/M components: Physics P2 /22 and Physics P3 /33.
