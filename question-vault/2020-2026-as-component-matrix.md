@@ -580,3 +580,8 @@ This is a mapping correction only: all three variants remain complete (22/22 que
 ## M/J 2025 Physics P1 /13 regression fixture correction — 8 December 2026
 
 The exact 9702/13/M/J/25 QP confirms Q27 belongs to chapter 7 (electromagnetic spectrum), Q31 to chapter 8 (interference), and Q34 to chapter 9 (wire resistivity). The topical map already contained these correct chapter assignments; the older regression expectation and printed sequence were stale. The expected array and 2025 verification report now match the QP/MS-supported map. No component or question mapping changed.
+
+
+## M/J 2025 Physics P3 /33 Q2 regression fixture correction — 8 December 2026
+
+The 9702/33/M/J/25 QP asks candidates to measure, repeat and compare results using a stated 15% uncertainty. Its Q2 therefore includes practical skill 1.4 (assess the quality and range of measured data) in addition to 3.4 (limitations and improvements). The map already contained both skills; the regression expectation and report were corrected. No question mapping changed.
