@@ -341,3 +341,10 @@ The requested AS scope contains **22 components**: **5 F/M** (9709 /12,/42; 9702
 The mapped-reference totals are **68 F/M + 208 O/N = 276** (Maths 75; Physics 201). The official O/N Physics P3 list is /31,/33,/34,/35,/36; /32 is not listed. The February/March Physics practical is /33. The official March Maths set is /12 and /42.
 
 Evidence and source links: `question-vault/2020-external-component-inventory-audit.md`. This closes the 2020–2026 external inventory comparison for the requested Maths/Physics AS paper scope. The separate 257/257 catalogue-listed QP endpoint audit remains a distinct verification layer; external component completeness and PDF endpoint verification should not be conflated.
+
+
+## Final 2020–2026 inventory totals
+
+The seven year-level external audits reconcile to **257 expected components** and **3,119 mapped references** for the requested released AS Maths/Physics scope: 2020 (22 / 276), 2021 (39 / 471), 2022 (39 / 473), 2023 (39 / 480), 2024 (39 / 475), 2025 (51 / 609), and 2026 released F/M + M/J (28 / 335). The catalogue and topical map match each year's expected component set. M/J/20 was cancelled; O/N/26 remained unreleased at the 7 December 2026 checkpoint. See the year-specific external inventory reports for exact component lists and source tables.
+
+PR #102 merged as `d05dbe9b8e41dff67c6986317f1e446ffffdf0a7`. PR regression run `47859708083`, post-merge regression run `47859942632`, and GitHub Pages deployment run `47859940699` all succeeded.
