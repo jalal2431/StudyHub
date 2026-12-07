@@ -506,3 +506,6 @@ All three O/N Maths P4 variants (/41,/42,/43) are now reviewed: **22/22 question
 ## Reconciled 2024 cross-year question-level status — after PR #130
 
 The 2024 total is now **34/39 components and 465/475 references**. Year-level breakdown: F/M 5/5 (68), M/J 17/17 (203), O/N 12/17 (194). O/N Physics P1/P2 and Maths P1/P4 have all their variants reviewed. Remaining O/N Physics P3 /31,/33,/34,/35,/36: 5 components and 10 question/task references.
+## 2024 question-level audit closure — 7 December 2026
+
+All requested 2024 AS Maths/Physics components are now question-level reviewed: **39/39 components and 475/475 mapped question/task references**. F/M: 5/5 components, 68 references. M/J: 17/17, 203 references. O/N: 17/17, 204 references. The final O/N batch is Physics P3 /31,/33,/34,/35,/36: 10/10 practical-question references. Exact regression assertions cover all five P3 variants' Q1/Q2 skill tags and source URLs.
