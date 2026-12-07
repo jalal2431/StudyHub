@@ -4015,3 +4015,13 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Checked all 19 O/N/21 Physics P2 questions across /21,/22,/23 against direct QP/MS pairs and the per-question topic inventory. Corrected /23 Q4 to include Electric fields (chapter 9) alongside Kinematics (chapter 2); exact chapter-array tests cover all 19 questions.
 - Report: `question-vault/2021-question-level-verification.md`.
 - O/N/21 Physics P1 and P2 (6 components) are now question-level checked. The five P3 variants (/31,/33,/34,/35,/36) remain pending. 2021 is not complete yet.
+
+
+## 2021 question-level audit closeout — 7 December 2026
+
+- All 39 catalogue-listed AS components across F/M, M/J and O/N are now question-level reviewed: 5 F/M + 17 M/J + 17 O/N.
+- O/N/21 Maths P1/P4: all six components reviewed; the documented P1/P4 corrections and exact question arrays are in the audit report.
+- O/N/21 Physics P1/P2/P3: all eleven components reviewed. P1's 120 MCQ chapter tags match the question inventories; P2's 19 questions have exact chapter-array tests, with /23 Q4 corrected to include Electric fields; all five P3 variants' two-task skill sets match the practical requirements.
+- Regression coverage checks exact question sequences, chapter/topic assignments, practical skill arrays and direct QP sources.
+- Report: `question-vault/2021-question-level-verification.md`.
+- 2021 is closed at 39/39 components. The separate 2020–2026 external component inventory remains unchanged.
