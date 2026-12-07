@@ -391,3 +391,37 @@ Reviewed all 11 questions in Cambridge 9709/11/O/N/24 against the question paper
 Exact ordered topic-array assertions now cover all 11 questions, sequential numbering, topic-level classification and the direct QP source URL. The /12 and /13 variants and all three P4 variants remain pending.
 
 2024 progress: **29/39 components and 422/475 references** (F/M 5/5, M/J 17/17, O/N Physics P1 3/3, Physics P2 3/3 and Maths P1 /11 1/3).
+
+
+## O/N 2024 Maths P1 /12 question-level review — 7 December 2026
+
+Reviewed all 10 questions in Cambridge 9709/12/O/N/24 against the question paper and matching published mark scheme. Two topic assignments were corrected after checking the actual question requirements:
+
+- **Q1:** retained only topic 1.5 (Trigonometry). The supplied sine graph is used to identify parameters and count intersections; no differentiation is required.
+- **Q10:** expanded to topics 1.7 + 1.8 (Differentiation; Integration). Part (a) requires the normal using the derivative, while part (b) requires integrating the given derivative to recover the function.
+
+All other topic assignments were checked and retained.
+
+### Ordered question-to-topic mapping
+
+| Question | P1 topic | Coverage checked |
+|---|---|---|
+| Q1 | 1.5 — Trigonometry | Sine graph parameters and number of intersections |
+| Q2 | 1.6 — Series | Arithmetic progression sums |
+| Q3 | 1.7 — Differentiation | Gradient of a chord and limiting gradient |
+| Q4 | 1.6 — Series | Binomial expansion and constant term |
+| Q5 | 1.2 — Functions | Inverse function, graph reflection and domain |
+| Q6 | 1.4 — Circular measure | Sector perimeter and area |
+| Q7 | 1.1 + 1.8 — Quadratics; Integration | Vertex of a quadratic and area between curve and line |
+| Q8 | 1.3 — Coordinate geometry | Circle equation, tangent and normal |
+| Q9 | 1.1 + 1.2 — Quadratics; Functions | Curve/line intersections and parameter values |
+| Q10 | 1.7 + 1.8 — Differentiation; Integration | Normal at a point and integration to recover a function |
+
+### Source pair
+
+- [9709/12 October/November 2024 question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_qp_12.pdf)
+- [9709/12 October/November 2024 published mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_ms_12.pdf)
+
+Exact ordered topic-array assertions now cover all 10 questions, sequential numbering, topic-level classification and the direct QP source URL. The /13 variant and all three P4 variants remain pending.
+
+2024 progress: **30/39 components and 432/475 references** (F/M 5/5, M/J 17/17, O/N Physics P1 3/3, Physics P2 3/3 and Maths P1 /11,/12 2/3).
