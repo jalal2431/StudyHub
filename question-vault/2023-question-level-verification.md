@@ -271,3 +271,33 @@ The topic-count cross-checks are consistent with the final chapter assignments. 
 Secondary topic cross-checks: [9702/11](https://revizona.com/a-level/physics-9702/past-papers/9702-11-o-n-23/), [9702/12](https://revizona.com/a-level/physics-9702/past-papers/9702-12-o-n-23/), and [9702/13](https://revizona.com/a-level/physics-9702/past-papers/9702-13-o-n-23/).
 
 O/N Physics P1 is now complete at **3/3 components**. The 2023 O/N session has **9/17** components reviewed at question level (Maths P1/P4 six; Physics P1 three). Combined 2023 progress is **31/39 components**: F/M 5/5, M/J 17/17, O/N 9/17. Remaining O/N Physics: P2 three components and P3 five variants. The external inventory remains 39 components / 480 mapped references.
+
+
+## October/November 2023 Physics Paper 2 — completed 3/3 variants
+
+All three O/N Physics P2 variants were reviewed question-by-question against the Cambridge QPs and matching mark schemes: 9702/21 (7 questions), /22 (7 questions) and /23 (8 questions), **22 questions total**. The map remains chapter-level for Physics P2; each question is assigned every relevant AS chapter.
+
+### Final question-to-chapter mapping
+
+| Component | Ordered question chapter assignments |
+|---|---|
+| 9702/21 | Q1: 1; Q2: 4,6; Q3: 2,3; Q4: 7,8; Q5: 7; Q6: 9,10; Q7: 11 |
+| 9702/22 | Q1: 1,2; Q2: 3,4; Q3: 5,6; Q4: 3; Q5: 7,8; Q6: 9,10; Q7: 11 |
+| 9702/23 | Q1: 1,4; Q2: 2; Q3: 3,4,5; Q4: 6; Q5: 7,8; Q6: 7; Q7: 9,10; Q8: 11 |
+
+Chapter key: 1 Physical quantities and units; 2 Kinematics; 3 Dynamics; 4 Forces, density and pressure; 5 Work, energy and power; 6 Deformation of solids; 7 Waves; 8 Superposition; 9 Electricity; 10 D.C. circuits; 11 Particle physics.
+
+### Map corrections
+
+- **9702/21:** Q1 is measurement/scalars-vectors (chapter 1), not chapter 4; Q2 combines upthrust with stress/strain and elastic energy (4,6); Q3 combines motion graphs and elastic collision/momentum (2,3); Q5 is Doppler effect and sound intensity (7); Q6 uses LDR and circuit analysis (9,10).
+- **9702/22:** Q1 combines SI units and kinematics (1,2); Q2 combines terminal-velocity dynamics with upthrust/density (3,4); Q3 combines spring deformation and energy transfers (5,6); Q6 includes resistivity and series-circuit/LDR analysis (9,10).
+- **9702/23:** Q3 spans equilibrium/upthrust, momentum transfer and kinetic energy (3,4,5); Q6 is Doppler effect and progressive-wave intensity (7); Q7 combines resistivity/current with potential-divider circuitry (9,10).
+- Remaining assignments were checked against the question stems and mark-scheme methods and retained.
+
+### Official Cambridge source pairs
+
+- [9702/21 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_21.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_ms_21.pdf)
+- [9702/22 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_22.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_ms_22.pdf)
+- [9702/23 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_23.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_ms_23.pdf)
+
+Exact ordered chapter-array assertions now cover all 22 questions, sequential numbering, chapter-level mapping and exact direct QP URLs. The entire 2023 O/N session has **12/17** components reviewed (Maths P1/P4 six; Physics P1 three; Physics P2 three). Combined 2023 progress is **34/39 components**: F/M 5/5, M/J 17/17, O/N 12/17. Only O/N Physics P3 (five variants) remains. The external inventory remains 39 components / 480 mapped references.
