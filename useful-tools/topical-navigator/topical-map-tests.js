@@ -689,6 +689,10 @@ const physicsFM25P2V2=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&
 assert.equal(physicsFM25P2V2.length,7,"9702/22/F/M/25 has seven mapped structured questions");
 assert.deepEqual(physicsFM25P2V2.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7"],"all February/March Physics P2 questions are mapped exactly once");
 assert.ok(physicsFM25P2V2.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m25_qp_22.pdf"),"February/March Physics P2 maps to the exact source QP");
+assert.deepEqual(physicsFM25P2V2.sort((a,b)=>Number(a.question)-Number(b.question)).map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1)))),[
+ [1,4],[4],[2,3,5],[7,8],[7],[9],[3,11]
+],"9702/22/F/M/25 chapter assignments match the reviewed QP/MS question by question");
+assert.ok(physicsFM25P2V2.every(r=>r.mappingLevel==="chapter"),"9702/22/F/M/25 uses chapter-level mapping");
 
 const physicsMJ25P2V1=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="25"&&r.session==="s"&&r.component==="21");
 assert.equal(physicsMJ25P2V1.length,7,"9702/21/M/J/25 has seven mapped structured questions");
@@ -759,6 +763,11 @@ const physicsFM25P3V33=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.
 assert.equal(physicsFM25P3V33.length,2,"9702/33/F/M/25 has two mapped practical questions");
 assert.deepEqual(physicsFM25P3V33.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2"],"both February/March Paper 3 questions are mapped exactly once");
 assert.ok(physicsFM25P3V33.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m25_qp_33.pdf"),"Paper 3 questions use topic-level practical-skill mapping and the exact QP source");
+assert.deepEqual(physicsFM25P3V33.sort((a,b)=>Number(a.question)-Number(b.question)).map(r=>r.topicIds),[
+ ["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"],
+ ["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]
+],"9702/33/F/M/25 practical-skill assignments match both reviewed tasks and the QP/MS");
+
 assert.ok(physicsFM25P3V33.find(r=>r.question==="1").topicIds.includes("9702-p3-2.3")&&physicsFM25P3V33.find(r=>r.question==="1").topicIds.includes("9702-p3-3.1"),"Paper 3 Q1 includes graph construction and graph analysis skills");
 assert.ok(physicsFM25P3V33.find(r=>r.question==="2").topicIds.includes("9702-p3-3.3")&&physicsFM25P3V33.find(r=>r.question==="2").topicIds.includes("9702-p3-3.2"),"Paper 3 Q2 includes uncertainty and data-supported conclusions");
 assert.equal(subject.physics.papers.find(p=>p.id==="p3").chapters.length,3,"Physics Paper 3 reuses the three existing practical-skill chapters");

@@ -136,3 +136,63 @@ Q26 remains chapter 7: the official 2025–2027 syllabus places polarisation and
 - Overall 2025: **3/51 components and 58/609 references** reviewed.
 - Completed F/M: Maths P1 /12 (11), Maths P4 /42 (7), Physics P1 /12 (40).
 - Remaining F/M components: Physics P2 /22 and Physics P3 /33.
+
+
+## F/M 2025 Physics P2 /22 — reviewed
+
+Reviewed all seven structured questions in Cambridge 9702/22/F/M/25 against the published QP and matching MS. Two existing chapter assignments were incomplete and have been corrected.
+
+| Question | Final chapter tag(s) | Assessed focus |
+|---:|---|---|
+| Q1 | 1 + 4 | Accuracy, density calculation, percentage uncertainty and comparison of measurement ranges |
+| Q2 | 4 | Principle of moments, beam equilibrium, upthrust and hydrostatic pressure |
+| Q3 | 2 + 3 + 5 | Acceleration, kinetic-energy gain, force as rate of change of momentum and braking |
+| Q4 | 7 + 8 | Microwave wavelength and stationary-wave formation, nodes and antinodes |
+| Q5 | 7 | Sound wavelength from CRO trace and Doppler effect as the loudspeaker moves |
+| Q6 | 9 | Potential difference, resistivity, charge-carrier density, drift speed and resistance of a non-uniform wire |
+| Q7 | 3 + 11 | Alpha decay and recoil speed from conservation of momentum; particle/nuclear properties |
+
+### Corrections made
+
+- **Q4:** expanded from chapter 8 to chapters 7+8. The stationary-wave structure is superposition (chapter 8), while calculating wavelength from microwave frequency and wave speed uses progressive-wave content (chapter 7).
+- **Q7:** expanded from chapter 11 to chapters 3+11. The decay context and nuclear quantities belong to particle physics, but the recoil calculation explicitly applies conservation of linear momentum from dynamics.
+
+Q1's measurement/density split (1+4), Q2's forces/density classification (4), Q3's kinematics/dynamics/energy combination (2+3+5), Q5's wave/Doppler content (7), and Q6's electrical properties (9) were checked and retained. Exact ordered chapter-array regression assertions cover all seven questions, complete numbering, chapter-level mapping and direct QP source.
+
+**Cambridge source pair**
+
+- [9702/22 F/M 2025 question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m25_qp_22.pdf)
+- [9702/22 F/M 2025 published mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m25_ms_22.pdf)
+- [Cambridge 9702 syllabus, 2025–2027](https://www.cambridgeinternational.org/Images/664565-2025-2027-syllabus.pdf)
+
+### Updated 2025 progress
+
+- F/M: **4/5 components and 65/67 references** reviewed.
+- Overall 2025: **4/51 components and 65/609 references** reviewed.
+- Completed F/M: Maths P1 /12 (11), Maths P4 /42 (7), Physics P1 /12 (40), Physics P2 /22 (7).
+- Remaining F/M component: Physics P3 /33 (two practical tasks).
+
+
+## F/M 2025 Physics P3 /33 — reviewed
+
+Reviewed both practical tasks in Cambridge 9702/33/F/M/25 against the published QP and matching MS. The existing practical-skill assignments were checked and retained; no map correction was justified.
+
+| Task | Practical-skill tags | Coverage |
+|---|---|---|
+| Q1 | P3.1.1, P3.1.2, P3.1.3, P3.1.4, P3.2.1, P3.2.2, P3.2.3, P3.3.1 | Set up the electrical circuit; measure resistance-wire length and current; collect six sets; tabulate (x) and (1/I); plot (1/I) against (x); determine gradient/intercept; calculate constants and resistance per unit length |
+| Q2 | P3.1.1, P3.1.2, P3.1.3, P3.2.2, P3.3.2, P3.3.3, P3.3.4 | Investigate thermal expansion of plastic pipe; measure lengths, distances and temperatures; calculate changes and uncertainty; repeat with a second pipe; calculate two values of (k); assess the proposed relationship; identify limitations and improvements |
+
+### Verification notes
+
+- Q1's skill set includes apparatus setup, repeated measurements, measuring technique, data range/quality, table construction, raw and calculated data, graph plotting and graph interpretation.
+- Q2's skill set includes apparatus setup, data collection, measurement, recording raw/calculated values, drawing a data-supported conclusion, estimating uncertainty, and evaluating limitations/improvements.
+- Exact ordered regression assertions now cover both tasks, task numbering, practical-skill-level classification and the direct QP source URL.
+
+**Cambridge source pair**
+
+- [9702/33 F/M 2025 question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m25_qp_33.pdf)
+- [9702/33 F/M 2025 published mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m25_ms_33.pdf)
+
+### F/M 2025 closure
+
+All five F/M 2025 in-scope components are now reviewed: Maths P1 /12 (11 questions), Maths P4 /42 (7), Physics P1 /12 (40), Physics P2 /22 (7) and Physics P3 /33 (2 practical tasks). F/M is **5/5 components and 67/67 references**. Overall 2025 progress is **5/51 components and 67/609 references**. Remaining 2025 sessions/components are May/June and October/November.
