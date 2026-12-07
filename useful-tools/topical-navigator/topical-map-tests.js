@@ -1864,4 +1864,15 @@ for(const [component,expected] of Object.entries(on22PhysicsP2Specs)){
  assert.ok(rows.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w22_qp_"+component+".pdf"),"9702/"+component+"/O/N/22 P2 uses chapter tags and exact direct QP source");
 }
 
+
+const on22PhysicsP3Q1Skills=["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"];
+const on22PhysicsP3Q2Skills=["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"];
+for(const component of ["31","33","34","35","36"]){
+ const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.code==="9702"&&r.year==="22"&&r.session==="w"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,2,"9702/"+component+"/O/N/22 P3 has both practical tasks");
+ assert.deepEqual(rows.map(r=>Number(r.question)),[1,2],"9702/"+component+"/O/N/22 P3 task numbering is complete");
+ assert.deepEqual(rows.map(r=>r.topicIds),[on22PhysicsP3Q1Skills,on22PhysicsP3Q2Skills],"9702/"+component+"/O/N/22 P3 practical-skill arrays match the two task structures");
+ assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w22_qp_"+component+".pdf"),"9702/"+component+"/O/N/22 P3 uses practical-skill topics and exact direct QP source");
+}
+
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
