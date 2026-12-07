@@ -240,3 +240,39 @@ Exact ordered chapter-array assertions cover all 20 questions, complete sequenti
 - [9702/23 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_23.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_ms_23.pdf)
 
 O/N 2024 question-level progress is **3/17 components** (Physics P2 three variants, 20 questions). Combined 2024 progress is **25/39 components and 291/475 references**; the remaining O/N Maths P1/P4 and Physics P1/P3 components are pending.
+
+
+## O/N 2024 Physics P1 /11 question-level review — 7 December 2026
+
+Reviewed all 40 MCQs in Cambridge 9702/11/O/N/24 against the question paper and its matching published mark scheme. The existing chapter assignments were checked and retained; no topical-map correction was justified for this variant.
+
+### Ordered question-to-chapter mapping
+
+| Questions | AS Physics chapter | Coverage checked |
+|---|---|---|
+| Q1–Q4 | 1 — Physical quantities and units | Moment dimensions, vector/scalar quantities, uncertainty propagation, estimation |
+| Q5–Q6 | 2 — Kinematics | Projectile motion and average speed over a journey |
+| Q7 | 3 + 5 — Dynamics; Work, energy and power | Momentum and kinetic energy relationship |
+| Q8 | 4 — Forces, density and pressure | Contact forces and friction at a wall |
+| Q9–Q10 | 3 — Dynamics | Terminal-velocity graph and acceleration of a lift/counterbalance system |
+| Q11–Q12 | 3 — Dynamics | Impulse/force and conservation of momentum in a two-dimensional collision |
+| Q13–Q14 | 2 — Kinematics | Free-fall speed comparison and velocity–time graph interpretation |
+| Q15 | 4 — Forces, density and pressure | Upthrust and resultant force |
+| Q16–Q17 | 4 — Forces, density and pressure | Moments and couples |
+| Q18 | 5 — Work, energy and power | Work done by gravity over a complete up-and-down path |
+| Q19–Q23 | 6 — Deformation of solids | Hooke's law, Young modulus, force–extension graph, elastic energy and composite wire extension |
+| Q24–Q26 | 7 — Waves | Progressive waves, electromagnetic spectrum and frequency/period |
+| Q27–Q28 | 8 — Superposition | Coherence and interference intensity |
+| Q29 | 7 — Waves | Transverse versus longitudinal wave polarisation |
+| Q30 | 8 — Superposition | Diffraction grating and higher-order maxima |
+| Q31–Q37 | 10 — D.C. circuits | Kirchhoff's laws, LDRs, parallel lamps, internal resistance, diodes and potentiometer |
+| Q38–Q40 | 11 — Particle physics | Fundamental particles, beta-plus decay and hadron composition |
+
+### Source pair
+
+- [9702/11 October/November 2024 question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_11.pdf)
+- [9702/11 October/November 2024 published mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_ms_11.pdf)
+
+Exact ordered chapter-array assertions now cover all 40 MCQs, sequential numbering, chapter-level classification and the direct QP source URL. The /12 and /13 variants have not been counted as reviewed in this milestone.
+
+2024 progress: F/M 5/5 components (68 references), M/J 17/17 (203 references), O/N Physics P2 /21,/22,/23 (20 references) plus Physics P1 /11 (40 references). Combined **26/39 components and 331/475 references**.
