@@ -350,3 +350,52 @@ Exact ordered topic-array regression assertions now cover all 21 questions, sequ
 - F/M: **5/5 components and 67/67 references** reviewed.
 - M/J: **6/17 components and 53 references** reviewed (Maths P1 and P4, all three variants each).
 - Overall 2025: **11/51 components and 120/609 references** reviewed.
+
+
+## M/J 2025 Physics P1 /11, /12 and /13 — reviewed
+
+All 120 MCQs across 9702/11, /12 and /13 were reviewed against the Cambridge QPs and published MS. Seven cross-topic/chapter assignments were corrected; the rest were checked and retained.
+
+### 9702/11 — final chapter sequence
+
+Q1–40, in order:
+
+`1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 5, 4, 4, 4, 4, 5, 5, 3+5, 5, 6, 6, 6, 7, 7, 7, 7, 7, 8, 8, 8, 9, 9, 10, 10, 10, 10, 11, 11, 11`
+
+**Correction:** Q19 now includes chapter 3 alongside chapter 5 because the question relates kinetic energy change directly to a change in momentum.
+
+### 9702/12 — final chapter sequence
+
+Q1–40, in order:
+
+`1, 1, 1+4, 1, 7, 2, 2+3, 2, 3, 3+5, 3, 3, 3+5, 4, 4, 4, 4, 5, 5, 5, 6, 6, 6, 7+8, 7, 7, 7, 7, 8, 8, 8, 9, 9, 9, 10, 10, 10, 11, 11, 11`
+
+Corrections:
+- **Q3:** add chapter 1 to chapter 4 for measurement uncertainty in the density calculation.
+- **Q7:** add chapter 2 to chapter 3 for the motion after the additional force acts.
+- **Q10:** add chapter 5 to chapter 3 for the kinetic-energy condition in an elastic collision.
+- **Q13:** add chapter 5 to chapter 3 because both momentum and kinetic energy are compared after the rock enters the moving cart.
+- **Q24:** add chapter 7 to chapter 8 because the stationary-wave antinode spacing is used with the electromagnetic wave speed to find microwave frequency.
+
+### 9702/13 — final chapter sequence
+
+Q1–40, in order:
+
+`1, 9, 1, 1, 2, 2, 2, 3, 3, 3, 3+11, 4, 4, 4, 4, 5, 5, 5, 5, 6, 6, 6, 7, 7, 7, 7, 8, 8, 8, 8, 9, 9, 9, 10, 10, 10, 10, 11, 11, 11`
+
+**Correction:** Q11 adds chapter 11 to chapter 3 because the nucleus-collision context belongs to particle physics while the impossible trajectory is identified using momentum conservation. Q19 is correctly retained in chapter 5 for kinetic energy.
+
+Exact ordered chapter-array regression assertions cover all 120 MCQs, complete sequential numbering, chapter-level classification and each exact direct QP source.
+
+### Cambridge QP/MS source pairs
+
+- [9702/11 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_11.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_11.pdf)
+- [9702/12 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_12.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_12.pdf)
+- [9702/13 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_13.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_13.pdf)
+- [Cambridge 9702 syllabus, 2025–2027](https://www.cambridgeinternational.org/Images/664565-2025-2027-syllabus.pdf)
+
+### Updated 2025 progress
+
+- F/M: **5/5 components and 67/67 references** reviewed.
+- M/J: **9/17 components and 173 references** reviewed (Maths P1/P4 and Physics P1, all three variants each).
+- Overall 2025: **14/51 components and 240/609 references** reviewed.
