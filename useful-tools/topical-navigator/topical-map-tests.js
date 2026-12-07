@@ -1754,4 +1754,57 @@ assert.deepEqual(fm22PhysicsP2Rows.map(r=>Number(r.question)),[1,2,3,4,5,6,7],"9
 assert.deepEqual(fm22PhysicsP2Rows.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1))).sort((a,b)=>a-b)),fm22PhysicsP2Expected,"9702/22/F/M/22 chapter tags include all question-level topic areas");
 assert.ok(fm22PhysicsP2Rows.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m22_qp_22.pdf"),"9702/22/F/M/22 Physics P2 uses chapter-level tags and its exact direct QP source");
 
+
+/* 2022 May/June question-level cross-checks. P2 /21 and all P3 variants remain a separate pending review. */
+const mj22MathsP1Specs={
+ "11":[["9709-p1-1.1"],["9709-p1-1.6"],["9709-p1-1.6","9709-p1-1.1"],["9709-p1-1.5"],["9709-p1-1.4"],["9709-p1-1.2"],["9709-p1-1.3","9709-p1-1.8"],["9709-p1-1.2","9709-p1-1.5"],["9709-p1-1.3"],["9709-p1-1.7","9709-p1-1.8"]],
+ "12":[["9709-p1-1.6"],["9709-p1-1.6"],["9709-p1-1.8"],["9709-p1-1.6"],["9709-p1-1.1","9709-p1-1.3"],["9709-p1-1.8"],["9709-p1-1.4"],["9709-p1-1.3"],["9709-p1-1.7"],["9709-p1-1.2","9709-p1-1.7"],["9709-p1-1.1","9709-p1-1.5"]],
+ "13":[["9709-p1-1.6"],["9709-p1-1.5"],["9709-p1-1.6"],["9709-p1-1.2"],["9709-p1-1.1","9709-p1-1.5"],["9709-p1-1.1","9709-p1-1.2"],["9709-p1-1.3"],["9709-p1-1.7","9709-p1-1.8"],["9709-p1-1.4"],["9709-p1-1.7","9709-p1-1.8"],["9709-p1-1.7"]]
+};
+for(const [component,expected] of Object.entries(mj22MathsP1Specs)){
+ const rows=map.filter(r=>r.subject==="maths"&&r.paperId==="p1"&&r.code==="9709"&&r.year==="22"&&r.session==="s"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,expected.length,"9709/"+component+"/M/J/22 P1 has all mapped questions");
+ assert.deepEqual(rows.map(r=>Number(r.question)),Array.from({length:expected.length},(_,i)=>i+1),"9709/"+component+"/M/J/22 P1 question numbering is sequential");
+ assert.deepEqual(rows.map(r=>r.topicIds),expected,"9709/"+component+"/M/J/22 P1 topic assignments match the question inventory");
+ assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s22_qp_"+component+".pdf"),"9709/"+component+"/M/J/22 P1 uses topic tags and the exact QP source");
+}
+
+const mj22MathsP4Specs={
+ "41":[["9709-p4-4.2"],["9709-p4-4.4"],["9709-p4-4.1"],["9709-p4-4.1"],["9709-p4-4.4","9709-p4-4.5"],["9709-p4-4.2"],["9709-p4-4.2","9709-p4-4.3","9709-p4-4.4"]],
+ "42":[["9709-p4-4.3","9709-p4-4.5"],["9709-p4-4.1"],["9709-p4-4.2","9709-p4-4.4"],["9709-p4-4.2"],["9709-p4-4.1"],["9709-p4-4.5"],["9709-p4-4.2"]],
+ "43":[["9709-p4-4.3"],["9709-p4-4.2"],["9709-p4-4.2"],["9709-p4-4.1"],["9709-p4-4.4","9709-p4-4.5"],["9709-p4-4.1","9709-p4-4.4"],["9709-p4-4.2"]]
+};
+for(const [component,expected] of Object.entries(mj22MathsP4Specs)){
+ const rows=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.code==="9709"&&r.year==="22"&&r.session==="s"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,7,"9709/"+component+"/M/J/22 Mechanics has all seven questions");
+ assert.deepEqual(rows.map(r=>Number(r.question)),[1,2,3,4,5,6,7],"9709/"+component+"/M/J/22 Mechanics question numbering is sequential");
+ assert.deepEqual(rows.map(r=>r.topicIds),expected,"9709/"+component+"/M/J/22 Mechanics topic assignments match the question review");
+ assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s22_qp_"+component+".pdf"),"9709/"+component+"/M/J/22 Mechanics uses topic tags and the exact QP source");
+}
+
+const mj22PhysicsP1Specs={
+ "11":[1,1,1,1,2,2,3,3,3,3,4,4,4,4,4,5,5,5,6,6,7,7,8,7,7,8,8,8,8,8,9,9,9,9,10,10,10,11,11,11],
+ "12":[1,1,1,2,2,2,3,3,3,3,4,4,4,4,4,5,5,5,6,6,7,7,7,7,7,7,8,8,8,8,9,9,9,9,10,10,10,11,11,11],
+ "13":[1,1,1,1,1,2,2,3,3,2,3,4,4,4,4,5,5,5,5,6,6,7,7,7,7,7,8,8,8,8,8,9,9,9,9,10,10,10,11,11]
+};
+for(const [component,expected] of Object.entries(mj22PhysicsP1Specs)){
+ const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="22"&&r.session==="s"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,40,"9702/"+component+"/M/J/22 P1 has all 40 questions");
+ assert.deepEqual(rows.map(r=>Number(r.question)),Array.from({length:40},(_,i)=>i+1),"9702/"+component+"/M/J/22 P1 question numbering is complete and sequential");
+ assert.deepEqual(rows.map(r=>Number(r.chapterIds[0].split("-").at(-1))),expected,"9702/"+component+"/M/J/22 P1 chapter assignments match the per-question topic inventory");
+ assert.ok(rows.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s22_qp_"+component+".pdf"),"9702/"+component+"/M/J/22 P1 uses chapter tags and the exact QP source");
+}
+
+const mj22PhysicsP2Specs={
+ "22":[[1],[4],[2],[3],[8],[9,10],[11]],
+ "23":[[1],[2,5],[2,3],[5,9],[7],[9,10],[11]]
+};
+for(const [component,expected] of Object.entries(mj22PhysicsP2Specs)){
+ const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="22"&&r.session==="s"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,7,"9702/"+component+"/M/J/22 P2 has all seven questions");
+ assert.deepEqual(rows.map(r=>Number(r.question)),[1,2,3,4,5,6,7],"9702/"+component+"/M/J/22 P2 question numbering is sequential");
+ assert.deepEqual(rows.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1))).sort((a,b)=>a-b)),expected,"9702/"+component+"/M/J/22 P2 chapter assignments match the per-question topic inventory");
+ assert.ok(rows.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s22_qp_"+component+".pdf"),"9702/"+component+"/M/J/22 P2 uses chapter tags and the exact QP source");
+}
+
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
