@@ -3947,3 +3947,12 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Report: `question-vault/2021-question-level-verification.md`.
 - Scope: F/M/21 five components reviewed; 34 M/J and O/N components remain for question-level review. Do not mark 2021 complete yet.
 - Next: continue with 2021 May/June components, then October/November, preserving exact variant boundaries.
+
+
+## May/June 2021 Physics P1 question-level review — 7 December 2026
+
+- Reviewed all three M/J/21 Physics P1 papers (9702/11, /12, /13) and matching mark schemes.
+- Corrected electric-field crosswalks, spring elastic-behaviour topic, stationary-wave classification, battery-energy mapping and alpha-particle/nuclear mapping. Exact 40-question arrays are asserted for all variants.
+- Report: `question-vault/2021-question-level-verification.md`.
+- PR #108 merged as `8182a4e`; its final regression/browser run `47865901110` passed.
+- Remaining M/J/21 Physics work: P2 /21,/22,/23 and P3 /31–/35. M/J Maths and all O/N components also remain to be reviewed.
