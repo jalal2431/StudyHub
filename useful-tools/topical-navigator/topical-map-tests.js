@@ -153,6 +153,19 @@ const mathsMJU25V1=map.filter(r=>r.subject==="maths"&&r.paperId==="p1"&&r.year==
 assert.equal(mathsMJU25V1.length,10,"9709/11/M/J/25 has ten mapped questions");
 assert.deepEqual(mathsMJU25V1.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7","8","9","10"],"all ten printed questions are mapped exactly once");
 assert.ok(mathsMJU25V1.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_11.pdf"),"new mappings point to the exact source question paper");
+assert.deepEqual(mathsMJU25V1.sort((a,b)=>Number(a.question)-Number(b.question)).map(r=>r.topicIds),[
+ ["9709-p1-1.5"],
+ ["9709-p1-1.7","9709-p1-1.8"],
+ ["9709-p1-1.6"],
+ ["9709-p1-1.8"],
+ ["9709-p1-1.6"],
+ ["9709-p1-1.1","9709-p1-1.3"],
+ ["9709-p1-1.7"],
+ ["9709-p1-1.3"],
+ ["9709-p1-1.4"],
+ ["9709-p1-1.2"]
+],"9709/11/M/J/25 topic assignments match the reviewed QP/MS question by question");
+assert.ok(mathsMJU25V1.every(r=>r.mappingLevel==="topic"),"9709/11/M/J/25 uses syllabus-topic-level mapping");
 const mathsMJU25V3=map.filter(r=>r.subject==="maths"&&r.paperId==="p1"&&r.year==="25"&&r.session==="s"&&r.component==="13");
 assert.equal(mathsMJU25V3.length,11,"9709/13/M/J/25 has eleven mapped questions");
 assert.deepEqual(mathsMJU25V3.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7","8","9","10","11"],"all eleven printed questions are mapped exactly once");
