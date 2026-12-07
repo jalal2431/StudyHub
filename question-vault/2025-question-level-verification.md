@@ -381,9 +381,11 @@ Corrections:
 
 Q1–40, in order:
 
-`1, 9, 1, 1, 2, 2, 2, 3, 3, 3, 3+11, 4, 4, 4, 4, 5, 5, 5, 5, 6, 6, 6, 7, 7, 7, 7, 8, 8, 8, 8, 9, 9, 9, 10, 10, 10, 10, 11, 11, 11`
+`1, 9, 1, 1, 2, 2, 2, 3, 3, 3, 3+11, 4, 4, 4, 4, 5, 5, 5, 5, 6, 6, 6, 6, 7, 7, 7, 7, 8, 8, 8, 8, 9, 9, 9, 10, 10, 10, 10, 11, 11, 11`
 
 **Correction:** Q11 adds chapter 11 to chapter 3 because the nucleus-collision context belongs to particle physics while the impossible trajectory is identified using momentum conservation. Q19 is correctly retained in chapter 5 for kinetic energy.
+
+**Regression follow-up:** the original /13 QP confirms Q27 is chapter 7 (electromagnetic spectrum), Q31 is chapter 8 (interference/fringe separation), and Q34 is chapter 9 (wire resistivity). The map already had these assignments; the older test expectation and printed chapter sequence were stale and have now been aligned to the source-based map.
 
 Exact ordered chapter-array regression assertions cover all 120 MCQs, complete sequential numbering, chapter-level classification and each exact direct QP source.
 
