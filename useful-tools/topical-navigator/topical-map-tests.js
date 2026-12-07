@@ -2014,4 +2014,28 @@ for(const [component,expected] of Object.entries(mj23PhysicsP1Specs)){
  assert.ok(rows.every(r=>r.chapterIds.length===1&&r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_"+component+".pdf"),"9702/"+component+"/M/J/23 P1 uses one reviewed chapter tag and its exact direct QP source");
 }
 
+
+
+/* 2023 October/November Mathematics P1/P4 question-level review.
+ * Arrays are based on the official QPs and matching mark schemes. The O/N P1
+ * calculus questions in /12 Q3 and /13 Q1 were reclassified from coordinate
+ * geometry after checking the actual integration/differentiation methods.
+ */
+const on23MathsSpecs={
+ "p1-11":[["1.6"],["1.1"],["1.7"],["1.2"],["1.5"],["1.4"],["1.6"],["1.4"],["1.2"],["1.7"],["1.3"]],
+ "p1-12":[["1.6"],["1.5"],["1.7","1.8"],["1.4"],["1.6"],["1.7"],["1.5"],["1.2"],["1.4"],["1.7"],["1.3"]],
+ "p1-13":[["1.8"],["1.3"],["1.5"],["1.6"],["1.6"],["1.7"],["1.2"],["1.7"],["1.7"],["1.4"],["1.8"]],
+ "p4-41":[["4.5"],["4.4"],["4.2"],["4.2","4.4"],["4.1"],["4.4","4.5"],["4.2"]],
+ "p4-42":[["4.5"],["4.1"],["4.1","4.2","4.4","4.5"],["4.1","4.2","4.4"],["4.2","4.3","4.5"],["4.4","4.5"],["4.2"]],
+ "p4-43":[["4.2"],["4.2","4.3","4.4","4.5"],["4.1","4.4"],["4.5"],["4.1"],["4.2"],["4.1","4.4"]]
+};
+for(const [key,expected] of Object.entries(on23MathsSpecs)){
+ const [paperId,component]=key.split("-");
+ const rows=map.filter(r=>r.subject==="maths"&&r.paperId===paperId&&r.code==="9709"&&r.year==="23"&&r.session==="w"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,expected.length,"9709/"+component+"/O/N/23 "+paperId.toUpperCase()+" has every numbered question");
+ assert.deepEqual(rows.map(r=>Number(r.question)),Array.from({length:expected.length},(_,i)=>i+1),"9709/"+component+"/O/N/23 question numbering is complete");
+ assert.deepEqual(rows.map(r=>r.topicIds.map(id=>id.split("-").slice(-1)[0])),expected,"9709/"+component+"/O/N/23 topic assignments match the reviewed QP/MS");
+ assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w23_qp_"+component+".pdf"),"9709/"+component+"/O/N/23 uses topic-level tags and its exact direct QP source");
+}
+
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
