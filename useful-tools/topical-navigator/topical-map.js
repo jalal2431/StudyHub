@@ -1528,17 +1528,17 @@ addTopics("cs","p2","9608","20","w","23","https://dynamicpapers.com/wp-content/u
 // 2023 October/November Physics Paper 1 variant 11 — 40 MCQs.
 // Topic assignments checked question-by-question against the printed QP and syllabus.
 addChapterTopics("23","w","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_11.pdf",[
- [1],[1],[1],[1],[2],[2],[3],[3],[4],[3],
- [4],[4],[4],[4],[5],[5],[5],[6],[6],[8],
+ [1],[1],[1],[1],[2],[2],[3],[3],[3],[3],
+ [4],[4],[4],[4],[5],[5],[5],[6],[6],[7],
  [7],[7],[7],[7],[8],[8],[8],[8],[8],[9],
- [10],[10],[9],[10],[10],[10],[10],[11],[11],[11]
+ [10],[9],[9],[10],[10],[10],[10],[11],[11],[11]
 ]);
 
 // 2023 October/November Physics Paper 1 variant 13 — 40 MCQs.
 // Independently classified question-by-question from the printed /13 QP;
 // do not reuse the /11 sequence because the variant has a different order.
 addChapterTopics("23","w","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_13.pdf",[
- [7],[9],[1],[2],[2],[2],[3],[3],[4],[3],
+ [1],[1],[1],[1],[2],[2],[3],[3],[3],[3],
  [4],[4],[4],[4],[5],[5],[5],[6],[6],[7],
  [7],[7],[7],[7],[8],[8],[8],[8],[8],[9],
  [9],[9],[10],[10],[10],[10],[10],[11],[11],[11]
