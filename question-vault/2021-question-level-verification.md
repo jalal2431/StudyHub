@@ -200,3 +200,17 @@ Sources:
 - [9709/43 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s21_qp_43.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s21_ms_43.pdf)
 
 This completes M/J/21 Maths P4 only. M/J Maths P1 and all O/N/21 components remain pending.
+
+
+## May/June 2021 Maths P1 — question-level verification
+
+All three M/J/21 Pure Mathematics 1 papers (9709/11, /12 and /13) and their matching mark schemes were reviewed. The existing question-to-topic assignments were retained; the multi-topic questions already cover the required combinations of algebra/functions, coordinate geometry/calculus, and circular measure/trigonometry. Exact ordered arrays for all 34 questions have now been added to the regression suite, so future changes cannot silently alter the reviewed crosswalk.
+
+Sources:
+- [9709/11 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s21_qp_11.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s21_ms_11.pdf)
+- [9709/12 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s21_qp_12.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s21_ms_12.pdf)
+- [9709/13 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s21_qp_13.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s21_ms_13.pdf)
+
+## 2021 May/June question-level status
+
+All 17 M/J/21 components are now question-level reviewed: Maths P1 (3 variants), Maths P4 (3), Physics P1 (3), Physics P2 (3) and Physics P3 (5). The remaining 17 O/N/21 components are the outstanding 2021 session batch.
