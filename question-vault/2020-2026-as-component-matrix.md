@@ -437,4 +437,19 @@ All five O/N Physics P3 variants (/31,/33,/34,/35,/36) are now reviewed at task 
 
 ## 2024 F/M AS question-level review — 7 December 2026
 
-The five F/M/24 Maths/Physics components are now reviewed: 9709/12 (11), 9709/42 (7), 9702/12 (40), 9702/22 (8), and 9702/33 (two practical tasks), totalling **68/68 question/task references**. Physics corrections were made to 9702/12 Q34/Q35 and 9702/22 Q1/Q7; Maths mappings and Physics P3 skills were retained after source review. Exact regression assertions cover all 68 references and direct QP sources. See `question-vault/2024-question-level-verification.md`. Remaining 2024 M/J and O/N components are not yet question-level audited; external inventory remains 39 components / 475 references.
+The five F/M/24 Maths/Physics components are now reviewed: 9709/12 (11), 9709/42 (7), 9702/12 (40), 9702/22 (8), and 9702/33 (two practical tasks), totalling **68/68 question/task references**. Physics corrections were made to 9702/12 Q34/Q35 and 9702/22 Q7; Q1 was rechecked and retains chapters 1,5,7. Maths mappings and Physics P3 skills were retained after source review. Exact regression assertions cover all 68 references and direct QP sources. See `question-vault/2024-question-level-verification.md`. Remaining 2024 M/J and O/N components are not yet question-level audited; external inventory remains 39 components / 475 references.
+
+
+## 2024 M/J Physics P2 question-level status — 7 December 2026
+
+All three M/J Physics P2 variants (/21,/22,/23) are now reviewed: **20 questions**. Corrected chapter coverage in /21 Q1,Q3; /22 Q3,Q4; /23 Q3,Q5. Exact ordered chapter assertions cover all 20 questions, complete numbering, mapping level and direct QP sources. See `question-vault/2024-question-level-verification.md`. 2024 question-level progress: F/M 5/5 components (68 references) plus M/J Physics P2 3/17 (20 questions); M/J Maths P1/P4 and Physics P1/P3, and all O/N components remain.
+
+
+## 2024 M/J Physics P1 question-level status — 7 December 2026
+
+All three M/J Physics P1 variants (/11,/12,/13) are reviewed: **120 MCQs**. Corrected /12 Q10 to chapters 3+5; /13 Q3 to chapters 1+6; /13 Q26 to chapter 7. Exact ordered assertions cover all 120 MCQs, numbering, chapter-level mapping and direct QP sources. See `question-vault/2024-question-level-verification.md`. 2024 progress: F/M 5/5 components (68 references), M/J Physics P1 3/17 (120 MCQs) and Physics P2 3/17 (20 structured questions). Other M/J Maths/P3 and all O/N components remain.
+
+
+## 2024 M/J question-level completion — 7 December 2026
+
+All 17 M/J/24 components are now reviewed at question/task level: Maths P1/P4 and Physics P1/P2/P3, covering **203 references**. This includes all three Maths P1 variants (32 questions), all three Mechanics P4 variants (21 questions), all three Physics P1 variants (120 MCQs), all three Physics P2 variants (20 structured questions), and five Physics P3 variants (10 tasks). Exact regression assertions cover every reviewed component. See `question-vault/2024-question-level-verification.md`. Combined F/M + M/J 2024 progress is **22/39 components and 271/475 references**; O/N remains pending.

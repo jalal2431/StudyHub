@@ -4146,8 +4146,35 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 ## F/M 2024 AS question-level review — 7 December 2026
 
 - Completed the five F/M/24 Maths/Physics components: 9709/12 (11 questions), 9709/42 (7), 9702/12 (40 MCQs), 9702/22 (8 structured questions), and 9702/33 (2 practical tasks) = **68/68 references**.
-- Corrected Physics P1 /12 Q34 to chapter 9; expanded Q35 to chapters 9+10. Corrected Physics P2 /22 Q1 to chapters 1+5 and Q7 to chapters 9+10.
+- Corrected Physics P1 /12 Q34 to chapter 9; expanded Q35 to chapters 9+10. Rechecked Physics P2 /22 Q1 and retained chapters 1+5+7 for SI units, power/efficiency and light-wave intensity; corrected Q7 to chapters 9+10.
 - Maths P1/P4 topic tags and Physics P3 /33 practical-skill tags were checked and retained.
 - Added exact regression assertions for all five components, full sequential question/task coverage, classification levels and direct QP sources.
 - Full mapping, rationale and Cambridge QP/MS pairs: `question-vault/2024-question-level-verification.md`.
 - 2024 F/M question-level status: **5/5 components, 68/68 references**. M/J and O/N question-level reviews remain. Full external inventory remains 39 components / 475 references.
+
+
+## M/J 2024 Physics P2 question-level review — 7 December 2026
+
+- Completed all three M/J/24 Physics P2 variants: 9702/21 (7 questions), /22 (7), /23 (6) = **20/20 questions**.
+- Corrected /21 Q1 and Q3; /22 Q3 and Q4; /23 Q3 and Q5. Rechecked F/M/24 /22 Q1 and restored chapter 7 alongside chapters 1 and 5 for light-wave intensity, SI units and power/efficiency.
+- Added exact ordered chapter-array regression assertions for all 20 M/J questions, complete numbering, chapter-level mapping and exact direct QP sources.
+- Full mapping and Cambridge QP/MS pairs: `question-vault/2024-question-level-verification.md`.
+- 2024 question-level status: F/M 5/5 components (68 references), M/J Physics P2 3/17 components (20 questions). Remaining M/J Maths P1/P4 and Physics P1/P3 plus all O/N components are pending. External inventory remains 39 components / 475 references.
+
+
+## M/J 2024 Physics P1 question-level review — 7 December 2026
+
+- Completed all three M/J/24 Physics P1 variants: 9702/11,/12,/13 = **120/120 MCQs**.
+- Corrected /12 Q10 to chapters 3+5 (inelastic collision followed by gravitational potential-energy gain); /13 Q3 to chapters 1+6 (uncertainty in Young modulus); /13 Q26 to chapter 7 (microwave polarisation).
+- Added exact ordered chapter-array assertions for all 120 MCQs, complete numbering, chapter-level mapping and exact direct QP sources.
+- Full ordered mappings and Cambridge QP/MS pairs: `question-vault/2024-question-level-verification.md`.
+- 2024 question-level status: F/M 5/5 components (68 references), M/J Physics P1 3/17 (120 MCQs), Physics P2 3/17 (20 structured questions). Other M/J Maths/P3 and all O/N components remain. External inventory remains 39 components / 475 references.
+
+
+## M/J 2024 Maths P1/P4 and Physics P3 closure — 7 December 2026
+
+- Completed all three M/J/24 Maths P1 variants (32 questions) and all three Mechanics P4 variants (21 questions); exact ordered topic assertions cover every question.
+- Corrected six Mechanics P4 topic mappings: /41 Q5 and Q7; /42 Q7; /43 Q5,Q6,Q7. Full rationale and final topic arrays are in `question-vault/2024-question-level-verification.md`.
+- Completed all five M/J/24 Physics P3 variants (/31,/32,/33,/34,/35), covering 10 practical tasks. Confirmed shared Q1 graph-analysis and Q2 uncertainty/conclusion/evaluation skill sets against the QP/MS pairs; added exact assertions for both tasks in every variant.
+- 2024 M/J question-level review is now **17/17 components and 203/203 references**. F/M remains 5/5 components and 68 references. Combined 2024 progress is **22/39 components and 271/475 references**. O/N/24 remains pending.
+- Full report, mappings, rationale and all Cambridge QP/MS pairs: `question-vault/2024-question-level-verification.md`.
