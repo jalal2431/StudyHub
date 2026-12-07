@@ -399,3 +399,67 @@ Exact ordered chapter-array regression assertions cover all 120 MCQs, complete s
 - F/M: **5/5 components and 67/67 references** reviewed.
 - M/J: **9/17 components and 173 references** reviewed (Maths P1/P4 and Physics P1, all three variants each).
 - Overall 2025: **14/51 components and 240/609 references** reviewed.
+
+
+## M/J 2025 Physics P2 /21, /22 and /23 — reviewed
+
+Reviewed all 22 structured questions across 9702/21, /22 and /23 against their Cambridge QPs and matching published MS. Existing chapter assignments were checked and retained; no P2 map correction was justified.
+
+### 9702/21 — final chapter sequence
+
+Q1–7: `2+5, 4+6, 5+10, 8, 7, 9+10, 11`
+
+The variant covers vertical motion/energy, moments and elastic deformation, power and circuit current, double-slit interference, wave/Doppler properties, resistivity/drift speed and parallel circuits, and particle physics.
+
+### 9702/22 — final chapter sequence
+
+Q1–7: `1+2+5, 4, 7+8, 3+5, 6, 9+10, 11`
+
+The variant covers vector/work-energy reasoning, moments and pressure, wave superposition, collision momentum/kinetic energy, deformation of solids, D.C. circuits, and particle physics.
+
+### 9702/23 — final chapter sequence
+
+Q1–8: `2+5, 4+6, 5, 3+5, 7, 8, 9+10, 11`
+
+The variant covers vertical motion/energy, moments and Young modulus, power, collision momentum/energy, polarisation, diffraction, circuit analysis, and particle physics.
+
+Exact ordered chapter-array regression assertions cover all 22 questions, complete numbering, chapter-level classification and exact direct QP sources.
+
+### Cambridge QP/MS source pairs
+
+- [9702/21 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_21.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_21.pdf)
+- [9702/22 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_22.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_22.pdf)
+- [9702/23 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_23.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_23.pdf)
+
+## M/J 2025 Physics P3 /31–/35 — reviewed
+
+Reviewed all 10 practical tasks across the five variants against their Cambridge QPs and matching published MS. All five Q1 tasks use the common apparatus/measurement, data-table, graph and gradient/intercept skill set. Q2 tasks were checked individually for measurement, data processing, conclusion, uncertainty and evaluation.
+
+| Component | Q1 practical context | Q2 practical context | Final Q2 skill difference |
+|---|---|---|---|
+| 9702/31 | Oscillating mass/spring readings and graph | Paper rectangles curling on water; compare times for different dimensions | Includes 1.4 and 3.4 |
+| 9702/32 | LDR circuit; current against distance graph | Rubber-cord oscillations with two cord lengths | Includes 1.4 and 3.4 |
+| 9702/33 | Electrical circuit; voltage against wire length graph | Oscillating chain of paper clips and modelling-clay masses | Includes 3.4 after correction |
+| 9702/34 | Pendulum period against combined rod lengths | Steel balls falling through water; compare times for two ball diameters | Includes 1.4 and 3.4 |
+| 9702/35 | Magnet oscillation period against displacement | Suspended cardboard sheet; centre of gravity and displacement | Includes 3.4 |
+
+All Q1 tasks retain the same ordered skills:
+`1.1, 1.2, 1.3, 1.4, 2.1, 2.2, 2.3, 3.1`.
+
+Final Q2 skills:
+- /31, /32 and /34: `1.1, 1.2, 1.3, 1.4, 2.2, 3.2, 3.3, 3.4`.
+- /33 and /35: `1.1, 1.2, 1.3, 2.2, 3.2, 3.3, 3.4`.
+
+**Correction:** 9702/33 Q2 now includes skill 3.4 for identifying limitations and proposing improvements. The printed question explicitly asks for limitations/uncertainties and improvements; the previous array stopped at 3.3. Exact ordered practical-skill assertions now cover both tasks in all five variants, task numbering, skill-level classification and direct QP source.
+
+### Cambridge QP/MS source pairs
+
+- [9702/31 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_31.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_31.pdf)
+- [9702/32 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_32.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_32.pdf)
+- [9702/33 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_33.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_33.pdf)
+- [9702/34 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_34.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_34.pdf)
+- [9702/35 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_35.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_35.pdf)
+
+### M/J 2025 closure
+
+All 17 in-scope M/J 2025 components are now reviewed: Maths P1/P4 (53 questions), Physics P1 (120 MCQs), Physics P2 (22 structured questions) and Physics P3 (10 practical tasks). M/J is **17/17 components and 205/205 references**. Overall 2025 progress is **22/51 components and 272/609 references**.
