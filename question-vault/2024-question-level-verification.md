@@ -361,3 +361,33 @@ All remaining chapter assignments were checked and retained.
 Exact ordered chapter-array assertions now cover all 40 MCQs, sequential numbering, chapter-level classification and the direct QP source URL. With /11 and /12 already reviewed, **all three O/N/24 Physics P1 variants are now question-level reviewed: 120/120 MCQs**.
 
 2024 progress: **28/39 components and 411/475 references**. The O/N session now has Physics P1 three variants (120 questions) and Physics P2 three variants (20 questions) complete; Maths P1/P4 and Physics P3 remain pending.
+
+
+## O/N 2024 Maths P1 /11 question-level review — 7 December 2026
+
+Reviewed all 11 questions in Cambridge 9709/11/O/N/24 against the question paper and matching published mark scheme. The existing topic assignments were checked and retained; no topical-map correction was justified for this variant.
+
+### Ordered question-to-topic mapping
+
+| Question | P1 topic | Coverage checked |
+|---|---|---|
+| Q1 | 1.6 — Series | Binomial expansion and coefficient extraction |
+| Q2 | 1.7 — Differentiation | Stationary point and derivative conditions |
+| Q3 | 1.4 — Circular measure | Sector area and arc/perimeter relationships |
+| Q4 | 1.1 + 1.2 — Quadratics; Functions | Curve/line intersection and parameter conditions |
+| Q5 | 1.7 — Differentiation | Gradient condition and recovering the curve |
+| Q6 | 1.3 — Coordinate geometry | Circle equations, centres and distances |
+| Q7 | 1.7 + 1.8 — Differentiation; Integration | Tangent to a curve and area under the curve |
+| Q8 | 1.5 — Trigonometry | Trigonometric identities and solving an equation |
+| Q9 | 1.7 — Differentiation | Increasing/decreasing intervals and tangent condition |
+| Q10 | 1.6 — Series | Arithmetic and geometric progressions and their sums |
+| Q11 | 1.1 + 1.2 — Quadratics; Functions | Completing the square and range of a quadratic function |
+
+### Source pair
+
+- [9709/11 October/November 2024 question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_qp_11.pdf)
+- [9709/11 October/November 2024 published mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_ms_11.pdf)
+
+Exact ordered topic-array assertions now cover all 11 questions, sequential numbering, topic-level classification and the direct QP source URL. The /12 and /13 variants and all three P4 variants remain pending.
+
+2024 progress: **29/39 components and 422/475 references** (F/M 5/5, M/J 17/17, O/N Physics P1 3/3, Physics P2 3/3 and Maths P1 /11 1/3).
