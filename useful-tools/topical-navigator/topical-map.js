@@ -2465,7 +2465,7 @@ addTopics("physics","p3","9702","21","s","35","https://pastpapers.papacambridge.
 // Maths 9709 Paper 1: 10 + 12 + 10 questions across /11, /12 and /13.
 addTopics("maths","p1","9709","21","w","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w21_qp_11.pdf",[
  {question:1,topicIds:["9709-p1-1.6"]},{question:2,topicIds:["9709-p1-1.1"]},{question:3,topicIds:["9709-p1-1.1"]},{question:4,topicIds:["9709-p1-1.6"]},{question:5,topicIds:["9709-p1-1.5"]},
- {question:6,topicIds:["9709-p1-1.4"]},{question:7,topicIds:["9709-p1-1.3"]},{question:8,topicIds:["9709-p1-1.2"]},{question:9,topicIds:["9709-p1-1.7"]},{question:10,topicIds:["9709-p1-1.4"]}
+ {question:6,topicIds:["9709-p1-1.4"]},{question:7,topicIds:["9709-p1-1.3"]},{question:8,topicIds:["9709-p1-1.2"]},{question:9,topicIds:["9709-p1-1.7","9709-p1-1.8"]},{question:10,topicIds:["9709-p1-1.8"]}
 ]);
 addTopics("maths","p1","9709","21","w","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w21_qp_12.pdf",[
  {question:1,topicIds:["9709-p1-1.5"]},{question:2,topicIds:["9709-p1-1.2"]},{question:3,topicIds:["9709-p1-1.2"]},{question:4,topicIds:["9709-p1-1.3"]},{question:5,topicIds:["9709-p1-1.6"]},{question:6,topicIds:["9709-p1-1.6"]},
@@ -2473,20 +2473,20 @@ addTopics("maths","p1","9709","21","w","12","https://pastpapers.papacambridge.co
 ]);
 addTopics("maths","p1","9709","21","w","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w21_qp_13.pdf",[
  {question:1,topicIds:["9709-p1-1.2"]},{question:2,topicIds:["9709-p1-1.6"]},{question:3,topicIds:["9709-p1-1.7"]},{question:4,topicIds:["9709-p1-1.6"]},{question:5,topicIds:["9709-p1-1.3"]},
- {question:6,topicIds:["9709-p1-1.2"]},{question:7,topicIds:["9709-p1-1.5"]},{question:8,topicIds:["9709-p1-1.7"]},{question:9,topicIds:["9709-p1-1.3"]},{question:10,topicIds:["9709-p1-1.7"]}
+ {question:6,topicIds:["9709-p1-1.2"]},{question:7,topicIds:["9709-p1-1.5"]},{question:8,topicIds:["9709-p1-1.7","9709-p1-1.8"]},{question:9,topicIds:["9709-p1-1.3"]},{question:10,topicIds:["9709-p1-1.7"]}
 ]);
 // Maths 9709 Paper 4 Mechanics: all three variants and all 20 questions.
 addTopics("maths","p4","9709","21","w","41","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w21_qp_41.pdf",[
  {question:1,topicIds:["9709-p4-4.2"]},{question:2,topicIds:["9709-p4-4.3","9709-p4-4.5"]},{question:3,topicIds:["9709-p4-4.1"]},{question:4,topicIds:["9709-p4-4.1","9709-p4-4.4"]},
- {question:5,topicIds:["9709-p4-4.5"]},{question:6,topicIds:["9709-p4-4.2"]},{question:7,topicIds:["9709-p4-4.2","9709-p4-4.4","9709-p4-4.5"]}
+ {question:5,topicIds:["9709-p4-4.1","9709-p4-4.4","9709-p4-4.5"]},{question:6,topicIds:["9709-p4-4.2"]},{question:7,topicIds:["9709-p4-4.2","9709-p4-4.4","9709-p4-4.5"]}
 ]);
 addTopics("maths","p4","9709","21","w","42","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w21_qp_42.pdf",[
- {question:1,topicIds:["9709-p4-4.2"]},{question:2,topicIds:["9709-p4-4.1","9709-p4-4.4"]},{question:3,topicIds:["9709-p4-4.5","9709-p4-4.4"]},{question:4,topicIds:["9709-p4-4.2"]},
- {question:5,topicIds:["9709-p4-4.5"]},{question:6,topicIds:["9709-p4-4.1"]},{question:7,topicIds:["9709-p4-4.1","9709-p4-4.2","9709-p4-4.4"]}
+ {question:1,topicIds:["9709-p4-4.2"]},{question:2,topicIds:["9709-p4-4.1","9709-p4-4.4"]},{question:3,topicIds:["9709-p4-4.5"]},{question:4,topicIds:["9709-p4-4.2"]},
+ {question:5,topicIds:["9709-p4-4.1","9709-p4-4.5"]},{question:6,topicIds:["9709-p4-4.1"]},{question:7,topicIds:["9709-p4-4.1","9709-p4-4.2","9709-p4-4.4"]}
 ]);
 addTopics("maths","p4","9709","21","w","43","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w21_qp_43.pdf",[
- {question:1,topicIds:["9709-p4-4.3","9709-p4-4.4","9709-p4-4.5"]},{question:2,topicIds:["9709-p4-4.1"]},{question:3,topicIds:["9709-p4-4.5"]},
- {question:4,topicIds:["9709-p4-4.5"]},{question:5,topicIds:["9709-p4-4.2"]},{question:6,topicIds:["9709-p4-4.1","9709-p4-4.2","9709-p4-4.4"]}
+ {question:1,topicIds:["9709-p4-4.3","9709-p4-4.4","9709-p4-4.5"]},{question:2,topicIds:["9709-p4-4.1"]},{question:3,topicIds:["9709-p4-4.2","9709-p4-4.5"]},
+ {question:4,topicIds:["9709-p4-4.1","9709-p4-4.5"]},{question:5,topicIds:["9709-p4-4.2"]},{question:6,topicIds:["9709-p4-4.1","9709-p4-4.2","9709-p4-4.4"]}
 ]);
 // Physics 9702 Paper 1: all 120 MCQs, classified against the question-level topic inventory.
 addChapterTopics("21","w","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_11.pdf",[
