@@ -53,13 +53,13 @@ addChapterTopics("23","s","23","https://pastpapers.papacambridge.com/directories
  [1,2],[3,4],[3,5],[7,8],[9,10],[6],[11]
 ]);
 addChapterTopics("23","w","21","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_21.pdf",[
- [1,4],[1,3,4],[3],[7,8],[8],[9],[11]
+ [1],[4,6],[2,3],[7,8],[7],[9,10],[11]
 ]);
 addChapterTopics("23","w","22","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_22.pdf",[
- [2],[5,6],[6],[3],[7,8],[9],[11]
+ [1,2],[3,4],[5,6],[3],[7,8],[9,10],[11]
 ]);
 addChapterTopics("23","w","23","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_23.pdf",[
- [1,4],[2],[3,4],[6],[7,8],[8],[9],[11]
+ [1,4],[2],[3,4,5],[6],[7,8],[7],[9,10],[11]
 ]);
 // 2024
 // 2024 Physics Paper 2 variants: exact direct question-paper URLs, matching the existing chapter assignments.
