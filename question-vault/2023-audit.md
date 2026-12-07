@@ -166,4 +166,4 @@ See [the dedicated 2023 external component inventory audit](2023-external-compon
 
 ## Question-level follow-up — 7 December 2026
 
-The 2023 February/March question-level batch is complete at **5/5 components** (Maths P1 /12 and P4 /42; Physics P1 /12, P2 /22 and P3 /33). The full report, question-level corrections and regression coverage are in [2023 question-level verification](2023-question-level-verification.md). May/June and October/November remain pending. This does not change the 39-component external inventory or 480-reference totals.
+The 2023 question-level review has completed **8/39 components**: all five F/M components and the three M/J Physics P2 variants (/21,/22,/23). The M/J P2 batch corrected /21 Q1,Q2,Q4,Q7; /22 Q1,Q2,Q3,Q7; and /23 Q2,Q3,Q5, with exact chapter-array regression tests for all 23 questions. See [2023 question-level verification](2023-question-level-verification.md). M/J Maths P1/P4, Physics P1/P3 and all O/N components remain pending. This does not change the 39-component external inventory or 480-reference totals.
