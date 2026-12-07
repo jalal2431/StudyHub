@@ -298,21 +298,21 @@ Cambridge's official 9709 and 9702 grade-threshold tables for March, June and No
 
 The 9702 P3 variant sets are different by session: M/J /31,/32,/33,/34,/35,/37,/38; O/N /31,/33,/34,/35,/36,/37,/38. The catalogue and map match both sets exactly. In particular, /36 is expected in O/N but not M/J, while /32 is expected in M/J but not O/N.
 
-Evidence and official Cambridge threshold-table links: `question-vault/2025-external-component-inventory-audit.md`. The remaining older-year external inventory audit is 2020–2021.
+Evidence and official Cambridge threshold-table links: `question-vault/2025-external-component-inventory-audit.md`. The remaining older-year external inventory audit is 2020.
 ## External inventory cross-check — 2024
 
 Cambridge's official 9709 and 9702 March, June and November 2024 grade-threshold tables list **39** in-scope AS components: 5 F/M, 17 M/J and 17 O/N. StudyHub contains matching QP/MS pairs for all 39, and the topical map has the exact same 39 component keys, with **475 references** (68 + 203 + 204).
 
 Physics P3 is session-specific: March /33; June /31,/32,/33,/34,/35; November /31,/33,/34,/35,/36. June /36 and November /32 are not expected variants.
 
-Evidence and official Cambridge table links: `question-vault/2024-external-component-inventory-audit.md`. The remaining 2020–2021 external inventory checks remain open.
+Evidence and official Cambridge table links: `question-vault/2024-external-component-inventory-audit.md`. The remaining 2020 external inventory check remains open.
 ## External inventory cross-check — 2023
 
 Cambridge's official 9709 and 9702 March, June and November 2023 grade-threshold tables list **39** in-scope AS components: 5 F/M, 17 M/J and 17 O/N. StudyHub contains matching QP/MS pairs for all 39, and the topical map has the exact same 39 keys, with **480 references** (67 + 207 + 206).
 
 Physics P3 is session-specific: March /33; June /31,/32,/33,/34,/35; November /31,/33,/34,/35,/36. The catalogue and map match those lists exactly.
 
-Evidence and official Cambridge table links: `question-vault/2023-external-component-inventory-audit.md`. The remaining external inventory audit is 2020–2021.
+Evidence and official Cambridge table links: `question-vault/2023-external-component-inventory-audit.md`. The remaining external inventory audit is 2020.
 
 ## External inventory cross-check — 2022
 
@@ -320,4 +320,13 @@ Cambridge's official March, June and November 2022 grade-threshold tables list *
 
 Physics P3 component sets are session-specific: March /33; June /31,/32,/33,/34,/35; November /31,/33,/34,/35,/36. The June and November lists are not interchangeable: June /36 and November /32 are not expected. Maths AS P1/P4 March variants are /12 and /42; June and November each list P1 /11,/12,/13 and Mechanics 1 /41,/42,/43.
 
-Evidence and official Cambridge threshold-table links: `question-vault/2022-external-component-inventory-audit.md`. The remaining external inventory audit is 2020–2021.
+Evidence and official Cambridge threshold-table links: `question-vault/2022-external-component-inventory-audit.md`. The remaining external inventory audit is 2020.
+
+
+## External inventory cross-check — 2021
+
+Cambridge's official 9709 Mathematics and 9702 Physics March, June and November 2021 grade-threshold tables list **39** requested AS components: 5 February/March, 17 May/June and 17 October/November. StudyHub contains matching QP/MS catalogue entries for all 39, and the topical map has the exact same 39 component keys, with **471 references** (67 + 203 + 201).
+
+Physics P3 sets are session-specific: March /33; June /31,/32,/33,/34,/35; November /31,/33,/34,/35,/36. The June and November lists are not interchangeable: June /36 and November /32 are not expected. March Maths and Physics use the smaller expected AS component set: Maths /12 and /42; Physics /12, /22 and /33.
+
+Evidence and official Cambridge threshold-table links: `question-vault/2021-external-component-inventory-audit.md`. The remaining external inventory audit is 2020.
