@@ -398,3 +398,18 @@ All 17 O/N AS components have been question-level reviewed: Maths P1/P4 (six), P
 ## 2023 February/March question-level status — 7 December 2026
 
 Five of 39 AS components have been question-level reviewed: Maths P1 /12 and P4 /42; Physics P1 /12, P2 /22 and P3 /33. P4 corrections are /42 Q1,Q2,Q4; Physics P2 corrections are /22 Q2,Q3,Q4,Q6. Maths P1 and Physics P1 assignments were confirmed; P3 /33 practical-skill arrays were confirmed. Exact tests and source detail are in `question-vault/2023-question-level-verification.md`. M/J and O/N remain pending.
+
+
+## 2023 May/June Physics P2 question-level status — 7 December 2026
+
+The three M/J Physics P2 variants (/21,/22,/23) are now question-level reviewed: 8 + 8 + 7 questions. Corrected /21 Q1,Q2,Q4,Q7; /22 Q1,Q2,Q3,Q7; and /23 Q2,Q3,Q5. Exact ordered chapter-array tests cover all 23 questions and their direct QP sources. See `question-vault/2023-question-level-verification.md`. Combined 2023 question-level progress is **8/39** components: F/M 5/5 and M/J Physics P2 3/17. Other M/J and all O/N components remain pending.
+
+
+## 2023 May/June Physics P3 question-level status — 7 December 2026
+
+All five M/J Physics P3 variants (/31,/32,/33,/34,/35) have now been reviewed at task level: 10 practical tasks. Their distinct experiment contexts were checked against the printed QPs; the existing shared Q1 measurement/graph/analysis skills and Q2 measurement/uncertainty/evaluation skills were retained. Exact regression assertions now cover both tasks in every variant and each direct QP source. See `question-vault/2023-question-level-verification.md`. Combined 2023 question-level progress is **13/39** components: F/M 5/5, M/J Physics P2 3/17 and Physics P3 5/17. M/J Maths P1/P4 and Physics P1, plus all O/N components, remain pending.
+
+
+## 2023 May/June Maths P1/P4 question-level status — 7 December 2026
+
+All six M/J Maths components are now question-level reviewed: 9709/11,/12,/13 (33 P1 questions) and /41,/42,/43 (21 Mechanics questions). Corrected /12 Q4; Mechanics corrections are /41 Q1,Q2,Q7; /42 Q2,Q4,Q5,Q7; /43 Q1,Q2,Q4,Q6,Q7. Exact ordered topic-array assertions now cover all 54 questions and direct QP sources. See `question-vault/2023-question-level-verification.md`. Combined 2023 question-level progress is **19/39** components: F/M 5/5, M/J Physics P2 3/17, Physics P3 5/17, Maths P1/P4 6/17. Only M/J Physics P1 and all O/N components remain pending.

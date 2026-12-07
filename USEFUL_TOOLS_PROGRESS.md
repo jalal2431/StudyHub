@@ -4076,3 +4076,30 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Physics P3 /33 Q1 wooden-rod graph investigation and Q2 sugar-solution uncertainty/evaluation task match the existing practical-skill arrays; exact assertions added.
 - Report: `question-vault/2023-question-level-verification.md`.
 - 2023 progress: F/M 5/5; M/J and O/N remain pending. **5/39** components have question-level review.
+
+
+## 2023 May/June Physics P2 question-level review — 7 December 2026
+
+- Completed all three M/J/23 Physics P2 variants: 9702/21 (8 questions), /22 (8) and /23 (7), covering 23 mapped references.
+- Corrected /21 Q1,Q2,Q4,Q7; /22 Q1,Q2,Q3,Q7; /23 Q2,Q3,Q5. The other assignments in these components were retained after checking the printed QPs and matching mark schemes.
+- Added exact ordered chapter-array regression assertions for all 23 questions, including complete numbering, exact chapter sets, chapter-level mapping and direct QP URLs.
+- Full findings and all three QP/MS source pairs: `question-vault/2023-question-level-verification.md`.
+- 2023 progress: F/M 5/5 + M/J Physics P2 3/17 = **8/39** components. M/J Maths P1/P4 (six), Physics P1 (three), Physics P3 (five), and all O/N components remain pending. External inventory and 480-reference totals are unchanged.
+
+
+## 2023 May/June Physics P3 question-level review — 7 December 2026
+
+- Completed all five M/J/23 Physics P3 variants: /31,/32,/33,/34,/35, covering 10 practical tasks.
+- Reviewed the distinct experiment contexts in all five QPs. The shared Q1 measurement/table/graph/analysis skill array and Q2 measurement/uncertainty/conclusion/evaluation skill array correctly represent the task structure; no map-array change was needed.
+- Added exact ordered practical-skill assertions for both tasks in every variant, including question numbering, skill arrays, mapping level and direct QP URL.
+- Full task-by-task descriptions and all five QP/MS source pairs: `question-vault/2023-question-level-verification.md`.
+- 2023 progress: F/M 5/5 + M/J Physics P2 3/17 + M/J Physics P3 5/17 = **13/39** components. M/J Maths P1/P4 (six), Physics P1 (three), and all O/N components remain pending. External inventory and 480-reference totals are unchanged.
+
+
+## 2023 May/June Maths P1/P4 question-level review — 7 December 2026
+
+- Completed all six M/J Maths components: 9709/11,/12,/13 (33 P1 questions) and /41,/42,/43 (21 Mechanics questions), 54 references total.
+- Corrected 9709/12 Q4 to Quadratics only; the Cambridge QP/MS confirm Q1 and Q5 are Integration, contrary to a third-party topical index.
+- Corrected Mechanics topic tags: /41 Q1,Q2,Q7; /42 Q2,Q4,Q5,Q7; /43 Q1,Q2,Q4,Q6,Q7. Full question-level findings and all six Cambridge QP/MS pairs are in `question-vault/2023-question-level-verification.md`.
+- Added exact ordered topic-array regression assertions for all 54 questions, complete numbering, topic-level mapping and exact direct QP URLs.
+- 2023 progress: F/M 5/5 + M/J Physics P2 3/17 + Physics P3 5/17 + Maths P1/P4 6/17 = **19/39** components. Only M/J Physics P1 (three components) and all O/N components remain pending. External inventory and 480-reference totals are unchanged.
