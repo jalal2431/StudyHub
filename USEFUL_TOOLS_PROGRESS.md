@@ -3856,7 +3856,7 @@ The external expected-component audit for the requested AS Maths/Physics scope i
 - PR regression/browser workflow: run `47859708083` — passed.
 - Post-merge Useful Tools regression/browser workflow: run `47859942632` — passed.
 - GitHub Pages build and deployment: run `47859940699` — passed.
-- Main is at the merge commit above. No catalogue or topical-map records were changed by the external-inventory batch; only the audit, matrix, ledger and regression assertions were updated.
+- The inventory PR merged at `d05dbe9`; the consolidated ledger and matrix closeout were then committed directly to main as `30cdad9` and `1db0103`. No catalogue or topical-map records were changed by the external-inventory batch; only the audit, matrix, ledger and regression assertions were updated.
 
 ## Next scope boundary
 
