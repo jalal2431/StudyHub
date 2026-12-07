@@ -4384,3 +4384,12 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 ## Regression follow-up — F/M 2025 Physics P3 /33 Q2
 
 A post-merge regression run exposed that the F/M /33 Q2 skill array still omitted 3.4, even though the question explicitly asks for limitations/uncertainties and improvements. Reopened the exact QP/MS pair: Q2(f)(i) asks for four sources of uncertainty or limitations and Q2(f)(ii) asks for four improvements. The map now includes `9702-p3-3.4` alongside the existing measurement, data-processing, conclusion and uncertainty skills. The existing exact-array regression assertion is retained and should now pass. This is a mapping correction only; the component/reference totals are unchanged.
+
+
+## O/N 2024 Mechanics P4 mapping-code correction — 8 December 2026
+
+- Reopened the exact 9709/41,/42,/43 October/November 2024 question papers and matching published mark schemes.
+- Corrected the syllabus code alignment: 4.3 is Momentum; 4.4 is Newton's laws. Earlier P4 audit notes had interchanged these codes in several question assignments.
+- Final corrected arrays: /41 Q1 4.4, Q5 4.2+4.3, Q7 4.4+4.5; /42 Q3 4.1+4.4+4.5, Q5 4.2+4.3, Q7 4.1+4.2+4.4; /43 Q3 4.1+4.4+4.5, Q4 4.3+4.5, Q5 4.1+4.4, Q7 4.2+4.4.
+- Added exact ordered regression assertions for all 22 questions and corrected the detailed 2024 verification report and audit notes.
+- Mapping-only correction; 2024 totals remain **39/39 components and 475/475 references**. PR for this correction is audit/2024-on-maths-p4-review; CI must pass before merge.
