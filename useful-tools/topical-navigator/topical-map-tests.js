@@ -1755,7 +1755,7 @@ assert.deepEqual(fm22PhysicsP2Rows.map(r=>r.chapterIds.map(id=>Number(id.split("
 assert.ok(fm22PhysicsP2Rows.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m22_qp_22.pdf"),"9702/22/F/M/22 Physics P2 uses chapter-level tags and its exact direct QP source");
 
 
-/* 2022 May/June question-level cross-checks. P2 /21 and all P3 variants remain a separate pending review. */
+/* 2022 May/June question-level cross-checks. P2 /21 and all five P3 variants are included in this reviewed batch. */
 const mj22MathsP1Specs={
  "11":[["9709-p1-1.1"],["9709-p1-1.6"],["9709-p1-1.6","9709-p1-1.1"],["9709-p1-1.5"],["9709-p1-1.4"],["9709-p1-1.2"],["9709-p1-1.3","9709-p1-1.8"],["9709-p1-1.2","9709-p1-1.5"],["9709-p1-1.3"],["9709-p1-1.7","9709-p1-1.8"]],
  "12":[["9709-p1-1.6"],["9709-p1-1.6"],["9709-p1-1.8"],["9709-p1-1.6"],["9709-p1-1.1","9709-p1-1.3"],["9709-p1-1.8"],["9709-p1-1.4"],["9709-p1-1.3"],["9709-p1-1.7"],["9709-p1-1.2","9709-p1-1.7"],["9709-p1-1.1","9709-p1-1.5"]],
