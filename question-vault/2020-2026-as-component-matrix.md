@@ -368,3 +368,8 @@ The six O/N/21 Maths components (9709/11, /12, /13, /41, /42, /43) have now been
 ## 2021 O/N Physics P2 question-level status — 7 December 2026
 
 The three O/N/21 Physics P2 components (9702/21, /22 and /23) have been checked against their QP/MS pairs and per-question topic inventory. The /23 Q4 chapter map was corrected to include Electric fields alongside Kinematics, and exact chapter-array tests now cover all 19 P2 questions. The report is `question-vault/2021-question-level-verification.md`. O/N/21 Physics P1 (three variants) and P3 (five variants) remain pending; 2021 is not yet complete.
+
+
+## 2021 O/N Physics P1/P2 question-level status — 7 December 2026
+
+The three Physics P1 variants (/11,/12,/13; 120 questions) match their question-level topic inventories. The three Physics P2 variants (/21,/22,/23; 19 questions) have been checked against QP/MS sources; /23 Q4 was corrected to include Electric fields as well as Kinematics. Exact tests cover all P1 and P2 question sequences and chapter assignments. See `question-vault/2021-question-level-verification.md`. Only the five O/N/21 Physics P3 components (/31,/33,/34,/35,/36) remain pending. The 2021 question-level audit is therefore 34/39 components complete, not closed.
