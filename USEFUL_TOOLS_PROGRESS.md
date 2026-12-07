@@ -4348,3 +4348,14 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Added exact ordered topic-array assertions for all 22 questions, sequential numbering, topic-level classification and exact direct QP sources.
 - Full question-by-question mappings and source pairs: `question-vault/2025-question-level-verification.md`.
 - 2025 progress: **8/51 components and 99/609 references**. F/M is 5/5 and 67/67; M/J is 3/17 and 32 references.
+
+
+## M/J 2025 Maths P4 /41,/42,/43 closure — 8 December 2026
+
+- Reviewed all 21 Mechanics questions across 9709/41,/42,/43 against Cambridge QPs and matching published MS.
+- Corrected /41 Q1,Q4,Q5,Q6; /42 Q2,Q5; /43 Q1,Q2,Q5,Q6. The main corrections distinguish Newton's laws (4.3) from momentum (4.4); /43 Q6 also adds force resolution (4.1).
+- Retained other assignments after review: /41 Q2,Q3,Q7; /42 Q1,Q3,Q4,Q6,Q7; /43 Q3,Q4,Q7.
+- Added exact ordered topic-array assertions for all 21 questions, complete numbering, topic-level classification and exact direct QP sources.
+- Cambridge's /42 published MS notes that all candidates received full marks for Q4 and Q5 due to a series-specific issue and the MS was not used by examiners; the map follows the printed task requirements.
+- Full question-by-question mapping and QP/MS links: `question-vault/2025-question-level-verification.md`.
+- 2025 progress: **11/51 components and 120/609 references**. F/M is 5/5 and 67/67; M/J is 6/17 and 53 references.
