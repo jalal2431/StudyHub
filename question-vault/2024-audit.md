@@ -136,3 +136,12 @@ All twelve QPs were inspected through their final substantive question; the matc
 **The complete 2024 total is 12 components and 97 question references**: M/J 47 (P1 23, P2 24) and O/N 50 (P1 26, P2 24). No topic-map data changes were needed. The per-component assertions already verify the individual counts, question sequences and exact QP sources; a new year-level aggregate assertion now protects the 97-record total.
 
 See [the dedicated 2024 CS source-endpoint audit](2024-cs-source-endpoint-audit.md) for the twelve-component QP/MS/insert crosswalk.
+
+
+## External component inventory reconciliation — 7 December 2026
+
+Cambridge's official March, June and November 2024 grade-threshold tables establish five, 17 and 17 requested AS components respectively. StudyHub's catalogue and topical map match the exact **39-component** expected set, with **475 references** (68 F/M, 203 M/J and 204 O/N). No expected component is missing and no extra in-scope component is present.
+
+Physics P3 differs by session: F/M /33; M/J /31,/32,/33,/34,/35; O/N /31,/33,/34,/35,/36. Cambridge does not list June /36 or November /32 for these sessions.
+
+See [the dedicated 2024 external component inventory audit](2024-external-component-inventory-audit.md) for the official component tables, mark maxima and all 39 direct QP/MS pairs. The inventory pass did not require catalogue or map data edits.
