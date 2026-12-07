@@ -1,0 +1,70 @@
+# 2026 External AS Component Inventory — Mathematics and Physics
+
+Audit date: 7 December 2026
+
+## Scope
+
+This audit checks only the requested 2026 AS papers: 9709 Mathematics P1/P4 and 9702 Physics P1/P2/P3. Cambridge's official grade-threshold tables provide an independent list of examined components for each session. Only components appearing in those tables are treated as expected; numeric gaps are not assumed to represent missing papers.
+
+## Official Cambridge inventory sources
+
+- [9709 Mathematics — March 2026 grade-threshold table](https://www.cambridgeinternational.org/Images/758531-mathematics-9709-march-2026-grade-threshold-table.pdf)
+- [9702 Physics — March 2026 grade-threshold table](https://www.cambridgeinternational.org/Images/758533-physics-9702-march-2026-grade-threshold-table.pdf)
+- [9709 Mathematics — June 2026 grade-threshold table](https://www.cambridgeinternational.org/Images/761530-mathematics-9709-june-2026-grade-threshold-table.pdf)
+- [9702 Physics — June 2026 grade-threshold table](https://www.cambridgeinternational.org/Images/761526-physics-9702-june-2026-grade-threshold-table.pdf)
+
+A2 components shown in those tables are outside this user's scope.
+
+## Expected AS component inventory
+
+### February/March 2026
+
+| Syllabus | Paper | Component | Maximum mark |
+|---|---|---:|---:|
+| 9709 Mathematics | P1 | /12 | 75 |
+| 9709 Mathematics | P4 Mechanics | /42 | 50 |
+| 9702 Physics | P1 | /12 | 40 |
+| 9702 Physics | P2 | /22 | 60 |
+| 9702 Physics | P3 Practical | /33 | 40 |
+| **Total** |  | **5 components** |  |
+
+### May/June 2026
+
+| Syllabus | Paper | Components | Maximum mark per component |
+|---|---|---|---:|
+| 9709 Mathematics | P1 | /11, /12, /13, /15 | 75 |
+| 9709 Mathematics | P4 Mechanics | /41, /42, /43, /45 | 50 |
+| 9702 Physics | P1 | /11, /12, /13, /14 | 40 |
+| 9702 Physics | P2 | /21, /22, /23, /24 | 60 |
+| 9702 Physics | P3 Practical | /31, /32, /33, /34, /35, /37, /38 | 40 |
+| **Total** |  | **23 components** |  |
+
+## Physics P3 /36: confirmed not an expected June component
+
+Cambridge's official June 2026 Physics table lists P3 /31, /32, /33, /34, /35, /37 and /38. It does not list /36. StudyHub contains exactly these seven variants, each with both Q1 and Q2 practical tasks. This is not a missing catalogue entry: the component is absent from the official Cambridge component inventory. Do not add an /36 placeholder.
+
+The same logic applies to 9709 June 2026: Cambridge lists P1 /11, /12, /13 and /15, and P4 /41, /42, /43 and /45. The unlisted /14 and /44 are not missing papers.
+
+## Reconciliation against StudyHub main
+
+The live catalogue and topical map were compared using exact syllabus/session/component keys.
+
+| Session | Expected components | Catalogue entries with QP + MS | Map component keys | Mapped references |
+|---|---:|---:|---:|---:|
+| February/March 2026 | 5 | 5 | 5 | 67 |
+| May/June 2026 | 23 | 23 | 23 | 268 |
+| **2026 total** | **28** | **28** | **28** | **335** |
+
+The comparison found zero expected components missing from the catalogue, zero extra in-scope catalogue components, zero expected components missing from the map, and zero map keys without a matching catalogue entry. All 28 catalogue entries have both QP and MS URLs, and all 28 map sequences are continuous from Q1 to the final mapped question/task.
+
+The June 2026 Physics P2 /21 QP/MS pair uses the DynamicPapers CDN; other 2026 pairs use the catalogue's PapaCambridge direct PDFs. The /21 pair is retained and covered by an existing exact-source regression check.
+
+All 28 components had already passed the QP-final-question and matching-MS endpoint checks recorded in the 2026 source audit documents and component matrix. This document adds the independent expected-component comparison; it does not replace those endpoint checks.
+
+## Release boundary
+
+This check includes February/March and May/June 2026 only. October/November 2026 remains pending the release of current-series QPs and MSs. Do not add O/N/26 placeholders.
+
+## Result
+
+**The 2026 in-scope inventory reconciles: 28 expected components, 28 catalogue QP/MS pairs, 28 map groups and 335 references.** No catalogue or map-data change is required. The regression suite will explicitly assert the full component inventory and the seven-component June Physics P3 set.

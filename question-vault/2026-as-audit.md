@@ -100,3 +100,11 @@ The detailed question-level topic and practical-skill assignments are in [the de
 The earlier table in this file remains the May/June-specific inventory: 23 components and 268 references. Combining F/M and M/J, the released 2026 AS Maths/Physics scope now has **28 components and 335 references** (F/M 67 + M/J 268). October/November 2026 remains pending release and is not included.
 
 The full 2020–2026 Maths/Physics matrix now contains **257 catalogue-listed components and 3,119 mapped references**. This supersedes the earlier 252/3,052 matrix totals in the opening May/June-only summary; it does not change the 23-component May/June table above.
+
+## External component inventory reconciliation — 7 December 2026
+
+The 2026 external component inventory has now been compared with the official Cambridge March and June grade-threshold tables for both 9709 Mathematics and 9702 Physics. The expected requested-AS inventory contains five February/March components and 23 May/June components. All 28 have QP/MS catalogue entries and matching question-map groups, with 335 references in total (67 F/M + 268 M/J).
+
+Cambridge's June 2026 Physics table lists P3 /31,/32,/33,/34,/35,/37,/38; it does not list /36. The current seven-component StudyHub P3 inventory is therefore correct. No /36 paper or placeholder should be added. The June Maths tables similarly list P1 /11,/12,/13,/15 and Mechanics /41,/42,/43,/45; /14 and /44 are not in the official inventory.
+
+Detailed official sources, complete expected component sets, mark maxima and reconciliation counts are recorded in [the 2026 external component inventory audit](2026-external-component-inventory-audit.md). October/November 2026 remains pending actual paper/mark-scheme release.

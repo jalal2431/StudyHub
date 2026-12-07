@@ -3560,3 +3560,42 @@ Continue the independent external component-inventory comparison for all request
 ## Next priority
 
 Resume the independent external all-variant inventory audit for Maths 9709 P1/P4 and Physics 9702 P1/P2/P3 across 2020–2026. The 257/257 endpoint figure is not proof of an exhaustive external inventory: compare each year's released sessions and component identifiers against independent inventories, then exact QP/MS availability. Do not change data unless a real released component is proven missing. Keep the A2 expansion out of scope.
+
+
+# 2026 external AS component inventory reconciled — 7 December 2026
+
+This checkpoint is on branch `audit/2026-external-as-inventory-reconciliation`. It is not merged or deployed until PR checks, merge and post-merge deployment are verified.
+
+## 2026 official inventory cross-check — complete
+
+- Compared the live catalogue and topical map with Cambridge's official March and June 2026 grade-threshold tables for 9709 Mathematics and 9702 Physics.
+- Expected requested-AS inventory: **5 February/March components + 23 May/June components = 28**.
+- Catalogue: all **28/28** expected entries have QP and matching MS URLs; no expected component is absent and no extra in-scope component is present.
+- Topical map: all **28/28** component keys exist, with continuous question/task numbering; no catalogue/map set differences.
+- References: **67 F/M + 268 M/J = 335**.
+- 9702/36/M/J/26 P3 is not a missing paper. Cambridge's official June table lists P3 /31,/32,/33,/34,/35,/37,/38 and omits /36. Do not add an /36 placeholder.
+- 9709 June 2026 P1 official set is /11,/12,/13,/15 and P4 set is /41,/42,/43,/45; the unlisted /14 and /44 are not missing catalogue entries.
+- Existing 2026 QP/MS endpoint reviews for all 28 catalogue-listed components remain valid. This batch adds an independent external expected-component comparison; no catalogue or map data was changed.
+- Evidence: `question-vault/2026-external-component-inventory-audit.md`.
+- 2026 year audit and 2020–2026 matrix cross-referenced; tests now assert the full 28-key inventory and explicit seven-component June Physics P3 set.
+
+## Aggregate counts remain unchanged
+
+- Global map: **3,678** references (Maths 823; Physics 2,296; CS 559).
+- Requested current-syllabus total: **3,641** (Maths/Physics 3,119 + CS 9618 522; 37 legacy 9608 references remain outside scope).
+- 2026 released M/P: **28 components / 335 references**.
+- O/N/26 remains pending official QP/MS release; no placeholders.
+
+## Branch files changed
+
+- `question-vault/2026-external-component-inventory-audit.md`: new official expected-inventory crosswalk.
+- `question-vault/2026-as-audit.md`: records the external inventory result and /36 finding.
+- `question-vault/2020-2026-as-component-matrix.md`: year-specific inventory status recorded; all-years inventory explicitly remains open.
+- `useful-tools/topical-navigator/topical-map-tests.js`: exact 2026 expected set, no-P3-/36 and catalogue/map set-equality assertions.
+- This master progress ledger.
+
+## Next focused work
+
+Continue the external inventory comparison for 2025, then work backward through 2020–2024 for the requested 9709 P1/P4 and 9702 P1/P2/P3. Compare official component tables with actual QP/MS availability and catalogue entries; distinguish genuinely absent identifiers from missing catalogue records. The existing 257/257 endpoint result is not an all-years inventory certificate. Keep A2 additions out of scope.
+
+PR checks and Pages deployment are pending for this batch.

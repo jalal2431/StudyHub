@@ -284,3 +284,11 @@ This is the working review register for every currently catalogue-listed AS comp
 ## Important boundary
 
 The matrix proves component presence and numbering continuity only. It does not independently certify that each mapped maximum equals the final question in the source QP. Expected-final-question verification remains an explicit review task.
+
+## External inventory cross-check — 2026
+
+The February/March and May/June 2026 component sets have now been independently reconciled with Cambridge's official 9709 Mathematics and 9702 Physics grade-threshold tables. Those tables list five in-scope F/M components and 23 in-scope M/J components. The catalogue contains the exact same 28 QP/MS pairs and the topical map contains the exact same 28 component keys, covering 335 references.
+
+For June 2026 Physics P3, Cambridge lists /31,/32,/33,/34,/35,/37,/38. It does not list /36, so the seven-component catalogue/map is the expected inventory; no /36 placeholder is appropriate. June 2026 Maths P1 /11,/12,/13,/15 and P4 /41,/42,/43,/45 also match the official component list.
+
+Evidence and exact Cambridge threshold-table links: `question-vault/2026-external-component-inventory-audit.md`. The wider 2020–2025 external inventory audit remains open; 257/257 continues to mean all currently catalogue-listed endpoints were checked, not that every older year's external variant inventory is complete.
