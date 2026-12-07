@@ -879,3 +879,8 @@ A dedicated [2025 question-level verification report](2025-question-level-verifi
 ## F/M 2025 Maths P4 /42 question-level review
 
 9709/42/F/M/25 is reviewed against its QP/MS pair: **7/7 questions**. Corrected Q4 to 4.2+4.3, Q5 to 4.2+4.4 and Q6 to 4.1+4.2+4.3. Q1, Q2, Q3 and Q7 were checked and retained. Exact ordered topic-array assertions cover all seven questions, sequential numbering, topic-level mapping and direct QP source. Full question-by-question rationale and source pair are in [2025 question-level verification](2025-question-level-verification.md). 2025 progress is **2/51 components and 18/609 references**; F/M is 2/5 components and 18/67 references.
+
+
+## F/M 2025 Physics P1 /12 question-level review
+
+9702/12/F/M/25 is reviewed against its QP/MS pair: **40/40 MCQs**. Corrected Q1 to chapter 5 (work), added chapter 2 to Q18 (projectile motion + kinetic energy), and added chapter 3 to Q38 (momentum conservation + particle physics). Other question tags were checked and retained. Exact ordered chapter-array assertions cover all 40 questions, sequential numbering, chapter-level mapping and direct QP source. Full question-by-question mapping and official syllabus reference are in [2025 question-level verification](2025-question-level-verification.md). 2025 progress is **3/51 components and 58/609 references**; F/M is **3/5 components and 58/67 references**.
