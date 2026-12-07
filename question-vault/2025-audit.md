@@ -919,3 +919,8 @@ All three M/J Physics P1 variants are reviewed: **120/120 MCQs**. Corrections: /
 ## M/J 2025 Physics P2 and P3 closure
 
 Physics P2 /21,/22,/23: all **22/22 structured questions** reviewed; current chapter assignments were retained and exact ordered assertions added. Physics P3 /31–/35: all **10/10 practical tasks** reviewed; added skill 3.4 to /33 Q2 because the task explicitly asks for limitations and improvements. Exact assertions cover all P2 questions and both practical tasks in all five P3 variants. Full mappings and Cambridge QP/MS source pairs are in [2025 question-level verification](2025-question-level-verification.md). M/J 2025 is now **17/17 components and 205/205 references**; overall 2025 is **22/51 and 272/609**.
+
+
+## Regression follow-up — F/M 2025 Physics P3 /33 Q2
+
+A post-merge regression run exposed that the F/M /33 Q2 skill array still omitted 3.4, even though the question explicitly asks for limitations/uncertainties and improvements. Reopened the exact QP/MS pair: Q2(f)(i) asks for four sources of uncertainty or limitations and Q2(f)(ii) asks for four improvements. The map now includes `9702-p3-3.4` alongside the existing measurement, data-processing, conclusion and uncertainty skills. The existing exact-array regression assertion is retained and should now pass. This is a mapping correction only; the component/reference totals are unchanged.

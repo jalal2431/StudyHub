@@ -559,3 +559,8 @@ M/J 2025 now has all Maths P1/P4 variants reviewed (53 questions) and all three 
 ## 2025 M/J session closure
 
 All 17 M/J 2025 components are now question-level reviewed: Maths P1/P4 (53 questions), Physics P1 (120 MCQs), Physics P2 (22 questions), and Physics P3 (10 practical tasks). Total **17/17 components and 205/205 references**. The only new P3 mapping correction in this final batch is 9702/33 Q2 adding practical skill 3.4 for evaluation/improvements; P2 assignments were checked and retained. Overall 2025 progress is **22/51 components and 272/609 references**. See `question-vault/2025-question-level-verification.md`.
+
+
+## Regression follow-up — F/M 2025 Physics P3 /33 Q2
+
+A post-merge regression run exposed that the F/M /33 Q2 skill array still omitted 3.4, even though the question explicitly asks for limitations/uncertainties and improvements. Reopened the exact QP/MS pair: Q2(f)(i) asks for four sources of uncertainty or limitations and Q2(f)(ii) asks for four improvements. The map now includes `9702-p3-3.4` alongside the existing measurement, data-processing, conclusion and uncertainty skills. The existing exact-array regression assertion is retained and should now pass. This is a mapping correction only; the component/reference totals are unchanged.
