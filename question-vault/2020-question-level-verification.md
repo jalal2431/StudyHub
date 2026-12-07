@@ -173,3 +173,28 @@ The three printed O/N/20 MCQ papers (9702/11, /12 and /13) and matching MS PDFs 
 The existing 9702/12 Q2 mapping remains in Chapter 1: although the equation describes waves on a stretched wire, the question asks for exponents using dimensional analysis. Other reviewed assignments in this P1 batch were retained.
 
 The regression suite now asserts all 40 ordered chapter assignments for each of the three O/N/20 P1 variants, including the multi-chapter corrections above. No catalogue entries, paper URLs, question wording or mark-scheme content changed.
+
+
+## October/November 2020 Physics P2 — question-level corrections
+
+The three printed O/N/20 structured papers (9702/21, /22 and /23) and their matching mark schemes were reviewed. Each paper and mark scheme identifies the correct component and 60-mark total. The previous map omitted or added chapters in several multi-part questions:
+
+| Component | Question | Correct chapter IDs | Coverage checked |
+|---|---:|---|---|
+| 9702/21 | 1 | 1, 4 | SI base units; density; moments and equilibrium |
+| 9702/21 | 7 | 9, 10 | Resistivity, e.m.f./internal resistance and circuit power |
+| 9702/21 | 8 | 9, 11 | Electric-field work and particle/nuclear content |
+| 9702/22 | 1 | 1, 2 | Scalars/vectors and distance-time graph/velocity |
+| 9702/22 | 2 | 2, 3, 4 | Cylinder motion, acceleration/drag, hydrostatic pressure and upthrust |
+| 9702/22 | 3 | 3, 5, 6 | Momentum, energy conversion and compressed spring |
+| 9702/22 | 4 | 4 | Moments and equilibrium of a plank |
+| 9702/22 | 5 | 8 | Microwave interference and phase difference |
+| 9702/22 | 6 | 9, 10 | Parallel-resistor network, internal resistance and drift speed |
+| 9702/22 | 7 | 9, 11 | Electric-field force/acceleration and quark/antiquark |
+| 9702/23 | 2 | 4 | Centre of gravity, moments and equilibrium |
+| 9702/23 | 5 | 7, 8 | Sound-wave CRO measurement and diffraction grating |
+| 9702/23 | 6 | 9, 10 | Potential difference, resistivity, Kirchhoff's law, power and internal resistance |
+
+9702/21 Q4 retains chapters 1 and 6 because the question tests both measurement precision and deformation/Young modulus. 9702/23 Q1 retains chapters 1 and 7 because it combines electromagnetic-wave quantities with percentage uncertainty in a calculated energy. The remaining question sets in these P2 variants were checked and retained.
+
+The regression suite now asserts the full ordered multi-chapter sets for every question in all three variants. No catalogue entries, paper URLs, question wording or mark-scheme content changed.

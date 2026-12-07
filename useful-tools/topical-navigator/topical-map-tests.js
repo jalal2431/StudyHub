@@ -1339,9 +1339,9 @@ for(const [component,expected] of Object.entries(physicsON20Specs)){
  assert.ok(rows.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_qp_"+component+".pdf"),"9702/"+component+"/O/N/20 P1 uses valid AS chapters and exact direct QP source");
 }
 const physicsP2ON20Specs={
- "21":[[1,3,4],[2,5],[3,5],[1,6],[7],[8],[10],[5,9,10,11]],
- "22":[[1],[4],[6],[1],[7],[10],[11]],
- "23":[[1,7],[1,4],[2,3],[5,6],[1,7,8],[10],[9,11]]
+ "21":[[1,4],[2,5],[3,5],[1,6],[7],[8],[9,10],[9,11]],
+ "22":[[1,2],[2,3,4],[3,5,6],[4],[8],[9,10],[9,11]],
+ "23":[[1,7],[4],[2,3],[5,6],[7,8],[9,10],[9,11]]
 };
 for(const [component,expected] of Object.entries(physicsP2ON20Specs)){
  const rows=map.filter(r=>r.subject==="physics"&&r.code==="9702"&&r.paperId==="p1-p2"&&r.year==="20"&&r.session==="w"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
