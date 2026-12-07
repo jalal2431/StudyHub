@@ -1286,10 +1286,13 @@ const physicsP1FM20=map.filter(r=>r.subject==="physics"&&r.code==="9702"&&r.pape
 assert.equal(physicsP1FM20.length,40,"9702/12/F/M/20 has all forty MCQs mapped");
 assert.deepEqual(physicsP1FM20.map(r=>Number(r.question)).sort((a,b)=>a-b),Array.from({length:40},(_,i)=>i+1),"9702/12/F/M/20 MCQ question numbers are sequential");
 assert.ok(physicsP1FM20.every(r=>r.mappingLevel==="chapter"&&r.chapterIds.length>0&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m20_qp_12.pdf"),"9702/12/F/M/20 uses valid AS chapter IDs and exact direct QP");
+const physicsP1FM20Chapters=[[1],[1],[1],[1],[1],[3],[2],[3],[2,3],[3],[9],[4],[4],[5],[5],[5],[5],[5],[6],[6],[7],[7],[7],[7],[7],[8],[8],[8],[8],[9],[9],[9],[9,10],[9],[9,10],[9,10],[10],[11],[11],[11]];
+assert.deepEqual(physicsP1FM20.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1))).sort((a,b)=>a-b)),physicsP1FM20Chapters,"9702/12/F/M/20 chapter crosswalk follows each printed question's tested AS content");
 const physicsP2FM20=map.filter(r=>r.subject==="physics"&&r.code==="9702"&&r.paperId==="p1-p2"&&r.year==="20"&&r.session==="m"&&r.component==="22");
 assert.equal(physicsP2FM20.length,7,"9702/22/F/M/20 has all seven structured questions mapped");
 assert.deepEqual(physicsP2FM20.map(r=>Number(r.question)).sort((a,b)=>a-b),Array.from({length:7},(_,i)=>i+1),"9702/22/F/M/20 structured question numbers are sequential");
 assert.ok(physicsP2FM20.every(r=>r.mappingLevel==="chapter"&&r.chapterIds.length>0&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m20_qp_22.pdf"),"9702/22/F/M/20 uses valid AS chapter IDs and exact direct QP");
+assert.deepEqual(physicsP2FM20.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1))).sort((a,b)=>a-b)),[[1],[2,3,5,7],[4,5,6],[7,8],[9,10],[9,11],[11]],"9702/22/F/M/20 multi-part structured questions retain every tested AS chapter");
 
 
 const mathsON20Specs={
