@@ -4076,3 +4076,12 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Physics P3 /33 Q1 wooden-rod graph investigation and Q2 sugar-solution uncertainty/evaluation task match the existing practical-skill arrays; exact assertions added.
 - Report: `question-vault/2023-question-level-verification.md`.
 - 2023 progress: F/M 5/5; M/J and O/N remain pending. **5/39** components have question-level review.
+
+
+## 2023 May/June Physics P2 question-level review — 7 December 2026
+
+- Completed all three M/J/23 Physics P2 variants: 9702/21 (8 questions), /22 (8) and /23 (7), covering 23 mapped references.
+- Corrected /21 Q1,Q2,Q4,Q7; /22 Q1,Q2,Q3,Q7; /23 Q2,Q3,Q5. The other assignments in these components were retained after checking the printed QPs and matching mark schemes.
+- Added exact ordered chapter-array regression assertions for all 23 questions, including complete numbering, exact chapter sets, chapter-level mapping and direct QP URLs.
+- Full findings and all three QP/MS source pairs: `question-vault/2023-question-level-verification.md`.
+- 2023 progress: F/M 5/5 + M/J Physics P2 3/17 = **8/39** components. M/J Maths P1/P4 (six), Physics P1 (three), Physics P3 (five), and all O/N components remain pending. External inventory and 480-reference totals are unchanged.
