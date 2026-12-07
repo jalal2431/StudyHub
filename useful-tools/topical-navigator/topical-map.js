@@ -265,7 +265,7 @@ addTopics("maths","p1","9709","24","w","11","https://pastpapers.papacambridge.co
  {question:1,topicIds:["9709-p1-1.6"]},
  {question:2,topicIds:["9709-p1-1.7"]},
  {question:3,topicIds:["9709-p1-1.4"]},
- {question:4,topicIds:["9709-p1-1.1","9709-p1-1.2"]},
+ {question:4,topicIds:["9709-p1-1.1"]},
  {question:5,topicIds:["9709-p1-1.7"]},
  {question:6,topicIds:["9709-p1-1.3"]},
  {question:7,topicIds:["9709-p1-1.7","9709-p1-1.8"]},
@@ -2111,31 +2111,31 @@ addTopics("maths","p1","9709","23","s","13","https://pastpapers.papacambridge.co
 
 // 2023 May/June Mathematics — Mechanics (Paper 4) variants /41–/43.
 addTopics("maths","p4","9709","23","s","41","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_qp_41.pdf",[
- {question:1,topicIds:["9709-p4-4.2","9709-p4-4.3"]},
- {question:2,topicIds:["9709-p4-4.2"]},
+ {question:1,topicIds:["9709-p4-4.3"]},
+ {question:2,topicIds:["9709-p4-4.2","9709-p4-4.5"]},
  {question:3,topicIds:["9709-p4-4.2"]},
  {question:4,topicIds:["9709-p4-4.2"]},
  {question:5,topicIds:["9709-p4-4.1"]},
  {question:6,topicIds:["9709-p4-4.1","9709-p4-4.4"]},
- {question:7,topicIds:["9709-p4-4.5"]}
+ {question:7,topicIds:["9709-p4-4.1","9709-p4-4.4","9709-p4-4.5"]}
 ]);
 addTopics("maths","p4","9709","23","s","42","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_qp_42.pdf",[
  {question:1,topicIds:["9709-p4-4.5"]},
- {question:2,topicIds:["9709-p4-4.2","9709-p4-4.3"]},
+ {question:2,topicIds:["9709-p4-4.3","9709-p4-4.5"]},
  {question:3,topicIds:["9709-p4-4.1"]},
- {question:4,topicIds:["9709-p4-4.2","9709-p4-4.5"]},
- {question:5,topicIds:["9709-p4-4.4"]},
+ {question:4,topicIds:["9709-p4-4.1","9709-p4-4.5"]},
+ {question:5,topicIds:["9709-p4-4.1"]},
  {question:6,topicIds:["9709-p4-4.2"]},
- {question:7,topicIds:["9709-p4-4.2"]}
+ {question:7,topicIds:["9709-p4-4.1","9709-p4-4.2","9709-p4-4.4"]}
 ]);
 addTopics("maths","p4","9709","23","s","43","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_qp_43.pdf",[
- {question:1,topicIds:["9709-p4-4.2","9709-p4-4.3"]},
- {question:2,topicIds:["9709-p4-4.5"]},
+ {question:1,topicIds:["9709-p4-4.3"]},
+ {question:2,topicIds:["9709-p4-4.4"]},
  {question:3,topicIds:["9709-p4-4.1"]},
- {question:4,topicIds:["9709-p4-4.2","9709-p4-4.5"]},
+ {question:4,topicIds:["9709-p4-4.1","9709-p4-4.4","9709-p4-4.5"]},
  {question:5,topicIds:["9709-p4-4.2"]},
- {question:6,topicIds:["9709-p4-4.2"]},
- {question:7,topicIds:["9709-p4-4.5"]}
+ {question:6,topicIds:["9709-p4-4.2","9709-p4-4.4"]},
+ {question:7,topicIds:["9709-p4-4.1","9709-p4-4.5"]}
 ]);
 
 
