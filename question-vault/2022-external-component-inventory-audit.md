@@ -127,4 +127,4 @@ The prior QP final-question and matching-MS endpoint audit for catalogue-listed 
 
 ## Result
 
-**The 2022 requested AS inventory reconciles: 39 expected components, 39 catalogue QP/MS pairs, 39 map groups and 473 mapped references.** No catalogue or topical-map data change was needed. Regression tests are being added for the exact 2022 component set, total reference count and session-specific P3 variants.
+**The 2022 requested AS inventory reconciles: 39 expected components, 39 catalogue QP/MS pairs, 39 map groups and 473 mapped references.** No catalogue or topical-map data change was needed. Regression tests now assert the exact 2022 catalogue and map component sets, the total of 473 references across 39 components, the 67/204/202 session totals, and the session-specific Physics P3 variants.
