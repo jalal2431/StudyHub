@@ -358,3 +358,8 @@ All 22 official 2020 components have been inspected against their individual QPs
 ## 2021 question-level verification status — 7 December 2026
 
 The five F/M/21 AS components and all 17 M/J/21 AS components have been inspected question-by-question. The M/J report is `question-vault/2021-question-level-verification.md`. Maths P1 mappings were retained and exact tests added; Maths P4 and Physics mappings received the documented corrections. The 17 O/N/21 components remain pending. This question-level status is separate from the external inventory reconciliation of 39 components / 471 mapped references for the year.
+
+
+## 2021 O/N Maths question-level status — 7 December 2026
+
+The six O/N/21 Maths components (9709/11, /12, /13, /41, /42, /43) have now been inspected against their QPs and matching MSs. Their question-level corrections and exact regression arrays are recorded in `question-vault/2021-question-level-verification.md`. The 11 O/N/21 Physics P1/P2/P3 components remain pending. Together with the completed F/M and M/J sessions, this leaves only the 11 Physics components outstanding in the 2021 question-level audit.
