@@ -4131,3 +4131,13 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Added exact ordered chapter-array assertions for all 22 questions, complete sequential numbering, chapter-level mapping and exact direct QP URLs.
 - Full chapter-by-chapter mapping rationale and all three official QP/MS source pairs: `question-vault/2023-question-level-verification.md`.
 - 2023 progress: F/M 5/5 + M/J 17/17 + O/N Maths P1/P4 6/17 + O/N Physics P1 3/17 + O/N Physics P2 3/17 = **34/39** components. Only O/N Physics P3 (five variants) remains. External inventory remains 39 components / 480 mapped references.
+
+
+## 2023 October/November Physics P3 question-level review — 7 December 2026
+
+- Completed all five O/N/23 Physics P3 variants: 9702/31,/33,/34,/35,/36, covering **10 practical tasks**. Confirmed Cambridge's session inventory does not include /32.
+- Reviewed the distinct Q1/Q2 experiment contexts against every Cambridge QP and matching MS: circuit/graph tasks, pendulum, water displacement and jet, resistivity, mass hanger and linked rubber bands.
+- Retained the shared Q1 skill set (apparatus, measurement, data collection, data quality/range, table, graph, gradient/intercept) and Q2 skill set (apparatus, measurement, data recording, conclusion, uncertainty, evaluation). All Q2 papers explicitly assess limitations and improvements.
+- Added exact ordered practical-skill assertions for both tasks in all five variants, complete task numbering, mapping level and exact direct QP source.
+- Full task-by-task notes and all five Cambridge QP/MS source pairs: `question-vault/2023-question-level-verification.md`.
+- **2023 question-level review is now closed at 39/39 components**: F/M 5/5, M/J 17/17, O/N 17/17. External inventory remains 39 components / 480 mapped references. Next chronological year for question-level review: 2024.
