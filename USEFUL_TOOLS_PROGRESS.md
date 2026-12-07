@@ -4232,3 +4232,12 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Added exact ordered topic-array assertions for all 10 questions, complete sequential numbering, topic-level mapping and exact direct QP URL.
 - Ordered Q1–Q10 topic mapping and official QP/MS source pair are recorded in `question-vault/2024-question-level-verification.md`.
 - 2024 progress is now **30/39 components and 432/475 references**: F/M 5/5 (68), M/J 17/17 (203), O/N Physics P1/P2 six components (140) and Maths P1 /11,/12 two components (21). Remaining O/N Maths P1 /13, P4 /41,/42,/43 and Physics P3 are pending.
+
+
+## O/N 2024 Maths P4 /41 question-level review — 7 December 2026
+
+- Reviewed all 8 questions in 9709/41 against the Cambridge QP and matching published MS.
+- Corrected Q1 to topic 4.3 (Newton's second law); refined Q5 to topics 4.2+4.4 (kinematics and momentum); corrected Q7 to topics 4.3+4.5 (Newton's laws and power).
+- Added exact ordered topic-array assertions for all 8 questions, complete sequential numbering, topic-level mapping and exact direct QP URL.
+- Ordered Q1–Q8 topic mapping and official QP/MS source pair are recorded in `question-vault/2024-question-level-verification.md`.
+- 2024 progress is now **31/39 components and 440/475 references**: F/M 5/5 (68), M/J 17/17 (203), O/N Physics P1/P2 six components (140), Maths P1 /11,/12 two components (21) and Maths P4 /41 one component (8). Remaining O/N Maths P1 /13, P4 /42,/43 and Physics P3 are pending.
