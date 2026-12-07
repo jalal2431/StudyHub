@@ -282,3 +282,15 @@ Sources:
 - [9702/23 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_23.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_ms_23.pdf)
 
 This closes the three O/N/21 Physics P2 components. O/N/21 Physics P1 (three variants) and P3 (five variants) remain pending; do not mark the O/N Physics batch or the full 2021 year complete.
+
+
+## October/November 2021 Physics P1 — question-level chapter cross-check
+
+The three O/N/21 Multiple Choice papers (9702/11, /12 and /13) were checked against their direct question papers and Pastopic's per-question topic inventories. The existing 40-question chapter arrays for each variant match the independent question lists exactly; no P1 mapping changes were required. Exact ordered arrays, sequential numbering and direct QP URLs are already asserted in `useful-tools/topical-navigator/topical-map-tests.js`.
+
+Sources:
+- [9702/11 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_11.pdf) · [Pastopic question inventory](https://pastopic.com/cambridge/physics-9702/papers/2021/oct-nov/11)
+- [9702/12 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_12.pdf) · [Pastopic question inventory](https://pastopic.com/cambridge/physics-9702/papers/2021/oct-nov/12)
+- [9702/13 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_13.pdf) · [Pastopic question inventory](https://pastopic.com/cambridge/physics-9702/papers/2021/oct-nov/13)
+
+Together with the completed P2 review above, six of the eleven O/N/21 Physics components are now question-level checked. The five P3 variants (/31, /33, /34, /35, /36) remain pending; do not mark O/N Physics or the full 2021 year complete.
