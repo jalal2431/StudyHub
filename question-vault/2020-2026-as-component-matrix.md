@@ -398,3 +398,8 @@ All 17 O/N AS components have been question-level reviewed: Maths P1/P4 (six), P
 ## 2023 February/March question-level status — 7 December 2026
 
 Five of 39 AS components have been question-level reviewed: Maths P1 /12 and P4 /42; Physics P1 /12, P2 /22 and P3 /33. P4 corrections are /42 Q1,Q2,Q4; Physics P2 corrections are /22 Q2,Q3,Q4,Q6. Maths P1 and Physics P1 assignments were confirmed; P3 /33 practical-skill arrays were confirmed. Exact tests and source detail are in `question-vault/2023-question-level-verification.md`. M/J and O/N remain pending.
+
+
+## 2023 May/June Physics P2 question-level status — 7 December 2026
+
+The three M/J Physics P2 variants (/21,/22,/23) are now question-level reviewed: 8 + 8 + 7 questions. Corrected /21 Q1,Q2,Q4,Q7; /22 Q1,Q2,Q3,Q7; and /23 Q2,Q3,Q5. Exact ordered chapter-array tests cover all 23 questions and their direct QP sources. See `question-vault/2023-question-level-verification.md`. Combined 2023 question-level progress is **8/39** components: F/M 5/5 and M/J Physics P2 3/17. Other M/J and all O/N components remain pending.
