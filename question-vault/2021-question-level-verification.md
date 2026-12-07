@@ -162,3 +162,41 @@ The M/J/21 Physics P1, P2 and P3 components are now question-level reviewed. The
 - [9702/33 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_qp_33.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_ms_33.pdf)
 - [9702/34 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_qp_34.pdf) · [MS](https://dynamicpapers.com/paper/2015/09/9702_s21_ms_34/)
 - [9702/35 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s21_qp_35.pdf) · [MS](https://dynamicpapers.com/paper/2015/09/9702_s21_ms_35/)
+
+
+## May/June 2021 Maths P4 — Mechanics question-level corrections
+
+All three M/J/21 Mechanics papers (9709/41, /42 and /43) and their matching mark schemes were reviewed. Each has seven questions and 50 marks.
+
+| Component | Question | Correct topic IDs | Main coverage |
+|---|---:|---|---|
+| 9709/41 | 1 | 4.1, 4.5 | Force resolution at constant speed and work done |
+| 9709/41 | 2 | 4.2, 4.4 | Connected-particle kinematics and Newton's laws |
+| 9709/41 | 3 | 4.3 | Conservation of momentum |
+| 9709/41 | 4 | 4.2 | Motion and distance-time/velocity-time analysis |
+| 9709/41 | 5 | 4.2 | Variable acceleration and integration |
+| 9709/41 | 6 | 4.1 | Resultant force components |
+| 9709/41 | 7 | 4.1, 4.5 | Force resolution/friction and work-energy |
+| 9709/42 | 1 | 4.5 | Conservation of energy |
+| 9709/42 | 2 | 4.1 | Resolving coplanar forces and resultant |
+| 9709/42 | 3 | 4.1, 4.2, 4.4 | Force components, acceleration and kinematics |
+| 9709/42 | 4 | 4.1 | Friction and limiting equilibrium |
+| 9709/42 | 5 | 4.4, 4.5 | Power, connected motion and Newton's laws |
+| 9709/42 | 6 | 4.2, 4.3 | Collision momentum and vertical motion |
+| 9709/42 | 7 | 4.2 | Variable acceleration and calculus |
+| 9709/43 | 1 | 4.3 | Conservation of momentum |
+| 9709/43 | 2 | 4.4, 4.5 | Cyclist acceleration, resistance and power |
+| 9709/43 | 3 | 4.1 | Coplanar forces and equilibrium |
+| 9709/43 | 4 | 4.2 | Vertical projection |
+| 9709/43 | 5 | 4.4, 4.5 | Work-energy and tow-bar tension |
+| 9709/43 | 6 | 4.2 | Variable acceleration and calculus |
+| 9709/43 | 7 | 4.1, 4.2, 4.4 | Limiting equilibrium, acceleration and motion after force changes |
+
+The previous map relied too heavily on one-topic labels. The corrected arrays include the additional mechanics topics actually required by the multi-part questions. Exact ordered regression assertions now cover all 21 questions.
+
+Sources:
+- [9709/41 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s21_qp_41.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s21_ms_41.pdf)
+- [9709/42 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s21_qp_42.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s21_ms_42.pdf)
+- [9709/43 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s21_qp_43.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s21_ms_43.pdf)
+
+This completes M/J/21 Maths P4 only. M/J Maths P1 and all O/N/21 components remain pending.
