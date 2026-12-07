@@ -3895,3 +3895,12 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Report: `question-vault/2020-question-level-verification.md`.
 - PR #104 is merged as `3fff19e`; final PR CI run `47862208893` passed. Main's post-merge workflows are still running at checkpoint.
 - Next: question-level audit of O/N/20 Maths P4 variants /41, /42, /43; then Physics P1/P2/P3. O/N/20 is not complete until all 17 components are reviewed.
+
+
+## October/November 2020 Maths P4 review — 7 December 2026
+
+- Reviewed 9709/41, /42 and /43 Mechanics QPs with matching MS PDFs.
+- Corrected three Newton's-laws over-tags: 9709/42 Q5 (vertical projection) and Q6 (static friction/limiting equilibrium), plus 9709/43 Q1 (vertical projection). These are kinematics-only or equilibrium-only questions.
+- Updated the exact O/N/20 P4 variant topic arrays in the regression suite.
+- The O/N/20 Maths P1 and P4 review is now complete for all six official variants (three P1 and three P4). Physics O/N/20 remains to be reviewed across P1/P2/P3 (11 components).
+- Report: `question-vault/2020-question-level-verification.md`.
