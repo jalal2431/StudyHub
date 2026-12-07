@@ -575,3 +575,8 @@ A second review of the exact Cambridge question papers and mark schemes found ch
 - 9709/43: Q3 4.1+4.4+4.5; Q4 4.3+4.5; Q5 4.1+4.4; Q7 4.2+4.4.
 
 This is a mapping correction only: all three variants remain complete (22/22 questions), and 2024 inventory totals remain 39/39 components and 475/475 references. The verification report records the QP/MS source pairs and the final ordered arrays.
+
+
+## M/J 2025 Physics P1 /13 regression fixture correction — 8 December 2026
+
+The exact 9702/13/M/J/25 QP confirms Q27 belongs to chapter 7 (electromagnetic spectrum), Q31 to chapter 8 (interference), and Q34 to chapter 9 (wire resistivity). The topical map already contained these correct chapter assignments; the older regression expectation and printed sequence were stale. The expected array and 2025 verification report now match the QP/MS-supported map. No component or question mapping changed.
