@@ -3912,5 +3912,15 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Corrected chapter crosswalks for current electricity vs D.C. circuits in /11 Q32–34 and /13 Q33–36; corrected /12 Q10 (momentum + energy), Q24 (sound + stationary-wave resonance), Q33 (current), Q34–35 (electricity + circuit context) and Q36 (internal resistance).
 - Updated exact 40-question expected chapter arrays for all three variants. The O/N/20 Physics P1 question-level batch is now covered by explicit regression assertions.
 - Report: `question-vault/2020-question-level-verification.md`.
-- PR #105 merged as `240bd76`; its CI run `47863244690` passed.
+- PR #105 merged as `240bd76` (CI run `47863244690` passed); PR #106 merged as `2d84065` (CI run `47863890105` passed).
 - Next: review the 3 O/N/20 Physics P2 structured variants, then all 5 Physics P3 practical variants. Do not close 2020 until all 17 O/N components have been reviewed.
+
+
+## October/November 2020 Physics P2 question-level review — 7 December 2026
+
+- Reviewed all three O/N/20 Physics P2 structured papers (9702/21, /22, /23) and matching MS PDFs.
+- Corrected cross-chapter coverage in 9702/21 Q1, Q7–Q8; 9702/22 Q1–Q7; and 9702/23 Q2, Q5–Q6. Key corrections include momentum/energy, pressure/kinematics/dynamics, spring deformation/energy, wave interference, electric fields, current electricity and D.C. circuits.
+- Updated exact ordered expected chapter arrays for all 22 structured questions across the three variants.
+- Report: `question-vault/2020-question-level-verification.md`.
+- PR #106 merged as `2d84065`; CI run `47863890105` passed.
+- Next: review the five O/N/20 Physics P3 practical variants (31, 33, 34, 35, 36) against their individual task wording. Existing skill arrays are not assumed correct simply because they are shared.
