@@ -232,6 +232,16 @@ const mathsFM25P4V2=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.year=
 assert.equal(mathsFM25P4V2.length,7,"9709/42/F/M/25 has seven mapped questions");
 assert.deepEqual(mathsFM25P4V2.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7"],"all February/March Mechanics questions are mapped exactly once");
 assert.ok(mathsFM25P4V2.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m25_qp_42.pdf"),"February/March Mechanics mappings point to the exact source QP");
+assert.deepEqual(mathsFM25P4V2.sort((a,b)=>Number(a.question)-Number(b.question)).map(r=>r.topicIds),[
+ ["9709-p4-4.1"],
+ ["9709-p4-4.2"],
+ ["9709-p4-4.5"],
+ ["9709-p4-4.2","9709-p4-4.3"],
+ ["9709-p4-4.2","9709-p4-4.4"],
+ ["9709-p4-4.1","9709-p4-4.2","9709-p4-4.3"],
+ ["9709-p4-4.2"]
+],"9709/42/F/M/25 topic assignments match the reviewed QP/MS question by question");
+assert.ok(mathsFM25P4V2.every(r=>r.mappingLevel==="topic"),"9709/42/F/M/25 uses syllabus-topic-level mapping");
 const mathsMJ25P4V2=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.year==="25"&&r.session==="s"&&r.component==="42");
 assert.equal(mathsMJ25P4V2.length,7,"9709/42/M/J/25 has seven mapped questions");
 assert.deepEqual(mathsMJ25P4V2.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7"],"all May/June Mechanics questions are mapped exactly once");
