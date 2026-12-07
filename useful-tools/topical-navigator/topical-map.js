@@ -2150,25 +2150,29 @@ addTopics("maths","p1","9709","20","m","12","https://pastpapers.papacambridge.co
  {question:6,topicIds:["9709-p1-1.6"]},
  {question:7,topicIds:["9709-p1-1.4"]},
  {question:8,topicIds:["9709-p1-1.6"]},
- {question:9,topicIds:["9709-p1-1.1"]},
- {question:10,topicIds:["9709-p1-1.1"]},
- {question:11,topicIds:["9709-p1-1.1"]},
- {question:12,topicIds:["9709-p1-1.3"]}
+ {question:9,topicIds:["9709-p1-1.1","9709-p1-1.2"]},
+ {question:10,topicIds:["9709-p1-1.7","9709-p1-1.8"]},
+ {question:11,topicIds:["9709-p1-1.1","9709-p1-1.5"]},
+ {question:12,topicIds:["9709-p1-1.1","9709-p1-1.3"]}
 ]);
 
 // 2020 February/March Physics 9702 Paper 1 /12 — 40 MCQs.
 // Historical topic labels are mapped to the current AS Workload Manager chapter IDs.
+// Question-level crosswalk checked against the printed 9702/12/F/M/20 paper.
+// Multiple chapter tags are retained where a question assesses more than one AS area.
 addChapterTopics("20","m","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m20_qp_12.pdf",[
- [1],[1],[1],[1],[1],[3],[2],[3],[2],[3],
- [3],[4],[4],[5],[5],[5],[5],[5],[6],[6],
- [7],[7],[7],[7],[8],[7],[7],[7],[7],[9],
- [9],[10],[10],[10],[10],[10],[10],[11],[11],[11]
+ [1],[1],[1],[1],[1],[3],[2],[3],[2,3],[3],
+ [9],[4],[4],[5],[5],[5],[5],[5],[6],[6],
+ [7],[7],[7],[7],[7],[8],[8],[8],[8],[9],
+ [9],[9],[9,10],[9],[9,10],[9,10],[10],[11],[11],[11]
 ]);
 
 // 2020 February/March Physics 9702 Paper 2 /22 — 7 structured questions.
 // Question-to-chapter assignments follow the verified paper question inventory.
+// Question-level crosswalk checked against the printed 9702/22/F/M/20 paper.
+// Q2, Q3, Q4, Q5 and Q6 intentionally retain every syllabus area assessed across their parts.
 addChapterTopics("20","m","22","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m20_qp_22.pdf",[
- [1],[7],[5],[7],[10],[9],[11]
+ [1],[2,3,5,7],[4,5,6],[7,8],[9,10],[9,11],[11]
 ]);
 
 
