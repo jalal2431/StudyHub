@@ -185,7 +185,7 @@ addTopics("physics","p3","9702","24","w","36","https://pastpapers.papacambridge.
 ]);
 addTopics("maths","p1","9709","25","s","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_12.pdf",[
  {question:1,topicIds:["9709-p1-1.2"]},
- {question:2,topicIds:["9709-p1-1.1"]},
+ {question:2,topicIds:["9709-p1-1.1","9709-p1-1.3"]},
  {question:3,topicIds:["9709-p1-1.6"]},
  {question:4,topicIds:["9709-p1-1.7"]},
  {question:5,topicIds:["9709-p1-1.5"]},
