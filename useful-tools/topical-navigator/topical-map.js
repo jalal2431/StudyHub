@@ -2204,7 +2204,7 @@ addTopics("maths","p1","9709","20","w","12","https://pastpapers.papacambridge.co
  {question:8,topicIds:["9709-p1-1.4"]},
  {question:9,topicIds:["9709-p1-1.3"]},
  {question:10,topicIds:["9709-p1-1.8","9709-p1-1.7"]},
- {question:11,topicIds:["9709-p1-1.3","9709-p1-1.2","9709-p1-1.5"]}
+ {question:11,topicIds:["9709-p1-1.2","9709-p1-1.5"]}
 ]);
 addTopics("maths","p1","9709","20","w","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w20_qp_13.pdf",[
  {question:1,topicIds:["9709-p1-1.1","9709-p1-1.2"]},
@@ -2217,7 +2217,7 @@ addTopics("maths","p1","9709","20","w","13","https://pastpapers.papacambridge.co
  {question:8,topicIds:["9709-p1-1.7"]},
  {question:9,topicIds:["9709-p1-1.4","9709-p1-1.5"]},
  {question:10,topicIds:["9709-p1-1.7","9709-p1-1.1","9709-p1-1.8"]},
- {question:11,topicIds:["9709-p1-1.3","9709-p1-1.5"]}
+ {question:11,topicIds:["9709-p1-1.3"]}
 ]);
 
 // 2020 October/November Mathematics 9709 Paper 4 — Mechanics, all three variants.
@@ -2235,13 +2235,13 @@ addTopics("maths","p4","9709","20","w","42","https://pastpapers.papacambridge.co
  {question:2,topicIds:["9709-p4-4.4","9709-p4-4.5"]},
  {question:3,topicIds:["9709-p4-4.1"]},
  {question:4,topicIds:["9709-p4-4.2"]},
- {question:5,topicIds:["9709-p4-4.2","9709-p4-4.4"]},
- {question:6,topicIds:["9709-p4-4.1","9709-p4-4.4"]},
+ {question:5,topicIds:["9709-p4-4.2"]},
+ {question:6,topicIds:["9709-p4-4.1"]},
  {question:7,topicIds:["9709-p4-4.2"]},
  {question:8,topicIds:["9709-p4-4.4","9709-p4-4.5"]}
 ]);
 addTopics("maths","p4","9709","20","w","43","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w20_qp_43.pdf",[
- {question:1,topicIds:["9709-p4-4.2","9709-p4-4.4"]},
+ {question:1,topicIds:["9709-p4-4.2"]},
  {question:2,topicIds:["9709-p4-4.5"]},
  {question:3,topicIds:["9709-p4-4.1"]},
  {question:4,topicIds:["9709-p4-4.5","9709-p4-4.3"]},
