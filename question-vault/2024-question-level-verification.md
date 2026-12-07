@@ -50,7 +50,7 @@ Ordered chapter assignments, Q1–Q40:
 
 | Q | Chapters |
 |---:|---|
-| 1 | 1, 5 |
+| 1 | 1, 5, 7 |
 | 2 | 2, 3, 4 |
 | 3 | 6 |
 | 4 | 3, 11 |
@@ -76,7 +76,7 @@ The reviewed Q2 skill set is `1.1`, `1.2`, `1.3`, `1.4`, `2.2`, `3.2`, `3.3`, `3
 
 - **Physics P1 /12 Q34:** moved from D.C. circuits (chapter 10) to Electricity (chapter 9). The question is a single-resistor electrical-power calculation.
 - **Physics P1 /12 Q35:** expanded from chapter 10 to chapters 9 and 10. It combines internal resistance/terminal p.d. with a variable-resistor circuit.
-- **Physics P2 /22 Q1:** removed chapter 7. The question combines SI base units with power and intensity-times-area; the relevant chapters are 1 and 5.
+- **Physics P2 /22 Q1:** rechecked and retained chapters 1, 5 and 7. It combines SI base units, power/efficiency and light-wave intensity.
 - **Physics P2 /22 Q7:** expanded from chapter 10 to chapters 9 and 10. It combines the definition of potential difference with internal resistance and a filament-lamp circuit.
 
 Maths P1/P4 and Physics P3 /33 classifications were checked and retained. Exact regression assertions now cover all 68 question/task references across the five components, their sequential numbering, classification level and direct QP sources.
@@ -90,3 +90,31 @@ Maths P1/P4 and Physics P3 /33 classifications were checked and retained. Exact 
 - [9702/33 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m24_qp_33.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m24_ms_33.pdf)
 
 The F/M 2024 question-level batch covers **68/68** question/task references across **5/5** components. The complete 2024 year still contains 39 components and 475 mapped references; this report closes only its F/M five-component slice.
+
+
+## May/June 2024 Physics Paper 2 — completed 3/3 variants
+
+All three M/J Physics P2 components were checked question-by-question against the Cambridge QPs and matching MS: 9702/21 (7 questions), /22 (7 questions) and /23 (6 questions), **20 questions total**.
+
+### Final question-to-chapter mapping
+
+| Component | Ordered question chapter assignments |
+|---|---|
+| 9702/21 | Q1: 1,3,4; Q2: 2; Q3: 2,3; Q4: 6; Q5: 7,8; Q6: 9,10; Q7: 11 |
+| 9702/22 | Q1: 1,5,7; Q2: 2,3; Q3: 5,6,9; Q4: 4,5,6; Q5: 9,10; Q6: 7,8; Q7: 11 |
+| 9702/23 | Q1: 1,3,4; Q2: 2,5; Q3: 5,6; Q4: 7,8; Q5: 9,10; Q6: 11 |
+
+### Map corrections
+
+- **9702/21:** Q1 adds chapter 4 for density in the drag model; Q3 adds chapter 2 for the stopping-distance/acceleration calculation alongside two-dimensional momentum.
+- **9702/22:** Q3 expands to chapters 5,6,9 (lightning charge/power, resistivity and deformation/Young modulus); Q4 expands to chapters 4,5,6 (trapdoor moments, energy transfer and spring deformation).
+- **9702/23:** Q3 expands to chapters 5,6 for work done and deformation; Q5 expands to chapters 9,10 for electricity and D.C. circuit analysis.
+- Other question assignments were checked against the paper content and mark-scheme methods and retained.
+
+### Cambridge QP/MS source pairs
+
+- [9702/21 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_21.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_ms_21.pdf)
+- [9702/22 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_22.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_ms_22.pdf)
+- [9702/23 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_23.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_ms_23.pdf)
+
+Exact ordered chapter-array assertions cover all 20 questions, sequential numbering, chapter-level mapping and exact direct QP sources. The M/J 2024 question-level batch is **3/17 components** complete (Physics P2 three variants); the full 2024 external inventory remains 39 components / 475 mapped references.
