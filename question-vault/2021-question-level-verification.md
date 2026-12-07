@@ -214,3 +214,54 @@ Sources:
 ## 2021 May/June question-level status
 
 All 17 M/J/21 components are now question-level reviewed: Maths P1 (3 variants), Maths P4 (3), Physics P1 (3), Physics P2 (3) and Physics P3 (5). The remaining 17 O/N/21 components are the outstanding 2021 session batch.
+
+
+## October/November 2021 Maths P1 — question-level corrections
+
+All three O/N/21 Pure Mathematics 1 papers (9709/11, /12 and /13) and their matching mark schemes were reviewed.
+
+- **9709/11 Q9:** add integration (1.8) alongside differentiation (1.7). The question gives a derivative, requires recovering the function, then finding stationary points.
+- **9709/11 Q10:** change the circular-measure tag (1.4) to integration (1.8); the question asks for an area/volume obtained by integration.
+- **9709/12:** existing question-topic assignments retained.
+- **9709/13 Q8:** add integration (1.8) alongside differentiation (1.7); the question combines area between curves with a normal to a curve.
+
+Exact ordered topic arrays for all 32 questions across the three variants are now regression-tested.
+
+## October/November 2021 Maths P4 — Mechanics question-level corrections
+
+All three O/N/21 Mechanics papers (9709/41, /42 and /43) and their matching mark schemes were reviewed. Each has 50 marks.
+
+| Component | Question | Correct topic IDs | Main coverage |
+|---|---:|---|---|
+| 9709/41 | 1 | 4.2 | Bus acceleration, constant speed and deceleration |
+| 9709/41 | 2 | 4.3, 4.5 | Inelastic collision and kinetic-energy loss |
+| 9709/41 | 3 | 4.1 | Coplanar forces in equilibrium |
+| 9709/41 | 4 | 4.1, 4.4 | Limiting friction and force balance |
+| 9709/41 | 5 | 4.1, 4.4, 4.5 | Inclined-road force balance, work/power and deceleration |
+| 9709/41 | 6 | 4.2 | Piecewise velocity and distance |
+| 9709/41 | 7 | 4.2, 4.4, 4.5 | Connected particles, motion after string break and energy method |
+| 9709/42 | 1 | 4.2 | Velocity-time graph and distance |
+| 9709/42 | 2 | 4.4 | Van/trailer tension and braking force |
+| 9709/42 | 3 | 4.5 | Energy and work against resistance on a track |
+| 9709/42 | 4 | 4.2 | Displacement function, velocity and maximum speed |
+| 9709/42 | 5 | 4.1, 4.5 | Engine power, force balance and work-energy |
+| 9709/42 | 6 | 4.1 | Equilibrium of a block held by strings |
+| 9709/42 | 7 | 4.1, 4.2, 4.3, 4.4 | Friction, dynamics, kinematics and coalescing collision |
+| 9709/43 | 1 | 4.2, 4.3, 4.4, 4.5 | Collision, momentum, Newton's second law, motion and energy |
+| 9709/43 | 2 | 4.1 | Particle in equilibrium under string tensions |
+| 9709/43 | 3 | 4.2, 4.5 | Rebound, energy loss and vertical motion |
+| 9709/43 | 4 | 4.1, 4.4, 4.5 | Work/power, force balance and deceleration |
+| 9709/43 | 5 | 4.2 | Variable acceleration and integration |
+| 9709/43 | 6 | 4.1, 4.2, 4.4 | Limiting equilibrium, Newton's laws and subsequent motion |
+
+The corrected mappings now reflect the methods and concepts accepted in the matching mark schemes. Exact ordered assertions cover all 32 Pure Mathematics questions and all 20 Mechanics questions.
+
+Sources:
+- [9709/11 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w21_qp_11.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w21_ms_11.pdf)
+- [9709/12 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w21_qp_12.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w21_ms_12.pdf)
+- [9709/13 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w21_qp_13.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w21_ms_13.pdf)
+- [9709/41 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w21_qp_41.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w21_ms_41.pdf)
+- [9709/42 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w21_qp_42.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w21_ms_42.pdf)
+- [9709/43 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w21_qp_43.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w21_ms_43.pdf)
+
+This completes the six O/N/21 Maths P1/P4 components. The 11 O/N/21 Physics P1/P2/P3 components remain pending.
