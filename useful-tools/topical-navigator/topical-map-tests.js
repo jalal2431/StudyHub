@@ -2071,4 +2071,17 @@ for(const component of ["31","33","34","35","36"]){
 }
 assert.equal(["31","33","34","35","36"].length*2,10,"2023 O/N Physics P3 review covers all 10 practical tasks across five official variants");
 
+
+/* 2024 February/March Physics P2 /22 question-level chapter review.
+ * Cambridge QP and matching MS checked all eight numbered questions.
+ */
+const fm24PhysicsP2Expected=[
+ [1,5],[2,3,4],[6],[3,11],[7],[8],[9,10],[11]
+];
+const fm24PhysicsP2=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="24"&&r.session==="m"&&r.component==="22").sort((a,b)=>Number(a.question)-Number(b.question));
+assert.equal(fm24PhysicsP2.length,8,"9702/22/F/M/24 has all eight structured questions mapped");
+assert.deepEqual(fm24PhysicsP2.map(r=>Number(r.question)),[1,2,3,4,5,6,7,8],"9702/22/F/M/24 question numbering is complete and sequential");
+assert.deepEqual(fm24PhysicsP2.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1)))),fm24PhysicsP2Expected,"9702/22/F/M/24 chapter assignments match the reviewed QP/MS");
+assert.ok(fm24PhysicsP2.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m24_qp_22.pdf"),"9702/22/F/M/24 uses chapter-level tags and exact direct QP source");
+
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
