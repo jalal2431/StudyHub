@@ -4424,3 +4424,12 @@ A post-merge regression run exposed that the F/M /33 Q2 skill array still omitte
 - Added exact ordered regression assertions for all 43 questions, sequential numbering, topic-level classification and exact direct QP sources.
 - Full ordered arrays, multi-topic rationale and all four QP/MS pairs are in question-vault/2025-question-level-verification.md.
 - 2025 progress: F/M 5/5 components /67 references; M/J 17/17 /205; O/N 4/23 /43. Overall **26/51 components and 315/609 references**. Remaining O/N: Maths P4 /41,/42,/43,/45; Physics P1 /11,/12,/13,/14; Physics P2 /21,/22,/23,/24; Physics P3 /31,/33,/34,/35,/36,/37,/38.
+
+
+## O/N 2025 Maths P4 question-level review — 8 December 2026
+
+- Reviewed 9709/41,/42,/43,/45 O/N/25 against each exact QP and matching published MS: **28/28 questions**.
+- Corrected four under-tagged questions: /42 Q3 adds 4.2 (constant-acceleration method); /42 Q7 adds 4.2 (distance/time to acceleration); /45 Q3 adds 4.1 (constant-speed force balance); /45 Q5 adds 4.2 (part c uses s=ut+½at²).
+- Added exact ordered regression assertions for all 28 questions, complete numbering, topic-level classification and direct QP sources.
+- Full ordered arrays, correction rationale and all QP/MS pairs are in question-vault/2025-question-level-verification.md.
+- 2025 progress: F/M 5/5 components /67 refs; M/J 17/17 /205; O/N 8/23 /71. Overall **30/51 components and 343/609 references**. Remaining O/N: Physics P1 /11,/12,/13,/14; Physics P2 /21,/22,/23,/24; Physics P3 /31,/33,/34,/35,/36,/37,/38.
