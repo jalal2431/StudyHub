@@ -4378,7 +4378,7 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Corrected 9702/33 Q2 by adding practical skill 3.4: the printed question explicitly asks candidates to identify limitations/uncertainties and propose improvements. Other P3 skill arrays were checked and retained.
 - Added exact ordered P2 chapter-array assertions for all 22 questions and P3 skill-array assertions for both tasks in each of five variants, including sequential numbering, mapping level and exact direct QP source.
 - Full mapping rationale and all QP/MS links: `question-vault/2025-question-level-verification.md`.
-- M/J 2025 is now **17/17 components and 205/205 references**. Overall 2025 progress is **22/51 components and 272/609 references**. Next session: O/N 2025.
+- M/J 2025 is now **17/23 components and 205/273 references**. Overall 2025 progress is **22/51 components and 272/609 references**. Next session: O/N 2025.
 
 
 ## Regression follow-up — F/M 2025 Physics P3 /33 Q2
@@ -4423,7 +4423,7 @@ A post-merge regression run exposed that the F/M /33 Q2 skill array still omitte
 - Corrected 9709/15 Q4 from topic 1.4 alone to 1.4+1.5. The QP uses a circular sector and rhombus; the MS explicitly applies arc/sector formulae and the sine area formula for the rhombus.
 - Added exact ordered regression assertions for all 43 questions, sequential numbering, topic-level classification and exact direct QP sources.
 - Full ordered arrays, multi-topic rationale and all four QP/MS pairs are in question-vault/2025-question-level-verification.md.
-- 2025 progress: F/M 5/5 components /67 references; M/J 17/17 /205; O/N 4/23 /43. Overall **26/51 components and 315/609 references**. Remaining O/N: Maths P4 /41,/42,/43,/45; Physics P1 /11,/12,/13,/14; Physics P2 /21,/22,/23,/24; Physics P3 /31,/33,/34,/35,/36,/37,/38.
+- 2025 progress: F/M 5/5 components /67 references; M/J 17/23 /205 of 273; O/N 4/23 /43. Overall **26/51 components and 315/609 references**. Remaining O/N: Maths P4 /41,/42,/43,/45; Physics P1 /11,/12,/13,/14; Physics P2 /21,/22,/23,/24; Physics P3 /31,/33,/34,/35,/36,/37,/38.
 
 
 ## O/N 2025 Maths P4 question-level review — 8 December 2026
@@ -4432,7 +4432,7 @@ A post-merge regression run exposed that the F/M /33 Q2 skill array still omitte
 - Corrected four under-tagged questions: /42 Q3 adds 4.2 (constant-acceleration method); /42 Q7 adds 4.2 (distance/time to acceleration); /45 Q3 adds 4.1 (constant-speed force balance); /45 Q5 adds 4.2 (part c uses s=ut+½at²).
 - Added exact ordered regression assertions for all 28 questions, complete numbering, topic-level classification and direct QP sources.
 - Full ordered arrays, correction rationale and all QP/MS pairs are in question-vault/2025-question-level-verification.md.
-- 2025 progress: F/M 5/5 components /67 refs; M/J 17/17 /205; O/N 8/23 /71. Overall **30/51 components and 343/609 references**. Remaining O/N: Physics P1 /11,/12,/13,/14; Physics P2 /21,/22,/23,/24; Physics P3 /31,/33,/34,/35,/36,/37,/38.
+- 2025 progress: F/M 5/5 components /67 refs; M/J 17/23 /205 of 273; O/N 8/23 /71. Overall **30/51 components and 343/609 references**. Remaining O/N: Physics P1 /11,/12,/13,/14; Physics P2 /21,/22,/23,/24; Physics P3 /31,/33,/34,/35,/36,/37,/38.
 
 
 ## O/N 2025 Physics P3 question-level review — 8 December 2026
@@ -4442,4 +4442,13 @@ A post-merge regression run exposed that the F/M /33 Q2 skill array still omitte
 - Added skill 3.4 to Q2 for /33 and /34. The published mark schemes explicitly assess limitations in (g)(i) and improvements in (g)(ii); 1.4 was already included for uncertainty/data-quality assessment.
 - Added exact ordered regression assertions for all 14 tasks, complete task numbering, practical-skill tags and exact direct QP sources.
 - Full skill arrays and all seven QP/MS source pairs are in question-vault/2025-question-level-verification.md.
-- 2025 progress: F/M 5/5 /67 refs; M/J 17/17 /205; O/N 19/23 /109. Overall **41/51 components and 381/609 references**. Only O/N Physics P1 /11,/12,/13,/14 remains.
+- 2025 progress: F/M 5/5 /67 refs; M/J 17/23 /205 of 273; O/N 19/23 /109. Overall **41/51 components and 381/609 references**. Only O/N Physics P1 /11,/12,/13,/14 remains.
+
+
+## O/N 2025 Physics P1 completion and 2025 inventory reconciliation — 8 December 2026
+
+- Reviewed 9702/11,/12,/13,/14 O/N/25 against exact QP/MS pairs: **160/160 MCQs**. Existing chapter assignments were retained.
+- Added exact ordered assertions for all 160 questions, complete numbering, chapter-level classification and direct QP sources.
+- O/N 2025 is now complete: **23/23 components and 269/269 references**.
+- Reconciled the full 2025 external inventory: 51 components /609 references. F/M 5/5 (67), M/J **17/23 (205/273)**, O/N 23/23 (269/269). Overall **45/51 components and 541/609 references**.
+- Six M/J components remain in scope: 9709/15, 9709/45, 9702/14, 9702/24, 9702/37 and 9702/38. Together they account for the remaining 68 references. Do not mark 2025 complete until these six are reviewed.
