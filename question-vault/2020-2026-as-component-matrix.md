@@ -387,4 +387,9 @@ The five F/M AS components in scope have been question-level reviewed: 9709/12 (
 
 ## 2022 May/June question-level status — 7 December 2026
 
-All 17 M/J AS components have been question-level reviewed: Maths P1/P4 (six), Physics P1 (three), Physics P2 (three) and Physics P3 (five). The review corrected Maths P1 /12 Q5,Q11; Mechanics /41 Q2,Q5,Q7, /42 Q1,Q3 and /43 Q1,Q5,Q6; Physics P1 /11's missing 40th entry and topic sequence, /12 Q4,Q13,Q26,Q33,Q34 and /13 Q10,Q16; and Physics P2 /22 Q2,Q5 and /23 Q1,Q5. Physics P2 /21 and all P3 variants were confirmed without map changes. Exact tests and source details are in `question-vault/2022-question-level-verification.md`. Combined 2022 progress is **22/39** components; all 17 O/N components remain pending.
+All 17 M/J AS components have been question-level reviewed: Maths P1/P4 (six), Physics P1 (three), Physics P2 (three) and Physics P3 (five). The review corrected Maths P1 /12 Q5,Q11; Mechanics /41 Q2,Q5,Q7, /42 Q1,Q3 and /43 Q1,Q5,Q6; Physics P1 /11's missing 40th entry and topic sequence, /12 Q4,Q13,Q26,Q33,Q34 and /13 Q10,Q16; and Physics P2 /22 Q2,Q5 and /23 Q1,Q5. Physics P2 /21 and all P3 variants were confirmed without map changes. Exact tests and source details are in `question-vault/2022-question-level-verification.md`. At this earlier checkpoint, F/M and M/J were complete; the subsequent O/N closeout is recorded in the section below.
+
+
+## 2022 October/November question-level status — 7 December 2026
+
+All 17 O/N AS components have been question-level reviewed: Maths P1/P4 (six), Physics P1 (three), Physics P2 (three) and Physics P3 (five). Mechanics corrections cover /41 Q2,Q3,Q4,Q6; /42 Q2,Q4,Q5,Q6; /43 Q6,Q7. Physics P1 corrections cover /11 Q2,Q16,Q34; /12 Q32; /13 Q1. Physics P2 corrections cover /21 Q2,Q3,Q4; /22 Q1,Q3,Q4,Q5; /23 Q3,Q4. All five P3 variants have exact practical-skill assertions. The 2022 question-level report contains the full source and correction detail. Combined 2022 progress is **39/39** components, with no change to external inventory totals.
