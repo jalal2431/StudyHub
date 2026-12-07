@@ -265,3 +265,20 @@ Sources:
 - [9709/43 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w21_qp_43.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w21_ms_43.pdf)
 
 This completes the six O/N/21 Maths P1/P4 components. The 11 O/N/21 Physics P1/P2/P3 components remain pending.
+
+
+## October/November 2021 Physics P2 — question-level chapter review
+
+All three O/N/21 AS Structured Question papers (9702/21, /22 and /23) and their matching mark schemes were checked. The 19-question chapter inventory was cross-checked against the question papers and Pastopic's per-question topic listings.
+
+- **9702/21:** all six questions match the existing chapter assignments: Q1 physical quantities/forces; Q2 dynamics/work-energy; Q3 deformation; Q4 waves; Q5 electricity/DC circuits; Q6 particle physics.
+- **9702/22:** all seven questions match the existing chapter assignments. Q2 is the electric-field question and retains its more specific legacy topic mapping, 9.4 and 9.5.
+- **9702/23:** Q4 was under-mapped. The question follows an alpha particle through a uniform electric field and assesses kinematics as well as electric fields. Added chapter 9 (Electricity/electric fields) alongside chapter 2 (Kinematics). The other five question chapter sets match the inventory.
+- Exact ordered chapter-array regression assertions now cover all 19 questions, including each component's direct QP URL. The special /22 Q2 topic-level assertion remains in place.
+
+Sources:
+- [9702/21 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_21.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_ms_21.pdf)
+- [9702/22 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_22.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_ms_22.pdf)
+- [9702/23 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_23.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_ms_23.pdf)
+
+This closes the three O/N/21 Physics P2 components. O/N/21 Physics P1 (three variants) and P3 (five variants) remain pending; do not mark the O/N Physics batch or the full 2021 year complete.
