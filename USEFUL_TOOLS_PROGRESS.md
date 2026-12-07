@@ -3990,3 +3990,11 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Reviewed all three M/J/21 Maths P4 variants (9709/41, /42, /43); corrected multi-topic force, kinematics, Newton's laws, momentum and energy tags across the 21 questions.
 - PR #111 contains the P4 mapping corrections, exact P4 tests, exact P1 regression arrays, the 2021 audit report and progress/matrix updates.
 - 2021 F/M and M/J sessions are now question-level reviewed (22 components total). O/N/21's 17 components remain pending.
+
+
+## October/November 2021 Maths P1/P4 review — 7 December 2026
+
+- Reviewed all three O/N/21 Maths P1 papers (9709/11, /12, /13) and matching mark schemes. Corrected /11 Q9/Q10 and /13 Q8 for integration coverage; /12 retained. Exact ordered arrays now cover all 32 P1 questions.
+- Reviewed all three O/N/21 Mechanics papers (9709/41, /42, /43) and matching mark schemes. Corrected multi-topic force, kinematics, Newton's laws, momentum and energy assignments; exact arrays cover all 20 P4 questions.
+- Report: `question-vault/2021-question-level-verification.md`.
+- 2021 O/N Maths P1/P4 (6 components) now question-level reviewed. The 11 O/N Physics components remain pending.
