@@ -59,3 +59,64 @@ February/March is complete at **5/5** components. May/June and October/November 
 - [9702/12 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m23_qp_12.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m23_ms_12.pdf)
 - [9702/22 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m23_qp_22.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m23_ms_22.pdf) · [per-question topic inventory](https://pastopic.com/cambridge/physics-9702/papers/2023/feb-march/22)
 - [9702/33 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m23_qp_33.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m23_ms_33.pdf)
+
+
+## May/June 2023 Physics Paper 2 — completed 3/3 components
+
+The three M/J Physics P2 components (/21, /22 and /23) were reviewed question by question against their printed QPs and matching mark schemes. Their mapped endpoints are 8, 8 and 7 questions respectively, for 23 references. All sequences are complete and use the exact direct QP source.
+
+### 9702/21 — eight questions
+
+| Question | Reviewed AS chapters |
+|---|---|
+| Q1 | 1 — Physical quantities and units |
+| Q2 | 2 — Kinematics; 4 — Forces, density and pressure; 5 — Work, energy and power; 6 — Deformation of solids |
+| Q3 | 3 — Dynamics |
+| Q4 | 4 — Forces, density and pressure |
+| Q5 | 7 — Waves; 8 — Superposition |
+| Q6 | 9 — Electricity |
+| Q7 | 10 — D.C. circuits |
+| Q8 | 3 — Dynamics; 11 — Particle physics |
+
+Corrections to the existing map: Q1 no longer carries an unsupported Waves tag; Q2 gains Kinematics and Forces, density and pressure alongside its energy and spring content; Q4 is corrected to Forces, density and pressure only; Q7 is corrected from Particle physics to D.C. circuits. The existing Q3, Q5, Q6 and Q8 assignments were retained.
+
+### 9702/22 — eight questions
+
+| Question | Reviewed AS chapters |
+|---|---|
+| Q1 | 1 — Physical quantities and units |
+| Q2 | 2 — Kinematics; 4 — Forces, density and pressure; 5 — Work, energy and power |
+| Q3 | 3 — Dynamics; 5 — Work, energy and power |
+| Q4 | 6 — Deformation of solids |
+| Q5 | 7 — Waves; 8 — Superposition |
+| Q6 | 9 — Electricity |
+| Q7 | 10 — D.C. circuits |
+| Q8 | 11 — Particle physics |
+
+Corrections: Q1 is limited to Physical quantities and units; Q2 now includes the beam-equilibrium, projectile-motion and energy content rather than an unsupported Deformation tag; Q3 gains Work, energy and power for its power calculation; Q7 is corrected from Particle physics to D.C. circuits. Q4, Q5, Q6 and Q8 were retained.
+
+### 9702/23 — seven questions
+
+| Question | Reviewed AS chapters |
+|---|---|
+| Q1 | 1 — Physical quantities and units; 2 — Kinematics |
+| Q2 | 3 — Dynamics; 4 — Forces, density and pressure |
+| Q3 | 3 — Dynamics; 5 — Work, energy and power |
+| Q4 | 7 — Waves; 8 — Superposition |
+| Q5 | 9 — Electricity; 10 — D.C. circuits |
+| Q6 | 6 — Deformation of solids |
+| Q7 | 11 — Particle physics |
+
+Corrections: Q2 is corrected to Forces, density and pressure alongside Dynamics (floating-body forces, acceleration and drag), replacing unsupported Work, energy and power; Q3 gains Work, energy and power for its kinetic-energy calculation; Q5 gains D.C. circuits for the heater/LDR circuit analysis. Q1, Q4, Q6 and Q7 were retained.
+
+### Regression and source evidence
+
+Added exact ordered chapter-array assertions for all 23 questions across /21, /22 and /23. Tests assert each component's question count, sequential numbering, exact chapter set, chapter-level mapping and direct QP URL.
+
+Official source pairs:
+- [9702/21 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_21.pdf) · [matching MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_ms_21.pdf)
+- [9702/22 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_22.pdf) · [matching MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_ms_22.pdf)
+- [9702/23 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_23.pdf) · [matching MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_ms_23.pdf)
+- Secondary per-question topical cross-check: [NotesBazar 9702 question-by-topic index](https://www.notesbazar.in/cambridge/a-level/physics-9702-past-papers-by-topic). Its chapter groupings were treated as corroborating evidence, not a substitute for reading the Cambridge QPs/MS.
+
+The three M/J P2 components are now question-level reviewed at **3/3**. The remaining M/J components are Maths P1/P4 (six), Physics P1 (three) and Physics P3 (five); O/N remains pending. The 2023 external inventory and 480-reference total are unchanged.
