@@ -763,6 +763,11 @@ const physicsFM25P3V33=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.
 assert.equal(physicsFM25P3V33.length,2,"9702/33/F/M/25 has two mapped practical questions");
 assert.deepEqual(physicsFM25P3V33.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2"],"both February/March Paper 3 questions are mapped exactly once");
 assert.ok(physicsFM25P3V33.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m25_qp_33.pdf"),"Paper 3 questions use topic-level practical-skill mapping and the exact QP source");
+assert.deepEqual(physicsFM25P3V33.sort((a,b)=>Number(a.question)-Number(b.question)).map(r=>r.topicIds),[
+ ["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"],
+ ["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]
+],"9702/33/F/M/25 practical-skill assignments match both reviewed tasks and the QP/MS");
+
 assert.ok(physicsFM25P3V33.find(r=>r.question==="1").topicIds.includes("9702-p3-2.3")&&physicsFM25P3V33.find(r=>r.question==="1").topicIds.includes("9702-p3-3.1"),"Paper 3 Q1 includes graph construction and graph analysis skills");
 assert.ok(physicsFM25P3V33.find(r=>r.question==="2").topicIds.includes("9702-p3-3.3")&&physicsFM25P3V33.find(r=>r.question==="2").topicIds.includes("9702-p3-3.2"),"Paper 3 Q2 includes uncertainty and data-supported conclusions");
 assert.equal(subject.physics.papers.find(p=>p.id==="p3").chapters.length,3,"Physics Paper 3 reuses the three existing practical-skill chapters");
