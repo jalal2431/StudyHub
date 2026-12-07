@@ -3924,3 +3924,14 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Report: `question-vault/2020-question-level-verification.md`.
 - PR #106 merged as `2d84065`; CI run `47863890105` passed.
 - Next: review the five O/N/20 Physics P3 practical variants (31, 33, 34, 35, 36) against their individual task wording. Existing skill arrays are not assumed correct simply because they are shared.
+
+
+## 2020 question-level audit closure — 7 December 2026
+
+- All 22 official in-scope 2020 components have been inspected question-by-question: F/M (5 components) and O/N (17 components). M/J/20 was cancelled.
+- O/N/20 Physics P3 variants 31, 33, 34, 35 and 36 were checked against their individual QP/MS. The existing common Q1/Q2 practical skill arrays were confirmed; no change required.
+- Important validation: 9702/31 Q2's mark scheme confirms the limitations/improvements task, so P3.3.4 remains valid for all five O/N practical variants.
+- PR #107 merged as `cf2fd98`; pull-request regression run `47864324789` passed.
+- The report is `question-vault/2020-question-level-verification.md`.
+- **One explicit exception remains open:** 9702/12/F/M/20 Q14 (work done on a gas) has a provisional chapter-5 crosswalk pending expert interpretation of the 2019–2021 AS/A Level syllabus boundary. Do not mark that specific classification as resolved.
+- Next year-level batch: 2021 AS Maths P1/P4 and Physics P1/P2/P3, all official variants. Keep the same source-first question-level review and exact ordered regression assertions.
