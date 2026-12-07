@@ -423,3 +423,8 @@ All three M/J Physics P1 variants (/11,/12,/13) are now reviewed: **120 MCQs**. 
 ## 2023 October/November Maths P1/P4 question-level status — 7 December 2026
 
 All six O/N Maths components are now reviewed: 9709/11,/12,/13 (33 P1 questions) and /41,/42,/43 (21 Mechanics questions). Corrected P1 /12 Q3 and /13 Q1; Mechanics corrections are /41 Q2,Q4,Q6; /42 Q3,Q4,Q5; /43 Q2,Q3,Q7. Exact topic-array regression assertions cover all 54 questions and their direct QP sources. See `question-vault/2023-question-level-verification.md`. Combined 2023 question-level progress is **28/39** components: F/M 5/5, M/J 17/17, O/N Maths P1/P4 6/17. Remaining O/N Physics components: P1 three, P2 three, P3 five.
+
+
+## 2023 October/November Physics P2 question-level status — 7 December 2026
+
+All three O/N Physics P2 variants (/21,/22,/23) are now reviewed: **22 questions**. Corrected the chapter coverage for /21 Q1,Q2,Q3,Q5,Q6; /22 Q1,Q2,Q3,Q6; /23 Q3,Q6,Q7. Exact ordered chapter-array assertions cover every question and direct QP source. See `question-vault/2023-question-level-verification.md`. Combined 2023 question-level progress is **34/39 components**: F/M 5/5, M/J 17/17, O/N 12/17 (Maths P1/P4 six, Physics P1 three, Physics P2 three). Only O/N Physics P3 five variants remain.
