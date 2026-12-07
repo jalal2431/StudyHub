@@ -889,3 +889,8 @@ A dedicated [2025 question-level verification report](2025-question-level-verifi
 ## F/M 2025 Physics P2 /22 question-level review
 
 9702/22/F/M/25 is reviewed against its QP/MS pair: **7/7 structured questions**. Corrected Q4 to chapters 7+8 (progressive waves and superposition/stationary waves) and Q7 to chapters 3+11 (momentum conservation and particle physics). Q1, Q2, Q3, Q5 and Q6 were checked and retained. Exact ordered chapter-array assertions cover all seven questions, sequential numbering, chapter-level mapping and direct QP source. Full rationale and source links are in [2025 question-level verification](2025-question-level-verification.md). 2025 progress is **4/51 components and 65/609 references**; F/M is **4/5 components and 65/67 references**. Only F/M Physics P3 /33 remains.
+
+
+## F/M 2025 Physics P3 /33 practical-skill review
+
+9702/33/F/M/25 is reviewed against its QP/MS pair: **2/2 practical tasks**. Both existing skill arrays were checked and retained. Q1 covers apparatus, repeated measurement, data table, graph and gradient/intercept analysis (P3.1.1–P3.3.1). Q2 covers apparatus, measurement, calculated values, uncertainty, conclusion and evaluation (P3.1.1–P3.3.4). Exact ordered assertions cover both task arrays, numbering, skill-level mapping and direct QP source. Full rationale and links are in [2025 question-level verification](2025-question-level-verification.md). F/M 2025 is now **5/5 components and 67/67 references**; overall 2025 is **5/51 and 67/609**.
