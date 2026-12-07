@@ -564,3 +564,14 @@ All 17 M/J 2025 components are now question-level reviewed: Maths P1/P4 (53 ques
 ## Regression follow-up — F/M 2025 Physics P3 /33 Q2
 
 A post-merge regression run exposed that the F/M /33 Q2 skill array still omitted 3.4, even though the question explicitly asks for limitations/uncertainties and improvements. Reopened the exact QP/MS pair: Q2(f)(i) asks for four sources of uncertainty or limitations and Q2(f)(ii) asks for four improvements. The map now includes `9702-p3-3.4` alongside the existing measurement, data-processing, conclusion and uncertainty skills. The existing exact-array regression assertion is retained and should now pass. This is a mapping correction only; the component/reference totals are unchanged.
+
+
+## O/N 2024 Mechanics P4 mapping-code correction — 8 December 2026
+
+A second review of the exact Cambridge question papers and mark schemes found chapter-number swaps in the earlier Mechanics P4 mapping notes. The final code-to-syllabus alignment is 4.1 Forces and equilibrium, 4.2 Kinematics, 4.3 Momentum, 4.4 Newton's laws, and 4.5 Work, energy and power. The map and exact regression assertions have been corrected accordingly:
+
+- 9709/41: Q1 4.4; Q5 4.2+4.3; Q7 4.4+4.5.
+- 9709/42: Q3 4.1+4.4+4.5; Q5 4.2+4.3; Q7 4.1+4.2+4.4.
+- 9709/43: Q3 4.1+4.4+4.5; Q4 4.3+4.5; Q5 4.1+4.4; Q7 4.2+4.4.
+
+This is a mapping correction only: all three variants remain complete (22/22 questions), and 2024 inventory totals remain 39/39 components and 475/475 references. The verification report records the QP/MS source pairs and the final ordered arrays.
