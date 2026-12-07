@@ -318,3 +318,46 @@ All other existing chapter assignments were checked and retained.
 Exact ordered chapter-array assertions now cover all 40 MCQs, sequential numbering, chapter-level classification and the direct QP source URL. The /13 variant is not included in this milestone.
 
 2024 progress: **27/39 components and 371/475 references** (F/M 5/5, M/J 17/17, O/N Physics P2 3/3 and Physics P1 /11,/12 2/3).
+
+
+## O/N 2024 Physics P1 /13 question-level review — 7 December 2026
+
+Reviewed all 40 MCQs in Cambridge 9702/13/O/N/24 against the question paper and matching published mark scheme. Five classifications were refined to capture the full concepts required:
+
+- **Q7:** chapters 2+3 — vertical motion with air resistance combines kinematics with the effect of resistive force on acceleration.
+- **Q11:** chapters 3+5 — the inelastic-collision question explicitly tests momentum conservation and the non-conservation of kinetic energy.
+- **Q12:** chapter 3 — the changing resultant force during upward/downward motion is a dynamics/air-resistance application.
+- **Q20:** chapters 2+3+5 — deriving kinetic energy uses the kinematics equation, Newton's second law and work done.
+- **Q34:** chapter 10 — power and potential difference in a fixed resistor are treated as a D.C. circuit relationship, not the chapter 9 charge-carrier topic.
+
+All remaining chapter assignments were checked and retained.
+
+### Ordered question-to-chapter mapping
+
+| Questions | AS Physics chapter | Coverage checked |
+|---|---|---|
+| Q1–Q3 | 1 — Physical quantities and units | Physical quantities, estimation and dimensional analysis |
+| Q4 | 2 — Kinematics | Horizontal projection and vertical fall time |
+| Q5–Q6 | 4 — Forces, density and pressure | Upthrust and equilibrium of forces |
+| Q7 | 2 + 3 — Kinematics; Dynamics | Vertical motion with air resistance |
+| Q8–Q10 | 3 — Dynamics | Drag/terminal motion, momentum-time gradient and Newton's third law |
+| Q11 | 3 + 5 — Dynamics; Work, energy and power | Momentum and kinetic-energy conservation in an inelastic collision |
+| Q12 | 3 — Dynamics | Resultant force with air resistance |
+| Q13–Q16 | 4 — Forces, density and pressure | Couples, moments, equilibrium and hydrostatic pressure |
+| Q17–Q19 | 5 — Work, energy and power | Kinetic energy, power/GPE and work done on a raised weight |
+| Q20 | 2 + 3 + 5 — Kinematics; Dynamics; Work, energy and power | Derivation of kinetic-energy equation |
+| Q21–Q23 | 6 — Deformation of solids | Hooke's law, Young modulus and hysteresis |
+| Q24–Q27 | 7 — Waves | Doppler effect, EM spectrum, wave-particle motion and period |
+| Q28–Q30 | 8 — Superposition | Stationary waves, two-slit interference and diffraction |
+| Q31–Q32 | 9 — Electricity | Current and drift speed |
+| Q33–Q37 | 10 — D.C. circuits | Diode I–V, resistor power, potentiometer and internal resistance |
+| Q38–Q40 | 11 — Particle physics | Particle classification and nuclear decay |
+
+### Source pair
+
+- [9702/13 October/November 2024 question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_13.pdf)
+- [9702/13 October/November 2024 published mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_ms_13.pdf)
+
+Exact ordered chapter-array assertions now cover all 40 MCQs, sequential numbering, chapter-level classification and the direct QP source URL. With /11 and /12 already reviewed, **all three O/N/24 Physics P1 variants are now question-level reviewed: 120/120 MCQs**.
+
+2024 progress: **28/39 components and 411/475 references**. The O/N session now has Physics P1 three variants (120 questions) and Physics P2 three variants (20 questions) complete; Maths P1/P4 and Physics P3 remain pending.
