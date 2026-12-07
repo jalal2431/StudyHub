@@ -3634,4 +3634,4 @@ This checkpoint is on branch `audit/2025-external-as-inventory-reconciliation`. 
 
 Continue the independent external inventory comparison for 2024, then 2023 through 2020, across the requested 9709 P1/P4 and 9702 P1/P2/P3. Keep the official session-specific component sets separate. For every year/session, compare official component tables with catalogue QP/MS pairs and map keys; do not use sequential numbering as a proxy for availability. The existing 257/257 endpoint result covers catalogue-listed papers only; year-wide external inventory remains open for 2020–2024.
 
-PR checks and deployment are pending for this 2025 batch.
+PR #97 merged as `03271908e768561fd4efa37797808aec083f4523`. PR regression run `47828762959` passed; GitHub Pages deployment `47829058023` succeeded. The 2025 external inventory reconciliation and its session-specific P3 regression assertions are live.
