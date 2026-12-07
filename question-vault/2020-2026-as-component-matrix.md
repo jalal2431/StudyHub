@@ -488,3 +488,21 @@ All three O/N Physics P1 variants (/11,/12,/13) are now reviewed: **120/120 MCQs
 ## 2024 O/N Maths P1 question-level closure — 7 December 2026
 
 All three O/N Maths P1 variants (/11,/12,/13) are now reviewed: **32/32 questions**. /12 Q1 is topic 1.5 only and Q10 is topics 1.7+1.8. /13 Q8 is topics 1.1+1.2 and Q9 is topics 1.1+1.2+1.8. Exact ordered topic-array assertions cover all three variants and direct QP sources. O/N 2024 progress is now 9/17 components (Physics P1 /11,/12,/13, Physics P2 /21,/22,/23, Maths P1 /11,/12,/13), 172/204 references. Combined 2024 progress is **31/39 components and 443/475 references**. Remaining O/N Maths P4 /41,/42,/43 and Physics P3 are pending.
+## 2024 O/N Maths P4 /41 question-level status — 7 December 2026
+
+9709/41 is now reviewed at question level: **8/8 questions**. Q1 is corrected to topic 4.3, Q5 refined to 4.2+4.4, and Q7 corrected to 4.3+4.5. Exact ordered topic-array assertions cover all questions and the direct QP source. O/N 2024 progress is now 9/17 components, 169/204 references. Combined 2024 progress is **31/39 components and 440/475 references**. Remaining O/N Maths P1 /13, P4 /42,/43 and Physics P3 are pending.
+
+
+## 2024 O/N Maths P4 /42 question-level status — 7 December 2026
+
+9709/42 is now reviewed at question level: **7/7 questions**. Q3 is topics 4.1+4.3+4.5, Q5 is 4.2+4.4, and Q7 is 4.1+4.3. Exact ordered topic-array assertions cover all questions and the direct QP source. O/N 2024 progress is now 10/17 components, 176/204 references. Combined 2024 progress is **32/39 components and 447/475 references**. Remaining O/N Maths P1 /13, P4 /43 and Physics P3 are pending.
+
+
+## 2024 O/N Maths P4 question-level closure — 7 December 2026
+
+All three O/N Maths P4 variants (/41,/42,/43) are now reviewed: **22/22 questions**. /41 corrections: Q1 4.3, Q5 4.2+4.4, Q7 4.3+4.5. /42 corrections: Q3 4.1+4.3+4.5, Q5 4.2+4.4, Q7 4.1+4.3. /43 corrections: Q3 4.1+4.3+4.5, Q4 4.4+4.5, Q5 4.1+4.3, Q7 4.2+4.3. Exact ordered topic-array assertions cover all three variants and direct QP sources. O/N 2024 progress is now 11/17 components, 183/204 references. Combined 2024 progress is **33/39 components and 454/475 references**. Remaining O/N Maths P1 /13 and Physics P3 are pending.
+
+
+## Reconciled 2024 cross-year question-level status — after PR #130
+
+The 2024 total is now **34/39 components and 465/475 references**. Year-level breakdown: F/M 5/5 (68), M/J 17/17 (203), O/N 12/17 (194). O/N Physics P1/P2 and Maths P1/P4 have all their variants reviewed. Remaining O/N Physics P3 /31,/33,/34,/35,/36: 5 components and 10 question/task references.

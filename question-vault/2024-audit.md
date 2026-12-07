@@ -221,3 +221,27 @@ Completed all 10 questions in 9709/12. Corrected Q1 to topic 1.5 only (no differ
 Completed all 11 questions in 9709/13. Expanded Q8 to topics 1.1+1.2 for quadratics and inverse/composite functions, and Q9 to topics 1.1+1.2+1.8 for quadratic factorisation, curve intersections and area. Exact ordered regression assertions cover all 11 questions, topic-level mappings and direct QP URL. See [2024 question-level verification](2024-question-level-verification.md).
 
 All three O/N 2024 Maths P1 variants are now complete: **32/32 questions**. 2024 progress is **31/39 components and 443/475 references**: F/M 5/5 (68), M/J 17/17 (203), O/N Physics P1/P2 six components (140) and Maths P1 three components (32). O/N Maths P4 /41,/42,/43 and Physics P3 remain pending.
+## O/N 2024 Maths P4 /41 question-level review — 7 December 2026
+
+Completed all 8 questions in 9709/41. Corrected Q1 to topic 4.3 (Newton's second law), refined Q5 to topics 4.2+4.4 (kinematics and momentum), and corrected Q7 to topics 4.3+4.5 (Newton's laws and power). Exact ordered regression assertions cover all 8 questions, topic-level mappings and direct QP URL. See [2024 question-level verification](2024-question-level-verification.md).
+
+2024 progress is now **31/39 components and 440/475 references**: F/M 5/5 (68), M/J 17/17 (203), O/N Physics P1/P2 six components (140), Maths P1 /11,/12 two components (21) and Maths P4 /41 one component (8). O/N Maths P4 /42,/43, Maths P1 /13 and Physics P3 remain pending.
+
+
+## O/N 2024 Maths P4 /42 question-level review — 7 December 2026
+
+Completed all 7 questions in 9709/42. Corrected Q3 to topics 4.1+4.3+4.5 (force resolution, Newton's second law and power), Q5 to 4.2+4.4 (kinematics and momentum), and Q7 to 4.1+4.3 (friction and Newton's second law). Exact ordered regression assertions cover all 7 questions, topic-level mappings and direct QP URL. See [2024 question-level verification](2024-question-level-verification.md).
+
+2024 progress is now **32/39 components and 447/475 references**: F/M 5/5 (68), M/J 17/17 (203), O/N Physics P1/P2 six components (140), Maths P1 /11,/12 two components (21) and Maths P4 /41,/42 two components (15). O/N Maths P1 /13, P4 /43 and Physics P3 remain pending.
+
+
+## O/N 2024 Maths P4 /43 question-level review — 7 December 2026
+
+Completed all 7 questions in 9709/43. Corrected Q3 to topics 4.1+4.3+4.5, Q4 to 4.4+4.5, Q5 to 4.1+4.3, and Q7 to 4.2+4.3. Exact ordered regression assertions cover all 7 questions, topic-level mappings and direct QP URL. See [2024 question-level verification](2024-question-level-verification.md).
+
+All three O/N 2024 Maths P4 variants are now complete: **22/22 questions**. 2024 progress is **33/39 components and 454/475 references**: F/M 5/5 (68), M/J 17/17 (203), O/N Physics P1/P2 six components (140), Maths P1 /11,/12 two components (21) and Maths P4 /41,/42,/43 three components (22). O/N Maths P1 /13 and Physics P3 remain pending.
+
+
+## Reconciled 2024 question-level checkpoint — after PR #130
+
+The merged work now totals **34/39 components and 465/475 references**. O/N 2024 progress is 12/17 components and 194/204 references: Physics P1/P2, Maths P1/P4 all variants reviewed. The remaining five O/N Physics P3 variants (/31,/33,/34,/35,/36) account for the remaining 10 references.
