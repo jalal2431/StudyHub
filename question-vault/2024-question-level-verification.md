@@ -464,9 +464,9 @@ Exact ordered topic-array assertions now cover all 11 questions, sequential numb
 
 Reviewed all 8 questions in Cambridge 9709/41/O/N/24 against the question paper and matching published mark scheme. Three topic assignments were refined after checking the actual solution methods:
 
-- **Q1:** corrected from topic 4.4 to 4.3 (Newton's laws). The mark scheme explicitly applies Newton's second law to the two connected particles; no momentum principle is used.
-- **Q5:** removed topic 4.3, retaining 4.2 + 4.4 (Kinematics; Momentum). The collision time and heights use constant-acceleration kinematics, and the coalescence uses conservation of momentum.
-- **Q7:** corrected from topic 4.4 to 4.3 + 4.5 (Newton's laws; Work, energy and power). The car's power determines driving force, and Newton's second law determines acceleration; the problem is not a momentum question.
+- **Q1:** corrected from topic 4.3 to 4.4 (Newton's laws). The mark scheme explicitly applies Newton's second law to the two connected particles; no momentum principle is used.
+- **Q5:** removed the incorrect 4.4 tag and retained 4.2 + 4.3 (Kinematics; Momentum). The collision time and heights use constant-acceleration kinematics, and the coalescence uses conservation of momentum.
+- **Q7:** corrected from 4.3 to 4.4 + 4.5 (Newton's laws; Work, energy and power). The car's power determines driving force, and Newton's second law determines acceleration; the problem is not a momentum question.
 
 Q2 retains 4.1 + 4.5 because friction/force context and work-energy are both required. All remaining assignments were checked and retained.
 
@@ -474,13 +474,13 @@ Q2 retains 4.1 + 4.5 because friction/force context and work-energy are both req
 
 | Question | P4 topic | Coverage checked |
 |---|---|---|
-| Q1 | 4.3 — Newton's laws of motion | Connected particles, acceleration and string tension |
+| Q1 | 4.4 — Newton's laws of motion | Connected particles, acceleration and string tension |
 | Q2 | 4.1 + 4.5 — Forces and equilibrium; Work, energy and power | Sliding down a rough incline, energy change and friction |
 | Q3 | 4.1 — Forces and equilibrium | Three coplanar forces in equilibrium |
 | Q4 | 4.2 — Kinematics of motion in a straight line | Bus velocity-time graph and constant acceleration/deceleration |
-| Q5 | 4.2 + 4.4 — Kinematics; Momentum | Vertical projection, collision/coalescence and subsequent motion |
+| Q5 | 4.2 + 4.3 — Kinematics; Momentum | Vertical projection, collision/coalescence and subsequent motion |
 | Q6 | 4.1 — Forces and equilibrium | Rough inclined plane, friction and limiting equilibrium |
-| Q7 | 4.3 + 4.5 — Newton's laws; Work, energy and power | Engine power, resistive force, acceleration and climbing a hill |
+| Q7 | 4.4 + 4.5 — Newton's laws; Work, energy and power | Engine power, resistive force, acceleration and climbing a hill |
 | Q8 | 4.2 — Kinematics of motion in a straight line | Time-dependent acceleration and displacement between rest points |
 
 ### Source pair
@@ -497,9 +497,9 @@ Exact ordered topic-array assertions now cover all 8 questions, sequential numbe
 
 Reviewed all 7 questions in Cambridge 9709/42/O/N/24 against the question paper and matching published mark scheme. Three topic assignments were corrected to reflect the methods explicitly required:
 
-- **Q3:** expanded to topics 4.1 + 4.3 + 4.5 (Forces and equilibrium; Newton's laws; Work, energy and power). Part (a) uses power and Newton's second law to find resistance; part (b) resolves forces for steady motion up a hill while using power.
-- **Q5:** changed to topics 4.2 + 4.4 (Kinematics; Momentum). The particles' motion before collision is kinematics; the mark scheme explicitly uses conservation of momentum after collision. Newton's laws are not required.
-- **Q7:** changed to topics 4.1 + 4.3 (Forces and equilibrium; Newton's laws). The connected-particle system uses friction/resolving and Newton's second law; no momentum principle is used.
+- **Q3:** expanded to topics 4.1 + 4.4 + 4.5 (Forces and equilibrium; Newton's laws; Work, energy and power). Part (a) uses power and Newton's second law to find resistance; part (b) resolves forces for steady motion up a hill while using power.
+- **Q5:** changed to topics 4.2 + 4.3 (Kinematics; Momentum). The particles' motion before collision is kinematics; the mark scheme explicitly uses conservation of momentum after collision. Newton's laws are not required.
+- **Q7:** changed to topics 4.1 + 4.2 + 4.4 (Forces and equilibrium; Newton's laws). The connected-particle system uses friction/resolving and Newton's second law; no momentum principle is used.
 
 All other topic assignments were checked and retained.
 
@@ -509,11 +509,11 @@ All other topic assignments were checked and retained.
 |---|---|---|
 | Q1 | 4.2 — Kinematics of motion in a straight line | Velocity-time graph, acceleration/deceleration and total distance |
 | Q2 | 4.1 + 4.5 — Forces and equilibrium; Work, energy and power | Work-energy equation on a rough inclined plane |
-| Q3 | 4.1 + 4.3 + 4.5 — Forces; Newton's laws; Work, energy and power | Cyclist power, resistance, acceleration and steady speed uphill |
+| Q3 | 4.1 + 4.4 + 4.5 — Forces; Newton's laws; Work, energy and power | Cyclist power, resistance, acceleration and steady speed uphill |
 | Q4 | 4.1 — Forces and equilibrium | Two suspended particles and tensions in equilibrium |
-| Q5 | 4.2 + 4.4 — Kinematics; Momentum | Vertical motion, collision and conservation of momentum |
+| Q5 | 4.2 + 4.3 — Kinematics; Momentum | Vertical motion, collision and conservation of momentum |
 | Q6 | 4.2 — Kinematics of motion in a straight line | Time-dependent acceleration, velocity and total distance |
-| Q7 | 4.1 + 4.3 — Forces and equilibrium; Newton's laws | Connected particles, friction, tension and acceleration |
+| Q7 | 4.1 + 4.2 + 4.4 — Forces and equilibrium; Newton's laws | Connected particles, friction, tension and acceleration |
 
 ### Source pair
 
@@ -529,10 +529,10 @@ Exact ordered topic-array assertions now cover all 7 questions, sequential numbe
 
 Reviewed all 7 questions in Cambridge 9709/43/O/N/24 against the question paper and matching published mark scheme. Four topic assignments were corrected after checking the official marking methods:
 
-- **Q3:** expanded to topics 4.1 + 4.3 + 4.5 (Forces and equilibrium; Newton's laws; Work, energy and power). The car's power is found from the driving force and speed; the acceleration part uses Newton's second law.
-- **Q4:** corrected to topics 4.4 + 4.5 (Momentum; Work, energy and power). The mark scheme explicitly uses conservation of momentum and compares kinetic energy before and after collision.
-- **Q5:** corrected to topics 4.1 + 4.3 (Forces and equilibrium; Newton's laws). Part (a) is limiting equilibrium with friction; part (b) explicitly applies Newton's second law.
-- **Q7:** corrected to topics 4.2 + 4.3 (Kinematics; Newton's laws). The connected particles require Newton's second law for tension/acceleration and kinematics for the times and subsequent motion.
+- **Q3:** expanded to topics 4.1 + 4.4 + 4.5 (Forces and equilibrium; Newton's laws; Work, energy and power). The car's power is found from the driving force and speed; the acceleration part uses Newton's second law.
+- **Q4:** corrected to topics 4.3 + 4.5 (Momentum; Work, energy and power). The mark scheme explicitly uses conservation of momentum and compares kinetic energy before and after collision.
+- **Q5:** corrected to topics 4.1 + 4.4 (Forces and equilibrium; Newton's laws). Part (a) is limiting equilibrium with friction; part (b) explicitly applies Newton's second law.
+- **Q7:** corrected to topics 4.2 + 4.4 (Kinematics; Newton's laws). The connected particles require Newton's second law for tension/acceleration and kinematics for the times and subsequent motion.
 
 Q1, Q2 and Q6 were checked and retained.
 
@@ -542,11 +542,11 @@ Q1, Q2 and Q6 were checked and retained.
 |---|---|---|
 | Q1 | 4.5 — Work, energy and power | Work done against resistance and change in kinetic energy |
 | Q2 | 4.1 — Forces and equilibrium | Resultant of coplanar forces and equilibrium |
-| Q3 | 4.1 + 4.3 + 4.5 — Forces; Newton's laws; Work, energy and power | Power of a car on a slope and acceleration at reduced power |
-| Q4 | 4.4 + 4.5 — Momentum; Work, energy and power | Collision momentum and kinetic-energy loss |
-| Q5 | 4.1 + 4.3 — Forces and equilibrium; Newton's laws | Friction, limiting equilibrium and acceleration |
+| Q3 | 4.1 + 4.4 + 4.5 — Forces; Newton's laws; Work, energy and power | Power of a car on a slope and acceleration at reduced power |
+| Q4 | 4.3 + 4.5 — Momentum; Work, energy and power | Collision momentum and kinetic-energy loss |
+| Q5 | 4.1 + 4.4 — Forces and equilibrium; Newton's laws | Friction, limiting equilibrium and acceleration |
 | Q6 | 4.2 — Kinematics of motion in a straight line | Velocity-time graph, acceleration and total distance |
-| Q7 | 4.2 + 4.3 — Kinematics; Newton's laws | Connected particles, tension, acceleration and motion after string slackens |
+| Q7 | 4.2 + 4.4 — Kinematics; Newton's laws | Connected particles, tension, acceleration and motion after string slackens |
 
 ### Source pair
 
