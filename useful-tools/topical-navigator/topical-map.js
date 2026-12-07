@@ -118,7 +118,7 @@ addChapterTopics("24","m","12","https://pastpapers.papacambridge.com/directories
  [1],[3],[1],[3],[2],[2],[2],[3],[2],[4],
  [4],[4],[4],[4],[3],[5],[4],[5],[5],[3,5],
  [6],[6],[6],[7],[7],[7],[7],[7],[8],[8],
- [8],[9],[10],[10],[10],[9],[9],[11],[11],[11]
+ [8],[9],[10],[9],[9,10],[9],[9],[11],[11],[11]
 ]);
 // 2024 October/November Physics Paper 1 variants 11, 12 and 13 — 40 MCQs each.
 addChapterTopics("24","w","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_11.pdf",[
