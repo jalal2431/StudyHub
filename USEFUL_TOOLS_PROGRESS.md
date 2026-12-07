@@ -4289,3 +4289,13 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Reviewed F/M 2025 Maths P1 /12 (9709/12) all 11 questions against its Cambridge QP and matching published MS.
 - Existing topic assignments were checked and retained; exact ordered topic-array assertions now cover all 11 questions, sequential numbering, topic-level mapping and direct QP URL.
 - 2025 progress: **1/51 components and 11/609 references**; F/M 1/5 components and 11/67 references. Remaining F/M components are Maths P4 /42, Physics P1 /12, Physics P2 /22 and Physics P3 /33.
+
+
+## F/M 2025 Maths P4 /42 question-level review — 8 December 2026
+
+- Reviewed all seven questions in 9709/42/F/M/25 against the Cambridge QP and matching published MS.
+- Corrected Q4 to topics 4.2+4.3 (kinematics and Newton's laws); Q5 to 4.2+4.4 (kinematics and momentum); Q6 to 4.1+4.2+4.3 (forces/friction, kinematics and Newton's laws).
+- Q1 (4.1), Q2 (4.2), Q3 (4.5) and Q7 (4.2) were checked and retained.
+- Added exact ordered assertions for all seven question topic arrays, sequential numbering, topic-level classification and exact direct QP URL.
+- Full QP/MS links and question-by-question rationale: `question-vault/2025-question-level-verification.md`.
+- 2025 progress: **2/51 components and 18/609 references**. F/M: **2/5 components and 18/67 references**. Remaining F/M components: Physics P1 /12, Physics P2 /22 and Physics P3 /33.
