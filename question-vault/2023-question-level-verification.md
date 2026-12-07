@@ -148,3 +148,37 @@ Official Cambridge source papers and matching mark schemes:
 - [9702/35 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_35.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_ms_35.pdf)
 
 M/J Physics P3 is now complete at **5/5 variants**. Together with the three M/J Physics P2 components and the five F/M components, 2023 question-level progress is **13/39** components. M/J Maths P1/P4 (six) and Physics P1 (three), plus all O/N components, remain pending. The 39-component external inventory and 480-reference total are unchanged.
+
+
+## May/June 2023 Mathematics P1 and P4 — completed 6/6 components
+
+All six M/J Maths components were reviewed against the Cambridge QPs and matching mark schemes: 9709/11, /12, /13, /41, /42 and /43. This covers 33 P1 questions and 21 Mechanics questions (54 references). Exact ordered topic-array assertions now cover every question in all six components.
+
+### Pure Mathematics 1
+
+- **9709/11:** 12 questions; the existing chapter assignments were retained after source review.
+- **9709/12:** 11 questions; Q4 is corrected to Quadratics only. The earlier Functions tag was unsupported: Q4 solves a polynomial equation by treating it as a quadratic in a power of (x). Q1 and Q5 are both Integration, as shown by the Cambridge paper and mark scheme.
+- **9709/13:** 10 questions; the existing chapter assignments were retained after source review.
+
+A secondary topical website mislabels 9709/12 Q1 and Q5 as Coordinate Geometry and Circular Measure. The Cambridge QP/MS show that both questions require integration, so the official documents take precedence.
+
+### Mechanics
+
+| Component | Question-level corrections |
+|---|---|
+| 9709/41 | Q1: Momentum only (remove Kinematics); Q2: add Work, energy and power; Q7: add Forces and equilibrium plus Newton's laws alongside Work, energy and power |
+| 9709/42 | Q2: Momentum plus Work, energy and power (remove Kinematics); Q4: Forces and equilibrium plus Work, energy and power (remove Kinematics); Q5: Forces and equilibrium (not Newton's laws); Q7: add Forces and equilibrium plus Newton's laws alongside Kinematics |
+| 9709/43 | Q1: Momentum only (remove Kinematics); Q2: Newton's laws (not Work, energy and power); Q4: Forces and equilibrium, Newton's laws and Work, energy and power (remove Kinematics); Q6: add Newton's laws alongside Kinematics; Q7: add Forces and equilibrium alongside Work, energy and power |
+
+The retained assignments in the other Mechanics questions were checked against the actual question methods and matching mark schemes. In particular, the corrections distinguish momentum-only collisions, static equilibrium, accelerated motion requiring Newton's second law, and explicit work/energy/power methods.
+
+### Official Cambridge source pairs
+
+- [9709/11 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_qp_11.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_ms_11.pdf)
+- [9709/12 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_qp_12.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_ms_12.pdf)
+- [9709/13 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_qp_13.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_ms_13.pdf)
+- [9709/41 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_qp_41.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_ms_41.pdf)
+- [9709/42 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_qp_42.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_ms_42.pdf)
+- [9709/43 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_qp_43.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_ms_43.pdf)
+
+M/J Maths P1/P4 is now complete at **6/6 components**. Together with the five F/M components and all eight M/J Physics P2/P3 components, 2023 question-level progress is **19/39** components. Only M/J Physics P1 (three components) and the October/November session (17 components) remain pending. The external inventory remains 39 components / 480 mapped references; question-level corrections do not change its component or reference counts.
