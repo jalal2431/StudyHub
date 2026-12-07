@@ -3671,3 +3671,39 @@ This checkpoint is on branch `audit/2024-external-as-inventory-reconciliation`. 
 Continue external inventory comparison for 2023, then 2022, 2021 and 2020 for 9709 P1/P4 and 9702 P1/P2/P3. Keep the exam-session sets separate and compare official Cambridge tables with actual catalogue QP/MS pairs and map keys. June 2020 was cancelled; do not add it as an official sitting. The 257/257 endpoint count applies to catalogue-listed components and does not imply the all-years external inventory audit is complete.
 
 PR #98 merged as `769f2513066cb515562ac1b4ff0e6fd5775cc7e0`. PR regression run `47830086499`, post-merge Useful Tools regression run `47830265228`, and GitHub Pages deployment `47830262482` all succeeded. The 2024 external inventory reconciliation is live.
+
+# 2023 external AS component inventory reconciled — 7 December 2026
+
+This checkpoint is on branch `audit/2023-external-as-inventory-reconciliation`. It is not merged or deployed until PR checks, merge and post-merge Pages deployment are confirmed.
+
+## 2023 official inventory cross-check — complete
+
+- Compared the 2023 catalogue and topical map against Cambridge's official March, June and November 9709 Maths and 9702 Physics grade-threshold tables.
+- Expected requested-AS inventory: **5 F/M + 17 M/J + 17 O/N = 39 components**.
+- Catalogue: all **39/39** expected entries have QP and matching MS URLs; no expected component is missing and no extra in-scope component is present.
+- Topical map: all **39/39** expected component keys exist; no catalogue/map set differences.
+- Mapped references: **67 F/M + 207 M/J + 206 O/N = 480**.
+- Physics P3 session sets: F/M /33; M/J /31,/32,/33,/34,/35; O/N /31,/33,/34,/35,/36. The catalogue and map match these official session-specific lists exactly.
+- Existing QP/MS endpoint evidence for catalogue-listed 2023 components remains within the 257/257 catalogue endpoint audit. This batch independently checks the external expected-component inventory; no catalogue or map records were changed.
+- Dedicated evidence: `question-vault/2023-external-component-inventory-audit.md`.
+- 2023 year audit and component matrix cross-referenced; tests assert the exact 39-component inventory, 480 references and all three P3 session sets.
+
+## Aggregate project counts unchanged
+
+- Global map remains **3,678** references (Maths 823; Physics 2,296; CS 559).
+- Requested current-syllabus total remains **3,641** (Maths/Physics 3,119 + CS 9618 522).
+- 2023 M/P: **39 components / 480 references**.
+
+## Files changed in this branch
+
+- `question-vault/2023-external-component-inventory-audit.md`: new official component list, mark maxima and 39-row QP/MS crosswalk.
+- `question-vault/2023-audit.md`: external inventory result recorded.
+- `question-vault/2020-2026-as-component-matrix.md`: 2023 inventory and remaining-year status added.
+- `useful-tools/topical-navigator/topical-map-tests.js`: exact 2023 catalogue/map inventory, 480-reference total and session-specific P3 sets.
+- This master progress ledger.
+
+## Next batch
+
+Continue external inventory comparison for 2022, 2021 and 2020 for 9709 P1/P4 and 9702 P1/P2/P3. Keep each session's official component lists separate and compare actual catalogue QP/MS pairs and map keys. June 2020 was cancelled; do not add it as an official sitting. The 257/257 endpoint count applies to catalogue-listed components and does not imply external inventory completeness for older years.
+
+PR checks and Pages deployment are pending.

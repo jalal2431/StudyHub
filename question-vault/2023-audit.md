@@ -154,3 +154,12 @@ All twelve current-syllabus AS P1/P2 components in 2023 (six M/J and six O/N) ha
 One omission was found and fixed: 9618/11/O/N/23 contains Q9, a control-system feedback and embedded-systems question, but the topical map previously stopped at Q8. Q9 is now mapped to `9618-p1-3.1`; the corrected component count is nine. No other 2023 component endpoint required a question-map change.
 
 Corrected 2023 current-syllabus AS CS P1/P2 total: **12 components and 95 references** (M/J 44; O/N 51). Detailed component links, endpoints and insert verification are in [the 2023 CS source-endpoint audit](2023-cs-source-endpoint-audit.md).
+
+
+## External component inventory reconciliation — 7 December 2026
+
+Cambridge's official March, June and November 2023 grade-threshold tables establish five, 17 and 17 requested AS components respectively. The StudyHub catalogue and topical map match the exact **39-component** expected set, with **480 references** (67 F/M, 207 M/J and 206 O/N). All expected catalogue pairs contain an exact QP and matching MS URL; no in-scope component is missing or extra.
+
+Physics P3 differs by session: F/M /33; M/J /31,/32,/33,/34,/35; O/N /31,/33,/34,/35,/36. June /36 and November /32 are not expected components in those respective sessions.
+
+See [the dedicated 2023 external component inventory audit](2023-external-component-inventory-audit.md) for the six official Cambridge sources, mark maxima and all 39 QP/MS pairs. This independent inventory pass required no catalogue or topical-map data changes.
