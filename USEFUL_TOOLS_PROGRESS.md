@@ -4122,3 +4122,12 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Added exact ordered topic-array regression assertions for all 54 questions, question numbering, mapping level and direct QP URLs.
 - Full rationale and source links: `question-vault/2023-question-level-verification.md`. The /41 QP text was accessed through CIE Buddy's public rendering because the direct PDF reader could not render that file; the matching Cambridge MS was checked.
 - 2023 progress: F/M 5/5 + M/J 17/17 + O/N Maths P1/P4 6/17 = **28/39** components. Remaining O/N: Physics P1 (3), Physics P2 (3), Physics P3 (5). External inventory and 480-reference totals are unchanged.
+
+
+## 2023 October/November Physics P2 question-level review — 7 December 2026
+
+- Completed all three O/N/23 Physics P2 components: 9702/21 (7 questions), /22 (7) and /23 (8), **22 questions total**.
+- Rechecked each question against its Cambridge QP and matching MS. Corrected chapter coverage: /21 Q1,Q2,Q3,Q5,Q6; /22 Q1,Q2,Q3,Q6; /23 Q3,Q6,Q7.
+- Added exact ordered chapter-array assertions for all 22 questions, complete sequential numbering, chapter-level mapping and exact direct QP URLs.
+- Full chapter-by-chapter mapping rationale and all three official QP/MS source pairs: `question-vault/2023-question-level-verification.md`.
+- 2023 progress: F/M 5/5 + M/J 17/17 + O/N Maths P1/P4 6/17 + O/N Physics P1 3/17 + O/N Physics P2 3/17 = **34/39** components. Only O/N Physics P3 (five variants) remains. External inventory remains 39 components / 480 mapped references.
