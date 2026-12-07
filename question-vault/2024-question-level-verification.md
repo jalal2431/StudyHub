@@ -458,3 +458,35 @@ Q2 retains 4.1 + 4.5 because friction/force context and work-energy are both req
 Exact ordered topic-array assertions now cover all 8 questions, sequential numbering, topic-level classification and the direct QP source URL. The /42 and /43 variants remain pending.
 
 2024 progress: **31/39 components and 440/475 references** (F/M 5/5, M/J 17/17, O/N Physics P1 3/3, Physics P2 3/3, Maths P1 /11,/12 2/3 and Maths P4 /41 1/3).
+
+
+## O/N 2024 Maths P4 /42 question-level review — 7 December 2026
+
+Reviewed all 7 questions in Cambridge 9709/42/O/N/24 against the question paper and matching published mark scheme. Three topic assignments were corrected to reflect the methods explicitly required:
+
+- **Q3:** expanded to topics 4.1 + 4.3 + 4.5 (Forces and equilibrium; Newton's laws; Work, energy and power). Part (a) uses power and Newton's second law to find resistance; part (b) resolves forces for steady motion up a hill while using power.
+- **Q5:** changed to topics 4.2 + 4.4 (Kinematics; Momentum). The particles' motion before collision is kinematics; the mark scheme explicitly uses conservation of momentum after collision. Newton's laws are not required.
+- **Q7:** changed to topics 4.1 + 4.3 (Forces and equilibrium; Newton's laws). The connected-particle system uses friction/resolving and Newton's second law; no momentum principle is used.
+
+All other topic assignments were checked and retained.
+
+### Ordered question-to-topic mapping
+
+| Question | P4 topic | Coverage checked |
+|---|---|---|
+| Q1 | 4.2 — Kinematics of motion in a straight line | Velocity-time graph, acceleration/deceleration and total distance |
+| Q2 | 4.1 + 4.5 — Forces and equilibrium; Work, energy and power | Work-energy equation on a rough inclined plane |
+| Q3 | 4.1 + 4.3 + 4.5 — Forces; Newton's laws; Work, energy and power | Cyclist power, resistance, acceleration and steady speed uphill |
+| Q4 | 4.1 — Forces and equilibrium | Two suspended particles and tensions in equilibrium |
+| Q5 | 4.2 + 4.4 — Kinematics; Momentum | Vertical motion, collision and conservation of momentum |
+| Q6 | 4.2 — Kinematics of motion in a straight line | Time-dependent acceleration, velocity and total distance |
+| Q7 | 4.1 + 4.3 — Forces and equilibrium; Newton's laws | Connected particles, friction, tension and acceleration |
+
+### Source pair
+
+- [9709/42 October/November 2024 question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_qp_42.pdf)
+- [9709/42 October/November 2024 published mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_ms_42.pdf)
+
+Exact ordered topic-array assertions now cover all 7 questions, sequential numbering, topic-level classification and the direct QP source URL. The /43 variant remains pending.
+
+2024 progress: **32/39 components and 447/475 references** (F/M 5/5, M/J 17/17, O/N Physics P1 3/3, Physics P2 3/3, Maths P1 /11,/12 2/3 and Maths P4 /41,/42 2/3).
