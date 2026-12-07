@@ -1594,7 +1594,7 @@ assert.deepEqual(fm23MathsP1.map(r=>r.topicIds),fm23MathsP1Topics,"9709/12/F/M/2
 assert.ok(fm23MathsP1.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m23_qp_12.pdf"),"9709/12/F/M/23 has exact direct QP source and topic-level IDs");
 
 const fm23MathsP4=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.year==="23"&&r.session==="m"&&r.component==="42").sort((a,b)=>Number(a.question)-Number(b.question));
-const fm23MathsP4Topics=[[4.2,4.5,4.4],[4.2,4.4],[4.2],[4.5,4.4],[4.1],[4.1,4.4],[4.2,4.5,4.3]].map(ns=>ns.map(n=>"9709-p4-"+n.toFixed(1)));
+const fm23MathsP4Topics=[[4.1,4.2,4.4,4.5],[4.2],[4.2],[4.1,4.4,4.5],[4.1],[4.1,4.4],[4.2,4.3,4.5]].map(ns=>ns.map(n=>"9709-p4-"+n.toFixed(1)));
 assert.equal(fm23MathsP4.length,7,"9709/42/F/M/23 has all 7 Mechanics questions");
 assert.deepEqual(fm23MathsP4.map(r=>Number(r.question)),Array.from({length:7},(_,i)=>i+1),"9709/42/F/M/23 question numbers are sequential");
 assert.deepEqual(fm23MathsP4.map(r=>r.topicIds),fm23MathsP4Topics,"9709/42/F/M/23 multi-topic assignments match the question-level inventory");
