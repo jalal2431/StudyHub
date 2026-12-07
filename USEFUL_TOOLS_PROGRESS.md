@@ -4044,12 +4044,12 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 
 ## 2022 May/June question-level review — 7 December 2026
 
-- Reviewed 11 of the 17 M/J AS components: Maths P1 /11,/12,/13 and P4 /41,/42,/43; Physics P1 /11,/12,/13; Physics P2 /22,/23.
+- Completed all 17 M/J AS components: Maths P1 /11,/12,/13 and P4 /41,/42,/43; Physics P1 /11,/12,/13, P2 /21,/22,/23 and P3 /31–/35.
 - Maths P1 /12 Q5 and Q11 now include Quadratics (1.1) alongside their existing topics.
-- Mechanics corrections: /41 Q2,Q5,Q7; /42 Q1,Q3; /43 Q1,Q5,Q6. These now distinguish Newton's laws, Momentum, Kinematics and Work/energy/power according to the printed QP/MS methods.
-- Physics P1: rebuilt /11 from 39 to 40 question entries and corrected its post-Q14 sequence; corrected /12 Q4,Q13,Q26,Q33,Q34 and /13 Q10,Q16 against the per-question topic inventories.
-- Physics P2: corrected /22 Q2,Q5 and /23 Q1,Q5 to remove unsupported chapter tags.
-- Added exact ordered regression assertions for all 11 reviewed components, including complete 40-question numbering, topic/chapter arrays, mapping level and exact QP sources.
-- P2 /21 and P3 /31–/35 remain pending; do not mark the full M/J session complete.
+- Mechanics corrections: /41 Q2,Q5,Q7; /42 Q1,Q3; /43 Q1,Q5,Q6. These now distinguish Newton's laws, Momentum, Kinematics, Forces/equilibrium and Work/energy/power according to the printed QPs and matching MS methods.
+- Physics P1: rebuilt /11 from 39 to 40 question entries and corrected its topic sequence; corrected /12 Q4,Q13,Q26,Q33,Q34 and /13 Q10,Q16 against the per-question topic inventories.
+- Physics P2: /21's seven existing assignments were confirmed; corrected /22 Q2,Q5 and /23 Q1,Q5 to remove unsupported chapter tags.
+- Physics P3: all five variants /31–/35 were checked; the existing two-task practical-skill arrays match the printed tasks.
+- Added exact ordered regression assertions for all six Maths P1/P4 components, all three 40-question Physics P1 components, and all three Physics P2 components. Existing P3 tests cover all five variants.
 - Report: `question-vault/2022-question-level-verification.md`.
-- Combined 2022 progress: F/M 5/5 + M/J 11/17 = **16/39** components. O/N 17 components remain pending.
+- Combined 2022 progress: F/M 5/5 + M/J 17/17 = **22/39** components. All 17 O/N components remain pending.
