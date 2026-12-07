@@ -147,4 +147,67 @@ Ordered chapter assignments, Q1–Q40:
 - [9702/12 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_12.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_ms_12.pdf)
 - [9702/13 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_13.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_ms_13.pdf)
 
-Exact ordered chapter-array assertions cover all 120 MCQs, complete sequential numbering, chapter-level mapping and exact direct QP sources. The M/J 2024 question-level batch is now **6/17 components** complete (Physics P1 and P2, three variants each); the full 2024 external inventory remains 39 components / 475 mapped references.
+Exact ordered chapter-array assertions cover all 120 MCQs, complete sequential numbering, chapter-level mapping and exact direct QP sources. The M/J 2024 question-level batch is now **17/17 components** complete across Maths P1/P4 and Physics P1/P2/P3, covering 203 references; the full 2024 external inventory remains 39 components / 475 mapped references.
+
+
+## May/June 2024 Mathematics P1 and Mechanics P4 — completed
+
+All three M/J variants of Maths P1 and Mechanics P4 were checked against their Cambridge QPs and matching MS. This covers **32 Pure Mathematics 1 questions** and **21 Mechanics questions**.
+
+### 9709/11, /12 and /13 — Pure Mathematics 1
+
+The existing topic assignments were checked and retained. Exact ordered topic arrays are now asserted for all 32 questions, including functions/transformations, trigonometry, series, differentiation, integration, coordinate geometry and circular measure. The test checks complete numbering, topic-level mapping and exact direct QP source for each variant.
+
+### 9709/41, /42 and /43 — Mechanics
+
+| Component | Ordered question topic assignments |
+|---|---|
+| 9709/41 | Q1: 4.2; Q2: 4.1; Q3: 4.5; Q4: 4.4,4.5; Q5: 4.1,4.2,4.4,4.5; Q6: 4.2; Q7: 4.2,4.3 |
+| 9709/42 | Q1: 4.5; Q2: 4.2; Q3: 4.1; Q4: 4.1,4.5; Q5: 4.1; Q6: 4.2,4.3,4.5; Q7: 4.1,4.4,4.5 |
+| 9709/43 | Q1: 4.3; Q2: 4.1; Q3: 4.2; Q4: 4.2; Q5: 4.2,4.4,4.5; Q6: 4.1,4.4,4.5; Q7: 4.1,4.2,4.4,4.5 |
+
+Mechanics map corrections:
+- **9709/41 Q5:** added kinematics (4.2) alongside resolving forces/Newton's laws and the valid work-energy method.
+- **9709/41 Q7:** removed Newton's laws (4.4); the assessed methods are vertical kinematics and momentum conservation (4.2,4.3).
+- **9709/42 Q7:** added force resolution (4.1) alongside Newton's laws and work-energy (4.4,4.5).
+- **9709/43 Q5:** added kinematics (4.2) to Newton's laws and the alternative work-energy method.
+- **9709/43 Q6:** expanded from energy/power alone to include equilibrium and Newton's laws (4.1,4.4,4.5).
+- **9709/43 Q7:** added Newton's laws (4.4) alongside force resolution, kinematics and work-energy.
+
+### Cambridge QP/MS source pairs
+
+- [9709/11 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_qp_11.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_ms_11.pdf)
+- [9709/12 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_qp_12.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_ms_12.pdf)
+- [9709/13 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_qp_13.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_ms_13.pdf)
+- [9709/41 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_qp_41.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_ms_41.pdf)
+- [9709/42 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_qp_42.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_ms_42.pdf)
+- [9709/43 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_qp_43.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_ms_43.pdf)
+
+Exact regression assertions cover all 32 Maths P1 and 21 Mechanics questions, complete sequential numbering, topic-level classification and direct QP sources.
+
+
+## May/June 2024 Physics P3 — completed 5/5 variants
+
+All five M/J Physics P3 variants (/31,/32,/33,/34,/35) were checked against their Cambridge QPs and matching MS, covering **10 practical tasks**. The Q1 task in each variant uses measurement/data collection, tabulation, graph plotting and gradient/intercept analysis. The Q2 task in each variant uses measurement and data recording, calculated values, uncertainty, a comparison against the stated model, and explicit limitations/improvements.
+
+- Q1 skill set: `1.1`, `1.2`, `1.3`, `1.4`, `2.1`, `2.2`, `2.3`, `3.1`.
+- Q2 skill set: `1.1`, `1.2`, `1.3`, `1.4`, `2.2`, `3.2`, `3.3`, `3.4`.
+
+Representative contexts include a resistor network and oscillating rod (/31), capacitor discharge and a spring-supported wooden rod (/32), a pulley-equilibrium experiment (/34), and loaded metre-rule oscillations and glass-jar optical measurements (/35). The /33 pair was checked as well; no skill-tag change was required.
+
+Exact ordered practical-skill assertions cover both tasks in all five variants, task numbering, mapping level and direct QP source. The existing skill arrays were retained after the QP/MS review.
+
+### Cambridge QP/MS source pairs
+
+- [9702/31 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_31.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_ms_31.pdf)
+- [9702/32 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_32.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_ms_32.pdf)
+- [9702/33 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_33.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_ms_33.pdf)
+- [9702/34 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_34.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_ms_34.pdf)
+- [9702/35 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_35.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_ms_35.pdf)
+
+The complete M/J 2024 batch is now **17/17 components** complete, covering 203 question/task references.
+
+
+## Updated 2024 progress checkpoint
+
+Question-level verification is complete for F/M 2024 (5/5 components, 68 references) and M/J 2024 (17/17 components, 203 references). Combined: **22/39 components and 271/475 references**. O/N 2024 remains pending. The 39-component external inventory is unchanged.
