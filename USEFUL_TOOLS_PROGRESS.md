@@ -3873,3 +3873,15 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Remaining 2020 work: 9709/12 and /42 F/M; 9702/33 F/M; then all 17 O/N components. Do not mark 2020 complete until every question/task's classification has been checked against its own QP.
 - Next batch: independently review 9709/12 and 9709/42 F/M/20, including any multi-topic question tags, then verify 9702/33 F/M/20 practical task skill mapping.
 - Scope remains AS Pakistan: Maths P1/P4, Physics P1/P2/P3, all official variants, 2020–2026 released sessions; 2026 O/N pending release; A2 deferred.
+
+
+## 2020 February/March question-level batch closure — 7 December 2026
+
+- Reviewed all five official in-scope F/M/20 components against printed QPs and matching MSs: Maths 9709/12 and /42; Physics 9702/12, /22 and /33.
+- Corrected 9709/12 Q9–Q12 topic sets; corrected 9702/12 F/M/20 question-level chapter crosswalk; expanded 9702/22 multi-part chapter sets.
+- 9709/42 existing seven question tags match the paper; no data change required.
+- 9702/33 existing practical skill arrays match the two task structures; no data change required.
+- Open issue: 9702/12 Q14 (work done on gas) has a provisional chapter-5 crosswalk because the old 2019–2021 syllabus classifies ideal gases as A Level-only. This is explicitly flagged in the audit report.
+- Report: `question-vault/2020-question-level-verification.md`.
+- The PR's first CI run was cancelled by subsequent pushes; a fresh run for the latest PR head is required before merge.
+- Next: audit the 17 O/N/20 components question-by-question, starting with Maths P1/P4, then Physics P1/P2/P3; do not mark 2020 complete until every topic/task tag is independently checked.
