@@ -141,3 +141,16 @@ The printed QPs and matching MS PDFs for 9709/11, /12 and /13 O/N/20 were opened
 | 9709/13 | 11 | 1.3, 1.5 | 1.3 | Circle equation, external point, tangents, tangent line equation |
 
 The corrected assertions now compare the full ordered topic-ID arrays for all three O/N/20 P1 variants. The other tags in this P1 batch were reviewed and retained. This does not close the O/N/20 session: Mechanics and Physics components remain to be audited.
+
+
+## October/November 2020 Maths P4 Mechanics — question-level review
+
+The printed QPs and matching MS documents for all three O/N/20 Mechanics variants (9709/41, /42, /43) were checked. Three unsupported Newton's-laws over-tags were removed:
+
+| Component | Question | Previous tags | Correct tags | Why |
+|---|---:|---|---|---|
+| 9709/42 | 5 | 4.2, 4.4 | 4.2 | Vertical projection and time above building use straight-line kinematics |
+| 9709/42 | 6 | 4.1, 4.4 | 4.1 | Static friction and limiting equilibrium; no accelerated motion |
+| 9709/43 | 1 | 4.2, 4.4 | 4.2 | Vertical projection to maximum height is kinematics only |
+
+All other Mechanics question tags across 41, 42 and 43 were checked and retained. The exact expected question-topic arrays are updated in the regression suite. The O/N/20 Maths P4 question-level pass is complete; the remaining O/N components are the three Physics P1, three Physics P2 and five Physics P3 variants.
