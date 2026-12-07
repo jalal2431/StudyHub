@@ -3707,3 +3707,39 @@ This checkpoint is on branch `audit/2023-external-as-inventory-reconciliation`. 
 Continue external inventory comparison for 2022, 2021 and 2020 for 9709 P1/P4 and 9702 P1/P2/P3. Keep each session's official component lists separate and compare actual catalogue QP/MS pairs and map keys. June 2020 was cancelled; do not add it as an official sitting. The 257/257 endpoint count applies to catalogue-listed components and does not imply external inventory completeness for older years.
 
 PR #99 merged as `b463da1a1b965f32f8973331c84231efe16ff040`. PR regression run `47831159174`, post-merge Useful Tools regression run `47831418431`, and GitHub Pages deployment `47831416167` all succeeded. The 2023 external component inventory audit and its regression guards are live.
+
+# Current audit checkpoint — 7 December 2026 (2022 Maths/Physics external inventory in review)
+
+This checkpoint is on branch `audit/2022-external-as-inventory-reconciliation`. The branch is not merged or live until the PR, regression workflow, merge and Pages deployment are confirmed.
+
+## 2022 Maths 9709 P1/P4 and Physics 9702 P1/P2/P3 external inventory — completed
+
+- Compared Cambridge's official March, June and November 2022 grade-threshold tables with StudyHub's catalogue and topical map.
+- Expected component sets: **5 F/M + 17 M/J + 17 O/N = 39 components**.
+- The 2022 catalogue contains all **39/39** expected QP/MS pairs, with no extra in-scope component and no missing expected entry.
+- The topical map contains the exact same **39/39** component keys; no map-only keys or catalogue/map differences were found.
+- Mapped references: **67 F/M + 204 M/J + 202 O/N = 473** (Maths 124; Physics 349).
+- Physics P3 component sets are session-specific: F/M /33; M/J /31,/32,/33,/34,/35; O/N /31,/33,/34,/35,/36. Do not carry /32 or /36 into the other session.
+- All 39 catalogue rows have QP and matching MS URLs. The URL paths match their exact session and component.
+- The prior QP/MS endpoint audit for catalogue-listed entries is separately recorded in the 257/257 status; this inventory audit establishes the independent official expected component sets and exact catalogue/map reconciliation.
+- Dedicated evidence: `question-vault/2022-external-component-inventory-audit.md`.
+- Component matrix updated: `question-vault/2020-2026-as-component-matrix.md`.
+- Regression tests assert exact catalogue and map component sets, all three session-specific Physics P3 sets, 473 total references, 39 components, and per-session totals.
+
+## Project totals remain unchanged
+
+- Global map: **3,678** references (Maths 823; Physics 2,296; CS 559).
+- Requested current-syllabus total: **3,641** (Maths/Physics 3,119 + CS 9618 522).
+- 2022 requested Maths/Physics inventory: **39 components / 473 references**.
+- No catalogue or question-map data changes were required.
+
+## Files changed in this branch
+
+- `question-vault/2022-external-component-inventory-audit.md`: independent official source inventory and 39-row QP/MS crosswalk.
+- `question-vault/2020-2026-as-component-matrix.md`: 2022 external inventory result added and remaining-year markers updated.
+- `useful-tools/topical-navigator/topical-map-tests.js`: exact 2022 inventory and session-total assertions.
+- This master progress ledger.
+
+## Next focused batch
+
+Continue external inventory reconciliation for **2021**, then **2020**, for the same requested paper scope: 9709 P1/P4 and 9702 P1/P2/P3. Confirm each session-specific list from official Cambridge sources, compare exact catalogue and map keys, preserve session-specific Physics P3 variants, and keep June 2020 cancelled papers out of the official-sitting inventory.
