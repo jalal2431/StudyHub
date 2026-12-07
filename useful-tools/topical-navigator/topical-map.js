@@ -53,13 +53,13 @@ addChapterTopics("23","s","23","https://pastpapers.papacambridge.com/directories
  [1,2],[3,4],[3,5],[7,8],[9,10],[6],[11]
 ]);
 addChapterTopics("23","w","21","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_21.pdf",[
- [1,4],[1,3,4],[3],[7,8],[8],[9],[11]
+ [1],[4,6],[2,3],[7,8],[7],[9,10],[11]
 ]);
 addChapterTopics("23","w","22","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_22.pdf",[
- [2],[5,6],[6],[3],[7,8],[9],[11]
+ [1,2],[3,4],[5,6],[3],[7,8],[9,10],[11]
 ]);
 addChapterTopics("23","w","23","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_23.pdf",[
- [1,4],[2],[3,4],[6],[7,8],[8],[9],[11]
+ [1,4],[2],[3,4,5],[6],[7,8],[7],[9,10],[11]
 ]);
 // 2024
 // 2024 Physics Paper 2 variants: exact direct question-paper URLs, matching the existing chapter assignments.
@@ -1528,20 +1528,20 @@ addTopics("cs","p2","9608","20","w","23","https://dynamicpapers.com/wp-content/u
 // 2023 October/November Physics Paper 1 variant 11 — 40 MCQs.
 // Topic assignments checked question-by-question against the printed QP and syllabus.
 addChapterTopics("23","w","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_11.pdf",[
- [1],[1],[1],[1],[2],[2],[3],[3],[4],[3],
- [4],[4],[4],[4],[5],[5],[5],[6],[6],[8],
+ [1],[1],[1],[1],[2],[2],[3],[3],[3],[3],
+ [4],[4],[4],[4],[5],[5],[5],[6],[6],[7],
  [7],[7],[7],[7],[8],[8],[8],[8],[8],[9],
- [10],[10],[9],[10],[10],[10],[10],[11],[11],[11]
+ [10],[9],[9],[10],[10],[10],[10],[11],[11],[11]
 ]);
 
 // 2023 October/November Physics Paper 1 variant 13 — 40 MCQs.
 // Independently classified question-by-question from the printed /13 QP;
 // do not reuse the /11 sequence because the variant has a different order.
 addChapterTopics("23","w","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_13.pdf",[
- [7],[9],[1],[2],[2],[2],[3],[3],[4],[3],
+ [1],[1],[1],[1],[2],[2],[3],[3],[3],[3],
  [4],[4],[4],[4],[5],[5],[5],[6],[6],[7],
  [7],[7],[7],[7],[8],[8],[8],[8],[8],[9],
- [9],[9],[10],[10],[10],[10],[10],[11],[11],[11]
+ [9],[9],[9],[10],[10],[10],[10],[11],[11],[11]
 ]);
 
 // 2023 May/June Physics Paper 1 — all three variants, mapped independently.
@@ -2538,32 +2538,32 @@ addTopics("maths","p1","9709","23","w","11","https://pastpapers.papacambridge.co
  {question:10,topicIds:["9709-p1-1.7"]},{question:11,topicIds:["9709-p1-1.3"]}
 ]);
 addTopics("maths","p1","9709","23","w","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w23_qp_12.pdf",[
- {question:1,topicIds:["9709-p1-1.6"]},{question:2,topicIds:["9709-p1-1.5"]},{question:3,topicIds:["9709-p1-1.3"]},
+ {question:1,topicIds:["9709-p1-1.6"]},{question:2,topicIds:["9709-p1-1.5"]},{question:3,topicIds:["9709-p1-1.7","9709-p1-1.8"]},
  {question:4,topicIds:["9709-p1-1.4"]},{question:5,topicIds:["9709-p1-1.6"]},{question:6,topicIds:["9709-p1-1.7"]},
  {question:7,topicIds:["9709-p1-1.5"]},{question:8,topicIds:["9709-p1-1.2"]},{question:9,topicIds:["9709-p1-1.4"]},
  {question:10,topicIds:["9709-p1-1.7"]},{question:11,topicIds:["9709-p1-1.3"]}
 ]);
 addTopics("maths","p1","9709","23","w","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w23_qp_13.pdf",[
- {question:1,topicIds:["9709-p1-1.3"]},{question:2,topicIds:["9709-p1-1.3"]},{question:3,topicIds:["9709-p1-1.5"]},
+ {question:1,topicIds:["9709-p1-1.8"]},{question:2,topicIds:["9709-p1-1.3"]},{question:3,topicIds:["9709-p1-1.5"]},
  {question:4,topicIds:["9709-p1-1.6"]},{question:5,topicIds:["9709-p1-1.6"]},{question:6,topicIds:["9709-p1-1.7"]},
  {question:7,topicIds:["9709-p1-1.2"]},{question:8,topicIds:["9709-p1-1.7"]},{question:9,topicIds:["9709-p1-1.7"]},
  {question:10,topicIds:["9709-p1-1.4"]},{question:11,topicIds:["9709-p1-1.8"]}
 ]);
 // 9709 Paper 4 Mechanics: all seven questions in each variant.
 addTopics("maths","p4","9709","23","w","41","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w23_qp_41.pdf",[
- {question:1,topicIds:["9709-p4-4.5"]},{question:2,topicIds:["9709-p4-4.4"]},{question:3,topicIds:["9709-p4-4.2"]},
- {question:4,topicIds:["9709-p4-4.2","9709-p4-4.4"]},{question:5,topicIds:["9709-p4-4.1"]},
- {question:6,topicIds:["9709-p4-4.2","9709-p4-4.4"]},{question:7,topicIds:["9709-p4-4.2"]}
+ {question:1,topicIds:["9709-p4-4.5"]},{question:2,topicIds:["9709-p4-4.1"]},{question:3,topicIds:["9709-p4-4.2"]},
+ {question:4,topicIds:["9709-p4-4.1","9709-p4-4.2","9709-p4-4.3","9709-p4-4.4","9709-p4-4.5"]},{question:5,topicIds:["9709-p4-4.1"]},
+ {question:6,topicIds:["9709-p4-4.4","9709-p4-4.5"]},{question:7,topicIds:["9709-p4-4.2"]}
 ]);
 addTopics("maths","p4","9709","23","w","42","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w23_qp_42.pdf",[
- {question:1,topicIds:["9709-p4-4.5"]},{question:2,topicIds:["9709-p4-4.1"]},{question:3,topicIds:["9709-p4-4.2","9709-p4-4.4"]},
- {question:4,topicIds:["9709-p4-4.1","9709-p4-4.4"]},{question:5,topicIds:["9709-p4-4.2"]},
+ {question:1,topicIds:["9709-p4-4.5"]},{question:2,topicIds:["9709-p4-4.1"]},{question:3,topicIds:["9709-p4-4.1","9709-p4-4.2","9709-p4-4.4","9709-p4-4.5"]},
+ {question:4,topicIds:["9709-p4-4.1","9709-p4-4.2","9709-p4-4.4"]},{question:5,topicIds:["9709-p4-4.2","9709-p4-4.3","9709-p4-4.5"]},
  {question:6,topicIds:["9709-p4-4.4","9709-p4-4.5"]},{question:7,topicIds:["9709-p4-4.2"]}
 ]);
 addTopics("maths","p4","9709","23","w","43","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w23_qp_43.pdf",[
- {question:1,topicIds:["9709-p4-4.2"]},{question:2,topicIds:["9709-p4-4.3"]},{question:3,topicIds:["9709-p4-4.1","9709-p4-4.4"]},
+ {question:1,topicIds:["9709-p4-4.2"]},{question:2,topicIds:["9709-p4-4.2","9709-p4-4.3","9709-p4-4.4","9709-p4-4.5"]},{question:3,topicIds:["9709-p4-4.1","9709-p4-4.2","9709-p4-4.4"]},
  {question:4,topicIds:["9709-p4-4.5"]},{question:5,topicIds:["9709-p4-4.1"]},
- {question:6,topicIds:["9709-p4-4.2"]},{question:7,topicIds:["9709-p4-4.1","9709-p4-4.4"]}
+ {question:6,topicIds:["9709-p4-4.2"]},{question:7,topicIds:["9709-p4-4.1","9709-p4-4.2","9709-p4-4.4","9709-p4-4.5"]}
 ]);
 // 9702 Paper 1 Pakistan variant: 40 MCQs. Chapter tags follow the question content and legacy AS syllabus structure.
 addChapterTopics("23","w","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_12.pdf",[

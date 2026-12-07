@@ -212,3 +212,129 @@ No other chapter assignments were changed. The /12 Q1 density item remains under
 Secondary per-question topic cross-checks: [9702/11](https://revizona.com/a-level/physics-9702/past-papers/9702-11-m-j-23/), [9702/12](https://revizona.com/a-level/physics-9702/past-papers/9702-12-m-j-23/), and [9702/13](https://revizona.com/a-level/physics-9702/past-papers/9702-13-m-j-23/). The third-party topic index was used only as corroboration; Cambridge QPs/MS and the syllabus chapter definitions determine the final mapping.
 
 M/J Physics P1 is now complete at **3/3 variants**. The entire 2023 May/June session is now question-level reviewed at **17/17 components**: Maths P1/P4 (six), Physics P1/P2/P3 (eleven). Together with F/M (5/5), 2023 question-level progress is **22/39 components**. October/November 2023 (17 components) remains pending. The external inventory remains 39 components / 480 mapped references.
+
+
+## October/November 2023 Mathematics P1/P4 — completed 6/6 components
+
+All six O/N Maths components were reviewed: 9709/11,/12,/13 (33 P1 questions) and /41,/42,/43 (21 Mechanics questions). Exact ordered topic-array tests now cover all 54 questions, including sequential numbering, multi-topic chapter assignments, topic-level mapping and direct QP URLs.
+
+### Pure Mathematics 1 corrections
+
+- **9709/12 Q3:** corrected from Coordinate Geometry to Differentiation and Integration. The question asks for the normal to a curve and the curve equation; the method uses the derivative for the normal gradient and integration to recover the curve.
+- **9709/13 Q1:** corrected from Coordinate Geometry to Integration. The question gives a gradient function and a point on the curve, then asks for the curve equation.
+
+The remaining P1 assignments in /11,/12 and /13 were retained after comparing the question stems with the source topic lists and Cambridge mark schemes.
+
+### Mechanics corrections
+
+| Component | Question-level corrections |
+|---|---|
+| 9709/41 | Q2: Forces and equilibrium (not Newton's laws); Q4: add Forces/equilibrium, Kinematics, Momentum and Work/energy/power to Newton's laws; Q6: Newton's laws plus Work/energy/power (not Kinematics) |
+| 9709/42 | Q3: include Forces/equilibrium, Kinematics, Newton's laws and Work/energy/power; Q4: add Kinematics to Forces/equilibrium and Newton's laws; Q5: include Kinematics, Momentum and Work/energy/power |
+| 9709/43 | Q2: include Kinematics, Momentum, Newton's laws and Work/energy/power; Q3: add Kinematics to Forces/equilibrium and Newton's laws; Q7: include Forces/equilibrium, Kinematics, Newton's laws and Work/energy/power |
+
+The expanded Mechanics tags reflect the full methods shown in the mark schemes, including resolving forces/friction, applying Newton's second law, using suvat, conserving momentum, and work-energy alternatives. The retained assignments in the other Mechanics questions were checked and left unchanged.
+
+### Source evidence
+
+Cambridge QP/MS pairs:
+- [9709/11 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w23_qp_11.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w23_ms_11.pdf)
+- [9709/12 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w23_qp_12.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w23_ms_12.pdf)
+- [9709/13 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w23_qp_13.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w23_ms_13.pdf)
+- [9709/41 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w23_qp_41.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w23_ms_41.pdf)
+- [9709/42 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w23_qp_42.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w23_ms_42.pdf)
+- [9709/43 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w23_qp_43.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w23_ms_43.pdf)
+
+The direct 9709/41 QP PDF did not render in the PDF reader during this pass. Its question text was checked through [CIE Buddy's public QP/MS rendering](https://ciebuddy.com/mark-schemes/9709/w23-41), with the matching Cambridge mark scheme used to verify the methods. Secondary topic lists: [9709/11](https://prepwithtee.com/yearly/a-level/mathematics-9709/2023/9709-11-oct-nov), [9709/12](https://prepwithtee.com/yearly/a-level/mathematics-9709/2023/9709-12-oct-nov), [9709/13](https://prepwithtee.com/yearly/a-level/mathematics-9709/2023/9709-13-oct-nov), [9709/41](https://prepwithtee.com/yearly/a-level/mathematics-9709/2023/9709-41-oct-nov), [9709/42](https://prepwithtee.com/yearly/a-level/mathematics-9709/2023/9709-42-oct-nov), [9709/43](https://prepwithtee.com/yearly/a-level/mathematics-9709/2023/9709-43-oct-nov). Secondary labels were treated as corroboration; the Cambridge question and mark-scheme methods determine the final tags.
+
+O/N Maths P1/P4 is now complete at **6/6 components**. Across 2023, question-level progress is **28/39 components**: F/M 5/5, M/J 17/17, O/N Maths P1/P4 6/17. The remaining O/N components are Physics P1 (three), Physics P2 (three) and Physics P3 (five), matching the official variant list. The external inventory remains 39 components / 480 mapped references.
+
+
+## October/November 2023 Physics Paper 1 — completed 3/3 variants
+
+All 120 O/N Physics P1 map entries across 9702/11,/12,/13 were reviewed against the official question papers, with the independent per-question topic inventory used as a secondary cross-check. Exact chapter-array regression assertions now cover all 40 questions in each component.
+
+### Corrections
+
+- **9702/11:** Q9 moved from Forces/density/pressure to Dynamics (terminal velocity); Q20 moved from Superposition to Waves (phase difference in a progressive wave); Q32 moved from D.C. circuits to Electricity (I–V characteristic/resistance).
+- **9702/12:** no chapter reassignment was needed after checking the official 40-question paper and matching mark scheme; the existing chapter map was retained.
+- **9702/13:** Q1 moved to Physical quantities and units (estimating a wavelength); Q2 moved to Physical quantities and units (SI prefixes); Q4 moved to Physical quantities and units (vector addition); Q9 moved to Dynamics (terminal velocity); Q33 moved from D.C. circuits to Electricity (thermistor resistance).
+
+The topic-count cross-checks are consistent with the final chapter assignments. The official question papers determine the classifications; the third-party topic pages are corroborating evidence only.
+
+### Official Cambridge source papers and matching mark schemes
+
+- [9702/11 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_11.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_ms_11.pdf)
+- [9702/12 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_12.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_ms_12.pdf)
+- [9702/13 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_13.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_ms_13.pdf)
+
+Secondary topic cross-checks: [9702/11](https://revizona.com/a-level/physics-9702/past-papers/9702-11-o-n-23/), [9702/12](https://revizona.com/a-level/physics-9702/past-papers/9702-12-o-n-23/), and [9702/13](https://revizona.com/a-level/physics-9702/past-papers/9702-13-o-n-23/).
+
+O/N Physics P1 is now complete at **3/3 components**. The 2023 O/N session has **9/17** components reviewed at question level (Maths P1/P4 six; Physics P1 three). Combined 2023 progress is **31/39 components**: F/M 5/5, M/J 17/17, O/N 9/17. Remaining O/N Physics: P2 three components and P3 five variants. The external inventory remains 39 components / 480 mapped references.
+
+
+## October/November 2023 Physics Paper 2 — completed 3/3 variants
+
+All three O/N Physics P2 variants were reviewed question-by-question against the Cambridge QPs and matching mark schemes: 9702/21 (7 questions), /22 (7 questions) and /23 (8 questions), **22 questions total**. The map remains chapter-level for Physics P2; each question is assigned every relevant AS chapter.
+
+### Final question-to-chapter mapping
+
+| Component | Ordered question chapter assignments |
+|---|---|
+| 9702/21 | Q1: 1; Q2: 4,6; Q3: 2,3; Q4: 7,8; Q5: 7; Q6: 9,10; Q7: 11 |
+| 9702/22 | Q1: 1,2; Q2: 3,4; Q3: 5,6; Q4: 3; Q5: 7,8; Q6: 9,10; Q7: 11 |
+| 9702/23 | Q1: 1,4; Q2: 2; Q3: 3,4,5; Q4: 6; Q5: 7,8; Q6: 7; Q7: 9,10; Q8: 11 |
+
+Chapter key: 1 Physical quantities and units; 2 Kinematics; 3 Dynamics; 4 Forces, density and pressure; 5 Work, energy and power; 6 Deformation of solids; 7 Waves; 8 Superposition; 9 Electricity; 10 D.C. circuits; 11 Particle physics.
+
+### Map corrections
+
+- **9702/21:** Q1 is measurement/scalars-vectors (chapter 1), not chapter 4; Q2 combines upthrust with stress/strain and elastic energy (4,6); Q3 combines motion graphs and elastic collision/momentum (2,3); Q5 is Doppler effect and sound intensity (7); Q6 uses LDR and circuit analysis (9,10).
+- **9702/22:** Q1 combines SI units and kinematics (1,2); Q2 combines terminal-velocity dynamics with upthrust/density (3,4); Q3 combines spring deformation and energy transfers (5,6); Q6 includes resistivity and series-circuit/LDR analysis (9,10).
+- **9702/23:** Q3 spans equilibrium/upthrust, momentum transfer and kinetic energy (3,4,5); Q6 is Doppler effect and progressive-wave intensity (7); Q7 combines resistivity/current with potential-divider circuitry (9,10).
+- Remaining assignments were checked against the question stems and mark-scheme methods and retained.
+
+### Official Cambridge source pairs
+
+- [9702/21 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_21.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_ms_21.pdf)
+- [9702/22 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_22.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_ms_22.pdf)
+- [9702/23 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_23.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_ms_23.pdf)
+
+Exact ordered chapter-array assertions now cover all 22 questions, sequential numbering, chapter-level mapping and exact direct QP URLs. The entire 2023 O/N session has **12/17** components reviewed (Maths P1/P4 six; Physics P1 three; Physics P2 three). Combined 2023 progress is **34/39 components**: F/M 5/5, M/J 17/17, O/N 12/17. Only O/N Physics P3 (five variants) remains. The external inventory remains 39 components / 480 mapped references.
+
+
+## October/November 2023 Physics Paper 3 — completed 5/5 variants
+
+All five released O/N Physics P3 components were reviewed task-by-task against the Cambridge question papers and matching mark schemes: 9702/31, /33, /34, /35 and /36. This is the official session set; there is no /32 in O/N/23. The five papers contain **10 practical tasks**.
+
+### Task-by-task review
+
+| Component | Task 1 | Task 2 |
+|---|---|---|
+| 9702/31 | Circuit current ratios against wire length; table, graph, gradient/intercept and constants | Trolley/ramp displaces water; two angle/volume sets, uncertainty, relationship check and limitations/improvements |
+| 9702/33 | Pendulum with a rod contact; period against effective length, graph and determination of (g) | Inclined wooden strip; dimensions, force measurements, moment relationship, uncertainty and evaluation |
+| 9702/34 | Bridge-style circuit; (b/a) against (1/R), graph and constants | Water jet trajectory; geometry, repeated height readings, uncertainty and relationship evaluation |
+| 9702/35 | Circuit and metal-wire resistivity; (1/I) against (R_1+R_2), micrometer and resistivity calculation | Falling mass hanger; paper-clip mass, time/acceleration, uncertainty and relationship evaluation |
+| 9702/36 | Circuit voltage against reciprocal resistance; graph and constants | Linked rubber bands; extension and drop measurements, uncertainty and model evaluation |
+
+### Practical-skill mappings
+
+Both tasks in every variant have explicit practical-skill tags. The reviewed Q1 tasks share the skill set for apparatus/instructions, measurement, data collection, range/quality, tables, graphs and gradient/intercept analysis:
+
+- Q1: `9702-p3-1.1`, `1.2`, `1.3`, `1.4`, `2.1`, `2.2`, `2.3`, `3.1`.
+
+The reviewed Q2 tasks share the skill set for apparatus/instructions, measurement, data collection, data recording, conclusions, uncertainty and evaluation. The final subparts explicitly ask candidates to identify limitations and suggest improvements:
+
+- Q2: `9702-p3-1.1`, `1.2`, `1.3`, `1.4`, `2.2`, `3.2`, `3.3`, `3.4`.
+
+The map already used these two arrays for the O/N variants, so no topical-map data change was needed. Added exact ordered practical-skill assertions for both tasks in all five variants, including complete task numbering, mapping level and exact direct QP source.
+
+### Official Cambridge source pairs
+
+- [9702/31 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_31.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_ms_31.pdf)
+- [9702/33 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_33.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_ms_33.pdf)
+- [9702/34 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_34.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_ms_34.pdf)
+- [9702/35 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_35.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_ms_35.pdf)
+- [9702/36 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_36.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_ms_36.pdf)
+
+The 2023 October/November session is now **17/17 components** complete at question/task level. Combined 2023 progress is **39/39 components**: F/M 5/5, M/J 17/17 and O/N 17/17. The full 2023 question-level review is closed; the independent external inventory remains 39 components / 480 mapped references.
