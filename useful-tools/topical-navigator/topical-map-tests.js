@@ -1971,4 +1971,28 @@ for(const component of ["31","32","33","34","35"]){
  assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_"+component+".pdf"),"9702/"+component+"/M/J/23 P3 uses practical-skill tags and its exact direct QP source");
 }
 
+
+
+/* 2023 May/June Mathematics P1/P4 question-level review.
+ * The ordered topic arrays below were checked against the Cambridge QPs and matching
+ * mark schemes. In particular, /12 Q4 is quadratic-only; the third-party topical index
+ * mislabels /12 Q1 and Q5, so the Cambridge papers take precedence.
+ */
+const mj23MathsSpecs={
+ "p1-11":[["1.5"],["1.6"],["1.2"],["1.4"],["1.7"],["1.6"],["1.5"],["1.2"],["1.7"],["1.7"],["1.7"],["1.3"]],
+ "p1-12":[["1.8"],["1.6"],["1.1"],["1.1"],["1.8"],["1.4"],["1.5"],["1.2"],["1.6"],["1.3"],["1.7"]],
+ "p1-13":[["1.2"],["1.2"],["1.6"],["1.5"],["1.3"],["1.4"],["1.2"],["1.6"],["1.7"],["1.7"]],
+ "p4-41":[["4.3"],["4.2","4.5"],["4.2"],["4.2"],["4.1"],["4.1","4.4"],["4.1","4.4","4.5"]],
+ "p4-42":[["4.5"],["4.3","4.5"],["4.1"],["4.1","4.5"],["4.1"],["4.2"],["4.1","4.2","4.4"]],
+ "p4-43":[["4.3"],["4.4"],["4.1"],["4.1","4.4","4.5"],["4.2"],["4.2","4.4"],["4.1","4.5"]]
+};
+for(const [key,expected] of Object.entries(mj23MathsSpecs)){
+ const [paperId,component]=key.split("-");
+ const rows=map.filter(r=>r.subject==="maths"&&r.paperId===paperId&&r.code==="9709"&&r.year==="23"&&r.session==="s"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,expected.length,"9709/"+component+"/M/J/23 "+paperId.toUpperCase()+" has every numbered question");
+ assert.deepEqual(rows.map(r=>Number(r.question)),Array.from({length:expected.length},(_,i)=>i+1),"9709/"+component+"/M/J/23 question numbering is complete");
+ assert.deepEqual(rows.map(r=>r.topicIds.map(id=>id.split("-").slice(-1)[0]).map(id=>id.replace(/^/,""))),expected,"9709/"+component+"/M/J/23 topic assignments match the reviewed QP/MS");
+ assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_qp_"+component+".pdf"),"9709/"+component+"/M/J/23 uses topic-level tags and its exact direct QP source");
+}
+
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
