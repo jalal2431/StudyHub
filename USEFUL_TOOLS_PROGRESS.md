@@ -4379,3 +4379,8 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Added exact ordered P2 chapter-array assertions for all 22 questions and P3 skill-array assertions for both tasks in each of five variants, including sequential numbering, mapping level and exact direct QP source.
 - Full mapping rationale and all QP/MS links: `question-vault/2025-question-level-verification.md`.
 - M/J 2025 is now **17/17 components and 205/205 references**. Overall 2025 progress is **22/51 components and 272/609 references**. Next session: O/N 2025.
+
+
+## Regression follow-up — F/M 2025 Physics P3 /33 Q2
+
+A post-merge regression run exposed that the F/M /33 Q2 skill array still omitted 3.4, even though the question explicitly asks for limitations/uncertainties and improvements. Reopened the exact QP/MS pair: Q2(f)(i) asks for four sources of uncertainty or limitations and Q2(f)(ii) asks for four improvements. The map now includes `9702-p3-3.4` alongside the existing measurement, data-processing, conclusion and uncertainty skills. The existing exact-array regression assertion is retained and should now pass. This is a mapping correction only; the component/reference totals are unchanged.
