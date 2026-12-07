@@ -2084,4 +2084,20 @@ assert.deepEqual(fm24PhysicsP2.map(r=>Number(r.question)),[1,2,3,4,5,6,7,8],"970
 assert.deepEqual(fm24PhysicsP2.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1)))),fm24PhysicsP2Expected,"9702/22/F/M/24 chapter assignments match the reviewed QP/MS");
 assert.ok(fm24PhysicsP2.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m24_qp_22.pdf"),"9702/22/F/M/24 uses chapter-level tags and exact direct QP source");
 
+
+/* 2024 February/March Physics P1 /12: all 40 MCQs checked against the Cambridge QP.
+ * Chapter tags distinguish wave/superposition, electricity and D.C.-circuit contexts.
+ */
+const fm24PhysicsP1Expected=[
+ [1],[3],[1],[3],[2],[2],[2],[3],[2],[4],
+ [4],[4],[4],[4],[3],[5],[4],[5],[5],[3,5],
+ [6],[6],[6],[7],[7],[7],[7],[7],[8],[8],
+ [8],[9],[10],[9],[9,10],[9],[9],[11],[11],[11]
+];
+const fm24PhysicsP1=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="24"&&r.session==="m"&&r.component==="12").sort((a,b)=>Number(a.question)-Number(b.question));
+assert.equal(fm24PhysicsP1.length,40,"9702/12/F/M/24 has all 40 MCQs mapped");
+assert.deepEqual(fm24PhysicsP1.map(r=>Number(r.question)),Array.from({length:40},(_,i)=>i+1),"9702/12/F/M/24 question numbering is complete and sequential");
+assert.deepEqual(fm24PhysicsP1.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1)))),fm24PhysicsP1Expected,"9702/12/F/M/24 chapter assignments match the reviewed QP");
+assert.ok(fm24PhysicsP1.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m24_qp_12.pdf"),"9702/12/F/M/24 uses chapter-level tags and exact direct QP source");
+
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
