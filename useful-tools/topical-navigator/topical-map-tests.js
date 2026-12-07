@@ -2345,4 +2345,18 @@ assert.deepEqual(on24MathsP4V43.map(r=>Number(r.question)),Array.from({length:7}
 assert.deepEqual(on24MathsP4V43.map(r=>r.topicIds),on24MathsP4V43Expected,"9709/43/O/N/24 Maths P4 topic assignments match the reviewed QP/MS");
 assert.ok(on24MathsP4V43.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_qp_43.pdf"),"9709/43/O/N/24 Maths P4 uses topic-level tags and exact direct QP source");
 
+
+/* O/N 2024 Physics P3: exact skill-topic assignments for Q1 and Q2 across all five released components. */
+const on24PhysicsP3Q1Expected=["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"];
+const on24PhysicsP3Q2Expected=["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"];
+for(const component of ["31","33","34","35","36"]){
+ const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.code==="9702"&&r.year==="24"&&r.session==="w"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,2,"9702/"+component+"/O/N/24 P3 has both practical questions mapped");
+ assert.deepEqual(rows.map(r=>Number(r.question)),[1,2],"9702/"+component+"/O/N/24 P3 question numbering is complete");
+ assert.deepEqual(rows.map(r=>r.topicIds),[on24PhysicsP3Q1Expected,on24PhysicsP3Q2Expected],"9702/"+component+"/O/N/24 P3 question skill tags match the reviewed QP/MS");
+ assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_"+component+".pdf"),"9702/"+component+"/O/N/24 P3 uses topic-level skill tags and exact direct QP source");
+}
+const on24PhysicsP3All=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.code==="9702"&&r.year==="24"&&r.session==="w"&&["31","33","34","35","36"].includes(r.component));
+assert.equal(on24PhysicsP3All.length,10,"2024 O/N Physics P3 has all 10 practical-question references mapped");
+
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
