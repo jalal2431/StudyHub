@@ -118,3 +118,33 @@ All three M/J Physics P2 components were checked question-by-question against th
 - [9702/23 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_23.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_ms_23.pdf)
 
 Exact ordered chapter-array assertions cover all 20 questions, sequential numbering, chapter-level mapping and exact direct QP sources. The M/J 2024 question-level batch is **3/17 components** complete (Physics P2 three variants); the full 2024 external inventory remains 39 components / 475 mapped references.
+
+
+## May/June 2024 Physics Paper 1 — completed 3/3 variants
+
+All three M/J Physics P1 variants were reviewed across **120 MCQs** (40 each): 9702/11, /12 and /13. Each paper was checked against its Cambridge QP and matching answer key.
+
+### Final question-to-chapter mapping
+
+Ordered chapter assignments, Q1–Q40:
+
+| Component | Ordered chapter assignments |
+|---|---|
+| 9702/11 | `1,1,1,2,1,1,2,2,3,3,4,3,3,4,4,4,5,5,7,5,6,6,6,7,7,8,7,7,7,8,9,9,10,10,10,10,11,11,11,11` |
+| 9702/12 | `1,1,3,2,2,2,3,3,3,3+5,4,4,4,5,5,5,5,6,6,6,7,8,8,7,7,8,8,8,9,10,9,9,9,10,10,10,11,11,11,11` |
+| 9702/13 | `1,1,1+6,5,2,3,3,3,3,4,4,4,4,4,5,5,5,5,6,6,6,7,7,7,7,7,7,8,8,9,9,10,9,10,10,10,10,11,11,11` |
+
+### Map corrections
+
+- **9702/12 Q10:** expanded from chapter 3 to chapters 3 and 5. The question combines an inelastic collision (momentum) with the subsequent rise and gravitational potential-energy change.
+- **9702/13 Q3:** expanded from chapter 1 to chapters 1 and 6. It asks for uncertainty in a Young-modulus calculation, combining measurement uncertainty with deformation of solids.
+- **9702/13 Q26:** moved from chapter 8 to chapter 7. Polarisation of microwaves is a wave property; superposition is not the tested concept.
+- The remaining assignments across /11,/12,/13 were checked against the QP content and retained.
+
+### Cambridge QP/MS source pairs
+
+- [9702/11 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_11.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_ms_11.pdf)
+- [9702/12 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_12.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_ms_12.pdf)
+- [9702/13 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_13.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_ms_13.pdf)
+
+Exact ordered chapter-array assertions cover all 120 MCQs, complete sequential numbering, chapter-level mapping and exact direct QP sources. The M/J 2024 question-level batch is now **6/17 components** complete (Physics P1 and P2, three variants each); the full 2024 external inventory remains 39 components / 475 mapped references.
