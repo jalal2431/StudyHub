@@ -276,3 +276,45 @@ Reviewed all 40 MCQs in Cambridge 9702/11/O/N/24 against the question paper and 
 Exact ordered chapter-array assertions now cover all 40 MCQs, sequential numbering, chapter-level classification and the direct QP source URL. The /12 and /13 variants have not been counted as reviewed in this milestone.
 
 2024 progress: F/M 5/5 components (68 references), M/J 17/17 (203 references), O/N Physics P2 /21,/22,/23 (20 references) plus Physics P1 /11 (40 references). Combined **26/39 components and 331/475 references**.
+
+
+## O/N 2024 Physics P1 /12 question-level review — 7 December 2026
+
+Reviewed all 40 MCQs in Cambridge 9702/12/O/N/24 against the question paper and matching published mark scheme. Two questions required broader chapter coverage because each explicitly tests both momentum and kinetic energy in an inelastic collision:
+
+- **Q7:** chapter 3 (momentum conservation) + chapter 5 (kinetic-energy change).
+- **Q10:** chapter 3 (momentum conservation in the collision) + chapter 5 (kinetic-energy loss).
+
+All other existing chapter assignments were checked and retained.
+
+### Ordered question-to-chapter mapping
+
+| Questions | AS Physics chapter | Coverage checked |
+|---|---|---|
+| Q1 | 1 — Physical quantities and units | Physical quantity and SI unit |
+| Q2 | 5 — Work, energy and power | Order-of-magnitude kinetic-energy estimate |
+| Q3 | 1 — Physical quantities and units | Percentage uncertainty in a calculated volume |
+| Q4–Q6 | 2 — Kinematics | Acceleration/velocity graphs, free fall and horizontal projection |
+| Q7 | 3 + 5 — Dynamics; Work, energy and power | Momentum and kinetic energy in an inelastic collision |
+| Q8–Q9 | 3 — Dynamics | Terminal velocity and impulse/force from momentum change |
+| Q10 | 3 + 5 — Dynamics; Work, energy and power | Momentum conservation and kinetic-energy loss |
+| Q11–Q12 | 4 — Forces, density and pressure | Equilibrium and vector addition of forces |
+| Q13–Q14 | 4 — Forces, density and pressure | Moments and pressure |
+| Q15–Q18 | 5 — Work, energy and power | Power, efficiency, conservation of energy and work against gravity |
+| Q19–Q22 | 6 — Deformation of solids | Stress, Young modulus, spring force–extension and work stored |
+| Q23–Q27 | 7 — Waves | Polarisation, longitudinal sound waves, EM spectrum, Doppler effect and CRO time-base |
+| Q28–Q31 | 8 — Superposition | Superposition, single-slit diffraction, diffraction grating and stationary waves |
+| Q32 | 9 — Electricity | Quantisation of charge |
+| Q33 | 10 — D.C. circuits | Filament-lamp I–V characteristic |
+| Q34 | 9 — Electricity | Drift speed and charge-carrier current |
+| Q35–Q37 | 10 — D.C. circuits | Combined resistance, Kirchhoff's laws and internal resistance |
+| Q38–Q40 | 11 — Particle physics | Quark flavours, quark composition and beta-plus decay |
+
+### Source pair
+
+- [9702/12 October/November 2024 question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_12.pdf)
+- [9702/12 October/November 2024 published mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_ms_12.pdf)
+
+Exact ordered chapter-array assertions now cover all 40 MCQs, sequential numbering, chapter-level classification and the direct QP source URL. The /13 variant is not included in this milestone.
+
+2024 progress: **27/39 components and 371/475 references** (F/M 5/5, M/J 17/17, O/N Physics P2 3/3 and Physics P1 /11,/12 2/3).

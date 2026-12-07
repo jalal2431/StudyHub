@@ -2236,4 +2236,18 @@ assert.deepEqual(on24PhysicsP1V11.map(r=>Number(r.question)),Array.from({length:
 assert.deepEqual(on24PhysicsP1V11.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1)))),on24PhysicsP1V11Expected,"9702/11/O/N/24 Physics P1 chapter assignments match the reviewed QP/MS");
 assert.ok(on24PhysicsP1V11.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_11.pdf"),"9702/11/O/N/24 Physics P1 uses chapter-level tags and exact direct QP source");
 
+
+/* O/N 2024 Physics P1 /12: exact reviewed chapter assignments for all MCQs. */
+const on24PhysicsP1V12Expected=[
+ [1],[5],[1],[2],[2],[2],[3,5],[3],[3],[3,5],
+ [4],[4],[4],[4],[5],[5],[5],[5],[6],[6],
+ [6],[6],[7],[7],[7],[7],[7],[8],[8],[8],
+ [8],[9],[10],[9],[10],[10],[10],[11],[11],[11]
+];
+const on24PhysicsP1V12=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="24"&&r.session==="w"&&r.component==="12").sort((a,b)=>Number(a.question)-Number(b.question));
+assert.equal(on24PhysicsP1V12.length,40,"9702/12/O/N/24 Physics P1 has all 40 MCQs mapped");
+assert.deepEqual(on24PhysicsP1V12.map(r=>Number(r.question)),Array.from({length:40},(_,i)=>i+1),"9702/12/O/N/24 Physics P1 question numbering is complete and sequential");
+assert.deepEqual(on24PhysicsP1V12.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1)))),on24PhysicsP1V12Expected,"9702/12/O/N/24 Physics P1 chapter assignments match the reviewed QP/MS");
+assert.ok(on24PhysicsP1V12.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_12.pdf"),"9702/12/O/N/24 Physics P1 uses chapter-level tags and exact direct QP source");
+
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");

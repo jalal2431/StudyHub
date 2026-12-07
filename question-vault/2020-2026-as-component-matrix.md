@@ -463,3 +463,8 @@ All three O/N Physics P2 variants (/21,/22,/23) are reviewed: **20 questions**. 
 ## 2024 O/N Physics P1 /11 question-level status — 7 December 2026
 
 9702/11 is now reviewed at question level: **40/40 MCQs**. The existing chapter map was retained after checking the QP and matching published MS. Exact ordered chapter-array assertions now cover all 40 questions and the direct QP source. The O/N 2024 question-level batch now totals 4/17 components (Physics P2 /21,/22,/23 and Physics P1 /11), 60/204 references. Combined 2024 progress is **26/39 components and 331/475 references**. Remaining O/N Maths P1/P4, Physics P1 /12,/13 and Physics P3 are pending.
+
+
+## 2024 O/N Physics P1 /12 question-level status — 7 December 2026
+
+9702/12 is now reviewed at question level: **40/40 MCQs**. Q7 and Q10 now include chapters 3+5 for the explicit momentum and kinetic-energy requirements. Exact ordered chapter-array assertions cover all questions and the direct QP source. O/N 2024 question-level progress is 5/17 components (Physics P2 /21,/22,/23 and Physics P1 /11,/12), 100/204 references. Combined 2024 progress is **27/39 components and 371/475 references**. Remaining O/N Maths P1/P4, Physics P1 /13 and Physics P3 are pending.

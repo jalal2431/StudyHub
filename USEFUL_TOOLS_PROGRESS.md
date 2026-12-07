@@ -4196,3 +4196,12 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Added exact ordered chapter-array assertions for all 40 questions, complete sequential numbering, chapter-level mapping and exact direct QP URL.
 - Ordered Q1–Q40 chapter mapping and official QP/MS source pair are recorded in `question-vault/2024-question-level-verification.md`.
 - 2024 progress is now **26/39 components and 331/475 references**: F/M 5/5 (68), M/J 17/17 (203), O/N Physics P2 3/17 (20) and Physics P1 /11 1/17 (40). Remaining O/N Maths P1/P4, Physics P1 /12,/13 and Physics P3 are pending.
+
+
+## O/N 2024 Physics P1 /12 question-level review — 7 December 2026
+
+- Reviewed all 40 MCQs in 9702/12 against the Cambridge QP and matching published MS.
+- Expanded Q7 and Q10 to chapters 3+5 because each tests momentum conservation alongside kinetic-energy change/loss in an inelastic collision.
+- Added exact ordered chapter-array assertions for all 40 questions, complete sequential numbering, chapter-level mapping and exact direct QP URL.
+- Ordered Q1–Q40 chapter mapping and official QP/MS source pair are recorded in `question-vault/2024-question-level-verification.md`.
+- 2024 progress is now **27/39 components and 371/475 references**: F/M 5/5 (68), M/J 17/17 (203), O/N Physics P2 3/17 (20), Physics P1 /11 1/3 (40) and Physics P1 /12 1/3 (40). Remaining O/N Maths P1/P4, Physics P1 /13 and Physics P3 are pending.
