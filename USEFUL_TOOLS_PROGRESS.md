@@ -4039,7 +4039,7 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Physics P1 /12's existing 40-question chapter array matches its question inventory. Physics P3 /33's existing two-task skill arrays match the printed task requirements.
 - Added exact ordered regression assertions for all 11 Maths P1 questions, all 7 Mechanics questions and all 7 Physics P2 questions. Existing Physics P1/P3 assertions remain active.
 - Report: `question-vault/2022-question-level-verification.md`.
-- 2022 F/M is now 5/5 components question-level reviewed. The remaining M/J and O/N components are still pending; 2022 is not complete.
+- At this first 2022 checkpoint, F/M was 5/5; the subsequent M/J closeout is recorded in the next section below.
 
 
 ## 2022 May/June question-level review — 7 December 2026
