@@ -433,3 +433,8 @@ All three O/N Physics P2 variants (/21,/22,/23) are now reviewed: **22 questions
 ## 2023 October/November Physics P3 question-level status — 7 December 2026
 
 All five O/N Physics P3 variants (/31,/33,/34,/35,/36) are now reviewed at task level: **10 practical tasks**. The distinct circuit, pendulum, water-displacement/jet, resistivity, mass-hanger and elastic-string contexts were checked against each Cambridge QP and matching MS. Existing shared Q1 measurement/table/graph/analysis skills and Q2 measurement/uncertainty/conclusion/evaluation skills were retained after checking the final limitations/improvements subparts. Exact regression assertions now cover both tasks in every variant and each direct QP source. See `question-vault/2023-question-level-verification.md`. **All 39/39 2023 components** are now question-level complete: F/M 5/5, M/J 17/17, O/N 17/17.
+
+
+## 2024 F/M AS question-level review — 7 December 2026
+
+The five F/M/24 Maths/Physics components are now reviewed: 9709/12 (11), 9709/42 (7), 9702/12 (40), 9702/22 (8), and 9702/33 (two practical tasks), totalling **68/68 question/task references**. Physics corrections were made to 9702/12 Q34/Q35 and 9702/22 Q1/Q7; Maths mappings and Physics P3 skills were retained after source review. Exact regression assertions cover all 68 references and direct QP sources. See `question-vault/2024-question-level-verification.md`. Remaining 2024 M/J and O/N components are not yet question-level audited; external inventory remains 39 components / 475 references.

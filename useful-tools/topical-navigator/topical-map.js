@@ -83,7 +83,7 @@ add("2025","w","12","oct-nov",[[4],[1],[1],[1],[2],[2],[2],[4],[3],[3],[3],[3],[
 add("2024","s","12","may-june",[[1],[1],[3],[2],[2],[2],[3],[3],[3],[3],[4],[4],[4],[5],[5],[5],[5],[6],[6],[6],[7],[8],[8],[7],[7],[8],[8],[8],[9],[10],[9],[9],[9],[10],[10],[10],[11],[11],[11],[11]],"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_12.pdf");
 
 
-add("2024","m","22","feb-march",[[1,5,7],[2,3,4],[6],[3,11],[7],[8],[10],[11]],"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m24_qp_22.pdf");
+add("2024","m","22","feb-march",[[1,5],[2,3,4],[6],[3,11],[7],[8],[9,10],[11]],"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m24_qp_22.pdf");
 function addChapterTopics(year,session,component,source,questions){
  questions.forEach(function(chapters,index){
   if(!chapters)return;
@@ -118,7 +118,7 @@ addChapterTopics("24","m","12","https://pastpapers.papacambridge.com/directories
  [1],[3],[1],[3],[2],[2],[2],[3],[2],[4],
  [4],[4],[4],[4],[3],[5],[4],[5],[5],[3,5],
  [6],[6],[6],[7],[7],[7],[7],[7],[8],[8],
- [8],[9],[10],[10],[10],[9],[9],[11],[11],[11]
+ [8],[9],[10],[9],[9,10],[9],[9],[11],[11],[11]
 ]);
 // 2024 October/November Physics Paper 1 variants 11, 12 and 13 — 40 MCQs each.
 addChapterTopics("24","w","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_11.pdf",[

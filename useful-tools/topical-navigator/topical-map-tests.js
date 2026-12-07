@@ -2071,4 +2071,63 @@ for(const component of ["31","33","34","35","36"]){
 }
 assert.equal(["31","33","34","35","36"].length*2,10,"2023 O/N Physics P3 review covers all 10 practical tasks across five official variants");
 
+
+/* 2024 February/March Physics P2 /22 question-level chapter review.
+ * Cambridge QP and matching MS checked all eight numbered questions.
+ */
+const fm24PhysicsP2Expected=[
+ [1,5],[2,3,4],[6],[3,11],[7],[8],[9,10],[11]
+];
+const fm24PhysicsP2=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="24"&&r.session==="m"&&r.component==="22").sort((a,b)=>Number(a.question)-Number(b.question));
+assert.equal(fm24PhysicsP2.length,8,"9702/22/F/M/24 has all eight structured questions mapped");
+assert.deepEqual(fm24PhysicsP2.map(r=>Number(r.question)),[1,2,3,4,5,6,7,8],"9702/22/F/M/24 question numbering is complete and sequential");
+assert.deepEqual(fm24PhysicsP2.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1)))),fm24PhysicsP2Expected,"9702/22/F/M/24 chapter assignments match the reviewed QP/MS");
+assert.ok(fm24PhysicsP2.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m24_qp_22.pdf"),"9702/22/F/M/24 uses chapter-level tags and exact direct QP source");
+
+
+/* 2024 February/March Physics P1 /12: all 40 MCQs checked against the Cambridge QP.
+ * Chapter tags distinguish wave/superposition, electricity and D.C.-circuit contexts.
+ */
+const fm24PhysicsP1Expected=[
+ [1],[3],[1],[3],[2],[2],[2],[3],[2],[4],
+ [4],[4],[4],[4],[3],[5],[4],[5],[5],[3,5],
+ [6],[6],[6],[7],[7],[7],[7],[7],[8],[8],
+ [8],[9],[10],[9],[9,10],[9],[9],[11],[11],[11]
+];
+const fm24PhysicsP1=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="24"&&r.session==="m"&&r.component==="12").sort((a,b)=>Number(a.question)-Number(b.question));
+assert.equal(fm24PhysicsP1.length,40,"9702/12/F/M/24 has all 40 MCQs mapped");
+assert.deepEqual(fm24PhysicsP1.map(r=>Number(r.question)),Array.from({length:40},(_,i)=>i+1),"9702/12/F/M/24 question numbering is complete and sequential");
+assert.deepEqual(fm24PhysicsP1.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1)))),fm24PhysicsP1Expected,"9702/12/F/M/24 chapter assignments match the reviewed QP");
+assert.ok(fm24PhysicsP1.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m24_qp_12.pdf"),"9702/12/F/M/24 uses chapter-level tags and exact direct QP source");
+
+
+/* 2024 February/March Maths P1 and Mechanics P4 question-level reviews. */
+const fm24MathsP1Expected=[
+ ["1.7"],["1.2","1.5"],["1.8"],["1.5"],["1.7"],["1.6"],
+ ["1.1","1.2"],["1.6"],["1.2"],["1.3","1.4"],["1.7","1.8"]
+];
+const fm24MathsP1=map.filter(r=>r.subject==="maths"&&r.paperId==="p1"&&r.code==="9709"&&r.year==="24"&&r.session==="m"&&r.component==="12").sort((a,b)=>Number(a.question)-Number(b.question));
+assert.equal(fm24MathsP1.length,11,"9709/12/F/M/24 has all eleven questions mapped");
+assert.deepEqual(fm24MathsP1.map(r=>Number(r.question)),Array.from({length:11},(_,i)=>i+1),"9709/12/F/M/24 question numbering is complete and sequential");
+assert.deepEqual(fm24MathsP1.map(r=>r.topicIds.map(id=>id.split("-").at(-1))),fm24MathsP1Expected,"9709/12/F/M/24 topic assignments match the reviewed QP/MS");
+assert.ok(fm24MathsP1.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m24_qp_12.pdf"),"9709/12/F/M/24 uses topic-level tags and exact direct QP source");
+
+const fm24MathsP4Expected=[
+ ["4.2"],["4.2"],["4.1","4.4","4.5"],["4.1"],["4.2"],["4.4","4.5"],["4.1","4.2","4.3","4.4"]
+];
+const fm24MathsP4=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.code==="9709"&&r.year==="24"&&r.session==="m"&&r.component==="42").sort((a,b)=>Number(a.question)-Number(b.question));
+assert.equal(fm24MathsP4.length,7,"9709/42/F/M/24 has all seven questions mapped");
+assert.deepEqual(fm24MathsP4.map(r=>Number(r.question)),Array.from({length:7},(_,i)=>i+1),"9709/42/F/M/24 question numbering is complete and sequential");
+assert.deepEqual(fm24MathsP4.map(r=>r.topicIds.map(id=>id.split("-").at(-1))),fm24MathsP4Expected,"9709/42/F/M/24 topic assignments match the reviewed QP/MS");
+assert.ok(fm24MathsP4.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m24_qp_42.pdf"),"9709/42/F/M/24 uses topic-level tags and exact direct QP source");
+
+/* 2024 F/M Physics P3 /33: practical skill coverage checked against both tasks and MS. */
+const fm24PhysicsP3Q1=["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"];
+const fm24PhysicsP3Q2=["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"];
+const fm24PhysicsP3=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.code==="9702"&&r.year==="24"&&r.session==="m"&&r.component==="33").sort((a,b)=>Number(a.question)-Number(b.question));
+assert.equal(fm24PhysicsP3.length,2,"9702/33/F/M/24 has both practical tasks mapped");
+assert.deepEqual(fm24PhysicsP3.map(r=>Number(r.question)),[1,2],"9702/33/F/M/24 task numbering is complete");
+assert.deepEqual(fm24PhysicsP3.map(r=>r.topicIds),[fm24PhysicsP3Q1,fm24PhysicsP3Q2],"9702/33/F/M/24 practical-skill assignments match the reviewed tasks and MS");
+assert.ok(fm24PhysicsP3.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m24_qp_33.pdf"),"9702/33/F/M/24 uses practical-skill tags and exact direct QP source");
+
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");

@@ -4141,3 +4141,13 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Added exact ordered practical-skill assertions for both tasks in all five variants, complete task numbering, mapping level and exact direct QP source.
 - Full task-by-task notes and all five Cambridge QP/MS source pairs: `question-vault/2023-question-level-verification.md`.
 - **2023 question-level review is now closed at 39/39 components**: F/M 5/5, M/J 17/17, O/N 17/17. External inventory remains 39 components / 480 mapped references. Next chronological year for question-level review: 2024.
+
+
+## F/M 2024 AS question-level review — 7 December 2026
+
+- Completed the five F/M/24 Maths/Physics components: 9709/12 (11 questions), 9709/42 (7), 9702/12 (40 MCQs), 9702/22 (8 structured questions), and 9702/33 (2 practical tasks) = **68/68 references**.
+- Corrected Physics P1 /12 Q34 to chapter 9; expanded Q35 to chapters 9+10. Corrected Physics P2 /22 Q1 to chapters 1+5 and Q7 to chapters 9+10.
+- Maths P1/P4 topic tags and Physics P3 /33 practical-skill tags were checked and retained.
+- Added exact regression assertions for all five components, full sequential question/task coverage, classification levels and direct QP sources.
+- Full mapping, rationale and Cambridge QP/MS pairs: `question-vault/2024-question-level-verification.md`.
+- 2024 F/M question-level status: **5/5 components, 68/68 references**. M/J and O/N question-level reviews remain. Full external inventory remains 39 components / 475 references.
