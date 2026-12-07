@@ -1796,6 +1796,7 @@ for(const [component,expected] of Object.entries(mj22PhysicsP1Specs)){
 }
 
 const mj22PhysicsP2Specs={
+ "21":[[2,3],[4],[4,5],[6],[7,8],[9,10],[11]],
  "22":[[1],[4],[2],[3],[8],[9,10],[11]],
  "23":[[1],[2,5],[2,3],[5,9],[7],[9,10],[11]]
 };
