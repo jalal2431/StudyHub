@@ -4337,3 +4337,14 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Added exact ordered topic-array assertions for all 10 questions, sequential numbering, topic-level classification and exact direct QP source.
 - Full question-by-question mapping and QP/MS links: `question-vault/2025-question-level-verification.md`.
 - 2025 progress: **6/51 components and 78/609 references**. F/M remains 5/5 components and 67/67 references. M/J is 1/17 components and 11 references.
+
+
+## M/J 2025 Maths P1 /12 and /13 review — 8 December 2026
+
+- Reviewed all 11 questions in 9709/12/M/J/25 and all 11 in 9709/13/M/J/25 against their Cambridge QPs and published MS.
+- Corrected /12 Q2 to 1.1+1.3 (quadratics and curve/line coordinate geometry).
+- Corrected /13 Q7 to 1.7+1.8 (differentiate to determine decreasing intervals; integrate to recover the curve) and Q10 to 1.2+1.7 (transformations plus stationary-point calculus).
+- Retained the other assignments after review. /12 Q6 remains 1.8 based on the printed integration/area question; the published MS notes that all candidates received full marks due to a series-specific issue and the MS was not used by examiners.
+- Added exact ordered topic-array assertions for all 22 questions, sequential numbering, topic-level classification and exact direct QP sources.
+- Full question-by-question mappings and source pairs: `question-vault/2025-question-level-verification.md`.
+- 2025 progress: **8/51 components and 99/609 references**. F/M is 5/5 and 67/67; M/J is 3/17 and 32 references.
