@@ -4328,3 +4328,12 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Added exact ordered practical-skill assertions for both tasks, complete Q1/Q2 numbering, skill-level classification and exact direct QP source.
 - Full question-by-question skill coverage and QP/MS links: `question-vault/2025-question-level-verification.md`.
 - F/M 2025 is now **5/5 components and 67/67 references**. Overall 2025 progress is **5/51 components and 67/609 references**. The F/M session is closed; next batch is M/J 2025.
+
+
+## M/J 2025 Maths P1 /11 review — 8 December 2026
+
+- Reviewed all 10 questions in 9709/11/M/J/25 against the Cambridge QP and matching published MS.
+- Checked and retained all current topic assignments: Q1 1.5; Q2 1.7+1.8; Q3 1.6; Q4 1.8; Q5 1.6; Q6 1.1+1.3; Q7 1.7; Q8 1.3; Q9 1.4; Q10 1.2.
+- Added exact ordered topic-array assertions for all 10 questions, sequential numbering, topic-level classification and exact direct QP source.
+- Full question-by-question mapping and QP/MS links: `question-vault/2025-question-level-verification.md`.
+- 2025 progress: **6/51 components and 78/609 references**. F/M remains 5/5 components and 67/67 references. M/J is 1/17 components and 11 references.
