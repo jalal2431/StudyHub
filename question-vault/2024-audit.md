@@ -245,3 +245,10 @@ All three O/N 2024 Maths P4 variants are now complete: **22/22 questions**. 2024
 ## Reconciled 2024 question-level checkpoint — after PR #130
 
 The merged work now totals **34/39 components and 465/475 references**. O/N 2024 progress is 12/17 components and 194/204 references: Physics P1/P2, Maths P1/P4 all variants reviewed. The remaining five O/N Physics P3 variants (/31,/33,/34,/35,/36) account for the remaining 10 references.
+
+
+## O/N 2024 Physics P3 question-level closure — 7 December 2026
+
+Completed Q1 and Q2 for all five released components (/31,/33,/34,/35,/36): **10/10 practical-question references**. The existing practical-skill topic arrays were checked against each QP and matching published MS and retained. Exact regression assertions now verify both question skill arrays, numbering, topic-level mappings and direct QP URLs for all five components. See [2024 question-level verification](2024-question-level-verification.md).
+
+This closes the full 2024 requested AS Maths/Physics question-level inventory: **39/39 components and 475/475 references**. O/N 2024 is 17/17 components and 204/204 references.
