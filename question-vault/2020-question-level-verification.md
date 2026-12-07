@@ -154,3 +154,22 @@ The printed QPs and matching MS documents for all three O/N/20 Mechanics variant
 | 9709/43 | 1 | 4.2, 4.4 | 4.2 | Vertical projection to maximum height is kinematics only |
 
 All other Mechanics question tags across 41, 42 and 43 were checked and retained. The exact expected question-topic arrays are updated in the regression suite. The O/N/20 Maths P4 question-level pass is complete; the remaining O/N components are the three Physics P1, three Physics P2 and five Physics P3 variants.
+
+
+## October/November 2020 Physics P1 — question-level corrections
+
+The three printed O/N/20 MCQ papers (9702/11, /12 and /13) and matching MS PDFs were reviewed. All three papers have 40 questions and the mark schemes confirm the matching component codes and 40-mark totals. The review found the following classification corrections:
+
+| Component | Question(s) | Previous mapping | Correct mapping | Basis |
+|---|---:|---|---|---|
+| 9702/11 | 32–34 | Chapter 10 | Chapter 9 | Drift current, potential difference and resistivity are Electricity, not D.C. circuits |
+| 9702/12 | 10 | Chapter 3 | Chapters 3, 5 | Non-elastic collision requires momentum and kinetic-energy comparison |
+| 9702/12 | 24 | Chapter 7 | Chapters 7, 8 | Resonance in the air column involves sound waves and stationary-wave superposition |
+| 9702/12 | 33 | Chapter 10 | Chapter 9 | Equivalent current from rotating charges |
+| 9702/12 | 34–35 | Chapter 10 | Chapters 9, 10 | Electrical power/I–V behaviour plus series-circuit context |
+| 9702/12 | 36 | Chapter 10 | Chapter 9 | E.m.f., internal resistance and terminal p.d. |
+| 9702/13 | 22 | Chapter 7 | Chapter 8 | Intensity ratio of two superposing waves |
+
+The existing 9702/12 Q2 mapping remains in Chapter 1: although the equation describes waves on a stretched wire, the question asks for exponents using dimensional analysis. Other reviewed assignments in this P1 batch were retained.
+
+The regression suite now asserts all 40 ordered chapter assignments for each of the three O/N/20 P1 variants, including the multi-chapter corrections above. No catalogue entries, paper URLs, question wording or mark-scheme content changed.
