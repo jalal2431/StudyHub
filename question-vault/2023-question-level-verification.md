@@ -182,3 +182,33 @@ The retained assignments in the other Mechanics questions were checked against t
 - [9709/43 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_qp_43.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_ms_43.pdf)
 
 M/J Maths P1/P4 is now complete at **6/6 components**. Together with the five F/M components and all eight M/J Physics P2/P3 components, 2023 question-level progress is **19/39** components. Only M/J Physics P1 (three components) and the October/November session (17 components) remain pending. The external inventory remains 39 components / 480 mapped references; question-level corrections do not change its component or reference counts.
+
+
+## May/June 2023 Physics Paper 1 — completed 3/3 variants
+
+All 120 MCQs across 9702/11, /12 and /13 were reviewed against the official Cambridge question papers. The current map was checked question by question, and exact ordered chapter-array tests now cover all 40 questions in each component.
+
+| Component | Questions | Outcome |
+|---|---:|---|
+| 9702/11 | 40 | Existing chapter assignments retained after review |
+| 9702/12 | 40 | Q32 corrected from D.C. circuits to Electricity: resistivity |
+| 9702/13 | 40 | Q17 corrected from Kinematics to Work, energy and power; Q31 and Q33 corrected from D.C. circuits to Electricity |
+
+### Correction rationale
+
+- **9702/12 Q32:** the item asks for the resistivity of copper from the resistance and geometry of parallel wire strands. The assessed concept is resistance/resistivity (Electricity, chapter 9), not circuit topology (D.C. circuits, chapter 10).
+- **9702/13 Q17:** the item asks for kinetic energy at the projectile's maximum height. Its primary assessed concept is kinetic energy (Work, energy and power, chapter 5), not Kinematics.
+- **9702/13 Q31:** the item asks for power dissipated by two parallel resistors. Its primary assessed concept is electrical power (Electricity, chapter 9).
+- **9702/13 Q33:** the item asks how current varies with the temperature-dependent resistance of a thermistor. Its primary assessed concept is resistance (Electricity, chapter 9).
+
+No other chapter assignments were changed. The /12 Q1 density item remains under Forces, density and pressure (chapter 4) in StudyHub. A secondary topic index labels it under Physical quantities and units (chapter 1); this is a taxonomy difference, not a missing question, and the official paper's density focus supports the StudyHub chapter-4 classification.
+
+### Official Cambridge source papers and matching mark schemes
+
+- [9702/11 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_11.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_ms_11.pdf)
+- [9702/12 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_12.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_ms_12.pdf)
+- [9702/13 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_13.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_ms_13.pdf)
+
+Secondary per-question topic cross-checks: [9702/11](https://revizona.com/a-level/physics-9702/past-papers/9702-11-m-j-23/), [9702/12](https://revizona.com/a-level/physics-9702/past-papers/9702-12-m-j-23/), and [9702/13](https://revizona.com/a-level/physics-9702/past-papers/9702-13-m-j-23/). The third-party topic index was used only as corroboration; Cambridge QPs/MS and the syllabus chapter definitions determine the final mapping.
+
+M/J Physics P1 is now complete at **3/3 variants**. The entire 2023 May/June session is now question-level reviewed at **17/17 components**: Maths P1/P4 (six), Physics P1/P2/P3 (eleven). Together with F/M (5/5), 2023 question-level progress is **22/39 components**. October/November 2023 (17 components) remains pending. The external inventory remains 39 components / 480 mapped references.

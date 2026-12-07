@@ -413,3 +413,8 @@ All five M/J Physics P3 variants (/31,/32,/33,/34,/35) have now been reviewed at
 ## 2023 May/June Maths P1/P4 question-level status — 7 December 2026
 
 All six M/J Maths components are now question-level reviewed: 9709/11,/12,/13 (33 P1 questions) and /41,/42,/43 (21 Mechanics questions). Corrected /12 Q4; Mechanics corrections are /41 Q1,Q2,Q7; /42 Q2,Q4,Q5,Q7; /43 Q1,Q2,Q4,Q6,Q7. Exact ordered topic-array assertions now cover all 54 questions and direct QP sources. See `question-vault/2023-question-level-verification.md`. Combined 2023 question-level progress is **19/39** components: F/M 5/5, M/J Physics P2 3/17, Physics P3 5/17, Maths P1/P4 6/17. Only M/J Physics P1 and all O/N components remain pending.
+
+
+## 2023 May/June Physics P1 question-level status — 7 December 2026
+
+All three M/J Physics P1 variants (/11,/12,/13) are now reviewed: **120 MCQs**. Corrected /12 Q32 to Electricity (resistivity); /13 Q17 to Work, energy and power and Q31/Q33 to Electricity. Exact ordered chapter-array assertions now cover all 120 questions, numbering, mapping level and direct QP source. See `question-vault/2023-question-level-verification.md`. The entire 2023 M/J session is now question-level complete at **17/17 components**. Combined 2023 progress is **22/39** components, including F/M 5/5; O/N 17/17 remains pending.

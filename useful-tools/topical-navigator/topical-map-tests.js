@@ -1995,4 +1995,23 @@ for(const [key,expected] of Object.entries(mj23MathsSpecs)){
  assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s23_qp_"+component+".pdf"),"9709/"+component+"/M/J/23 uses topic-level tags and its exact direct QP source");
 }
 
+
+
+/* 2023 May/June Physics P1 question-level review.
+ * All 120 MCQs were classified from the official Cambridge QPs, with matching MS
+ * and the independent Revizona subtopic inventory used as secondary cross-checks.
+ */
+const mj23PhysicsP1Specs={
+ "11":[1,1,1,1,2,2,3,3,3,3,4,4,4,4,4,5,5,6,6,7,7,7,7,7,8,8,8,8,8,9,9,9,9,10,10,10,10,11,11,11],
+ "12":[4,1,1,1,2,2,3,3,3,3,4,4,4,4,5,5,5,6,6,7,7,7,7,7,8,8,8,8,8,9,9,9,9,9,10,10,10,11,11,11],
+ "13":[1,1,1,1,2,2,3,3,3,3,4,4,4,4,5,5,5,6,6,7,7,7,7,7,8,8,8,8,8,9,9,9,9,10,10,10,10,11,11,11]
+};
+for(const [component,expected] of Object.entries(mj23PhysicsP1Specs)){
+ const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="23"&&r.session==="s"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,40,"9702/"+component+"/M/J/23 P1 has all 40 MCQs");
+ assert.deepEqual(rows.map(r=>Number(r.question)),Array.from({length:40},(_,i)=>i+1),"9702/"+component+"/M/J/23 P1 numbering is complete and sequential");
+ assert.deepEqual(rows.map(r=>Number(r.chapterIds[0].split("-").at(-1))),expected,"9702/"+component+"/M/J/23 P1 chapter classifications match the question-level review");
+ assert.ok(rows.every(r=>r.chapterIds.length===1&&r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s23_qp_"+component+".pdf"),"9702/"+component+"/M/J/23 P1 uses one reviewed chapter tag and its exact direct QP source");
+}
+
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
