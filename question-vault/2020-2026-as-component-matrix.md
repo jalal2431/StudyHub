@@ -590,3 +590,8 @@ The 9702/33/M/J/25 QP asks candidates to measure, repeat and compare results usi
 ## M/J 2025 Physics P3 /35 Q2 regression fixture correction — 8 December 2026
 
 The 9702/35/M/J/25 QP/MS confirms that Q2 includes practical skill 1.4: candidates estimate uncertainty in y and compare two calculated k values against the stated 20% uncertainty. Q2 also includes 3.4 for limitations and improvements. The topical map already contained both skills; the stale test expectation and report summary now match it. No question mapping changed.
+
+
+## O/N 2025 Maths P1 completion
+
+All four O/N/25 Maths P1 variants (/11,/12,/13,/15) are reviewed: **43 questions**. Corrected /15 Q4 to include trigonometry (1.5) as well as circular measure (1.4), supported by the published MS's use of the sine area formula for the rhombus. Exact ordered assertions cover all questions. Overall 2025 question-level progress is **26/51 components and 315/609 references**; O/N is **4/23 components and 43/269 references**. See question-vault/2025-question-level-verification.md.
