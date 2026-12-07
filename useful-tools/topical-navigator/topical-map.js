@@ -32,10 +32,10 @@ add("2025","w","21","oct-nov",[[2,5],[1,3,4],[6,9],[7,8],[10],[11]],"https://pas
 // February/March 2025 Physics Paper 1, component 12 (40 questions).
 // Exact QP/MS covers checked; chapter assignments follow the printed question topics.
 addChapterTopics("25","m","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m25_qp_12.pdf",[
- [1],[1],[2,3],[2],[2],[3],[3],[3],[4],[4],
- [4],[1],[4],[5],[5],[5],[5],[5],[6],[6],
+ [5],[1],[2,3],[2],[2],[3],[3],[3],[4],[4],
+ [4],[1],[4],[5],[5],[5],[5],[2,5],[6],[6],
  [6],[7],[7],[7],[7],[7],[8],[8],[8],[9],
- [9],[10],[9],[10],[10],[10],[11],[11],[11],[11]
+ [9],[10],[9],[10],[10],[10],[11],[3,11],[11],[11]
 ]);
 
 // 2023 Physics Paper 2 — all seven available catalogue components.
