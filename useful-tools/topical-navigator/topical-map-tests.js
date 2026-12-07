@@ -1715,7 +1715,7 @@ for(const [component,expected] of Object.entries(mathsP4ON21ExactSpecs)){
 /* 2022 February/March question-level cross-checks: Maths P1/P4 and Physics P2. */
 const fm22MathsP1Expected=[
  ["9709-p1-1.8"],
- ["9709-p1-1.1","9709-p1-1.3"],
+ ["9709-p1-1.1"],
  ["9709-p1-1.6"],
  ["9709-p1-1.6"],
  ["9709-p1-1.1","9709-p1-1.2"],
