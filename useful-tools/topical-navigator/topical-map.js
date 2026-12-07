@@ -134,10 +134,10 @@ addChapterTopics("24","w","12","https://pastpapers.papacambridge.com/directories
  [8],[9],[10],[9],[10],[10],[10],[11],[11],[11]
 ]);
 addChapterTopics("24","w","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_13.pdf",[
- [1],[1],[1],[2],[4],[4],[2],[3],[3],[3],
- [3],[4],[4],[4],[4],[4],[5],[5],[6],[5],
+ [1],[1],[1],[2],[4],[4],[2,3],[3],[3],[3],
+ [3,5],[3],[4],[4],[4],[4],[5],[5],[5],[2,3,5],
  [6],[6],[6],[7],[7],[7],[7],[8],[8],[8],
- [9],[9],[10],[9],[10],[10],[10],[11],[11],[11]
+ [9],[9],[10],[10],[10],[10],[10],[11],[11],[11]
 ]);
 addTopics("physics","p3","9702","24","m","33","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m24_qp_33.pdf",[
  {question:1,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"]},
