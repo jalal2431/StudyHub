@@ -470,12 +470,85 @@
   "slug": "differentiation",
   "title": "Differentiation",
   "blurb": "Gradients, tangents, rates of change and stationary points.",
-  "built": false,
+  "built": true,
   "los": [
    "1.7.1 Understand the gradient as a limit and use dy/dx and f'(x)",
    "1.7.2 Differentiate powers of x, sums and multiples, and use the chain rule",
    "1.7.3 Apply differentiation to tangents, normals, increasing and decreasing functions and rates of change",
    "1.7.4 Locate and classify stationary points"
+  ],
+  "page": "differentiation.html",
+  "secs": [
+   [
+    "chord",
+    "From chords to the gradient (1.7.1)"
+   ],
+   [
+    "power",
+    "Differentiating powers of x (1.7.2)"
+   ],
+   [
+    "chain",
+    "The chain rule (1.7.2)"
+   ],
+   [
+    "tangent",
+    "Tangents and normals (1.7.3)"
+   ],
+   [
+    "incdec",
+    "Increasing and decreasing (1.7.3)"
+   ],
+   [
+    "rates",
+    "Rates and connected rates (1.7.3)"
+   ],
+   [
+    "stat",
+    "Stationary points (1.7.4)"
+   ],
+   [
+    "optim",
+    "Maximum and minimum problems (1.7.4)"
+   ],
+   [
+    "sketch",
+    "Stationary points and sketching (1.7.4)"
+   ],
+   [
+    "worked",
+    "Worked chain"
+   ],
+   [
+    "traps",
+    "Exam traps"
+   ],
+   [
+    "practice",
+    "Practice"
+   ],
+   [
+    "cheat",
+    "Cheat sheet"
+   ]
+  ],
+  "labs": [
+   "chord",
+   "rewrite",
+   "chaindec",
+   "tangent",
+   "incdec",
+   "rates",
+   "classify",
+   "optim",
+   "match",
+   "detective"
+  ],
+  "lomap": [
+   "chord",
+   "chain",
+   "tangent",
+   "stat"
   ]
  },
  {

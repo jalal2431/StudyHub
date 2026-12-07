@@ -1,0 +1,281 @@
+<section class="csec" id="intro">
+<h2>Before you start</h2>
+<p>Differentiation answers one question: <b>how fast is something changing?</b> A car's speed is how fast its position changes. The gradient of a curve is how fast \(y\) changes as \(x\) changes. Once you can find that rate as a formula, you can find the steepest point, the flattest point, the highest and lowest values, and the line that just touches a curve.</p>
+<div class="note"><b>What the syllabus asks for.</b> Four skills, numbered 1.7.1 to 1.7.4 on this site: understand the gradient of a curve as the limit of the gradients of chords, and use the notations \(\dfrac{dy}{dx}\), \(f'(x)\), \(\dfrac{d^2y}{dx^2}\) and \(f''(x)\); differentiate \(x^n\) for any rational \(n\), with sums, multiples and the chain rule; use differentiation for tangents, normals, increasing and decreasing functions and rates of change (including connected rates); and find stationary points, decide their nature and use them in sketching. <b>Not in this paper:</b> differentiating from first principles, points of inflexion, and the product, quotient and implicit rules (those are Paper 3). So every expression you meet here can be rewritten as a sum of powers or as a power of a bracket.</div>
+<p><b>You will need</b> indices (negative and fractional), expanding brackets, factorising quadratics and the equation of a line from Chapter 3. <b>Calculator:</b> a scientific calculator. It must not be used to differentiate; working must be shown. Non-exact answers go to 3 significant figures, and you should keep exact values (fractions, surds, \(\pi\)) until the last line.</p>
+<p class="trap"><b>Write the derivative line first.</b> In nearly every question the order is: rewrite, differentiate, <em>then</em> substitute. Writing \(\dfrac{dy}{dx}=\ldots\) as its own line earns the method mark even if a later number slips.</p>
+</section>
+
+<section class="csec" id="chord">
+<h2>1.7.1 From chords to the gradient</h2>
+<p>The gradient of a straight line is the same everywhere. A curve bends, so its steepness changes from point to point. To measure the steepness at one point, join that point to a second point on the curve, find the <b>gradient of the chord</b>, then slide the second point closer and closer.</p>
+<p>Take \(y=x^3\) at the point where \(x=2\) (so \(y=8\)). The second point has \(x=2+h\):</p>
+<p style="text-align:center">gradient of chord \(=\dfrac{(2+h)^3-8}{h}\)</p>
+<p style="text-align:center">\(=\dfrac{12h+6h^2+h^3}{h}=12+6h+h^2\).</p>
+<p>When \(h=1\) the chord gradient is 19. For \(h=0.1\) it is 12.61, and for \(h=0.01\) it is 12.0601. The numbers settle on <b>12</b> as \(h\) shrinks. That limiting value is the gradient of the curve at \(x=2\). We say the chord gradient <b>tends to</b> 12. You only need this idea informally; you are <em>not</em> asked to differentiate from first principles in the exam.</p>
+<div class="lab" data-tool="chord"><h3>Chord to tangent</h3>
+<p class="sub">Choose a curve and the point \(x_0\). Make the step size smaller and watch the second point close in on the first. The table shows what the chord gradient does for steps 1, 0.1, 0.01, 0.001. Try a negative step as well: the limit is the same from both sides.</p>
+<div class="ctl"><label for="ch-c">curve</label><select id="ch-c"><option value="sq">y = x²</option><option value="cu">y = x³</option><option value="q3">y = x² − 3x</option><option value="rc">y = 1/x</option></select></div>
+<div class="ctl"><label for="ch-x">point x₀</label><input id="ch-x" type="range" min="-3" max="3" step="0.5" value="2"><output id="ch-xo"></output></div>
+<div class="ctl"><label for="ch-k">step h = 10^(−k), k</label><input id="ch-k" type="range" min="0" max="3" step="0.1" value="0"><output id="ch-ko"></output></div>
+<div class="ctl"><label for="ch-s">side</label><select id="ch-s"><option value="1">forwards (h &gt; 0)</option><option value="-1">backwards (h &lt; 0)</option></select></div>
+<svg id="ch-svg" viewBox="0 0 440 260" role="img" aria-label="A curve with a chord and the tangent at one point"></svg>
+<div id="ch-out" class="outs" aria-live="polite"></div></div>
+<div class="ex"><div class="exh">Example 1: the limit for \(y=x^2\)</div>
+<p>At \(x=3\) the chord to \(x=3+h\) has gradient \(\dfrac{(3+h)^2-9}{h}=6+h\). As \(h\) gets smaller it tends to 6. For \(h=0.1\), \(0.01\), \(0.001\) the gradients are 6.1, 6.01, 6.001.</p></div>
+<h3>Notation</h3>
+<p>The gradient function is written \(\dfrac{dy}{dx}\) for \(y=\ldots\), or \(f'(x)\) for \(f(x)=\ldots\) They mean the same thing. Differentiating the gradient again gives the <b>second derivative</b>, \(\dfrac{d^2y}{dx^2}\) or \(f''(x)\), which measures how fast the gradient is changing. \(\dfrac{dy}{dx}\) is one symbol, not a fraction to cancel.</p>
+</section>
+
+<section class="csec" id="power">
+<h2>1.7.2 Differentiating powers of \(x\)</h2>
+<p>The result of all those chord limits is a simple rule. For any rational number \(n\):</p>
+<p style="text-align:center">if \(y=x^n\) then \(\dfrac{dy}{dx}=nx^{n-1}\): <b>multiply by the power, then reduce the power by one</b>.</p>
+<ul>
+<li>A constant multiple stays: \(y=kx^n\) gives \(knx^{n-1}\).</li>
+<li>Sums and differences are done term by term.</li>
+<li>A constant differentiates to 0 (\(x^0\) has power 0). A term \(kx\) gives \(k\).</li>
+</ul>
+<div class="ex"><div class="exh">Example 2: a polynomial</div>
+<p>\(y=4x^5-3x^2+7x-2\). Then \(\dfrac{dy}{dx}=20x^4-6x+7\).</p></div>
+<h3>Rewrite first</h3>
+<p>The rule works on <b>powers of \(x\)</b>, so every root and reciprocal must be rewritten as a power before you differentiate. There is no product or quotient rule in this paper, so you never differentiate a top and bottom separately.</p>
+<ul><li>\(\sqrt x=x^{1/2}\), \(\sqrt[3]{x}=x^{1/3}\), \(\dfrac1{x^n}=x^{-n}\), \(\dfrac1{\sqrt x}=x^{-1/2}\).</li>
+<li>Split a fraction over a single term: \(\dfrac{x^2+5}{x}=x+5x^{-1}\).</li>
+<li>Expand brackets: \((2x-1)(x+3)=2x^2+5x-3\).</li></ul>
+<div class="lab" data-tool="rewrite"><h3>Rewrite, then differentiate</h3>
+<p class="sub">Two steps for each expression: first choose the correct rewritten form, then choose the correct derivative. The tool tells you which step went wrong.</p>
+<div id="rw-q" class="note"></div>
+<p class="sub">Step 1: rewrite as a sum of powers</p><div id="rw-s1" class="optlist"></div>
+<p class="sub">Step 2: differentiate</p><div id="rw-s2" class="optlist"></div>
+<div class="row"><button class="btn g" id="rw-new" type="button">Next expression</button><span id="rw-score" class="tag" role="status"></span></div>
+<div id="rw-out" class="outs" aria-live="polite"></div></div>
+<div class="ex"><div class="exh">Example 3: roots and reciprocals</div>
+<p>\(y=\sqrt x+\dfrac6{x^2}=x^{1/2}+6x^{-2}\). Then \(\dfrac{dy}{dx}=\tfrac12x^{-1/2}-12x^{-3}=\dfrac1{2\sqrt x}-\dfrac{12}{x^3}\).</p></div>
+<div class="ex"><div class="exh">Example 4: split the fraction</div>
+<p>\(y=\dfrac{x^2+5}{x}=x+5x^{-1}\), so \(\dfrac{dy}{dx}=1-5x^{-2}=1-\dfrac5{x^2}\). At \(x=1\) the gradient is \(1-5=-4\).</p></div>
+<div class="ex"><div class="exh">Example 5: expand first</div>
+<p>\(y=(2x-1)(x+3)=2x^2+5x-3\), so \(\dfrac{dy}{dx}=4x+5\).</p></div>
+<div class="ex"><div class="exh">Example 6: a coefficient and a negative fractional power</div>
+<p>\(y=\dfrac3{2\sqrt x}=\tfrac32x^{-1/2}\). Then \(\dfrac{dy}{dx}=\tfrac32\times\left(-\tfrac12\right)x^{-3/2}=-\dfrac3{4x^{3/2}}\).</p>
+<p>Also \(y=\dfrac4{\sqrt[3]x}=4x^{-1/3}\) gives \(\dfrac{dy}{dx}=-\tfrac43x^{-4/3}\).</p></div>
+<div class="ex"><div class="exh">Example 7: the gradient at a point</div>
+<p>Find the gradient of \(y=x^3-6x^2+9x\) at \(x=2\). \(\dfrac{dy}{dx}=3x^2-12x+9\). At \(x=2\): \(12-24+9=-3\). The curve is going downhill there.</p></div>
+<p class="trap"><b>The classic slips.</b> Reducing the power the wrong way (\(\sqrt x\) gives \(\tfrac12x^{-1/2}\), not \(\tfrac12x^{1/2}\)); forgetting that \(-\tfrac12-1=-\tfrac32\); differentiating \(\dfrac{x^2+5}{x}\) as \(\dfrac{2x}{1}\).</p>
+</section>
+
+<section class="csec" id="chain">
+<h2>1.7.2 The chain rule</h2>
+<p>What about \(y=(3x+1)^5\)? You could expand it, but that is slow, and for \((2x-3)^{-2}\) impossible. Think of it as two steps: an <b>inner</b> function \(u=3x+1\) and an <b>outer</b> power \(y=u^5\). The chain rule says</p>
+<p style="text-align:center">\(\dfrac{dy}{dx}=\dfrac{dy}{du}\times\dfrac{du}{dx}\).</p>
+<p>In practice, for a power of a bracket: <b>differentiate the outside as if the bracket were a single letter, then multiply by the derivative of the inside.</b></p>
+<div class="ex"><div class="exh">Example 8: a linear bracket</div>
+<p>\(y=(3x+1)^5\). Outer: \(5(3x+1)^4\). Inner: \(3\). So \(\dfrac{dy}{dx}=15(3x+1)^4\).</p></div>
+<div class="ex"><div class="exh">Example 9: a quadratic inside</div>
+<p>\(y=(2x^2-3)^4\). Outer: \(4(2x^2-3)^3\). Inner: \(4x\). So \(\dfrac{dy}{dx}=16x(2x^2-3)^3\).</p></div>
+<div class="ex"><div class="exh">Example 10: a negative power</div>
+<p>\(y=\dfrac1{(2x-3)^2}=(2x-3)^{-2}\). \(\dfrac{dy}{dx}=-2(2x-3)^{-3}\times2=-4(2x-3)^{-3}=-\dfrac4{(2x-3)^3}\).</p></div>
+<div class="ex"><div class="exh">Example 11: a root of a bracket, with a coefficient</div>
+<p>\(y=\dfrac6{\sqrt{4x+1}}=6(4x+1)^{-1/2}\). \(\dfrac{dy}{dx}=6\times\left(-\tfrac12\right)(4x+1)^{-3/2}\times4=-12(4x+1)^{-3/2}\).</p></div>
+<div class="lab" data-tool="chaindec"><h3>Inner and outer</h3>
+<p class="sub">For each function, pick the inner function \(u\), then pick the derivative. The tool recomposes your inner function to check it, and tells you if the inner derivative was left out.</p>
+<div id="cd-q" class="note"></div>
+<p class="sub">Which part is the inner function \(u\)?</p><div id="cd-s1" class="optlist"></div>
+<p class="sub">Which is \(\dfrac{dy}{dx}\)?</p><div id="cd-s2" class="optlist"></div>
+<div class="row"><button class="btn g" id="cd-new" type="button">Next function</button><span id="cd-score" class="tag" role="status"></span></div>
+<div id="cd-out" class="outs" aria-live="polite"></div></div>
+<p class="trap"><b>The inner derivative is not optional.</b> It is the single most common lost mark in this chapter. \(\dfrac{d}{dx}(2x+5)^4\) is \(8(2x+5)^3\), not \(4(2x+5)^3\).</p>
+</section>
+
+<section class="csec" id="tangent">
+<h2>1.7.3 Tangents and normals</h2>
+<p>The <b>tangent</b> at a point touches the curve there and has the same gradient as the curve. The <b>normal</b> is perpendicular to the tangent at that point. Method, every time:</p>
+<ol><li>Find \(y\) at the given \(x\) (so you have a point).</li>
+<li>Differentiate and substitute \(x\): this is the tangent gradient \(m\).</li>
+<li>Tangent: \(y-y_1=m(x-x_1)\). Normal gradient \(=-\dfrac1m\), then \(y-y_1=-\dfrac1m(x-x_1)\).</li></ol>
+<p>If \(m=0\) the normal is vertical (\(x=x_1\)). If \(m\) is a fraction, flip it and change the sign.</p>
+<div class="ex"><div class="exh">Example 12: tangent and normal</div>
+<p>Curve \(y=x^3-2x+1\) at \(x=2\). Then \(y=5\) and \(\dfrac{dy}{dx}=3x^2-2=10\). Tangent: \(y-5=10(x-2)\), that is \(y=10x-15\). Normal gradient \(-\dfrac1{10}\): \(y-5=-\tfrac1{10}(x-2)\), that is \(x+10y-52=0\). (Check: \(2+50=52\).)</p></div>
+<div class="ex"><div class="exh">Example 13: with the chain rule</div>
+<p>Curve \(y=(2x-1)^3\) at \(x=1\). \(y=1\). \(\dfrac{dy}{dx}=6(2x-1)^2=6\). Tangent \(y=6x-5\). Normal \(y-1=-\tfrac16(x-1)\), that is \(x+6y-7=0\).</p></div>
+<div class="ex"><div class="exh">Example 14: a triangle with the axes</div>
+<p>Curve \(y=x^2-4x+5\) at \(x=3\): \(y=2\), gradient \(2x-4=2\). Tangent \(y=2x-4\), meeting the axes at \((2,0)\) and \((0,-4)\). The triangle with the origin has area \(\tfrac12\times2\times4=4\).</p></div>
+<div class="ex"><div class="exh">Example 15: where is the gradient 9?</div>
+<p>\(y=x^3-3x^2\) has \(\dfrac{dy}{dx}=3x^2-6x\). Setting this to 9: \(x^2-2x-3=0\), so \((x-3)(x+1)=0\). The points are \((3,0)\) and \((-1,-4)\).</p></div>
+<div class="ex"><div class="exh">Example 16: a normal that meets the axis</div>
+<p>Curve \(y=\sqrt x\) at \(x=4\): \(y=2\), \(\dfrac{dy}{dx}=\dfrac1{2\sqrt x}=\tfrac14\). Normal gradient \(-4\): \(y-2=-4(x-4)\), so \(y=-4x+18\). It meets the \(x\)-axis where \(x=\dfrac{18}4=4.5\).</p></div>
+<div class="lab" data-tool="tangent"><h3>Tangent and normal builder</h3>
+<p class="sub">Choose a curve and a point. The tool gives both lines in exact form. For a cubic it also finds where the tangent meets the curve again: a tangent can cut the curve somewhere else, so a tangent is not just "a line that touches at one point". The two axes use different scales, so the normal will not look perpendicular.</p>
+<div class="ctl"><label for="tn-c">curve</label><select id="tn-c"><option value="cu1">y = x³ − 2x + 1</option><option value="cu2">y = x³ − 3x²</option><option value="sq">y = x² − 4x + 5</option><option value="rc">y = 1/x</option><option value="sr">y = √x</option></select></div>
+<div class="ctl"><label for="tn-a">x-coordinate</label><input id="tn-a" type="range" min="-3" max="4" step="1" value="2"><output id="tn-ao"></output></div>
+<svg id="tn-svg" viewBox="0 0 440 260" role="img" aria-label="A curve with its tangent and normal at a point"></svg>
+<div id="tn-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="incdec">
+<h2>1.7.3 Increasing and decreasing functions</h2>
+<p>A function is <b>increasing</b> on an interval where \(f'(x)\ge0\) (more precisely \(f'(x)&gt;0\) except possibly at isolated points), and <b>decreasing</b> where \(f'(x)\le0\). To find the intervals: differentiate, solve \(f'(x)=0\), then sketch \(f'\) or test a value in each region. This is just a quadratic inequality from Chapter 1.</p>
+<div class="ex"><div class="exh">Example 17: find the intervals</div>
+<p>\(f(x)=x^3-3x^2-9x+2\). \(f'(x)=3x^2-6x-9=3(x-3)(x+1)\). This is positive when \(x&lt;-1\) or \(x&gt;3\): increasing there. It is negative for \(-1&lt;x&lt;3\): decreasing.</p></div>
+<div class="ex"><div class="exh">Example 18: always increasing</div>
+<p>\(f(x)=x^3+3x+1\) has \(f'(x)=3x^2+3\). Since \(3x^2\ge0\), \(f'(x)\ge3&gt;0\) for every \(x\), so \(f\) is increasing everywhere. For "show that", argue this way, with the reason in words.</p></div>
+<div class="ex"><div class="exh">Example 19: for what values of \(k\)?</div>
+<p>\(f(x)=x^3+kx^2+3x\) has \(f'(x)=3x^2+2kx+3\). For \(f\) to be increasing for all \(x\), we need \(f'(x)\ge0\) always, so the discriminant \(4k^2-36\le0\), giving \(-3\le k\le3\).</p></div>
+<div class="lab" data-tool="incdec"><h3>Increasing or decreasing?</h3>
+<p class="sub">Pick a function. The strip under the graph shows the sign of \(f'\) (green where increasing, red where decreasing). Choose an interval, and the tool tells you whether \(f\) is increasing, decreasing or neither on all of it.</p>
+<div class="ctl"><label for="id-c">function</label><select id="id-c"><option value="a">x³ − 3x² − 9x + 2</option><option value="b">x³ + 3x + 1</option><option value="c">12x − x³</option><option value="d">x⁴ − 4x³</option></select></div>
+<div class="ctl"><label for="id-l">from x =</label><input id="id-l" type="range" min="-4" max="5" step="0.5" value="-4"><output id="id-lo"></output></div>
+<div class="ctl"><label for="id-r">to x =</label><input id="id-r" type="range" min="-4" max="5" step="0.5" value="5"><output id="id-ro"></output></div>
+<svg id="id-svg" viewBox="0 0 440 240" role="img" aria-label="A function with a strip showing where it is increasing or decreasing"></svg>
+<div id="id-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="rates">
+<h2>1.7.3 Rates of change and connected rates</h2>
+<p>\(\dfrac{dy}{dx}\) is the rate at which \(y\) changes with \(x\). If both change with time \(t\), the chain rule links the rates:</p>
+<p style="text-align:center">\(\dfrac{dy}{dt}=\dfrac{dy}{dx}\times\dfrac{dx}{dt}\).</p>
+<p>A <b>connected rates</b> problem gives one rate (say \(\dfrac{dV}{dt}\)) and asks for another (say \(\dfrac{dr}{dt}\)). Five steps, always in this order:</p>
+<ol><li>Name the variables, with units.</li>
+<li>Write the relationship between the two quantities as a formula (here, \(V\) in terms of \(r\)).</li>
+<li>Differentiate that formula with respect to <b>its own variable</b> (\(\dfrac{dV}{dr}\)).</li>
+<li>Build the chain: \(\dfrac{dr}{dt}=\dfrac{dV}{dt}\div\dfrac{dV}{dr}\). <b>Now</b> substitute the given value.</li>
+<li>State the answer with units, and say whether it is increasing (positive) or decreasing (negative).</li></ol>
+<div class="ex"><div class="exh">Example 20: area of a circle</div>
+<p>\(A=\pi r^2\), so \(\dfrac{dA}{dr}=2\pi r\). The radius grows at 0.2 cm/s. When \(r=5\): \(\dfrac{dA}{dt}=2\pi(5)(0.2)=2\pi=6.28\) cm\(^2\)/s.</p></div>
+<div class="ex"><div class="exh">Example 21: a sphere</div>
+<p>\(V=\tfrac43\pi r^3\), \(\dfrac{dV}{dr}=4\pi r^2\). Volume increases at 36 cm\(^3\)/s. When \(r=3\), \(\dfrac{dr}{dt}=\dfrac{36}{4\pi(9)}=\dfrac1\pi=0.318\) cm/s.</p></div>
+<div class="ex"><div class="exh">Example 22: a cone of water</div>
+<p>Water fills a cone in which the radius at depth \(h\) is also \(h\), so \(V=\tfrac13\pi h^3\) and \(\dfrac{dV}{dh}=\pi h^2\). If \(\dfrac{dV}{dt}=12\pi\), at \(h=6\) we get \(\dfrac{dh}{dt}=\dfrac{12\pi}{36\pi}=\dfrac13\) cm/s.</p></div>
+<div class="ex"><div class="exh">Example 23: a point moving on a curve</div>
+<p>A point moves on \(y=x^2+3x\) with \(\dfrac{dx}{dt}=0.5\). Then \(\dfrac{dy}{dt}=(2x+3)\times0.5\). At \(x=2\), \(\dfrac{dy}{dt}=7\times0.5=3.5\).</p></div>
+<div class="lab" data-tool="rates"><h3>Connected rates</h3>
+<p class="sub">Pick a situation, the given rate and the current size. The tool follows the five steps and gives the answer. Check what the sign tells you.</p>
+<div class="ctl"><label for="rt-s">situation</label><select id="rt-s"><option value="sph">sphere: dV/dt given, find dr/dt</option><option value="cir">circle: dr/dt given, find dA/dt</option><option value="con">cone (r = h): dV/dt given, find dh/dt</option><option value="cub">cube: dx/dt given, find dV/dt</option></select></div>
+<div class="ctl"><label for="rt-r">current size</label><input id="rt-r" type="range" min="1" max="10" step="1" value="3"><output id="rt-ro"></output></div>
+<div class="ctl"><label for="rt-d">given rate</label><input id="rt-d" type="range" min="-8" max="8" step="1" value="4"><output id="rt-do"></output></div>
+<div id="rt-out" class="outs" aria-live="polite"></div></div>
+<p class="trap"><b>Do not substitute too early.</b> Putting \(r=3\) into \(V=\tfrac43\pi r^3\) first gives a number, and a number has no derivative. Differentiate the formula first.</p>
+</section>
+
+<section class="csec" id="stat">
+<h2>1.7.4 Stationary points</h2>
+<p>A <b>stationary point</b> is where the gradient is zero: \(\dfrac{dy}{dx}=0\). Set the <em>derivative</em> (not the original function) equal to zero and solve, then substitute back into the original to get \(y\). Always give both coordinates.</p>
+<p><b>Nature of a stationary point.</b> Two reliable tests:</p>
+<ul><li><b>Second derivative.</b> If \(\dfrac{d^2y}{dx^2}&gt;0\) it is a minimum (smiling). If \(\dfrac{d^2y}{dx^2}&lt;0\) it is a maximum (frowning). If it equals 0, <b>the test tells you nothing</b>.</li>
+<li><b>Sign of the gradient either side.</b> Negative then positive: minimum. Positive then negative: maximum. The same sign on both sides: not a turning point.</li></ul>
+<p>If a question says "use the second derivative", use it. If \(f''=0\), fall back to the sign test: \(x^4\) has a minimum at 0 although \(f''(0)=0\), while \(x^3\) has \(f'(0)=0\) and no turning point at all. Write the conclusion in words ("minimum") and show the value or sign that justifies it.</p>
+<div class="ex"><div class="exh">Example 24: a cubic</div>
+<p>\(y=x^3-6x^2+9x+1\). \(\dfrac{dy}{dx}=3x^2-12x+9=3(x-1)(x-3)\), so \(x=1\) or \(3\). \(y(1)=5\), \(y(3)=1\). \(\dfrac{d^2y}{dx^2}=6x-12\): at \(x=1\) it is \(-6&lt;0\), a maximum at \((1,5)\); at \(x=3\) it is \(6&gt;0\), a minimum at \((3,1)\).</p></div>
+<div class="ex"><div class="exh">Example 25: with a negative power</div>
+<p>\(y=x+\dfrac4x\) for \(x&gt;0\). \(\dfrac{dy}{dx}=1-4x^{-2}=0\) gives \(x^2=4\), so \(x=2\) (the root \(-2\) is excluded by \(x&gt;0\)). \(y=4\). \(\dfrac{d^2y}{dx^2}=8x^{-3}=1&gt;0\): minimum at \((2,4)\).</p></div>
+<div class="ex"><div class="exh">Example 26: when \(f''=0\)</div>
+<p>For \(y=x^4\): \(\dfrac{dy}{dx}=4x^3\) is negative for \(x&lt;0\) and positive for \(x&gt;0\), so \((0,0)\) is a minimum, although \(\dfrac{d^2y}{dx^2}=12x^2=0\). For \(y=x^3\): \(\dfrac{dy}{dx}=3x^2\ge0\) both sides, so no turning point.</p></div>
+<div class="ex"><div class="exh">Example 27: finding an unknown</div>
+<p>\(y=x^3+ax^2+9x\) has a stationary point at \(x=1\). \(\dfrac{dy}{dx}=3x^2+2ax+9\) equals 0 at \(x=1\): \(12+2a=0\), so \(a=-6\). (Then the other stationary point is at \(x=3\).)</p></div>
+<div class="lab" data-tool="classify"><h3>Classify the stationary points</h3>
+<p class="sub">For each stationary point choose maximum, minimum or neither. The tool shows \(f''\) at the point and, when \(f''=0\), the sign of \(f'\) either side. It includes quartics and cubes where \(f''=0\).</p>
+<div id="cl-f" class="note"></div>
+<div id="cl-opts"></div>
+<div class="row"><button class="btn g" id="cl-new" type="button">Next function</button><span id="cl-score" class="tag" role="status"></span></div>
+<div id="cl-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="optim">
+<h2>1.7.4 Maximum and minimum problems</h2>
+<p>Real optimisation problems have two variables joined by a condition. Plan:</p>
+<ol><li>Write the quantity to optimise (volume, area, cost).</li>
+<li>Use the condition to eliminate one variable, so you have a function of one variable.</li>
+<li>Differentiate, set to 0, solve. Reject any value outside the allowed range.</li>
+<li>Prove it is a max or min (second derivative), and answer the question that was asked (the value, not just \(x\)).</li></ol>
+<div class="ex"><div class="exh">Example 28: an open box</div>
+<p>An open box is made from a 12 cm square sheet by cutting a square of side \(x\) from each corner and folding. \(V=x(12-2x)^2=4x^3-48x^2+144x\), for \(0&lt;x&lt;6\). \(\dfrac{dV}{dx}=12x^2-96x+144=12(x-2)(x-6)\), so \(x=2\) (as \(x&lt;6\)). \(V=2\times8^2=128\) cm\(^3\). \(\dfrac{d^2V}{dx^2}=24x-96=-48&lt;0\): maximum.</p></div>
+<div class="ex"><div class="exh">Example 29: a minimum surface area</div>
+<p>A closed box with a square base of side \(x\) cm has volume 1000 cm\(^3\), so its height is \(\dfrac{1000}{x^2}\). Surface area \(A=2x^2+4x\times\dfrac{1000}{x^2}=2x^2+\dfrac{4000}{x}\). \(\dfrac{dA}{dx}=4x-\dfrac{4000}{x^2}=0\) gives \(x^3=1000\), so \(x=10\), \(A=200+400=600\). \(\dfrac{d^2A}{dx^2}=4+\dfrac{8000}{x^3}=12&gt;0\): minimum.</p></div>
+<div class="lab" data-tool="optim"><h3>Optimisation explorer</h3>
+<p class="sub">Choose a problem. Drag \(x\) and watch the quantity and the sign of its derivative. Then reveal the optimum and compare it with your best guess.</p>
+<div class="ctl"><label for="op-s">problem</label><select id="op-s"><option value="box">open box (maximise V)</option><option value="tank">closed box (minimise A)</option><option value="fence">fence by a wall (max area)</option></select></div>
+<div class="ctl"><label for="op-p">size parameter</label><input id="op-p" type="range" min="6" max="30" step="6" value="12"><output id="op-po"></output></div>
+<div class="ctl"><label for="op-x">x</label><input id="op-x" type="range" min="0" max="1" step="0.001" value="0.3"><output id="op-xo"></output></div>
+<svg id="op-svg" viewBox="0 0 440 240" role="img" aria-label="Graph of the quantity being optimised against x"></svg>
+<div class="row"><button class="btn g" id="op-rev" type="button">Reveal the optimum</button></div>
+<div id="op-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="sketch">
+<h2>1.7.4 Stationary points and sketching</h2>
+<p>A sketch needs only a few things: where the curve crosses the axes, where it turns, and what it does for large \(|x|\). Stationary points supply the turning points.</p>
+<div class="ex"><div class="exh">Example 30: sketch \(y=x^3-3x^2\)</div>
+<p>Crossings: \(x^2(x-3)=0\), so \(x=0\) (touching, a turning point) and \(x=3\). \(\dfrac{dy}{dx}=3x^2-6x=3x(x-2)\), so stationary at \(x=0\) and \(x=2\). \(y(0)=0\) and \(y(2)=-4\). \(\dfrac{d^2y}{dx^2}=6x-6\): \(-6\) at \(x=0\) (maximum at \((0,0)\)) and \(6\) at \(x=2\) (minimum at \((2,-4)\)). For large positive \(x\), \(y\to+\infty\); for large negative \(x\), \(y\to-\infty\). Join up: rising to \((0,0)\), falling to \((2,-4)\), rising through \((3,0)\).</p></div>
+<h3>Reading \(f\) and \(f'\) together</h3>
+<ul><li>\(f'\) above the axis: \(f\) rising. \(f'\) below the axis: \(f\) falling.</li>
+<li>\(f'\) crosses the axis: \(f\) has a turning point. \(f'\) touches but does not cross: \(f\) flattens but keeps going (like \(x^3\) at 0).</li>
+<li>\(f'\) does <em>not</em> usually look like \(f\). The derivative of a cubic is a parabola.</li></ul>
+<div class="lab" data-tool="match"><h3>Which graph is \(f'\)?</h3>
+<p class="sub">The top graph is \(f\). Choose which of the four graphs below is its derivative \(f'\). Think about where \(f\) rises, falls and flattens.</p>
+<div id="mt-f"></div>
+<div id="mt-opts" class="optlist"></div>
+<div class="row"><button class="btn g" id="mt-new" type="button">New function</button><span id="mt-score" class="tag" role="status"></span></div>
+<div id="mt-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="worked">
+<h2>Worked chain</h2>
+<div class="ex"><div class="exh">Example 31: one curve, five questions</div>
+<p>A curve has equation \(y=x^2+\dfrac{16}{x}\) for \(x&gt;0\).</p>
+<p>(a) \(\dfrac{dy}{dx}=2x-16x^{-2}\).</p>
+<p>(b) Stationary point: \(2x=\dfrac{16}{x^2}\), so \(x^3=8\), \(x=2\), \(y=4+8=12\). The point is \((2,12)\).</p>
+<p>(c) \(\dfrac{d^2y}{dx^2}=2+32x^{-3}=2+4=6&gt;0\): a minimum.</p>
+<p>(d) At \(x=1\): \(y=17\), \(\dfrac{dy}{dx}=2-16=-14\). Tangent: \(y-17=-14(x-1)\), so \(y=-14x+31\). Normal gradient \(\dfrac1{14}\): \(y-17=\tfrac1{14}(x-1)\), so \(x-14y+237=0\).</p>
+<p>(e) \(y\) is increasing when \(\dfrac{dy}{dx}&gt;0\), that is \(2x&gt;\dfrac{16}{x^2}\), so \(x^3&gt;8\) and \(x&gt;2\). It is decreasing for \(0&lt;x&lt;2\).</p></div>
+</section>
+
+<section class="csec" id="traps">
+<h2>Exam traps</h2>
+<ul class="traps">
+<li><b>Chain rule: the inner derivative.</b> \(\dfrac{d}{dx}(3x+1)^5=15(3x+1)^4\), not \(5(3x+1)^4\).</li>
+<li><b>Not rewriting.</b> Roots and reciprocals must become powers before you differentiate. Split \(\dfrac{x^2+5}{x}\) first.</li>
+<li><b>Power goes down.</b> \(\sqrt x\) gives \(\tfrac12x^{-1/2}\); \(x^{-2}\) gives \(-2x^{-3}\).</li>
+<li><b>Setting the wrong thing to zero.</b> Stationary points need \(\dfrac{dy}{dx}=0\), not \(y=0\).</li>
+<li><b>Stopping before \(y\).</b> "Find the coordinates" needs both. Substitute into the <em>original</em> equation.</li>
+<li><b>Losing a root.</b> \(3x^2-12x=0\) factorises to \(3x(x-4)\): the root \(x=0\) counts. Never divide both sides by \(x\), and never use the quadratic formula on a two-term quadratic if it makes you drop a root. \(x^2=4\) gives \(\pm2\); reject one only if the question's range excludes it, and say why.</li>
+<li><b>Normal gradient.</b> Flip <em>and</em> change sign. A horizontal tangent gives a vertical normal, \(x=\) constant.</li>
+<li><b>\(f''=0\).</b> The second-derivative test is silent. Use the sign of \(f'\) either side.</li>
+<li><b>Connected rates.</b> Differentiate the formula before putting in the numbers. Then divide or multiply correctly: \(\dfrac{dr}{dt}=\dfrac{dV}{dt}\div\dfrac{dV}{dr}\).</li>
+<li><b>"Show that".</b> Derive the result; do not check it by substituting the given answer. "Hence" means use the earlier part.</li>
+<li><b>Rounding.</b> Keep exact values until the last line, then 3 significant figures.</li>
+</ul>
+<div class="lab" data-tool="detective"><h3>Spot the mistake</h3>
+<p class="sub">Each solution has exactly one slip. Choose what went wrong, then see the corrected answer.</p>
+<div id="dt-case" class="note"></div>
+<div id="dt-opts" class="optlist"></div>
+<div class="row"><button class="btn g" id="dt-next" type="button">Next case</button><span id="dt-score" class="tag" role="status"></span></div>
+<div id="dt-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="practice">
+<h2>Practice</h2>
+<h3>Quick checks (multiple choice)</h3>
+<p class="sub">Choose an answer to see whether it is right. Your answers are counted for this chapter on the hub.</p>
+<div id="mcq"></div>
+<div id="mcq-score" class="note" role="status"></div>
+<h3>Structured questions</h3>
+<p class="sub">Original questions in the style of Paper 1. Write your own working first, then open each part. The M, A and B labels are this site's own convention, not an official mark scheme.</p>
+<div id="sqs"></div>
+</section>
+
+<section class="csec" id="cheat">
+<h2>Cheat sheet</h2>
+<div class="cheat">
+<ul>
+<li>\(\dfrac{d}{dx}(x^n)=nx^{n-1}\) for rational \(n\). Constant multiples stay; sums term by term; a constant gives 0.</li>
+<li>Rewrite first: \(\sqrt x=x^{1/2}\), \(\dfrac1{x^n}=x^{-n}\); split \(\dfrac{x^2+5}{x}=x+5x^{-1}\); expand brackets.</li>
+<li>Chain rule: \(\dfrac{dy}{dx}=\dfrac{dy}{du}\times\dfrac{du}{dx}\). Power of a bracket: \(\dfrac{d}{dx}(u)^n=nu^{n-1}\,u'\).</li>
+<li>Tangent: \(y-y_1=m(x-x_1)\) with \(m=\dfrac{dy}{dx}\). Normal gradient \(=-\dfrac1m\).</li>
+<li>Increasing \(\Leftrightarrow f'&gt;0\); decreasing \(\Leftrightarrow f'&lt;0\).</li>
+<li>Stationary: \(\dfrac{dy}{dx}=0\), then \(y\) from the original. \(\dfrac{d^2y}{dx^2}&gt;0\): min. \(&lt;0\): max. \(=0\): use the sign of \(\dfrac{dy}{dx}\) either side.</li>
+<li>Rates: \(\dfrac{dy}{dt}=\dfrac{dy}{dx}\times\dfrac{dx}{dt}\); differentiate the formula first, substitute last, include units.</li>
+<li>Optimise: one variable, differentiate, solve, prove max or min, answer with the value asked.</li>
+<li>Keep exact values; 3 s.f. at the end. No calculator differentiation.</li>
+</ul></div>
+<div class="row"><span id="bmslot"></span></div>
+</section>

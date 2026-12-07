@@ -1114,5 +1114,199 @@
 "w": "\\(1-2+4-8+16=11\\), or \\(\\dfrac{1-(-2)^5}{1-(-2)}=\\dfrac{33}{3}=11\\). The value 31 would be the sum for \\(r=+2\\).",
 "t": "1.6"
 }
+],
+"di": [
+{
+"stem": "What is \\(\\dfrac{dy}{dx}\\) when \\(y=5x^3-2x\\)?",
+"o": [
+"\\(15x^2-2\\)",
+"\\(15x^3-2\\)",
+"\\(5x^2-2\\)",
+"\\(15x^2-2x\\)"
+],
+"a": 0,
+"w": "Multiply by the power and reduce it by one: \\(5\\times3x^{2}=15x^2\\). The term \\(-2x\\) differentiates to \\(-2\\), not \\(-2x\\).",
+"t": "1.7"
+},
+{
+"stem": "What is \\(\\dfrac{dy}{dx}\\) when \\(y=\\dfrac3{x^2}\\)?",
+"o": [
+"\\(\\dfrac6{x^3}\\)",
+"\\(-\\dfrac{3}{2x}\\)",
+"\\(-\\dfrac6{x}\\)",
+"\\(-\\dfrac6{x^3}\\)"
+],
+"a": 3,
+"w": "Rewrite as \\(3x^{-2}\\). Then \\(3\\times(-2)x^{-3}=-6x^{-3}\\). The power goes down by one, from \\(-2\\) to \\(-3\\), not up.",
+"t": "1.7"
+},
+{
+"stem": "What is the gradient of the curve \\(y=\\sqrt x\\) at the point where \\(x=9\\)?",
+"o": [
+"\\(\\dfrac32\\)",
+"\\(\\dfrac13\\)",
+"\\(\\dfrac16\\)",
+"6"
+],
+"a": 2,
+"w": "\\(y=x^{1/2}\\), so \\(\\dfrac{dy}{dx}=\\tfrac12x^{-1/2}=\\dfrac1{2\\sqrt x}\\). At \\(x=9\\) this is \\(\\dfrac1{2\\times3}=\\dfrac16\\).",
+"t": "1.7"
+},
+{
+"stem": "What is \\(\\dfrac{d}{dx}(2x+5)^4\\)?",
+"o": [
+"\\(4(2x+5)^3\\)",
+"\\(8(2x+5)^3\\)",
+"\\(4(2x+5)^4\\)",
+"\\(2(2x+5)^3\\)"
+],
+"a": 1,
+"w": "Chain rule: \\(4(2x+5)^3\\times\\)(derivative of the bracket, which is 2) \\(=8(2x+5)^3\\). The value \\(4(2x+5)^3\\) forgets the inner derivative.",
+"t": "1.7"
+},
+{
+"stem": "The gradient of a tangent to a curve is 4. What is the gradient of the normal at that point?",
+"o": [
+"\\(-\\dfrac14\\)",
+"\\(\\dfrac14\\)",
+"-4",
+"4"
+],
+"a": 0,
+"w": "The two gradients multiply to \\(-1\\), so the normal has gradient \\(-\\dfrac14\\).",
+"t": "1.7"
+},
+{
+"stem": "What is the equation of the tangent to \\(y=x^2+1\\) at the point where \\(x=2\\)?",
+"o": [
+"\\(y=4x+1\\)",
+"\\(y=2x+1\\)",
+"\\(y=4x-7\\)",
+"\\(y=4x-3\\)"
+],
+"a": 3,
+"w": "At \\(x=2\\), \\(y=5\\) and \\(\\dfrac{dy}{dx}=2x=4\\). Then \\(y-5=4(x-2)\\), which gives \\(y=4x-3\\).",
+"t": "1.7"
+},
+{
+"stem": "For which values of \\(x\\) is \\(f(x)=x^3-3x\\) an increasing function?",
+"o": [
+"\\(-1<x<1\\)",
+"\\(x>1\\) only",
+"\\(x<-1\\) or \\(x>1\\)",
+"all real \\(x\\)"
+],
+"a": 2,
+"w": "\\(f'(x)=3x^2-3=3(x-1)(x+1)\\), which is positive when \\(x&lt;-1\\) or \\(x&gt;1\\).",
+"t": "1.7"
+},
+{
+"stem": "What are the \\(x\\)-coordinates of the stationary points of \\(y=x^3-3x\\)?",
+"o": [
+"only \\(1\\)",
+"\\(-1\\) and \\(1\\)",
+"\\(0\\) and \\(\\sqrt3\\)",
+"\\(-3\\) and \\(3\\)"
+],
+"a": 1,
+"w": "Set \\(\\dfrac{dy}{dx}=3x^2-3=0\\). Then \\(x^2=1\\), so \\(x=\\pm1\\). Taking only the positive root loses a point.",
+"t": "1.7"
+},
+{
+"stem": "The curve \\(y=x^2-6x+1\\) has a stationary point at \\(x=3\\). What is its nature?",
+"o": [
+"a minimum",
+"a maximum",
+"neither",
+"cannot be decided"
+],
+"a": 0,
+"w": "\\(\\dfrac{d^2y}{dx^2}=2&gt;0\\), so it is a minimum.",
+"t": "1.7"
+},
+{
+"stem": "For \\(f(x)=x^4\\), \\(f'(0)=0\\) and \\(f''(0)=0\\). Which statement is correct?",
+"o": [
+"x = 0 is not a turning point",
+"x = 0 is a maximum",
+"x = 0 is a point of inflexion",
+"x = 0 is a minimum; use the sign of f′ either side"
+],
+"a": 3,
+"w": "\\(f''=0\\) proves nothing. \\(f'(x)=4x^3\\) is negative for \\(x&lt;0\\) and positive for \\(x&gt;0\\), so the gradient goes from negative to positive: a minimum.",
+"t": "1.7"
+},
+{
+"stem": "The area of a circle is \\(A=\\pi r^2\\). The radius increases at 2 cm/s. What is the rate of increase of the area when \\(r=3\\)?",
+"o": [
+"\\(6\\pi\\) cm\\(^2\\)/s",
+"\\(9\\pi\\) cm\\(^2\\)/s",
+"\\(12\\pi\\) cm\\(^2\\)/s",
+"\\(3\\pi\\) cm\\(^2\\)/s"
+],
+"a": 2,
+"w": "\\(\\dfrac{dA}{dt}=\\dfrac{dA}{dr}\\times\\dfrac{dr}{dt}=2\\pi r\\times2=2\\pi(3)(2)=12\\pi\\).",
+"t": "1.7"
+},
+{
+"stem": "For which values of \\(k\\) is \\(f(x)=x^3+kx\\) increasing for all real \\(x\\)?",
+"o": [
+"\\(k<0\\)",
+"\\(k\\ge0\\)",
+"all \\(k\\)",
+"\\(k=0\\) only"
+],
+"a": 1,
+"w": "\\(f'(x)=3x^2+k\\ge k\\), and \\(3x^2\\) can be 0. So \\(f'\\ge0\\) for all \\(x\\) exactly when \\(k\\ge0\\).",
+"t": "1.7"
+},
+{
+"stem": "Two numbers add to 10. What is the greatest possible value of their product?",
+"o": [
+"25",
+"10",
+"50",
+"5"
+],
+"a": 0,
+"w": "Let the numbers be \\(x\\) and \\(10-x\\). The product \\(P=10x-x^2\\) has \\(P'=10-2x=0\\) at \\(x=5\\), and \\(P=25\\). It is a maximum since \\(P''=-2\\).",
+"t": "1.7"
+},
+{
+"stem": "What is \\(\\dfrac{dy}{dx}\\) when \\(y=\\dfrac{x^2+5}x\\)?",
+"o": [
+"\\(\\dfrac{2x}{1}\\)",
+"\\(1+\\dfrac5{x^2}\\)",
+"\\(2x-\\dfrac5{x^2}\\)",
+"\\(1-\\dfrac5{x^2}\\)"
+],
+"a": 3,
+"w": "Split first: \\(y=x+5x^{-1}\\). Then \\(\\dfrac{dy}{dx}=1-5x^{-2}\\). Differentiating the top and bottom separately does not work.",
+"t": "1.7"
+},
+{
+"stem": "The curve \\(y=x^2+kx\\) has gradient 6 at the point where \\(x=1\\). What is \\(k\\)?",
+"o": [
+"6",
+"5",
+"4",
+"8"
+],
+"a": 2,
+"w": "\\(\\dfrac{dy}{dx}=2x+k\\). At \\(x=1\\) this is \\(2+k=6\\), so \\(k=4\\).",
+"t": "1.7"
+},
+{
+"stem": "A point moves on the curve \\(y=x^2+3x\\) so that \\(x\\) increases at 0.5 units per second. How fast is \\(y\\) changing when \\(x=2\\)?",
+"o": [
+"7 units/s",
+"3.5 units/s",
+"2.5 units/s",
+"0.5 units/s"
+],
+"a": 1,
+"w": "\\(\\dfrac{dy}{dt}=\\dfrac{dy}{dx}\\times\\dfrac{dx}{dt}=(2x+3)\\times0.5=7\\times0.5=3.5\\).",
+"t": "1.7"
+}
 ]
 }

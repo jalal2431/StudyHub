@@ -93,7 +93,7 @@ const m=await open('maths/circular_measure.html',{width:390,height:800});
 ok(await m.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'circular measure page: no horizontal scroll at 390px');
 ok(await m.evaluate(()=>[...document.querySelectorAll('[data-tool] svg')].every(s=>s.getBoundingClientRect().width<=window.innerWidth)),'tool graphs fit at 390px');
 const h=await open('maths/index.html');
-ok(await h.locator('#cards .card.soon').count()===2,'hub: 2 chapters in progress');
+ok(await h.locator('#cards .card.soon').count()===1,'hub: 1 chapter in progress');
 ok(await h.locator('#cards a[href="circular_measure.html"]').count()>=1,'hub: link to the Circular measure chapter');
 ok(await h.evaluate(()=>FORMULAS.filter(f=>f.ch==='cm').length===9&&DEFS.filter(d=>d.ch==='cm').length===8),'hub: Circular measure formulas (9) and definitions (8)');
 ok(h._errs.length===0,'hub no js errors '+h._errs);
