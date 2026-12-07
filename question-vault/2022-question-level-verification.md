@@ -12,7 +12,7 @@ This review covers the five February/March 2022 AS components in the requested s
 - Physics 9702/22 Structured Questions — 7 questions
 - Physics 9702/33 Advanced Practical Skills 1 — 2 tasks
 
-All five components have been checked against the printed QPs and matching MSs. Five question mappings needed correction; the other question/task mappings were retained. Question numbering, component inventory and catalogue QP/MS pairs are unchanged.
+All five components have been checked against their printed QPs. The matching MSs were also reviewed for the theory-paper method/topic boundaries; the P3 skill classification is grounded in the printed task structure and its existing practical-skill regression model. Five question mappings needed correction; the other question/task mappings were retained. Question numbering, component inventory and catalogue QP/MS pairs are unchanged.
 
 ## Findings and corrections
 
@@ -28,7 +28,7 @@ Three questions were under-tagged or assigned the wrong area:
 
 - **Q3:** the work-energy method is used for the mass calculation and Newton's second law is used for the tow-bar tension. Replaced the incorrect Momentum tag (4.3) with Newton's laws (4.4), retaining Work, energy and power (4.5).
 - **Q4:** the power/energy analysis also requires Newton's second law for the acceleration. Added Newton's laws (4.4) alongside Work, energy and power (4.5).
-- **Q7:** the bead-on-incline problem uses kinematics to obtain acceleration, force resolution and friction with Newton's laws; the mark scheme also gives a work-energy alternative. Added Kinematics (4.2) and Work, energy and power (4.5), retaining Forces and equilibrium (4.1) and Newton's laws (4.4).
+- **Q7:** part (a) uses kinematics, force resolution, friction and Newton's laws, with a work-energy alternative; part (b) also uses conservation of momentum and Newton's second law. Added Kinematics (4.2), Momentum (4.3) and Work, energy and power (4.5), retaining Forces and equilibrium (4.1) and Newton's laws (4.4).
 
 Q1, Q2, Q5 and Q6 remain unchanged.
 
