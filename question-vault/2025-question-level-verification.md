@@ -537,3 +537,35 @@ Exact ordered assertions cover all 28 questions, sequential numbering, topic-lev
 ### Updated 2025 question-level progress
 
 F/M remains **5/5 components and 67/67 references**; M/J remains **17/17 components and 205/205 references**; O/N is now **8/23 components and 71/269 references**. Overall 2025 progress is **30/51 components and 343/609 references**. Remaining O/N components are Physics P1 (four variants), Physics P2 (four) and Physics P3 (seven).
+
+
+## O/N 2025 Physics P3 /31, /33, /34, /35, /36, /37 and /38 — reviewed
+
+All seven official October/November 2025 Physics Paper 3 variants were checked against their QPs and matching published MS: **14/14 practical tasks**.
+
+The common task-level mapping is:
+
+- **Q1 in all seven variants:** `1.1, 1.2, 1.3, 1.4, 2.1, 2.2, 2.3, 3.1` — measurement and recording, data quality, graph construction, gradient/intercept work and the associated practical method.
+- **Q2 in all seven variants:** `1.1, 1.2, 1.3, 1.4, 2.2, 3.2, 3.3, 3.4` — measurements and repeated observations, uncertainty/data quality, calculations and comparison, conclusion, limitations and improvements.
+
+### Mapping corrections
+
+- **9702/33 Q2:** added skill 3.4. The published MS explicitly awards separate marks for describing limitations in part (g)(i) and improvements in part (g)(ii). Skill 1.4 was already present for uncertainty and comparison of the two calculated values.
+- **9702/34 Q2:** added skill 3.4 for the same explicit limitations/improvements assessment in part (g). Skill 1.4 was already present for measurement uncertainty and comparison of repeated results.
+- /31, /35, /36, /37 and /38 already contained both 1.4 and 3.4 for Q2; their arrays were retained after the QP/MS check.
+
+### Cambridge QP/MS source pairs
+
+- [9702/31 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_31.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_31.pdf)
+- [9702/33 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_33.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_33.pdf)
+- [9702/34 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_34.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_34.pdf)
+- [9702/35 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_35.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_35.pdf)
+- [9702/36 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_36.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_36.pdf)
+- [9702/37 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_37.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_37.pdf)
+- [9702/38 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_38.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_38.pdf)
+
+Exact ordered regression assertions cover both tasks in all seven variants, task numbering, practical-skill classification and direct QP sources.
+
+### Updated 2025 question-level progress
+
+F/M remains **5/5 components and 67/67 references**; M/J remains **17/17 components and 205/205 references**; O/N is now **19/23 components and 109/269 references**. Overall 2025 progress is **41/51 components and 381/609 references**. The only remaining O/N 2025 components are Physics P1 /11,/12,/13,/14.
