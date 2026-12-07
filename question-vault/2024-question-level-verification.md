@@ -561,3 +561,35 @@ Exact ordered topic-array assertions now cover all 7 questions, sequential numbe
 ## Reconciled 2024 question-level checkpoint — after PR #130
 
 Following the merge of Maths P1 /13, the combined 2024 inventory is **34/39 components and 465/475 mapped references**. O/N 2024 now has 12/17 components and 194/204 references reviewed: Physics P1 (3 variants), Physics P2 (3 variants), Maths P1 (3 variants) and Maths P4 (3 variants). The five O/N Physics P3 variants /31,/33,/34,/35,/36 remain the only outstanding 2024 question-level batch.
+
+
+## O/N 2024 Physics P3 question-level review — 7 December 2026
+
+Reviewed both practical questions in each of the five released O/N 2024 components (/31,/33,/34,/35,/36) against the Cambridge question papers and matching published mark schemes. The existing practical-skill topic assignments were checked and retained; no topical-map correction was required.
+
+The syllabus skill mapping is consistent across the five variants:
+
+- **Q1:** P3.1.1–P3.1.4 (apparatus, repeated measurements, measurement and data quality), P3.2.1–P3.2.3 (table, raw/calculated data and graph), and P3.3.1 (graph interpretation, gradient/intercept).
+- **Q2:** P3.1.1–P3.1.4 (apparatus, repeated measurements, measurement and data quality), P3.2.2 (recording raw and calculated values), and P3.3.2–P3.3.4 (data-supported conclusions, uncertainty, limitations and improvements).
+
+### Variant-by-variant experiment check
+
+| Component | Question 1 investigation | Question 2 investigation |
+|---|---|---|
+| 9702/31 | Equilibrium position of a wooden strip; measured relationship and graph analysis | Oscillation period of a spring moving across a curved board; measurements and evaluation |
+| 9702/33 | Resistivity of a metal wire; measured data and graph analysis | Movement of two balls; measured displacements, derived values and evaluation |
+| 9702/34 | Flow of water through a nozzle; repeated measurements and graph of transformed variables | Conservation of momentum using a swinging apparatus; calculated values and evaluation |
+| 9702/35 | Balancing a metre rule; measured relationship and graph analysis | Oscillations of a wooden rod; measured dimensions, period and evaluation |
+| 9702/36 | Equilibrium position of a suspended cardboard sheet; measured relationship and graph analysis | Motion of a conical pendulum; repeated measurements, calculated values and evaluation |
+
+### Cambridge source pairs
+
+- [9702/31 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_31.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_ms_31.pdf)
+- [9702/33 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_33.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_ms_33.pdf)
+- [9702/34 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_34.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_ms_34.pdf)
+- [9702/35 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_35.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_ms_35.pdf)
+- [9702/36 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_qp_36.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w24_ms_36.pdf)
+
+Exact ordered skill-topic assertions now cover both questions in all five components, with complete Q1/Q2 numbering and exact direct QP source URLs. The O/N 2024 Physics P3 question-level batch is complete: **5/5 components and 10/10 practical-question references**.
+
+With Physics P3 closed, the full 2024 AS Maths P1/P4 and Physics P1/P2/P3 question-level inventory is now **39/39 components and 475/475 references**.
