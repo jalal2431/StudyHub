@@ -3706,4 +3706,4 @@ This checkpoint is on branch `audit/2023-external-as-inventory-reconciliation`. 
 
 Continue external inventory comparison for 2022, 2021 and 2020 for 9709 P1/P4 and 9702 P1/P2/P3. Keep each session's official component lists separate and compare actual catalogue QP/MS pairs and map keys. June 2020 was cancelled; do not add it as an official sitting. The 257/257 endpoint count applies to catalogue-listed components and does not imply external inventory completeness for older years.
 
-PR checks and Pages deployment are pending.
+PR #99 merged as `b463da1a1b965f32f8973331c84231efe16ff040`. PR regression run `47831159174`, post-merge Useful Tools regression run `47831418431`, and GitHub Pages deployment `47831416167` all succeeded. The 2023 external component inventory audit and its regression guards are live.
