@@ -3966,3 +3966,10 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Report: `question-vault/2021-question-level-verification.md`.
 - PR #109 merged as `3cedc31`; its regression run passed.
 - M/J/21 Physics P1, P2 and P3 question-level review is complete. M/J Maths P1/P4 and all O/N/21 components remain pending.
+
+
+## M/J 2021 Physics P2/P3 source review
+
+- All three structured P2 QP/MS pairs and all five practical P3 QP/MS pairs have been cross-checked. The report now links each source pair.
+- P3 practical skill maps were retained only after verifying that every M/J Q2 includes an explicit limitations/improvements task.
+- Next: 2021 M/J Maths P1/P4, then 2021 O/N all subjects/components.
