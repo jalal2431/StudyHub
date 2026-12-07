@@ -4007,3 +4007,11 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Added exact chapter-array regression assertions for all 19 P2 questions and exact direct QP source URLs. Retained the 9702/22 Q2 legacy electric-field topic assertion (9.4 and 9.5).
 - Report: `question-vault/2021-question-level-verification.md`.
 - O/N/21 Physics P2 (3 components) is now reviewed. O/N Physics P1 (3 variants) and P3 (5 variants) remain pending; do not mark 2021 complete.
+
+
+## October/November 2021 Physics P1/P2 review — 7 December 2026
+
+- Checked all 120 O/N/21 Physics P1 questions across /11,/12,/13 against the direct QPs and Pastopic per-question topic inventories. All existing chapter arrays matched; no P1 mapping changes were needed.
+- Checked all 19 O/N/21 Physics P2 questions across /21,/22,/23 against direct QP/MS pairs and the per-question topic inventory. Corrected /23 Q4 to include Electric fields (chapter 9) alongside Kinematics (chapter 2); exact chapter-array tests cover all 19 questions.
+- Report: `question-vault/2021-question-level-verification.md`.
+- O/N/21 Physics P1 and P2 (6 components) are now question-level checked. The five P3 variants (/31,/33,/34,/35,/36) remain pending. 2021 is not complete yet.
