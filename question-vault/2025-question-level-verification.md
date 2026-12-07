@@ -171,3 +171,28 @@ Q1's measurement/density split (1+4), Q2's forces/density classification (4), Q3
 - Overall 2025: **4/51 components and 65/609 references** reviewed.
 - Completed F/M: Maths P1 /12 (11), Maths P4 /42 (7), Physics P1 /12 (40), Physics P2 /22 (7).
 - Remaining F/M component: Physics P3 /33 (two practical tasks).
+
+
+## F/M 2025 Physics P3 /33 — reviewed
+
+Reviewed both practical tasks in Cambridge 9702/33/F/M/25 against the published QP and matching MS. The existing practical-skill assignments were checked and retained; no map correction was justified.
+
+| Task | Practical-skill tags | Coverage |
+|---|---|---|
+| Q1 | P3.1.1, P3.1.2, P3.1.3, P3.1.4, P3.2.1, P3.2.2, P3.2.3, P3.3.1 | Set up the electrical circuit; measure resistance-wire length and current; collect six sets; tabulate (x) and (1/I); plot (1/I) against (x); determine gradient/intercept; calculate constants and resistance per unit length |
+| Q2 | P3.1.1, P3.1.2, P3.1.3, P3.2.2, P3.3.2, P3.3.3, P3.3.4 | Investigate thermal expansion of plastic pipe; measure lengths, distances and temperatures; calculate changes and uncertainty; repeat with a second pipe; calculate two values of (k); assess the proposed relationship; identify limitations and improvements |
+
+### Verification notes
+
+- Q1's skill set includes apparatus setup, repeated measurements, measuring technique, data range/quality, table construction, raw and calculated data, graph plotting and graph interpretation.
+- Q2's skill set includes apparatus setup, data collection, measurement, recording raw/calculated values, drawing a data-supported conclusion, estimating uncertainty, and evaluating limitations/improvements.
+- Exact ordered regression assertions now cover both tasks, task numbering, practical-skill-level classification and the direct QP source URL.
+
+**Cambridge source pair**
+
+- [9702/33 F/M 2025 question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m25_qp_33.pdf)
+- [9702/33 F/M 2025 published mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m25_ms_33.pdf)
+
+### F/M 2025 closure
+
+All five F/M 2025 in-scope components are now reviewed: Maths P1 /12 (11 questions), Maths P4 /42 (7), Physics P1 /12 (40), Physics P2 /22 (7) and Physics P3 /33 (2 practical tasks). F/M is **5/5 components and 67/67 references**. Overall 2025 progress is **5/51 components and 67/609 references**. Remaining 2025 sessions/components are May/June and October/November.
