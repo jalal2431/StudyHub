@@ -2505,4 +2505,20 @@ for(const [component,expected] of Object.entries(mj25PhysicsP1Expected)){
 }
 assert.equal(Object.values(mj25PhysicsP1Expected).reduce((n,rows)=>n+rows.length,0),120,"M/J 2025 Physics P1 review covers all 120 MCQs across /11,/12,/13");
 
+
+/* M/J 2025 Physics P2: exact chapter arrays for all structured questions. */
+const mj25PhysicsP2Expected={
+ "21":[[2,5],[4,6],[5,10],[8],[7],[9,10],[11]],
+ "22":[[1,2,5],[4],[7,8],[3,5],[6],[9,10],[11]],
+ "23":[[2,5],[4,6],[5],[3,5],[7],[8],[9,10],[11]]
+};
+for(const [component,expected] of Object.entries(mj25PhysicsP2Expected)){
+ const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="25"&&r.session==="s"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,expected.length,"9702/"+component+"/M/J/25 has every structured question mapped");
+ assert.deepEqual(rows.map(r=>Number(r.question)),Array.from({length:expected.length},(_,i)=>i+1),"9702/"+component+"/M/J/25 question numbering is complete and sequential");
+ assert.deepEqual(rows.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1)))),expected,"9702/"+component+"/M/J/25 chapter assignments match the reviewed QP/MS");
+ assert.ok(rows.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_"+component+".pdf"),"9702/"+component+"/M/J/25 uses chapter-level tags and exact direct QP source");
+}
+assert.equal(Object.values(mj25PhysicsP2Expected).reduce((n,rows)=>n+rows.length,0),22,"M/J 2025 Physics P2 review covers all 22 structured questions across /21,/22,/23");
+
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
