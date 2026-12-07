@@ -4281,3 +4281,11 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Existing practical-skill topic arrays were retained; no topical-map correction was required.
 - Added exact regression assertions for both questions in all five variants, complete numbering, topic-level mapping and exact direct QP source URLs.
 - The 2024 requested AS Maths/Physics question-level inventory is now **39/39 components and 475/475 references**: F/M 5/5 (68), M/J 17/17 (203), O/N 17/17 (204). The 2024 scope is closed.
+
+
+## 2025 question-level audit started — 7 December 2026
+
+- Created `question-vault/2025-question-level-verification.md` to track question-by-question classification separately from external inventory and endpoint reconciliation.
+- Reviewed F/M 2025 Maths P1 /12 (9709/12) all 11 questions against its Cambridge QP and matching published MS.
+- Existing topic assignments were checked and retained; exact ordered topic-array assertions now cover all 11 questions, sequential numbering, topic-level mapping and direct QP URL.
+- 2025 progress: **1/51 components and 11/609 references**; F/M 1/5 components and 11/67 references. Remaining F/M components are Maths P4 /42, Physics P1 /12, Physics P2 /22 and Physics P3 /33.
