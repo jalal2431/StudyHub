@@ -1711,4 +1711,47 @@ for(const [component,expected] of Object.entries(mathsP4ON21ExactSpecs)){
  assert.deepEqual(rows.map(r=>r.topicIds),expected,"9709/"+component+"/O/N/21 P4 exact ordered topic mappings");
  assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w21_qp_"+component+".pdf"),"9709/"+component+"/O/N/21 P4 exact QP source and topic mapping");
 }
+
+/* 2022 February/March question-level cross-checks: Maths P1/P4 and Physics P2. */
+const fm22MathsP1Expected=[
+ ["9709-p1-1.8"],
+ ["9709-p1-1.1","9709-p1-1.3"],
+ ["9709-p1-1.6"],
+ ["9709-p1-1.6"],
+ ["9709-p1-1.1","9709-p1-1.2"],
+ ["9709-p1-1.3"],
+ ["9709-p1-1.5"],
+ ["9709-p1-1.3","9709-p1-1.8"],
+ ["9709-p1-1.1","9709-p1-1.2"],
+ ["9709-p1-1.4"],
+ ["9709-p1-1.7"]
+];
+const fm22MathsP1Rows=map.filter(r=>r.subject==="maths"&&r.paperId==="p1"&&r.code==="9709"&&r.year==="22"&&r.session==="m"&&r.component==="12").sort((a,b)=>Number(a.question)-Number(b.question));
+assert.equal(fm22MathsP1Rows.length,11,"9709/12/F/M/22 P1 has all 11 questions");
+assert.deepEqual(fm22MathsP1Rows.map(r=>Number(r.question)),Array.from({length:11},(_,i)=>i+1),"9709/12/F/M/22 P1 question numbers are sequential");
+assert.deepEqual(fm22MathsP1Rows.map(r=>r.topicIds),fm22MathsP1Expected,"9709/12/F/M/22 P1 topic assignments match the question-level review");
+assert.ok(fm22MathsP1Rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m22_qp_12.pdf"),"9709/12/F/M/22 P1 uses topic-level tags and its exact direct QP source");
+
+const fm22MathsP4Expected=[
+ ["9709-p4-4.5"],
+ ["9709-p4-4.2"],
+ ["9709-p4-4.4","9709-p4-4.5"],
+ ["9709-p4-4.4","9709-p4-4.5"],
+ ["9709-p4-4.1"],
+ ["9709-p4-4.2"],
+ ["9709-p4-4.1","9709-p4-4.2","9709-p4-4.4","9709-p4-4.5"]
+];
+const fm22MathsP4Rows=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.code==="9709"&&r.year==="22"&&r.session==="m"&&r.component==="42").sort((a,b)=>Number(a.question)-Number(b.question));
+assert.equal(fm22MathsP4Rows.length,7,"9709/42/F/M/22 Mechanics has all seven questions");
+assert.deepEqual(fm22MathsP4Rows.map(r=>Number(r.question)),[1,2,3,4,5,6,7],"9709/42/F/M/22 Mechanics question numbers are sequential");
+assert.deepEqual(fm22MathsP4Rows.map(r=>r.topicIds),fm22MathsP4Expected,"9709/42/F/M/22 Mechanics topic assignments match the question-level review");
+assert.ok(fm22MathsP4Rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m22_qp_42.pdf"),"9709/42/F/M/22 Mechanics uses topic-level tags and its exact direct QP source");
+
+const fm22PhysicsP2Expected=[[1,3,4],[2],[3,4],[5,6],[7,8],[9,10],[11]];
+const fm22PhysicsP2Rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="22"&&r.session==="m"&&r.component==="22").sort((a,b)=>Number(a.question)-Number(b.question));
+assert.equal(fm22PhysicsP2Rows.length,7,"9702/22/F/M/22 Physics P2 has all seven questions");
+assert.deepEqual(fm22PhysicsP2Rows.map(r=>Number(r.question)),[1,2,3,4,5,6,7],"9702/22/F/M/22 Physics P2 question numbers are sequential");
+assert.deepEqual(fm22PhysicsP2Rows.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1))).sort((a,b)=>a-b)),fm22PhysicsP2Expected,"9702/22/F/M/22 chapter tags include all question-level topic areas");
+assert.ok(fm22PhysicsP2Rows.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m22_qp_22.pdf"),"9702/22/F/M/22 Physics P2 uses chapter-level tags and its exact direct QP source");
+
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
