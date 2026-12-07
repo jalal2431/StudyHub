@@ -509,3 +509,8 @@ The 2024 total is now **34/39 components and 465/475 references**. Year-level br
 ## 2024 question-level audit closure — 7 December 2026
 
 All requested 2024 AS Maths/Physics components are now question-level reviewed: **39/39 components and 475/475 mapped question/task references**. F/M: 5/5 components, 68 references. M/J: 17/17, 203 references. O/N: 17/17, 204 references. The final O/N batch is Physics P3 /31,/33,/34,/35,/36: 10/10 practical-question references. Exact regression assertions cover all five P3 variants' Q1/Q2 skill tags and source URLs.
+
+
+## 2025 question-level audit progress — 7 December 2026
+
+A separate question-level review is now underway, distinct from the completed external inventory and endpoint checks. F/M Maths P1 /12 is reviewed: 1/51 components and 11/609 references overall; F/M 1/5 components and 11/67 references. See `2025-question-level-verification.md`.
