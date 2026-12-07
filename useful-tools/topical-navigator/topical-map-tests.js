@@ -1436,9 +1436,9 @@ for(const [component,expected] of Object.entries(mathsMJ21Specs)){
  assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s21_qp_"+component+".pdf"),"9709/"+component+"/M/J/21 has valid topic IDs and exact QP URL");
 }
 const mathsMechanicsMJ21Specs={
- "41":[["9709-p4-4.5"],["9709-p4-4.4"],["9709-p4-4.3"],["9709-p4-4.2"],["9709-p4-4.2"],["9709-p4-4.1"],["9709-p4-4.5"]],
- "42":[["9709-p4-4.5"],["9709-p4-4.1"],["9709-p4-4.1"],["9709-p4-4.1"],["9709-p4-4.5"],["9709-p4-4.3"],["9709-p4-4.2"]],
- "43":[["9709-p4-4.3"],["9709-p4-4.5"],["9709-p4-4.1"],["9709-p4-4.2"],["9709-p4-4.5"],["9709-p4-4.2"],["9709-p4-4.1"]]
+ "41":[["9709-p4-4.1","9709-p4-4.5"],["9709-p4-4.2","9709-p4-4.4"],["9709-p4-4.3"],["9709-p4-4.2"],["9709-p4-4.2"],["9709-p4-4.1"],["9709-p4-4.1","9709-p4-4.5"]],
+ "42":[["9709-p4-4.5"],["9709-p4-4.1"],["9709-p4-4.1","9709-p4-4.2","9709-p4-4.4"],["9709-p4-4.1"],["9709-p4-4.4","9709-p4-4.5"],["9709-p4-4.2","9709-p4-4.3"],["9709-p4-4.2"]],
+ "43":[["9709-p4-4.3"],["9709-p4-4.4","9709-p4-4.5"],["9709-p4-4.1"],["9709-p4-4.2"],["9709-p4-4.4","9709-p4-4.5"],["9709-p4-4.2"],["9709-p4-4.1","9709-p4-4.2","9709-p4-4.4"]]
 };
 for(const [component,expected] of Object.entries(mathsMechanicsMJ21Specs)){
  const rows=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.year==="21"&&r.session==="s"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
@@ -1673,4 +1673,14 @@ for(const paper of scopedASCatalogue){
  assert.deepEqual(questionNumbers,Array.from({length:questionNumbers.length},(_,i)=>i+1),label+" has continuous question numbering from Q1 to its highest mapped question");
 }
 
+const mathsP1MJ21ExactSpecs={
+ "11":[["9709-p1-1.8"],["9709-p1-1.6"],["9709-p1-1.6"],["9709-p1-1.5"],["9709-p1-1.6"],["9709-p1-1.1"],["9709-p1-1.5"],["9709-p1-1.4"],["9709-p1-1.1","9709-p1-1.2"],["9709-p1-1.3"],["9709-p1-1.7","9709-p1-1.8"]],
+ "12":[["9709-p1-1.1"],["9709-p1-1.2"],["9709-p1-1.3","9709-p1-1.7"],["9709-p1-1.6"],["9709-p1-1.2"],["9709-p1-1.3"],["9709-p1-1.3"],["9709-p1-1.6"],["9709-p1-1.8"],["9709-p1-1.5"],["9709-p1-1.7","9709-p1-1.8"],["9709-p1-1.4","9709-p1-1.5"]],
+ "13":[["9709-p1-1.8"],["9709-p1-1.7"],["9709-p1-1.1","9709-p1-1.3"],["9709-p1-1.5"],["9709-p1-1.4"],["9709-p1-1.1","9709-p1-1.2"],["9709-p1-1.1","9709-p1-1.6"],["9709-p1-1.2"],["9709-p1-1.6"],["9709-p1-1.3"],["9709-p1-1.3","9709-p1-1.7","9709-p1-1.8"]]
+};
+for(const [component,expected] of Object.entries(mathsP1MJ21ExactSpecs)){
+ const rows=map.filter(r=>r.subject==="maths"&&r.paperId==="p1"&&r.code==="9709"&&r.year==="21"&&r.session==="s"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.deepEqual(rows.map(r=>r.topicIds),expected,"9709/"+component+"/M/J/21 P1 exact ordered question-topic mappings");
+ assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s21_qp_"+component+".pdf"),"9709/"+component+"/M/J/21 P1 uses topic-level mappings and exact QP source");
+}
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");

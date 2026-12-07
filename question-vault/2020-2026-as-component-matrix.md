@@ -353,3 +353,8 @@ PR #102 merged as `d05dbe9b8e41dff67c6986317f1e446ffffdf0a7`. PR regression run 
 ## 2020 question-level verification status — 7 December 2026
 
 All 22 official 2020 components have been inspected against their individual QPs and matching MSs, including all 17 O/N variants and all five F/M variants. The 2020 question-level report is `question-vault/2020-question-level-verification.md`. Several incomplete or incorrect topic crosswalks were corrected and exact ordered regression assertions were added. One classification remains explicitly provisional: 9702/12/F/M/20 Q14 (work done on a gas), pending expert interpretation of the 2019–2021 AS/A Level syllabus boundary. This question-level review is separate from the completed 22-component external inventory reconciliation.
+
+
+## 2021 question-level verification status — 7 December 2026
+
+The five F/M/21 AS components and all 17 M/J/21 AS components have been inspected question-by-question. The M/J report is `question-vault/2021-question-level-verification.md`. Maths P1 mappings were retained and exact tests added; Maths P4 and Physics mappings received the documented corrections. The 17 O/N/21 components remain pending. This question-level status is separate from the external inventory reconciliation of 39 components / 471 mapped references for the year.
