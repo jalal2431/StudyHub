@@ -558,7 +558,7 @@ M/J 2025 now has all Maths P1/P4 variants reviewed (53 questions) and all three 
 
 ## 2025 M/J session closure
 
-All 17 M/J 2025 components are now question-level reviewed: Maths P1/P4 (53 questions), Physics P1 (120 MCQs), Physics P2 (22 questions), and Physics P3 (10 practical tasks). Total **17/17 components and 205/205 references**. The only new P3 mapping correction in this final batch is 9702/33 Q2 adding practical skill 3.4 for evaluation/improvements; P2 assignments were checked and retained. Overall 2025 progress is **22/51 components and 272/609 references**. See `question-vault/2025-question-level-verification.md`.
+All 17 M/J 2025 components are now question-level reviewed: Maths P1/P4 (53 questions), Physics P1 (120 MCQs), Physics P2 (22 questions), and Physics P3 (10 practical tasks). Total **17/23 components and 205/273 references**. The only new P3 mapping correction in this final batch is 9702/33 Q2 adding practical skill 3.4 for evaluation/improvements; P2 assignments were checked and retained. Overall 2025 progress is **22/51 components and 272/609 references**. See `question-vault/2025-question-level-verification.md`.
 
 
 ## Regression follow-up — F/M 2025 Physics P3 /33 Q2
@@ -605,3 +605,8 @@ All four O/N/25 Mechanics variants (/41,/42,/43,/45) are reviewed: **28 question
 ## O/N 2025 Physics P3 completion
 
 All seven O/N/25 Physics P3 variants (/31,/33,/34,/35,/36,/37,/38) are reviewed: **14 tasks**. Q2 in /33 and /34 was expanded to include skill 3.4 (limitations and improvements), as explicitly assessed in the published MS. Exact ordered assertions cover both tasks in all variants. Overall 2025 question-level progress is **41/51 components and 381/609 references**; O/N is **19/23 components and 109/269 references**. Only O/N Physics P1 /11,/12,/13,/14 remains. See question-vault/2025-question-level-verification.md.
+
+
+## O/N 2025 Physics P1 completion and 2025 inventory reconciliation
+
+All four O/N/25 Physics P1 variants (/11,/12,/13,/14) are reviewed: **160 MCQs**. O/N 2025 is now complete at **23/23 components and 269/269 references**. The full 2025 inventory is 51 components /609 references: F/M 5/5 (67), M/J 17/23 (205/273), O/N 23/23 (269/269). Overall progress is **45/51 components and 541/609 references**. Six M/J components remain: 9709/15, 9709/45, 9702/14, 9702/24, 9702/37 and 9702/38 (68 references). These are still in the requested AS scope.
