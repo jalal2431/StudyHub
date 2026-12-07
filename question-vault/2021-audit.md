@@ -98,3 +98,12 @@ The current 2021 P1/P2 map has been independently checked against the final numb
 No map changes were needed. Current 2021 total remains **88 references across 12 components** (M/J 46; O/N 42). The old mapping batches and their topic-level classifications are preserved as originally documented above.
 
 See [the 2021 CS source-endpoint audit](2021-cs-source-endpoint-audit.md) for the full component-by-component QP, MS and insert crosswalk.
+
+
+## External component inventory reconciliation — 7 December 2026
+
+The independent official inventory audit confirms that Cambridge's March, June and November 2021 grade-threshold tables list **39 requested AS components**: 5 February/March, 17 May/June and 17 October/November. StudyHub's catalogue contains all 39 expected QP/MS pairs, and the topical map contains the exact same 39 component keys.
+
+The 2021 AS total is **471 mapped references** (67 F/M + 203 M/J + 201 O/N), comprising 125 Maths references and 346 Physics references. Physics P3 is session-specific: March /33; June /31,/32,/33,/34,/35; November /31,/33,/34,/35,/36. The June and November sets are not interchangeable.
+
+No catalogue or question-map records were changed. Exact external source inventory and QP/MS crosswalk: [2021 external AS component inventory audit](2021-external-component-inventory-audit.md).
