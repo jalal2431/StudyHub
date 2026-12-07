@@ -2434,4 +2434,44 @@ assert.deepEqual(fm25MathsP1V12.map(r=>Number(r.question)),Array.from({length:11
 assert.deepEqual(fm25MathsP1V12.map(r=>r.topicIds),fm25MathsP1V12Expected,"9709/12/F/M/25 Maths P1 topic assignments match the reviewed QP/MS");
 assert.ok(fm25MathsP1V12.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m25_qp_12.pdf"),"9709/12/F/M/25 Maths P1 uses topic-level tags and exact direct QP source");
 
+
+/* M/J 2025 Mechanics P4: exact topic arrays for all seven questions in all three variants. */
+const mj25MathsP4Expected={
+ "41":[
+  ["9709-p4-4.1","9709-p4-4.3"],
+  ["9709-p4-4.1"],
+  ["9709-p4-4.2"],
+  ["9709-p4-4.3","9709-p4-4.5"],
+  ["9709-p4-4.4","9709-p4-4.5"],
+  ["9709-p4-4.1","9709-p4-4.3","9709-p4-4.5"],
+  ["9709-p4-4.2"]
+ ],
+ "42":[
+  ["9709-p4-4.2","9709-p4-4.5"],
+  ["9709-p4-4.4","9709-p4-4.5"],
+  ["9709-p4-4.1"],
+  ["9709-p4-4.2"],
+  ["9709-p4-4.1","9709-p4-4.2","9709-p4-4.3"],
+  ["9709-p4-4.2"],
+  ["9709-p4-4.5"]
+ ],
+ "43":[
+  ["9709-p4-4.4","9709-p4-4.5"],
+  ["9709-p4-4.3"],
+  ["9709-p4-4.2"],
+  ["9709-p4-4.1"],
+  ["9709-p4-4.3","9709-p4-4.5"],
+  ["9709-p4-4.1","9709-p4-4.5"],
+  ["9709-p4-4.2"]
+ ]
+};
+for(const [component,expected] of Object.entries(mj25MathsP4Expected)){
+ const rows=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.code==="9709"&&r.year==="25"&&r.session==="s"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,7,"9709/"+component+"/M/J/25 has all seven Mechanics questions");
+ assert.deepEqual(rows.map(r=>Number(r.question)),[1,2,3,4,5,6,7],"9709/"+component+"/M/J/25 question numbering is complete and sequential");
+ assert.deepEqual(rows.map(r=>r.topicIds),expected,"9709/"+component+"/M/J/25 topic assignments match the reviewed QP/MS");
+ assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_"+component+".pdf"),"9709/"+component+"/M/J/25 uses topic-level tags and the exact direct QP source");
+}
+assert.equal(Object.values(mj25MathsP4Expected).reduce((n,rows)=>n+rows.length,0),21,"M/J 2025 Mechanics review covers all 21 questions across /41,/42,/43");
+
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
