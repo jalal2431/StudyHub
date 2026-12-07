@@ -387,7 +387,7 @@ addTopics("maths","p4","9709","24","m","42","https://pastpapers.papacambridge.co
  {question:2,topicIds:["9709-p4-4.2"]},
  {question:3,topicIds:["9709-p4-4.1","9709-p4-4.4","9709-p4-4.5"]},
  {question:4,topicIds:["9709-p4-4.1"]},
- {question:5,topicIds:["9709-p4-4.2","9709-p4-4.4"]},
+ {question:5,topicIds:["9709-p4-4.2"]},
  {question:6,topicIds:["9709-p4-4.4","9709-p4-4.5"]},
  {question:7,topicIds:["9709-p4-4.1","9709-p4-4.2","9709-p4-4.3","9709-p4-4.4"]}
 ]);
@@ -415,7 +415,7 @@ addTopics("maths","p4","9709","24","w","41","https://pastpapers.papacambridge.co
  {question:3,topicIds:["9709-p4-4.1"]},
  {question:4,topicIds:["9709-p4-4.2"]},
  {question:5,topicIds:["9709-p4-4.2","9709-p4-4.3","9709-p4-4.4"]},
- {question:6,topicIds:["9709-p4-4.1","9709-p4-4.4"]},
+ {question:6,topicIds:["9709-p4-4.1"]},
  {question:7,topicIds:["9709-p4-4.4","9709-p4-4.5"]},
  {question:8,topicIds:["9709-p4-4.2"]}
 ]);
