@@ -514,3 +514,8 @@ All requested 2024 AS Maths/Physics components are now question-level reviewed: 
 ## 2025 question-level audit progress — 7 December 2026
 
 A separate question-level review is now underway, distinct from the completed external inventory and endpoint checks. F/M Maths P1 /12 is reviewed: 1/51 components and 11/609 references overall; F/M 1/5 components and 11/67 references. See `2025-question-level-verification.md`.
+
+
+## 2025 F/M question-level progress
+
+F/M 2025 Maths P1 /12 (11 questions) and Maths P4 /42 (7 questions) have been reviewed against their Cambridge QP/MS pairs. The /42 mapping corrections are Q4 4.2+4.3, Q5 4.2+4.4, and Q6 4.1+4.2+4.3. Exact assertions cover both completed components. Overall 2025 progress is **2/51 components and 18/609 references**; F/M is **2/5 and 18/67**. See `question-vault/2025-question-level-verification.md`.
