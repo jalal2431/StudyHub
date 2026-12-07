@@ -301,3 +301,40 @@ Chapter key: 1 Physical quantities and units; 2 Kinematics; 3 Dynamics; 4 Forces
 - [9702/23 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_23.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_ms_23.pdf)
 
 Exact ordered chapter-array assertions now cover all 22 questions, sequential numbering, chapter-level mapping and exact direct QP URLs. The entire 2023 O/N session has **12/17** components reviewed (Maths P1/P4 six; Physics P1 three; Physics P2 three). Combined 2023 progress is **34/39 components**: F/M 5/5, M/J 17/17, O/N 12/17. Only O/N Physics P3 (five variants) remains. The external inventory remains 39 components / 480 mapped references.
+
+
+## October/November 2023 Physics Paper 3 — completed 5/5 variants
+
+All five released O/N Physics P3 components were reviewed task-by-task against the Cambridge question papers and matching mark schemes: 9702/31, /33, /34, /35 and /36. This is the official session set; there is no /32 in O/N/23. The five papers contain **10 practical tasks**.
+
+### Task-by-task review
+
+| Component | Task 1 | Task 2 |
+|---|---|---|
+| 9702/31 | Circuit current ratios against wire length; table, graph, gradient/intercept and constants | Trolley/ramp displaces water; two angle/volume sets, uncertainty, relationship check and limitations/improvements |
+| 9702/33 | Pendulum with a rod contact; period against effective length, graph and determination of (g) | Inclined wooden strip; dimensions, force measurements, moment relationship, uncertainty and evaluation |
+| 9702/34 | Bridge-style circuit; (b/a) against (1/R), graph and constants | Water jet trajectory; geometry, repeated height readings, uncertainty and relationship evaluation |
+| 9702/35 | Circuit and metal-wire resistivity; (1/I) against (R_1+R_2), micrometer and resistivity calculation | Falling mass hanger; paper-clip mass, time/acceleration, uncertainty and relationship evaluation |
+| 9702/36 | Circuit voltage against reciprocal resistance; graph and constants | Linked rubber bands; extension and drop measurements, uncertainty and model evaluation |
+
+### Practical-skill mappings
+
+Both tasks in every variant have explicit practical-skill tags. The reviewed Q1 tasks share the skill set for apparatus/instructions, measurement, data collection, range/quality, tables, graphs and gradient/intercept analysis:
+
+- Q1: `9702-p3-1.1`, `1.2`, `1.3`, `1.4`, `2.1`, `2.2`, `2.3`, `3.1`.
+
+The reviewed Q2 tasks share the skill set for apparatus/instructions, measurement, data collection, data recording, conclusions, uncertainty and evaluation. The final subparts explicitly ask candidates to identify limitations and suggest improvements:
+
+- Q2: `9702-p3-1.1`, `1.2`, `1.3`, `1.4`, `2.2`, `3.2`, `3.3`, `3.4`.
+
+The map already used these two arrays for the O/N variants, so no topical-map data change was needed. Added exact ordered practical-skill assertions for both tasks in all five variants, including complete task numbering, mapping level and exact direct QP source.
+
+### Official Cambridge source pairs
+
+- [9702/31 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_31.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_ms_31.pdf)
+- [9702/33 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_33.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_ms_33.pdf)
+- [9702/34 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_34.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_ms_34.pdf)
+- [9702/35 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_35.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_ms_35.pdf)
+- [9702/36 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_qp_36.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w23_ms_36.pdf)
+
+The 2023 October/November session is now **17/17 components** complete at question/task level. Combined 2023 progress is **39/39 components**: F/M 5/5, M/J 17/17 and O/N 17/17. The full 2023 question-level review is closed; the independent external inventory remains 39 components / 480 mapped references.
