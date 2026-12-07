@@ -544,3 +544,8 @@ M/J 2025 Maths P1 /11 is reviewed: **10/10 questions** against its Cambridge QP/
 ## 2025 M/J Maths P1 completion
 
 All three M/J 2025 Maths P1 variants are now reviewed: /11 (10 questions), /12 (11) and /13 (11), **32 questions total**. Corrections: /12 Q2 adds 1.3; /13 Q7 adds 1.8 and Q10 adds 1.2. Exact ordered assertions cover every question. Overall 2025 progress is **8/51 components and 99/609 references**; M/J is **3/17 components and 32 references**. See `question-vault/2025-question-level-verification.md`.
+
+
+## 2025 M/J Maths P1 and P4 progress
+
+All three M/J 2025 Maths P1 variants (32 questions) and all three Maths P4 variants (21 questions) are now reviewed: **6/17 components and 53 references**. P4 corrections: /41 Q1,Q4,Q5,Q6; /42 Q2,Q5; /43 Q1,Q2,Q5,Q6. Exact ordered assertions cover every P1/P4 question. Overall 2025 progress is **11/51 components and 120/609 references**. See `question-vault/2025-question-level-verification.md`.
