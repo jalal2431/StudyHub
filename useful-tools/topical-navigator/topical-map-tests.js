@@ -1196,6 +1196,36 @@ assert.equal(new Set(scoped2022ASMap.map(r=>[r.code,r.session,r.component].join(
 for(const [session,expected] of Object.entries({m:67,s:204,w:202})){
  assert.equal(scoped2022ASMap.filter(r=>r.session===session).length,expected,"2022 Maths/Physics AS map contains "+expected+" references in session "+session);
 }
+const expected2021ASComponents=[
+ "maths/9709/m/12","maths/9709/m/42","physics/9702/m/12","physics/9702/m/22","physics/9702/m/33",
+ ...["11","12","13"].map(c=>"maths/9709/s/"+c),
+ ...["41","42","43"].map(c=>"maths/9709/s/"+c),
+ ...["11","12","13"].map(c=>"physics/9702/s/"+c),
+ ...["21","22","23"].map(c=>"physics/9702/s/"+c),
+ ...["31","32","33","34","35"].map(c=>"physics/9702/s/"+c),
+ ...["11","12","13"].map(c=>"maths/9709/w/"+c),
+ ...["41","42","43"].map(c=>"maths/9709/w/"+c),
+ ...["11","12","13"].map(c=>"physics/9702/w/"+c),
+ ...["21","22","23"].map(c=>"physics/9702/w/"+c),
+ ...["31","33","34","35","36"].map(c=>"physics/9702/w/"+c)
+].sort();
+const actual2021ASCatalogue=papers.filter(p=>p.year==="21"&&((p.subject==="maths"&&p.code==="9709"&&["Pure Mathematics 1","Mechanics 1"].includes(p.title))||(p.subject==="physics"&&p.code==="9702"&&["Multiple Choice","AS Structured Questions","Advanced Practical Skills"].includes(p.title)))).map(p=>[p.subject,p.code,p.session,p.component].join("/")).sort();
+assert.equal(actual2021ASCatalogue.join("|"),expected2021ASComponents.join("|"),"2021 Maths/Physics catalogue matches Cambridge's official March/June/November AS component inventory exactly");
+const actual2021ASMap=[...new Set(map.filter(r=>r.year==="21"&&((r.subject==="maths"&&r.code==="9709"&&["p1","p4"].includes(r.paperId))||(r.subject==="physics"&&r.code==="9702"&&["p1-p2","p3"].includes(r.paperId)))).map(r=>[r.subject,r.code,r.session,r.component].join("/")))].sort();
+assert.equal(actual2021ASMap.join("|"),expected2021ASComponents.join("|"),"2021 Maths/Physics topical map matches Cambridge's official March/June/November AS component inventory exactly");
+const physicsP3Expected2021={m:["33"],s:["31","32","33","34","35"],w:["31","33","34","35","36"]};
+for(const [session,expected] of Object.entries(physicsP3Expected2021)){
+ const catalogueSet=[...new Set(papers.filter(p=>p.subject==="physics"&&p.code==="9702"&&p.year==="21"&&p.session===session&&p.title==="Advanced Practical Skills").map(p=>p.component))].sort();
+ const mapSet=[...new Set(map.filter(r=>r.subject==="physics"&&r.code==="9702"&&r.paperId==="p3"&&r.year==="21"&&r.session===session).map(r=>r.component))].sort();
+ assert.equal(catalogueSet.join("|"),expected.join("|"),"2021 Physics P3 "+session+" catalogue set matches Cambridge's session-specific inventory");
+ assert.equal(mapSet.join("|"),expected.join("|"),"2021 Physics P3 "+session+" map set matches Cambridge's session-specific inventory");
+}
+const scoped2021ASMap=map.filter(r=>r.year==="21"&&((r.subject==="maths"&&r.code==="9709"&&["p1","p4"].includes(r.paperId))||(r.subject==="physics"&&r.code==="9702"&&["p1-p2","p3"].includes(r.paperId))));
+assert.equal(scoped2021ASMap.length,471,"2021 requested Maths/Physics AS components total 471 mapped references across F/M, M/J and O/N");
+assert.equal(new Set(scoped2021ASMap.map(r=>[r.code,r.session,r.component].join("/"))).size,39,"2021 requested Maths/Physics AS inventory contains 39 components across three sessions");
+for(const [session,expected] of Object.entries({m:67,s:203,w:201})){
+ assert.equal(scoped2021ASMap.filter(r=>r.session===session).length,expected,"2021 Maths/Physics AS map contains "+expected+" references in session "+session);
+}
 const physicsP3_2026=["31","32","33","34","35","37","38"];
 for(const component of physicsP3_2026){
  const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.code==="9702"&&r.year==="26"&&r.session==="s"&&r.component===component);
