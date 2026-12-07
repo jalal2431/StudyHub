@@ -2539,4 +2539,20 @@ for(const [component,expected] of Object.entries(mj25PhysicsP3Expected)){
 }
 assert.equal(Object.values(mj25PhysicsP3Expected).reduce((n,rows)=>n+rows.length,0),10,"M/J 2025 Physics P3 review covers all 10 practical tasks across /31–/35");
 
+
+/* O/N 2024 Mechanics P4: corrected topic-level mapping for all 22 questions. */
+const on24MathsP4Expected={
+ "41":[["4.4"],["4.1","4.5"],["4.1"],["4.2"],["4.2","4.3"],["4.1"],["4.4","4.5"],["4.2"]],
+ "42":[["4.2"],["4.1","4.5"],["4.1","4.4","4.5"],["4.1"],["4.2","4.3"],["4.2"],["4.1","4.2","4.4"]],
+ "43":[["4.5"],["4.1"],["4.1","4.4","4.5"],["4.3","4.5"],["4.1","4.4"],["4.2"],["4.2","4.4"]]
+};
+for(const [component,expected] of Object.entries(on24MathsP4Expected)){
+ const rows=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.code==="9709"&&r.year==="24"&&r.session==="w"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,expected.length,"9709/"+component+"/O/N/24 Mechanics has every question mapped");
+ assert.deepEqual(rows.map(r=>Number(r.question)),Array.from({length:expected.length},(_,i)=>i+1),"9709/"+component+"/O/N/24 Mechanics question numbering is complete");
+ assert.deepEqual(rows.map(r=>r.topicIds.map(id=>id.split("-").at(-1))),expected,"9709/"+component+"/O/N/24 Mechanics assignments match the reviewed QP/MS methods");
+ assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w24_qp_"+component+".pdf"),"9709/"+component+"/O/N/24 Mechanics uses topic-level tags and exact direct QP source");
+}
+assert.equal(Object.values(on24MathsP4Expected).reduce((n,rows)=>n+rows.length,0),22,"O/N 2024 Mechanics review covers all 22 questions across /41,/42,/43");
+
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
