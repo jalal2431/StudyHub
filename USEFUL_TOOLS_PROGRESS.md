@@ -3861,3 +3861,15 @@ The external expected-component audit for the requested AS Maths/Physics scope i
 ## Next scope boundary
 
 The 2020–2026 released AS component inventory is closed for the requested Maths P1/P4 and Physics P1/P2/P3 papers. Revisit 2026 O/N only after Cambridge releases its QP/MS files. Any later A2 expansion remains a separate, explicitly deferred scope.
+
+
+# Question-level verification — 2020 first Physics batch — 7 December 2026
+
+- Completed printed-paper review of 9702/12/F/M/20 (40 MCQs) and 9702/22/F/M/20 (7 structured questions), with the matching March 2020 MS PDFs opened for component/header confirmation.
+- Corrected multiple Physics P1 chapter assignments and expanded P1/P2 multi-part questions to retain every relevant current AS chapter in the crosswalk. Exact question-order chapter arrays are now regression-tested.
+- Q14 in 9702/12/F/M/20 (work done on a gas) is flagged for expert review: the formula is printed on the legacy formula sheet, but the 2019–2021 syllabus lists ideal gases as A Level-only. Its current chapter-5 mapping is provisional.
+- Report: `question-vault/2020-question-level-verification.md`.
+- Changed files: `useful-tools/topical-navigator/topical-map.js`, `useful-tools/topical-navigator/topical-map-tests.js`, the report, and this progress ledger. No catalogue records or PDF URLs changed.
+- Remaining 2020 work: 9709/12 and /42 F/M; 9702/33 F/M; then all 17 O/N components. Do not mark 2020 complete until every question/task's classification has been checked against its own QP.
+- Next batch: independently review 9709/12 and 9709/42 F/M/20, including any multi-topic question tags, then verify 9702/33 F/M/20 practical task skill mapping.
+- Scope remains AS Pakistan: Maths P1/P4, Physics P1/P2/P3, all official variants, 2020–2026 released sessions; 2026 O/N pending release; A2 deferred.
