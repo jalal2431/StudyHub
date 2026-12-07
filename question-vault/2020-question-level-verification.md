@@ -97,3 +97,35 @@ All 12 questions are present in the map with the exact QP URL. Q1–Q8 retain th
 The regression test now asserts the complete ordered topic-ID array for all 12 questions, including every multi-topic tag, instead of checking only the first tag.
 
 This extends the current PR's question-level review to 9709/12 F/M/20. 9709/42 F/M/20 remains pending: the direct PapaCambridge PDF could not be parsed in this review session, so no unsupported classification changes have been made.
+
+
+## Further February/March 2020 review — 9709/42 and 9702/33
+
+### 9709/42 Mechanics — seven questions
+
+The printed 9709/42/F/M/20 question paper and matching March 2020 mark scheme were checked. The existing seven question tags match the actual content, so no topical-map data change was needed:
+
+| Question | Verified current Mechanics topic IDs | Content basis |
+|---|---|---|
+| 1 | 4.5 | Power and work |
+| 2 | 4.2, 4.1 | Constant acceleration; friction and equilibrium |
+| 3 | 4.5 | Conservation of energy and work-energy |
+| 4 | 4.2 | Constant acceleration |
+| 5 | 4.1 | Force components and equilibrium |
+| 6 | 4.4, 4.2, 4.3 | Newton's laws, kinematics and momentum |
+| 7 | 4.2 | Displacement, velocity and acceleration from a piecewise motion function |
+
+The existing regression assertions already compare all seven exact question-topic sets.
+
+### 9702/33 Practical — two tasks
+
+The printed 9702/33/F/M/20 question paper and matching March 2020 mark scheme were checked. Both tasks match the existing practical-skill crosswalk:
+
+- **Q1 — rocking oscillations of a rod:** apparatus setup, measurement and repeated readings, tabulation of raw/calculated values, graph plotting, gradient and intercept.
+- **Q2 — magnetic field from a current-carrying coil:** apparatus setup, measurements and repeated configuration, uncertainty, calculated values, relationship/conclusion, limitations and improvements.
+
+The existing skill arrays correctly separate the graph/gradient work in Q1 from the uncertainty/evaluation work in Q2. The regression test already asserts both exact task skill sets and the direct QP source.
+
+### February/March 2020 session status
+
+All five official in-scope F/M/20 components have now received a question-level review: 9709/12, 9709/42, 9702/12, 9702/22 and 9702/33. The unresolved note for 9702/12 Q14 (work done on a gas) remains open and is not silently treated as resolved. This does not complete 2020 as a whole: the 17 October/November components remain to be reviewed.
