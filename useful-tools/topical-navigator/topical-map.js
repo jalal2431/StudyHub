@@ -1627,13 +1627,13 @@ addChapterTopics("22","s","13","https://pastpapers.papacambridge.com/directories
  [1],[1],[1],[1],[1],[2],[2],[3],[3],[2],[3],[4],[4],[4],[4],[5],[5],[5],[5],[6],[6],[7],[7],[7],[7],[7],[8],[8],[8],[8],[8],[9],[9],[9],[9],[10],[10],[10],[11],[11]
 ]);
 addChapterTopics("22","w","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w22_qp_11.pdf",[
- [1],[9],[1],[1],[2],[2],[3],[3],[3],[3],[4],[4],[4],[4],[4],[6],[5],[5],[6],[6],[7],[7],[7],[7],[7],[8],[8],[8],[8],[8],[9],[9],[9],[10],[10],[10],[10],[11],[11],[11]
+ [1],[1],[1],[1],[2],[2],[3],[3],[3],[3],[4],[4],[4],[4],[4],[5],[5],[5],[6],[6],[7],[7],[7],[7],[7],[8],[8],[8],[8],[8],[9],[9],[9],[9],[10],[10],[10],[11],[11],[11]
 ]);
 addChapterTopics("22","w","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w22_qp_12.pdf",[
- [1],[1],[1],[1],[2],[2],[2],[3],[3],[3],[3],[4],[4],[4],[4],[4],[5],[5],[5],[6],[6],[7],[7],[7],[7],[8],[8],[8],[8],[8],[9],[9],[9],[9],[10],[10],[10],[11],[11],[11]
+ [1],[1],[1],[1],[2],[2],[2],[3],[3],[3],[3],[4],[4],[4],[4],[4],[5],[5],[5],[6],[6],[7],[7],[7],[7],[8],[8],[8],[8],[8],[9],[10],[9],[9],[10],[10],[10],[11],[11],[11]
 ]);
 addChapterTopics("22","w","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w22_qp_13.pdf",[
- [5],[1],[1],[1],[2],[2],[3],[3],[3],[3],[4],[4],[4],[4],[4],[5],[5],[5],[6],[6],[7],[7],[7],[7],[8],[8],[8],[8],[8],[9],[10],[9],[9],[10],[10],[10],[10],[11],[11],[11]
+ [1],[1],[1],[1],[2],[2],[3],[3],[3],[3],[4],[4],[4],[4],[4],[5],[5],[5],[6],[6],[7],[7],[7],[7],[8],[8],[8],[8],[8],[9],[10],[9],[9],[10],[10],[10],[10],[11],[11],[11]
 ]);
 
 // 2022 Physics Paper 3 practical papers — all available components in the catalogue.
@@ -1700,13 +1700,13 @@ addChapterTopics("22","s","23","https://pastpapers.papacambridge.com/directories
  [1],[2,5],[2,3],[5,9],[7],[9,10],[11]
 ]);
 addChapterTopics("22","w","21","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w22_qp_21.pdf",[
- [1],[2,3,4,5,6],[1,5],[7,8],[9,10],[11]
+ [1],[2,5,6],[4,5],[7],[9,10],[11]
 ]);
 addChapterTopics("22","w","22","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w22_qp_22.pdf",[
- [1,5],[2,3,4],[1,4,6],[3,5,6],[7,8],[9,10],[11]
+ [1],[2,3,4],[4],[5,6],[8],[9,10],[11]
 ]);
 addChapterTopics("22","w","23","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w22_qp_23.pdf",[
- [1],[2,3],[4,5,6],[7,8],[9,10],[11]
+ [1],[2,3],[4],[7],[9,10],[11]
 ]);
 
 // 2022 Mathematics AS Pure 1 and Mechanics 1 — all available catalogue components.
@@ -1840,19 +1840,19 @@ addTopics("maths","p4","9709","22","s","43","https://pastpapers.papacambridge.co
 ]);
 addTopics("maths","p4","9709","22","w","41","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w22_qp_41.pdf",[
   {question:1,topicIds:["9709-p4-4.1"]},
- {question:2,topicIds:["9709-p4-4.4"]},
- {question:3,topicIds:["9709-p4-4.5"]},
- {question:4,topicIds:["9709-p4-4.1","9709-p4-4.3","9709-p4-4.2"]},
+ {question:2,topicIds:["9709-p4-4.3","9709-p4-4.5"]},
+ {question:3,topicIds:["9709-p4-4.1","9709-p4-4.4","9709-p4-4.5"]},
+ {question:4,topicIds:["9709-p4-4.1","9709-p4-4.2","9709-p4-4.4"]},
  {question:5,topicIds:["9709-p4-4.2"]},
- {question:6,topicIds:["9709-p4-4.3","9709-p4-4.1","9709-p4-4.5"]}
+ {question:6,topicIds:["9709-p4-4.1","9709-p4-4.5"]}
 ]);
 addTopics("maths","p4","9709","22","w","42","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w22_qp_42.pdf",[
   {question:1,topicIds:["9709-p4-4.5"]},
- {question:2,topicIds:["9709-p4-4.1","9709-p4-4.3"]},
+ {question:2,topicIds:["9709-p4-4.1","9709-p4-4.2","9709-p4-4.4"]},
  {question:3,topicIds:["9709-p4-4.1"]},
- {question:4,topicIds:["9709-p4-4.5"]},
- {question:5,topicIds:["9709-p4-4.3","9709-p4-4.2"]},
- {question:6,topicIds:["9709-p4-4.4","9709-p4-4.2"]},
+ {question:4,topicIds:["9709-p4-4.4","9709-p4-4.5"]},
+ {question:5,topicIds:["9709-p4-4.2","9709-p4-4.4"]},
+ {question:6,topicIds:["9709-p4-4.2","9709-p4-4.3"]},
  {question:7,topicIds:["9709-p4-4.2"]}
 ]);
 addTopics("maths","p4","9709","22","w","43","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w22_qp_43.pdf",[
@@ -1861,8 +1861,8 @@ addTopics("maths","p4","9709","22","w","43","https://pastpapers.papacambridge.co
  {question:3,topicIds:["9709-p4-4.1"]},
  {question:4,topicIds:["9709-p4-4.2"]},
  {question:5,topicIds:["9709-p4-4.2"]},
- {question:6,topicIds:["9709-p4-4.5"]},
- {question:7,topicIds:["9709-p4-4.1"]}
+ {question:6,topicIds:["9709-p4-4.1","9709-p4-4.4","9709-p4-4.5"]},
+ {question:7,topicIds:["9709-p4-4.1","9709-p4-4.2","9709-p4-4.3","9709-p4-4.4","9709-p4-4.5"]}
 ]);
 
 // 2026 May/June 9618 AS components — mapped independently from the printed QPs.

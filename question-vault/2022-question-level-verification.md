@@ -114,19 +114,64 @@ Variant /34 was checked directly as well: Q1 is a circuit investigation requirin
 
 Added exact ordered topic/chapter arrays and sequential-number assertions for all six Maths P1/P4 components, all three 40-question Physics P1 components, and Physics P2 /22 and /23. Tests also assert mapping level and exact direct QP URL. P2 /21 and P3 /31–/35 are not marked complete.
 
-## Updated 2022 status boundary
 
-The February/March batch is complete at 5/5 components. The May/June batch is now complete at **17/17 components**: six Maths P1/P4, three Physics P1, three Physics P2 and five Physics P3. Combined 2022 progress is **22/39 components**. All 17 October/November components remain pending. External inventory totals are unchanged.
+## October/November 2022 — final AS question-level review
 
-### May/June source papers and mark schemes
+All 17 O/N components were checked: Maths P1 /11,/12,/13 and P4 /41,/42,/43; Physics P1 /11,/12,/13, P2 /21,/22,/23 and P3 /31,/33,/34,/35,/36.
 
-- [9709/11 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s22_qp_11.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s22_ms_11.pdf)
-- [9709/12 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s22_qp_12.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s22_ms_12.pdf)
-- [9709/13 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s22_qp_13.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s22_ms_13.pdf)
-- [9709/41 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s22_qp_41.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s22_ms_41.pdf)
-- [9709/42 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s22_qp_42.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s22_ms_42.pdf)
-- [9709/43 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s22_qp_43.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s22_ms_43.pdf)
-- [9702/11 topic inventory](https://pastopic.com/cambridge/physics-9702/papers/2022/may-june/11) · [9702/12](https://pastopic.com/cambridge/physics-9702/papers/2022/may-june/12) · [9702/13](https://pastopic.com/cambridge/physics-9702/papers/2022/may-june/13)
-- [9702/21 QP](https://pastpapers.co/caie/A-Level/Physics-9702/2022-May-June/9702_s22_qp_21.pdf) · [MS](https://pastpapers.co/caie/A-Level/Physics-9702/2022-May-June/9702_s22_ms_21.pdf)
-- [9702/22 topic inventory](https://pastopic.com/cambridge/physics-9702/papers/2022/may-june/22) · [9702/23](https://pastopic.com/cambridge/physics-9702/papers/2022/may-june/23)
-- [9702/31–35 QPs](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s22_qp_31.pdf), [32](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s22_qp_32.pdf), [33](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s22_qp_33.pdf), [34](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s22_qp_34.pdf), [35](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s22_qp_35.pdf)
+### Pure Mathematics 1
+
+The existing question-level topic arrays for 9709/11, /12 and /13 match the printed papers. No mapping changes were required. Exact ordered assertions were added for all 33 questions.
+
+### Mechanics
+
+Ten questions had missing or incorrect topic tags:
+
+- **9709/41 Q2:** collision and kinetic-energy loss use Momentum (4.3) and Work, energy and power (4.5), not Newton's laws (4.4).
+- **9709/41 Q3:** constant-speed power and the accelerating car/trailer parts require Forces and equilibrium (4.1), Newton's laws (4.4) and Work, energy and power (4.5).
+- **9709/41 Q4:** the rough-plane block uses Forces and equilibrium (4.1), Kinematics (4.2) and Newton's laws (4.4); replaced the incorrect Momentum tag.
+- **9709/41 Q6:** limiting equilibrium and the stated energy method require Forces and equilibrium (4.1) and Work, energy and power (4.5); removed the unsupported Momentum tag.
+- **9709/42 Q2:** limiting equilibrium followed by accelerated motion uses Forces and equilibrium (4.1), Kinematics (4.2) and Newton's laws (4.4).
+- **9709/42 Q4:** the accelerating car power calculation uses Newton's laws (4.4) and Work, energy and power (4.5).
+- **9709/42 Q5:** connected particles use Kinematics (4.2) and Newton's laws (4.4), not Momentum (4.3).
+- **9709/42 Q6:** the collisions use Kinematics (4.2) and Momentum (4.3), not Newton's laws (4.4).
+- **9709/43 Q6:** the car/caravan power and acceleration parts use Forces and equilibrium (4.1), Newton's laws (4.4) and Work, energy and power (4.5).
+- **9709/43 Q7:** limiting equilibrium, subsequent motion, collision/coalescence and the accepted energy method use all five Mechanics areas: Forces and equilibrium (4.1), Kinematics (4.2), Momentum (4.3), Newton's laws (4.4) and Work, energy and power (4.5).
+
+### Physics P1
+
+The three 40-question chapter arrays were checked against the per-question topic inventories:
+
+- **9702/11:** corrected Q2 to Physical quantities and units (1), Q16 to Work, energy and power (5), and Q34 to Electricity (9).
+- **9702/12:** corrected Q32 to D.C. circuits (10).
+- **9702/13:** corrected Q1 to Physical quantities and units (1).
+
+### Physics P2
+
+- **9702/21:** Q2 is Kinematics, Work/energy and Deformation (2,5,6), not a five-chapter combination; Q3 is Forces and Work/energy (4,5), not Physical quantities and Work/energy; Q4 is Waves (7), not Waves and Superposition.
+- **9702/22:** Q1 is Physical quantities and units (1) only; Q3 is Forces, density and pressure (4) only; Q4 is Work, energy and power and Deformation (5,6), not Dynamics; Q5 is Superposition (8) only.
+- **9702/23:** Q3 is Forces, density and pressure (4) only; Q4 is Waves (7) only.
+
+### Physics P3 practical skills
+
+All five O/N variants (/31,/33,/34,/35,/36) were checked against their printed QPs. Their existing two-task arrays are retained and now have exact regression assertions: Q1 uses the measurement/table/graph/gradient/intercept/derived-constant skill set; Q2 uses practical measurement, uncertainty, calculated quantities, comparison and evaluation skills.
+
+## O/N regression coverage
+
+Added exact ordered topic/chapter assertions for all six Maths P1/P4 components, all three 40-question Physics P1 components and all three Physics P2 components. Added exact P3 Q1/Q2 skill-array assertions for all five O/N variants. Tests assert sequential numbering, mapping level and exact direct QP source.
+
+## Final 2022 status
+
+The F/M batch is complete at 5/5, the M/J batch at 17/17 and the O/N batch at 17/17. **All 39/39 components in the 2022 AS Maths P1/P4 and Physics P1/P2/P3 scope have now received question-level review.** The external inventory totals and QP/MS catalogue records are unchanged. The next year-level scope is 2023, following the same all-variants process.
+
+### October/November source papers and mark schemes
+
+- [9709/11 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w22_qp_11.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w22_ms_11.pdf)
+- [9709/12 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w22_qp_12.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w22_ms_12.pdf)
+- [9709/13 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w22_qp_13.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w22_ms_13.pdf)
+- [9709/41 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w22_qp_41.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w22_ms_41.pdf)
+- [9709/42 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w22_qp_42.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w22_ms_42.pdf)
+- [9709/43 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w22_qp_43.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w22_ms_43.pdf)
+- [9702/11 topic inventory](https://pastopic.com/cambridge/physics-9702/papers/2022/oct-nov/11) · [9702/12](https://pastopic.com/cambridge/physics-9702/papers/2022/oct-nov/12) · [9702/13](https://pastopic.com/cambridge/physics-9702/papers/2022/oct-nov/13)
+- [9702/21 topic inventory](https://pastopic.com/cambridge/physics-9702/papers/2022/oct-nov/21) · [9702/22](https://pastopic.com/cambridge/physics-9702/papers/2022/oct-nov/22) · [9702/23](https://pastopic.com/cambridge/physics-9702/papers/2022/oct-nov/23)
+- [9702/31 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w22_qp_31.pdf) · [9702/33 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w22_qp_33.pdf) · [9702/34 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w22_qp_34.pdf) · [9702/35 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w22_qp_35.pdf) · [9702/36 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w22_qp_36.pdf)

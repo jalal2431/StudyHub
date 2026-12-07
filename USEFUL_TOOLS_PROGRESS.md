@@ -4052,4 +4052,16 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Physics P3: all five variants /31–/35 were checked; the existing two-task practical-skill arrays match the printed tasks.
 - Added exact ordered regression assertions for all six Maths P1/P4 components, all three 40-question Physics P1 components, and all three Physics P2 components. Existing P3 tests cover all five variants.
 - Report: `question-vault/2022-question-level-verification.md`.
-- Combined 2022 progress: F/M 5/5 + M/J 17/17 = **22/39** components. All 17 O/N components remain pending.
+- At this earlier checkpoint, F/M and M/J were complete; the subsequent O/N closeout is recorded in the section below.
+
+
+## 2022 October/November question-level review — 7 December 2026
+
+- Completed all 17 O/N AS components: Maths P1 /11,/12,/13 and P4 /41,/42,/43; Physics P1 /11,/12,/13, P2 /21,/22,/23 and P3 /31,/33,/34,/35,/36.
+- Maths P1's 33 question assignments match the printed papers. Mechanics corrections: /41 Q2,Q3,Q4,Q6; /42 Q2,Q4,Q5,Q6; /43 Q6,Q7.
+- Physics P1 corrections: /11 Q2,Q16,Q34; /12 Q32; /13 Q1.
+- Physics P2 corrections: /21 Q2,Q3,Q4; /22 Q1,Q3,Q4,Q5; /23 Q3,Q4.
+- Physics P3: all five O/N variants were checked; exact Q1/Q2 practical-skill arrays are now asserted.
+- Added exact ordered regression assertions for all six Maths P1/P4 components, all three 40-question Physics P1 components, all three Physics P2 components, and all five Physics P3 variants.
+- Report: `question-vault/2022-question-level-verification.md`.
+- Combined 2022 progress: F/M 5/5 + M/J 17/17 + O/N 17/17 = **39/39** components. The complete 2022 AS question-level review is closed.
