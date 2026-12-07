@@ -4274,3 +4274,12 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - O/N 2024: **12/17 components and 194/204 references**. Physics P1/P2 and Maths P1/P4 are complete across all their in-scope variants.
 - Remaining 2024 question-level scope: Physics P3 variants /31,/33,/34,/35,/36 (5 components, 10 question/task references).
 - PR #130 merged the Maths P1 /13 question review; the P4 /41,/42,/43 audit and exact assertions are being carried forward separately.
+
+
+## O/N 2024 Physics P3 question-level closure — 7 December 2026
+
+- Reviewed Q1 and Q2 in all five released O/N 2024 Physics P3 components (/31,/33,/34,/35,/36) against their Cambridge QPs and matching published MS.
+- Confirmed the common skill structure: Q1 covers apparatus/measurement, data table/recording, graph plotting and graph interpretation; Q2 covers apparatus/measurement, recording/calculated values, conclusions, uncertainty, limitations and improvements.
+- Existing practical-skill topic arrays were retained; no topical-map correction was required.
+- Added exact regression assertions for both questions in all five variants, complete numbering, topic-level mapping and exact direct QP source URLs.
+- The 2024 requested AS Maths/Physics question-level inventory is now **39/39 components and 475/475 references**: F/M 5/5 (68), M/J 17/17 (203), O/N 17/17 (204). The 2024 scope is closed.
