@@ -3823,3 +3823,41 @@ The requested 2020–2026 AS external component inventory comparison is now comp
 ## Next focused work
 
 Perform one final cross-year audit of the 2020–2026 matrix and regression assumptions: independently sum the year/session counts, check the 257 component keys against catalogue and topical map, verify no cancelled or unreleased session has leaked into the official inventory, and reconcile the 2026 release boundary. Then record a single consolidated completion report and confirm CI, merge, post-merge regression and GitHub Pages deployment.
+
+
+# Final cross-year inventory closure — 7 December 2026
+
+The external expected-component audit for the requested AS Maths/Physics scope is now complete for all released 2020–2026 sessions. The year-by-year counts independently sum to **257 official components** and **3,119 mapped question/task references**.
+
+| Year | Expected components | Mapped references | Session boundary |
+|---|---:|---:|---|
+| 2020 | 22 | 276 | F/M + O/N; M/J cancelled |
+| 2021 | 39 | 471 | F/M + M/J + O/N |
+| 2022 | 39 | 473 | F/M + M/J + O/N |
+| 2023 | 39 | 480 | F/M + M/J + O/N |
+| 2024 | 39 | 475 | F/M + M/J + O/N |
+| 2025 | 51 | 609 | F/M + M/J + O/N |
+| 2026 | 28 | 335 | Released F/M + M/J only |
+| **Total** | **257** | **3,119** | **All released sessions in requested scope** |
+
+## Cross-year conclusions
+
+- Year-level audits compare the expected official component identifiers with catalogue QP/MS pairs and topical-map component keys. The expected, catalogue and map sets reconcile for every audited year.
+- The regression suite retains the global **257-component** catalogue check and each year's session-specific exact-set checks. The 2020 addition also asserts the exact 22-key set, 276 mapped references, session totals and continuous numbering.
+- The 2020 May/June series was cancelled and contributes no official entries. November 2020 Physics P3 excludes /32.
+- 2026 October/November QP/MS papers were not released at this checkpoint. They remain pending rather than represented by placeholders.
+- The current-syllabus Maths/Physics AS map total remains **3,119** (Maths 823 + Physics 2,296). With 9618 CS 522 references, the requested all-subject current-syllabus total remains **3,641**. The 37 legacy 9608 references are outside that scope.
+- External inventory completeness, QP/MS endpoint verification and question-level classification are separate evidence layers. The separate catalogue endpoint audit remains recorded as 257/257; this cross-year inventory closeout does not substitute for question-level review.
+
+## Merge and production verification
+
+- PR #102 — [2020 AS Maths/Physics external inventory](https://github.com/jalal2431/StudyHub/pull/102) — merged.
+- Merge commit: `d05dbe9b8e41dff67c6986317f1e446ffffdf0a7`.
+- PR regression/browser workflow: run `47859708083` — passed.
+- Post-merge Useful Tools regression/browser workflow: run `47859942632` — passed.
+- GitHub Pages build and deployment: run `47859940699` — passed.
+- Main is at the merge commit above. No catalogue or topical-map records were changed by the external-inventory batch; only the audit, matrix, ledger and regression assertions were updated.
+
+## Next scope boundary
+
+The 2020–2026 released AS component inventory is closed for the requested Maths P1/P4 and Physics P1/P2/P3 papers. Revisit 2026 O/N only after Cambridge releases its QP/MS files. Any later A2 expansion remains a separate, explicitly deferred scope.
