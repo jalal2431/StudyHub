@@ -441,7 +441,7 @@ Reviewed all 10 practical tasks across the five variants against their Cambridge
 |---|---|---|---|
 | 9702/31 | Oscillating mass/spring readings and graph | Paper rectangles curling on water; compare times for different dimensions | Includes 1.4 and 3.4 |
 | 9702/32 | LDR circuit; current against distance graph | Rubber-cord oscillations with two cord lengths | Includes 1.4 and 3.4 |
-| 9702/33 | Electrical circuit; voltage against wire length graph | Oscillating chain of paper clips and modelling-clay masses | Includes 3.4 after correction |
+| 9702/33 | Electrical circuit; voltage against wire length graph | Oscillating chain of paper clips and modelling-clay masses | Includes 1.4 and 3.4 after correction |
 | 9702/34 | Pendulum period against combined rod lengths | Steel balls falling through water; compare times for two ball diameters | Includes 1.4 and 3.4 |
 | 9702/35 | Magnet oscillation period against displacement | Suspended cardboard sheet; centre of gravity and displacement | Includes 3.4 |
 
@@ -449,10 +449,10 @@ All Q1 tasks retain the same ordered skills:
 `1.1, 1.2, 1.3, 1.4, 2.1, 2.2, 2.3, 3.1`.
 
 Final Q2 skills:
-- /31, /32 and /34: `1.1, 1.2, 1.3, 1.4, 2.2, 3.2, 3.3, 3.4`.
-- /33 and /35: `1.1, 1.2, 1.3, 2.2, 3.2, 3.3, 3.4`.
+- /31, /32, /33 and /34: `1.1, 1.2, 1.3, 1.4, 2.2, 3.2, 3.3, 3.4`.
+- /35: `1.1, 1.2, 1.3, 2.2, 3.2, 3.3, 3.4`.
 
-**Correction:** 9702/33 Q2 now includes skill 3.4 for identifying limitations and proposing improvements. The printed question explicitly asks for limitations/uncertainties and improvements; the previous array stopped at 3.3. Exact ordered practical-skill assertions now cover both tasks in all five variants, task numbering, skill-level classification and direct QP source.
+**Correction:** 9702/33 Q2 includes skill 1.4 because the task asks candidates to assess data quality using repeated trials and the stated percentage uncertainty, as well as skill 3.4 for identifying limitations and proposing improvements. The earlier test expectation omitted 1.4 and has been corrected; the topical map already contained both skills. Exact ordered practical-skill assertions now cover both tasks in all five variants, task numbering, skill-level classification and direct QP source.
 
 ### Cambridge QP/MS source pairs
 
