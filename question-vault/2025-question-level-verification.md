@@ -463,7 +463,7 @@ Final Q2 skills:
 
 ### M/J 2025 closure
 
-All 17 in-scope M/J 2025 components are now reviewed: Maths P1/P4 (53 questions), Physics P1 (120 MCQs), Physics P2 (22 structured questions) and Physics P3 (10 practical tasks). M/J is **17/17 components and 205/205 references**. Overall 2025 progress is **22/51 components and 272/609 references**.
+All 17 in-scope M/J 2025 components are now reviewed: Maths P1/P4 (53 questions), Physics P1 (120 MCQs), Physics P2 (22 structured questions) and Physics P3 (10 practical tasks). M/J reviewed subset is **17/23 components and 205/273 references**. Six official M/J components remain pending: 9709/15, 9709/45, 9702/14, 9702/24, 9702/37 and 9702/38.. Overall 2025 progress is **22/51 components and 272/609 references**.
 
 
 ## Regression follow-up — F/M 2025 Physics P3 /33 Q2
@@ -504,7 +504,7 @@ Exact ordered assertions cover all 43 questions, sequential numbering, topic-lev
 
 ### Updated 2025 question-level progress
 
-F/M remains **5/5 components and 67/67 references**; M/J remains **17/17 components and 205/205 references**; O/N is now **4/23 components and 43/269 references**. Overall 2025 progress is **26/51 components and 315/609 references**. The remaining O/N 2025 components are Maths P4 (four variants), Physics P1 (four), Physics P2 (four) and Physics P3 (seven).
+F/M remains **5/5 components and 67/67 references**; M/J remains **17/23 components and 205/273 references**; O/N is now **4/23 components and 43/269 references**. Overall 2025 progress is **26/51 components and 315/609 references**. The remaining O/N 2025 components are Maths P4 (four variants), Physics P1 (four), Physics P2 (four) and Physics P3 (seven).
 
 
 ## O/N 2025 Maths P4 /41, /42, /43 and /45 — reviewed
@@ -536,7 +536,7 @@ Exact ordered assertions cover all 28 questions, sequential numbering, topic-lev
 
 ### Updated 2025 question-level progress
 
-F/M remains **5/5 components and 67/67 references**; M/J remains **17/17 components and 205/205 references**; O/N is now **8/23 components and 71/269 references**. Overall 2025 progress is **30/51 components and 343/609 references**. Remaining O/N components are Physics P1 (four variants), Physics P2 (four) and Physics P3 (seven).
+F/M remains **5/5 components and 67/67 references**; M/J remains **17/23 components and 205/273 references**; O/N is now **8/23 components and 71/269 references**. Overall 2025 progress is **30/51 components and 343/609 references**. Remaining O/N components are Physics P1 (four variants), Physics P2 (four) and Physics P3 (seven).
 
 
 ## O/N 2025 Physics P3 /31, /33, /34, /35, /36, /37 and /38 — reviewed
@@ -568,4 +568,27 @@ Exact ordered regression assertions cover both tasks in all seven variants, task
 
 ### Updated 2025 question-level progress
 
-F/M remains **5/5 components and 67/67 references**; M/J remains **17/17 components and 205/205 references**; O/N is now **19/23 components and 109/269 references**. Overall 2025 progress is **41/51 components and 381/609 references**. The only remaining O/N 2025 components are Physics P1 /11,/12,/13,/14.
+F/M remains **5/5 components and 67/67 references**; M/J remains **17/23 components and 205/273 references**; O/N is now **19/23 components and 109/269 references**. Overall 2025 progress is **41/51 components and 381/609 references**. The only remaining O/N 2025 components are Physics P1 /11,/12,/13,/14.
+
+
+## O/N 2025 Physics P1 /11, /12, /13 and /14 — reviewed
+
+All four official October/November 2025 Physics Paper 1 variants were checked question-by-question against their exact QPs and matching published MS: **160/160 MCQs**. Existing chapter assignments were retained after review. Exact ordered chapter-array assertions now cover every question, complete numbering, chapter-level mapping and direct QP source.
+
+| Component | Questions 1–10 | Questions 11–20 | Questions 21–30 | Questions 31–40 |
+|---|---|---|---|---|
+| 9702/11 | 1,1,1,4,2,2,2,3,3,3 | 3,3,4,4,4,4,5,5,5,6 | 6,6,6,7,7,7,7,8,8,8 | 9,11,9,10,10,9,10,11,11,11 |
+| 9702/12 | 4,1,1,1,2,2,2,4,3,3 | 3,3,4,4,4,4,5,5,5,5 | 6,6,6,7,7,7,7,8,8,8 | 8,9,9,9,10,10,10,11,11,11 |
+| 9702/13 | 1,1,1,4,2,2,2,3,3,3 | 3,3,4,4,4,4,5,5,5,6 | 6,6,6,7,7,7,7,8,8,8 | 9,11,9,10,10,9,10,11,11,11 |
+| 9702/14 | 1,1,1,3,2,2,2,4,4,3+5 | 3+5,4,4,4,4,5,5,5,5,6 | 6,6,6,7,7,8,7,7,8,8 | 8,9,10,9,9,10,10,11,11,11 |
+
+### Cambridge QP/MS source pairs
+
+- [9702/11 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_11.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_11.pdf)
+- [9702/12 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_12.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_12.pdf)
+- [9702/13 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_13.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_13.pdf)
+- [9702/14 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_14.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_14.pdf)
+
+### Reconciled 2025 progress against the full official inventory
+
+F/M: **5/5 components, 67/67 references**. M/J: **17/23 components, 205/273 references**. O/N: **23/23 components, 269/269 references**. Overall: **45/51 components and 541/609 references**. Six official M/J components remain pending: 9709/15, 9709/45, 9702/14, 9702/24, 9702/37 and 9702/38. The six missing components account for the remaining 68 references; the full 2025 inventory remains 51 components and 609 references.
