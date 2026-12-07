@@ -600,3 +600,8 @@ All four O/N/25 Maths P1 variants (/11,/12,/13,/15) are reviewed: **43 questions
 ## O/N 2025 Maths P4 completion
 
 All four O/N/25 Mechanics variants (/41,/42,/43,/45) are reviewed: **28 questions**. Expanded /42 Q3 and Q7 with kinematics (4.2), /45 Q3 with forces and equilibrium (4.1), and /45 Q5 with kinematics (4.2), based on the methods shown in the published MS. Exact ordered assertions cover all questions. Overall 2025 question-level progress is **30/51 components and 343/609 references**; O/N is **8/23 components and 71/269 references**. See question-vault/2025-question-level-verification.md.
+
+
+## O/N 2025 Physics P3 completion
+
+All seven O/N/25 Physics P3 variants (/31,/33,/34,/35,/36,/37,/38) are reviewed: **14 tasks**. Q2 in /33 and /34 was expanded to include skill 3.4 (limitations and improvements), as explicitly assessed in the published MS. Exact ordered assertions cover both tasks in all variants. Overall 2025 question-level progress is **41/51 components and 381/609 references**; O/N is **19/23 components and 109/269 references**. Only O/N Physics P1 /11,/12,/13,/14 remains. See question-vault/2025-question-level-verification.md.
