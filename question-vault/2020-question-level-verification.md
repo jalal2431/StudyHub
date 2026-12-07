@@ -79,3 +79,21 @@ The previous map only retained one chapter per numbered question, even where lat
 This is a first batch, not a claim that all 2020 papers have passed question-level review. Remaining 2020 components include Maths P1 /12 and P4 /42 in F/M, Physics P3 /33 in F/M, and all 17 O/N components. Later years remain pending in the question-level audit.
 
 Next: review 9709/12 and 9709/42 F/M/20 against their printed papers and exact topic crosswalk, then review 9702/33 F/M/20 practical tasks.
+
+
+## Additional question-level review — 9709/12 F/M/20
+
+The printed [9709/12 February/March 2020 question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m20_qp_12.pdf) and matching [mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m20_ms_12.pdf) were opened and checked.
+
+All 12 questions are present in the map with the exact QP URL. Q1–Q8 retain their existing classifications. Q9–Q12 had incomplete or incorrect single-topic tags and are now corrected:
+
+| Question | Verified current P1 topic IDs | Reason |
+|---|---|---|
+| 9 | 1.1, 1.2 | Completing the square plus inverse/composite functions and domain |
+| 10 | 1.7, 1.8 | Differentiation, stationary point and integration |
+| 11 | 1.1, 1.5 | Quadratic in tan x and trigonometric solutions |
+| 12 | 1.1, 1.3 | Circle/line coordinate geometry and quadratic intersection |
+
+The regression test now asserts the complete ordered topic-ID array for all 12 questions, including every multi-topic tag, instead of checking only the first tag.
+
+This extends the current PR's question-level review to 9709/12 F/M/20. 9709/42 F/M/20 remains pending: the direct PapaCambridge PDF could not be parsed in this review session, so no unsupported classification changes have been made.
