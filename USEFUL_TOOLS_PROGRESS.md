@@ -4359,3 +4359,13 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Cambridge's /42 published MS notes that all candidates received full marks for Q4 and Q5 due to a series-specific issue and the MS was not used by examiners; the map follows the printed task requirements.
 - Full question-by-question mapping and QP/MS links: `question-vault/2025-question-level-verification.md`.
 - 2025 progress: **11/51 components and 120/609 references**. F/M is 5/5 and 67/67; M/J is 6/17 and 53 references.
+
+
+## M/J 2025 Physics P1 /11,/12,/13 closure — 8 December 2026
+
+- Reviewed all 120 MCQs across 9702/11,/12,/13 against the Cambridge QPs and published MS.
+- Corrections: /11 Q19 adds chapter 3 alongside chapter 5; /12 Q3 adds 1 alongside 4, Q7 adds 2 alongside 3, Q10 and Q13 add 5 alongside 3, Q24 adds 7 alongside 8; /13 Q11 adds 11 alongside 3.
+- Checked and retained all other assignments, including /13 Q19 in chapter 5 for kinetic energy.
+- Added exact ordered chapter-array assertions for all 120 questions, sequential numbering, chapter-level classification and exact direct QP sources.
+- Full final chapter sequences and QP/MS links: `question-vault/2025-question-level-verification.md`.
+- 2025 progress: **14/51 components and 240/609 references**. F/M remains 5/5 and 67/67; M/J is 9/17 and 173 references.
