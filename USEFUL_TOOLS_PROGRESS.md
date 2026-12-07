@@ -3998,3 +3998,12 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Reviewed all three O/N/21 Mechanics papers (9709/41, /42, /43) and matching mark schemes. Corrected multi-topic force, kinematics, Newton's laws, momentum and energy assignments; exact arrays cover all 20 P4 questions.
 - Report: `question-vault/2021-question-level-verification.md`.
 - 2021 O/N Maths P1/P4 (6 components) now question-level reviewed. The 11 O/N Physics components remain pending.
+
+
+## October/November 2021 Physics P2 review — 7 December 2026
+
+- Reviewed O/N/21 Physics P2 components 9702/21, /22 and /23 against the direct QP/MS pairs and per-question topic inventory.
+- Corrected 9702/23 Q4 to include both Kinematics (chapter 2) and Electric fields (chapter 9); the exact QP shows an alpha particle traversing a uniform electric field.
+- Added exact chapter-array regression assertions for all 19 P2 questions and exact direct QP source URLs. Retained the 9702/22 Q2 legacy electric-field topic assertion (9.4 and 9.5).
+- Report: `question-vault/2021-question-level-verification.md`.
+- O/N/21 Physics P2 (3 components) is now reviewed. O/N Physics P1 (3 variants) and P3 (5 variants) remain pending; do not mark 2021 complete.
