@@ -4401,3 +4401,10 @@ A post-merge regression run exposed that the F/M /33 Q2 skill array still omitte
 - Confirmed Q27 = chapter 7 (electromagnetic spectrum), Q31 = chapter 8 (interference), and Q34 = chapter 9 (wire resistivity).
 - The topical map already held those assignments; updated the older test expectation and corrected the printed sequence in the 2025 verification report. This was a test/documentation correction, not a mapping change.
 - The same CI run had already validated the other Workload Manager, calculator and past-paper catalogue tests; the topical map assertion was the failing check.
+
+
+## M/J 2025 Physics P3 /33 Q2 regression fixture correction — 8 December 2026
+
+- Reopened 9702/33/M/J/25 QP and published MS after CI exposed an outdated expected skill array.
+- Q2 uses 1.4 as well as 3.4: candidates measure and repeat observations, calculate two k values, then assess whether the proposed relationship is supported using the stated 15% uncertainty; they also identify limitations and improvements.
+- The topical map already included 1.4 and 3.4. Updated the exact regression expectation and the 2025 verification report; no map change or inventory-total change.
