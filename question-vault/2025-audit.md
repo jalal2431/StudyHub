@@ -870,3 +870,7 @@ The 2025 external inventory has now been compared with Cambridge's official Marc
 Physics P3 is session-specific: Cambridge lists /31,/32,/33,/34,/35,/37,/38 for June, and /31,/33,/34,/35,/36,/37,/38 for November. The StudyHub catalogue and map mirror those distinct lists exactly. Do not omit November /36 or add June /36; do not carry June /32 into November.
 
 Detailed official sources, expected component lists and reconciliation counts are in [the 2025 external component inventory audit](2025-external-component-inventory-audit.md). Existing QP/MS final-question checks remain recorded in the 2020–2026 component matrix; this external-inventory pass required no catalogue or map data edits.
+
+## Question-level review progress — 7 December 2026
+
+A dedicated [2025 question-level verification report](2025-question-level-verification.md) has been started. F/M 2025 Maths P1 /12 has been checked against its QP/MS pair: 11/11 questions reviewed, existing topic assignments retained, and exact ordered regression assertions added. 2025 progress: **1/51 components and 11/609 references**; F/M 1/5 components and 11/67 references.
