@@ -196,3 +196,35 @@ Reviewed both practical tasks in Cambridge 9702/33/F/M/25 against the published 
 ### F/M 2025 closure
 
 All five F/M 2025 in-scope components are now reviewed: Maths P1 /12 (11 questions), Maths P4 /42 (7), Physics P1 /12 (40), Physics P2 /22 (7) and Physics P3 /33 (2 practical tasks). F/M is **5/5 components and 67/67 references**. Overall 2025 progress is **5/51 components and 67/609 references**. Remaining 2025 sessions/components are May/June and October/November.
+
+
+## M/J 2025 Maths P1 /11 — reviewed
+
+Reviewed all 10 questions in Cambridge 9709/11/M/J/25 against the published QP and matching MS. The existing topic assignments were checked and retained; no correction was justified.
+
+| Question | Final P1 topic tag(s) | Assessed focus |
+|---:|---|---|
+| Q1 | 1.5 | Trigonometric equation and solutions over a specified interval |
+| Q2 | 1.7 + 1.8 | Gradient of a normal by differentiation; recover the curve by integration and use a point to find the constant |
+| Q3 | 1.6 | Geometric progression, negative common ratio, nth term and sum to infinity |
+| Q4 | 1.8 | Definite integration to find the area between a curve and a line |
+| Q5 | 1.6 | Binomial expansions and use of a specified coefficient to determine the parameter |
+| Q6 | 1.1 + 1.3 | Quadratic equation/discriminant and intersections of a curve with a straight line |
+| Q7 | 1.7 | Related rates using the chain rule and stationary points/nature |
+| Q8 | 1.3 | Circle equation, intersections, tangents and coordinate geometry |
+| Q9 | 1.4 | Sector and segment areas using radians |
+| Q10 | 1.2 | Function transformations, inverse function, domain and range |
+
+Exact ordered topic-array assertions now cover all 10 questions, complete sequential numbering, topic-level classification and the direct QP source URL.
+
+**Cambridge source pair**
+
+- [9709/11 M/J 2025 question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_11.pdf)
+- [9709/11 M/J 2025 published mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_ms_11.pdf)
+
+### Updated 2025 progress
+
+- F/M: **5/5 components and 67/67 references** reviewed.
+- M/J: **1/17 components and 11 references** reviewed.
+- Overall 2025: **6/51 components and 78/609 references** reviewed.
+- Completed M/J component: Maths P1 /11.
