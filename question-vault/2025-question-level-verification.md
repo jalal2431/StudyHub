@@ -505,3 +505,35 @@ Exact ordered assertions cover all 43 questions, sequential numbering, topic-lev
 ### Updated 2025 question-level progress
 
 F/M remains **5/5 components and 67/67 references**; M/J remains **17/17 components and 205/205 references**; O/N is now **4/23 components and 43/269 references**. Overall 2025 progress is **26/51 components and 315/609 references**. The remaining O/N 2025 components are Maths P4 (four variants), Physics P1 (four), Physics P2 (four) and Physics P3 (seven).
+
+
+## O/N 2025 Maths P4 /41, /42, /43 and /45 — reviewed
+
+All four official October/November 2025 Mechanics 1 variants were checked against their exact Cambridge QPs and matching published MS: **28/28 questions**. The review retained all existing assignments except for four coverage expansions in /42 and /45.
+
+| Component | Ordered question → final topic assignments |
+|---|---|
+| 9709/41 | Q1 4.4+4.5; Q2 4.3+4.5; Q3 4.1; Q4 4.5; Q5 4.1; Q6 4.2+4.3; Q7 4.2; Q8 4.1+4.4 |
+| 9709/42 | Q1 4.2; Q2 4.4; Q3 4.2+4.4+4.5; Q4 4.2+4.3; Q5 4.1+4.5; Q6 4.2; Q7 4.1+4.2+4.4 |
+| 9709/43 | Q1 4.2; Q2 4.4+4.5; Q3 4.1+4.5; Q4 4.2; Q5 4.2+4.4; Q6 4.3; Q7 4.1 |
+| 9709/45 | Q1 4.1; Q2 4.2; Q3 4.1+4.4+4.5; Q4 4.2; Q5 4.1+4.2+4.4; Q6 4.3+4.5 |
+
+### Mapping corrections
+
+- **9709/42 Q3:** added 4.2 (kinematics). The question first uses uniform acceleration over a known distance to find time, then applies work-energy and power methods (4.4+4.5).
+- **9709/42 Q7:** added 4.2 (kinematics). The ring's measured distance and elapsed time are used to obtain acceleration before Newton's second law determines the friction coefficient (4.1+4.4).
+- **9709/45 Q3:** added 4.1 (forces and equilibrium). The two constant-speed road sections require force balance; the later acceleration part uses Newton's second law, and the power relationship is also assessed (4.1+4.4+4.5).
+- **9709/45 Q5:** added 4.2 (kinematics). Part (c) uses the 1.5 s travel time and the acceleration found earlier to determine the plane length, alongside force resolution and Newton's laws (4.1+4.2+4.4).
+
+### Cambridge QP/MS source pairs
+
+- [9709/41 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_41.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_ms_41.pdf)
+- [9709/42 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_42.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_ms_42.pdf)
+- [9709/43 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_43.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_ms_43.pdf)
+- [9709/45 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_45.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_ms_45.pdf)
+
+Exact ordered assertions cover all 28 questions, sequential numbering, topic-level classification and direct QP sources.
+
+### Updated 2025 question-level progress
+
+F/M remains **5/5 components and 67/67 references**; M/J remains **17/17 components and 205/205 references**; O/N is now **8/23 components and 71/269 references**. Overall 2025 progress is **30/51 components and 343/609 references**. Remaining O/N components are Physics P1 (four variants), Physics P2 (four) and Physics P3 (seven).
