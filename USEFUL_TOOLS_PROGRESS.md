@@ -4025,3 +4025,18 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Regression coverage checks exact question sequences, chapter/topic assignments, practical skill arrays and direct QP sources.
 - Report: `question-vault/2021-question-level-verification.md`.
 - 2021 is closed at 39/39 components. The separate 2020–2026 external component inventory remains unchanged.
+
+
+## 2022 February/March question-level review — 7 December 2026
+
+- Reviewed all five in-scope AS components: Maths P1 /12 (11 questions), Maths P4 /42 (7), Physics P1 /12 (40), Physics P2 /22 (7), and Physics P3 /33 (2 tasks).
+- Five question mappings were corrected:
+  - 9709/12 Q2: Quadratics/discriminant (1.1), not Coordinate Geometry (1.3).
+  - 9709/42 Q3: replace the incorrect Momentum tag with Newton's laws (4.4), retaining Work, energy and power (4.5).
+  - 9709/42 Q4: add Newton's laws (4.4) alongside Work, energy and power (4.5).
+  - 9709/42 Q7: add Kinematics (4.2), Momentum (4.3) and Work, energy and power (4.5), retaining Forces and equilibrium (4.1) and Newton's laws (4.4).
+  - 9702/22 Q6: add D.C. circuits (chapter 10) alongside Electricity (chapter 9).
+- Physics P1 /12's existing 40-question chapter array matches its question inventory. Physics P3 /33's existing two-task skill arrays match the printed task requirements.
+- Added exact ordered regression assertions for all 11 Maths P1 questions, all 7 Mechanics questions and all 7 Physics P2 questions. Existing Physics P1/P3 assertions remain active.
+- Report: `question-vault/2022-question-level-verification.md`.
+- 2022 F/M is now 5/5 components question-level reviewed. The remaining M/J and O/N components are still pending; 2022 is not complete.

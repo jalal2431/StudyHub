@@ -378,3 +378,8 @@ The three Physics P1 variants (/11,/12,/13; 120 questions) match their question-
 ## 2021 question-level audit closeout — 7 December 2026
 
 All **39/39** catalogue-listed AS components across February/March, May/June and October/November 2021 have now been question-level checked. The O/N batch includes Maths P1/P4 (6 components) and Physics P1/P2/P3 (11 components). Physics P2 /23 Q4 was corrected to include Electric fields alongside Kinematics; all five P3 variants' two-task practical-skill sets were verified. Exact regression coverage and source links are recorded in `question-vault/2021-question-level-verification.md`. This closeout is separate from the 2020–2026 external component inventory and does not change its totals.
+
+
+## 2022 February/March question-level status — 7 December 2026
+
+The five F/M AS components in scope have been question-level reviewed: 9709/12 (11 questions), 9709/42 (7), 9702/12 (40), 9702/22 (7) and 9702/33 (2 practical tasks). Five mapping corrections were made: Maths P1 Q2; Mechanics Q3, Q4 and Q7; Physics P2 Q6. Physics P1's 40-question chapter sequence and Physics P3's two-task skill sets were retained after review. Exact tests and source details are in `question-vault/2022-question-level-verification.md`. The 2022 F/M batch is 5/5; M/J and O/N 2022 remain pending.

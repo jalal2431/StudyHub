@@ -99,3 +99,8 @@ The QP covers and last substantive pages were visually checked for all seven 202
 | O/N 2022 | 21 | 17 of 20 | Q6 | 6 | Match |
 | O/N 2022 | 22 | 15 of 16 | Q7 | 7 | Match |
 | O/N 2022 | 23 | 15 of 16 | Q6 | 6 | Match |
+
+
+## Question-level follow-up — 7 December 2026
+
+The separate question-level review for the February/March AS batch is complete for its five in-scope components (9709/12, 9709/42, 9702/12, 9702/22 and 9702/33). Five question mappings were corrected, with exact ordered regression assertions added. See [2022 question-level verification](2022-question-level-verification.md). This follow-up does not change the external component or question-count totals in this inventory audit. The May/June and October/November 2022 components remain pending question-level review.
