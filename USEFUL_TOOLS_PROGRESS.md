@@ -3598,4 +3598,4 @@ This checkpoint is on branch `audit/2026-external-as-inventory-reconciliation`. 
 
 Continue the external inventory comparison for 2025, then work backward through 2020–2024 for the requested 9709 P1/P4 and 9702 P1/P2/P3. Compare official component tables with actual QP/MS availability and catalogue entries; distinguish genuinely absent identifiers from missing catalogue records. The existing 257/257 endpoint result is not an all-years inventory certificate. Keep A2 additions out of scope.
 
-PR checks and Pages deployment are pending for this batch.
+PR #96 merged as `c503e0d6f62486679a60d6374d6e80870e051a53`. PR regression run `47827684887`, post-merge Useful Tools regression run `47827891205`, and GitHub Pages deployment `47827889511` all completed successfully. The 2026 exact-inventory regression checks and documentation are live.
