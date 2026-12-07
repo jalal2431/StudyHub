@@ -129,3 +129,15 @@ The existing skill arrays correctly separate the graph/gradient work in Q1 from 
 ### February/March 2020 session status
 
 All five official in-scope F/M/20 components have now received a question-level review: 9709/12, 9709/42, 9702/12, 9702/22 and 9702/33. The unresolved note for 9702/12 Q14 (work done on a gas) remains open and is not silently treated as resolved. This does not complete 2020 as a whole: the 17 October/November components remain to be reviewed.
+
+
+## October/November 2020 Maths P1 — first question-level corrections
+
+The printed QPs and matching MS PDFs for 9709/11, /12 and /13 O/N/20 were opened. The existing question numbering and direct source URLs are retained. Two single-topic over-tags were found and corrected:
+
+| Component | Question | Previous tags | Correct tags | Printed question content |
+|---|---:|---|---|---|
+| 9709/12 | 11 | 1.3, 1.2, 1.5 | 1.2, 1.5 | Graph of (y=3\cos 2x+2), number of intersections with (y=kx), and transformations of functions |
+| 9709/13 | 11 | 1.3, 1.5 | 1.3 | Circle equation, external point, tangents, tangent line equation |
+
+The corrected assertions now compare the full ordered topic-ID arrays for all three O/N/20 P1 variants. The other tags in this P1 batch were reviewed and retained. This does not close the O/N/20 session: Mechanics and Physics components remain to be audited.
