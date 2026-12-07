@@ -3982,3 +3982,11 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Report: `question-vault/2021-question-level-verification.md`.
 - PR #110 merged as `75bbe75`; regression run `47867767285` passed.
 - M/J/21 Physics P1/P2/P3 and Maths P4 are question-level reviewed. M/J Maths P1 and all O/N/21 components remain pending.
+
+
+## May/June 2021 Maths P1/P4 closeout — 7 December 2026
+
+- Reviewed all three M/J/21 Maths P1 variants (9709/11, /12, /13) and matching mark schemes; existing topic mappings were retained and exact 34-question regression arrays added.
+- Reviewed all three M/J/21 Maths P4 variants (9709/41, /42, /43); corrected multi-topic force, kinematics, Newton's laws, momentum and energy tags across the 21 questions.
+- PR #111 contains the P4 mapping corrections, exact P4 tests, exact P1 regression arrays, the 2021 audit report and progress/matrix updates.
+- 2021 F/M and M/J sessions are now question-level reviewed (22 components total). O/N/21's 17 components remain pending.
