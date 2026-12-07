@@ -4319,3 +4319,12 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Added exact ordered chapter-array assertions for all seven questions, complete numbering, chapter-level classification and exact direct QP source.
 - Full question-by-question mapping and QP/MS/syllabus links: `question-vault/2025-question-level-verification.md`.
 - 2025 progress: **4/51 components and 65/609 references**. F/M: **4/5 components and 65/67 references**. Only F/M Physics P3 /33 (two practical tasks) remains.
+
+
+## F/M 2025 Physics P3 /33 closure — 8 December 2026
+
+- Reviewed both practical tasks in 9702/33/F/M/25 against the Cambridge QP and matching published MS.
+- Retained the existing skill arrays after review. Q1 covers apparatus, repeated measurements, table, graph plotting and gradient/intercept analysis; Q2 covers apparatus, measurement, calculated data, uncertainty, conclusion, limitations and improvements.
+- Added exact ordered practical-skill assertions for both tasks, complete Q1/Q2 numbering, skill-level classification and exact direct QP source.
+- Full question-by-question skill coverage and QP/MS links: `question-vault/2025-question-level-verification.md`.
+- F/M 2025 is now **5/5 components and 67/67 references**. Overall 2025 progress is **5/51 components and 67/609 references**. The F/M session is closed; next batch is M/J 2025.
