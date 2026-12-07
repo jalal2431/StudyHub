@@ -4408,3 +4408,10 @@ A post-merge regression run exposed that the F/M /33 Q2 skill array still omitte
 - Reopened 9702/33/M/J/25 QP and published MS after CI exposed an outdated expected skill array.
 - Q2 uses 1.4 as well as 3.4: candidates measure and repeat observations, calculate two k values, then assess whether the proposed relationship is supported using the stated 15% uncertainty; they also identify limitations and improvements.
 - The topical map already included 1.4 and 3.4. Updated the exact regression expectation and the 2025 verification report; no map change or inventory-total change.
+
+
+## M/J 2025 Physics P3 /35 Q2 regression fixture correction — 8 December 2026
+
+- Reopened the exact 9702/35/M/J/25 QP and published MS after CI exposed the old expected array.
+- Q2 includes 1.4 (estimate uncertainty in y and assess whether two k values agree within the stated 20% uncertainty) and 3.4 (identify limitations and improvements).
+- The topical map already contained both skills; corrected the exact regression expectation and updated the 2025 report so all five M/J P3 variants now list the same Q2 skill set. No mapping or inventory totals changed.
