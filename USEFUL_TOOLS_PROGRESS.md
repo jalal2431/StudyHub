@@ -3670,4 +3670,4 @@ This checkpoint is on branch `audit/2024-external-as-inventory-reconciliation`. 
 
 Continue external inventory comparison for 2023, then 2022, 2021 and 2020 for 9709 P1/P4 and 9702 P1/P2/P3. Keep the exam-session sets separate and compare official Cambridge tables with actual catalogue QP/MS pairs and map keys. June 2020 was cancelled; do not add it as an official sitting. The 257/257 endpoint count applies to catalogue-listed components and does not imply the all-years external inventory audit is complete.
 
-PR checks and Pages deployment are pending.
+PR #98 merged as `769f2513066cb515562ac1b4ff0e6fd5775cc7e0`. PR regression run `47830086499`, post-merge Useful Tools regression run `47830265228`, and GitHub Pages deployment `47830262482` all succeeded. The 2024 external inventory reconciliation is live.
