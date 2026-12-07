@@ -153,10 +153,37 @@ const mathsMJU25V1=map.filter(r=>r.subject==="maths"&&r.paperId==="p1"&&r.year==
 assert.equal(mathsMJU25V1.length,10,"9709/11/M/J/25 has ten mapped questions");
 assert.deepEqual(mathsMJU25V1.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7","8","9","10"],"all ten printed questions are mapped exactly once");
 assert.ok(mathsMJU25V1.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_11.pdf"),"new mappings point to the exact source question paper");
+assert.deepEqual(mathsMJU25V1.sort((a,b)=>Number(a.question)-Number(b.question)).map(r=>r.topicIds),[
+ ["9709-p1-1.5"],
+ ["9709-p1-1.7","9709-p1-1.8"],
+ ["9709-p1-1.6"],
+ ["9709-p1-1.8"],
+ ["9709-p1-1.6"],
+ ["9709-p1-1.1","9709-p1-1.3"],
+ ["9709-p1-1.7"],
+ ["9709-p1-1.3"],
+ ["9709-p1-1.4"],
+ ["9709-p1-1.2"]
+],"9709/11/M/J/25 topic assignments match the reviewed QP/MS question by question");
+assert.ok(mathsMJU25V1.every(r=>r.mappingLevel==="topic"),"9709/11/M/J/25 uses syllabus-topic-level mapping");
 const mathsMJU25V3=map.filter(r=>r.subject==="maths"&&r.paperId==="p1"&&r.year==="25"&&r.session==="s"&&r.component==="13");
 assert.equal(mathsMJU25V3.length,11,"9709/13/M/J/25 has eleven mapped questions");
 assert.deepEqual(mathsMJU25V3.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7","8","9","10","11"],"all eleven printed questions are mapped exactly once");
 assert.ok(mathsMJU25V3.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_13.pdf"),"variant 3 mappings point to its exact source question paper");
+assert.deepEqual(mathsMJU25V3.sort((a,b)=>Number(a.question)-Number(b.question)).map(r=>r.topicIds),[
+ ["9709-p1-1.7"],
+ ["9709-p1-1.5","9709-p1-1.6"],
+ ["9709-p1-1.8"],
+ ["9709-p1-1.6"],
+ ["9709-p1-1.5"],
+ ["9709-p1-1.6"],
+ ["9709-p1-1.7","9709-p1-1.8"],
+ ["9709-p1-1.4"],
+ ["9709-p1-1.3"],
+ ["9709-p1-1.2","9709-p1-1.7"],
+ ["9709-p1-1.1","9709-p1-1.2"]
+],"9709/13/M/J/25 topic assignments match the reviewed QP/MS question by question");
+assert.ok(mathsMJU25V3.every(r=>r.mappingLevel==="topic"),"9709/13/M/J/25 uses syllabus-topic-level mapping");
 const mathsMJU25V5=map.filter(r=>r.subject==="maths"&&r.paperId==="p1"&&r.year==="25"&&r.session==="s"&&r.component==="15");
 assert.equal(mathsMJU25V5.length,10,"9709/15/M/J/25 has ten mapped questions");
 assert.deepEqual(mathsMJU25V5.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7","8","9","10"],"all ten printed questions are mapped exactly once");
@@ -175,6 +202,20 @@ const mathsMJ25P1V2=map.filter(r=>r.subject==="maths"&&r.paperId==="p1"&&r.year=
 assert.equal(mathsMJ25P1V2.length,11,"9709/12/M/J/25 has eleven mapped questions");
 assert.deepEqual(mathsMJ25P1V2.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7","8","9","10","11"],"all May/June variant 2 questions are mapped exactly once");
 assert.ok(mathsMJ25P1V2.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_12.pdf"),"May/June variant 2 mappings point to the exact source QP");
+assert.deepEqual(mathsMJ25P1V2.sort((a,b)=>Number(a.question)-Number(b.question)).map(r=>r.topicIds),[
+ ["9709-p1-1.2"],
+ ["9709-p1-1.1","9709-p1-1.3"],
+ ["9709-p1-1.6"],
+ ["9709-p1-1.7"],
+ ["9709-p1-1.5"],
+ ["9709-p1-1.8"],
+ ["9709-p1-1.5"],
+ ["9709-p1-1.3","9709-p1-1.4"],
+ ["9709-p1-1.7","9709-p1-1.8"],
+ ["9709-p1-1.6"],
+ ["9709-p1-1.1","9709-p1-1.2"]
+],"9709/12/M/J/25 topic assignments match the reviewed QP/MS question by question");
+assert.ok(mathsMJ25P1V2.every(r=>r.mappingLevel==="topic"),"9709/12/M/J/25 uses syllabus-topic-level mapping");
 const mathsON25P1V2=map.filter(r=>r.subject==="maths"&&r.paperId==="p1"&&r.year==="25"&&r.session==="w"&&r.component==="12");
 assert.equal(mathsON25P1V2.length,10,"9709/12/O/N/25 has ten mapped questions");
 assert.deepEqual(mathsON25P1V2.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7","8","9","10"],"all October/November variant 2 questions are mapped exactly once");
@@ -2392,5 +2433,45 @@ assert.equal(fm25MathsP1V12.length,11,"9709/12/F/M/25 Maths P1 has all 11 questi
 assert.deepEqual(fm25MathsP1V12.map(r=>Number(r.question)),Array.from({length:11},(_,i)=>i+1),"9709/12/F/M/25 Maths P1 question numbering is complete and sequential");
 assert.deepEqual(fm25MathsP1V12.map(r=>r.topicIds),fm25MathsP1V12Expected,"9709/12/F/M/25 Maths P1 topic assignments match the reviewed QP/MS");
 assert.ok(fm25MathsP1V12.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m25_qp_12.pdf"),"9709/12/F/M/25 Maths P1 uses topic-level tags and exact direct QP source");
+
+
+/* M/J 2025 Mechanics P4: exact topic arrays for all seven questions in all three variants. */
+const mj25MathsP4Expected={
+ "41":[
+  ["9709-p4-4.1","9709-p4-4.3"],
+  ["9709-p4-4.1"],
+  ["9709-p4-4.2"],
+  ["9709-p4-4.3","9709-p4-4.5"],
+  ["9709-p4-4.4","9709-p4-4.5"],
+  ["9709-p4-4.1","9709-p4-4.3","9709-p4-4.5"],
+  ["9709-p4-4.2"]
+ ],
+ "42":[
+  ["9709-p4-4.2","9709-p4-4.5"],
+  ["9709-p4-4.4","9709-p4-4.5"],
+  ["9709-p4-4.1"],
+  ["9709-p4-4.2"],
+  ["9709-p4-4.1","9709-p4-4.2","9709-p4-4.3"],
+  ["9709-p4-4.2"],
+  ["9709-p4-4.5"]
+ ],
+ "43":[
+  ["9709-p4-4.4","9709-p4-4.5"],
+  ["9709-p4-4.3"],
+  ["9709-p4-4.2"],
+  ["9709-p4-4.1"],
+  ["9709-p4-4.3","9709-p4-4.5"],
+  ["9709-p4-4.1","9709-p4-4.5"],
+  ["9709-p4-4.2"]
+ ]
+};
+for(const [component,expected] of Object.entries(mj25MathsP4Expected)){
+ const rows=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.code==="9709"&&r.year==="25"&&r.session==="s"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,7,"9709/"+component+"/M/J/25 has all seven Mechanics questions");
+ assert.deepEqual(rows.map(r=>Number(r.question)),[1,2,3,4,5,6,7],"9709/"+component+"/M/J/25 question numbering is complete and sequential");
+ assert.deepEqual(rows.map(r=>r.topicIds),expected,"9709/"+component+"/M/J/25 topic assignments match the reviewed QP/MS");
+ assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_"+component+".pdf"),"9709/"+component+"/M/J/25 uses topic-level tags and the exact direct QP source");
+}
+assert.equal(Object.values(mj25MathsP4Expected).reduce((n,rows)=>n+rows.length,0),21,"M/J 2025 Mechanics review covers all 21 questions across /41,/42,/43");
 
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");

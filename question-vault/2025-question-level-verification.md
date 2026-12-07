@@ -196,3 +196,157 @@ Reviewed both practical tasks in Cambridge 9702/33/F/M/25 against the published 
 ### F/M 2025 closure
 
 All five F/M 2025 in-scope components are now reviewed: Maths P1 /12 (11 questions), Maths P4 /42 (7), Physics P1 /12 (40), Physics P2 /22 (7) and Physics P3 /33 (2 practical tasks). F/M is **5/5 components and 67/67 references**. Overall 2025 progress is **5/51 components and 67/609 references**. Remaining 2025 sessions/components are May/June and October/November.
+
+
+## M/J 2025 Maths P1 /11 — reviewed
+
+Reviewed all 10 questions in Cambridge 9709/11/M/J/25 against the published QP and matching MS. The existing topic assignments were checked and retained; no correction was justified.
+
+| Question | Final P1 topic tag(s) | Assessed focus |
+|---:|---|---|
+| Q1 | 1.5 | Trigonometric equation and solutions over a specified interval |
+| Q2 | 1.7 + 1.8 | Gradient of a normal by differentiation; recover the curve by integration and use a point to find the constant |
+| Q3 | 1.6 | Geometric progression, negative common ratio, nth term and sum to infinity |
+| Q4 | 1.8 | Definite integration to find the area between a curve and a line |
+| Q5 | 1.6 | Binomial expansions and use of a specified coefficient to determine the parameter |
+| Q6 | 1.1 + 1.3 | Quadratic equation/discriminant and intersections of a curve with a straight line |
+| Q7 | 1.7 | Related rates using the chain rule and stationary points/nature |
+| Q8 | 1.3 | Circle equation, intersections, tangents and coordinate geometry |
+| Q9 | 1.4 | Sector and segment areas using radians |
+| Q10 | 1.2 | Function transformations, inverse function, domain and range |
+
+Exact ordered topic-array assertions now cover all 10 questions, complete sequential numbering, topic-level classification and the direct QP source URL.
+
+**Cambridge source pair**
+
+- [9709/11 M/J 2025 question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_11.pdf)
+- [9709/11 M/J 2025 published mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_ms_11.pdf)
+
+### Updated 2025 progress
+
+- F/M: **5/5 components and 67/67 references** reviewed.
+- M/J: **1/17 components and 11 references** reviewed.
+- Overall 2025: **6/51 components and 78/609 references** reviewed.
+- Completed M/J component: Maths P1 /11.
+
+
+## M/J 2025 Maths P1 /12 — reviewed
+
+Reviewed all 11 questions in 9709/12/M/J/25 against the published QP and MS. One incomplete cross-topic assignment was corrected.
+
+| Q | Final P1 topic tag(s) | Assessed focus |
+|---:|---|---|
+| Q1 | 1.2 | Function graph transformations |
+| Q2 | 1.1 + 1.3 | Solve a quadratic formed by intersecting an implicit curve and a straight line |
+| Q3 | 1.6 | Binomial expansion and a specified coefficient |
+| Q4 | 1.7 | Related rates using differentiation and the chain rule |
+| Q5 | 1.5 | Trigonometric function range, sketch and number of solutions |
+| Q6 | 1.8 | Definite integration and area between a curve and a line |
+| Q7 | 1.5 | Trigonometric identity and equation solving |
+| Q8 | 1.3 + 1.4 | Circle equation/intersections, angle in radians and segment area |
+| Q9 | 1.7 + 1.8 | Second derivative, stationary points, integration to recover the curve and a normal |
+| Q10 | 1.6 | Arithmetic and geometric progressions |
+| Q11 | 1.1 + 1.2 | Completing the square, inverse function and composite function |
+
+**Correction:** Q2 now includes coordinate geometry (1.3) as well as quadratics (1.1), because the printed task is an intersection of a curve and a line. Q6 remains tagged as integration (1.8); Cambridge's published MS notes that a series-specific issue meant all candidates received full marks for Q6 and the published MS was not used by examiners. The printed question itself still clearly assesses area by integration.
+
+Exact ordered topic-array assertions cover all 11 questions, complete numbering, topic-level classification and direct QP source.
+
+**Cambridge source pair**
+
+- [9709/12 M/J 2025 question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_12.pdf)
+- [9709/12 M/J 2025 published mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_ms_12.pdf)
+
+## M/J 2025 Maths P1 /13 — reviewed
+
+Reviewed all 11 questions in 9709/13/M/J/25 against the published QP and MS. Two incomplete multi-topic assignments were corrected.
+
+| Q | Final P1 topic tag(s) | Assessed focus |
+|---:|---|---|
+| Q1 | 1.7 | Tangent to a curve using differentiation |
+| Q2 | 1.5 + 1.6 | Geometric progression with trigonometric terms and sum to infinity |
+| Q3 | 1.8 | Definite integration and evaluation of a constant |
+| Q4 | 1.6 | Binomial expansion |
+| Q5 | 1.5 | Trigonometric equation |
+| Q6 | 1.6 | Arithmetic progression and sum |
+| Q7 | 1.7 + 1.8 | Differentiation to find decreasing intervals, then integration to recover the curve |
+| Q8 | 1.4 | Sector angle, arc/perimeter and area |
+| Q9 | 1.3 | Coordinate geometry, perpendicular vectors/gradients and tangent to a circle |
+| Q10 | 1.2 + 1.7 | Stationary points and second derivative; translation/reflection of the curve |
+| Q11 | 1.1 + 1.2 | Quadratic range and composite functions |
+
+**Corrections:** Q7 now includes integration (1.8), because part (b) requires recovering the curve from its derivative. Q10 now includes functions/transformations (1.2) alongside differentiation (1.7), because the final part translates and reflects the curve and asks for the transformed equation.
+
+Exact ordered topic-array assertions cover all 11 questions, complete numbering, topic-level classification and direct QP source.
+
+**Cambridge source pair**
+
+- [9709/13 M/J 2025 question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_13.pdf)
+- [9709/13 M/J 2025 published mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_ms_13.pdf)
+
+### Updated 2025 progress
+
+- F/M: **5/5 components and 67/67 references** reviewed.
+- M/J: **3/17 components and 32 references** reviewed (Maths P1 /11,/12,/13).
+- Overall 2025: **8/51 components and 99/609 references** reviewed.
+
+
+## M/J 2025 Maths P4 /41, /42 and /43 — reviewed
+
+All 21 questions across 9709/41, /42 and /43 were reviewed against their Cambridge QPs and matching published MS. Ten topic assignments were corrected to distinguish Newton's laws (4.3) from momentum (4.4), and to include the relevant force-resolution/kinematics topics.
+
+### 9709/41 — final question mapping
+
+| Q | Final P4 topic tag(s) | Assessed focus |
+|---:|---|---|
+| Q1 | 4.1 + 4.3 | Rough inclined plane, friction and Newton's second law |
+| Q2 | 4.1 | Resolving three coplanar forces and resultant direction |
+| Q3 | 4.2 | Piecewise velocity-time graph and distance/time |
+| Q4 | 4.3 + 4.5 | Lorry acceleration from engine power/resistance; power balance uphill |
+| Q5 | 4.4 + 4.5 | Momentum and kinetic energy of colliding particles |
+| Q6 | 4.1 + 4.3 + 4.5 | Two inclined planes, force resolution, Newton's laws and work-energy |
+| Q7 | 4.2 | Variable acceleration, velocity and displacement |
+
+Corrections: Q1 replaces 4.4 with 4.3; Q4 replaces 4.4 with 4.3; Q5 replaces 4.3 with 4.4; Q6 replaces 4.4 with 4.3.
+
+### 9709/42 — final question mapping
+
+| Q | Final P4 topic tag(s) | Assessed focus |
+|---:|---|---|
+| Q1 | 4.2 + 4.5 | Constant speed, work done by an angled force and power |
+| Q2 | 4.4 + 4.5 | Coalescing collision, conservation of momentum and kinetic-energy loss |
+| Q3 | 4.1 | Equilibrium of a suspended particle under three forces |
+| Q4 | 4.2 | Velocity-time graph, uniform acceleration/deceleration and total distance |
+| Q5 | 4.1 + 4.2 + 4.3 | Three-particle string system, friction, Newton's laws and post-break kinematics |
+| Q6 | 4.2 | Differentiate velocity to find its maximum, then integrate for distance |
+| Q7 | 4.5 | Energy method for motion up and down a rough inclined plane |
+
+Corrections: Q2 replaces 4.3 with 4.4; Q5 replaces 4.4 with 4.3 and retains force resolution and kinematics. Cambridge's published /42 MS notes that all candidates received full marks for Q4 and Q5 due to a series-specific issue and that the MS was not used by examiners; topic mapping remains based on the printed question content.
+
+### 9709/43 — final question mapping
+
+| Q | Final P4 topic tag(s) | Assessed focus |
+|---:|---|---|
+| Q1 | 4.4 + 4.5 | Collision, conservation of momentum and largest kinetic-energy loss |
+| Q2 | 4.3 | Newton's second law for a van and trailer connected by a tow-bar |
+| Q3 | 4.2 | Velocity-time graph, displacement, return motion and acceleration |
+| Q4 | 4.1 | Equilibrium of three forces at a point and resolving tensions |
+| Q5 | 4.3 + 4.5 | Engine power, resistance, Newton's laws and motion uphill |
+| Q6 | 4.1 + 4.5 | Rough waterslide, normal reaction/friction and work-energy |
+| Q7 | 4.2 | Variable acceleration and total distance from displacement function |
+
+Corrections: Q1 replaces 4.3 with 4.4; Q2 replaces 4.4 with 4.3; Q5 replaces 4.4 with 4.3; Q6 adds 4.1 alongside 4.5.
+
+Exact ordered topic-array regression assertions now cover all 21 questions, sequential numbering, topic-level classification and the exact direct QP source for each variant.
+
+### Cambridge QP/MS source pairs
+
+- [9709/41 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_41.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_ms_41.pdf)
+- [9709/42 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_42.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_ms_42.pdf)
+- [9709/43 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_43.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_ms_43.pdf)
+
+### Updated 2025 progress
+
+- F/M: **5/5 components and 67/67 references** reviewed.
+- M/J: **6/17 components and 53 references** reviewed (Maths P1 and P4, all three variants each).
+- Overall 2025: **11/51 components and 120/609 references** reviewed.

@@ -534,3 +534,18 @@ F/M 2025 Physics P2 /22 is now reviewed: **7/7 structured questions** against it
 ## 2025 F/M question-level closure
 
 All five in-scope F/M 2025 components are now reviewed: Maths P1 /12 (11), Maths P4 /42 (7), Physics P1 /12 (40), Physics P2 /22 (7) and Physics P3 /33 (2 practical tasks). Total: **5/5 components and 67/67 references**. The P3 /33 skill arrays were checked against the QP/MS and retained, with exact assertions added for both tasks. Overall 2025 progress is **5/51 components and 67/609 references**. See `question-vault/2025-question-level-verification.md`.
+
+
+## 2025 M/J question-level progress
+
+M/J 2025 Maths P1 /11 is reviewed: **10/10 questions** against its Cambridge QP/MS pair. Existing topic assignments were checked and retained; exact ordered assertions cover all 10 topic arrays. Overall 2025 progress is **6/51 components and 78/609 references**; M/J is **1/17 components and 11 references**. See `question-vault/2025-question-level-verification.md`.
+
+
+## 2025 M/J Maths P1 completion
+
+All three M/J 2025 Maths P1 variants are now reviewed: /11 (10 questions), /12 (11) and /13 (11), **32 questions total**. Corrections: /12 Q2 adds 1.3; /13 Q7 adds 1.8 and Q10 adds 1.2. Exact ordered assertions cover every question. Overall 2025 progress is **8/51 components and 99/609 references**; M/J is **3/17 components and 32 references**. See `question-vault/2025-question-level-verification.md`.
+
+
+## 2025 M/J Maths P1 and P4 progress
+
+All three M/J 2025 Maths P1 variants (32 questions) and all three Maths P4 variants (21 questions) are now reviewed: **6/17 components and 53 references**. P4 corrections: /41 Q1,Q4,Q5,Q6; /42 Q2,Q5; /43 Q1,Q2,Q5,Q6. Exact ordered assertions cover every P1/P4 question. Overall 2025 progress is **11/51 components and 120/609 references**. See `question-vault/2025-question-level-verification.md`.

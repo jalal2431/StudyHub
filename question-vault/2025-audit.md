@@ -894,3 +894,18 @@ A dedicated [2025 question-level verification report](2025-question-level-verifi
 ## F/M 2025 Physics P3 /33 practical-skill review
 
 9702/33/F/M/25 is reviewed against its QP/MS pair: **2/2 practical tasks**. Both existing skill arrays were checked and retained. Q1 covers apparatus, repeated measurement, data table, graph and gradient/intercept analysis (P3.1.1–P3.3.1). Q2 covers apparatus, measurement, calculated values, uncertainty, conclusion and evaluation (P3.1.1–P3.3.4). Exact ordered assertions cover both task arrays, numbering, skill-level mapping and direct QP source. Full rationale and links are in [2025 question-level verification](2025-question-level-verification.md). F/M 2025 is now **5/5 components and 67/67 references**; overall 2025 is **5/51 and 67/609**.
+
+
+## M/J 2025 Maths P1 /11 question-level review
+
+9709/11/M/J/25 is reviewed against its QP/MS pair: **10/10 questions**. All existing assignments were checked and retained: Q1 1.5; Q2 1.7+1.8; Q3 1.6; Q4 1.8; Q5 1.6; Q6 1.1+1.3; Q7 1.7; Q8 1.3; Q9 1.4; Q10 1.2. Exact ordered assertions cover all 10 questions, sequential numbering, topic-level mapping and direct QP source. Full mapping and source pair are in [2025 question-level verification](2025-question-level-verification.md). 2025 progress is **6/51 components and 78/609 references**; M/J progress is **1/17 components and 11 references**.
+
+
+## M/J 2025 Maths P1 /12 and /13 question-level review
+
+Both remaining M/J Maths P1 variants are now reviewed against their QP/MS pairs: /12 has 11 questions and /13 has 11. Corrections: /12 Q2 adds coordinate geometry (1.3); /13 Q7 adds integration (1.8), and /13 Q10 adds functions/transformations (1.2). Exact ordered assertions cover all 22 questions, sequential numbering, topic-level mapping and direct QP sources. Note: Cambridge's /12 MS states all candidates received full marks for Q6 due to a series-specific issue; the question remains classified as integration based on the printed task. Full mappings and source pairs are in [2025 question-level verification](2025-question-level-verification.md). M/J Maths P1 is now **3/3 variants and 32 questions**; overall 2025 progress is **8/51 components and 99/609 references**.
+
+
+## M/J 2025 Maths P4 /41, /42 and /43 question-level review
+
+All three Mechanics variants are reviewed: 9709/41, /42 and /43, **21 questions total**. Ten mapping corrections were made: /41 Q1,Q4,Q5,Q6; /42 Q2,Q5; /43 Q1,Q2,Q5,Q6. These correct Newton's laws versus momentum tagging and add omitted force-resolution coverage. Exact ordered assertions cover all 21 questions, sequential numbering, topic-level mapping and exact QP sources. Cambridge's /42 MS states that all candidates received full marks for Q4 and Q5 due to a series-specific issue; classifications are based on the printed questions. Full rationale and source pairs are in [2025 question-level verification](2025-question-level-verification.md). M/J progress is **6/17 components and 53 references**; overall 2025 progress is **11/51 and 120/609**.
