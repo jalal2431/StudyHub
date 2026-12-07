@@ -168,4 +168,9 @@ All three M/J/24 Physics P2 variants are reviewed: 9702/21 (7 questions), /22 (7
 
 ## M/J 2024 Physics P1 question-level review — 7 December 2026
 
-All three M/J/24 Physics P1 variants (/11,/12,/13) are reviewed: **120 MCQs**. Corrections: /12 Q10 expands to chapters 3+5; /13 Q3 expands to chapters 1+6; /13 Q26 moves from chapter 8 to chapter 7 for microwave polarisation. Exact assertions cover all 120 questions, sequential numbering, chapter-level tags and direct QP sources. See [2024 question-level verification](2024-question-level-verification.md). M/J progress is 6/17 components (Physics P1 and P2); F/M remains 5/5; O/N remains pending.
+All three M/J/24 Physics P1 variants (/11,/12,/13) are reviewed: **120 MCQs**. Corrections: /12 Q10 expands to chapters 3+5; /13 Q3 expands to chapters 1+6; /13 Q26 moves from chapter 8 to chapter 7 for microwave polarisation. Exact assertions cover all 120 questions, sequential numbering, chapter-level tags and direct QP sources. See [2024 question-level verification](2024-question-level-verification.md). M/J progress is now 17/17 components (all requested Maths P1/P4 and Physics P1/P2/P3 variants); F/M remains 5/5; O/N remains pending.
+
+
+## Final M/J 2024 question-level closure — 7 December 2026
+
+All 17 M/J/24 components are now question-level reviewed: Maths P1 (three variants), Maths P4 (three), Physics P1 (three), Physics P2 (three) and Physics P3 (five). The batch covers **203 question/task references**. Together with F/M/24 (5 components / 68 references), 2024 progress is **22/39 components and 271/475 references**. Only O/N/24 remains pending for question-level review. See [2024 question-level verification](2024-question-level-verification.md).
