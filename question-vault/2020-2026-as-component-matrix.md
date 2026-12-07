@@ -363,3 +363,8 @@ The five F/M/21 AS components and all 17 M/J/21 AS components have been inspecte
 ## 2021 O/N Maths question-level status — 7 December 2026
 
 The six O/N/21 Maths components (9709/11, /12, /13, /41, /42, /43) have now been inspected against their QPs and matching MSs. Their question-level corrections and exact regression arrays are recorded in `question-vault/2021-question-level-verification.md`. The 11 O/N/21 Physics P1/P2/P3 components remain pending. Together with the completed F/M and M/J sessions, this leaves only the 11 Physics components outstanding in the 2021 question-level audit.
+
+
+## 2021 O/N Physics P2 question-level status — 7 December 2026
+
+The three O/N/21 Physics P2 components (9702/21, /22 and /23) have been checked against their QP/MS pairs and per-question topic inventory. The /23 Q4 chapter map was corrected to include Electric fields alongside Kinematics, and exact chapter-array tests now cover all 19 P2 questions. The report is `question-vault/2021-question-level-verification.md`. O/N/21 Physics P1 (three variants) and P3 (five variants) remain pending; 2021 is not yet complete.
