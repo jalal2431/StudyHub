@@ -509,3 +509,18 @@ The 2024 total is now **34/39 components and 465/475 references**. Year-level br
 ## 2024 question-level audit closure — 7 December 2026
 
 All requested 2024 AS Maths/Physics components are now question-level reviewed: **39/39 components and 475/475 mapped question/task references**. F/M: 5/5 components, 68 references. M/J: 17/17, 203 references. O/N: 17/17, 204 references. The final O/N batch is Physics P3 /31,/33,/34,/35,/36: 10/10 practical-question references. Exact regression assertions cover all five P3 variants' Q1/Q2 skill tags and source URLs.
+
+
+## 2025 question-level audit progress — 7 December 2026
+
+A separate question-level review is now underway, distinct from the completed external inventory and endpoint checks. F/M Maths P1 /12 is reviewed: 1/51 components and 11/609 references overall; F/M 1/5 components and 11/67 references. See `2025-question-level-verification.md`.
+
+
+## 2025 F/M question-level progress
+
+F/M 2025 Maths P1 /12 (11 questions) and Maths P4 /42 (7 questions) have been reviewed against their Cambridge QP/MS pairs. The /42 mapping corrections are Q4 4.2+4.3, Q5 4.2+4.4, and Q6 4.1+4.2+4.3. Exact assertions cover both completed components. Overall 2025 progress is **2/51 components and 18/609 references**; F/M is **2/5 and 18/67**. See `question-vault/2025-question-level-verification.md`.
+
+
+## 2025 F/M question-level progress — Physics P1 /12
+
+F/M 2025 Physics P1 /12 is now reviewed: **40/40 MCQs** against its Cambridge QP/MS pair and the 2025–2027 syllabus. Corrected Q1 to chapter 5, added chapter 2 to Q18, and added chapter 3 to Q38. Exact ordered assertions cover all 40 chapter arrays. Overall 2025 progress is **3/51 components and 58/609 references**; F/M is **3/5 and 58/67**. See `question-vault/2025-question-level-verification.md`.

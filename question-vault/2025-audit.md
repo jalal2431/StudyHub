@@ -870,3 +870,17 @@ The 2025 external inventory has now been compared with Cambridge's official Marc
 Physics P3 is session-specific: Cambridge lists /31,/32,/33,/34,/35,/37,/38 for June, and /31,/33,/34,/35,/36,/37,/38 for November. The StudyHub catalogue and map mirror those distinct lists exactly. Do not omit November /36 or add June /36; do not carry June /32 into November.
 
 Detailed official sources, expected component lists and reconciliation counts are in [the 2025 external component inventory audit](2025-external-component-inventory-audit.md). Existing QP/MS final-question checks remain recorded in the 2020–2026 component matrix; this external-inventory pass required no catalogue or map data edits.
+
+## Question-level review progress — 7 December 2026
+
+A dedicated [2025 question-level verification report](2025-question-level-verification.md) has been started. F/M 2025 Maths P1 /12 has been checked against its QP/MS pair: 11/11 questions reviewed, existing topic assignments retained, and exact ordered regression assertions added. 2025 progress: **1/51 components and 11/609 references**; F/M 1/5 components and 11/67 references.
+
+
+## F/M 2025 Maths P4 /42 question-level review
+
+9709/42/F/M/25 is reviewed against its QP/MS pair: **7/7 questions**. Corrected Q4 to 4.2+4.3, Q5 to 4.2+4.4 and Q6 to 4.1+4.2+4.3. Q1, Q2, Q3 and Q7 were checked and retained. Exact ordered topic-array assertions cover all seven questions, sequential numbering, topic-level mapping and direct QP source. Full question-by-question rationale and source pair are in [2025 question-level verification](2025-question-level-verification.md). 2025 progress is **2/51 components and 18/609 references**; F/M is 2/5 components and 18/67 references.
+
+
+## F/M 2025 Physics P1 /12 question-level review
+
+9702/12/F/M/25 is reviewed against its QP/MS pair: **40/40 MCQs**. Corrected Q1 to chapter 5 (work), added chapter 2 to Q18 (projectile motion + kinetic energy), and added chapter 3 to Q38 (momentum conservation + particle physics). Other question tags were checked and retained. Exact ordered chapter-array assertions cover all 40 questions, sequential numbering, chapter-level mapping and direct QP source. Full question-by-question mapping and official syllabus reference are in [2025 question-level verification](2025-question-level-verification.md). 2025 progress is **3/51 components and 58/609 references**; F/M is **3/5 components and 58/67 references**.

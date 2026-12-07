@@ -4281,3 +4281,31 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Existing practical-skill topic arrays were retained; no topical-map correction was required.
 - Added exact regression assertions for both questions in all five variants, complete numbering, topic-level mapping and exact direct QP source URLs.
 - The 2024 requested AS Maths/Physics question-level inventory is now **39/39 components and 475/475 references**: F/M 5/5 (68), M/J 17/17 (203), O/N 17/17 (204). The 2024 scope is closed.
+
+
+## 2025 question-level audit started — 7 December 2026
+
+- Created `question-vault/2025-question-level-verification.md` to track question-by-question classification separately from external inventory and endpoint reconciliation.
+- Reviewed F/M 2025 Maths P1 /12 (9709/12) all 11 questions against its Cambridge QP and matching published MS.
+- Existing topic assignments were checked and retained; exact ordered topic-array assertions now cover all 11 questions, sequential numbering, topic-level mapping and direct QP URL.
+- 2025 progress: **1/51 components and 11/609 references**; F/M 1/5 components and 11/67 references. Remaining F/M components are Maths P4 /42, Physics P1 /12, Physics P2 /22 and Physics P3 /33.
+
+
+## F/M 2025 Maths P4 /42 question-level review — 8 December 2026
+
+- Reviewed all seven questions in 9709/42/F/M/25 against the Cambridge QP and matching published MS.
+- Corrected Q4 to topics 4.2+4.3 (kinematics and Newton's laws); Q5 to 4.2+4.4 (kinematics and momentum); Q6 to 4.1+4.2+4.3 (forces/friction, kinematics and Newton's laws).
+- Q1 (4.1), Q2 (4.2), Q3 (4.5) and Q7 (4.2) were checked and retained.
+- Added exact ordered assertions for all seven question topic arrays, sequential numbering, topic-level classification and exact direct QP URL.
+- Full QP/MS links and question-by-question rationale: `question-vault/2025-question-level-verification.md`.
+- 2025 progress: **2/51 components and 18/609 references**. F/M: **2/5 components and 18/67 references**. Remaining F/M components: Physics P1 /12, Physics P2 /22 and Physics P3 /33.
+
+
+## F/M 2025 Physics P1 /12 question-level review — 8 December 2026
+
+- Reviewed all 40 MCQs in 9702/12/F/M/25 against the Cambridge QP and matching published MS; checked chapter assignments against the official 2025–2027 9702 syllabus.
+- Corrected Q1 from chapter 1 to chapter 5 (work is scalar); expanded Q18 to chapters 2+5 (projectile motion and kinetic energy); expanded Q38 to chapters 3+11 (momentum conservation in a particle-physics context).
+- Retained Q26 in chapter 7 because polarisation/Malus's law is syllabus topic 7.5; Q27–Q29 remain chapter 8.
+- Added exact ordered chapter-array assertions for all 40 questions, complete sequential numbering, chapter-level classification and direct QP source.
+- Full question-by-question mapping and QP/MS/syllabus links: `question-vault/2025-question-level-verification.md`.
+- 2025 progress: **3/51 components and 58/609 references**. F/M: **3/5 components and 58/67 references**. Remaining F/M components: Physics P2 /22 and Physics P3 /33.
