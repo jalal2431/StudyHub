@@ -3935,3 +3935,15 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - The report is `question-vault/2020-question-level-verification.md`.
 - **One explicit exception remains open:** 9702/12/F/M/20 Q14 (work done on a gas) has a provisional chapter-5 crosswalk pending expert interpretation of the 2019–2021 AS/A Level syllabus boundary. Do not mark that specific classification as resolved.
 - Next year-level batch: 2021 AS Maths P1/P4 and Physics P1/P2/P3, all official variants. Keep the same source-first question-level review and exact ordered regression assertions.
+
+
+## 2021 February/March question-level batch — 7 December 2026
+
+- Reviewed all five F/M/21 AS components: 9709/12, 9709/42, 9702/12, 9702/22 and 9702/33, using their printed QPs and matching MS PDFs.
+- 9709/12 Maths P1 mappings retained. 9709/42 Maths P4 corrected Q2, Q4, Q5 and Q7 to include Newton's laws, equilibrium, kinematics and energy where assessed.
+- 9702/12 Physics P1 corrected Q11 (electric fields), Q23 (stationary waves) and Q26 (interference/superposition). Q16 work done on gas is flagged for expert syllabus interpretation.
+- 9702/22 Physics P2 question sets were comprehensively corrected across all seven structured questions, replacing several unrelated topic assignments with the actual vector/kinematics/dynamics/energy/pressure/waves/electricity/particle topics tested.
+- 9702/33 Physics P3 Q2 no longer carries P3.3.4 (limitations/improvements), because the task asks for uncertainty and relationship support but no evaluation; Q1/Q2 exact arrays are now independently asserted.
+- Report: `question-vault/2021-question-level-verification.md`.
+- Scope: F/M/21 five components reviewed; 34 M/J and O/N components remain for question-level review. Do not mark 2021 complete yet.
+- Next: continue with 2021 May/June components, then October/November, preserving exact variant boundaries.
