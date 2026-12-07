@@ -207,3 +207,10 @@ All three O/N 2024 Physics P1 variants (/11,/12,/13) are now complete: **120/120
 Completed all 11 questions in 9709/11. The existing topic assignments were checked and retained. Exact ordered regression assertions cover all 11 questions, topic-level mappings and direct QP URL. See [2024 question-level verification](2024-question-level-verification.md).
 
 2024 progress is now **29/39 components and 422/475 references**: F/M 5/5 (68), M/J 17/17 (203), O/N Physics P1/P2 six components (140) and Maths P1 /11 one component (11). O/N Maths P1 /12,/13, P4 /41,/42,/43 and Physics P3 remain pending.
+
+
+## O/N 2024 Maths P1 /12 question-level review — 7 December 2026
+
+Completed all 10 questions in 9709/12. Corrected Q1 to topic 1.5 only (no differentiation) and Q10 to topics 1.7+1.8 (normal and integration to recover the function). Exact ordered regression assertions cover all 10 questions, topic-level mappings and direct QP URL. See [2024 question-level verification](2024-question-level-verification.md).
+
+2024 progress is now **30/39 components and 432/475 references**: F/M 5/5 (68), M/J 17/17 (203), O/N Physics P1/P2 six components (140) and Maths P1 /11,/12 two components (21). O/N Maths P1 /13, P4 /41,/42,/43 and Physics P3 remain pending.
