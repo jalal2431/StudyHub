@@ -1618,6 +1618,7 @@ assert.deepEqual(fm23PhysicsP1.map(r=>r.chapterIds),fm23PhysicsChapters.map(n=>[
 assert.ok(fm23PhysicsP1.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m23_qp_12.pdf"),"9702/12/F/M/23 has exact direct QP source and chapter-level mapping");
 
 
+// Compare normalized, sorted key strings so the assertion reports exact inventory differences.
 const expected2020ASKeys=["maths/9709/m/12","maths/9709/m/42","physics/9702/m/12","physics/9702/m/22","physics/9702/m/33","maths/9709/w/11","maths/9709/w/12","maths/9709/w/13","maths/9709/w/41","maths/9709/w/42","maths/9709/w/43","physics/9702/w/11","physics/9702/w/12","physics/9702/w/13","physics/9702/w/21","physics/9702/w/22","physics/9702/w/23","physics/9702/w/31","physics/9702/w/33","physics/9702/w/34","physics/9702/w/35","physics/9702/w/36"].sort();
 const inScope2020Catalogue=papers.filter(p=>p.year==="20"&&(
  (p.subject==="maths"&&((p.session==="m"&&["12","42"].includes(p.component))||(p.session==="w"&&["11","12","13","41","42","43"].includes(p.component))))||
