@@ -791,6 +791,17 @@ await page.selectOption("#tn-subject","cs");
   check(await page.locator(".tn-result").count()===7&&mathsP4FM19Text.includes("9709/42/F/M/19 Q1")&&mathsP4FM19Text.includes("9709/42/F/M/19 Q7"),"Maths Mechanics F/M 2019 exposes all seven questions of variant /42");
   check(mathsP4FM19Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m19_qp_42.pdf"),"Maths Mechanics F/M 2019 /42 opens its exact direct question paper");
 
+
+  // 2019 M/J Maths Mechanics: all six questions of the /41 component.
+  await page.selectOption("#tn-subject","maths");
+  await page.selectOption("#tn-paper","p4");
+  await page.selectOption("#tn-year","19");
+  await page.selectOption("#tn-session","s");
+  const mathsP4MJ19Text=await page.locator("#tn-question-results").textContent();
+  const mathsP4MJ19Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  check(await page.locator(".tn-result").count()===6&&mathsP4MJ19Text.includes("9709/41/M/J/19 Q1")&&mathsP4MJ19Text.includes("9709/41/M/J/19 Q6"),"Maths Mechanics M/J 2019 exposes all six questions of variant /41");
+  check(mathsP4MJ19Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s19_qp_41.pdf"),"Maths Mechanics M/J 2019 /41 opens its exact direct question paper");
+
   // 2020 F/M Maths Mechanics: all seven questions of the /42 component.
   await page.selectOption("#tn-subject","maths");
   await page.selectOption("#tn-paper","p4");
