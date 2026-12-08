@@ -888,14 +888,14 @@ const physicsON25P3V33=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.
 assert.equal(physicsON25P3V33.length,2,"9702/33/O/N/25 has two mapped practical questions");
 assert.deepEqual(physicsON25P3V33.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2"],"both October/November Paper 3 variant 33 questions are mapped exactly once");
 assert.ok(physicsON25P3V33.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_33.pdf"),"October/November Paper 3 variant 33 uses topic-level mapping and exact QP source");
-assert.ok(physicsON25P3V33.find(r=>r.question==="2").topicIds.includes("9702-p3-3.3")&&!physicsON25P3V33.find(r=>r.question==="2").topicIds.includes("9702-p3-3.4"),"October/November Paper 3 variant 33 Q2 includes uncertainty without an unsupported evaluation tag");
+assert.ok(physicsON25P3V33.find(r=>r.question==="2").topicIds.includes("9702-p3-3.3")&&physicsON25P3V33.find(r=>r.question==="2").topicIds.includes("9702-p3-3.4"),"October/November Paper 3 variant 33 Q2 includes uncertainty and evaluation skills assessed by its limitations/improvements parts");
 
 const physicsON25P3V34=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.year==="25"&&r.session==="w"&&r.component==="34");
 assert.equal(physicsON25P3V34.length,2,"9702/34/O/N/25 has two mapped practical questions");
 assert.deepEqual(physicsON25P3V34.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2"],"both October/November Paper 3 variant 34 questions are mapped exactly once");
 assert.ok(physicsON25P3V34.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_34.pdf"),"October/November Paper 3 variant 34 uses topic-level mapping and exact QP source");
 assert.ok(physicsON25P3V34.find(r=>r.question==="1").topicIds.includes("9702-p3-2.3")&&physicsON25P3V34.find(r=>r.question==="1").topicIds.includes("9702-p3-3.1"),"October/November Paper 3 variant 34 Q1 includes graph skills");
-assert.ok(physicsON25P3V34.find(r=>r.question==="2").topicIds.includes("9702-p3-3.3")&&!physicsON25P3V34.find(r=>r.question==="2").topicIds.includes("9702-p3-3.4"),"October/November Paper 3 variant 34 Q2 includes uncertainty without evaluation");
+assert.ok(physicsON25P3V34.find(r=>r.question==="2").topicIds.includes("9702-p3-3.3")&&physicsON25P3V34.find(r=>r.question==="2").topicIds.includes("9702-p3-3.4"),"October/November Paper 3 variant 34 Q2 includes uncertainty and evaluation skills assessed by its limitations/improvements parts");
 
 
 
@@ -2686,5 +2686,18 @@ for(const [component,expected] of Object.entries(on25PhysicsP2Expected)){
  assert.ok(rows.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_"+component+".pdf"),"9702/"+component+"/O/N/25 P2 uses chapter-level mapping and exact direct QP source");
 }
 assert.equal(Object.values(on25PhysicsP2Expected).reduce((n,rows)=>n+rows.length,0),24,"2025 O/N Physics P2 review covers all 24 questions across /21,/22,/23,/24");
+
+
+/* October/November 2025 Physics P3: exact practical-skill arrays for every available variant. */
+const on25PhysicsP3Q1=["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"];
+const on25PhysicsP3Q2=["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"];
+for(const component of ["31","33","34","35","36","37","38"]){
+ const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.code==="9702"&&r.year==="25"&&r.session==="w"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,2,"9702/"+component+"/O/N/25 P3 has both practical tasks mapped");
+ assert.deepEqual(rows.map(r=>Number(r.question)),[1,2],"9702/"+component+"/O/N/25 P3 task numbering is complete");
+ assert.deepEqual(rows.map(r=>r.topicIds),[on25PhysicsP3Q1,on25PhysicsP3Q2],"9702/"+component+"/O/N/25 P3 practical-skill assignments match the reviewed QP/MS");
+ assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_"+component+".pdf"),"9702/"+component+"/O/N/25 P3 uses practical-skill mapping and exact direct QP source");
+}
+assert.equal(["31","33","34","35","36","37","38"].length*2,14,"2025 O/N Physics P3 review covers all 14 practical tasks across seven available variants");
 
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");

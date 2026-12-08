@@ -642,3 +642,38 @@ No chapter-map changes were needed in this batch. Exact ordered chapter-array as
 - [9702/24 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_24.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_24.pdf)
 
 O/N 2025 question-level progress is now **16/23 components and 255 references**: Maths P1 (4/4, 43), Maths P4 (4/4, 28), Physics P1 (4/4, 160) and Physics P2 (4/4, 24). Physics P3 remains pending.
+
+
+## October/November 2025 Physics P3 — completed 7/7 available variants
+
+All seven O/N/25 Physics P3 variants in the AS inventory were reviewed against their Cambridge QPs and matching published MS: 9702/31, /33, /34, /35, /36, /37 and /38. Each paper contains two practical tasks, giving **14/14 tasks**.
+
+### Final practical-skill assignments
+
+All seven variants share the same question-level skill structure:
+
+- **Q1:** `1.1`, `1.2`, `1.3`, `1.4`, `2.1`, `2.2`, `2.3`, `3.1`.
+- **Q2:** `1.1`, `1.2`, `1.3`, `1.4`, `2.2`, `3.2`, `3.3`, `3.4`.
+
+The exact ordered arrays are asserted separately for every component in the regression suite. All seven components use topic-level mappings and their exact direct QP source.
+
+### Corrections discovered during review
+
+- **9702/33 Q2:** added `3.4` (evaluation). The published mark scheme explicitly assesses limitations and improvements in Q2(g)(i) and Q2(g)(ii).
+- **9702/34 Q2:** added `3.4` (evaluation). The published mark scheme explicitly assesses limitations and improvements in Q2(g)(i) and Q2(g)(ii).
+- The existing /31,/35,/36,/37 and /38 Q2 mappings already included evaluation and were retained.
+- Q1 mappings were checked and retained across all seven variants.
+
+This corrects two genuine omissions in the skill map and replaces the former regression assertions that incorrectly excluded evaluation for /33 and /34.
+
+### Cambridge QP/MS source pairs
+
+- [9702/31 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_31.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_31.pdf)
+- [9702/33 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_33.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_33.pdf)
+- [9702/34 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_34.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_34.pdf)
+- [9702/35 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_35.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_35.pdf)
+- [9702/36 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_36.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_36.pdf)
+- [9702/37 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_37.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_37.pdf)
+- [9702/38 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_38.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_38.pdf)
+
+O/N 2025 question-level progress is now **23/23 components and 269 references**: Maths P1 (4/4, 43), Maths P4 (4/4, 28), Physics P1 (4/4, 160), Physics P2 (4/4, 24) and Physics P3 (7/7, 14).
