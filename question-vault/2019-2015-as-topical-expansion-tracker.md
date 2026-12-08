@@ -70,7 +70,7 @@ The following are the candidate component keys present in the catalogue manifest
 | Maths | M/J | P4 | /43 | Pending | — | Not started | Pending |
 | Maths | F/M | P1 | /12 | Verified exact QP + published matching MS identity | 10 | 9 current-topic questions + Q5 legacy/off-syllabus | Added; run in PR CI |
 | Maths | F/M | P4 | /42 | Pending | — | Not started | Pending |
-| Maths | O/N | P1 | /11 | Verified exact QP + matching published MS | 11 | 10 current-topic questions + Q10 legacy/off-syllabus | Added; run in PR CI |\n| Maths | O/N | P1 | /12, /13 | Pending | — | Not started | Pending |
+| Maths | O/N | P1 | /11 | Verified exact QP + matching published MS | 11 | 10 current-topic questions + Q10 legacy/off-syllabus | Added; run in PR CI |\n| Maths | O/N | P1 | /12 | Verified exact QP + matching published MS | 10 | 9 current-topic questions + Q7 legacy/off-syllabus | Added; run in PR CI |\n| Maths | O/N | P1 | /13 | Pending | — | Not started | Pending |
 | Maths | O/N | P4 | /41, /42, /43 | Pending | — | Not started | Pending |
 | Physics | All 2019 | P1/P2/P3 | All | Pending | — | Not started | Pending |
 
@@ -155,9 +155,27 @@ The /11 assignments were classified from the printed QP and checked against the 
 - Q11 completing the square and volume of revolution → Quadratics (1.1) and Integration (1.8).
 - All eleven questions are represented continuously; Q10 remains a visible legacy record. No question wording is stored.
 
+
+### Sixth completed component — 9709/12/O/N/19
+
+- QP: `https://www.teachifyme.com/wp-content/uploads/2020/03/9709_w19_qp_12.pdf`; Cambridge cover identifies 9709/12, Paper 1 Pure Mathematics 1, October/November 2019, 75 marks and 19 printed pages plus a blank page. The paper contains ten numbered questions.
+- Matching published MS: `https://www.cienotes.com/wp-content/uploads/2020/01/9709_w19_ms_12.pdf`; cover identifies 9709/12, Paper 1, October/November 2019, maximum 75; Q1–Q10 are present.
+- Catalogue QP URL retained in the topical map: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w19_qp_12.pdf`.
+- Q1 binomial expansion → Series (1.6).
+- Q2 midpoint and parallel line → Coordinate geometry (1.3).
+- Q3 integrate a derivative and use curve points → Integration (1.8).
+- Q4 arc length, tangent lengths and sector/segment area → Circular measure (1.4).
+- Q5 cone volume optimization and stationary maximum → Differentiation (1.7).
+- Q6 trigonometric equation and cosine-function range → Trigonometry (1.5).
+- Q7 3D position vectors, lengths and scalar product → legacy/off-syllabus for the current AS P1 taxonomy.
+- Q8 arithmetic and geometric progressions, finite and infinite sums → Series (1.6).
+- Q9 quadratic tangency/discriminant, inequality, inverse/composite functions and completing the square/range → Quadratics (1.1), Functions (1.2) and Differentiation (1.7).
+- Q10 differentiation, normal, integration and bounded area → Differentiation (1.7) and Integration (1.8).
+- All ten questions are represented continuously; Q7 remains a visible legacy record. No question wording is stored.
+
 ## Next execution order
 
-1. Continue 2019 Mathematics P1 variants: next O/N /12 and /13; proceed to P4 after P1.
+1. Continue 2019 Mathematics P1 variants: next O/N /13; proceed to P4 after P1.
 2. Complete 2019 Physics P1, P2 and P3, session by session.
 3. Run catalogue-to-map and endpoint tests; inspect source inventory discrepancies.
 4. Update year audit and mark 2019 complete only when every expected component is verified and mapped.
