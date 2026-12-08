@@ -148,3 +148,111 @@ The Mechanics map was checked and retained. In particular, /43 Q7 separates Newt
 - [9709/45 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_qp_45.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_ms_45.pdf)
 
 Exact ordered regression assertions cover all 71 questions, sequential numbering, topic-level mapping and exact direct QP source for each component.
+
+
+## May/June 2026 Physics P1 and P2 — completed 8/8 components
+
+All four M/J/26 Physics P1 variants and all four P2 variants were reviewed against their matching Cambridge QPs and published MSs. This batch covers **183 questions**: 160 MCQs across P1 and 23 structured questions across P2.
+
+### 9702 Physics Paper 1 — final ordered chapter assignments
+
+- **/11:** Q1–10: 1,1,1,1,2,2,2,2,3,1+3; Q11–20: 3,3,4,4,4,1,5,2+5,5,6; Q21–30: 6,6,7,7,7,7,8,8,8,8; Q31–40: 9,9,9+10,9,10,10,9+10,9+11,11,11.
+- **/12:** Q1–10: 1,1,4,1,2,2,2,2,3,3; Q11–20: 3,3,4,4,4,4,5,5,6,6; Q21–30: 6,7,7,7,7,8,8,8,8,9; Q31–40: 9,9,9,10,10,10,10,11,11,11.
+- **/13:** Q1–10: 1,1,1,1,3,2,2,3,3,3; Q11–20: 3,4,4,4,4,5,5,5,5,6; Q21–30: 6,6,7,7,7,7,8,8,8,8; Q31–40: 9,9,9,9,10,10,10,11,11,11.
+- **/14:** Q1–10: 1,1,1,1,2,2,2,3,3,3; Q11–20: 1+3,4,4,4,4,5,2+5,5,6,6; Q21–30: 6,6,7,7,7,7,7+8,8,8,8; Q31–40: 9,9,9+10,10,10,9+10,11,11,11,11.
+
+P1 corrections confirmed in this review:
+- **/11 Q33:** retained the cross-chapter 9+10 tag for resistor-network power: electricity/power plus D.C. circuit topology.
+- **/13 Q19:** corrected from chapter 6 to **chapter 5**. The question calculates useful and wasted power from fuel energy input; it is Work, Energy and Power, not Deformation of Solids.
+- Other P1 arrays were checked and retained.
+
+### 9702 Physics Paper 2 — final ordered chapter assignments
+
+| Component | Ordered question-to-chapter assignments |
+|---|---|
+| /21 | Q1 2+3; Q2 6; Q3 7; Q4 9; Q5 11 |
+| /22 | Q1 1+2; Q2 3+4+6; Q3 7+8; Q4 5+9; Q5 9+10; Q6 1+3+11 |
+| /23 | Q1 2+3; Q2 6; Q3 7+8; Q4 9+10; Q5 11 |
+| /24 | Q1 1+2+3+5; Q2 1+4+6; Q3 7+8; Q4 3+4; Q5 9+10; Q6 9; Q7 11 |
+
+P2 corrections:
+- **/21 Q1:** added chapter 3 Dynamics alongside chapter 2 Kinematics. The question defines force and assesses the rocket's changing mass, acceleration and thrust from its speed–time graph.
+- **/24 Q1:** added chapter 1 Physical Quantities and Units alongside kinematics, dynamics and energy. Part (a) explicitly tests scalar/vector classification before the motion and energy parts.
+- The remaining P2 mappings were checked and retained. /21 has five questions, /22 six, /23 five and /24 seven.
+
+### Cambridge QP/MS source pairs
+
+**Paper 1**
+- [9702/11 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_11.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_11.pdf)
+- [9702/12 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_12.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_12.pdf)
+- [9702/13 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_13.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_13.pdf)
+- [9702/14 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_14.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_14.pdf)
+
+**Paper 2**
+- [9702/21 QP](https://dynamicpapers.com/wp-content/uploads/2026/11/9702%20Physics%20June%202026%20Question%20Paper%20%2021.pdf?dl=1) · [MS](https://dynamicpapers.com/paper/2026/11/9702%20Physics%20June%202026%20Mark%20Scheme%20%2021/)
+- [9702/22 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_22.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_22.pdf)
+- [9702/23 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_23.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_23.pdf)
+- [9702/24 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_24.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_24.pdf)
+
+Exact ordered regression assertions cover all 183 questions, complete numbering, chapter-level mapping and exact direct QP source for each component.
+
+## 2026 progress checkpoint
+
+- F/M: 5/5 components, 67/67 references reviewed.
+- M/J Maths P1/P4: 8/8 components, 71/71 questions reviewed.
+- M/J Physics P1/P2: 8/8 components, 183/183 questions reviewed.
+- Combined: **21/28 components and 321/335 references**.
+- Remaining: M/J Physics P3, seven variants / 14 practical tasks. O/N 2026 remains pending publication.
+
+
+## May/June 2026 Physics P3 — completed 7/7 variants, 14/14 tasks
+
+Reviewed all seven released M/J/26 Paper 3 variants against their Cambridge question papers and matching published mark schemes: **9702/31, /32, /33, /34, /35, /37 and /38**. Each component has two practical tasks, giving **14/14 question-level references**.
+
+### Task contexts checked
+
+| Component | Question 1 | Question 2 |
+|---|---|---|
+| /31 | Electrical circuit: vary resistance, record voltages, calculate a ratio and graph it | Coupled spring oscillations: measure period/extension, calculate two constants and compare |
+| /32 | Equilibrium of forces using a spring and suspended mass; graph (T) against (m) | Water force on a wire loop: record (H) against paper-clip count, plot a curved graph, read off a value, calculate two constants and evaluate |
+| /33 | Two-string pendulum: vary (L), measure period and graph (T^2) against (L) | Wooden-block stability: measure angles for two blocks and compare calculated constants |
+| /34 | Board equilibrium: vary pivot position and graph (t) against (1/d) | Water flow through tubes: measure (L,D,H,T), calculate two constants and evaluate |
+| /35 | Balanced metre rule: vary mass, record (d) and graph (1/d) against (n) | Parallel resistance wires: compare resistance ratios at two values of (x), calculate constants and evaluate |
+| /37 | Same pendulum and wooden-block task structure as /33 | Same stability task structure as /33 |
+| /38 | Same board-equilibrium and tube-flow task structure as /34 | Same tube-flow task structure as /34 |
+
+### Final practical-skill mapping
+
+All seven Q1 tasks require apparatus setup, repeated data collection, measurement, assessment of data range/quality, a results table, raw/calculated data, graph construction and graph interpretation:
+
+`1.1, 1.2, 1.3, 1.4, 2.1, 2.2, 2.3, 3.1`
+
+For Q2, six components (/31,/33,/34,/35,/37,/38) require setup, data collection, measurement, assessment of data quality, recording/calculation, evidence-based conclusions, uncertainty estimation and evaluation:
+
+`1.1, 1.2, 1.3, 1.4, 2.2, 3.2, 3.3, 3.4`
+
+**9702/32 Q2 is the distinct exception:** it also requires a results table, a curved graph of (H) against (n), and graph read-off. Its mapping therefore additionally includes `2.1`, `2.3` and `3.1`. The exact assertion records this distinction rather than copying the other variants' Q2 array.
+
+### Cambridge QP/MS source pairs
+
+- [9702/31 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_31.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_31.pdf)
+- [9702/32 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_32.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_32.pdf)
+- [9702/33 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_33.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_33.pdf)
+- [9702/34 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_34.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_34.pdf)
+- [9702/35 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_35.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_35.pdf)
+- [9702/37 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_37.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_37.pdf)
+- [9702/38 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_38.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_38.pdf)
+
+Exact regression assertions cover both tasks for every component, complete task numbering, the exact ordered skill arrays, topic-level mapping and direct QP source. Total: **14/14 tasks**.
+
+
+## Final 2026 May/June AS question-level checkpoint — 8 December 2026
+
+- F/M 2026: **5/5 components, 67/67 references**.
+- M/J 2026 Maths P1/P4: **8/8 components, 71/71 questions**.
+- M/J 2026 Physics P1/P2: **8/8 components, 183/183 questions**.
+- M/J 2026 Physics P3: **7/7 components, 14/14 practical tasks**.
+- Combined 2026 released inventory: **28/28 components and 335/335 references reviewed**.
+- O/N 2026 remains pending release; no placeholders have been added.
+
+The M/J Physics P3 review specifically distinguishes /32 Q2, which includes a results table, curved graph and graph read-off, from the six other variants' Q2 evaluation-only practical tasks. Full arrays and QP/MS pairs are in `question-vault/2026-question-level-verification.md`.
