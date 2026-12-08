@@ -4,7 +4,7 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main commit at checkpoint:** `e1c932802623f6126c877a6ffcdb1b543211d253`
+**Current main code checkpoint:** `588208b4796476ba60f89103c38f54e1e092c222`
 
 > This document is the authoritative continuation checkpoint for the **Useful Tools** project. It incorporates the user's supplied “Useful Tools — complete development plan” and the accompanying agreement to develop the tools in sequence, publish each completed milestone to `main`, and keep this progress document updated. It supersedes the mistaken CS-focused direction in the previous continuation.
 
@@ -875,7 +875,7 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 - PR #154 removes stale provider-reported totals, chapter counts and the 2016–2025 range claim from the external topical-bank cards and Paperstreak note. All four provider links remain. The cards now describe the resources without presenting changeable third-party counts as StudyHub-verified facts.
 - The PR also removes obsolete “ten-year” wording from the catalogue workflow/test messages, and replaces a hardcoded provider-count summary in the catalogue test with a breakdown calculated from the actual records.
 - Full pre-merge Useful Tools workflow **48154773251** passed on the PR head. The Topical Navigator browser suite reported **305 checks passed**. Workload Manager, Study Timer, calculator, catalogue, topical-map and syntax steps also completed successfully.
-- Post-merge push workflow and public GitHub Pages deployment status for `588208b` are not yet independently confirmed in this session.
+- Post-merge Useful Tools regression **48154987579** and full StudyHub regression/exam-reference workflow **48154987318** both completed successfully for `588208b`. Public GitHub Pages visual deployment verification remains outstanding.
 
 ### Reconciled live data totals
 - Topical map: **3,678 verified question references** — Physics 2,296; Mathematics 823; Computer Science 559.
@@ -890,7 +890,7 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 - No question mappings, paper catalogue entries, QP/MS URLs or user progress data were changed in PR #154.
 
 ### Next actions
-1. Verify the post-merge regression workflow for `588208b` and deployment when the GitHub Actions/Pages status becomes available.
+1. Public Pages visual smoke testing remains the outstanding release check; perform it when a browser session is available.
 2. Continue a targeted audit for stale hardcoded numbers, old archive-year claims, old syllabus labels and outdated component/variant descriptions in active UI and tests. Treat historical dated audit notes as history, not current product copy.
 3. Maintain exact source-backed, all-variant verification for any new AS Maths/Physics additions. Do not invent unreleased papers or infer missing variants.
 4. Keep public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance marked unverified until a working browser/account session completes them.
