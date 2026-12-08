@@ -2376,8 +2376,8 @@ assert.ok(on24MathsP1V13.every(r=>r.mappingLevel==="topic"&&r.source==="https://
 
 /* O/N 2024 Maths P4 /41: exact reviewed syllabus-topic assignment for all 8 questions. */
 const on24MathsP4V41Expected=[
- ["9709-p4-4.3"],["9709-p4-4.1","9709-p4-4.5"],["9709-p4-4.1"],["9709-p4-4.2"],
- ["9709-p4-4.2","9709-p4-4.4"],["9709-p4-4.1"],["9709-p4-4.3","9709-p4-4.5"],["9709-p4-4.2"]
+ ["9709-p4-4.4"],["9709-p4-4.1","9709-p4-4.5"],["9709-p4-4.1"],["9709-p4-4.2"],
+ ["9709-p4-4.2","9709-p4-4.3"],["9709-p4-4.1"],["9709-p4-4.4","9709-p4-4.5"],["9709-p4-4.2"]
 ];
 const on24MathsP4V41=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.code==="9709"&&r.year==="24"&&r.session==="w"&&r.component==="41").sort((a,b)=>Number(a.question)-Number(b.question));
 assert.equal(on24MathsP4V41.length,8,"9709/41/O/N/24 Maths P4 has all 8 questions mapped");
@@ -2388,9 +2388,9 @@ assert.ok(on24MathsP4V41.every(r=>r.mappingLevel==="topic"&&r.source==="https://
 /* O/N 2024 Maths P4 /42: exact reviewed syllabus-topic assignment for all 7 questions. */
 const on24MathsP4V42Expected=[
  ["9709-p4-4.2"],["9709-p4-4.1","9709-p4-4.5"],
- ["9709-p4-4.1","9709-p4-4.3","9709-p4-4.5"],["9709-p4-4.1"],
- ["9709-p4-4.2","9709-p4-4.4"],["9709-p4-4.2"],
- ["9709-p4-4.1","9709-p4-4.3"]
+ ["9709-p4-4.1","9709-p4-4.4","9709-p4-4.5"],["9709-p4-4.1"],
+ ["9709-p4-4.2","9709-p4-4.3"],["9709-p4-4.2"],
+ ["9709-p4-4.1","9709-p4-4.2","9709-p4-4.4"]
 ];
 const on24MathsP4V42=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.code==="9709"&&r.year==="24"&&r.session==="w"&&r.component==="42").sort((a,b)=>Number(a.question)-Number(b.question));
 assert.equal(on24MathsP4V42.length,7,"9709/42/O/N/24 Maths P4 has all 7 questions mapped");
@@ -2401,10 +2401,10 @@ assert.ok(on24MathsP4V42.every(r=>r.mappingLevel==="topic"&&r.source==="https://
 /* O/N 2024 Maths P4 /43: exact reviewed syllabus-topic assignment for all 7 questions. */
 const on24MathsP4V43Expected=[
  ["9709-p4-4.5"],["9709-p4-4.1"],
- ["9709-p4-4.1","9709-p4-4.3","9709-p4-4.5"],
- ["9709-p4-4.4","9709-p4-4.5"],
- ["9709-p4-4.1","9709-p4-4.3"],["9709-p4-4.2"],
- ["9709-p4-4.2","9709-p4-4.3"]
+ ["9709-p4-4.1","9709-p4-4.4","9709-p4-4.5"],
+ ["9709-p4-4.3","9709-p4-4.5"],
+ ["9709-p4-4.1","9709-p4-4.4"],["9709-p4-4.2"],
+ ["9709-p4-4.2","9709-p4-4.4"]
 ];
 const on24MathsP4V43=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.code==="9709"&&r.year==="24"&&r.session==="w"&&r.component==="43").sort((a,b)=>Number(a.question)-Number(b.question));
 assert.equal(on24MathsP4V43.length,7,"9709/43/O/N/24 Maths P4 has all 7 questions mapped");
@@ -2492,8 +2492,8 @@ const mj25PhysicsP1Expected={
  "13":[
   [1],[9],[1],[1],[2],[2],[2],[3],[3],[3],
   [3,11],[4],[4],[4],[4],[5],[5],[5],[5],[6],
-  [6],[6],[6],[7],[7],[7],[8],[8],[8],[8],
-  [9],[9],[9],[10],[10],[10],[10],[11],[11],[11]
+  [6],[6],[6],[7],[7],[7],[7],[8],[8],[8],
+  [8],[9],[9],[9],[10],[10],[10],[11],[11],[11]
  ]
 };
 for(const [component,expected] of Object.entries(mj25PhysicsP1Expected)){
@@ -2526,9 +2526,9 @@ assert.equal(Object.values(mj25PhysicsP2Expected).reduce((n,rows)=>n+rows.length
 const mj25PhysicsP3Expected={
  "31":[["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"],["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]],
  "32":[["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"],["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]],
- "33":[["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"],["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]],
+ "33":[["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"],["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]],
  "34":[["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"],["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]],
- "35":[["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"],["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]]
+ "35":[["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"],["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]]
 };
 for(const [component,expected] of Object.entries(mj25PhysicsP3Expected)){
  const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.code==="9702"&&r.year==="25"&&r.session==="s"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
@@ -2538,5 +2538,6 @@ for(const [component,expected] of Object.entries(mj25PhysicsP3Expected)){
  assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_"+component+".pdf"),"9702/"+component+"/M/J/25 uses skill-level tags and exact direct QP source");
 }
 assert.equal(Object.values(mj25PhysicsP3Expected).reduce((n,rows)=>n+rows.length,0),10,"M/J 2025 Physics P3 review covers all 10 practical tasks across /31–/35");
+
 
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");

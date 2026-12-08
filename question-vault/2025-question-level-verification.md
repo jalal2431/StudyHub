@@ -381,9 +381,11 @@ Corrections:
 
 Q1–40, in order:
 
-`1, 9, 1, 1, 2, 2, 2, 3, 3, 3, 3+11, 4, 4, 4, 4, 5, 5, 5, 5, 6, 6, 6, 7, 7, 7, 7, 8, 8, 8, 8, 9, 9, 9, 10, 10, 10, 10, 11, 11, 11`
+`1, 9, 1, 1, 2, 2, 2, 3, 3, 3, 3+11, 4, 4, 4, 4, 5, 5, 5, 5, 6, 6, 6, 6, 7, 7, 7, 7, 8, 8, 8, 8, 9, 9, 9, 10, 10, 10, 10, 11, 11, 11`
 
 **Correction:** Q11 adds chapter 11 to chapter 3 because the nucleus-collision context belongs to particle physics while the impossible trajectory is identified using momentum conservation. Q19 is correctly retained in chapter 5 for kinetic energy.
+
+**Regression follow-up:** the original /13 QP confirms Q27 is chapter 7 (electromagnetic spectrum), Q31 is chapter 8 (interference/fringe separation), and Q34 is chapter 9 (wire resistivity). The map already had these assignments; the older test expectation and printed chapter sequence were stale and have now been aligned to the source-based map.
 
 Exact ordered chapter-array regression assertions cover all 120 MCQs, complete sequential numbering, chapter-level classification and each exact direct QP source.
 
@@ -439,18 +441,17 @@ Reviewed all 10 practical tasks across the five variants against their Cambridge
 |---|---|---|---|
 | 9702/31 | Oscillating mass/spring readings and graph | Paper rectangles curling on water; compare times for different dimensions | Includes 1.4 and 3.4 |
 | 9702/32 | LDR circuit; current against distance graph | Rubber-cord oscillations with two cord lengths | Includes 1.4 and 3.4 |
-| 9702/33 | Electrical circuit; voltage against wire length graph | Oscillating chain of paper clips and modelling-clay masses | Includes 3.4 after correction |
+| 9702/33 | Electrical circuit; voltage against wire length graph | Oscillating chain of paper clips and modelling-clay masses | Includes 1.4 and 3.4 after correction |
 | 9702/34 | Pendulum period against combined rod lengths | Steel balls falling through water; compare times for two ball diameters | Includes 1.4 and 3.4 |
-| 9702/35 | Magnet oscillation period against displacement | Suspended cardboard sheet; centre of gravity and displacement | Includes 3.4 |
+| 9702/35 | Magnet oscillation period against displacement | Suspended cardboard sheet; centre of gravity and displacement | Includes 1.4 and 3.4 |
 
 All Q1 tasks retain the same ordered skills:
 `1.1, 1.2, 1.3, 1.4, 2.1, 2.2, 2.3, 3.1`.
 
 Final Q2 skills:
-- /31, /32 and /34: `1.1, 1.2, 1.3, 1.4, 2.2, 3.2, 3.3, 3.4`.
-- /33 and /35: `1.1, 1.2, 1.3, 2.2, 3.2, 3.3, 3.4`.
+- All five variants /31–/35: `1.1, 1.2, 1.3, 1.4, 2.2, 3.2, 3.3, 3.4`.
 
-**Correction:** 9702/33 Q2 now includes skill 3.4 for identifying limitations and proposing improvements. The printed question explicitly asks for limitations/uncertainties and improvements; the previous array stopped at 3.3. Exact ordered practical-skill assertions now cover both tasks in all five variants, task numbering, skill-level classification and direct QP source.
+**Regression follow-up:** The exact QP/MS pairs confirm that Q2 in /33 and /35 also require skill 1.4. In /33, candidates repeat measurements and assess two k values against the stated 15% uncertainty; in /35, candidates estimate uncertainty in y and compare two k values against the stated 20% uncertainty. Both questions also require skill 3.4 for limitations and improvements. The topical map already contained 1.4 and 3.4 in both variants; the stale regression expectations and this summary are now aligned. Exact ordered practical-skill assertions now cover both tasks in all five variants, task numbering, skill-level classification and direct QP source.
 
 ### Cambridge QP/MS source pairs
 

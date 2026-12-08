@@ -4384,3 +4384,34 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 ## Regression follow-up — F/M 2025 Physics P3 /33 Q2
 
 A post-merge regression run exposed that the F/M /33 Q2 skill array still omitted 3.4, even though the question explicitly asks for limitations/uncertainties and improvements. Reopened the exact QP/MS pair: Q2(f)(i) asks for four sources of uncertainty or limitations and Q2(f)(ii) asks for four improvements. The map now includes `9702-p3-3.4` alongside the existing measurement, data-processing, conclusion and uncertainty skills. The existing exact-array regression assertion is retained and should now pass. This is a mapping correction only; the component/reference totals are unchanged.
+
+
+## O/N 2024 Mechanics P4 mapping-code correction — 8 December 2026
+
+- Reopened the exact 9709/41,/42,/43 October/November 2024 question papers and matching published mark schemes.
+- Corrected the syllabus code alignment: 4.3 is Momentum; 4.4 is Newton's laws. Earlier P4 audit notes had interchanged these codes in several question assignments.
+- Final corrected arrays: /41 Q1 4.4, Q5 4.2+4.3, Q7 4.4+4.5; /42 Q3 4.1+4.4+4.5, Q5 4.2+4.3, Q7 4.1+4.2+4.4; /43 Q3 4.1+4.4+4.5, Q4 4.3+4.5, Q5 4.1+4.4, Q7 4.2+4.4.
+- Added exact ordered regression assertions for all 22 questions and corrected the detailed 2024 verification report and audit notes.
+- Mapping-only correction; 2024 totals remain **39/39 components and 475/475 references**. PR for this correction is audit/2024-on-maths-p4-review; CI must pass before merge.
+
+
+## M/J 2025 Physics P1 /13 regression fixture correction — 8 December 2026
+
+- Reopened the exact 9702/13/M/J/25 QP and matching published MS after the regression suite exposed a stale expected array.
+- Confirmed Q27 = chapter 7 (electromagnetic spectrum), Q31 = chapter 8 (interference), and Q34 = chapter 9 (wire resistivity).
+- The topical map already held those assignments; updated the older test expectation and corrected the printed sequence in the 2025 verification report. This was a test/documentation correction, not a mapping change.
+- The same CI run had already validated the other Workload Manager, calculator and past-paper catalogue tests; the topical map assertion was the failing check.
+
+
+## M/J 2025 Physics P3 /33 Q2 regression fixture correction — 8 December 2026
+
+- Reopened 9702/33/M/J/25 QP and published MS after CI exposed an outdated expected skill array.
+- Q2 uses 1.4 as well as 3.4: candidates measure and repeat observations, calculate two k values, then assess whether the proposed relationship is supported using the stated 15% uncertainty; they also identify limitations and improvements.
+- The topical map already included 1.4 and 3.4. Updated the exact regression expectation and the 2025 verification report; no map change or inventory-total change.
+
+
+## M/J 2025 Physics P3 /35 Q2 regression fixture correction — 8 December 2026
+
+- Reopened the exact 9702/35/M/J/25 QP and published MS after CI exposed the old expected array.
+- Q2 includes 1.4 (estimate uncertainty in y and assess whether two k values agree within the stated 20% uncertainty) and 3.4 (identify limitations and improvements).
+- The topical map already contained both skills; corrected the exact regression expectation and updated the 2025 report so all five M/J P3 variants now list the same Q2 skill set. No mapping or inventory totals changed.
