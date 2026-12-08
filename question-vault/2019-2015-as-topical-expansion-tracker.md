@@ -5,7 +5,7 @@
 **Start date:** 9 December 2026 (PKT)  
 **Scope:** Cambridge 9709 Mathematics P1/P4 and 9702 Physics P1/P2/P3 only  
 **Target years:** 2019, 2018, 2017, 2016, 2015, descending  
-**Current status:** 2019 Maths P1/P4 complete and merged; Physics inventory independently reconciled (25 AS components); four Physics components mapped (F/M P1 /12 and P2 /22; M/J P1 /11 and /12)
+**Current status:** 2019 Maths P1/P4 complete and merged; Physics inventory independently reconciled (25 AS components); five Physics components mapped (F/M P1 /12 and P2 /22; M/J P1 /11, /12 and /13)
 
 ## Operating rules
 
@@ -36,7 +36,7 @@
 
 | Year | Catalogue coverage | External inventory audit | Maths P1/P4 mapping | Physics P1/P2/P3 mapping | Status |
 |---|---|---|---|---|---|
-| 2019 | Present: F/M, M/J, O/N manifests | Verified for Maths and Physics P1/P2/P3 | 14 Maths components complete | 4 of 25 Physics components mapped | In progress |
+| 2019 | Present: F/M, M/J, O/N manifests | Verified for Maths and Physics P1/P2/P3 | 14 Maths components complete | 5 of 25 Physics components mapped | In progress |
 | 2018 | Present: F/M, M/J, O/N manifests | Pending | 0 | 0 | Queued |
 | 2017 | Present: F/M, M/J, O/N manifests | Pending | 0 | 0 | Queued |
 | 2016 | Present: F/M, M/J, O/N manifests; legacy Maths P/S3 entries must be excluded from agreed P1/P4 scope | Pending | 0 | 0 | Queued |
@@ -109,7 +109,7 @@ The archive reconciliation identifies the expected seven-component inventory; ea
 | Maths | F/M | P4 | /42 | Verified exact QP + matching published MS | 7 | 7 current-topic questions | Added; run in PR CI |
 | Maths | O/N | P1 | /11 | Verified exact QP + matching published MS | 11 | 10 current-topic questions + Q10 legacy/off-syllabus | Added; run in PR CI |\n| Maths | O/N | P1 | /12 | Verified exact QP + matching published MS | 10 | 9 current-topic questions + Q7 legacy/off-syllabus | Added; run in PR CI |\n| Maths | O/N | P1 | /13 | Verified exact QP + matching published MS | 11 | 10 current-topic questions + Q10 legacy/off-syllabus | Added; run in PR CI |
 | Maths | O/N | P4 | /41, /42, /43 | Pending | — | Not started | Pending |
-| Physics | F/M | P1 | /12 | Verified exact QP + matching published MS | 40 | 40 MCQs mapped to AS chapters | Added; run in PR CI |\n| Physics | F/M | P2 | /22 | Verified exact QP + matching published MS | 7 | 7 structured questions mapped to AS chapters | Added; run in PR CI |\n| Physics | M/J | P1 | /11 | Verified exact QP + matching published MS | 40 | 40 MCQs mapped to AS chapters | Added; run in PR CI |\n| Physics | M/J | P1 | /12 | Verified exact QP + matching published MS | 40 | 40 MCQs mapped to AS chapters | Added; run in PR CI |\n| Physics | All sessions | P1/P2/P3 | Remaining 21 components | Pending | — | Not started | Pending |
+| Physics | F/M | P1 | /12 | Verified exact QP + matching published MS | 40 | 40 MCQs mapped to AS chapters | Added; run in PR CI |\n| Physics | F/M | P2 | /22 | Verified exact QP + matching published MS | 7 | 7 structured questions mapped to AS chapters | Added; run in PR CI |\n| Physics | M/J | P1 | /11 | Verified exact QP + matching published MS | 40 | 40 MCQs mapped to AS chapters | Added; run in PR CI |\n| Physics | M/J | P1 | /12 | Verified exact QP + matching published MS | 40 | 40 MCQs mapped to AS chapters | Added; run in PR CI |\n| Physics | M/J | P1 | /13 | Verified exact QP + matching published MS | 40 | 40 MCQs mapped to AS chapters | Added; run in PR CI |\n| Physics | All sessions | P1/P2/P3 | Remaining 20 components | Pending | — | Not started | Pending |
 
 This is a starter register. Expand Physics into one row per component as each source is verified. Update statuses only after source inspection and tests.
 
@@ -353,6 +353,14 @@ Conclusion: the seven mapped components are the complete Paper 1 component inven
 
 
 
+
+### Fifth completed 2019 Physics component — 9702/13/M/J/19
+
+- QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_qp_13.pdf`. Cambridge cover confirms Physics 9702/13, Paper 1 Multiple Choice, May/June 2019, 40 questions, 40 marks, 17 printed pages and three blank pages.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_ms_13.pdf`. Cover confirms 9702/13, May/June 2019, maximum 40 and three printed pages; answers Q1–Q40 are present.
+- Chapter-level assignments (Q1–Q40): `[1],[1,4],[4],[5],[1,10],[1],[2],[2,3],[3],[3,9],[4],[4],[4],[4],[5],[5],[3,5],[5],[6],[5,6],[7],[7],[7],[7],[7],[8],[8],[8],[8],[8],[9],[9],[10],[10],[10],[10],[10],[10],[11],[11]`.
+- Chapter key is the standard AS Physics 9702 chapter set 1–11. All 40 MCQs are represented continuously. No question wording or answer key is stored.
+
 ### Fourth completed 2019 Physics component — 9702/12/M/J/19
 
 - QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_qp_12.pdf`. Cambridge cover confirms Physics 9702/12, Paper 1 Multiple Choice, May/June 2019, 40 questions and 20 printed pages plus four blank pages.
@@ -385,7 +393,7 @@ Conclusion: the seven mapped components are the complete Paper 1 component inven
 
 ## Next execution order
 
-1. 2019 Maths P1/P4 complete and merged. 2019 Physics inventory independently reconciled at 25 AS components. Mapped so far: F/M P1 /12 and P2 /22; M/J P1 /11 and /12. Continue P1 M/J /13, then O/N /11–/13; complete P2, then P3.
+1. 2019 Maths P1/P4 complete and merged. 2019 Physics inventory independently reconciled at 25 AS components. Mapped so far: F/M P1 /12 and P2 /22; M/J P1 /11–/13. Continue P1 O/N /11–/13; complete P2, then P3.
 2. Complete 2019 Physics P1, P2 and P3, session by session.
 3. Run catalogue-to-map and endpoint tests; inspect source inventory discrepancies.
 4. Update year audit and mark 2019 complete only when every expected component is verified and mapped.
