@@ -708,7 +708,7 @@ addChapterTopics("25","s","13","https://pastpapers.papacambridge.com/directories
 addChapterTopics("25","s","14","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_14.pdf",[
  [1],[1],[1],[3],[2],[2],[3,4,5],[3],[3],[4],
  [4],[4],[4],[5],[5],[5],[6],[6],[8],[7],
- [7],[7],[7],[7],[8],[8],[8],[8],[9],[9],
+ [7],[7],[7],[8],[8],[8],[8],[8],[9],[9],
  [9],[9],[10],[10],[10],[10],[11],[11],[11],[11]
 ]);
 
