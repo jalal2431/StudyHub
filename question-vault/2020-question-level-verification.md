@@ -51,7 +51,7 @@ The prior mapping had several chapter shifts and single-chapter assignments that
 
 The specific changes correct the earlier assignment of Q25 to superposition, Q26–29 to waves, Q32 to D.C. circuits, and Q34 to D.C. circuits. Q9, Q33, Q35 and Q36 now retain multiple relevant chapters.
 
-**Review flag:** Q14 asks about work done on a gas at constant pressure. The formula appears on the 2019–2021 formula sheet, while the old syllabus classifies ideal gases as A Level-only. The current chapter-5 crosswalk is retained provisionally because this question is present in the AS paper, but its precise legacy-syllabus classification needs a separate expert review. Do not treat this one assignment as settled.
+**Review flag — mapping resolved; syllabus-scope anomaly retained:** Q14 asks about work done on a gas at constant pressure. The 2019–2021 syllabus places Topic 6 (Work, energy and power) in AS and Topic 10 (Ideal gases) in A Level, but the specific Topic 6 outcome 6.2(b) for work done by a gas at constant external pressure is bold and therefore A-Level-only. The formula W = pΔV is also printed on the formula sheet, and Q14 appears in the AS paper. The question only applies W = pΔV to the given pressure and volume change; it does not use the ideal-gas equation or kinetic theory. Keep the StudyHub chapter-5 mapping (Topic 6 Work, energy and power), not Topic 10, but retain an explicit flag that the paper tests an A-Level-only outcome in an AS component. The topical mapping is settled; the syllabus anomaly is not silently erased.
 
 ### 9702/22 F/M/20 — 7 structured questions
 
@@ -128,7 +128,7 @@ The existing skill arrays correctly separate the graph/gradient work in Q1 from 
 
 ### February/March 2020 session status
 
-All five official in-scope F/M/20 components have now received a question-level review: 9709/12, 9709/42, 9702/12, 9702/22 and 9702/33. The unresolved note for 9702/12 Q14 (work done on a gas) remains open and is not silently treated as resolved. This does not complete 2020 as a whole: the 17 October/November components remain to be reviewed.
+All five official in-scope F/M/20 components have now received a question-level review: 9709/12, 9709/42, 9702/12, 9702/22 and 9702/33. The chapter mapping for 9702/12 Q14 is resolved as StudyHub chapter 5 (Topic 6 Work, energy and power); its A-Level-only outcome appearing in an AS paper remains explicitly flagged. This does not complete 2020 as a whole: the 17 October/November components remain to be reviewed.
 
 
 ## October/November 2020 Maths P1 — first question-level corrections
@@ -223,6 +223,23 @@ A key cross-check: 9702/31 Q2's mark scheme includes sources of uncertainty/limi
 
 All 22 official 2020 components in scope have now been inspected question-by-question: five F/M components and 17 O/N components. The question-level report records all corrections and the P3 no-change verification. The 2020 M/J series was cancelled and contributes no components.
 
-**One issue remains explicitly open:** 9702/12/F/M/20 Q14 asks about work done on a gas. The chapter-5 mapping is provisional because the legacy 2019–2021 syllabus places ideal gases at A Level, although the question appears in the AS paper and the relevant formula is on the formula sheet. This needs expert syllabus interpretation; it is not silently marked resolved.
+**One syllabus-scope anomaly remains explicitly flagged:** 9702/12/F/M/20 Q14 tests the A-Level-only learning outcome 6.2(b) (work done by a gas at constant pressure) in an AS paper. The question is correctly crosswalked to StudyHub chapter 5 (Topic 6 Work, energy and power), not Topic 10 Ideal gases, because it uses only W = pΔV and does not require ideal-gas theory. The mapping is resolved; the fact that the tested outcome is A-Level-only remains documented.
 
-2020 status: component coverage and question-level inspection complete; one documented classification exception remains open.
+2020 status: all 22 components and 276 question references have been inspected; one AS/A-Level content-scope anomaly remains flagged.
+
+
+## Q14 syllabus-scope follow-up — 8 December 2026
+
+The remaining 2020 note has been reviewed against the 2019–2021 syllabus, the question paper and the examiner report.
+
+- The syllabus structure table marks Topic 6 Work, energy and power as AS and Topic 10 Ideal gases as A Level only.
+- The specific Topic 6 outcome 6.2(b), which covers work done by a gas expanding against constant external pressure using W = pΔV, is bold. The syllabus states that bold learning outcomes are additional outcomes assessed only in the full A Level.
+- The formula W = pΔV nevertheless appears on the formula sheet, and 9702/12/F/M/20 Q14 is present in the AS paper. The examiner report explains the expected compression calculation from the given work and pressure.
+- Q14 does not require pV = nRT, kinetic theory or the ideal-gas model. Its closest topical classification is therefore Topic 6 Work, energy and power (StudyHub chapter 5), not Topic 10 Ideal gases.
+
+**Decision:** retain the existing chapter-5 map entry. The map classification is resolved; the appearance of an A-Level-only outcome in an AS paper remains an explicit syllabus-scope anomaly for teachers and students. The existing exact regression assertion already checks Q14's chapter-5 assignment.
+
+Sources:
+- [2019–2021 Cambridge 9702 syllabus copy (structure and Topic 6/10 content)](https://mes.govmu.org/mes/2020/pdf/9702_y19-21_sy.pdf)
+- [9702/12/F/M/20 question paper](https://dynamicpapers.com/paper/2015/09/9702_m20_qp_12/)
+- [9702/F/M/20 examiner report](https://dynamicpapers.com/paper/2015/09/9702_m20_er/)
