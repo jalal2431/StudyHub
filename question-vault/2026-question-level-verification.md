@@ -103,3 +103,48 @@ The regression suite now asserts exact ordered mappings, complete question/task 
 - Full 2026 inventory: 28 components / 335 references, with all QP/MS pairs and map groups already reconciled by the external inventory audit.
 
 The next batch is May/June 2026, preserving the user's required full variant coverage.
+
+
+## May/June 2026 Mathematics P1 and Mechanics P4 — completed 8/8 components
+
+All eight M/J/26 AS Maths components were reviewed against their matching Cambridge QPs and published MSs: 9709/11,/12,/13,/15 Pure Mathematics 1 and 9709/41,/42,/43,/45 Mechanics. This batch covers **71 questions**: 44 P1 questions and 27 P4 questions.
+
+### 9709 Pure Mathematics 1 — final ordered topic assignments
+
+- **/11:** Q1–11: 1.6; 1.6; 1.2; 1.5; 1.7; 1.6; 1.4; 1.8; 1.1+1.2; 1.7+1.8; 1.3.
+- **/12:** Q1–10: 1.1; 1.2; 1.3; 1.6; 1.7+1.8; 1.5; 1.6; 1.3; 1.7+1.8; 1.1+1.2.
+- **/13:** Q1–11: 1.1; 1.1; 1.5; 1.7; 1.6; 1.2+1.7; 1.4; 1.8; 1.7; 1.6; 1.3.
+- **/15:** Q1–12: 1.1; 1.7; 1.6; 1.2+1.7; 1.1; 1.3; 1.5; 1.4+1.5; 1.2+1.7; 1.8; 1.3+1.4; 1.6.
+
+### P1 cross-topic corrections
+
+- **/11 Q9:** added 1.1 Quadratics alongside 1.2 Functions; **Q10:** added 1.8 Integration alongside 1.7 Differentiation.
+- **/12 Q5 and Q9:** added 1.7 Differentiation alongside 1.8 Integration; **Q10:** added 1.2 Functions alongside 1.1 Quadratics.
+- **/13 Q6:** added 1.2 Functions alongside 1.7 Differentiation.
+- **/15 Q4:** added 1.2 Functions alongside 1.7 Differentiation; **Q6:** corrected from 1.1 Quadratics to 1.3 Coordinate geometry; **Q8:** added 1.5 Trigonometry alongside 1.4 Circular measure; **Q9:** added 1.7 Differentiation alongside 1.2 Functions; **Q11:** added 1.4 Circular measure alongside 1.3 Coordinate geometry.
+
+These multi-topic tags preserve the actual assessed methods in each question rather than only its headline topic.
+
+### 9709 Mechanics — final ordered topic assignments
+
+| Component | Ordered question-to-topic assignments |
+|---|---|
+| /41 | Q1 4.1; Q2 4.5; Q3 4.2; Q4 4.4; Q5 4.1+4.4; Q6 4.3 |
+| /42 | Q1 4.5; Q2 4.3; Q3 4.4; Q4 4.4+4.5; Q5 4.2; Q6 4.4; Q7 4.2 |
+| /43 | Q1 4.2; Q2 4.2; Q3 4.4; Q4 4.2; Q5 4.4+4.5; Q6 4.1; Q7 4.3+4.4 |
+| /45 | Q1 4.2; Q2 4.4; Q3 4.1; Q4 4.5; Q5 4.2; Q6 4.1+4.2+4.3+4.4+4.5; Q7 4.2 |
+
+The Mechanics map was checked and retained. In particular, /43 Q7 separates Newton's laws in part (a) from momentum in part (b); /45 Q6 spans equilibrium/friction, Newton's laws, energy, momentum and subsequent motion.
+
+### Cambridge QP/MS source pairs
+
+- [9709/11 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_qp_11.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_ms_11.pdf)
+- [9709/12 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_qp_12.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_ms_12.pdf)
+- [9709/13 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_qp_13.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_ms_13.pdf)
+- [9709/15 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_qp_15.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_ms_15.pdf)
+- [9709/41 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_qp_41.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_ms_41.pdf)
+- [9709/42 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_qp_42.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_ms_42.pdf)
+- [9709/43 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_qp_43.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_ms_43.pdf)
+- [9709/45 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_qp_45.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_ms_45.pdf)
+
+Exact ordered regression assertions cover all 71 questions, sequential numbering, topic-level mapping and exact direct QP source for each component.
