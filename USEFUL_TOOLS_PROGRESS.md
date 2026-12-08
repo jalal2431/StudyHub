@@ -4415,3 +4415,15 @@ A post-merge regression run exposed that the F/M /33 Q2 skill array still omitte
 - Reopened the exact 9702/35/M/J/25 QP and published MS after CI exposed the old expected array.
 - Q2 includes 1.4 (estimate uncertainty in y and assess whether two k values agree within the stated 20% uncertainty) and 3.4 (identify limitations and improvements).
 - The topical map already contained both skills; corrected the exact regression expectation and updated the 2025 report so all five M/J P3 variants now list the same Q2 skill set. No mapping or inventory totals changed.
+
+
+## M/J 2025 full-variant inventory reconciliation and closure — 8 December 2026
+
+- Reconciled the 2025 question-level report against the complete official component inventory. The earlier 17-component M/J checkpoint omitted six additional variants.
+- Completed 9709/15 P1 (10 questions) and 9709/45 P4 (7 questions); exact topic arrays checked and asserted.
+- Completed 9702/14 P1 (40 MCQs); corrected Q24 to chapter 8 (polarisation/superposition) and confirmed Q32 resistivity is chapter 9.
+- Completed 9702/24 P2 (7 structured questions); all chapter assignments retained.
+- Completed 9702/37 and /38 P3 (four practical tasks); added skill 3.4 to /37 Q2 because the question explicitly requests limitations and improvements.
+- Added exact ordered assertions for all 68 additional references, including sequential question/task numbering, mapping level and direct QP source.
+- 2025 M/J is now **23/23 components and 273/273 references**. F/M remains 5/5 components and 67 references. Combined 2025 question-level progress is **28/51 components and 340/609 references**; O/N remains pending.
+- Detailed QP/MS links and final mappings: `question-vault/2025-question-level-verification.md`.

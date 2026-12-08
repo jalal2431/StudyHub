@@ -708,7 +708,7 @@ addChapterTopics("25","s","13","https://pastpapers.papacambridge.com/directories
 addChapterTopics("25","s","14","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_14.pdf",[
  [1],[1],[1],[3],[2],[2],[3,4,5],[3],[3],[4],
  [4],[4],[4],[5],[5],[5],[6],[6],[8],[7],
- [7],[7],[7],[7],[8],[8],[8],[8],[9],[9],
+ [7],[7],[7],[8],[8],[8],[8],[8],[9],[9],
  [9],[9],[10],[10],[10],[10],[11],[11],[11],[11]
 ]);
 
@@ -814,7 +814,7 @@ addTopics("physics","p3","9702","25","s","35","https://pastpapers.papacambridge.
 /* May/June 2025 Physics Paper 3 variant 37 — two practical questions mapped to P3 topics. */
 addTopics("physics","p3","9702","25","s","37","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_37.pdf",[
  {question:1,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"]},
- {question:2,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3"]}
+ {question:2,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]}
 ]);
 
 

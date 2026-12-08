@@ -463,9 +463,68 @@ Final Q2 skills:
 
 ### M/J 2025 closure
 
-All 17 in-scope M/J 2025 components are now reviewed: Maths P1/P4 (53 questions), Physics P1 (120 MCQs), Physics P2 (22 structured questions) and Physics P3 (10 practical tasks). M/J is **17/17 components and 205/205 references**. Overall 2025 progress is **22/51 components and 272/609 references**.
+All 23 M/J 2025 components are now reviewed: Maths P1/P4 (70 questions), Physics P1 (160 MCQs), Physics P2 (29 structured questions) and Physics P3 (14 practical tasks). M/J is **23/23 components and 273/273 references**. Together with F/M 2025 (5 components, 67 references), overall 2025 progress is **28/51 components and 340/609 references**; O/N remains pending.
 
 
 ## Regression follow-up — F/M 2025 Physics P3 /33 Q2
 
 A post-merge regression run exposed that the F/M /33 Q2 skill array still omitted 3.4, even though the question explicitly asks for limitations/uncertainties and improvements. Reopened the exact QP/MS pair: Q2(f)(i) asks for four sources of uncertainty or limitations and Q2(f)(ii) asks for four improvements. The map now includes `9702-p3-3.4` alongside the existing measurement, data-processing, conclusion and uncertainty skills. The existing exact-array regression assertion is retained and should now pass. This is a mapping correction only; the component/reference totals are unchanged.
+
+
+## M/J 2025 additional-variant closure — 8 December 2026
+
+The earlier 17-component checkpoint covered only three variants of several papers. Reconciliation against the complete official 2025 inventory identified six additional M/J components. These have now been reviewed against their exact Cambridge QP and published MS pairs, taking M/J to **23/23 components and 273/273 references**.
+
+### 9709/15 — Pure Mathematics 1, 10 questions
+
+All ten question assignments were checked and retained:
+- Q1 integration (1.8)
+- Q2 series (1.6)
+- Q3 quadratics and trigonometry (1.1, 1.5)
+- Q4 volume of revolution (1.8)
+- Q5 circular measure (1.4)
+- Q6 arithmetic/geometric sequences (1.6)
+- Q7 coordinate geometry (1.3)
+- Q8 differentiation and stationary points (1.7)
+- Q9 functions and transformations (1.2)
+- Q10 circle tangent and coordinate geometry (1.1, 1.3)
+
+[9709/15 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_15.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_ms_15.pdf)
+
+### 9709/45 — Mechanics, 7 questions
+
+All seven question assignments were checked and retained:
+- Q1 work, energy and power (4.5)
+- Q2 momentum and work, energy and power (4.3, 4.5)
+- Q3 kinematics (4.2)
+- Q4 forces and resultants (4.1)
+- Q5 Newton's laws and power (4.4, 4.5)
+- Q6 kinematics (4.2)
+- Q7 equilibrium/Newton's laws and the energy method (4.1, 4.4, 4.5)
+
+[9709/45 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_45.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_ms_45.pdf)
+
+### 9702/14 — Physics P1, 40 MCQs
+
+The complete question sequence was checked. One chapter assignment was corrected:
+- **Q24:** polarisation belongs to chapter 8 (Superposition), not chapter 7 (Waves).
+- **Q32:** resistivity is confirmed in chapter 9 (Electricity).
+
+The remaining chapter assignments were retained.
+
+[9702/14 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_14.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_14.pdf)
+
+### 9702/24 — Physics P2, 7 structured questions
+
+All seven question-to-chapter assignments were checked and retained: Q1 chapter 4; Q2 chapters 2 and 3; Q3 chapters 3, 5 and 6; Q4 chapters 7 and 8; Q5 and Q6 chapters 9 and 10; Q7 chapter 11.
+
+[9702/24 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_24.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_24.pdf)
+
+### 9702/37 and /38 — Physics P3, 4 practical tasks
+
+Both variants' Q1 graph/measurement tasks and Q2 evaluation tasks were checked against their QP/MS pairs. In **9702/37 Q2**, practical skill **3.4** was added: the question explicitly asks candidates to identify limitations and describe improvements. Variant /38 already included 3.4 and was retained.
+
+- [9702/37 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_37.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_37.pdf)
+- [9702/38 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_38.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_38.pdf)
+
+Exact regression assertions now cover all 68 references in these six additional variants, including complete question/task numbering, ordered topic/chapter/skill assignments, mapping level and direct QP source. M/J 2025 is now complete at **23/23 components and 273/273 references**.
