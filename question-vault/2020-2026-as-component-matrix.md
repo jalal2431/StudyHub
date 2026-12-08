@@ -623,3 +623,10 @@ O/N 2025 progress: Maths P1 4/4 (43 references), Maths P4 4/4 (28 references), c
 All four Physics P1 variants (/11,/12,/13,/14) are reviewed at question level: **160 questions**. Exact ordered chapter arrays, complete question numbering, chapter-level classification and direct QP source assertions now cover all four components. The /12 Q34 test fixture now correctly expects chapter 10 (D.C. circuits) for the e.m.f.-charge energy relation; map unchanged. See `question-vault/2025-question-level-verification.md`.
 
 O/N 2025 progress is **12/23 components and 231 references** (Maths P1 4/4, Maths P4 4/4, Physics P1 4/4). Combined 2025 question-level progress is **40/51 components and 571/609 references**; O/N Physics P2/P3 remain pending.
+
+
+## 2025 O/N Physics P2 question-level completion — 8 December 2026
+
+All four Physics P2 variants (/21,/22,/23,/24) are reviewed at question level: **24 structured questions**. Exact ordered chapter arrays, complete question numbering, chapter-level classification and direct QP source assertions cover every variant. The existing map assignments were retained after QP/MS review. See `question-vault/2025-question-level-verification.md`.
+
+O/N 2025 progress is **16/23 components and 255 references** (Maths P1/P4 and Physics P1/P2 all complete). Combined 2025 question-level progress is **44/51 components and 595/609 references**; O/N Physics P3 remains pending.

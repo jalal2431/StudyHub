@@ -4464,3 +4464,13 @@ A post-merge regression run exposed that the F/M /33 Q2 skill array still omitte
 - Full ordered arrays and Cambridge QP/MS pairs: `question-vault/2025-question-level-verification.md`.
 - O/N 2025 question-level progress: Maths P1 4/4 (43), Maths P4 4/4 (28), Physics P1 4/4 (160) = **12/23 components and 231 references**. Physics P2/P3 remain pending.
 - Combined 2025 progress: F/M 5/5 (67), M/J 23/23 (273), O/N 12/23 (231) = **40/51 components and 571/609 references**.
+
+
+## O/N 2025 Physics P2 question-level review — 8 December 2026
+
+- Completed all four O/N/25 Physics P2 variants: 9702/21,/22,/23,/24, six structured questions each = **24/24 questions**.
+- Added exact ordered chapter-array assertions for all four variants, sequential numbering, chapter-level mapping and exact direct QP sources.
+- Reviewed the QP/MS pairs. Existing assignments were retained; no chapter-map corrections were needed.
+- Full ordered arrays and Cambridge QP/MS pairs: `question-vault/2025-question-level-verification.md`.
+- O/N 2025 question-level progress: Maths P1 4/4 (43), Maths P4 4/4 (28), Physics P1 4/4 (160), Physics P2 4/4 (24) = **16/23 components and 255 references**. Physics P3 remains pending.
+- Combined 2025 progress: F/M 5/5 (67), M/J 23/23 (273), O/N 16/23 (255) = **44/51 components and 595/609 references**.
