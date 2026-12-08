@@ -158,6 +158,22 @@ assert.equal(mathsON19P4V43.length,7,"9709/43/O/N/19 has all seven numbered ques
 assert.deepEqual(mathsON19P4V43.map(r=>Number(r.question)).sort((a,b)=>a-b),Array.from({length:7},(_,i)=>i+1),"9709/43/O/N/19 has a continuous Q1–Q7 sequence");
 assert.ok(mathsON19P4V43.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w19_qp_43.pdf"&&r.topicIds.length>0),"9709/43/O/N/19 uses exact QP URL and current P4 topic tags for all questions");
 
+
+const physicsON19P1V12=map.filter(r=>r.subject==="physics"&&r.code==="9702"&&r.paperId==="p1-p2"&&r.year==="19"&&r.session==="w"&&r.component==="12");
+assert.equal(physicsON19P1V12.length,40,"9702/12/O/N/19 has all forty MCQs represented");
+assert.deepEqual(physicsON19P1V12.map(r=>Number(r.question)).sort((a,b)=>a-b),Array.from({length:40},(_,i)=>i+1),"9702/12/O/N/19 has a continuous Q1–Q40 sequence");
+assert.ok(physicsON19P1V12.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w19_qp_12.pdf"&&r.mappingLevel==="chapter"&&r.chapterIds.length>0),"9702/12/O/N/19 uses the exact QP URL and chapter-level tags for every MCQ");
+assert.deepEqual(physicsON19P1V12.map(r=>r.chapterIds),[
+ ["physics-as-1"],["physics-as-1"],["physics-as-1"],["physics-as-1"],["physics-as-1"],
+ ["physics-as-2"],["physics-as-3"],["physics-as-2","physics-as-3"],["physics-as-3"],["physics-as-3","physics-as-9"],
+ ["physics-as-4"],["physics-as-4"],["physics-as-4"],["physics-as-5"],["physics-as-5"],
+ ["physics-as-4","physics-as-5"],["physics-as-5"],["physics-as-6"],["physics-as-5","physics-as-6"],["physics-as-7"],
+ ["physics-as-7"],["physics-as-7"],["physics-as-7"],["physics-as-7"],["physics-as-8"],
+ ["physics-as-7"],["physics-as-8"],["physics-as-8"],["physics-as-9"],["physics-as-3","physics-as-9"],
+ ["physics-as-9"],["physics-as-10"],["physics-as-10"],["physics-as-10"],["physics-as-10"],
+ ["physics-as-10"],["physics-as-10"],["physics-as-11"],["physics-as-11"],["physics-as-11"]
+],"9702/12/O/N/19 has the reviewed per-question AS chapter assignments");
+
 const currentCSEndpoints={
  "21/s/11":8,"21/s/12":8,"21/s/13":8,"21/s/21":7,"21/s/22":8,"21/s/23":7,
  "21/w/11":8,"21/w/12":8,"21/w/13":8,"21/w/21":6,"21/w/22":6,"21/w/23":6,
