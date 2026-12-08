@@ -2650,6 +2650,24 @@ addTopics("physics","p3","9702","26","m","33","https://pastpapers.papacambridge.
  {question:2,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]}
 ]);
 
+
+// 2019 AS topical expansion — first verified component.
+// Cambridge 9709/11 May/June 2019 QP and matching MS inspected.
+// Question numbers only are stored; no paper wording is reproduced.
+addTopics("maths","p1","9709","19","s","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s19_qp_11.pdf",[
+ {question:1,topicIds:["9709-p1-1.6"]},
+ {question:2,topicIds:["9709-p1-1.3","9709-p1-1.7"]},
+ {question:3,topicIds:["9709-p1-1.4"]},
+ {question:4,topicIds:["9709-p1-1.3"]},
+ {question:5,topicIds:["9709-p1-1.1","9709-p1-1.2"]},
+ {question:6,topicIds:["9709-p1-1.5"]},
+ {question:7,topicIds:["9709-p1-1.3"]},
+ {question:8,topicIds:["9709-p1-1.6"]},
+ {question:9,topicIds:["9709-p1-1.2","9709-p1-1.5"]},
+ {question:10,topicIds:["9709-p1-1.7","9709-p1-1.8"]},
+ {question:11,topicIds:["9709-p1-1.7","9709-p1-1.8"]}
+]);
+
 var api={version:1,records:records};
 root.StudyHubTopicalQuestionMap=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
