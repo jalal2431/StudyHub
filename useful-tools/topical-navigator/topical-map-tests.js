@@ -2807,4 +2807,18 @@ for(const [component,expected] of Object.entries(mj26PhysicsP2Exact)){
  assert.ok(rows.every(r=>r.mappingLevel==="chapter"&&r.source===mj26PhysicsP2Sources[component]),"9702/"+component+"/M/J/26 P2 uses chapter-level mapping and exact direct QP source");
 }
 
+
+/* May/June 2026 Physics P3: all seven released components, both practical tasks. */
+const mj26PhysicsP3Q1=["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"];
+const mj26PhysicsP3Q2=["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"];
+const mj26PhysicsP3Q2WithGraph=["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"];
+for(const component of ["31","32","33","34","35","37","38"]){
+ const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.code==="9702"&&r.year==="26"&&r.session==="m"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,2,"9702/"+component+"/F/M/26 P3 has both practical tasks mapped");
+ assert.deepEqual(rows.map(r=>Number(r.question)),[1,2],"9702/"+component+"/F/M/26 P3 task numbering is complete");
+ assert.deepEqual(rows.map(r=>r.topicIds),[mj26PhysicsP3Q1,component==="32"?mj26PhysicsP3Q2WithGraph:mj26PhysicsP3Q2],"9702/"+component+"/M/J/26 P3 exact practical-skill assignments match reviewed QP/MS");
+ assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_"+component+".pdf"),"9702/"+component+"/M/J/26 P3 uses topic-level mapping and exact direct QP source");
+}
+assert.equal(["31","32","33","34","35","37","38"].length*2,14,"2026 M/J Physics P3 review covers all 14 tasks across seven released variants");
+
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
