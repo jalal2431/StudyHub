@@ -1639,7 +1639,7 @@ assert.ok(mathsP4FM20Rows.every(r=>r.mappingLevel==="topic"&&r.source==="https:/
 const physicsP3FM19Rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.year==="19"&&r.session==="m"&&r.component==="33").sort((a,b)=>Number(a.question)-Number(b.question));
 assert.equal(physicsP3FM19Rows.length,2,"9702/33 F/M/19 contains both practical tasks");
 assert.deepEqual(physicsP3FM19Rows.map(r=>Number(r.question)),[1,2],"9702/33 F/M/19 task numbers are sequential");
-assert.deepEqual(physicsP3FM19Rows.map(r=>r.topicIds),[p3SkillsQ1,p3SkillsQ2],"9702/33 F/M/19 practical-skill assignments match the two investigations");
+assert.deepEqual(physicsP3FM19Rows.map(r=>r.topicIds),[["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"],["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]],"9702/33 F/M/19 practical-skill assignments match the two investigations");
 assert.ok(physicsP3FM19Rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m19_qp_33.pdf"),"9702/33 F/M/19 uses the established P3 skills taxonomy and exact direct QP source");
 
 const physicsP3FM20Rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.year==="20"&&r.session==="m"&&r.component==="33").sort((a,b)=>Number(a.question)-Number(b.question));
