@@ -1,6 +1,6 @@
 # 2020–2026 AS component-by-component review matrix
 
-Generated: 7 December 2026
+Generated: 8 December 2026
 
 This is the working review register for every currently catalogue-listed AS component in the agreed scope: 9709 P1/P4 and 9702 P1/P2/P3, 2020–2026. It records mapped count and last mapped question, not an assumed expected count. Compare the last mapped question with the actual final question/task in the linked QP before marking a component independently verified.
 
@@ -345,19 +345,19 @@ Evidence and source links: `question-vault/2020-external-component-inventory-aud
 
 ## Final 2020–2026 inventory totals
 
-The seven year-level external audits reconcile to **257 expected components** and **3,119 mapped references** for the requested released AS Maths/Physics scope: 2020 (22 / 276), 2021 (39 / 471), 2022 (39 / 473), 2023 (39 / 480), 2024 (39 / 475), 2025 (51 / 609), and 2026 released F/M + M/J (28 / 335). The catalogue and topical map match each year's expected component set. M/J/20 was cancelled; O/N/26 remained unreleased at the 7 December 2026 checkpoint. See the year-specific external inventory reports for exact component lists and source tables.
+The seven year-level external audits reconcile to **257 expected components** and **3,119 mapped references** for the requested released AS Maths/Physics scope: 2020 (22 / 276), 2021 (39 / 471), 2022 (39 / 473), 2023 (39 / 480), 2024 (39 / 475), 2025 (51 / 609), and 2026 released F/M + M/J (28 / 335). All **257/257 components and 3,119/3,119 mapped question/task references** have now received question-level review against their QPs and matching MSs. The catalogue and topical map match each year's expected component set. M/J/20 was cancelled; O/N/26 had not been released as of 8 December 2026 and is not represented by placeholders. One 2020 AS/A-Level syllabus-scope anomaly (9702/12 Q14) remains explicitly flagged; its chapter-5 topical mapping is resolved. See the year-specific external inventory and question-level reports for exact component lists, corrections and source tables.
 
 PR #102 merged as `d05dbe9b8e41dff67c6986317f1e446ffffdf0a7`. PR regression run `47859708083`, post-merge regression run `47859942632`, and GitHub Pages deployment run `47859940699` all succeeded.
 
 
 ## 2020 question-level verification status — 7 December 2026
 
-All 22 official 2020 components have been inspected against their individual QPs and matching MSs, including all 17 O/N variants and all five F/M variants. The 2020 question-level report is `question-vault/2020-question-level-verification.md`. Several incomplete or incorrect topic crosswalks were corrected and exact ordered regression assertions were added. One classification remains explicitly provisional: 9702/12/F/M/20 Q14 (work done on a gas), pending expert interpretation of the 2019–2021 AS/A Level syllabus boundary. This question-level review is separate from the completed 22-component external inventory reconciliation.
+All 22 official 2020 components have been inspected against their individual QPs and matching MSs, including all 17 O/N variants and all five F/M variants. The 2020 question-level report is `question-vault/2020-question-level-verification.md`. Several incomplete or incorrect topic crosswalks were corrected and exact ordered regression assertions were added. One syllabus-scope anomaly remains explicitly flagged: 9702/12/F/M/20 Q14 uses the A-Level-only Topic 6.2(b) outcome in an AS paper. Its topical mapping is resolved as StudyHub chapter 5 (Topic 6 Work, energy and power), not Topic 10 Ideal gases, because it uses only W = pΔV. This question-level review is separate from the completed 22-component external inventory reconciliation.
 
 
 ## 2021 question-level verification status — 7 December 2026
 
-The five F/M/21 AS components and all 17 M/J/21 AS components have been inspected question-by-question. The M/J report is `question-vault/2021-question-level-verification.md`. Maths P1 mappings were retained and exact tests added; Maths P4 and Physics mappings received the documented corrections. The 17 O/N/21 components remain pending. This question-level status is separate from the external inventory reconciliation of 39 components / 471 mapped references for the year.
+All 39 catalogue-listed AS components across F/M, M/J and O/N 2021 have been inspected question-by-question: 5 F/M + 17 M/J + 17 O/N. The M/J and O/N reviews are recorded in `question-vault/2021-question-level-verification.md`. Maths P1 mappings were retained and exact tests added; Maths P4 and Physics mappings received the documented corrections. This closes 2021 question-level review and is separate from the external inventory reconciliation of 39 components / 471 mapped references.
 
 
 ## 2021 O/N Maths question-level status — 7 December 2026
@@ -665,3 +665,10 @@ Combined 2026 progress is **21/28 components and 321/335 references** (F/M 5/5, 
 All seven released Physics P3 components (/31,/32,/33,/34,/35,/37,/38) are reviewed at question level: **14 practical tasks**. Exact ordered skill-array assertions cover both tasks in every variant. /32 Q2 is separately mapped for its results table, curved graph and graph read-off; the other six Q2 tasks use the data-recording, uncertainty, conclusion and evaluation skill set. QP/MS source pairs and full mappings are in `question-vault/2026-question-level-verification.md`.
 
 The complete released 2026 AS inventory is now **28/28 components and 335/335 references**: F/M 5/5, M/J Maths 8/8, M/J Physics P1/P2 8/8 and M/J Physics P3 7/7. O/N 2026 remains pending release.
+
+
+## Final 2020–2026 question-level audit closure — 8 December 2026
+
+All seven years in the agreed AS Maths P1/P4 and Physics P1/P2/P3 scope are now question-level reviewed: **257/257 components and 3,119/3,119 mapped question/task references**. Year totals: 2020 22/22, 2021 39/39, 2022 39/39, 2023 39/39, 2024 39/39, 2025 51/51, 2026 released F/M + M/J 28/28.
+
+The only remaining note is a content-scope anomaly rather than a mapping uncertainty: 9702/12/F/M/20 Q14 tests the A-Level-only learning outcome 6.2(b) in an AS paper. Its topical classification is settled as StudyHub chapter 5 (Topic 6 Work, energy and power). See the 2020 report for the full syllabus rationale and sources.
