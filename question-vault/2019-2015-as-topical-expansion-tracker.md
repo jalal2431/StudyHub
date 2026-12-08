@@ -85,7 +85,7 @@ The archive reconciliation identifies the expected seven-component inventory; ea
 | Maths | M/J | P1 | /13 | Verified exact QP + matching published MS | 10 | 9 current-topic questions + Q6 legacy/off-syllabus | Added; run in PR CI |
 | Maths | M/J | P4 | /41 | Verified exact QP + matching published MS | 6 | 6 current-topic questions | Added; run in PR CI |
 | Maths | M/J | P4 | /42 | Verified exact QP + matching published MS | 7 | 7 current-topic questions | Added; run in PR CI |
-| Maths | M/J | P4 | /43 | Pending | — | Not started | Pending |
+| Maths | M/J | P4 | /43 | Verified exact QP + matching published MS | 6 | 6 current-topic questions | Added; run in PR CI |
 | Maths | F/M | P1 | /12 | Verified exact QP + published matching MS identity | 10 | 9 current-topic questions + Q5 legacy/off-syllabus | Added; run in PR CI |
 | Maths | F/M | P4 | /42 | Verified exact QP + matching published MS | 7 | 7 current-topic questions | Added; run in PR CI |
 | Maths | O/N | P1 | /11 | Verified exact QP + matching published MS | 11 | 10 current-topic questions + Q10 legacy/off-syllabus | Added; run in PR CI |\n| Maths | O/N | P1 | /12 | Verified exact QP + matching published MS | 10 | 9 current-topic questions + Q7 legacy/off-syllabus | Added; run in PR CI |\n| Maths | O/N | P1 | /13 | Verified exact QP + matching published MS | 11 | 10 current-topic questions + Q10 legacy/off-syllabus | Added; run in PR CI |
@@ -141,6 +141,19 @@ The /11 assignments were classified from the printed QP and checked against the 
 
 
 
+
+
+### Fourth completed 2019 Maths P4 component — 9709/43/M/J/19
+
+- QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s19_qp_43.pdf`. Cover confirms 9709/43, Paper 4 Mechanics 1 (M1), May/June 2019, 50 marks and 12 printed pages; six numbered questions.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s19_ms_43.pdf`. Cover confirms 9709/43, May/June 2019, maximum 50; 11 printed pages and Q1–Q6.
+- Q1 bus velocity-time graph and distance → Kinematics in a straight line (4.2).
+- Q2 resultant of coplanar forces → Forces and equilibrium (4.1).
+- Q3 car on an incline, resultant force, acceleration and engine power → Newton's laws (4.4) and Energy, work and power (4.5).
+- Q4 connected particles, acceleration/tension and time to reach the ground after string break → Kinematics (4.2) and Newton's laws (4.4).
+- Q5 particle on an inclined plane, energy method and friction → Forces and equilibrium (4.1) and Energy, work and power (4.5).
+- Q6 variable acceleration, integration to displacement, instantaneous rest and total distance → Kinematics in a straight line (4.2).
+- All six questions are represented continuously; no question wording is stored.
 
 ### Third completed 2019 Maths P4 component — 9709/42/M/J/19
 
