@@ -4507,3 +4507,15 @@ A post-merge regression run exposed that the F/M /33 Q2 skill array still omitte
 - P4 mappings were reviewed and retained. Notably /43 Q7 covers Newton's laws and momentum in separate parts; /45 Q6 legitimately spans all five Mechanics topics.
 - Full arrays and Cambridge QP/MS pairs: `question-vault/2026-question-level-verification.md`.
 - 2026 progress: F/M 5/5 (67 refs) plus M/J Maths 8/8 (71 refs) = **13/28 components and 138/335 references**. Remaining M/J Physics 15 components / 197 references; O/N pending release.
+
+
+## M/J 2026 AS Physics P1/P2 question-level review — 8 December 2026
+
+- Completed all four M/J/26 Physics P1 variants (/11,/12,/13,/14) and all four P2 variants (/21,/22,/23,/24): **8/8 components and 183/183 questions**.
+- Added exact ordered chapter-array regression assertions for all 160 P1 MCQs and 23 P2 structured questions, including complete numbering, chapter-level mapping and exact direct QP sources.
+- Corrected /13 P1 Q19 from chapter 6 to chapter 5 (engine fuel-energy input and wasted power).
+- Added chapter 3 to /21 P2 Q1 alongside kinematics (force definition, changing rocket mass, acceleration and thrust).
+- Added chapter 1 to /24 P2 Q1 alongside kinematics, dynamics and energy (scalar/vector classification plus motion/energy parts).
+- /11 P1 Q33 retains its chapter 9+10 cross-tag for power in a resistor network; remaining P1/P2 mappings were checked and retained.
+- Full ordered arrays and Cambridge QP/MS pairs: `question-vault/2026-question-level-verification.md`.
+- Combined 2026 progress: F/M 5/5 (67 refs), M/J Maths 8/8 (71), M/J Physics P1/P2 8/8 (183) = **21/28 components and 321/335 references**. Remaining M/J Physics P3: seven variants / 14 practical tasks; O/N pending publication.
