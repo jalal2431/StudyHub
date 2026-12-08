@@ -28,6 +28,13 @@ const server=http.createServer((req,res)=>{
   check(await page.locator(".links a").filter({hasText:"Past Papers"}).count()===0,"Past Papers is removed from the home-page primary navigation");
   check(await page.locator(".past-paper-launch").count()===0,"large past-paper promotion is removed from below the subject cards");
   await page.goto("http://127.0.0.1:"+PORT+"/useful-tools/index.html");
+  const liveReferenceCount=await page.evaluate(()=>window.StudyHubTopicalQuestionMap.records.length);
+  check(liveReferenceCount>0,"topical map exposes a non-empty reference set");
+  check(await page.locator("#topical-reference-count").textContent()===(liveReferenceCount.toLocaleString("en-US")+" mapped question references"),"Useful Tools card displays the exact live topical map reference count");
+  const livePaperCount=await page.evaluate(()=>window.StudyHubPaperCatalogue.length);
+  check(livePaperCount>0,"paper catalogue exposes indexed component records");
+  check(await page.locator("#topical-paper-count").textContent()===(livePaperCount.toLocaleString("en-US")+" indexed paper components"),"Useful Tools card displays the exact live paper catalogue count");
+
   check(await page.locator(".wtcard[data-kind=\"past-papers\"]").count()===1&&await page.locator(".wtcard[data-kind=\"past-papers\"]").getAttribute("href")==="../past-papers/index.html","Past Paper Finder appears as a single Useful Tools card");
   check(await page.locator(".wtlinks a").filter({hasText:"Past Papers"}).count()===0,"Past Papers is removed from the Useful Tools top navigation");
   await page.goto("http://127.0.0.1:"+PORT+"/useful-tools/topical-navigator/index.html");
