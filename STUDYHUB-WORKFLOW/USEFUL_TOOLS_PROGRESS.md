@@ -1370,3 +1370,34 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 - First task: audit 2019 Physics P1/P2/P3 component inventory across F/M, M/J and O/N, using independent archives.
 - Then start the first chronological released component with exact QP/MS verification.
 - Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
+
+
+## 40. Current checkpoint — 9 December 2026, 2019 Physics inventory and first P1 component
+
+### 2019 Maths completion retained
+- Maths P1 and P4 are merged and validated (PR #160 and PR #161).
+- Main totals before current Physics additions: 3,799 references (Maths 944, Physics 2,296, CS 559).
+
+### 2019 Physics inventory
+- Independent archives reconciled to 25 AS components:
+  - F/M: P1 /12, P2 /22, P3 /33.
+  - M/J: P1 /11–/13, P2 /21–/23, P3 /31–/35.
+  - O/N: P1 /11–/13, P2 /21–/23, P3 /31 and /33–/36.
+- Evidence URLs are recorded in the tracker. Keep P4/P5 and other outside-scope files excluded.
+- The exact P3 variant suffixes are preserved; do not normalize missing numeric variants.
+
+### First Physics component
+- Added 9702/12/F/M/19, Paper 1 Multiple Choice, to `topical/2019-9702-as`.
+- QP cover confirms 40 questions and 20 printed pages; matching published MS cover confirms maximum 40 and Q1–Q40.
+- Added all 40 MCQs with chapter-level mapping to the 11 AS Physics chapters.
+- Added exact-source, Q1–Q40 sequence and chapter-array regression checks; added browser acceptance for all 40 MCQs and exact direct QP link.
+- Working branch totals: **3,839 references** (Physics **2,336**, Maths 944, CS 559).
+
+### Validation / merge status
+- No PR yet. Continue building the Physics 2019 batch, then run the full Useful Tools workflow and merge only when all jobs pass.
+- Do not treat cancelled or partial runs as successful.
+
+### Resume point
+- Next component: 9702/22/F/M/19 (Physics P2, variant /22), after verifying exact QP/MS and final structured question.
+- Continue Physics P1 across M/J and O/N, then P2, then P3; component-by-component.
+- Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
