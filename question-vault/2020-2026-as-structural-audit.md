@@ -118,3 +118,15 @@ Seven exact QP endpoints were checked against the current maps: F/M /12, M/J /11
 The final 15 catalogue-listed M/J 2026 components were visually checked against their source QP final question/task pages and matching MS covers. The audit is recorded in `question-vault/2026-maths-p4-physics-p1-p3-final-question-source-audit.md`. This completes source-endpoint verification for **252/252** catalogue-listed Maths/Physics components. A missed pair of questions in 9709/45 (/45 ended at Q7, not Q5) was added to the topical map and its regression assertions. The reconciled Maths/Physics map now contains **3,052 references**: Maths 805 and Physics 2,247.
 
 This milestone certifies the endpoints of the catalogue-listed components only. It does not yet certify that every possible released regional variant is present in the catalogue. The independent catalogue-variant inventory audit remains open. The separate current-syllabus CS 9618 P1/P2 scope covers 66 catalogue-listed components and 521 references from 2021–2026; it is not included in the 252-component Maths/Physics denominator.
+
+
+## 9 December 2026 — superseding cross-subject count reconciliation
+
+The 7 December snapshot above is retained as a historical endpoint-review checkpoint. Its aggregate counts are superseded by the later completed 2020–2026 Maths/Physics question-level audit and the current-syllabus CS reconciliation:
+
+- Maths 9709 P1/P4 + Physics 9702 P1/P2/P3: **257/257 components and 3,119/3,119 question/task references**. This supersedes the earlier 252-component / 3,052-reference endpoint checkpoint; the five additional F/M 2026 components are included in the final matrix.
+- Current-syllabus CS 9618 P1/P2 (2021 through released M/J 2026): **66 components and 522 question references**. The earlier 7 December line saying 521 is stale by one reference.
+- Legacy CS 9608 remains outside the current-syllabus 9618 count. O/N 2026 CS remains pending publication and is not represented with placeholders.
+- PR #155 adds aggregate regression assertions for the 66 current-syllabus CS components and 522 references. It merged to main as `3edb240032b1831cd31223e023b1c95ce2eda447`; Useful Tools workflow **48155537633** passed.
+
+The current cross-subject total for the verified AS scope is **3,641 references** (3,119 Maths/Physics + 522 current-syllabus CS). The global Topical Navigator total remains 3,678 because it also includes legacy 9608 references.
