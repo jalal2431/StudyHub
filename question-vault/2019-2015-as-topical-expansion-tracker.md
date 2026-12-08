@@ -144,6 +144,21 @@ The /11 assignments were classified from the printed QP and checked against the 
 
 
 
+
+### Sixth completed 2019 Maths P4 component — 9709/42/O/N/19
+
+- QP: `https://www.teachifyme.com/wp-content/uploads/2020/03/9709_w19_qp_42.pdf`. Cover confirms 9709/42, Paper 4 Mechanics 1 (M1), October/November 2019, 50 marks, 13 printed pages and three blank pages; Q1–Q7 are present.
+- Matching published MS: `https://www.teachifyme.com/wp-content/uploads/2020/03/9709_w19_ms_42.pdf`. Cover confirms 9709/42, October/November 2019, maximum 50; scheme covers Q1–Q7.
+- Catalogue QP URL retained in the topical map: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w19_qp_42.pdf`.
+- Q1 differentiate displacement and velocity to find velocity at zero acceleration → Kinematics (4.2).
+- Q2 velocity-time graph, acceleration and distance → Kinematics (4.2).
+- Q3 particle in equilibrium with two strings → Forces and equilibrium (4.1).
+- Q4 lorry power and work-energy on a hill → Energy, work and power (4.5).
+- Q5 two vertically moving particles and collision speeds → Kinematics (4.2).
+- Q6 applied force, friction coefficient and subsequent deceleration → Forces and equilibrium (4.1), Kinematics (4.2), Newton's laws (4.4).
+- Q7 connected particles on an inclined plane, acceleration/tension and motion after the string becomes slack → Kinematics (4.2) and Newton's laws (4.4).
+- All seven questions are represented continuously; no question wording is stored.
+
 ### Fifth completed 2019 Maths P4 component — 9709/41/O/N/19
 
 - QP: `https://www.teachifyme.com/wp-content/uploads/2020/03/9709_w19_qp_41.pdf`. Cover confirms 9709/41, Paper 4 Mechanics 1 (M1), October/November 2019, 50 marks, 14 printed pages and two blank pages; Q1–Q7 are present.
