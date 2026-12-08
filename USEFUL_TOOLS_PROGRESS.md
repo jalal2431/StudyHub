@@ -4519,3 +4519,13 @@ A post-merge regression run exposed that the F/M /33 Q2 skill array still omitte
 - /11 P1 Q33 retains its chapter 9+10 cross-tag for power in a resistor network; remaining P1/P2 mappings were checked and retained.
 - Full ordered arrays and Cambridge QP/MS pairs: `question-vault/2026-question-level-verification.md`.
 - Combined 2026 progress: F/M 5/5 (67 refs), M/J Maths 8/8 (71), M/J Physics P1/P2 8/8 (183) = **21/28 components and 321/335 references**. Remaining M/J Physics P3: seven variants / 14 practical tasks; O/N pending publication.
+
+
+## M/J 2026 Physics P3 question-level review — 8 December 2026
+
+- Completed all seven released M/J/26 Physics P3 variants: 9702/31,/32,/33,/34,/35,/37,/38 = **14/14 practical tasks**.
+- Added exact ordered skill-array assertions for both tasks in all seven variants, checking task numbering, mapping level and exact direct QP source.
+- Q1 across all variants covers setup, repeated measurement, assessment of data quality/range, tabulation, calculated values, graph construction and graph interpretation.
+- Q2 in /31,/33,/34,/35,/37,/38 covers measurement, data recording/calculation, conclusions, uncertainty and evaluation. /32 Q2 is distinct: it also uses a results table, curved H-against-n graph and graph read-off, so its exact assertion includes table, graph and graph-interpretation skills.
+- Full task contexts, ordered arrays and Cambridge QP/MS pairs: `question-vault/2026-question-level-verification.md`.
+- 2026 released inventory is now **28/28 components and 335/335 references reviewed**: F/M 5/5 (67); M/J Maths 8/8 (71); M/J Physics P1/P2 8/8 (183); M/J Physics P3 7/7 (14). O/N 2026 remains pending publication.
