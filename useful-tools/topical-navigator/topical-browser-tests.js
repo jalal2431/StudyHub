@@ -793,6 +793,17 @@ await page.selectOption("#tn-subject","cs");
 
 
 
+
+  // 2019 O/N Maths Mechanics: all seven questions of the /41 component.
+  await page.selectOption("#tn-subject","maths");
+  await page.selectOption("#tn-paper","p4");
+  await page.selectOption("#tn-year","19");
+  await page.selectOption("#tn-session","w");
+  const mathsP4ON19Text=await page.locator("#tn-question-results").textContent();
+  const mathsP4ON19Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  check(await page.locator(".tn-result").count()===7&&mathsP4ON19Text.includes("9709/41/O/N/19 Q1")&&mathsP4ON19Text.includes("9709/41/O/N/19 Q7"),"Maths Mechanics O/N 2019 exposes all seven questions of variant /41");
+  check(mathsP4ON19Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w19_qp_41.pdf"),"Maths Mechanics O/N 2019 /41 opens its exact direct question paper");
+
   // 2019 M/J Maths Mechanics: all seven questions of the /42 component.
   await page.selectOption("#tn-subject","maths");
   await page.selectOption("#tn-paper","p4");
