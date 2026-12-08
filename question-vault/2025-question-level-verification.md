@@ -579,3 +579,35 @@ All four released October/November 2025 Mechanics variants were checked against 
 - [9709/45 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_45.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_ms_45.pdf)
 
 Exact regression assertions cover all 28 questions, complete sequential numbering, topic-level mapping and direct QP source. O/N 2025 progress is now **8/23 components and 71 references**; O/N Physics P1/P2/P3 remain pending.
+
+
+## October/November 2025 Physics P1 — completed 4/4 variants
+
+All four O/N/25 Physics Paper 1 variants were checked question by question against the corresponding Cambridge QP and published MS: 9702/11, /12, /13 and /14. Each has 40 MCQs, for **160/160 questions**.
+
+### Final ordered chapter assignments
+
+- **9702/11:** Q1–10: 1,1,1,4,2,2,2,3,3,3; Q11–20: 3,3,4,4,4,4,5,5,5,6; Q21–30: 6,6,6,7,7,7,7,8,8,8; Q31–40: 9,11,9,10,10,9,10,11,11,11.
+- **9702/12:** Q1–10: 4,1,1,1,2,2,2,4,3,3; Q11–20: 3,3,4,4,4,4,5,5,5,5; Q21–30: 6,6,6,7,7,7,7,8,8,8; Q31–40: 8,9,9,10,10,10,10,11,11,11.
+- **9702/13:** same ordered chapter assignments as /11: Q1–10: 1,1,1,4,2,2,2,3,3,3; Q11–20: 3,3,4,4,4,4,5,5,5,6; Q21–30: 6,6,6,7,7,7,7,8,8,8; Q31–40: 9,11,9,10,10,9,10,11,11,11.
+- **9702/14:** Q1–10: 1,1,1,3,2,2,2,4,4,3+5; Q11–20: 3+5,4,4,4,4,5,5,5,5,6; Q21–30: 6,6,6,7,7,8,7,7,8,8; Q31–40: 8,9,10,9,9,10,10,11,11,11.
+
+The /11 and /13 papers share the same ordered chapter pattern. The distinct /12 and /14 variants retain their own question sequences.
+
+### Classification notes
+
+- Chapters 1–6 cover physical quantities, kinematics, dynamics, forces, work/energy/power and deformation of solids; chapters 7–11 cover waves, superposition, electricity, D.C. circuits and particle physics.
+- The /14 Q10–Q11 collision questions are dual-tagged 3+5 to retain both dynamics/momentum and kinetic-energy coverage.
+- The /14 Q33 potentiometer/LDR circuit is tagged to D.C. circuits (10); Q34–Q35 wire resistivity/current are tagged to electricity (9); Q36–Q37 battery/network/internal-resistance questions are tagged to D.C. circuits (10).
+- The /12 Q34 e.m.f.-and-charge energy question belongs to D.C. circuits (10). CI exposed a stale expected value of chapter 9; the topical map was already correct and the regression fixture has been corrected. No chapter-map change was required.
+
+Exact regression assertions now cover all 160 questions, complete sequential numbering, chapter-level mapping and exact direct QP sources for each variant.
+
+### Cambridge QP/MS source pairs
+
+- [9702/11 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_11.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_11.pdf)
+- [9702/12 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_12.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_12.pdf)
+- [9702/13 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_13.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_13.pdf)
+- [9702/14 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_14.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_14.pdf)
+
+O/N 2025 question-level progress is now **12/23 components and 231 references**: Maths P1 (4/4, 43), Maths P4 (4/4, 28) and Physics P1 (4/4, 160). Physics P2/P3 remain pending.
