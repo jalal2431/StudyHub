@@ -5,7 +5,7 @@
 **Start date:** 9 December 2026 (PKT)  
 **Scope:** Cambridge 9709 Mathematics P1/P4 and 9702 Physics P1/P2/P3 only  
 **Target years:** 2019, 2018, 2017, 2016, 2015, descending  
-**Current status:** 2019 Maths P1/P4 complete and merged; Physics inventory independently reconciled (25 AS components); eleven Physics components mapped (F/M P1 /12 and P2 /22; M/J P1 /11–/13 and P2 /21–/23; O/N P1 /11–/13)
+**Current status:** 2019 Maths P1/P4 complete and merged; Physics inventory independently reconciled (25 AS components); twelve Physics components mapped (F/M P1 /12 and P2 /22; M/J P1 /11–/13 and P2 /21–/23; O/N P1 /11–/13 and P2 /21)
 
 ## Operating rules
 
@@ -36,7 +36,7 @@
 
 | Year | Catalogue coverage | External inventory audit | Maths P1/P4 mapping | Physics P1/P2/P3 mapping | Status |
 |---|---|---|---|---|---|
-| 2019 | Present: F/M, M/J, O/N manifests | Verified for Maths and Physics P1/P2/P3 | 14 Maths components complete | 11 of 25 Physics components mapped | In progress |
+| 2019 | Present: F/M, M/J, O/N manifests | Verified for Maths and Physics P1/P2/P3 | 14 Maths components complete | 12 of 25 Physics components mapped | In progress |
 | 2018 | Present: F/M, M/J, O/N manifests | Pending | 0 | 0 | Queued |
 | 2017 | Present: F/M, M/J, O/N manifests | Pending | 0 | 0 | Queued |
 | 2016 | Present: F/M, M/J, O/N manifests; legacy Maths P/S3 entries must be excluded from agreed P1/P4 scope | Pending | 0 | 0 | Queued |
@@ -452,9 +452,19 @@ Conclusion: the seven mapped components are the complete Paper 1 component inven
 - Regression checks assert the exact QP URL, continuous Q1–Q7 sequence, chapter-level metadata and exact per-question chapter array. Browser acceptance checks all 20 M/J 2019 P2 questions across /21, /22 and /23 and all three direct QP links.
 - No question wording, diagrams or mark-scheme content is stored.
 
+
+### Twelfth completed 2019 Physics component — 9702/21/O/N/19
+
+- QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w19_qp_21.pdf`. Cambridge cover confirms Physics 9702/21, Paper 2 AS Level Structured Questions, October/November 2019; seven numbered questions, 60 marks, 15 printed pages plus one blank page. Independently inspected readable QP: https://dynamicpapers.com/paper/2015/09/9702_w19_qp_21/ .
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w19_ms_21.pdf`. Cover confirms 9702/21, October/November 2019, maximum 60, Published, 11 printed pages; independently inspected readable MS: https://dynamicpapers.com/paper/2015/09/9702_w19_ms_21/ .
+- Chapter-level assignments (Q1–Q7): `[[1,6,7],[2,3,9],[3,4,7],[5,6],[7,8],[9,10],[11]]`.
+- Q1 physical quantities/estimates, wavelength and spring constant/uncertainty; Q2 charged-particle motion in an electric field; Q3 density, mass flow, momentum, Newton's third law and Doppler effect; Q4 spring force-extension and elastic/gravitational/kinetic energy; Q5 water-wave interference; Q6 diode characteristics, series circuits and power; Q7 beta-plus decay and quark composition.
+- Regression checks assert the exact QP URL, continuous Q1–Q7 sequence, chapter-level metadata and exact per-question chapter array. Browser acceptance checks all seven results and the exact direct QP link.
+- No question wording, diagrams or mark-scheme content is stored.
+
 ## Next execution order
 
-1. 2019 Maths P1/P4 complete and merged. 2019 Physics inventory independently reconciled at 25 AS components. Mapped so far: F/M P1 /12 and P2 /22; M/J P1 /11–/13 and P2 /21–/23; O/N P1 /11–/13. P1 is complete across all 2019 AS variants; continue O/N P2 variants, then P3.
+1. 2019 Maths P1/P4 complete and merged. 2019 Physics inventory independently reconciled at 25 AS components. Mapped so far: F/M P1 /12 and P2 /22; M/J P1 /11–/13 and P2 /21–/23; O/N P1 /11–/13. P1 is complete across all 2019 AS variants; continue O/N P2 /22 and /23, then P3.
 2. Complete 2019 Physics P1, P2 and P3, session by session.
 3. Run catalogue-to-map and endpoint tests; inspect source inventory discrepancies.
 4. Update year audit and mark 2019 complete only when every expected component is verified and mapped.

@@ -1609,6 +1609,45 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 
 
 
+
+
+## 53. Current checkpoint — 9 December 2026, twelfth 2019 Physics component
+
+### Completed — 9702/21/O/N/19
+- PR #164's /23 M/J mapping is merged in main as `c2fdb308cc4219ec5ddff0600515b4b67e5109ae`; full Useful Tools workflow **#48189239998** (run 808) passed all data, syntax and browser suites.
+- On branch `topical/2019-9702-on-p2`, added all seven 9702/21/O/N/19 Physics Paper 2 questions.
+- Exact Cambridge QP/MS pair verified: QP cover identifies 9702/21, Paper 2 AS structured, October/November 2019, seven questions, 60 marks, 15 printed pages plus one blank page; matching MS is Published, maximum 60, 11 printed pages.
+- Direct QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w19_qp_21.pdf`; direct MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w19_ms_21.pdf`.
+- Chapter assignments reviewed question-by-question: Q1 [1,6,7]; Q2 [2,3,9]; Q3 [3,4,7]; Q4 [5,6]; Q5 [7,8]; Q6 [9,10]; Q7 [11].
+- Added exact-source, continuous Q1–Q7 and exact chapter-array regression assertions; browser acceptance verifies all seven O/N P2 /21 questions and its exact direct QP link.
+- Current branch totals after /21 addition: **4,113 references** (Physics **2,610**, Maths **944**, CS **559**). 2019 Physics progress: **12 of 25 components mapped; 13 remain**.
+
+### Validation / merge status
+- PR not yet opened for this /21 change. Run the full Useful Tools workflow on the final branch head before opening/merging. The code and updated tracker/progress/handover are on `topical/2019-9702-on-p2`.
+- Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
+
+### Resume point
+- Next component: **9702/22/O/N/19**, Paper 2 AS structured questions. Verify its exact QP/MS pair and final numbered question before mapping.
+- Complete O/N P2 /22 and /23, then proceed through the remaining 2019 P3 components. Keep exact variants and AS-only scope.
+
+## 52. Current checkpoint — 9 December 2026, PR #164 merged; O/N 2019 P2 audit
+
+### PR #164 merged
+- PR #164 (9702/23/M/J/19) passed the full Useful Tools workflow **#48189239998** (run 808): all data regressions, syntax checks, and Workload Manager, Topical Navigator and Study Timer browser acceptance suites passed.
+- PR #164 was squash-merged into `main` as `c2fdb308cc4219ec5ddff0600515b4b67e5109ae`.
+- The aggregate assertion correction is included: **4,106 total references** (Physics **2,603**, Maths **944**, CS **559**).
+
+### Next component source audit — 9702/21/O/N/19
+- Exact Cambridge QP and matching published MS verified. QP cover: Physics 9702/21, Paper 2 AS Level Structured Questions, October/November 2019; 15 printed pages plus one blank page. Seven questions total 60 marks. Matching MS cover: 9702/21, O/N 2019, maximum 60, Published, 11 printed pages.
+- Exact direct catalogue URLs: QP `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w19_qp_21.pdf`; MS `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w19_ms_21.pdf`.
+- Readable QP/MS copies were independently inspected at Dynamic Papers. Topic review: Q1 physical quantities/estimates, wavelength and spring constant/uncertainty; Q2 charged particle motion in a uniform electric field; Q3 air density/mass flow, momentum, Newton's third law and Doppler effect; Q4 spring force-extension and elastic/gravitational/kinetic energy; Q5 water-wave interference; Q6 diode characteristics and series circuit/power; Q7 beta-plus decay, neutrino and quark charge.
+- Preliminary chapter mapping for review before implementation: Q1 [1,6,7]; Q2 [2,3,9]; Q3 [3,4,7]; Q4 [5,6]; Q5 [7,8]; Q6 [9,10]; Q7 [11].
+- Created isolated branch `topical/2019-9702-on-p2` from the latest main commit. The /21 component is source-verified but not yet added to the map.
+
+### Resume point
+- Continue with 9702/21/O/N/19 on `topical/2019-9702-on-p2`: finalize chapter assignments, add Q1–Q7 references, exact-source and per-question regression tests, and extend the O/N P2 browser acceptance across /21–/23 as components are added.
+- Current mapped Physics count remains **11 of 25**; 14 remain. Next after O/N P2 /21–/23 is the 2019 P3 inventory.
+
 ## 51. Current checkpoint — 9 December 2026, PR #164 regression correction
 
 - PR #164 is open for 9702/23/M/J/19: https://github.com/jalal2431/StudyHub/pull/164.
