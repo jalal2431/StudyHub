@@ -4,7 +4,7 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main commit at checkpoint:** `c96b31d97cf5c02546ce7ce59ab385325119bd6d`
+**Current main commit at checkpoint:** `3e9b571270982b30a99e748fe6bd534bf883c402`
 
 > This document is the authoritative continuation checkpoint for the **Useful Tools** project. It incorporates the user's supplied “Useful Tools — complete development plan” and the accompanying agreement to develop the tools in sequence, publish each completed milestone to `main`, and keep this progress document updated. It supersedes the mistaken CS-focused direction in the previous continuation.
 
@@ -856,10 +856,10 @@ This section supersedes older “active milestone” and draft-PR instructions a
 - The Useful Tools landing page continues to derive topical question references and indexed paper-component totals from their source data.
 - Added browser assertions that compare each displayed count/range with the loaded source data.
 - PR #153 was merged after its full Useful Tools workflow passed: run **48129163468** (PR regression, including Workload Manager, Topical Navigator and Study Timer Playwright browser suites).
-- Post-merge main push regression and Pages deployment still need their final status checked; do not claim those post-merge checks until verified.
+- Post-merge main push regression for `c96b31d` completed successfully: run **48129365674** (all job steps passed, including Workload Manager, Topical Navigator and Study Timer browser acceptance suites).
 
 ### Next actions
-1. Verify the post-merge Useful Tools workflow and GitHub Pages deployment for `c96b31d`.
+1. Verify the GitHub Pages deployment for `c96b31d` when a public-site browser check is available; it has not been independently confirmed in this session.
 2. Continue auditing the site for stale hardcoded counts, years, paper/variant labels and mismatches between displayed figures and underlying data.
 3. Keep source verification and all-variant coverage as the standard for any further topical-map expansion. Do not invent unreleased papers or missing variants.
 4. Public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance remain unverified unless a working browser session completes them.
