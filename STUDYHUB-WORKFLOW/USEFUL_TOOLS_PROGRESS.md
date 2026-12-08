@@ -1,6 +1,6 @@
 # StudyHub — Governing Development Plan & Live Progress
 
-**Last updated:** 8 December 2026 (PKT)  
+**Last updated:** 9 December 2026 (PKT)  
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
@@ -863,3 +863,35 @@ This section supersedes older “active milestone” and draft-PR instructions a
 2. Continue auditing the site for stale hardcoded counts, years, paper/variant labels and mismatches between displayed figures and underlying data.
 3. Keep source verification and all-variant coverage as the standard for any further topical-map expansion. Do not invent unreleased papers or missing variants.
 4. Public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance remain unverified unless a working browser session completes them.
+
+
+## 20. Current checkpoint — 9 December 2026, after PR #154
+
+This is the newest continuation checkpoint. It supersedes earlier active-task notes and historical handovers where they conflict.
+
+### Mainline and PR status
+- Current production branch: `main`.
+- Latest code merge: PR **#154**, commit `588208b4796476ba60f89103c38f54e1e092c222`.
+- PR #154 removes stale provider-reported totals, chapter counts and the 2016–2025 range claim from the external topical-bank cards and Paperstreak note. All four provider links remain. The cards now describe the resources without presenting changeable third-party counts as StudyHub-verified facts.
+- The PR also removes obsolete “ten-year” wording from the catalogue workflow/test messages, and replaces a hardcoded provider-count summary in the catalogue test with a breakdown calculated from the actual records.
+- Full pre-merge Useful Tools workflow **48154773251** passed on the PR head. The Topical Navigator browser suite reported **305 checks passed**. Workload Manager, Study Timer, calculator, catalogue, topical-map and syntax steps also completed successfully.
+- Post-merge push workflow and public GitHub Pages deployment status for `588208b` are not yet independently confirmed in this session.
+
+### Reconciled live data totals
+- Topical map: **3,678 verified question references** — Physics 2,296; Mathematics 823; Computer Science 559.
+- Paper Finder: **1,086 direct-PDF component records**. The latest test now derives provider totals from the actual catalogue instead of hardcoding them: **1,073 PapaCambridge, 6 AskZ and 7 Dynamic Papers** (sum = 1,086).
+- Workload Manager: **92 AS syllabus topics** — Mathematics 13; Physics 49; Computer Science 30.
+- Agreed 2020–2026 AS Maths P1/P4 + Physics P1/P2/P3 subset: **257/257 components and 3,119/3,119 question/task references** reviewed. O/N 2026 remains pending release and is not fabricated.
+
+### Quality-control findings
+- The old catalogue test log claimed 1,068 PapaCambridge + 7 Dynamic Papers + 6 AskZ records, which summed to 1,081 despite the actual 1,086-record catalogue. This was a stale hardcoded breakdown, not missing catalogue records. The test now computes the breakdown from the live catalogue data and checks that provider totals sum to the full component count.
+- External bank figures are now deliberately not frozen into StudyHub UI. Provider catalogues, prices/access terms, question totals and syllabus coverage can change; users are directed to verify those on the provider site.
+- Current Topical Navigator archive range is derived from the Paper Finder catalogue; it should not be replaced with a manually typed year range.
+- No question mappings, paper catalogue entries, QP/MS URLs or user progress data were changed in PR #154.
+
+### Next actions
+1. Verify the post-merge regression workflow for `588208b` and deployment when the GitHub Actions/Pages status becomes available.
+2. Continue a targeted audit for stale hardcoded numbers, old archive-year claims, old syllabus labels and outdated component/variant descriptions in active UI and tests. Treat historical dated audit notes as history, not current product copy.
+3. Maintain exact source-backed, all-variant verification for any new AS Maths/Physics additions. Do not invent unreleased papers or infer missing variants.
+4. Keep public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance marked unverified until a working browser/account session completes them.
+5. Keep ChatGPT and Claude as the only active AI contributors; Cursor/AlphaCode automation remains retired. Do not restart setup work or introduce extra agents.
