@@ -217,7 +217,7 @@ addTopics("maths","p1","9709","25","w","12","https://pastpapers.papacambridge.co
  {question:4,topicIds:["9709-p1-1.7","9709-p1-1.8"]},
  {question:5,topicIds:["9709-p1-1.7","9709-p1-1.8"]},
  {question:6,topicIds:["9709-p1-1.5"]},
- {question:7,topicIds:[],legacyReason:"Three-dimensional vector methods are not part of the current 9709 AS P1 topic taxonomy.",mappingLevel:"legacy"},
+ {question:7,topicIds:["9709-p1-1.5"]},
  {question:8,topicIds:["9709-p1-1.6"]},
  {question:9,topicIds:["9709-p1-1.7","9709-p1-1.2"]},
  {question:10,topicIds:["9709-p1-1.3","9709-p1-1.4"]}
@@ -2661,7 +2661,7 @@ addTopics("maths","p1","9709","19","s","11","https://pastpapers.papacambridge.co
  {question:4,topicIds:["9709-p1-1.3"]},
  {question:5,topicIds:["9709-p1-1.1","9709-p1-1.2"]},
  {question:6,topicIds:["9709-p1-1.5"]},
- {question:7,topicIds:["9709-p1-1.3"]},
+ {question:7,topicIds:[],legacyReason:"Three-dimensional vector methods are not part of the current 9709 AS P1 topic taxonomy.",mappingLevel:"legacy"},
  {question:8,topicIds:["9709-p1-1.6"]},
  {question:9,topicIds:["9709-p1-1.2","9709-p1-1.5"]},
  {question:10,topicIds:["9709-p1-1.7","9709-p1-1.8"]},
