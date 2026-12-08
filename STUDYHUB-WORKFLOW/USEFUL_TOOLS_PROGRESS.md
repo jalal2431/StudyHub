@@ -1343,3 +1343,30 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 - Then begin 2019 Physics P1/P2/P3 with independent component inventory audit and exact QP/MS source checks.
 - After 2019 Physics, descend to 2018, 2017, 2016, 2015.
 - Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
+
+
+## 39. Current checkpoint — 9 December 2026, 2019 Maths complete and Physics started
+
+### Merge / validation
+- PR #161 merged successfully.
+- Merge commit: `1d1d7b0ec77426fcd41f9c86bb110ad26cb30e1d`.
+- Final PR workflow #48178743361 passed all Useful Tools regression and browser checks.
+- Initial browser run #48178489486 failed only because the older M/J /41 assertion still expected six results after /42 and /43 were added. Consolidated the test to validate all 19 M/J questions and all three exact QP links; rerun passed.
+- Confirmed merged main contains all seven 2019 Maths P4 components.
+
+### 2019 Maths completion
+- P1: seven components, 74 question references, independently inventory-reconciled.
+- P4: seven components, 47 question references, independently inventory-reconciled.
+- Combined 2019 Maths P1/P4 additions: 121 references.
+- Main totals after merge: **3,799 topical references** (Maths **944**, Physics **2,296**, CS **559**).
+
+### New work branch
+- Created `topical/2019-9702-as` from main.
+- Next: independently audit 2019 Physics 9702 AS component inventory, then map P1, P2 and P3 year/session/component by component.
+- Maintain exact QP/MS identities, complete question/task endpoints, topic assignments, source URL assertions, browser acceptance, and progress/handover updates.
+- Do not start A2 or add unreleased components.
+
+### Resume point
+- First task: audit 2019 Physics P1/P2/P3 component inventory across F/M, M/J and O/N, using independent archives.
+- Then start the first chronological released component with exact QP/MS verification.
+- Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
