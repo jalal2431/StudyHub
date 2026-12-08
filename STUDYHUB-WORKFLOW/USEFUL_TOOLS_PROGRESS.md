@@ -1316,3 +1316,30 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 - Next component: 9709/43/O/N/19. Verify exact QP/MS and final question before mapping.
 - After Maths P4, complete 2019 Physics P1/P2/P3.
 - Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
+
+
+## 38. Current checkpoint — 9 December 2026, 2019 Maths P4 mapping complete
+
+### Completed
+- Added 9709/43/O/N/19 to `topical/2019-9709-p4`.
+- QP cover confirms 9709/43, Paper 4 Mechanics 1, October/November 2019, 50 marks, 13 printed pages plus three blank pages; Q1–Q7.
+- Matching published MS cover confirms the same component/session, maximum 50, 11 printed pages and Q1–Q7.
+- Mapped Q1 rough-ground friction; Q2 train work-energy; Q3 coplanar resultant forces; Q4 constant-acceleration kinematics; Q5 cyclist power/Newton's laws; Q6 variable-velocity kinematics; Q7 connected-particle Newton's laws and kinematics.
+- Added exact QP URL, continuous Q1–Q7 assertions and browser acceptance for all 21 O/N Mechanics questions across /41, /42 and /43, including exact /43 QP link.
+- Working-branch totals: **3,799 references** (Maths **944**, Physics 2,296, CS 559).
+
+### 2019 Maths P4 status
+- All seven inventory components mapped: F/M /42; M/J /41, /42, /43; O/N /41, /42, /43.
+- All seven components have exact QP/MS identity checks, complete continuous question sequences and current P4 topic assignments.
+- Combined 2019 Maths P1/P4 coverage is complete at the component-inventory level.
+
+### Validation / merge status
+- PR not yet opened. Open PR #161 from `topical/2019-9709-p4` after verifying the latest branch files and totals.
+- Run the full Useful Tools workflow; merge only after all map, catalogue, browser and syntax checks pass.
+- Branch totals are not production totals until merge.
+
+### Resume point
+- Next action: open PR #161, validate all jobs, merge if clean.
+- Then begin 2019 Physics P1/P2/P3 with independent component inventory audit and exact QP/MS source checks.
+- After 2019 Physics, descend to 2018, 2017, 2016, 2015.
+- Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
