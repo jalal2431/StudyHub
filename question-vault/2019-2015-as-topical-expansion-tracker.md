@@ -84,7 +84,7 @@ The archive reconciliation identifies the expected seven-component inventory; ea
 | Maths | M/J | P1 | /12 | Verified QP and matching MS identity via independent archive copy | 11 | 10 current-topic questions + Q8 legacy/off-syllabus | Added; run in PR CI |
 | Maths | M/J | P1 | /13 | Verified exact QP + matching published MS | 10 | 9 current-topic questions + Q6 legacy/off-syllabus | Added; run in PR CI |
 | Maths | M/J | P4 | /41 | Verified exact QP + matching published MS | 6 | 6 current-topic questions | Added; run in PR CI |
-| Maths | M/J | P4 | /42 | Pending | — | Not started | Pending |
+| Maths | M/J | P4 | /42 | Verified exact QP + matching published MS | 7 | 7 current-topic questions | Added; run in PR CI |
 | Maths | M/J | P4 | /43 | Pending | — | Not started | Pending |
 | Maths | F/M | P1 | /12 | Verified exact QP + published matching MS identity | 10 | 9 current-topic questions + Q5 legacy/off-syllabus | Added; run in PR CI |
 | Maths | F/M | P4 | /42 | Verified exact QP + matching published MS | 7 | 7 current-topic questions | Added; run in PR CI |
@@ -140,6 +140,20 @@ The /11 assignments were classified from the printed QP and checked against the 
 
 
 
+
+
+### Third completed 2019 Maths P4 component — 9709/42/M/J/19
+
+- QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s19_qp_42.pdf`. Cover confirms 9709/42, Paper 4 Mechanics 1 (M1), May/June 2019, 50 marks; seven numbered questions.
+- Matching published MS: `https://www.mymathscloud.com/api/download/modules/A-Level/Past-Papers/Cambridge-%28CAIE%29-9709-and-9231/Old-P4/9709_s19_ms_42.pdf?id=20055153`. Cover confirms 9709/42, May/June 2019, maximum 50; mark scheme covers Q1–Q7.
+- Q1 coplanar forces in equilibrium → Forces and equilibrium (4.1).
+- Q2 constant-acceleration car motion from two distance/time conditions → Kinematics in a straight line (4.2).
+- Q3 friction on an inclined plane, constant speed and work done → Forces and equilibrium (4.1) and Energy, work and power (4.5).
+- Q4 car moving up/down a hill, resultant force, acceleration and energy method → Newton's laws (4.4) and Energy, work and power (4.5).
+- Q5 connected particles, acceleration, tension and maximum height → Kinematics (4.2) and Newton's laws (4.4).
+- Q6 engine power, driving force and resistance → Forces and equilibrium (4.1) and Energy, work and power (4.5).
+- Q7 velocity functions, displacement and maximum separation of two particles → Kinematics in a straight line (4.2).
+- All seven questions are represented continuously; no question wording is stored.
 
 ### Second completed 2019 Maths P4 component — 9709/41/M/J/19
 
