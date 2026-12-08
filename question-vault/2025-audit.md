@@ -924,3 +924,16 @@ Physics P2 /21,/22,/23: all **22/22 structured questions** reviewed; current cha
 ## Regression follow-up — F/M 2025 Physics P3 /33 Q2
 
 A post-merge regression run exposed that the F/M /33 Q2 skill array still omitted 3.4, even though the question explicitly asks for limitations/uncertainties and improvements. Reopened the exact QP/MS pair: Q2(f)(i) asks for four sources of uncertainty or limitations and Q2(f)(ii) asks for four improvements. The map now includes `9702-p3-3.4` alongside the existing measurement, data-processing, conclusion and uncertainty skills. The existing exact-array regression assertion is retained and should now pass. This is a mapping correction only; the component/reference totals are unchanged.
+
+
+## M/J 2025 six additional variants — completed 8 December 2026
+
+The 17-component checkpoint was incomplete against the full 23-component official inventory. The six additional components have now been reviewed against QP/MS:
+- 9709/15 P1: 10 questions; assignments retained.
+- 9709/45 P4: 7 questions; assignments retained.
+- 9702/14 P1: 40 MCQs; Q24 corrected to chapter 8 for polarisation; Q32 confirmed chapter 9 for resistivity.
+- 9702/24 P2: 7 questions; assignments retained.
+- 9702/37 P3: 2 tasks; Q2 adds skill 3.4 for limitations/improvements.
+- 9702/38 P3: 2 tasks; assignments retained.
+
+Exact ordered regression assertions cover all 68 references. M/J 2025 is now **23/23 components and 273/273 references**. With F/M 2025 at 5/5 and 67 references, overall 2025 question-level progress is **28/51 components and 340/609 references**; O/N remains pending. Full QP/MS source pairs and mapping arrays are recorded in [2025 question-level verification](2025-question-level-verification.md).
