@@ -57,6 +57,8 @@ assert.equal(map.length,3678,"question map includes five released February/March
 const currentCSAS=map.filter(r=>r.subject==="cs"&&r.code==="9618"&&["p1","p2"].includes(r.paperId)&&Number(r.year)>=21&&Number(r.year)<=26);
 const currentCSComponents=new Set(currentCSAS.map(r=>[r.year,r.session,r.component].join("/")));
 assert.equal(currentCSComponents.size,66,"all 66 released/currently catalogued 9618 AS P1/P2 components from 2021–2026 are represented");
+const currentCSCatalogueComponents=new Set(papers.filter(p=>p.subject==="cs"&&p.code==="9618"&&Number(p.year)>=21&&Number(p.year)<=26&&["11","12","13","21","22","23"].includes(p.component)).map(p=>[p.year,p.session,p.component].join("/")));
+assert.deepEqual([...currentCSComponents].sort(),[...currentCSCatalogueComponents].sort(),"current-syllabus 9618 AS P1/P2 mappings cover every catalogue-listed component exactly, with no missing or extra variants");
 assert.equal(currentCSAS.length,522,"current-syllabus 9618 AS P1/P2 map contains all 522 question references; legacy 9608 remains separate");
 
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2").every(r=>r.mappingLevel==="chapter"||r.mappingLevel==="topic"),"Physics P1/P2 references use valid AS theory chapter- or topic-level mappings");
