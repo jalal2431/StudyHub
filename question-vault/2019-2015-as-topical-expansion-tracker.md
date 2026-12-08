@@ -5,7 +5,7 @@
 **Start date:** 9 December 2026 (PKT)  
 **Scope:** Cambridge 9709 Mathematics P1/P4 and 9702 Physics P1/P2/P3 only  
 **Target years:** 2019, 2018, 2017, 2016, 2015, descending  
-**Current status:** 2019 started; first component in progress/completed in the working branch
+**Current status:** 2019 started; first component mapped on the working branch, with regression assertions added
 
 ## Operating rules
 
@@ -62,7 +62,7 @@ The following are the candidate component keys present in the catalogue manifest
 
 | Subject | Session | Paper | Component | QP/MS identity | Final Q | Map status | Endpoint test |
 |---|---|---|---|---|---:|---|---|
-| Maths | M/J | P1 | /11 | Verified exact QP + matching MS | 11 | 11/11 questions mapped on working branch | To run |
+| Maths | M/J | P1 | /11 | Verified exact QP + matching MS | 11 | 11/11 questions mapped; topic tags added | Added; run in PR CI |
 | Maths | M/J | P1 | /12 | Pending | — | Not started | Pending |
 | Maths | M/J | P1 | /13 | Pending | — | Not started | Pending |
 | Maths | M/J | P4 | /41 | Pending | — | Not started | Pending |
@@ -86,9 +86,25 @@ This is a starter register. Expand Physics into one row per component as each so
 - Final numbered question: Q11.
 - Question-level assignments are based on inspection of the QP and corroborated with the matching MS. The working map will store only the topic IDs, question number and QP source URL.
 
+## Latest completed component — 9709/11/M/J/19
+
+- Q1 binomial expansion → Series (1.6).
+- Q2 tangent to curve → Coordinate geometry (1.3) and differentiation (1.7).
+- Q3 sector area/perimeter → Circular measure (1.4).
+- Q4 coordinate geometry of trapezium → Coordinate geometry (1.3).
+- Q5 quadratic form, range and composite function → Quadratics (1.1) and Functions (1.2).
+- Q6 trigonometric identity/equation → Trigonometry (1.5).
+- Q7 3D vectors and scalar product → Coordinate geometry (1.3).
+- Q8 geometric progression and AP/GP sums → Series (1.6).
+- Q9 trigonometric function range/graph and inverse → Functions (1.2) and Trigonometry (1.5).
+- Q10 second derivative, integration and stationary points → Differentiation (1.7) and Integration (1.8).
+- Q11 normal to curve and bounded area → Differentiation (1.7) and Integration (1.8).
+
+The 11 assignments were classified from the printed QP and checked against the matching MS. They are chapter/topic metadata only. The exact QP URL is also asserted in the map regression test.
+
 ## Next execution order
 
-1. Complete 2019 Mathematics P1 variants (F/M, M/J, O/N), then P4 variants.
+1. Continue 2019 Mathematics P1 variants (F/M, M/J /12 and /13, then O/N), then P4 variants.
 2. Complete 2019 Physics P1, P2 and P3, session by session.
 3. Run catalogue-to-map and endpoint tests; inspect source inventory discrepancies.
 4. Update year audit and mark 2019 complete only when every expected component is verified and mapped.
