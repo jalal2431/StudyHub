@@ -726,6 +726,23 @@ assert.deepEqual(physicsON25P1V2.find(r=>r.question==="4").chapterIds,["physics-
 assert.deepEqual(physicsON25P1V2.find(r=>r.question==="8").chapterIds,["physics-as-4"],"October/November variant 12 weight definition is classified under forces");
 assert.deepEqual(physicsON25P1V2.find(r=>r.question==="34").chapterIds,["physics-as-10"],"October/November variant 12 e.m.f.-charge energy question is classified under D.C. circuits");
 
+
+/* O/N 2025 Physics P1: all four released variants, every MCQ, exact chapter sequence. */
+const physicsON25P1Expected={
+ "11":[[1],[1],[1],[4],[2],[2],[2],[3],[3],[3],[3],[3],[4],[4],[4],[4],[5],[5],[5],[6],[6],[6],[6],[7],[7],[7],[7],[8],[8],[8],[9],[11],[9],[10],[10],[9],[10],[11],[11],[11]],
+ "12":[[4],[1],[1],[1],[2],[2],[2],[4],[3],[3],[3],[3],[4],[4],[4],[4],[5],[5],[5],[5],[6],[6],[6],[7],[7],[7],[7],[8],[8],[8],[8],[9],[9],[10],[10],[10],[10],[11],[11],[11]],
+ "13":[[1],[1],[1],[4],[2],[2],[2],[3],[3],[3],[3],[3],[4],[4],[4],[4],[5],[5],[5],[6],[6],[6],[6],[7],[7],[7],[7],[8],[8],[8],[9],[11],[9],[10],[10],[9],[10],[11],[11],[11]],
+ "14":[[1],[1],[1],[3],[2],[2],[2],[4],[4],[3,5],[3,5],[4],[4],[4],[4],[5],[5],[5],[5],[6],[6],[6],[6],[7],[7],[8],[7],[7],[8],[8],[8],[9],[10],[9],[9],[10],[10],[11],[11],[11]]
+};
+for(const [component,expected] of Object.entries(physicsON25P1Expected)){
+ const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="25"&&r.session==="w"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,40,"9702/"+component+"/O/N/25 P1 has all forty MCQs mapped");
+ assert.deepEqual(rows.map(r=>Number(r.question)),Array.from({length:40},(_,i)=>i+1),"9702/"+component+"/O/N/25 P1 question numbering is complete");
+ assert.deepEqual(rows.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1)))),expected,"9702/"+component+"/O/N/25 P1 chapter assignments match the reviewed QP");
+ assert.ok(rows.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_"+component+".pdf"),"9702/"+component+"/O/N/25 P1 uses chapter-level mapping and exact direct QP source");
+}
+assert.equal(Object.values(physicsON25P1Expected).reduce((n,rows)=>n+rows.length,0),160,"2025 O/N Physics P1 review covers all 160 questions across /11,/12,/13,/14");
+
 const physicsFM25P2V2=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="25"&&r.session==="m"&&r.component==="22");
 assert.equal(physicsFM25P2V2.length,7,"9702/22/F/M/25 has seven mapped structured questions");
 assert.deepEqual(physicsFM25P2V2.map(r=>r.question).sort((a,b)=>Number(a)-Number(b)),["1","2","3","4","5","6","7"],"all February/March Physics P2 questions are mapped exactly once");
