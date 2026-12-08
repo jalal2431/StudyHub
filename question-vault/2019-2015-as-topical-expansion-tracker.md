@@ -1,6 +1,6 @@
 # AS topical question-bank expansion — 2019 to 2015
 
-**Current working branch:** `topical/2019-9709-p4`  
+**Current working branch:** `topical/2019-9702-as`  
 **Base branch:** `main`  
 **Start date:** 9 December 2026 (PKT)  
 **Scope:** Cambridge 9709 Mathematics P1/P4 and 9702 Physics P1/P2/P3 only  
@@ -332,7 +332,7 @@ Conclusion: the seven mapped components are the complete Paper 1 component inven
 
 ## Next execution order
 
-1. 2019 Maths P1 is complete and inventory-reconciled. 2019 Maths P4 is also now mapped across all seven independently cross-checked components (F/M /42, M/J /41–/43, O/N /41–/43). Next: run full regression/browser CI on the 2019 Maths P4 batch, merge when all checks pass, then map 2019 Physics P1/P2/P3.
+1. 2019 Maths P1 and P4 are complete and merged. P1: F/M /12, M/J /11–/13, O/N /11–/13. P4: F/M /42, M/J /41–/43, O/N /41–/43. PR #161 merged as `1d1d7b0ec77426fcd41f9c86bb110ad26cb30e1d`; final Useful Tools workflow #48178743361 passed after correcting the stale M/J /41 browser assertion. Next: independently audit and map 2019 Physics P1/P2/P3.
 2. Complete 2019 Physics P1, P2 and P3, session by session.
 3. Run catalogue-to-map and endpoint tests; inspect source inventory discrepancies.
 4. Update year audit and mark 2019 complete only when every expected component is verified and mapped.
