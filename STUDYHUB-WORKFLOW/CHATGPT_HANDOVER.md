@@ -2,13 +2,13 @@
 
 > **Current continuation checkpoint — 9 December 2026 (PKT).** The authoritative live plan and progress are in `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md`; its Section 20 is the latest checkpoint. All older entries below are dated historical snapshots and must not be treated as current branch instructions.
 >
-> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Current main commit before this handover update:** `e1c932802623f6126c877a6ffcdb1b543211d253`
+> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Latest code merge:** `588208b4796476ba60f89103c38f54e1e092c222`
 >
-> **Current state:** All four Useful Tools are merged. PR #154 is merged as `588208b4796476ba60f89103c38f54e1e092c222`. It removed stale external-provider question totals and archive-year claims, retained the provider links, and made the catalogue test derive provider totals from the actual catalogue records. Its pre-merge Useful Tools workflow #48154773251 passed; the Topical Navigator browser suite passed 305 checks.
+> **Current state:** All four Useful Tools are merged. PR #154 is merged as `588208b4796476ba60f89103c38f54e1e092c222`. It removed stale external-provider question totals and archive-year claims, retained the provider links, and made the catalogue test derive provider totals from the actual catalogue records. Its pre-merge Useful Tools workflow #48154773251 passed; the Topical Navigator browser suite passed 305 checks. Post-merge Useful Tools workflow #48154987579 and full StudyHub regression/exam-reference workflow #48154987318 also passed.
 >
 > **Verified data totals:** 3,678 topical question references (Physics 2,296; Maths 823; CS 559); 1,086 Paper Finder component records (1,073 PapaCambridge, 6 AskZ, 7 Dynamic Papers); 92 Workload Manager AS topics (Maths 13, Physics 49, CS 30). The agreed 2020–2026 AS Maths P1/P4 and Physics P1/P2/P3 scope is complete at 257/257 components and 3,119/3,119 question/task references.
 >
-> **Next:** Verify post-merge CI/Pages when available, then continue the targeted audit of stale UI counts, year ranges, syllabus labels and paper/variant descriptions. Keep external-provider counts out of permanent StudyHub copy. Maintain source-backed, all-variant coverage; never invent unreleased papers.
+> **Next:** Public Pages visual smoke testing is the remaining acceptance check; continue the targeted audit of stale UI counts, year ranges, syllabus labels and paper/variant descriptions. Keep external-provider counts out of permanent StudyHub copy. Maintain source-backed, all-variant coverage; never invent unreleased papers.
 >
 > **Limitations:** Public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance remain unverified. Cursor/AlphaCode automation is retired; the active workflow is ChatGPT + Claude only. The user does not need to reconnect a browser/account for repository work to continue.
 
