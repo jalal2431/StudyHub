@@ -1092,7 +1092,7 @@ for(const [sk,papersForSubject] of Object.entries(paperIds)){
  }
 }
 const bySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
-assert.equal(bySubject.physics,2583,"Physics map total includes 2019 F/M P1 /12, M/J P1 /11–/13, O/N P1 /11–/13, F/M P2 /22 and five February/March 2026 AS component additions");
+assert.equal(bySubject.physics,2590,"Physics map total includes 2019 F/M P1 /12, M/J P1 /11–/13 and P2 /21, O/N P1 /11–/13, F/M P2 /22 and five February/March 2026 AS component additions");
 const physicsP2_2024=[["s","21",7],["s","22",7],["s","23",6],["w","21",7],["w","22",6],["w","23",7]];
 for(const [session,component,count] of physicsP2_2024){
  const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="24"&&r.session===session&&r.component===component);

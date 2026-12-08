@@ -1599,7 +1599,7 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 - Working-branch totals: **4,093 references** (Physics **2,590**, Maths **944**, CS **559**).
 
 ### Validation / merge status
-- PR #162 remains open: https://github.com/jalal2431/StudyHub/pull/162. The previous CI run was cancelled during documentation-only checkpoint updates; the new component commit will trigger a fresh full Useful Tools workflow. Do not merge until the workflow for the final head completes successfully, including all browser suites.
+- PR #162 remains open: https://github.com/jalal2431/StudyHub/pull/162. Useful Tools workflow #48183799097 (run 800) caught a stale Physics-total assertion (expected 2,583 instead of 2,590); the assertion and its description are corrected in this commit. Await a fresh full workflow on the final head and do not merge until every regression and browser suite passes.
 - Main remains unchanged; the expansion is isolated on `topical/2019-9702-as`.
 
 ### Resume point
