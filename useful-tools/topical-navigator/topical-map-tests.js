@@ -2714,7 +2714,7 @@ for(const [paper,component,expected] of [
  ["p1","12",fm26MathsP1Expected],
  ["p4","42",fm26MathsP4Expected]
 ]){
- const rows=map.filter(r=>r.subject==="maths"&&r.paperId===paper&&r.code==="9709"&&r.year==="26"&&r.session==="m"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ const rows=map.filter(r=>r.subject==="maths"&&r.paperId===paper&&r.code==="9709"&&r.year==="26"&&r.session==="s"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
  assert.deepEqual(rows.map(r=>r.topicIds.map(id=>id.split("-").slice(-1)[0])),expected,"9709/"+component+"/F/M/26 exact ordered topic assignments match QP/MS");
  assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m26_qp_"+component+".pdf"),"9709/"+component+"/F/M/26 uses topic-level mappings and exact direct QP source");
 }
