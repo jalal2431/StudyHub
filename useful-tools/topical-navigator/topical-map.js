@@ -2699,6 +2699,21 @@ addTopics("maths","p1","9709","19","m","12","https://pastpapers.papacambridge.co
  {question:10,topicIds:["9709-p1-1.3","9709-p1-1.7"]}
 ]);
 
+ 
+// 9709/13/M/J/19 — ten numbered questions, checked against the exact QP and published matching MS.
+addTopics("maths","p1","9709","19","s","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s19_qp_13.pdf",[
+ {question:1,topicIds:["9709-p1-1.1"]},
+ {question:2,topicIds:["9709-p1-1.6"]},
+ {question:3,topicIds:["9709-p1-1.4"]},
+ {question:4,topicIds:["9709-p1-1.2"]},
+ {question:5,topicIds:["9709-p1-1.6"]},
+ {question:6,topicIds:[],legacyReason:"Three-dimensional vector methods are not part of the current 9709 AS P1 topic taxonomy.",mappingLevel:"legacy"},
+ {question:7,topicIds:["9709-p1-1.3"]},
+ {question:8,topicIds:["9709-p1-1.7","9709-p1-1.8"]},
+ {question:9,topicIds:["9709-p1-1.5"]},
+ {question:10,topicIds:["9709-p1-1.7","9709-p1-1.8"]}
+]);
+
 var api={version:1,records:records};
 root.StudyHubTopicalQuestionMap=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
