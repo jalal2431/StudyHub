@@ -1553,3 +1553,30 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 - Next component: **9702/13/O/N/19, Paper 1**, with exact QP/MS and Q1–Q40 endpoint verification.
 - Exact QP and matching published MS covers have been independently checked; QP contains 40 MCQs and MS answer table covers Q1–Q40.
 - Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
+
+## 47. Current checkpoint — 9 December 2026, eighth 2019 Physics component
+
+### Completed
+- Added 9702/13/O/N/19 Paper 1 to `topical/2019-9702-as`.
+- QP cover confirms 9702/13, October/November 2019, 40 MCQs, 40 marks, 19 printed pages plus one blank page.
+- Matching published MS cover confirms 9702/13, October/November 2019, maximum 40, Published; answer table includes Q1–Q40.
+- Mapped all 40 MCQs to AS Physics chapters 1–11; exact chapter array is in the topical expansion tracker.
+- Added exact-source, Q1–Q40 continuity, nonempty chapter metadata and exact per-question chapter-array regression assertions.
+- Browser acceptance now checks all three O/N 2019 P1 variants together: 120 results, both endpoints for each variant, and all three exact direct QP URLs.
+- Commits: map `f31de52543ead4bf0ebb9d75b1578420a4f98583`; map regression `9a00f0408441bd3676841e560dc5f1ab498f86af`; browser acceptance `831f1339edb54a5cda1394292fc28476c3035b18`.
+- Working-branch totals: **4,086 references** (Physics **2,583**, Maths 944, CS 559).
+
+### Physics progress
+- Inventory: 25 AS components across F/M, M/J and O/N.
+- Eight mapped: F/M P1 /12 (40) and P2 /22 (7); M/J P1 /11–/13 (120); O/N P1 /11–/13 (120).
+- All 2019 Physics P1 regional variants are now mapped and have explicit endpoint/chapter-array tests.
+- 17 Physics AS components remain in the 2019 inventory.
+
+### Validation / merge status
+- The branch is not yet in a PR. Run the full Useful Tools workflow before opening/merging; merge only after every required job passes.
+- Do not treat cancelled or partial runs as successful.
+
+### Resume point
+- Next component: **9702/21/M/J/19, Paper 2 AS structured questions**. Confirm the exact QP/MS, printed question count and last task before mapping.
+- Continue remaining P2 variants after the already-mapped F/M /22, then complete P3.
+- Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
