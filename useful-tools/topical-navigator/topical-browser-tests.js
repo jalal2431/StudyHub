@@ -1074,9 +1074,10 @@ await page.selectOption("#tn-subject","cs");
   await page.selectOption("#tn-chapter","all");
   const mj19PhysicsP1Text=await page.locator("#tn-question-results").textContent();
   const mj19PhysicsP1Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
-  check(await page.locator(".tn-result").count()===80&&mj19PhysicsP1Text.includes("9702/11/M/J/19 Q1")&&mj19PhysicsP1Text.includes("9702/11/M/J/19 Q40")&&mj19PhysicsP1Text.includes("9702/12/M/J/19 Q1")&&mj19PhysicsP1Text.includes("9702/12/M/J/19 Q40"),"Physics P1 M/J 2019 exposes all 80 MCQs across variants /11 and /12");
+  check(await page.locator(".tn-result").count()===120&&mj19PhysicsP1Text.includes("9702/11/M/J/19 Q1")&&mj19PhysicsP1Text.includes("9702/11/M/J/19 Q40")&&mj19PhysicsP1Text.includes("9702/12/M/J/19 Q1")&&mj19PhysicsP1Text.includes("9702/12/M/J/19 Q40")&&mj19PhysicsP1Text.includes("9702/13/M/J/19 Q1")&&mj19PhysicsP1Text.includes("9702/13/M/J/19 Q40"),"Physics P1 M/J 2019 exposes all 120 MCQs across variants /11, /12 and /13");
   check(mj19PhysicsP1Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_qp_11.pdf"),"Physics P1 M/J 2019 /11 opens its exact direct question paper");
   check(mj19PhysicsP1Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_qp_12.pdf"),"Physics P1 M/J 2019 /12 opens its exact direct question paper");
+  check(mj19PhysicsP1Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_qp_13.pdf"),"Physics P1 M/J 2019 /13 opens its exact direct question paper");
 
   // February/March 2026 AS gap closure: all five released P1/P2/P3 components.
   await page.selectOption("#tn-subject","maths");
