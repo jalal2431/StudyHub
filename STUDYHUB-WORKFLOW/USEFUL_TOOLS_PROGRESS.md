@@ -992,3 +992,21 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 - Cross-year 9618 inventory audit merged in PR #158 as `f12d596fb900891fd1bf435ab41ec50bd4348a46`; audit file: `question-vault/2021-2026-9618-as-external-inventory-audit.md`.
 - Next: continue the separate AS Maths/Physics external inventory audit. Keep public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance marked unverified.
 - Recheck 9618 O/N 2026 after the scheduled 7 January 2027 release; do not create placeholders before the QP/MS/insert files are actually available.
+
+
+## 25. Current checkpoint — 9 December 2026, cross-year Maths/Physics AS inventory consolidation
+
+### 9709 / 9702 released-session inventory
+- Added `question-vault/2020-2026-9709-9702-as-external-inventory-audit.md` on branch `audit/9709-9702-as-cross-year-inventory`.
+- Consolidated the existing year-specific Cambridge component-inventory audits for 9709 P1/P4 and 9702 P1/P2/P3.
+- Reconciled year totals: 2020 **22/276**; 2021 **39/471**; 2022 **39/473**; 2023 **39/480**; 2024 **39/475**; 2025 **51/609**; released 2026 F/M + M/J **28/335** (components/references).
+- Aggregate: **257/257** expected components in the catalogue and topical map, with **3,119** question/task references.
+- The existing component matrix reports **257/257** continuous sequences and independently source-endpoint checked QP/MS pairs. 2026 is also recorded as 28/28 question-level reviewed.
+- Preserved important boundaries: M/J 2020 was cancelled; its later practice material is not counted as an official exam sitting. O/N 2026 is pending release. Physics P3 component sets differ by session and numeric gaps are not treated as missing papers automatically.
+- No catalogue entries, question mappings, or source URLs were changed. This is a documentation-only consolidation.
+
+### Next actions
+- Review and merge the documentation-only cross-year inventory PR after its branch/diff checks.
+- Then audit any remaining quality gaps in topical classification or the active UI; do not start A2 expansion.
+- Public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance remain unverified.
+- Recheck O/N 2026 after Cambridge releases the exact QP/MS files; do not create placeholders.
