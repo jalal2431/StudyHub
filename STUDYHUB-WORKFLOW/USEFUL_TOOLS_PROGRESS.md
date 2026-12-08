@@ -1606,3 +1606,30 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 - Next component: **9702/22/M/J/19**, Paper 2. Verify its exact QP/MS pair and printed question endpoint before mapping.
 - Continue remaining 2019 Physics P2 variants, then P3. Keep the exact session/component suffixes and AS-only scope.
 - Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
+
+## 49. Current checkpoint — 9 December 2026, tenth 2019 Physics component
+
+### PR #162 merged
+- PR #162 was successfully merged into `main` as squash commit `6cb5d08a9b16652ddaaba9374fd506625a46122c` after Useful Tools workflow #48183900002 (run 801) completed successfully. All data regressions, syntax checks and all three browser suites passed.
+- New continuation branch: `topical/2019-9702-as-p2`, based on the merged main commit. The earlier PR #162 branch is no longer the active unmerged work.
+
+### Completed — 9702/22/M/J/19
+- Verified the exact QP and matching published MS identities for Cambridge Physics 9702/22, Paper 2, May/June 2019.
+- QP cover: six numbered questions, 60 marks, 14 printed pages plus two blank pages. Matching MS cover: 10 printed pages, Published, maximum 60; Q1–Q6 marking entries confirmed.
+- QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_qp_22.pdf` (readable copy: https://dynamicpapers.com/paper/2015/09/9702_s19_qp_22/).
+- MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_ms_22.pdf` (readable copy: https://dynamicpapers.com/paper/2015/09/9702_s19_ms_22/).
+- Chapter assignments: Q1 [1,4], Q2 [3,6,7], Q3 [4,5], Q4 [7,8], Q5 [9,10], Q6 [9,11]. These reflect the question's combined syllabus content: uncertainty/pressure; dynamics/deformation/Doppler; moments/equilibrium/GPE; waves/diffraction; circuit laws/internal resistance; electric fields/quarks.
+- Added exact-source, continuous Q1–Q6 and exact chapter-array regression assertions; browser acceptance verifies all 13 M/J P2 questions across /21 and /22 and both direct QP links.
+- No question wording, diagrams or mark-scheme content is stored.
+
+### Updated totals and 2019 Physics progress
+- 2019 Physics inventory remains 25 independently reconciled AS components.
+- Ten mapped: F/M P1 /12 (40), P2 /22 (7); M/J P1 /11–/13 (120), P2 /21 (7), /22 (6); O/N P1 /11–/13 (120).
+- 15 Physics components remain. All 2019 P1 variants are complete; Paper 2 variants are in progress.
+- Working branch after /22: **4,099 references** (Physics **2,596**, Maths **944**, CS **559**).
+
+### Next
+- Next component: **9702/23/M/J/19**, Paper 2. Verify its exact QP/MS and printed question endpoint before mapping.
+- Continue remaining 2019 Physics P2 variants, then P3. Keep exact session/component suffixes and AS-only scope.
+- Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
+- PR #163: https://github.com/jalal2431/StudyHub/pull/163. Useful Tools workflow #48185552445 (run 803) passed all data regressions but failed syntax validation because the new /22 browser test reused `mj19PhysicsP2Text` and `mj19PhysicsP2Links` already declared for /21. Renamed the /22 variables to `mj19PhysicsP2V22Text` and `mj19PhysicsP2V22Links`; wait for a fresh full workflow before merge. The next run #804 passed syntax and all data checks but exposed an obsolete browser expectation: the older /21-only test still expected seven results after /22 was added to the same session. Consolidated the browser check to expect all 13 questions and both exact QP links, removing the duplicate /22 block. Await the next full run.

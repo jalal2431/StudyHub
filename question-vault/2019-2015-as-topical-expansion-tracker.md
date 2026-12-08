@@ -1,11 +1,11 @@
 # AS topical question-bank expansion — 2019 to 2015
 
-**Current working branch:** `topical/2019-9702-as`  
+**Current working branch:** `topical/2019-9702-as-p2`  
 **Base branch:** `main`  
 **Start date:** 9 December 2026 (PKT)  
 **Scope:** Cambridge 9709 Mathematics P1/P4 and 9702 Physics P1/P2/P3 only  
 **Target years:** 2019, 2018, 2017, 2016, 2015, descending  
-**Current status:** 2019 Maths P1/P4 complete and merged; Physics inventory independently reconciled (25 AS components); nine Physics components mapped (F/M P1 /12 and P2 /22; M/J P1 /11–/13 and P2 /21; O/N P1 /11–/13)
+**Current status:** 2019 Maths P1/P4 complete and merged; Physics inventory independently reconciled (25 AS components); ten Physics components mapped (F/M P1 /12 and P2 /22; M/J P1 /11–/13 and P2 /21–/22; O/N P1 /11–/13)
 
 ## Operating rules
 
@@ -36,7 +36,7 @@
 
 | Year | Catalogue coverage | External inventory audit | Maths P1/P4 mapping | Physics P1/P2/P3 mapping | Status |
 |---|---|---|---|---|---|
-| 2019 | Present: F/M, M/J, O/N manifests | Verified for Maths and Physics P1/P2/P3 | 14 Maths components complete | 9 of 25 Physics components mapped | In progress |
+| 2019 | Present: F/M, M/J, O/N manifests | Verified for Maths and Physics P1/P2/P3 | 14 Maths components complete | 10 of 25 Physics components mapped | In progress |
 | 2018 | Present: F/M, M/J, O/N manifests | Pending | 0 | 0 | Queued |
 | 2017 | Present: F/M, M/J, O/N manifests | Pending | 0 | 0 | Queued |
 | 2016 | Present: F/M, M/J, O/N manifests; legacy Maths P/S3 entries must be excluded from agreed P1/P4 scope | Pending | 0 | 0 | Queued |
@@ -430,9 +430,21 @@ Conclusion: the seven mapped components are the complete Paper 1 component inven
 - Regression checks assert the exact QP URL, continuous Q1–Q7 sequence, chapter-level mapping and exact per-question chapter array. Browser acceptance checks all seven results and the exact direct QP link.
 - No question wording, diagrams or mark-scheme content is stored.
 
+
+
+### Tenth completed 2019 Physics component — 9702/22/M/J/19
+
+- QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_qp_22.pdf`. Cambridge cover identifies 9702/22, Paper 2 AS Level Structured Questions, May/June 2019; 6 numbered questions, 60 marks, 14 printed pages plus 2 blank pages.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_ms_22.pdf`. Cambridge cover identifies 9702/22, May/June 2019, maximum 60, Published; 10 printed pages, with marking entries Q1–Q6.
+- Independent readable QP: https://dynamicpapers.com/paper/2015/09/9702_s19_qp_22/ ; independent readable MS: https://dynamicpapers.com/paper/2015/09/9702_s19_ms_22/ .
+- Chapter-level assignments (Q1–Q6): `[[1,4],[3,6,7],[4,5],[7,8],[9,10],[9,11]]`.
+- Q1 uncertainties and pressure; Q2 Newton's laws/motion graphs, dynamics, deformation of solids and Doppler effect; Q3 centre of gravity, moments/equilibrium and gravitational potential energy; Q4 wave terms, superposition/intensity and diffraction grating; Q5 Kirchhoff's law, circuit resistance, internal resistance and power; Q6 electric fields and quarks.
+- Regression asserts exact QP URL, complete Q1–Q6 sequence, chapter-level metadata and exact per-question chapter arrays. Browser acceptance checks all 13 M/J P2 questions across /21 and /22 and both direct QP links.
+- No question wording, diagrams or mark-scheme content is stored.
+
 ## Next execution order
 
-1. 2019 Maths P1/P4 complete and merged. 2019 Physics inventory independently reconciled at 25 AS components. Mapped so far: F/M P1 /12 and P2 /22; M/J P1 /11–/13 and P2 /21; O/N P1 /11–/13. P1 is complete across all 2019 AS variants; continue remaining P2 components, then P3.
+1. 2019 Maths P1/P4 complete and merged. 2019 Physics inventory independently reconciled at 25 AS components. Mapped so far: F/M P1 /12 and P2 /22; M/J P1 /11–/13 and P2 /21–/22; O/N P1 /11–/13. P1 is complete across all 2019 AS variants; continue remaining P2 components, then P3.
 2. Complete 2019 Physics P1, P2 and P3, session by session.
 3. Run catalogue-to-map and endpoint tests; inspect source inventory discrepancies.
 4. Update year audit and mark 2019 complete only when every expected component is verified and mapped.
