@@ -944,3 +944,14 @@ Exact ordered regression assertions cover all 68 references. M/J 2025 is now **2
 All four O/N/25 Maths P1 variants (/11,/12,/13,/15) are reviewed against their exact Cambridge QP/MS pairs: **43/43 questions**. Corrected 9709/11 Q11 to include integration (1.8) as well as differentiation (1.7), because the question gives the derivative and asks for the curve equation through a point. Exact ordered assertions cover all questions, sequential numbering, topic-level mapping and direct QP source. See [2025 question-level verification](2025-question-level-verification.md).
 
 O/N progress is now **4/23 components and 43 references**. Combined 2025 question-level progress is **32/51 components and 383/609 references**: F/M 5/5, M/J 23/23, O/N Maths P1 4/23. Remaining O/N Maths P4 and Physics P1/P2/P3 components are pending.
+
+
+## O/N 2025 Maths P4 question-level review — completed 8 December 2026
+
+All four O/N/25 Mechanics variants (/41,/42,/43,/45) are reviewed against exact Cambridge QP/MS pairs: **28/28 questions**. Mapping corrections:
+- 9709/42 Q3 adds kinematics 4.2 while retaining 4.4/4.5 for the recognized methods.
+- 9709/42 Q5 expands to 4.1+4.2+4.4+4.5 for force resolution, the standard N2L/SUVAT route and the accepted energy alternative.
+
+Exact ordered assertions cover all questions, sequential numbering, topic-level mapping and direct QP sources. See [2025 question-level verification](2025-question-level-verification.md).
+
+O/N progress is now **8/23 components and 71 references** (Maths P1 4/4, Maths P4 4/4). Combined 2025 question-level progress is **36/51 components and 411/609 references**; O/N Physics P1/P2/P3 remain pending.
