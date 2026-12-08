@@ -152,6 +152,8 @@ assert.ok(htmlScriptHasCacheBust(), 'page cache-busts the updated catalogue scri
 assert.ok(!papers.some(p => p.year === '27'), 'unlisted future year 2027 is not fabricated');
 assert.ok(!fs.readFileSync('past-papers/index.html', 'utf8').includes('data-resource='), 'global resource type selector is removed');
 assert.ok(source.includes('These Computer Science papers use the retired Cambridge 9608 syllabus'), 'legacy syllabus disclaimer is rendered after old-code searches');
-console.log('Past-paper catalogue tests passed: ' + papers.length + ' direct PDF component records checked (1068 PapaCambridge, 7 verified Dynamic Papers overrides, 6 verified AskZ 9618 M/J 2022 direct files).');
+const providerCounts=papers.reduce((counts,paper)=>{const provider=paper.source||"Unknown";counts[provider]=(counts[provider]||0)+1;return counts;},{});
+assert.equal(Object.values(providerCounts).reduce((sum,count)=>sum+count,0),papers.length,"provider breakdown accounts for every catalogue component");
+console.log("Past-paper catalogue tests passed: "+papers.length+" direct PDF component records checked ("+Object.entries(providerCounts).map(([provider,count])=>count+" "+provider).join(", ")+").");
 
 assert.ok(papers.some(paper=>paper.subject==="physics"&&paper.year==="21"&&paper.session==="w"&&paper.component==="36"&&paper.title==="Advanced Practical Skills"),"2021 O/N Physics /36 is labelled as Paper 3 Advanced Practical Skills");
