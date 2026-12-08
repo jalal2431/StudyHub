@@ -192,9 +192,30 @@ The /11 assignments were classified from the printed QP and checked against the 
 - Q11 normal to a curve and volume of revolution → Differentiation (1.7) and Integration (1.8).
 - All eleven questions are represented continuously; Q10 remains a visible legacy record. No question wording is stored.
 
+
+## 2019 Maths P1 independent component inventory reconciliation
+
+<badge>Verified complete</badge>
+
+Independent session archives were cross-checked after all seven discovered Paper 1 components were mapped:
+
+| Session | Paper 1 variants listed | Mapped |
+|---|---|---|
+| February/March 2019 | /12 only | /12 |
+| May/June 2019 | /11, /12, /13 | /11, /12, /13 |
+| October/November 2019 | /11, /12, /13 | /11, /12, /13 |
+
+Evidence:
+- AskZ's 9709 archive lists F/M 2019 Paper 1 variant 12, M/J 2019 variants 11/12/13, and O/N 2019 variants 11/12/13: `https://askzbot.com/papers/cambridge/9709`.
+- Educate A Change's F/M archive lists seven session components and identifies Paper 1 variant 2 only: `https://educateachange.com/past-papers/as-a-level/mathematics-9709/2019/feb-march/`.
+- Pastlit independently lists M/J Paper 1 variants 11/12/13 and O/N Paper 1 variants 11/12/13: `https://pastlit.com/alevel/mathematics-9709`.
+- Papermunch independently lists the same three Paper 1 variants for M/J and O/N, and only variant 12 for F/M: `https://www.papermunch.org/cambridge/a-level/mathematics-9709/`.
+
+Conclusion: the seven mapped components are the complete Paper 1 component inventory shown by the cross-checked archives for 2019. No F/M /11 or /13 component is listed in these archives. This closes the 2019 Maths P1 inventory audit; it does not imply other papers or subjects are complete.
+
 ## Next execution order
 
-1. 2019 Maths P1 components in the catalogue are mapped for F/M /12, M/J /11–/13, O/N /11–/13. Before calling the P1 session complete, reconcile the expected released regional component set against independent session evidence; then proceed to P4.
+1. 2019 Maths P1 is complete: all seven independently cross-checked released components (F/M /12, M/J /11–/13, O/N /11–/13) are mapped. Next: audit the 2019 Maths P4 session/component inventory, then map each exact variant.
 2. Complete 2019 Physics P1, P2 and P3, session by session.
 3. Run catalogue-to-map and endpoint tests; inspect source inventory discrepancies.
 4. Update year audit and mark 2019 complete only when every expected component is verified and mapped.
