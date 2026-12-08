@@ -61,6 +61,27 @@ const currentCSCatalogueComponents=new Set(papers.filter(p=>p.subject==="cs"&&p.
 assert.deepEqual([...currentCSComponents].sort(),[...currentCSCatalogueComponents].sort(),"current-syllabus 9618 AS P1/P2 mappings cover every catalogue-listed component exactly, with no missing or extra variants");
 assert.equal(currentCSAS.length,522,"current-syllabus 9618 AS P1/P2 map contains all 522 question references; legacy 9608 remains separate");
 
+const currentCSEndpoints={
+ "21/s/11":8,"21/s/12":8,"21/s/13":8,"21/s/21":7,"21/s/22":8,"21/s/23":7,
+ "21/w/11":8,"21/w/12":8,"21/w/13":8,"21/w/21":6,"21/w/22":6,"21/w/23":6,
+ "22/s/11":6,"22/s/12":9,"22/s/13":8,"22/s/21":8,"22/s/22":8,"22/s/23":9,
+ "22/w/11":9,"22/w/12":10,"22/w/13":10,"22/w/21":8,"22/w/22":8,"22/w/23":7,
+ "23/s/11":6,"23/s/12":7,"23/s/13":7,"23/s/21":8,"23/s/22":8,"23/s/23":8,
+ "23/w/11":9,"23/w/12":9,"23/w/13":9,"23/w/21":8,"23/w/22":8,"23/w/23":8,
+ "24/s/11":8,"24/s/12":8,"24/s/13":7,"24/s/21":8,"24/s/22":8,"24/s/23":8,
+ "24/w/11":8,"24/w/12":9,"24/w/13":9,"24/w/21":8,"24/w/22":8,"24/w/23":8,
+ "25/s/11":8,"25/s/12":7,"25/s/13":7,"25/s/21":7,"25/s/22":7,"25/s/23":7,
+ "25/w/11":10,"25/w/12":11,"25/w/13":8,"25/w/21":8,"25/w/22":8,"25/w/23":8,
+ "26/s/11":7,"26/s/12":8,"26/s/13":8,"26/s/21":9,"26/s/22":6,"26/s/23":8
+};
+assert.equal(Object.keys(currentCSEndpoints).length,66,"endpoint manifest covers all 66 released/catalogued 9618 AS components");
+for(const [key,lastQuestion] of Object.entries(currentCSEndpoints)){
+ const [year,session,component]=key.split("/");
+ const rows=currentCSAS.filter(r=>r.year===year&&r.session===session&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.deepEqual(rows.map(r=>Number(r.question)),Array.from({length:lastQuestion},(_,i)=>i+1),"9618 "+component+" "+session+" 20"+year+" maps every numbered question through Q"+lastQuestion);
+}
+
+
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2").every(r=>r.mappingLevel==="chapter"||r.mappingLevel==="topic"),"Physics P1/P2 references use valid AS theory chapter- or topic-level mappings");
 assert.ok(map.some(r=>r.subject==="physics"&&r.year==="21"&&r.session==="m"&&r.component==="12"&&r.topicIds.includes("9702-as-9.4")),"legacy 2019–2021 electric-field AS topics are explicitly represented");
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p3").every(r=>r.mappingLevel==="topic"),"Physics P3 references use the existing practical-skill topic tree");
