@@ -1,10 +1,10 @@
 # StudyHub — Governing Development Plan & Live Progress
 
-**Last updated:** 5 December 2026 (PKT)  
+**Last updated:** 8 December 2026 (PKT)  
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main commit at checkpoint:** `4e120dd8032c090015797d90329f7e06c845fcdd`
+**Current main commit at checkpoint:** `c96b31d97cf5c02546ce7ce59ab385325119bd6d`
 
 > This document is the authoritative continuation checkpoint for the **Useful Tools** project. It incorporates the user's supplied “Useful Tools — complete development plan” and the accompanying agreement to develop the tools in sequence, publish each completed milestone to `main`, and keep this progress document updated. It supersedes the mistaken CS-focused direction in the previous continuation.
 
@@ -20,7 +20,7 @@ The development order is fixed:
 4. Topical Past Paper Navigator.
 5. Study Timer.
 
-**Current active feature: Grade & Component Calculator.** The shared Useful Tools design foundation already exists on `main`; the calculator is the first functional tool and needs completion/validation. Do not jump to Computer Science notes, Paper 1/Paper 2, pseudocode workshop, or other unrelated subject development unless the user explicitly changes the priority.
+**Current project status:** All four planned Useful Tools are implemented and merged to `main`. The current focus is accuracy, data-derived counts, topical-map quality and final acceptance—not restarting the earlier calculator milestone. The 8 December checkpoint at the end of this file supersedes older active-milestone instructions.
 
 ### Working rules
 
@@ -828,3 +828,38 @@ Read-only audit of the connected StudyHub Supabase project:
 2. Reconcile PR description and checkpoint docs after the final tests pass.
 3. Continue source-backed internal question mapping expansion, especially more Maths/Mechanics sessions, CS components and Physics variants. Keep external bank counts separate.
 4. Keep PR #31 draft and wait for the owner's explicit approval before merging; do not deploy independently.
+
+
+## 19. Current checkpoint — 8 December 2026, after PR #153
+
+This section supersedes older “active milestone” and draft-PR instructions above where they conflict with the current mainline.
+
+### Repository state
+- Production branch: `main`.
+- Production site: https://jalal2431.github.io/StudyHub/
+- Code checkpoint: `c96b31d97cf5c02546ce7ce59ab385325119bd6d`.
+- PR #31 (Topical Navigator expansion and filter/hierarchy fixes) is merged; its merged commit is `ca910394da9828faa0dcde4aaa3fd19cb60821b1`.
+- PR #152 corrected the Useful Tools reference and indexed-paper counts; merge commit: `1983ea5ce88bdd1a464dd16074058fe3b8b2eec7`.
+- PR #153 corrected the remaining stale topic-count and archive-year labels; merge commit: `c96b31d97cf5c02546ce7ce59ab385325119bd6d`.
+
+### Verified data totals — keep the units distinct
+- StudyHub topical map: **3,678 question references** — Physics 2,296; Mathematics 823; Computer Science 559.
+- Paper Finder catalogue: **1,086 indexed paper components**. These are component records, not individual PDF files.
+- Current Workload Manager AS syllabus tree: **92 topics** — Mathematics 13; Physics 49; Computer Science 30.
+- The requested 2020–2026 AS Maths/Physics inventory is a separate subset: **257 components and 3,119 question/task references**. All 257 components have been externally reconciled against the expected released component inventory and reviewed question-by-question against their QPs and matching MSs. See `question-vault/2020-2026-as-component-matrix.md` and the year-specific reports.
+- The Paper Finder catalogue currently spans indexed years **2016–2026**. This means available indexed sessions in that range, not that every possible session or unreleased 2026 O/N paper is present.
+- May/June 2020 remains cancelled and excluded from official-sitting inventory; any separately listed material must be explicitly practice-only. October/November 2026 is not represented with placeholders because it was not released at this checkpoint.
+
+### PR #153 — live metadata correction
+- Removed stale “85 syllabus topics” and replaced it with a count derived from the current Workload Manager data.
+- Removed stale “2016–2025” labels and the inaccurate “ten-year archive” wording. Both the Useful Tools card and Topical Navigator now derive the displayed year range from the actual Paper Finder catalogue.
+- The Useful Tools landing page continues to derive topical question references and indexed paper-component totals from their source data.
+- Added browser assertions that compare each displayed count/range with the loaded source data.
+- PR #153 was merged after its full Useful Tools workflow passed: run **48129163468** (PR regression, including Workload Manager, Topical Navigator and Study Timer Playwright browser suites).
+- Post-merge main push regression and Pages deployment still need their final status checked; do not claim those post-merge checks until verified.
+
+### Next actions
+1. Verify the post-merge Useful Tools workflow and GitHub Pages deployment for `c96b31d`.
+2. Continue auditing the site for stale hardcoded counts, years, paper/variant labels and mismatches between displayed figures and underlying data.
+3. Keep source verification and all-variant coverage as the standard for any further topical-map expansion. Do not invent unreleased papers or missing variants.
+4. Public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance remain unverified unless a working browser session completes them.
