@@ -1130,3 +1130,30 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 - The catalogue's three O/N and three M/J P1 variants plus one F/M P1 component are now mapped. Independent session inventory reconciliation is still required before declaring all expected components complete.
 - Next action: inspect the latest CI result; if it passes, merge PR #160. Then continue 2019 Maths P4 component-by-component, followed by Physics P1/P2/P3. Do not begin A2.
 - Authoritative tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
+
+
+## 31. Current checkpoint — 9 December 2026, 2019 Maths P1 merged and inventory closed
+
+### Merge and validation
+- PR #160 merged successfully by squash.
+- Merge commit: `383ff0961823d31075348208b8b900350bbacffd`.
+- PR workflow #48176705006 completed successfully on the final PR head. Passed grade calculation regression, calculator UI/integration, Workload Manager hierarchy/cloud merge/browser acceptance, Paper Finder catalogue tests, Topical Navigator map/catalogue validation and browser acceptance, Study Timer browser acceptance and JavaScript syntax checks.
+- Verified merged `main` contains 9709/13/O/N/19 and the full seven-component 2019 P1 map.
+- Post-merge main workflow #48176937557 was still running at last check; inspect its final status before any subsequent merge.
+
+### 2019 Maths P1 inventory reconciliation
+- Closed independent archive reconciliation: F/M /12 only; M/J /11, /12, /13; O/N /11, /12, /13.
+- Cross-checked AskZ, Educate A Change, Pastlit and Papermunch archives. No F/M /11 or /13 P1 component is listed in these sources.
+- Tracker contains the evidence URLs and component matrix.
+- All seven P1 components mapped: 74 question references, with all legacy 3D-vector questions explicitly identified and not forced into current AS topic taxonomy.
+
+### Current totals on main
+- Topical map: **3,752 total references** — Maths **897**, Physics **2,296**, CS **559**.
+- Maths P1 default browser result count in regression acceptance: **576**.
+- 2019 Maths P1 inventory complete; other 2019 components/subjects remain pending.
+
+### New work branch
+- Created `topical/2019-9709-p4` from main.
+- Next task: independently audit 2019 9709 Paper 4 Mechanics session/component inventory, then inspect exact QP/MS sources and map one variant at a time.
+- Maintain AS-only scope and the same safeguards: exact source URL, complete continuous question sequence, question-level syllabus mapping, explicit legacy/off-syllabus classification, regression tests, progress/handover updates.
+- After 2019 Maths P4, proceed with 2019 Physics P1/P2/P3; then 2018, 2017, 2016, 2015.
