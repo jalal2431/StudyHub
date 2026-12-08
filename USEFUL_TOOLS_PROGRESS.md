@@ -4484,3 +4484,16 @@ A post-merge regression run exposed that the F/M /33 Q2 skill array still omitte
 - The other five variants already included `3.4` for Q2; all Q1 mappings were retained.
 - Full skill arrays and Cambridge QP/MS pairs: `question-vault/2025-question-level-verification.md`.
 - O/N 2025 is now **23/23 components and 269 references**. Combined 2025 question-level progress: F/M 5/5 (67), M/J 23/23 (273), O/N 23/23 (269) = **51/51 components and 609/609 references**.
+
+
+## F/M 2026 AS question-level review — 8 December 2026
+
+- Completed all five released F/M/26 AS components: 9709/12 P1 (11 questions), 9709/42 P4 (7), 9702/12 P1 (40 MCQs), 9702/22 P2 (7 structured questions), 9702/33 P3 (2 practical tasks) = **67/67 references**.
+- Corrected Maths P1 /12 Q3 (add Functions 1.2), Q7 (replace Differentiation 1.7 with Functions 1.2), Q11 (add Coordinate geometry 1.3).
+- Corrected Maths P4 /42 Q6 to include Kinematics 4.2, Momentum 4.3 and Work/Energy 4.5.
+- Corrected Physics P1 /12 Q27 to Superposition chapter 8 and Q37 to D.C. circuits chapter 10.
+- Corrected Physics P2 /22 Q4 to chapters 2+4+6 (falling motion, forces/moments and deformation of solids).
+- Physics P3 /33 Q1/Q2 skill mappings checked and retained.
+- Exact ordered regression assertions now cover all five components, sequential question/task numbering, mapping levels and exact direct QP sources.
+- Full arrays, rationale and Cambridge QP/MS pairs: `question-vault/2026-question-level-verification.md`.
+- 2026 inventory status: F/M 5/5 (67 references) reviewed; M/J 23 components / 268 references pending question-level review; O/N pending release. Overall inventory: 28 components / 335 references.
