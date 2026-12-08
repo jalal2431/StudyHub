@@ -70,7 +70,7 @@ assert.equal(currentCSAS.length,522,"current-syllabus 9618 AS P1/P2 map contains
 const mathsMJ19P1V11=map.filter(r=>r.subject==="maths"&&r.code==="9709"&&r.paperId==="p1"&&r.year==="19"&&r.session==="s"&&r.component==="11");
 assert.equal(mathsMJ19P1V11.length,11,"9709/11/M/J/19 has all eleven questions mapped");
 assert.deepEqual(mathsMJ19P1V11.map(r=>Number(r.question)).sort((a,b)=>a-b),Array.from({length:11},(_,i)=>i+1),"9709/11/M/J/19 maps every numbered question continuously through Q11");
-assert.ok(mathsMJ19P1V11.every(r=>r.mappingLevel==="topic"&&r.topicIds.length>0&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s19_qp_11.pdf"),"9709/11/M/J/19 uses syllabus topic tags and exact catalogue QP URL");
+assert.ok(mathsMJ19P1V11.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s19_qp_11.pdf"&&(r.mappingLevel==="topic"?r.topicIds.length>0:r.mappingLevel==="legacy"&&r.legacyReason)),"9709/11/M/J/19 uses exact QP URL and distinguishes current-topic questions from legacy vectors");
 
 
 const mathsMJ19P1V11Legacy=map.find(r=>r.subject==="maths"&&r.code==="9709"&&r.year==="19"&&r.session==="s"&&r.component==="11"&&r.question==="7");
