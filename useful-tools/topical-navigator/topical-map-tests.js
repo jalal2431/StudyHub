@@ -2770,4 +2770,41 @@ for(const [component,expected] of Object.entries(mj26MathsP4Expected)){
  assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_qp_"+component+".pdf"),"9709/"+component+"/M/J/26 P4 uses topic-level mapping and exact direct QP source");
 }
 
+
+/* May/June 2026 Physics P1: exact chapter arrays for all four variants. */
+const mj26PhysicsP1Exact={
+ "11":[[1],[1],[1],[1],[2],[2],[2],[2],[3],[1,3],[3],[3],[4],[4],[4],[1],[5],[2,5],[5],[6],[6],[6],[7],[7],[7],[7],[8],[8],[8],[8],[9],[9],[9,10],[9],[10],[10],[9,10],[9,11],[11],[11]],
+ "12":[[1],[1],[4],[1],[2],[2],[2],[2],[3],[3],[3],[3],[4],[4],[4],[4],[5],[5],[6],[6],[6],[7],[7],[7],[7],[8],[8],[8],[8],[9],[9],[9],[9],[10],[10],[10],[10],[11],[11],[11]],
+ "13":[[1],[1],[1],[1],[3],[2],[2],[3],[3],[3],[3],[4],[4],[4],[4],[5],[5],[5],[5],[6],[6],[6],[7],[7],[7],[7],[8],[8],[8],[8],[9],[9],[9],[9],[10],[10],[10],[11],[11],[11]],
+ "14":[[1],[1],[1],[1],[2],[2],[2],[3],[3],[3],[1,3],[4],[4],[4],[4],[5],[2,5],[5],[6],[6],[6],[6],[7],[7],[7],[7],[7,8],[8],[8],[8],[8],[9],[9],[9,10],[10],[10],[9,10],[11],[11],[11]]
+};
+for(const [component,expected] of Object.entries(mj26PhysicsP1Exact)){
+ const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="26"&&r.session==="s"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,40,"9702/"+component+"/M/J/26 P1 has all forty MCQs mapped");
+ assert.deepEqual(rows.map(r=>Number(r.question)),Array.from({length:40},(_,i)=>i+1),"9702/"+component+"/M/J/26 P1 question numbering is complete");
+ assert.deepEqual(rows.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1)))),expected,"9702/"+component+"/M/J/26 P1 exact chapter assignments match reviewed QP/MS");
+ assert.ok(rows.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_"+component+".pdf"),"9702/"+component+"/M/J/26 P1 uses chapter-level mapping and exact direct QP source");
+}
+
+/* May/June 2026 Physics P2: exact chapter arrays and per-component question counts. */
+const mj26PhysicsP2Exact={
+ "21":[[2,3],[6],[7],[9],[11]],
+ "22":[[1,2],[3,4,6],[7,8],[5,9],[9,10],[1,3,11]],
+ "23":[[2,3],[6],[7,8],[9,10],[11]],
+ "24":[[1,2,3,5],[1,4,6],[7,8],[3,4],[9,10],[9],[11]]
+};
+const mj26PhysicsP2Sources={
+ "21":"https://dynamicpapers.com/wp-content/uploads/2026/11/9702%20Physics%20June%202026%20Question%20Paper%20%2021.pdf?dl=1",
+ "22":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_22.pdf",
+ "23":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_23.pdf",
+ "24":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_24.pdf"
+};
+for(const [component,expected] of Object.entries(mj26PhysicsP2Exact)){
+ const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="26"&&r.session==="s"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,expected.length,"9702/"+component+"/M/J/26 P2 has every structured question mapped");
+ assert.deepEqual(rows.map(r=>Number(r.question)),Array.from({length:expected.length},(_,i)=>i+1),"9702/"+component+"/M/J/26 P2 question numbering is complete");
+ assert.deepEqual(rows.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1)))),expected,"9702/"+component+"/M/J/26 P2 exact chapter assignments match reviewed QP/MS");
+ assert.ok(rows.every(r=>r.mappingLevel==="chapter"&&r.source===mj26PhysicsP2Sources[component]),"9702/"+component+"/M/J/26 P2 uses chapter-level mapping and exact direct QP source");
+}
+
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
