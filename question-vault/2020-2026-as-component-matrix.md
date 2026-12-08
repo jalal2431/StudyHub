@@ -609,3 +609,10 @@ All four O/N/25 Maths P1 variants (/11,/12,/13,/15) are reviewed at question lev
 ## M/J 2024 Maths P1 /11 Q11 regression fixture
 
 The published 9709/11/M/J/24 MS allows integration as an alternative method for Q11(b)'s area calculation. The map already contains topics 1.7+1.8; only the regression fixture was stale. The expected array now matches the QP/MS-supported alternatives. No inventory change.
+
+
+## O/N 2025 Maths P4 — 4/4 variants reviewed
+
+All four O/N/25 Mechanics variants (/41,/42,/43,/45) are reviewed at question level, covering **28 questions**. Corrected 9709/42 Q3 to include kinematics 4.2 alongside the recognized Newton's-law alternative and work-energy/power; expanded Q5 to include force resolution, kinematics, Newton's laws and the accepted energy alternative. Exact ordered regression assertions cover all 28 questions. QP/MS links and final assignments are in `question-vault/2025-question-level-verification.md`.
+
+O/N 2025 progress: Maths P1 4/4 (43 references), Maths P4 4/4 (28 references), combined **8/23 components and 71 references**. Overall 2025 progress is **36/51 components and 411/609 references**; O/N Physics P1/P2/P3 remain pending.
