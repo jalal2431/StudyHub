@@ -52,7 +52,7 @@ for(const rec of map){
  }
 }
 assert.deepEqual(missingPapers,[],"all mapped paper variants exist in the paper catalogue: "+missingPapers.join(", "));
-assert.equal(map.length,3678,"question map includes five released February/March 2026 AS components and their 67 question references");
+assert.equal(map.length,3689,"question map includes the first verified 2019 Maths P1 component plus five released February/March 2026 AS components");
 /* Current-syllabus AS Computer Science: all catalogue-listed 9618 P1/P2 variants from 2021–2026. */
 const currentCSAS=map.filter(r=>r.subject==="cs"&&r.code==="9618"&&["p1","p2"].includes(r.paperId)&&Number(r.year)>=21&&Number(r.year)<=26);
 const currentCSComponents=new Set(currentCSAS.map(r=>[r.year,r.session,r.component].join("/")));
