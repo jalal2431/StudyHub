@@ -1023,14 +1023,14 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 - 2019 catalogue component candidates are recorded in the tracker, but each year's expected set must still be independently checked against Cambridge session evidence. Catalogue records are not by themselves proof of release or regional relevance.
 
 ### First completed component on working branch
-- Mapped all 11 questions in 9709/11/M/J/19, Pure Mathematics 1.
+- Mapped all 11 questions in 9709/11/M/J/19 and all 11 questions in 9709/12/M/J/19, Pure Mathematics 1.
 - Exact QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s19_qp_11.pdf`; matching MS cover independently confirms 9709/11, May/June 2019, maximum mark 75.
 - Question assignments reviewed from the printed QP and corroborated against the MS. Added topic-level metadata for all 11 questions; no question wording or paper content copied.
-- Added regression assertions for exact source URL and continuous Q1–Q11 coverage; extended exact-source enforcement to 2019 Maths P1/P4 records.
-- Working-branch expected totals after this first component: **3,689** topical references; Maths **834**, Physics **2,296**, CS **559**. These are branch totals, not yet merged mainline totals.
-- Regression CI still needs to run before calling the branch change validated or merging.
+- Added regression assertions for exact source URLs, continuous Q1–Q11 coverage, and explicit legacy/off-syllabus classification; extended exact-source enforcement to 2019 Maths P1/P4 records. The Topical Navigator now labels these historical records and keeps them visible in the unfiltered bank without including them in current-topic filters.
+- Working-branch totals after two components: **3,700** topical references; Maths **845**, Physics **2,296**, CS **559**. These are branch totals, not yet merged mainline totals.
+- PR #160 is open. Two CI attempts exposed stale year/aggregate assertions in the existing test file; those were corrected. The latest commit preserves the legacy classification metadata. The current CI run must pass before merging.
 
 ### Resume point
-- First next component: 9709/12/M/J/19. Continue Maths P1 first, then Maths P4, then Physics P1/P2/P3, component by component.
+- First next component: 9709/12/F/M/19 (or the next unfinished exact component if the tracker has been updated). Continue Maths P1 first, then Maths P4, then Physics P1/P2/P3, component by component.
 - Read tracker first in a new chat. Check branch/PR status and fetch current files before editing. Do not overwrite or duplicate completed 9709/11/M/J/19.
 - Update this file and the tracker after each completed component or meaningful batch. Keep the new-chat handover block synchronized.
