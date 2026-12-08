@@ -70,7 +70,7 @@ The following are the candidate component keys present in the catalogue manifest
 | Maths | M/J | P4 | /43 | Pending | — | Not started | Pending |
 | Maths | F/M | P1 | /12 | Verified exact QP + published matching MS identity | 10 | 9 current-topic questions + Q5 legacy/off-syllabus | Added; run in PR CI |
 | Maths | F/M | P4 | /42 | Pending | — | Not started | Pending |
-| Maths | O/N | P1 | /11, /12, /13 | Pending | — | Not started | Pending |
+| Maths | O/N | P1 | /11 | Verified exact QP + matching published MS | 11 | 10 current-topic questions + Q10 legacy/off-syllabus | Added; run in PR CI |\n| Maths | O/N | P1 | /12, /13 | Pending | — | Not started | Pending |
 | Maths | O/N | P4 | /41, /42, /43 | Pending | — | Not started | Pending |
 | Physics | All 2019 | P1/P2/P3 | All | Pending | — | Not started | Pending |
 
@@ -137,9 +137,27 @@ The /11 assignments were classified from the printed QP and checked against the 
 - Q10 tangent, area between curve and tangent, and related rate → Differentiation (1.7) and Integration (1.8).
 - All ten questions are mapped continuously; Q6 is retained as a visible legacy record, not forced into a current syllabus topic. No question wording is stored.
 
+
+### Fifth completed component — 9709/11/O/N/19
+
+- QP source: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w19_qp_11.pdf`. The independently inspected Cambridge QP cover identifies 9709/11, Paper 1 Pure Mathematics 1, October/November 2019, 75 marks and 20 printed pages; Q1–Q11 are present.
+- Matching published MS: `https://www.teachifyme.com/wp-content/uploads/2020/03/9709_w19_ms_11.pdf`. The MS cover identifies 9709/11, Paper 1, October/November 2019, maximum 75; its question tables include Q1–Q11.
+- Q1 binomial expansion / term independent of x → Series (1.6).
+- Q2 increasing function and derivative sign → Differentiation (1.7).
+- Q3 tangent to cubic curve and constants → Coordinate geometry (1.3) and Differentiation (1.7).
+- Q4 geometric progression and sum → Series (1.6).
+- Q5 trigonometric equation → Trigonometry (1.5).
+- Q6 tangent line to a quadratic curve → Coordinate geometry (1.3) and Differentiation (1.7).
+- Q7 range, composite function and inverse → Functions (1.2).
+- Q8 sector arc length, perimeter and area → Circular measure (1.4).
+- Q9 integration, second derivative and stationary point → Differentiation (1.7) and Integration (1.8).
+- Q10 3D position vectors, perpendicularity and trapezium area → legacy/off-syllabus for the current AS P1 taxonomy.
+- Q11 completing the square and volume of revolution → Quadratics (1.1) and Integration (1.8).
+- All eleven questions are represented continuously; Q10 remains a visible legacy record. No question wording is stored.
+
 ## Next execution order
 
-1. Continue 2019 Mathematics P1 variants: next O/N /11–/13; proceed to P4 after P1.
+1. Continue 2019 Mathematics P1 variants: next O/N /12 and /13; proceed to P4 after P1.
 2. Complete 2019 Physics P1, P2 and P3, session by session.
 3. Run catalogue-to-map and endpoint tests; inspect source inventory discrepancies.
 4. Update year audit and mark 2019 complete only when every expected component is verified and mapped.
