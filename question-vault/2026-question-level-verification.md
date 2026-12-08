@@ -203,3 +203,56 @@ Exact ordered regression assertions cover all 183 questions, complete numbering,
 - M/J Physics P1/P2: 8/8 components, 183/183 questions reviewed.
 - Combined: **21/28 components and 321/335 references**.
 - Remaining: M/J Physics P3, seven variants / 14 practical tasks. O/N 2026 remains pending publication.
+
+
+## May/June 2026 Physics P3 — completed 7/7 variants, 14/14 tasks
+
+Reviewed all seven released M/J/26 Paper 3 variants against their Cambridge question papers and matching published mark schemes: **9702/31, /32, /33, /34, /35, /37 and /38**. Each component has two practical tasks, giving **14/14 question-level references**.
+
+### Task contexts checked
+
+| Component | Question 1 | Question 2 |
+|---|---|---|
+| /31 | Electrical circuit: vary resistance, record voltages, calculate a ratio and graph it | Coupled spring oscillations: measure period/extension, calculate two constants and compare |
+| /32 | Equilibrium of forces using a spring and suspended mass; graph (T) against (m) | Water force on a wire loop: record (H) against paper-clip count, plot a curved graph, read off a value, calculate two constants and evaluate |
+| /33 | Two-string pendulum: vary (L), measure period and graph (T^2) against (L) | Wooden-block stability: measure angles for two blocks and compare calculated constants |
+| /34 | Board equilibrium: vary pivot position and graph (t) against (1/d) | Water flow through tubes: measure (L,D,H,T), calculate two constants and evaluate |
+| /35 | Balanced metre rule: vary mass, record (d) and graph (1/d) against (n) | Parallel resistance wires: compare resistance ratios at two values of (x), calculate constants and evaluate |
+| /37 | Same pendulum and wooden-block task structure as /33 | Same stability task structure as /33 |
+| /38 | Same board-equilibrium and tube-flow task structure as /34 | Same tube-flow task structure as /34 |
+
+### Final practical-skill mapping
+
+All seven Q1 tasks require apparatus setup, repeated data collection, measurement, assessment of data range/quality, a results table, raw/calculated data, graph construction and graph interpretation:
+
+`1.1, 1.2, 1.3, 1.4, 2.1, 2.2, 2.3, 3.1`
+
+For Q2, six components (/31,/33,/34,/35,/37,/38) require setup, data collection, measurement, assessment of data quality, recording/calculation, evidence-based conclusions, uncertainty estimation and evaluation:
+
+`1.1, 1.2, 1.3, 1.4, 2.2, 3.2, 3.3, 3.4`
+
+**9702/32 Q2 is the distinct exception:** it also requires a results table, a curved graph of (H) against (n), and graph read-off. Its mapping therefore additionally includes `2.1`, `2.3` and `3.1`. The exact assertion records this distinction rather than copying the other variants' Q2 array.
+
+### Cambridge QP/MS source pairs
+
+- [9702/31 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_31.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_31.pdf)
+- [9702/32 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_32.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_32.pdf)
+- [9702/33 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_33.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_33.pdf)
+- [9702/34 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_34.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_34.pdf)
+- [9702/35 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_35.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_35.pdf)
+- [9702/37 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_37.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_37.pdf)
+- [9702/38 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_38.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_38.pdf)
+
+Exact regression assertions cover both tasks for every component, complete task numbering, the exact ordered skill arrays, topic-level mapping and direct QP source. Total: **14/14 tasks**.
+
+
+## Final 2026 May/June AS question-level checkpoint — 8 December 2026
+
+- F/M 2026: **5/5 components, 67/67 references**.
+- M/J 2026 Maths P1/P4: **8/8 components, 71/71 questions**.
+- M/J 2026 Physics P1/P2: **8/8 components, 183/183 questions**.
+- M/J 2026 Physics P3: **7/7 components, 14/14 practical tasks**.
+- Combined 2026 released inventory: **28/28 components and 335/335 references reviewed**.
+- O/N 2026 remains pending release; no placeholders have been added.
+
+The M/J Physics P3 review specifically distinguishes /32 Q2, which includes a results table, curved graph and graph read-off, from the six other variants' Q2 evaluation-only practical tasks. Full arrays and QP/MS pairs are in `question-vault/2026-question-level-verification.md`.
