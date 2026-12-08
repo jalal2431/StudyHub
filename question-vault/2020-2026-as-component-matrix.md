@@ -604,3 +604,8 @@ M/J 2025 is now **23/23 components and 273/273 references**. F/M 2025 is 5/5 com
 All four O/N/25 Maths P1 variants (/11,/12,/13,/15) are reviewed at question level, covering **43 questions**. The sole correction is 9709/11 Q11: add integration 1.8 alongside differentiation 1.7 because the curve must be recovered from its derivative and a point. Exact ordered regression assertions cover all four variants, sequential numbering, topic-level mapping and direct QP source. QP/MS pairs and final assignments are in `question-vault/2025-question-level-verification.md`.
 
 2025 progress: F/M 5/5, M/J 23/23, O/N Maths P1 4/23; combined **32/51 components and 383/609 references**. O/N Maths P4 and Physics P1/P2/P3 remain pending.
+
+
+## M/J 2024 Maths P1 /11 Q11 regression fixture
+
+The published 9709/11/M/J/24 MS allows integration as an alternative method for Q11(b)'s area calculation. The map already contains topics 1.7+1.8; only the regression fixture was stale. The expected array now matches the QP/MS-supported alternatives. No inventory change.
