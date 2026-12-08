@@ -47,7 +47,7 @@ jobs:
         run: node useful-tools/workload-manager/workload-data-tests.js
       - name: Test Workload Manager cloud merge behaviour
         run: node useful-tools/workload-manager/workload-sync-tests.js
-      - name: Run existing ten-year paper catalogue regression tests
+      - name: Run paper catalogue regression tests
         run: node past-papers/catalogue-tests.js
       - name: Validate topical question map against paper catalogue
         run: node useful-tools/topical-navigator/topical-map-tests.js
