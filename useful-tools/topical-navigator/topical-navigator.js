@@ -113,7 +113,7 @@ function renderArchiveCard(p){
  return '<article class="tn-archive-card"><div class="tn-archive-head"><div><b>'+esc(ref)+'</b><span>'+esc(p.title)+'</span></div><span class="tn-tag">'+(legacy?"Legacy 9608":"Full paper")+'</span></div><div class="tn-actions"><a class="tn-link primary" href="'+esc(p.qp)+'" target="_blank" rel="noopener noreferrer">Open question paper ↗</a><a class="tn-link" href="'+esc(p.ms)+'" target="_blank" rel="noopener noreferrer">Open marking scheme ↗</a>'+(p.insert?'<a class="tn-link" href="'+esc(p.insert)+'" target="_blank" rel="noopener noreferrer">Open insert ↗</a>':"")+'</div></article>';
 }
 function renderArchiveRange(){
- var years=C.map(function(p){return String(p.year);}).filter(function(y){return /^\\d{2}$/.test(y);}).map(Number);
+ var years=C.map(function(p){return String(p.year);}).filter(function(y){return /^\d{2}$/.test(y);}).map(Number);
  if(!years.length){
   $("tn-archive-years").textContent="Archive range unavailable";
   $("tn-archive-filter-years").textContent="Archive range unavailable";
