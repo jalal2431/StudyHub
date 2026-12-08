@@ -4539,3 +4539,13 @@ A post-merge regression run exposed that the F/M /33 Q2 skill array still omitte
 - 2020 M/J was cancelled; 2026 O/N had not yet been released and is not represented by placeholders.
 - The only remaining content note is 9702/12/F/M/20 Q14: its chapter-5 mapping is resolved, but the paper uses the A-Level-only learning outcome 6.2(b) in an AS component. This is documented as a syllabus-scope anomaly, not a mapping uncertainty.
 - All exact question/task arrays, QP/MS source pairs, corrections and regression checks are recorded in the year-specific verification files and question-vault/2020-2026-as-component-matrix.md.
+
+
+## Useful Tools live reference-count correction — 8 December 2026
+
+- Found a stale hardcoded value on `useful-tools/index.html`: the Topical Past Paper Navigator card displayed **1,259 mapped question references** even though the current topical map contains **3,678 records** (latest successful topical-map regression output on the current map: Physics 2,296; Maths 823; Computer Science 559).
+- Replaced the hardcoded number with a live count sourced from `StudyHubTopicalQuestionMap.records.length`. The landing page now loads the topical map and `useful-tools/landing.js`, which formats the actual count with locale separators. If the map fails to load, the page displays an explicit unavailable state rather than a misleading number.
+- Added browser regression assertions that compare the rendered landing-page count against the loaded map's actual record count. The assertion is data-driven and will continue to pass as new audited references are added.
+- Updated `.github/workflows/useful-tools-tests.yml` so changes to `useful-tools/index.html` and `useful-tools/landing.js` trigger the Useful Tools test workflow; added a JavaScript syntax check for the new script.
+- Current expected count at the point of this change: **3,678 mapped question references**. Do not hardcode this value in future; it must always derive from the map.
+- Follow-up audit note: the same card also says `971 paper files`. Do not change this number to the catalogue's 1,086 component-record count without first verifying that both figures measure the same thing. Reconcile that metadata separately if needed.
