@@ -1401,3 +1401,28 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 - Next component: 9702/22/F/M/19 (Physics P2, variant /22), after verifying exact QP/MS and final structured question.
 - Continue Physics P1 across M/J and O/N, then P2, then P3; component-by-component.
 - Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
+
+
+## 41. Current checkpoint — 9 December 2026, second 2019 Physics component
+
+### Completed
+- Added 9702/22/F/M/19, Paper 2, to `topical/2019-9702-as`.
+- QP cover confirms Physics 9702/22, Paper 2 AS Structured Questions, February/March 2019, seven questions, 60 marks, 15 printed pages plus one blank page.
+- Matching published MS identity confirms 9702/22, March 2019, maximum 60 and seven questions.
+- Mapped Q1 physical quantities/units; Q2 kinematics/dynamics/forces/energy; Q3 momentum and energy; Q4 electric fields and force moments; Q5 waves/superposition; Q6 electricity/D.C. circuits; Q7 particle physics.
+- Added exact-source, Q1–Q7 sequence and chapter-array regression checks; added browser acceptance for all seven questions and exact direct QP link.
+- Branch totals: **3,846 references** (Physics **2,343**, Maths 944, CS 559).
+
+### Physics progress
+- Inventory: 25 AS components across F/M, M/J and O/N, independently reconciled.
+- Mapped: F/M P1 /12 (40 MCQs), F/M P2 /22 (7 structured questions).
+- The P2 /22 component was completed early while confirming the F/M session source set. Continue P1 first across M/J and O/N before expanding the remaining P2 variants, then P3.
+
+### Validation / merge status
+- No PR yet. Continue mapping the 2019 Physics batch, then run the full Useful Tools workflow and merge only when every required job passes.
+- Do not treat cancelled or partial CI runs as successful.
+
+### Resume point
+- Next component: 9702/11/M/J/19, Paper 1, after exact QP/MS and 40-question endpoint verification.
+- Then finish Physics P1 M/J /12 and /13, followed by O/N /11–/13; then P2 M/J and O/N; finally P3 variants.
+- Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
