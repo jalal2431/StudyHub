@@ -143,6 +143,21 @@ The /11 assignments were classified from the printed QP and checked against the 
 
 
 
+
+### Fifth completed 2019 Maths P4 component — 9709/41/O/N/19
+
+- QP: `https://www.teachifyme.com/wp-content/uploads/2020/03/9709_w19_qp_41.pdf`. Cover confirms 9709/41, Paper 4 Mechanics 1 (M1), October/November 2019, 50 marks, 14 printed pages and two blank pages; Q1–Q7 are present.
+- Matching published MS: `https://www.teachifyme.com/wp-content/uploads/2020/03/9709_w19_ms_41.pdf`. Cover confirms 9709/41, October/November 2019, maximum 50; the scheme covers Q1–Q7.
+- Catalogue QP URL retained in the topical map: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w19_qp_41.pdf`.
+- Q1 constant-speed crane power → Energy, work and power (4.5).
+- Q2 cyclist climbing a hill, work against resistance and changes in kinetic/potential energy → Energy, work and power (4.5).
+- Q3 rough inclined plane, limiting friction and static equilibrium → Forces and equilibrium (4.1).
+- Q4 two connected blocks on a smooth slope, acceleration/tension and travel time → Kinematics (4.2) and Newton's laws (4.4).
+- Q5 ring with coplanar forces in equilibrium, then resultant force and acceleration → Forces and equilibrium (4.1) and Newton's laws (4.4).
+- Q6 particle falling into water, energy to find entry speed, then resultant force/acceleration and velocity-time graph → Kinematics (4.2), Newton's laws (4.4), Energy/work/power (4.5).
+- Q7 velocity/displacement functions, integration and acceleration → Kinematics in a straight line (4.2).
+- All seven questions are represented continuously; no question wording is stored.
+
 ### Fourth completed 2019 Maths P4 component — 9709/43/M/J/19
 
 - QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s19_qp_43.pdf`. Cover confirms 9709/43, Paper 4 Mechanics 1 (M1), May/June 2019, 50 marks and 12 printed pages; six numbered questions.
