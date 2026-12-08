@@ -724,7 +724,7 @@ assert.ok(physicsON25P1V2.every(r=>r.source==="https://pastpapers.papacambridge.
 assert.deepEqual(physicsON25P1V2.find(r=>r.question==="1").chapterIds,["physics-as-4"],"October/November variant 12 weight estimate is classified under forces");
 assert.deepEqual(physicsON25P1V2.find(r=>r.question==="4").chapterIds,["physics-as-1"],"October/November variant 12 uncertainty question is classified under physical quantities");
 assert.deepEqual(physicsON25P1V2.find(r=>r.question==="8").chapterIds,["physics-as-4"],"October/November variant 12 weight definition is classified under forces");
-assert.deepEqual(physicsON25P1V2.find(r=>r.question==="34").chapterIds,["physics-as-9"],"October/November variant 12 charge/current question is classified under electricity");
+assert.deepEqual(physicsON25P1V2.find(r=>r.question==="34").chapterIds,["physics-as-10"],"October/November variant 12 e.m.f.-charge energy question is classified under D.C. circuits");
 
 const physicsFM25P2V2=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="25"&&r.session==="m"&&r.component==="22");
 assert.equal(physicsFM25P2V2.length,7,"9702/22/F/M/25 has seven mapped structured questions");
