@@ -1580,3 +1580,29 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 - Next component: **9702/21/M/J/19, Paper 2 AS structured questions**. Confirm the exact QP/MS, printed question count and last task before mapping.
 - Continue remaining P2 variants after the already-mapped F/M /22, then complete P3.
 - Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
+
+## 48. Current checkpoint — 9 December 2026, ninth 2019 Physics component
+
+### Completed — 9702/21/M/J/19
+- Verified the exact QP and matching published MS identities for Cambridge Physics 9702/21, Paper 2, May/June 2019.
+- QP cover: seven numbered questions, 60 marks, 15 printed pages plus one blank page. Matching MS cover: 10 printed pages, Published, maximum 60; Q1–Q7 marking entries confirmed.
+- QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_qp_21.pdf` (independent readable copy inspected at Dynamic Papers: https://dynamicpapers.com/wp-content/uploads/2015/09/9702_s19_qp_21.pdf).
+- MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_ms_21.pdf` (independent readable copy inspected at Dynamic Papers: https://dynamicpapers.com/wp-content/uploads/2015/09/9702_s19_ms_21.pdf?dl=1).
+- Mapped all seven questions to AS chapters: Q1 [1], Q2 [3], Q3 [5,6], Q4 [4,9], Q5 [7,8], Q6 [9,10], Q7 [11]. The Q4 assignment follows the same chapter split used for the corresponding F/M 2019 Paper 2 component.
+- Added exact-source, continuous Q1–Q7 and exact chapter-array regression assertions; browser acceptance checks all seven results and the direct QP link.
+- No question wording, diagrams or mark-scheme content is stored.
+
+### Physics progress and totals
+- 2019 Physics inventory remains 25 independently reconciled AS components.
+- Nine mapped: F/M P1 /12 (40), P2 /22 (7); M/J P1 /11–/13 (120), P2 /21 (7); O/N P1 /11–/13 (120).
+- 16 Physics components remain. All 2019 P1 variants are complete; P2 mapping is now underway.
+- Working-branch totals: **4,093 references** (Physics **2,590**, Maths **944**, CS **559**).
+
+### Validation / merge status
+- PR #162 remains open: https://github.com/jalal2431/StudyHub/pull/162. The previous CI run was cancelled during documentation-only checkpoint updates; the new component commit will trigger a fresh full Useful Tools workflow. Do not merge until the workflow for the final head completes successfully, including all browser suites.
+- Main remains unchanged; the expansion is isolated on `topical/2019-9702-as`.
+
+### Resume point
+- Next component: **9702/22/M/J/19**, Paper 2. Verify its exact QP/MS pair and printed question endpoint before mapping.
+- Continue remaining 2019 Physics P2 variants, then P3. Keep the exact session/component suffixes and AS-only scope.
+- Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.

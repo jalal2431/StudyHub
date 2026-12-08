@@ -56,7 +56,7 @@ for(const rec of map){
  }
 }
 assert.deepEqual(missingPapers,[],"all mapped paper variants exist in the paper catalogue: "+missingPapers.join(", "));
-assert.equal(map.length,4086,"question map includes 2019 Maths P1/P4 coverage plus Physics P1 F/M /12, M/J /11–/13, O/N /11–/13 and F/M P2 /22 components");
+assert.equal(map.length,4093,"question map includes 2019 Maths P1/P4 coverage plus Physics P1 F/M /12, M/J /11–/13, O/N /11–/13 and F/M P2 /22 components");
 /* Current-syllabus AS Computer Science: all catalogue-listed 9618 P1/P2 variants from 2021–2026. */
 const currentCSAS=map.filter(r=>r.subject==="cs"&&r.code==="9618"&&["p1","p2"].includes(r.paperId)&&Number(r.year)>=21&&Number(r.year)<=26);
 const currentCSComponents=new Set(currentCSAS.map(r=>[r.year,r.session,r.component].join("/")));
@@ -159,6 +159,14 @@ assert.deepEqual(mathsON19P4V43.map(r=>Number(r.question)).sort((a,b)=>a-b),Arra
 assert.ok(mathsON19P4V43.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w19_qp_43.pdf"&&r.topicIds.length>0),"9709/43/O/N/19 uses exact QP URL and current P4 topic tags for all questions");
 
 
+/* 2019 May/June Physics P2 /21: exact chapter mapping and all seven structured questions. */
+const mj19PhysicsP2V21Expected=[[1],[3],[5,6],[4,9],[7,8],[9,10],[11]];
+const mj19PhysicsP2V21=map.filter(r=>r.subject==="physics"&&r.code==="9702"&&r.paperId==="p1-p2"&&r.year==="19"&&r.session==="s"&&r.component==="21").sort((a,b)=>Number(a.question)-Number(b.question));
+assert.equal(mj19PhysicsP2V21.length,7,"9702/21/M/J/19 has all seven structured questions mapped");
+assert.deepEqual(mj19PhysicsP2V21.map(r=>Number(r.question)),Array.from({length:7},(_,i)=>i+1),"9702/21/M/J/19 question numbering is complete Q1–Q7");
+assert.deepEqual(mj19PhysicsP2V21.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1)))),mj19PhysicsP2V21Expected,"9702/21/M/J/19 chapter assignments match the reviewed question topics");
+assert.ok(mj19PhysicsP2V21.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_qp_21.pdf"),"9702/21/M/J/19 uses chapter-level mapping and exact direct QP URL");
+
 const physicsON19P1V12=map.filter(r=>r.subject==="physics"&&r.code==="9702"&&r.paperId==="p1-p2"&&r.year==="19"&&r.session==="w"&&r.component==="12");
 assert.equal(physicsON19P1V12.length,40,"9702/12/O/N/19 has all forty MCQs represented");
 assert.deepEqual(physicsON19P1V12.map(r=>Number(r.question)).sort((a,b)=>a-b),Array.from({length:40},(_,i)=>i+1),"9702/12/O/N/19 has a continuous Q1–Q40 sequence");
@@ -217,7 +225,7 @@ assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p3").every(r=>r.mapp
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"Maths P1 topic-level mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"CS P1 topic-level mappings are present");
 const countsBySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
-assert.deepEqual(countsBySubject,{physics:2583,maths:944,cs:559},"subject totals include 2019 F/M P1 /12, M/J P1 /11–/13, O/N P1 /11–/13 and F/M P2 /22 Physics components and completed 2019 Maths P1/P4 coverage");
+assert.deepEqual(countsBySubject,{physics:2590,maths:944,cs:559},"subject totals include 2019 F/M P1 /12, M/J P1 /11–/13, O/N P1 /11–/13 and F/M P2 /22 Physics components and completed 2019 Maths P1/P4 coverage");
 assert.ok(map.some(r=>r.subject==="maths"&&r.year==="23"&&r.component==="12"),"Maths 2023 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.year==="23"&&r.component==="12"),"CS 2023 Paper 12 topic mappings are present");
 const mj22Counts={"11":6,"12":9,"13":8,"21":8,"22":8,"23":9};
