@@ -519,7 +519,7 @@ addTopics("maths","p1","9709","25","w","11","https://pastpapers.papacambridge.co
  {question:8,topicIds:["9709-p1-1.8"]},
  {question:9,topicIds:["9709-p1-1.6"]},
  {question:10,topicIds:["9709-p1-1.3"]},
- {question:11,topicIds:["9709-p1-1.7"]}
+ {question:11,topicIds:["9709-p1-1.7","9709-p1-1.8"]}
 ]);
 
 
