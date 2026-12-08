@@ -1034,3 +1034,27 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 - First next component: 9709/13/M/J/19. Continue Maths P1 first, then Maths P4, then Physics P1/P2/P3, component by component.
 - Read tracker first in a new chat. Check branch/PR status and fetch current files before editing. Do not overwrite or duplicate completed 9709/11/M/J/19.
 - Update this file and the tracker after each completed component or meaningful batch. Keep the new-chat handover block synchronized.
+
+
+## 27. Current checkpoint — 9 December 2026, fourth 2019 Maths P1 component
+
+### Completed in this continuation
+- Added 9709/13/M/J/19 to the dedicated branch `topical/2019-9709-9702-as`.
+- Verified QP cover: Cambridge Mathematics 9709/13, Paper 1 P1, May/June 2019, maximum 75 marks, ten numbered questions. Verified matching published MS cover for 9709/13, May/June 2019, maximum 75; the MS includes Q1–Q10.
+- Classified Q1 quadratics; Q2 series/binomial; Q3 circular measure; Q4 functions; Q5 series; Q6 legacy 3D vectors; Q7 coordinate geometry; Q8 differentiation/integration; Q9 trigonometry; Q10 differentiation/integration.
+- Added map records for Q1–Q10, retaining Q6 as explicit legacy/off-syllabus with a reason.
+- Added regression assertions for exact QP source URL, continuous Q1–Q10 coverage, and Q6 legacy classification.
+- Updated aggregate tests to **3,720 total references** (Maths **865**, Physics 2,296, CS 559) and browser acceptance default Maths P1 expected count to **544**.
+- Updated the authoritative tracker with source identities and per-question topic classifications. No question wording or paper content copied.
+
+### Validation / merge status
+- PR #160 remains open; do not merge until the latest full Useful Tools workflow succeeds.
+- A previous browser run failed because the expected default Maths P1 result count was stale. It was corrected from 502 to 534 for the three earlier 2019 components, then updated to 544 after adding /13. This is a test expectation correction, not a change to the underlying map filtering.
+- Latest PR workflow for the /13 code/test/browser commit: **48175944543**, still in progress at last check. Inspect the run and any failed job logs before considering merge.
+- Branch totals are not production/main totals until PR #160 merges.
+
+### Resume point
+- Four 2019 Maths P1 components are mapped: 9709/11/M/J/19 (11), 9709/12/M/J/19 (11), 9709/12/F/M/19 (10), 9709/13/M/J/19 (10).
+- Next: continue 2019 Maths P1 with O/N /11, /12, /13; verify each QP/MS identity and final question before mapping. Then finish 2019 Maths P4, then Physics P1/P2/P3.
+- Keep year/session inventory verification separate from catalogue presence. Do not mark 2019 complete until the expected regional component set is independently reconciled.
+- Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`. Read it first in a new chat, then check PR #160 and latest CI state.
