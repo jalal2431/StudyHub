@@ -962,3 +962,10 @@ O/N progress is now **8/23 components and 71 references** (Maths P1 4/4, Maths P
 All four O/N/25 Physics P1 variants (/11,/12,/13,/14) are reviewed against their exact Cambridge QP/MS pairs: **160/160 MCQs**. Exact ordered chapter-array assertions cover all questions, complete sequential numbering, chapter-level mapping and direct QP sources. The /11 and /13 ordered chapter patterns are identical; /12 and /14 retain their own distinct arrays. The /12 Q34 regression expectation was corrected from chapter 9 to chapter 10 (D.C. circuits); the topical map itself was already correct. No chapter-map changes were needed in this batch. See [2025 question-level verification](2025-question-level-verification.md).
 
 O/N 2025 progress is now **12/23 components and 231 references**: Maths P1 4/4 (43), Maths P4 4/4 (28), Physics P1 4/4 (160). Physics P2/P3 remain pending. Combined 2025 progress is **40/51 components and 571/609 references**.
+
+
+## O/N 2025 Physics P2 question-level review — completed 8 December 2026
+
+All four O/N/25 Physics P2 variants (/21,/22,/23,/24) are reviewed against their exact Cambridge QP/MS pairs: **24/24 structured questions**. Exact ordered chapter-array assertions cover every question, complete sequential numbering, chapter-level mapping and direct QP sources. No chapter-map corrections were needed in this batch. See [2025 question-level verification](2025-question-level-verification.md).
+
+O/N 2025 progress is now **16/23 components and 255 references**: Maths P1 4/4 (43), Maths P4 4/4 (28), Physics P1 4/4 (160), Physics P2 4/4 (24). Physics P3 remains pending. Combined 2025 progress is **44/51 components and 595/609 references**.
