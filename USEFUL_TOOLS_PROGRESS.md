@@ -4453,3 +4453,14 @@ A post-merge regression run exposed that the F/M /33 Q2 skill array still omitte
 - Added exact ordered topic-array assertions for all 28 questions, complete sequential numbering, topic-level mapping and direct QP source.
 - Cambridge QP/MS links and final arrays: `question-vault/2025-question-level-verification.md`.
 - 2025 progress: F/M 5/5 (67 references), M/J 23/23 (273 references), O/N Maths P1 4/23 (43 references), O/N Maths P4 4/23 (28 references). Combined **36/51 components and 411/609 references**. O/N Physics P1/P2/P3 remain pending.
+
+
+## O/N 2025 Physics P1 question-level review — 8 December 2026
+
+- Completed all four O/N/25 Physics P1 variants: 9702/11,/12,/13,/14, 40 questions each = **160/160 MCQs**.
+- Added exact ordered chapter-array assertions for all four variants, sequential question numbering, chapter-level mapping and exact direct QP sources.
+- /11 and /13 share the same ordered chapter pattern. /12 and /14 were separately reviewed and retain their distinct assignments.
+- Corrected the stale /12 Q34 regression expectation from chapter 9 to chapter 10: the question concerns energy transferred by an e.m.f. to charge, which is D.C. circuits. The map already contained chapter 10; no map correction was required.
+- Full ordered arrays and Cambridge QP/MS pairs: `question-vault/2025-question-level-verification.md`.
+- O/N 2025 question-level progress: Maths P1 4/4 (43), Maths P4 4/4 (28), Physics P1 4/4 (160) = **12/23 components and 231 references**. Physics P2/P3 remain pending.
+- Combined 2025 progress: F/M 5/5 (67), M/J 23/23 (273), O/N 12/23 (231) = **40/51 components and 571/609 references**.

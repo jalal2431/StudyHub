@@ -616,3 +616,10 @@ The published 9709/11/M/J/24 MS allows integration as an alternative method for 
 All four O/N/25 Mechanics variants (/41,/42,/43,/45) are reviewed at question level, covering **28 questions**. Corrected 9709/42 Q3 to include kinematics 4.2 alongside the recognized Newton's-law alternative and work-energy/power; expanded Q5 to include force resolution, kinematics, Newton's laws and the accepted energy alternative. Exact ordered regression assertions cover all 28 questions. QP/MS links and final assignments are in `question-vault/2025-question-level-verification.md`.
 
 O/N 2025 progress: Maths P1 4/4 (43 references), Maths P4 4/4 (28 references), combined **8/23 components and 71 references**. Overall 2025 progress is **36/51 components and 411/609 references**; O/N Physics P1/P2/P3 remain pending.
+
+
+## 2025 O/N Physics P1 question-level completion — 8 December 2026
+
+All four Physics P1 variants (/11,/12,/13,/14) are reviewed at question level: **160 questions**. Exact ordered chapter arrays, complete question numbering, chapter-level classification and direct QP source assertions now cover all four components. The /12 Q34 test fixture now correctly expects chapter 10 (D.C. circuits) for the e.m.f.-charge energy relation; map unchanged. See `question-vault/2025-question-level-verification.md`.
+
+O/N 2025 progress is **12/23 components and 231 references** (Maths P1 4/4, Maths P4 4/4, Physics P1 4/4). Combined 2025 question-level progress is **40/51 components and 571/609 references**; O/N Physics P2/P3 remain pending.
