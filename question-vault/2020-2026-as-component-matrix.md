@@ -658,3 +658,10 @@ Completed all eight M/J/26 AS Maths components: P1 /11,/12,/13,/15 and P4 /41,/4
 Completed all four M/J/26 Physics P1 variants and all four P2 variants: **8/8 components and 183/183 questions**. Corrected /13 P1 Q19 to chapter 5, added chapter 3 to /21 P2 Q1, and added chapter 1 to /24 P2 Q1; /11 P1 Q33's 9+10 cross-topic circuit/power tag is retained. Exact ordered assertions cover all questions. See `question-vault/2026-question-level-verification.md`.
 
 Combined 2026 progress is **21/28 components and 321/335 references** (F/M 5/5, M/J Maths 8/8, M/J Physics P1/P2 8/8). Remaining M/J Physics P3: seven variants / 14 practical tasks. O/N 2026 is pending publication.
+
+
+## 2026 M/J Physics P3 question-level completion — 8 December 2026
+
+All seven released Physics P3 components (/31,/32,/33,/34,/35,/37,/38) are reviewed at question level: **14 practical tasks**. Exact ordered skill-array assertions cover both tasks in every variant. /32 Q2 is separately mapped for its results table, curved graph and graph read-off; the other six Q2 tasks use the data-recording, uncertainty, conclusion and evaluation skill set. QP/MS source pairs and full mappings are in `question-vault/2026-question-level-verification.md`.
+
+The complete released 2026 AS inventory is now **28/28 components and 335/335 references**: F/M 5/5, M/J Maths 8/8, M/J Physics P1/P2 8/8 and M/J Physics P3 7/7. O/N 2026 remains pending release.
