@@ -4436,3 +4436,10 @@ A post-merge regression run exposed that the F/M /33 Q2 skill array still omitte
 - Added exact ordered topic-array regression assertions for all 43 questions, sequential numbering, topic-level mapping and direct QP source.
 - Cambridge QP/MS links and final arrays: `question-vault/2025-question-level-verification.md`.
 - 2025 progress: F/M 5/5 (67 references), M/J 23/23 (273 references), O/N Maths P1 4/23 (43 references). Combined **32/51 components and 383/609 references**. Remaining O/N Maths P4 and Physics P1/P2/P3 are pending.
+
+
+## Regression follow-up — M/J 2024 Maths P1 /11 Q11 — 8 December 2026
+
+- Reopened the exact 9709/11/M/J/24 QP and published MS after the topical-map suite exposed a stale expected array.
+- The map already tagged Q11 with differentiation 1.7 and integration 1.8. The MS explicitly permits a correct integral as an alternative for the area calculation in part (b).
+- Updated the exact regression expectation from 1.7 to 1.7+1.8. No map change and no component/reference total change.
