@@ -4,7 +4,7 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `8b25658647cf9fcdaaa3b110615ecf616ab94eab`
+**Current main code checkpoint:** `af96dcf570a20f7ce9eaee2a7269656558bcfa8a`
 
 > This document is the authoritative continuation checkpoint for the **Useful Tools** project. It incorporates the user's supplied “Useful Tools — complete development plan” and the accompanying agreement to develop the tools in sequence, publish each completed milestone to `main`, and keep this progress document updated. It supersedes the mistaken CS-focused direction in the previous continuation.
 
@@ -1606,6 +1606,29 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 - Next component: **9702/22/M/J/19**, Paper 2. Verify its exact QP/MS pair and printed question endpoint before mapping.
 - Continue remaining 2019 Physics P2 variants, then P3. Keep the exact session/component suffixes and AS-only scope.
 - Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
+
+
+## 50. Current checkpoint — 9 December 2026, eleventh 2019 Physics component
+
+### PR #163 merged; next component in progress
+- PR #163 (9702/22/M/J/19) passed the full Useful Tools workflow **#48185917434** (run 805), including all data regressions, JavaScript syntax checks and Workload Manager, Topical Navigator and Study Timer browser acceptance suites.
+- PR #163 was squash-merged into `main` as `af96dcf570a20f7ce9eaee2a7269656558bcfa8a`. The /22 mapping and regression/browser coverage are now production-branch code.
+- Created the next isolated branch: `topical/2019-9702-as-p2-v3`, based on the merged main commit.
+
+### Completed source audit — 9702/23/M/J/19
+- Independently inspected the Cambridge QP and matching published MS via readable copies at Dynamic Papers. QP identity: 9702/23, Paper 2 AS Level Structured Questions, May/June 2019; seven numbered questions, 60 marks, 14 printed pages plus two blank pages. Matching MS: maximum 60, Published, 10 printed pages.
+- Exact direct catalogue URLs: QP `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_qp_23.pdf`; MS `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_ms_23.pdf`.
+- Chapter assignments reviewed question-by-question: Q1 [1,9]; Q2 [2,5]; Q3 [3,4,5]; Q4 [2,3,9]; Q5 [7,8]; Q6 [9,10]; Q7 [11].
+- Added all seven question references, exact source/continuous endpoint/chapter-array regression assertions, and browser acceptance expanding the M/J P2 session check to all 20 questions across /21, /22 and /23.
+- Current branch totals after /23 addition: **4,106 references** (Physics **2,603**, Maths **944**, CS **559**). 2019 Physics progress: **11 of 25 components mapped; 14 remain**.
+
+### Validation / merge status
+- The /23 changes are on `topical/2019-9702-as-p2-v3`; they are not yet committed/PR-tested. Run the full Useful Tools workflow on the final branch head before opening/merging the next PR.
+- Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
+
+### Resume point
+- Next component: **9702/21/O/N/19, Paper 2 AS structured questions**. Verify its exact QP/MS pair and printed endpoint before mapping.
+- After O/N P2 /21–/23, complete the remaining 2019 P3 components. Preserve exact variants and AS-only scope.
 
 ## 49. Current checkpoint — 9 December 2026, tenth 2019 Physics component
 

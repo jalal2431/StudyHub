@@ -3088,4 +3088,14 @@ assert.deepEqual(on19PhysicsP1V12.map(r=>Number(r.question)),Array.from({length:
 assert.deepEqual(on19PhysicsP1V12.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1)))),on19PhysicsP1V12Expected,"9702/12/O/N/19 chapter assignments match the reviewed question topics");
 assert.ok(on19PhysicsP1V12.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w19_qp_12.pdf"),"9702/12/O/N/19 uses chapter-level mapping and exact direct QP URL");
 
+
+
+/* 2019 May/June Physics P2 /23: exact chapter mapping and all seven structured questions. */
+const mj19PhysicsP2V23Expected=[[1,9],[2,5],[3,4,5],[2,3,9],[7,8],[9,10],[11]];
+const mj19PhysicsP2V23=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="19"&&r.session==="s"&&r.component==="23").sort((a,b)=>Number(a.question)-Number(b.question));
+assert.equal(mj19PhysicsP2V23.length,7,"9702/23/M/J/19 has all seven structured questions mapped");
+assert.deepEqual(mj19PhysicsP2V23.map(r=>Number(r.question)),Array.from({length:7},(_,i)=>i+1),"9702/23/M/J/19 question numbering is complete Q1–Q7");
+assert.deepEqual(mj19PhysicsP2V23.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1)))),mj19PhysicsP2V23Expected,"9702/23/M/J/19 chapter assignments match the reviewed question topics");
+assert.ok(mj19PhysicsP2V23.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_qp_23.pdf"),"9702/23/M/J/19 uses chapter-level mapping and exact direct QP URL");
+
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");

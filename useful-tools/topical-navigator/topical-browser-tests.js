@@ -1080,7 +1080,7 @@ await page.selectOption("#tn-subject","cs");
   check(mj19PhysicsP1Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_qp_13.pdf"),"Physics P1 M/J 2019 /13 opens its exact direct question paper");
 
 
-  // 2019 M/J Physics P2 /21 and /22: all thirteen structured questions.
+  // 2019 M/J Physics P2 /21, /22 and /23: all twenty structured questions.
   await page.selectOption("#tn-subject","physics");
   await page.selectOption("#tn-paper","p2");
   await page.selectOption("#tn-year","19");
@@ -1088,8 +1088,8 @@ await page.selectOption("#tn-subject","cs");
   await page.selectOption("#tn-chapter","all");
   const mj19PhysicsP2Text=await page.locator("#tn-question-results").textContent();
   const mj19PhysicsP2Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
-  check(await page.locator(".tn-result").count()===13&&["9702/21/M/J/19 Q1","9702/21/M/J/19 Q7","9702/22/M/J/19 Q1","9702/22/M/J/19 Q6"].every(code=>mj19PhysicsP2Text.includes(code)),"Physics P2 M/J 2019 exposes all thirteen structured questions across /21 and /22");
-  check(mj19PhysicsP2Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_qp_21.pdf")&&mj19PhysicsP2Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_qp_22.pdf"),"Physics P2 M/J 2019 /21 and /22 open their exact direct question papers");
+  check(await page.locator(".tn-result").count()===20&&["9702/21/M/J/19 Q1","9702/21/M/J/19 Q7","9702/22/M/J/19 Q1","9702/22/M/J/19 Q6","9702/23/M/J/19 Q1","9702/23/M/J/19 Q7"].every(code=>mj19PhysicsP2Text.includes(code)),"Physics P2 M/J 2019 exposes all twenty structured questions across /21, /22 and /23");
+  check(["9702_s19_qp_21.pdf","9702_s19_qp_22.pdf","9702_s19_qp_23.pdf"].every(file=>mj19PhysicsP2Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/"+file)),"Physics P2 M/J 2019 /21, /22 and /23 open their exact direct question papers");
 
   // 2019 O/N Physics P1 /11: all forty MCQs.
   await page.selectOption("#tn-subject","physics");
