@@ -903,7 +903,7 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 - PR **#155 — Assert complete 2021–2026 AS Computer Science coverage** merged to `main` as `3edb240032b1831cd31223e023b1c95ce2eda447`.
 - It adds aggregate assertions that current-syllabus 9618 AS Paper 1/Paper 2 has **66 catalogue-listed components and 522 mapped question references** across 2021 through the released M/J 2026 series. Legacy 9608 is excluded.
 - Pre-merge Useful Tools workflow **48155537633** passed. This includes the topical-map validation step and all Workload Manager, Topical Navigator (305 browser checks), Study Timer, calculator, catalogue and syntax steps.
-- Post-merge push regression for this commit has not yet been independently confirmed.
+- Post-merge Useful Tools regression **48155783433** completed successfully for this commit (all steps passed, including Workload Manager, Topical Navigator and Study Timer browser suites).
 
 ### Reconciled AS coverage
 - 9709 Maths P1/P4 + 9702 Physics P1/P2/P3, 2020–2026 released scope: **257 components / 3,119 question/task references**, all question-level reviewed.
@@ -917,6 +917,6 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 - The new test prevents the old 521 CS figure from silently returning.
 
 ### Next
-1. Verify post-merge regression for `3edb240`; Pages visual deployment QA remains outstanding.
+1. Public Pages visual deployment QA remains outstanding; perform it when a browser session is available.
 2. Continue only the targeted audit of active UI/test metadata and source-backed paper coverage. Do not begin A2 expansion unless the user explicitly changes the AS-first scope.
 3. Preserve the all-variant QP/MS verification standard; never infer missing or unreleased papers.
