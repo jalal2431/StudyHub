@@ -83,7 +83,7 @@ The archive reconciliation identifies the expected seven-component inventory; ea
 | Maths | M/J | P1 | /11 | Verified exact QP + matching MS | 11 | 10 current-topic questions + Q7 legacy/off-syllabus | Added; run in PR CI |
 | Maths | M/J | P1 | /12 | Verified QP and matching MS identity via independent archive copy | 11 | 10 current-topic questions + Q8 legacy/off-syllabus | Added; run in PR CI |
 | Maths | M/J | P1 | /13 | Verified exact QP + matching published MS | 10 | 9 current-topic questions + Q6 legacy/off-syllabus | Added; run in PR CI |
-| Maths | M/J | P4 | /41 | Pending | — | Not started | Pending |
+| Maths | M/J | P4 | /41 | Verified exact QP + matching published MS | 6 | 6 current-topic questions | Added; run in PR CI |
 | Maths | M/J | P4 | /42 | Pending | — | Not started | Pending |
 | Maths | M/J | P4 | /43 | Pending | — | Not started | Pending |
 | Maths | F/M | P1 | /12 | Verified exact QP + published matching MS identity | 10 | 9 current-topic questions + Q5 legacy/off-syllabus | Added; run in PR CI |
@@ -139,6 +139,19 @@ The /11 assignments were classified from the printed QP and checked against the 
 - All ten questions are represented continuously; Q5 remains a visible legacy record, not falsely assigned to a current topic. No question wording is stored.
 
 
+
+
+### Second completed 2019 Maths P4 component — 9709/41/M/J/19
+
+- QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s19_qp_41.pdf`. Cover confirms 9709/41, Paper 4 Mechanics 1 (M1), May/June 2019, 50 marks; six numbered questions.
+- Matching published MS: `https://www.mymathscloud.com/api/download/modules/A-Level/Past-Papers/Cambridge-%28CAIE%29-9709-and-9231/Old-P4/9709_s19_ms_41.pdf?id=20055174`. Cover confirms 9709/41, May/June 2019, maximum 50; mark scheme covers Q1–Q6.
+- Q1 coplanar forces in equilibrium → Forces and equilibrium (4.1).
+- Q2 vertical projectile motion → Kinematics in a straight line (4.2).
+- Q3 lorry climbing a hill, engine power and speed-dependent resistance → Forces and equilibrium (4.1) and Energy, work and power (4.5).
+- Q4 friction on an inclined plane, acceleration and work done against friction → Forces and equilibrium (4.1), Newton's laws (4.4) and Energy, work and power (4.5).
+- Q5 velocity function, minimum velocity and total distance via integration → Kinematics in a straight line (4.2).
+- Q6 connected particles, equilibrium, acceleration, speed and energy method → Forces and equilibrium (4.1), Kinematics (4.2), Newton's laws (4.4) and Energy, work and power (4.5).
+- All six questions are represented continuously; no question wording is stored.
 
 ### First completed 2019 Maths P4 component — 9709/42/F/M/19
 
