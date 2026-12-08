@@ -4,7 +4,7 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `9aa7867a9a596e71973182dc11b4055297ad9d7e`
+**Current main code checkpoint:** `8b25658647cf9fcdaaa3b110615ecf616ab94eab`
 
 > This document is the authoritative continuation checkpoint for the **Useful Tools** project. It incorporates the user's supplied “Useful Tools — complete development plan” and the accompanying agreement to develop the tools in sequence, publish each completed milestone to `main`, and keep this progress document updated. It supersedes the mistaken CS-focused direction in the previous continuation.
 
@@ -945,3 +945,32 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 1. Continue the targeted source-backed audit of paper variants and active UI metadata; do not start A2 expansion unless the user changes the AS-first scope.
 2. Public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance remain unverified without an appropriate browser/account session.
 3. Keep the all-variant QP/MS standard. Do not infer missing or unreleased papers.
+
+
+## 23. Current checkpoint — 9 December 2026, after PR #157
+
+### Complete CS AS question-sequence regression guard
+- PR **#157 — test: assert complete CS AS question sequences** merged to `main` as `8b25658647cf9fcdaaa3b110615ecf616ab94eab`.
+- Added an audited endpoint manifest for all **66** catalogue-listed current-syllabus 9618 AS P1/P2 components from 2021 through released M/J 2026.
+- Each component is now asserted to contain the exact continuous question sequence Q1 through its independently audited final numbered question. This catches missing questions in the middle or at the end, not merely missing components or an incorrect aggregate count.
+- Manifest total independently reconciles to **522 question references** across 66 components. The yearly totals are 2021: 88; 2022: 100; 2023: 95; 2024: 97; 2025: 96; released M/J 2026: 46.
+- Endpoint expectations were transcribed from the corresponding 2021–2026 CS source-endpoint/inventory audit documents in `question-vault/`. O/N 2026 remains excluded because its papers are pending release.
+- Full Useful Tools workflow **48158298019** passed, including catalogue/map regression, Workload Manager browser acceptance, Topical Navigator browser acceptance, Study Timer browser acceptance, calculator tests and syntax checks.
+- Test-only change: no question/topic mappings, QP/MS URLs, or user progress were altered.
+
+### Current safeguards for CS 9618
+1. All 66 catalogue-listed 9618 AS P1/P2 components are present and set-equal to the catalogue component set.
+2. All 522 mapped question references are counted.
+3. Every component has a complete Q1…Qn sequence matching its audited final QP question.
+4. Every in-scope mapping points to the exact catalogue QP URL; QP/MS resources and approved direct-PDF hosts are checked by the general topical-map regression.
+5. Legacy 9608 remains separate; O/N 2026 9618 remains pending release.
+
+### Current mainline
+- Latest code checkpoint: `8b25658647cf9fcdaaa3b110615ecf616ab94eab`.
+- PR #154, #155, #156 and #157 are merged.
+- Verified global totals remain unchanged: 3,678 topical references; 1,086 Paper Finder component records; 92 Workload Manager AS topics; 257 Maths/Physics components with 3,119 references; 66 current-syllabus CS components with 522 references; 3,641 combined current-syllabus AS references.
+
+### Next actions
+1. Continue the independent external inventory audit for released regional/variant completeness; current equality only proves map-to-current-catalogue coverage, not that the catalogue itself contains every variant Cambridge released.
+2. Keep the AS-first scope and do not add A2 papers unless the user changes the priority.
+3. Public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance remain unverified without an appropriate browser/account session.
