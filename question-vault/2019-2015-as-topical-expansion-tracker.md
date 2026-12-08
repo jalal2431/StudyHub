@@ -5,7 +5,7 @@
 **Start date:** 9 December 2026 (PKT)  
 **Scope:** Cambridge 9709 Mathematics P1/P4 and 9702 Physics P1/P2/P3 only  
 **Target years:** 2019, 2018, 2017, 2016, 2015, descending  
-**Current status:** 2019 Maths P1: three components mapped (/11 and /12 M/J; /12 F/M), with explicit legacy/off-syllabus handling and regression assertions
+**Current status:** 2019 Maths P1: four components mapped (M/J /11, /12, /13; F/M /12), with explicit legacy/off-syllabus handling and regression assertions
 
 ## Operating rules
 
@@ -64,7 +64,7 @@ The following are the candidate component keys present in the catalogue manifest
 |---|---|---|---|---|---:|---|---|
 | Maths | M/J | P1 | /11 | Verified exact QP + matching MS | 11 | 10 current-topic questions + Q7 legacy/off-syllabus | Added; run in PR CI |
 | Maths | M/J | P1 | /12 | Verified QP and matching MS identity via independent archive copy | 11 | 10 current-topic questions + Q8 legacy/off-syllabus | Added; run in PR CI |
-| Maths | M/J | P1 | /13 | Pending | — | Not started | Pending |
+| Maths | M/J | P1 | /13 | Verified exact QP + matching published MS | 10 | 9 current-topic questions + Q6 legacy/off-syllabus | Added; run in PR CI |
 | Maths | M/J | P4 | /41 | Pending | — | Not started | Pending |
 | Maths | M/J | P4 | /42 | Pending | — | Not started | Pending |
 | Maths | M/J | P4 | /43 | Pending | — | Not started | Pending |
@@ -120,9 +120,26 @@ The /11 assignments were classified from the printed QP and checked against the 
 - Q10 curve/line intersections, tangent and normal → Coordinate geometry (1.3) and Differentiation (1.7).
 - All ten questions are represented continuously; Q5 remains a visible legacy record, not falsely assigned to a current topic. No question wording is stored.
 
+
+### Fourth completed component — 9709/13/M/J/19
+
+- QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s19_qp_13.pdf`. Cambridge cover identifies Mathematics 9709/13, Paper 1 Pure Mathematics 1, May/June 2019, 75 marks; the paper contains ten numbered questions.
+- Matching published MS: `https://backyang.com/pastpapers/media/pastpaper/caie/AS%20and%20A%20Level/Mathematics%20%289709%29/2019/2019%20summer/9709_s19_ms_13.pdf`. The cover identifies 9709/13, May/June 2019, maximum mark 75; the scheme includes Q1–Q10. An additional published copy is available at `https://dynamicpapers.com/wp-content/uploads/2015/09/9709_s19_ms_13.pdf`.
+- Q1 completing the square and inequality → Quadratics (1.1).
+- Q2 binomial expansion → Series (1.6).
+- Q3 sector/triangle geometry → Circular measure (1.4).
+- Q4 composite and inverse functions → Functions (1.2).
+- Q5 arithmetic and geometric progression sums → Series (1.6).
+- Q6 3D vectors and scalar product → legacy/off-syllabus for the current AS P1 taxonomy.
+- Q7 circle equation, equidistance and intersections → Coordinate geometry (1.3).
+- Q8 stationary points, integration and curve conditions → Differentiation (1.7) and Integration (1.8).
+- Q9 range and solution count for a trigonometric graph/equation → Trigonometry (1.5).
+- Q10 tangent, area between curve and tangent, and related rate → Differentiation (1.7) and Integration (1.8).
+- All ten questions are mapped continuously; Q6 is retained as a visible legacy record, not forced into a current syllabus topic. No question wording is stored.
+
 ## Next execution order
 
-1. Continue 2019 Mathematics P1 variants: next M/J /13, then O/N /11–/13; proceed to P4 after P1.
+1. Continue 2019 Mathematics P1 variants: next O/N /11–/13; proceed to P4 after P1.
 2. Complete 2019 Physics P1, P2 and P3, session by session.
 3. Run catalogue-to-map and endpoint tests; inspect source inventory discrepancies.
 4. Update year audit and mark 2019 complete only when every expected component is verified and mapped.
