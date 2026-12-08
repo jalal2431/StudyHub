@@ -1157,3 +1157,37 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 - Next task: independently audit 2019 9709 Paper 4 Mechanics session/component inventory, then inspect exact QP/MS sources and map one variant at a time.
 - Maintain AS-only scope and the same safeguards: exact source URL, complete continuous question sequence, question-level syllabus mapping, explicit legacy/off-syllabus classification, regression tests, progress/handover updates.
 - After 2019 Maths P4, proceed with 2019 Physics P1/P2/P3; then 2018, 2017, 2016, 2015.
+
+
+## 32. Current checkpoint — 9 December 2026, 2019 Maths P4 started
+
+### 2019 Maths P1 closure
+- PR #160 merged at `383ff0961823d31075348208b8b900350bbacffd`.
+- Final PR workflow #48176705006 passed all regression and browser acceptance checks.
+- The seven 2019 P1 components are independently inventory-reconciled: F/M /12; M/J /11–/13; O/N /11–/13. Tracker contains archive evidence.
+- 2019 P1 adds 74 references; combined main topical map is **3,752 references** (Maths 897, Physics 2,296, CS 559).
+
+### 2019 Maths P4 inventory and first component
+- New branch: `topical/2019-9709-p4`, based on main.
+- Independent archives agree on seven Paper 4 Mechanics components: F/M /42; M/J /41, /42, /43; O/N /41, /42, /43.
+- Added 9709/42/F/M/19: seven questions, all tagged to existing P4 topics.
+  - Q1 Forces and equilibrium (4.1)
+  - Q2 Kinematics (4.2)
+  - Q3 Forces and equilibrium (4.1)
+  - Q4 Newton's laws (4.4) + Energy/work/power (4.5)
+  - Q5 Kinematics (4.2)
+  - Q6 Kinematics (4.2)
+  - Q7 Forces/equilibrium (4.1) + Newton's laws (4.4) + Energy/work/power (4.5)
+- Exact QP and matching published MS verified. QP confirms 9709/42, F/M 2019, 50 marks, Q1–Q7; MS cover confirms same component and 50 marks.
+- Added endpoint/source/topic regression assertions and browser acceptance verifying all seven questions and exact QP URL.
+- Working branch totals: **3,759 references** (Maths **904**, Physics 2,296, CS 559).
+
+### Validation / merge status
+- The 2019 P4 branch has not yet been submitted as a PR. Its tests will run on the next workflow triggered by the current branch head.
+- Post-merge main workflow #48176937557 was in progress at last check; inspect final status separately.
+- Do not merge the 2019 P4 branch until the full Useful Tools workflow passes.
+
+### Resume point
+- Next: continue 2019 Maths P4 with M/J /41, then /42, /43, followed by O/N /41–/43. F/M /42 is complete.
+- Then complete 2019 Physics P1/P2/P3, then descend to 2018, 2017, 2016, 2015.
+- Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`. Read it first in a new chat.
