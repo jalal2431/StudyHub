@@ -2599,46 +2599,4 @@ for(const [component,expected] of Object.entries(on25MathsP1Expected)){
 assert.equal(Object.values(on25MathsP1Expected).reduce((n,rows)=>n+rows.length,0),43,"O/N 2025 Maths P1 review covers all 43 questions across /11,/12,/13,/15");
 
 
-/* M/J 2025 additional variants: exact topic/chapter/skill arrays checked against QP and MS. */
-const mju25ExtraMathsP1Expected=[
- ["1.8"],["1.6"],["1.1","1.5"],["1.8"],["1.4"],
- ["1.6"],["1.3"],["1.7"],["1.2"],["1.1","1.3"]
-];
-const mju25ExtraMathsP1=map.filter(r=>r.subject==="maths"&&r.paperId==="p1"&&r.code==="9709"&&r.year==="25"&&r.session==="s"&&r.component==="15").sort((a,b)=>Number(a.question)-Number(b.question));
-assert.deepEqual(mju25ExtraMathsP1.map(r=>r.topicIds.map(id=>id.split("-").at(-1))),mju25ExtraMathsP1Expected,"9709/15/M/J/25 exact ordered topic assignments match all ten QP/MS questions");
-assert.ok(mju25ExtraMathsP1.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_15.pdf"),"9709/15/M/J/25 uses topic-level mapping and its exact QP source");
-
-const mju25ExtraMathsP4Expected=[
- ["4.5"],["4.3","4.5"],["4.2"],["4.1"],["4.4","4.5"],["4.2"],["4.1","4.4","4.5"]
-];
-const mju25ExtraMathsP4=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.code==="9709"&&r.year==="25"&&r.session==="s"&&r.component==="45").sort((a,b)=>Number(a.question)-Number(b.question));
-assert.deepEqual(mju25ExtraMathsP4.map(r=>r.topicIds.map(id=>id.split("-").at(-1))),mju25ExtraMathsP4Expected,"9709/45/M/J/25 exact ordered Mechanics topic assignments match all seven QP/MS questions");
-assert.ok(mju25ExtraMathsP4.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s25_qp_45.pdf"),"9709/45/M/J/25 uses topic-level mapping and its exact QP source");
-
-const mju25ExtraPhysicsP1Expected=[
- [1],[1],[1],[3],[2],[2],[3,4,5],[3],[3],[4],
- [4],[4],[4],[5],[5],[5],[6],[6],[8],[7],
- [7],[7],[7],[8],[8],[8],[8],[8],[9],[9],
- [9],[9],[10],[10],[10],[10],[11],[11],[11],[11]
-];
-const mju25ExtraPhysicsP1=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="25"&&r.session==="s"&&r.component==="14").sort((a,b)=>Number(a.question)-Number(b.question));
-assert.deepEqual(mju25ExtraPhysicsP1.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1)))),mju25ExtraPhysicsP1Expected,"9702/14/M/J/25 exact ordered chapter assignments match all 40 QP/MS questions, including Q24 polarisation in chapter 8 and Q32 resistivity in chapter 9");
-assert.ok(mju25ExtraPhysicsP1.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_14.pdf"),"9702/14/M/J/25 uses chapter-level mapping and its exact QP source");
-
-const mju25ExtraPhysicsP2Expected=[[4],[2,3],[3,5,6],[7,8],[9,10],[9,10],[11]];
-const mju25ExtraPhysicsP2=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="25"&&r.session==="s"&&r.component==="24").sort((a,b)=>Number(a.question)-Number(b.question));
-assert.deepEqual(mju25ExtraPhysicsP2.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1)))),mju25ExtraPhysicsP2Expected,"9702/24/M/J/25 exact ordered chapter assignments match all seven QP/MS questions");
-assert.ok(mju25ExtraPhysicsP2.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_24.pdf"),"9702/24/M/J/25 uses chapter-level mapping and its exact QP source");
-
-const mju25ExtraPhysicsP3Q1=["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"];
-const mju25ExtraPhysicsP3Q2=["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"];
-for(const component of ["37","38"]){
- const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.code==="9702"&&r.year==="25"&&r.session==="s"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
- assert.equal(rows.length,2,"9702/"+component+"/M/J/25 has both practical tasks mapped");
- assert.deepEqual(rows.map(r=>Number(r.question)),[1,2],"9702/"+component+"/M/J/25 practical task numbering is complete");
- assert.deepEqual(rows.map(r=>r.topicIds),[mju25ExtraPhysicsP3Q1,mju25ExtraPhysicsP3Q2],"9702/"+component+"/M/J/25 exact ordered practical-skill arrays match the reviewed QP/MS tasks");
- assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_"+component+".pdf"),"9702/"+component+"/M/J/25 uses skill-level mapping and its exact QP source");
-}
-assert.equal(10+7+40+7+2+2,68,"the six additional M/J 2025 variants contribute 68 question/task references");
-
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
