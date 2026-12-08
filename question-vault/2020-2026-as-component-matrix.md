@@ -590,3 +590,10 @@ The 9702/33/M/J/25 QP asks candidates to measure, repeat and compare results usi
 ## M/J 2025 Physics P3 /35 Q2 regression fixture correction — 8 December 2026
 
 The 9702/35/M/J/25 QP/MS confirms that Q2 includes practical skill 1.4: candidates estimate uncertainty in y and compare two calculated k values against the stated 20% uncertainty. Q2 also includes 3.4 for limitations and improvements. The topical map already contained both skills; the stale test expectation and report summary now match it. No question mapping changed.
+
+
+## 2025 M/J question-level closure — full 23-component inventory
+
+A reconciliation against the official component inventory identified six additional May/June variants beyond the original 17-component checkpoint. All six are now question-level reviewed: 9709/15 P1 (10), 9709/45 P4 (7), 9702/14 P1 (40), 9702/24 P2 (7), 9702/37 P3 (2) and 9702/38 P3 (2), adding **68 references**. Corrections: 9702/14 Q24 moves to chapter 8 for polarisation; 9702/37 Q2 adds practical skill 3.4 for limitations and improvements. Exact ordered assertions cover all six variants. See `question-vault/2025-question-level-verification.md` for the QP/MS source pairs and final assignments.
+
+M/J 2025 is now **23/23 components and 273/273 references**. F/M 2025 is 5/5 components and 67 references. Combined 2025 progress is **28/51 components and 340/609 references**; O/N 2025 remains pending.
