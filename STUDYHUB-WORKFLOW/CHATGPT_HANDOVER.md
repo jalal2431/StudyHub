@@ -1,9 +1,19 @@
 # StudyHub — ChatGPT Handover
 
-> **Project priority update — 5 December 2026:** The user's current governing roadmap is `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md`. Continue the Useful Tools sequence: shared design foundation (already present on main; QA sign-off pending) → Grade & Component Calculator (active milestone) → Workload Manager + Mistake Bank → Topical Navigator → Study Timer. Do not switch to CS Paper 1/Paper 2 or pseudocode work unless the user explicitly changes priorities. The detailed scope, current file inventory, test failures, next tasks and quarantined accidental PR #24 are recorded in that progress file. Latest checkpoint: calculator branch `feature/grade-calculator-june-2026-final`, PR #26, head `64ebcfe72829a827c628cc9baf39e45750833bf2`; latest dedicated Useful Tools run `47550027019` and full regression run `47550027017` both passed, including 32 live-path checks and 18/18 secondary data checks. June 2026, March 2026 and November 2025 official AS/A Level route catalogues have been audited and added from Cambridge PDFs. Browser acceptance remains before merge. The live page uses `engine.js` + `grade-data.js`; `data.json` remains a secondary, not-yet-reconciled dataset containing June 2025 data. PR #25 was closed unmerged. Update the progress file at every meaningful milestone and before context handoff.
+> **Current continuation checkpoint — 9 December 2026 (PKT).** The authoritative live plan and progress are in `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md`; its Section 20 is the latest checkpoint. All older entries below are dated historical snapshots and must not be treated as current branch instructions.
+>
+> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Current main commit before this handover update:** `e1c932802623f6126c877a6ffcdb1b543211d253`
+>
+> **Current state:** All four Useful Tools are merged. PR #154 is merged as `588208b4796476ba60f89103c38f54e1e092c222`. It removed stale external-provider question totals and archive-year claims, retained the provider links, and made the catalogue test derive provider totals from the actual catalogue records. Its pre-merge Useful Tools workflow #48154773251 passed; the Topical Navigator browser suite passed 305 checks.
+>
+> **Verified data totals:** 3,678 topical question references (Physics 2,296; Maths 823; CS 559); 1,086 Paper Finder component records (1,073 PapaCambridge, 6 AskZ, 7 Dynamic Papers); 92 Workload Manager AS topics (Maths 13, Physics 49, CS 30). The agreed 2020–2026 AS Maths P1/P4 and Physics P1/P2/P3 scope is complete at 257/257 components and 3,119/3,119 question/task references.
+>
+> **Next:** Verify post-merge CI/Pages when available, then continue the targeted audit of stale UI counts, year ranges, syllabus labels and paper/variant descriptions. Keep external-provider counts out of permanent StudyHub copy. Maintain source-backed, all-variant coverage; never invent unreleased papers.
+>
+> **Limitations:** Public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance remain unverified. Cursor/AlphaCode automation is retired; the active workflow is ChatGPT + Claude only. The user does not need to reconnect a browser/account for repository work to continue.
 
 
-**Last updated:** 4 December 2026  
+**Last updated:** 9 December 2026  
 **Repository:** `jalal2431/StudyHub`  
 **Primary Paper 2 branch:** `cs/paper2-notes`  
 **Pseudocode workshop branch:** `cs/pseudocode-workshop`
