@@ -974,3 +974,21 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 1. Continue the independent external inventory audit for released regional/variant completeness; current equality only proves map-to-current-catalogue coverage, not that the catalogue itself contains every variant Cambridge released.
 2. Keep the AS-first scope and do not add A2 papers unless the user changes the priority.
 3. Public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance remain unverified without an appropriate browser/account session.
+
+
+## 24. Current checkpoint — 9 December 2026, independent 9618 AS external inventory audit
+
+### Cross-year released-session inventory
+- Added `question-vault/2021-2026-9618-as-external-inventory-audit.md` on branch `audit/9618-as-external-inventory-2021-2026`.
+- Cross-checked the six expected AS components (/11, /12, /13, /21, /22, /23) for both M/J and O/N sessions from 2021–2025, plus released M/J 2026.
+- Used Cambridge official 9618 grade-threshold tables as independent evidence for 2021–2025 sessions; secondary session indexes corroborate file availability where useful. For M/J 2026, two independent paper indexes list the full session set.
+- Reconciled the external inventory against the existing year-specific source audits and the merged catalogue/map safeguards: **66/66 released components** in the catalogue, **66/66 QP/MS pairs**, **33/33 Paper 2 inserts**, and **522** topical question references across **66** continuous Q1…Qn sequences.
+- O/N 2026 remains pending release and is correctly excluded. The audit does not claim all variants were assigned to Pakistan; it covers the six published component numbers in each session.
+- No catalogue records, topical mappings, source URLs, or code tests were changed. This is a documentation/evidence checkpoint only.
+- Full audit: `question-vault/2021-2026-9618-as-external-inventory-audit.md`.
+
+### Current mainline and next actions
+- Latest production code merge remains `8b25658647cf9fcdaaa3b110615ecf616ab94eab` (PR #157).
+- Inventory-audit documentation is on the audit branch pending PR review/CI; do not describe it as merged until confirmed.
+- Next: review the documentation-only PR and its checks; then continue the separate AS Maths/Physics external inventory audit. Keep public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance marked unverified.
+- Recheck 9618 O/N 2026 after the scheduled 7 January 2027 release; do not create placeholders before the QP/MS/insert files are actually available.
