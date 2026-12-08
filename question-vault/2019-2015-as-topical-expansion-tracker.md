@@ -145,6 +145,21 @@ The /11 assignments were classified from the printed QP and checked against the 
 
 
 
+
+### Seventh completed 2019 Maths P4 component — 9709/43/O/N/19
+
+- QP: `https://www.cienotes.com/wp-content/uploads/2020/01/9709_w19_qp_43.pdf`. Cover confirms 9709/43, Paper 4 Mechanics 1 (M1), October/November 2019, 50 marks, 13 printed pages and three blank pages; Q1–Q7 are present.
+- Matching published MS: `https://www.teachifyme.com/wp-content/uploads/2020/03/9709_w19_ms_43.pdf`. Cover confirms 9709/43, October/November 2019, maximum 50; 11 printed pages and Q1–Q7.
+- Catalogue QP URL retained in the topical map: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w19_qp_43.pdf`.
+- Q1 crate pulled at constant speed on rough ground; friction coefficient → Forces and equilibrium (4.1).
+- Q2 train ascending a slope; work-energy equation, KE loss, PE gain and resistance → Energy, work and power (4.5).
+- Q3 resultant of three coplanar forces → Forces and equilibrium (4.1).
+- Q4 constant-acceleration car, segment distances and average speed → Kinematics (4.2).
+- Q5 cyclist's power, resistance, steady speed and acceleration on a hill → Newton's laws (4.4) and Energy, work and power (4.5).
+- Q6 variable velocity function, integration for displacement and minimum acceleration → Kinematics (4.2).
+- Q7 connected particles over a pulley, acceleration/tension, motion after string break and velocity-time graph → Kinematics (4.2) and Newton's laws (4.4).
+- All seven questions are represented continuously; no question wording is stored.
+
 ### Sixth completed 2019 Maths P4 component — 9709/42/O/N/19
 
 - QP: `https://www.teachifyme.com/wp-content/uploads/2020/03/9709_w19_qp_42.pdf`. Cover confirms 9709/42, Paper 4 Mechanics 1 (M1), October/November 2019, 50 marks, 13 printed pages and three blank pages; Q1–Q7 are present.
@@ -317,7 +332,7 @@ Conclusion: the seven mapped components are the complete Paper 1 component inven
 
 ## Next execution order
 
-1. 2019 Maths P1 is complete: all seven independently cross-checked released components (F/M /12, M/J /11–/13, O/N /11–/13) are mapped. Next: audit the 2019 Maths P4 session/component inventory, then map each exact variant.
+1. 2019 Maths P1 is complete and inventory-reconciled. 2019 Maths P4 is also now mapped across all seven independently cross-checked components (F/M /42, M/J /41–/43, O/N /41–/43). Next: run full regression/browser CI on the 2019 Maths P4 batch, merge when all checks pass, then map 2019 Physics P1/P2/P3.
 2. Complete 2019 Physics P1, P2 and P3, session by session.
 3. Run catalogue-to-map and endpoint tests; inspect source inventory discrepancies.
 4. Update year audit and mark 2019 complete only when every expected component is verified and mapped.
