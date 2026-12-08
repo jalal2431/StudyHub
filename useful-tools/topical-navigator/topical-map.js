@@ -110,6 +110,15 @@ addChapterTopics("19","m","22","https://pastpapers.papacambridge.com/directories
  [1],[2,3,4,5],[3,5],[4,9],[7,8],[9,10],[11]
 ]);
 
+
+// 2019 May/June AS Physics Paper 1, component 11 — all 40 MCQs.
+addChapterTopics("19","s","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_qp_11.pdf",[
+ [1],[1],[2],[7],[2],[2],[2],[9],[3],[3],
+ [3],[4],[4],[4],[4],[4],[5],[2,3,5],[5],[5,6],
+ [6],[7],[7],[8],[7],[7],[8],[8],[8],[8],
+ [9],[9],[9],[10],[10],[10],[10],[10],[11],[11]
+]);
+
 // 2024 May/June Paper 1 variants 11 and 13 — 40 MCQs each; QP/MS covers verified.
 addChapterTopics("24","s","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_11.pdf",[
  [1],[1],[1],[2],[1],[1],[2],[2],[3],[3],
