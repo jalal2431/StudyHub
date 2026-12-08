@@ -112,6 +112,17 @@ function renderArchiveCard(p){
  var ref=p.code+"/"+p.component+"/"+({s:"M/J",w:"O/N",m:"F/M"}[p.session]||p.session)+"/"+p.year;
  return '<article class="tn-archive-card"><div class="tn-archive-head"><div><b>'+esc(ref)+'</b><span>'+esc(p.title)+'</span></div><span class="tn-tag">'+(legacy?"Legacy 9608":"Full paper")+'</span></div><div class="tn-actions"><a class="tn-link primary" href="'+esc(p.qp)+'" target="_blank" rel="noopener noreferrer">Open question paper ↗</a><a class="tn-link" href="'+esc(p.ms)+'" target="_blank" rel="noopener noreferrer">Open marking scheme ↗</a>'+(p.insert?'<a class="tn-link" href="'+esc(p.insert)+'" target="_blank" rel="noopener noreferrer">Open insert ↗</a>':"")+'</div></article>';
 }
+function renderArchiveRange(){
+ var years=C.map(function(p){return String(p.year);}).filter(function(y){return /^\d{2}$/.test(y);}).map(Number);
+ if(!years.length){
+  $("tn-archive-years").textContent="Archive range unavailable";
+  $("tn-archive-filter-years").textContent="Archive range unavailable";
+  return;
+ }
+ var range="20"+Math.min.apply(null,years)+"–20"+Math.max.apply(null,years);
+ $("tn-archive-years").textContent=range+" paper archive";
+ $("tn-archive-filter-years").textContent="Archive: "+range+" · available indexed sessions";
+}
 function render(){
  var matches=mapMatches(),archive=archiveMatches(),s=W.subjects[selected.subject],p=s.papers.find(function(x){return x.id===selected.paper;}),syllabusChapters=subjectTopics(),syllabusTopicCount=syllabusChapters.reduce(function(total,ch){return total+ch.topics.length;},0);
  $("tn-syllabus-count").textContent=isMathsFlatTopicPaper()?s.name+" · "+syllabusTopicCount+" syllabus topics available as chapter selections":s.name+" · "+syllabusChapters.length+" syllabus chapters · "+syllabusTopicCount+" individual topics in this paper";
@@ -122,7 +133,7 @@ function render(){
  $("tn-archive-results").innerHTML=archive.length?archive.map(renderArchiveCard).join(""):'<div class="tn-empty"><b>No direct paper files are catalogued for this filter.</b><p>Try another year, session or paper. Only catalogue entries with both a direct question paper and mark scheme are shown.</p></div>';
  var legacy=selected.subject==="cs"&&selected.year!=="all"&&Number(selected.year)<21;
  $("tn-legacy-note").hidden=!legacy;
- $("tn-map-note").textContent=matches.length?"Question references are currently mapped at chapter level unless explicitly labelled topic-level.":"The existing ten-year archive is available by component; exact topic-to-question classification is being added in verified batches.";
+ $("tn-map-note").textContent=matches.length?"Question references are currently mapped at chapter level unless explicitly labelled topic-level.":"The indexed paper archive is available by component; exact topic-to-question classification is being added in verified batches.";
 }
 $("tn-subject").addEventListener("change",function(){selected.subject=this.value;selected.paper=W.subjects[selected.subject].papers[0].id;selected.chapter="all";selected.topic="all";selected.year="all";fillPapers();fillChapters();fillYears();render();});
 $("tn-paper").addEventListener("change",function(){selected.paper=this.value;selected.chapter="all";selected.topic="all";fillChapters();render();});
@@ -133,5 +144,6 @@ $("tn-session").addEventListener("change",function(){selected.session=this.value
 $("tn-search").addEventListener("input",function(){selected.search=this.value.trim();render();});
 $("tn-reset").addEventListener("click",function(){selected={subject:"maths",paper:"p1",chapter:"all",topic:"all",year:"all",session:"all",search:""};$("tn-subject").value=selected.subject;fillPapers();fillChapters();fillYears();fillSessions();$("tn-search").value="";render();});
 $("tn-subject").innerHTML=Object.keys(W.subjects).map(function(k){return '<option value="'+k+'">'+esc(W.subjects[k].name)+'</option>';}).join("");
+renderArchiveRange();
 $("tn-subject").value=selected.subject;fillPapers();fillChapters();fillYears();fillSessions();render();
 })();

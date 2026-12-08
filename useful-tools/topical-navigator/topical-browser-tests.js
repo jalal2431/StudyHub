@@ -34,11 +34,25 @@ const server=http.createServer((req,res)=>{
   const livePaperCount=await page.evaluate(()=>window.StudyHubPaperCatalogue.length);
   check(livePaperCount>0,"paper catalogue exposes indexed component records");
   check(await page.locator("#topical-paper-count").textContent()===(livePaperCount.toLocaleString("en-US")+" indexed paper components"),"Useful Tools card displays the exact live paper catalogue count");
+  const liveWorkloadTopicCount=await page.evaluate(()=>{
+   const ids=new Set();
+   Object.values(window.StudyHubWorkloadData.subjects).forEach(subject=>(subject.papers||[]).forEach(paper=>paper.chapters.forEach(chapter=>chapter.topics.forEach(topic=>ids.add(topic.id)))));
+   return ids.size;
+  });
+  check(liveWorkloadTopicCount>0,"Workload Manager exposes a non-empty syllabus topic tree");
+  check(await page.locator("#workload-topic-count").textContent()===(liveWorkloadTopicCount.toLocaleString("en-US")+" syllabus topics"),"Useful Tools card displays the exact live Workload Manager topic count");
+  const liveArchiveRange=await page.evaluate(()=>{
+   const years=window.StudyHubPaperCatalogue.map(p=>Number(p.year)).filter(Number.isFinite);
+   return "20"+Math.min(...years)+"–20"+Math.max(...years);
+  });
+  check(await page.locator("#topical-archive-range").textContent()===(liveArchiveRange+" paper archive"),"Useful Tools card displays the archive range derived from the live catalogue");
 
   check(await page.locator(".wtcard[data-kind=\"past-papers\"]").count()===1&&await page.locator(".wtcard[data-kind=\"past-papers\"]").getAttribute("href")==="../past-papers/index.html","Past Paper Finder appears as a single Useful Tools card");
   check(await page.locator(".wtlinks a").filter({hasText:"Past Papers"}).count()===0,"Past Papers is removed from the Useful Tools top navigation");
   await page.goto("http://127.0.0.1:"+PORT+"/useful-tools/topical-navigator/index.html");
   check((await page.title()).includes("Topical Past Paper Navigator"),"navigator page loads");
+  check(await page.locator("#tn-archive-years").textContent()===(liveArchiveRange+" paper archive"),"Topical Navigator hero displays the archive range derived from the live catalogue");
+  check(await page.locator("#tn-archive-filter-years").textContent()===("Archive: "+liveArchiveRange+" · available indexed sessions"),"Topical Navigator filter note displays the same live archive range");
   check(await page.locator("#tn-subject option").count()===3,"all three subjects are available");
   check(await page.locator("#tn-component").count()===0,"component filter is removed");
   check(await page.locator("#tn-paper option").count()===2,"Maths P1 and Mechanics routes are available");
@@ -49,7 +63,7 @@ const server=http.createServer((req,res)=>{
   check(await page.locator(".tn-result").count()>0&&(await page.locator("#tn-question-results").textContent()).includes("Kinematics of motion in a straight line"),"Maths Mechanics chapter filtering returns the mapped kinematics questions");
   await page.selectOption("#tn-paper","p1");
   check((await page.locator("#tn-syllabus-count").textContent()).includes("8 syllabus topics"),"selected syllabus coverage count is visible");
-  check(await page.locator(".tn-archive-card").count()>0,"ten-year paper catalogue populates full-paper archive");
+  check(await page.locator(".tn-archive-card").count()>0,"indexed paper catalogue populates full-paper archive");
   check(await page.locator(".tn-result").count()===502,"default Maths P1 includes all mapped questions across the audited 2020–2026 variants, including the newly added 2026 F/M /12 paper");
   await page.selectOption("#tn-year","24");
   await page.selectOption("#tn-session","w");

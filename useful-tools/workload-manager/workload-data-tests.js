@@ -1,5 +1,5 @@
 "use strict";
-// Covers the current 85-topic AS syllabus catalogue.
+// Covers the current 92-topic AS syllabus catalogue.
 const assert=require("node:assert/strict");
 const data=require("./workload-data.js");
 const expected={maths:13,physics:49,cs:30};

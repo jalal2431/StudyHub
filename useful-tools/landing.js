@@ -28,4 +28,42 @@ if(paperTarget){
   console.error("Useful Tools could not read the paper catalogue.");
  }
 }
+var workloadTarget=document.getElementById("workload-topic-count");
+var workload=window.StudyHubWorkloadData;
+if(workloadTarget){
+ if(workload&&workload.subjects){
+  var topicIds=new Set();
+  Object.keys(workload.subjects).forEach(function(subjectKey){
+   (workload.subjects[subjectKey].papers||[]).forEach(function(paper){
+    (paper.chapters||[]).forEach(function(chapter){
+     (chapter.topics||[]).forEach(function(topic){if(topic.id)topicIds.add(topic.id);});
+    });
+   });
+  });
+  workloadTarget.textContent=topicIds.size.toLocaleString("en-US")+" syllabus topics";
+  workloadTarget.dataset.countStatus="ready";
+  workloadTarget.dataset.topicCount=String(topicIds.size);
+ }else{
+  workloadTarget.textContent="Syllabus topic count unavailable";
+  workloadTarget.dataset.countStatus="error";
+  console.error("Useful Tools could not read the Workload Manager syllabus data.");
+ }
+}
+var archiveTarget=document.getElementById("topical-archive-range");
+if(archiveTarget){
+ if(Array.isArray(catalogue)&&catalogue.length){
+  var archiveYears=catalogue.map(function(p){return String(p.year);}).filter(function(y){return /^\d{2}$/.test(y);}).map(Number);
+  if(archiveYears.length){
+   var archiveRange="20"+Math.min.apply(null,archiveYears)+"–20"+Math.max.apply(null,archiveYears);
+   archiveTarget.textContent=archiveRange+" paper archive";
+   archiveTarget.dataset.rangeStatus="ready";
+  }else{
+   archiveTarget.textContent="Archive range unavailable";
+   archiveTarget.dataset.rangeStatus="error";
+  }
+ }else{
+  archiveTarget.textContent="Archive range unavailable";
+  archiveTarget.dataset.rangeStatus="error";
+ }
+}
 })();
