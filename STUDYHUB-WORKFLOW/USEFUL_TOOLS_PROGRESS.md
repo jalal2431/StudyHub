@@ -1613,6 +1613,37 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 
 
 
+
+
+## 57. Current checkpoint — 9 December 2026, PR #168 regression-order fix
+
+- PR #168 is open for 9702/33/F/M/19: https://github.com/jalal2431/StudyHub/pull/168.
+- Initial Useful Tools workflow **#48191073217** (run 816) passed grade calculator, workload, paper catalogue and topical-map aggregate assertions, then failed at the new /33 test with a JavaScript temporal-dead-zone error: the inserted assertion referenced `p3SkillsQ1` and `p3SkillsQ2` before their later declarations.
+- Corrected the test to use the exact practical-skill arrays inline, avoiding declaration-order dependence. The P3 mapping and totals were not the source of failure.
+- Fix is committed to `topical/2019-9702-fm-p3`; wait for a fresh full CI run, including all browser suites, before merging.
+- Totals remain **4,129 references** (Physics 2,626, Maths 944, CS 559); 2019 Physics remains **15/25 mapped** with 10 components remaining. Next component after PR #168: 9702/31/M/J/19.
+
+## 56. Current checkpoint — 9 December 2026, PR #167 merged; fifteenth 2019 Physics component
+
+### PR #167 merged
+- PR #167 (9702/23/O/N/19) passed full Useful Tools workflow **#48190489179** (run 814): all data regressions, syntax checks, and Workload Manager, Topical Navigator and Study Timer browser acceptance suites passed.
+- PR #167 was squash-merged into `main` as `2d4c26157de5d3ae8317c60ee91d55c9bdb2c812`. All 2019 AS Physics Paper 2 variants are now mapped: F/M /22, M/J /21–/23, O/N /21–/23.
+
+### Completed source audit — 9702/33/F/M/19
+- Exact Cambridge QP and matching published MS verified. QP cover: Physics 9702/33, Paper 3 Advanced Practical Skills, February/March 2019; two practical questions, 40 marks, 10 printed pages plus two blank pages. Matching MS cover: maximum 40, Published, seven printed pages.
+- Exact direct QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m19_qp_33.pdf`; direct MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m19_ms_33.pdf`.
+- Practical-skill mapping follows the established P3 taxonomy used for other verified practical papers: Q1 covers measurement/table/graph/analysis and constants; Q2 covers measurement, uncertainty, calculation, testing a relationship, limitations and improvements.
+- On branch `topical/2019-9702-fm-p3`, added both task references, exact source/task-array regression assertions and browser acceptance for Q1–Q2.
+
+### Current branch totals and validation
+- Current branch totals after /33 addition: **4,129 references** (Physics **2,626**, Maths **944**, CS **559**). 2019 Physics progress: **15 of 25 components mapped; 10 remain**.
+- PR #168 is open. Initial workflow **#48191073217** (run 816) passed the aggregate/data setup and paper catalogue checks, then failed at the new /33 regression because it referenced the later-declared `p3SkillsQ1`/`p3SkillsQ2` constants. The mapping itself and aggregate totals passed; the regression now uses explicit local expected arrays. Rerun the full workflow on the new PR head before merge.
+- Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
+
+### Resume point
+- Next component: **9702/31/M/J/19**, Paper 3 Advanced Practical Skills. Verify its exact QP/MS pair and two task endpoints before mapping.
+- Then complete M/J P3 /32–/35 and O/N P3 /31 and /33–/36. Preserve exact variants and AS-only scope.
+
 ## 55. Current checkpoint — 9 December 2026, PR #166 merged; fourteenth 2019 Physics component
 
 ### PR #166 merged

@@ -839,6 +839,17 @@ await page.selectOption("#tn-subject","cs");
   const physicsP3FM20Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
   check(await page.locator(".tn-result").count()===2&&physicsP3FM20Text.includes("9702/33/F/M/20 Q1")&&physicsP3FM20Text.includes("9702/33/F/M/20 Q2"),"Physics P3 F/M 2020 exposes both practical tasks of variant /33");
   check(physicsP3FM20Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m20_qp_33.pdf"),"Physics P3 F/M 2020 /33 opens its exact direct question paper");
+  
+  // 2019 F/M Physics P3: both practical tasks for component /33.
+  await page.selectOption("#tn-subject","physics");
+  await page.selectOption("#tn-paper","p3");
+  await page.selectOption("#tn-year","19");
+  await page.selectOption("#tn-session","m");
+  const physicsP3FM19Text=await page.locator("#tn-question-results").textContent();
+  const physicsP3FM19Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  check(await page.locator(".tn-result").count()===2&&physicsP3FM19Text.includes("9702/33/F/M/19 Q1")&&physicsP3FM19Text.includes("9702/33/F/M/19 Q2"),"Physics P3 F/M 2019 exposes both practical tasks of variant /33");
+  check(physicsP3FM19Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m19_qp_33.pdf"),"Physics P3 F/M 2019 /33 opens its exact direct question paper");
+
 
 
   // 2021 F/M Maths P1 and Mechanics P4: all catalogue-listed variants.
