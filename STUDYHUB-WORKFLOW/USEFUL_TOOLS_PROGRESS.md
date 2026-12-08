@@ -1526,3 +1526,30 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 - Next component: 9702/12/O/N/19, Paper 1, with exact QP/MS and Q1–Q40 endpoint verification.
 - Then O/N /13; complete P2, then P3.
 - Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
+
+
+## 46. Current checkpoint — 9 December 2026, seventh 2019 Physics component
+
+### Completed
+- Finished validation of the existing 9702/12/O/N/19 Paper 1 map on `topical/2019-9702-as`.
+- QP cover confirms 9702/12, October/November 2019, 40 MCQs, 40 marks, 18 printed pages plus two blank pages.
+- Matching published MS cover confirms 9702/12, October/November 2019, maximum 40, Published; answer table includes Q1–Q40.
+- All 40 MCQs map to AS Physics chapters 1–11. The exact chapter array is recorded in `question-vault/2019-2015-as-topical-expansion-tracker.md`.
+- Added component-specific regression assertions for exact QP URL, continuous Q1–Q40 sequence, nonempty chapter IDs and exact per-question chapter assignments.
+- Expanded browser acceptance from the single O/N /11 component to both /11 and /12: 80 results, both Q1/Q40 endpoints and both exact direct QP URLs.
+- Code commits: regression test `074d353ad248be147790bca3c925c73f3806d6fa`; browser acceptance `3608c8448f4189ea18745b610759493d174a1ce2`.
+- Working-branch totals remain **4,046 references** (Physics **2,543**, Maths 944, CS 559).
+
+### Physics progress
+- Inventory: 25 AS components across F/M, M/J and O/N.
+- Seven mapped: F/M P1 /12 (40), F/M P2 /22 (7), M/J P1 /11–/13 (120), O/N P1 /11–/12 (80).
+- O/N /12 was already present in the map and aggregate counts when this checkpoint was resumed; this section records completion of its dedicated endpoint/chapter-array regression and browser acceptance, not a second addition of its 40 records.
+
+### Validation / merge status
+- The branch has not yet been submitted as a PR. Run the full Useful Tools workflow and verify all jobs pass before opening/merging.
+- Do not treat cancelled or partial runs as successful.
+
+### Resume point
+- Next component: **9702/13/O/N/19, Paper 1**, with exact QP/MS and Q1–Q40 endpoint verification.
+- Exact QP and matching published MS covers have been independently checked; QP contains 40 MCQs and MS answer table covers Q1–Q40.
+- Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
