@@ -2036,7 +2036,7 @@ addChapterTopics("26","s","14","https://pastpapers.papacambridge.com/directories
 // 2026 May/June Physics Paper 2 — four released AS structured variants.
 // Per-question chapter tags follow printed papers and cross-checked topic breakdowns.
 addChapterTopics("26","s","21","https://dynamicpapers.com/wp-content/uploads/2026/11/9702%20Physics%20June%202026%20Question%20Paper%20%2021.pdf?dl=1",[
- [2],[6],[7],[9],[11]
+ [2,3],[6],[7],[9],[11]
 ]);
 addChapterTopics("26","s","22","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_22.pdf",[
  [1,2],[3,4,6],[7,8],[5,9],[9,10],[1,3,11]
@@ -2045,7 +2045,7 @@ addChapterTopics("26","s","23","https://pastpapers.papacambridge.com/directories
  [2,3],[6],[7,8],[9,10],[11]
 ]);
 addChapterTopics("26","s","24","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_24.pdf",[
- [2,3,5],[1,4,6],[7,8],[3,4],[9,10],[9],[11]
+ [1,2,3,5],[1,4,6],[7,8],[3,4],[9,10],[9],[11]
 ]);
 
 // 2026 May/June Physics Paper 3 — all seven released practical components.
