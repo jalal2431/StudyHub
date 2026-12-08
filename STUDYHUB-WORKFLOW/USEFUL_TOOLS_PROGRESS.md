@@ -1006,7 +1006,7 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 - No catalogue entries, question mappings, or source URLs were changed. This is a documentation-only consolidation.
 
 ### Next actions
-- Review and merge the documentation-only cross-year inventory PR after its branch/diff checks.
-- Then audit any remaining quality gaps in topical classification or the active UI; do not start A2 expansion.
+- Cross-year 9709/9702 inventory consolidation merged in PR #159 as `29c998c837115779f1ea9ca7f8c858bba675bc90`; audit file: `question-vault/2020-2026-9709-9702-as-external-inventory-audit.md`.
+- Next: audit remaining quality gaps in topical classification or the active UI; do not start A2 expansion.
 - Public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance remain unverified.
 - Recheck O/N 2026 after Cambridge releases the exact QP/MS files; do not create placeholders.
