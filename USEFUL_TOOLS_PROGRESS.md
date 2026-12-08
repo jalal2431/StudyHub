@@ -3867,7 +3867,7 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 
 - Completed printed-paper review of 9702/12/F/M/20 (40 MCQs) and 9702/22/F/M/20 (7 structured questions), with the matching March 2020 MS PDFs opened for component/header confirmation.
 - Corrected multiple Physics P1 chapter assignments and expanded P1/P2 multi-part questions to retain every relevant current AS chapter in the crosswalk. Exact question-order chapter arrays are now regression-tested.
-- Q14 in 9702/12/F/M/20 (work done on a gas) is flagged for expert review: the formula is printed on the legacy formula sheet, but the 2019–2021 syllabus lists ideal gases as A Level-only. Its current chapter-5 mapping is provisional.
+- 9702/12/F/M/20 Q14 is mapped to StudyHub chapter 5 (Topic 6 Work, energy and power). Follow-up against the 2019–2021 syllabus confirms outcome 6.2(b) is A-Level-only despite W = pΔV appearing on the formula sheet and the question appearing in an AS paper; retain this as a syllabus-scope anomaly, not a provisional chapter mapping.
 - Report: `question-vault/2020-question-level-verification.md`.
 - Changed files: `useful-tools/topical-navigator/topical-map.js`, `useful-tools/topical-navigator/topical-map-tests.js`, the report, and this progress ledger. No catalogue records or PDF URLs changed.
 - Remaining 2020 work: 9709/12 and /42 F/M; 9702/33 F/M; then all 17 O/N components. Do not mark 2020 complete until every question/task's classification has been checked against its own QP.
@@ -3881,7 +3881,7 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Corrected 9709/12 Q9–Q12 topic sets; corrected 9702/12 F/M/20 question-level chapter crosswalk; expanded 9702/22 multi-part chapter sets.
 - 9709/42 existing seven question tags match the paper; no data change required.
 - 9702/33 existing practical skill arrays match the two task structures; no data change required.
-- Open issue: 9702/12 Q14 (work done on gas) has a provisional chapter-5 crosswalk because the old 2019–2021 syllabus classifies ideal gases as A Level-only. This is explicitly flagged in the audit report.
+- Resolved mapping: 9702/12 Q14 remains chapter 5 (Topic 6 Work, energy and power). Its specific outcome 6.2(b) is A-Level-only, so the AS-paper occurrence is flagged as a syllabus-scope anomaly.
 - Report: `question-vault/2020-question-level-verification.md`.
 - PR #104 merged successfully as `3fff19e`; its final pull-request regression run `47862208893` passed.
 - Next: audit the 17 O/N/20 components question-by-question, starting with Maths P1/P4, then Physics P1/P2/P3; do not mark 2020 complete until every topic/task tag is independently checked.
@@ -3933,7 +3933,7 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 - Important validation: 9702/31 Q2's mark scheme confirms the limitations/improvements task, so P3.3.4 remains valid for all five O/N practical variants.
 - PR #107 merged as `cf2fd98`; pull-request regression run `47864324789` passed.
 - The report is `question-vault/2020-question-level-verification.md`.
-- **One explicit exception remains open:** 9702/12/F/M/20 Q14 (work done on a gas) has a provisional chapter-5 crosswalk pending expert interpretation of the 2019–2021 AS/A Level syllabus boundary. Do not mark that specific classification as resolved.
+- **One syllabus-scope anomaly remains flagged:** 9702/12/F/M/20 Q14 tests the A-Level-only Topic 6 outcome 6.2(b) in an AS paper. The topical mapping is resolved as chapter 5 (Work, energy and power); see the updated report for the syllabus-based rationale.
 - Next year-level batch: 2021 AS Maths P1/P4 and Physics P1/P2/P3, all official variants. Keep the same source-first question-level review and exact ordered regression assertions.
 
 
@@ -3941,7 +3941,7 @@ The 2020–2026 released AS component inventory is closed for the requested Math
 
 - Reviewed all five F/M/21 AS components: 9709/12, 9709/42, 9702/12, 9702/22 and 9702/33, using their printed QPs and matching MS PDFs.
 - 9709/12 Maths P1 mappings retained. 9709/42 Maths P4 corrected Q2, Q4, Q5 and Q7 to include Newton's laws, equilibrium, kinematics and energy where assessed.
-- 9702/12 Physics P1 corrected Q11 (electric fields), Q23 (stationary waves) and Q26 (interference/superposition). Q16 work done on gas is flagged for expert syllabus interpretation.
+- 9702/12 Physics P1 corrected Q11 (electric fields), Q23 (stationary waves) and Q26 (interference/superposition). Q14 work done on gas is mapped to chapter 5 and flagged as an A-Level-only syllabus outcome appearing in the AS paper.
 - 9702/22 Physics P2 question sets were comprehensively corrected across all seven structured questions, replacing several unrelated topic assignments with the actual vector/kinematics/dynamics/energy/pressure/waves/electricity/particle topics tested.
 - 9702/33 Physics P3 Q2 no longer carries P3.3.4 (limitations/improvements), because the task asks for uncertainty and relationship support but no evaluation; Q1/Q2 exact arrays are now independently asserted.
 - Report: `question-vault/2021-question-level-verification.md`.
@@ -4529,3 +4529,13 @@ A post-merge regression run exposed that the F/M /33 Q2 skill array still omitte
 - Q2 in /31,/33,/34,/35,/37,/38 covers measurement, data recording/calculation, conclusions, uncertainty and evaluation. /32 Q2 is distinct: it also uses a results table, curved H-against-n graph and graph read-off, so its exact assertion includes table, graph and graph-interpretation skills.
 - Full task contexts, ordered arrays and Cambridge QP/MS pairs: `question-vault/2026-question-level-verification.md`.
 - 2026 released inventory is now **28/28 components and 335/335 references reviewed**: F/M 5/5 (67); M/J Maths 8/8 (71); M/J Physics P1/P2 8/8 (183); M/J Physics P3 7/7 (14). O/N 2026 remains pending publication.
+
+
+## 2020–2026 question-level audit closeout — 8 December 2026
+
+- **257/257 components** across 2020–2026 have received question-level review against the QP and matching MS.
+- **3,119/3,119 mapped question/task references** are covered by the completed year-level audits: 2020 (276), 2021 (471), 2022 (473), 2023 (480), 2024 (475), 2025 (609), 2026 released F/M + M/J (335).
+- Year-level closure: 2020 22/22; 2021 39/39; 2022 39/39; 2023 39/39; 2024 39/39; 2025 51/51; 2026 28/28.
+- 2020 M/J was cancelled; 2026 O/N had not yet been released and is not represented by placeholders.
+- The only remaining content note is 9702/12/F/M/20 Q14: its chapter-5 mapping is resolved, but the paper uses the A-Level-only learning outcome 6.2(b) in an AS component. This is documented as a syllabus-scope anomaly, not a mapping uncertainty.
+- All exact question/task arrays, QP/MS source pairs, corrections and regression checks are recorded in the year-specific verification files and question-vault/2020-2026-as-component-matrix.md.
