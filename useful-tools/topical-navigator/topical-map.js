@@ -110,7 +110,7 @@ addChapterTopics("24","s","13","https://pastpapers.papacambridge.com/directories
 ]);
 function addTopics(subject,paperId,code,year,session,component,source,questions){
  questions.forEach(function(q){
-  records.push({subject:subject,paperId:paperId,code:code,year:year,session:session,component:component,question:String(q.question),chapterIds:[],topicIds:q.topicIds,mappingLevel:"topic",source:source});
+  records.push({subject:subject,paperId:paperId,code:code,year:year,session:session,component:component,question:String(q.question),chapterIds:[],topicIds:q.topicIds,mappingLevel:q.mappingLevel||"topic",legacyReason:q.legacyReason||null,source:source});
  });
 }
 // 2024 February/March Physics Paper 1 variant 12 — 40 MCQs; exact QP/MS covers verified.
