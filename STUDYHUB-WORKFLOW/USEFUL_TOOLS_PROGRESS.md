@@ -1011,3 +1011,26 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 - Next: audit remaining quality gaps in topical classification or the active UI; do not start A2 expansion.
 - Public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance remain unverified.
 - Recheck O/N 2026 after Cambridge releases the exact QP/MS files; do not create placeholders.
+
+
+## 26. Current checkpoint — 9 December 2026, AS topical bank expansion to 2015
+
+### Expansion plan and durable tracker
+- Started dedicated branch: `topical/2019-9709-9702-as` (based on main).
+- Added `question-vault/2019-2015-as-topical-expansion-tracker.md` as the authoritative component-by-component continuation register.
+- Target scope: 9709 Maths P1/P4 and 9702 Physics P1/P2/P3, descending by year from 2019 through 2015. Keep A2 and CS out of this expansion.
+- Catalogue manifests already contain 2019–2016 Maths/Physics sessions; no 2015 Maths/Physics manifest has yet been confirmed. The 2015 year therefore starts with source/inventory discovery, not guessed catalogue rows.
+- 2019 catalogue component candidates are recorded in the tracker, but each year's expected set must still be independently checked against Cambridge session evidence. Catalogue records are not by themselves proof of release or regional relevance.
+
+### First completed component on working branch
+- Mapped all 11 questions in 9709/11/M/J/19, Pure Mathematics 1.
+- Exact QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s19_qp_11.pdf`; matching MS cover independently confirms 9709/11, May/June 2019, maximum mark 75.
+- Question assignments reviewed from the printed QP and corroborated against the MS. Added topic-level metadata for all 11 questions; no question wording or paper content copied.
+- Added regression assertions for exact source URL and continuous Q1–Q11 coverage; extended exact-source enforcement to 2019 Maths P1/P4 records.
+- Working-branch expected totals after this first component: **3,689** topical references; Maths **834**, Physics **2,296**, CS **559**. These are branch totals, not yet merged mainline totals.
+- Regression CI still needs to run before calling the branch change validated or merging.
+
+### Resume point
+- First next component: 9709/12/M/J/19. Continue Maths P1 first, then Maths P4, then Physics P1/P2/P3, component by component.
+- Read tracker first in a new chat. Check branch/PR status and fetch current files before editing. Do not overwrite or duplicate completed 9709/11/M/J/19.
+- Update this file and the tracker after each completed component or meaningful batch. Keep the new-chat handover block synchronized.
