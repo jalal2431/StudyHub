@@ -217,7 +217,7 @@ addTopics("maths","p1","9709","25","w","12","https://pastpapers.papacambridge.co
  {question:4,topicIds:["9709-p1-1.7","9709-p1-1.8"]},
  {question:5,topicIds:["9709-p1-1.7","9709-p1-1.8"]},
  {question:6,topicIds:["9709-p1-1.5"]},
- {question:7,topicIds:["9709-p1-1.3"]},
+ {question:7,topicIds:[],legacyReason:"Three-dimensional vector methods are not part of the current 9709 AS P1 topic taxonomy.",mappingLevel:"legacy"},
  {question:8,topicIds:["9709-p1-1.6"]},
  {question:9,topicIds:["9709-p1-1.7","9709-p1-1.2"]},
  {question:10,topicIds:["9709-p1-1.3","9709-p1-1.4"]}
@@ -2665,6 +2665,22 @@ addTopics("maths","p1","9709","19","s","11","https://pastpapers.papacambridge.co
  {question:8,topicIds:["9709-p1-1.6"]},
  {question:9,topicIds:["9709-p1-1.2","9709-p1-1.5"]},
  {question:10,topicIds:["9709-p1-1.7","9709-p1-1.8"]},
+ {question:11,topicIds:["9709-p1-1.7","9709-p1-1.8"]}
+]);
+
+
+// 9709/12/M/J/19 — all eleven numbered questions reviewed against the QP and matching MS.
+addTopics("maths","p1","9709","19","s","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s19_qp_12.pdf",[
+ {question:1,topicIds:["9709-p1-1.6"]},
+ {question:2,topicIds:["9709-p1-1.3"]},
+ {question:3,topicIds:["9709-p1-1.7","9709-p1-1.8"]},
+ {question:4,topicIds:["9709-p1-1.5"]},
+ {question:5,topicIds:["9709-p1-1.4"]},
+ {question:6,topicIds:["9709-p1-1.5"]},
+ {question:7,topicIds:["9709-p1-1.2"]},
+ {question:8,topicIds:[],legacyReason:"Vector methods are explicitly outside the current 9709 AS P1 topic scope.",mappingLevel:"legacy"},
+ {question:9,topicIds:["9709-p1-1.3","9709-p1-1.7"]},
+ {question:10,topicIds:["9709-p1-1.6"]},
  {question:11,topicIds:["9709-p1-1.7","9709-p1-1.8"]}
 ]);
 
