@@ -68,3 +68,10 @@ This check includes February/March and May/June 2026 only. October/November 2026
 ## Result
 
 **The 2026 in-scope inventory reconciles: 28 expected components, 28 catalogue QP/MS pairs, 28 map groups and 335 references.** No catalogue or map-data change is required. The regression suite will explicitly assert the full component inventory and the seven-component June Physics P3 set.
+
+
+## February/March 2026 question-level review — 8 December 2026
+
+All five released F/M/26 AS components have now been reviewed at question/task level: 9709/12 P1, 9709/42 P4, 9702/12 P1, 9702/22 P2 and 9702/33 P3. Exact ordered regression assertions cover **67/67 references**. The review corrected Maths P1 Q3/Q7/Q11, Mechanics Q6, Physics P1 Q27/Q37 and Physics P2 Q4. Full rationale and arrays: [2026 question-level verification](2026-question-level-verification.md).
+
+The wider inventory remains 28 released components / 335 references: F/M 5/5 reviewed, M/J 23 pending question-level review, O/N pending release.

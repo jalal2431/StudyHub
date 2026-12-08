@@ -637,3 +637,10 @@ O/N 2025 progress is **16/23 components and 255 references** (Maths P1/P4 and Ph
 All seven available Physics P3 variants (/31,/33,/34,/35,/36,/37,/38) are reviewed at practical-task level: **14 tasks**. Exact ordered skill arrays and topic-level mapping assertions cover both tasks in every variant. Two genuine omissions were fixed: /33 Q2 and /34 Q2 now include evaluation skill `3.4`, explicitly assessed in their mark schemes' limitations/improvements parts. See `question-vault/2025-question-level-verification.md`.
 
 This closes O/N 2025 at **23/23 components and 269 references**. Combined 2025 question-level progress is now **51/51 components and 609/609 references**.
+
+
+## 2026 February/March question-level progress — 8 December 2026
+
+Completed the five released F/M/26 AS components (9709/12, 9709/42, 9702/12, 9702/22, 9702/33): **5/5 components and 67/67 references**. Corrections include Maths P1 Q3/Q7/Q11, Maths P4 Q6, Physics P1 Q27/Q37 and Physics P2 Q4. Exact ordered assertions now cover every question/task. See `question-vault/2026-question-level-verification.md`.
+
+The 2026 inventory remains 28 released components / 335 references: F/M 5/5 reviewed; M/J 23 components / 268 references pending; O/N 2026 remains pending publication.
