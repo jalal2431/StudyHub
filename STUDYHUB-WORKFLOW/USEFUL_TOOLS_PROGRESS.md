@@ -4,7 +4,7 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `af96dcf570a20f7ce9eaee2a7269656558bcfa8a`
+**Current main code checkpoint:** `cbe86277d870b8813b902865d552b3e4e8f88e21`
 
 > This document is the authoritative continuation checkpoint for the **Useful Tools** project. It incorporates the user's supplied “Useful Tools — complete development plan” and the accompanying agreement to develop the tools in sequence, publish each completed milestone to `main`, and keep this progress document updated. It supersedes the mistaken CS-focused direction in the previous continuation.
 
@@ -1614,6 +1614,29 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 
 
 
+
+
+## 58. Current checkpoint — 9 December 2026, PR #168 merged; sixteenth 2019 Physics component
+
+### PR #168 merged
+- PR #168 (9702/33/F/M/19) passed full Useful Tools workflow **#48191201912** (run 817): all data regressions, syntax checks, and Workload Manager, Topical Navigator and Study Timer browser acceptance suites passed.
+- PR #168 was squash-merged into `main` as `cbe86277d870b8813b902865d552b3e4e8f88e21`.
+
+### Completed — 9702/31/M/J/19
+- Exact Cambridge QP/MS pair verified: QP cover identifies Physics 9702/31, Paper 3 Advanced Practical Skills, May/June 2019; two practical questions, 40 marks, 11 printed pages plus one blank page. Matching MS is Published, maximum 40, seven printed pages.
+- Direct QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_qp_31.pdf`; direct MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_ms_31.pdf`.
+- On branch `topical/2019-mj-p3-v2`, added both task references using the established P3 practical-skills taxonomy.
+- Q1 metre-rule equilibrium with spring and mass hanger, repeated readings, graph and derived mass; Q2 upthrust on floating lids, dimensions/volume, uncertainty, coin loading, relationship testing, limitations and improvements.
+- Added exact-source, sequential Q1–Q2 and exact skill-array regression assertions; browser acceptance verifies both tasks and the exact direct QP link.
+- Current branch totals after /31 addition: **4,131 references** (Physics **2,628**, Maths **944**, CS **559**). 2019 Physics progress: **16 of 25 components mapped; 9 remain**.
+
+### Validation / merge status
+- This /31 change is not yet PR-tested. Run the full Useful Tools workflow on the final branch head before opening/merging.
+- Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
+
+### Resume point
+- Next component: **9702/32/M/J/19**, Paper 3 Advanced Practical Skills. Verify its exact QP/MS pair and two task endpoints before mapping.
+- Then complete M/J P3 /33–/35 and O/N P3 /31 and /33–/36. Preserve exact variants and AS-only scope.
 
 ## 57. Current checkpoint — 9 December 2026, PR #168 regression-order fix
 
