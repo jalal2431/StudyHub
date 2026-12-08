@@ -2739,4 +2739,35 @@ const fm26PhysicsP3ExactRows=map.filter(r=>r.subject==="physics"&&r.paperId==="p
 assert.deepEqual(fm26PhysicsP3ExactRows.map(r=>r.topicIds),[fm26PhysicsP3Q1,fm26PhysicsP3Q2],"9702/33/F/M/26 exact practical-skill assignments match QP/MS");
 assert.ok(fm26PhysicsP3ExactRows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m26_qp_33.pdf"),"9702/33/F/M/26 uses topic-level mapping and exact direct QP source");
 
+
+/* May/June 2026 Maths P1: exact ordered topic assignments for all four variants. */
+const mj26MathsP1Expected={
+ "11":[["1.6"],["1.6"],["1.2"],["1.5"],["1.7"],["1.6"],["1.4"],["1.8"],["1.1","1.2"],["1.7","1.8"],["1.3"]],
+ "12":[["1.1"],["1.2"],["1.3"],["1.6"],["1.7","1.8"],["1.5"],["1.6"],["1.3"],["1.7","1.8"],["1.1","1.2"]],
+ "13":[["1.1"],["1.1"],["1.5"],["1.7"],["1.6"],["1.2","1.7"],["1.4"],["1.8"],["1.7"],["1.6"],["1.3"]],
+ "15":[["1.1"],["1.7"],["1.6"],["1.2","1.7"],["1.1"],["1.3"],["1.5"],["1.4","1.5"],["1.2","1.7"],["1.8"],["1.3","1.4"],["1.6"]]
+};
+for(const [component,expected] of Object.entries(mj26MathsP1Expected)){
+ const rows=map.filter(r=>r.subject==="maths"&&r.paperId==="p1"&&r.code==="9709"&&r.year==="26"&&r.session==="s"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,expected.length,"9709/"+component+"/M/J/26 P1 has every question mapped");
+ assert.deepEqual(rows.map(r=>Number(r.question)),Array.from({length:expected.length},(_,i)=>i+1),"9709/"+component+"/M/J/26 P1 question numbering is complete");
+ assert.deepEqual(rows.map(r=>r.topicIds.map(id=>id.split("-").slice(-1)[0])),expected,"9709/"+component+"/M/J/26 P1 exact topic assignments match reviewed QP/MS");
+ assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_qp_"+component+".pdf"),"9709/"+component+"/M/J/26 P1 uses topic-level mapping and exact direct QP source");
+}
+
+/* May/June 2026 Maths P4: exact ordered Mechanics topic assignments. */
+const mj26MathsP4Expected={
+ "41":[["4.1"],["4.5"],["4.2"],["4.4"],["4.1","4.4"],["4.3"]],
+ "42":[["4.5"],["4.3"],["4.4"],["4.4","4.5"],["4.2"],["4.4"],["4.2"]],
+ "43":[["4.2"],["4.2"],["4.4"],["4.2"],["4.4","4.5"],["4.1"],["4.3","4.4"]],
+ "45":[["4.2"],["4.4"],["4.1"],["4.5"],["4.2"],["4.1","4.2","4.3","4.4","4.5"],["4.2"]]
+};
+for(const [component,expected] of Object.entries(mj26MathsP4Expected)){
+ const rows=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.code==="9709"&&r.year==="26"&&r.session==="s"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,expected.length,"9709/"+component+"/M/J/26 P4 has every question mapped");
+ assert.deepEqual(rows.map(r=>Number(r.question)),Array.from({length:expected.length},(_,i)=>i+1),"9709/"+component+"/M/J/26 P4 question numbering is complete");
+ assert.deepEqual(rows.map(r=>r.topicIds.map(id=>id.split("-").slice(-1)[0])),expected,"9709/"+component+"/M/J/26 P4 exact topic assignments match reviewed QP/MS");
+ assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_qp_"+component+".pdf"),"9709/"+component+"/M/J/26 P4 uses topic-level mapping and exact direct QP source");
+}
+
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");

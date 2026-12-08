@@ -644,3 +644,10 @@ This closes O/N 2025 at **23/23 components and 269 references**. Combined 2025 q
 Completed the five released F/M/26 AS components (9709/12, 9709/42, 9702/12, 9702/22, 9702/33): **5/5 components and 67/67 references**. Corrections include Maths P1 Q3/Q7/Q11, Maths P4 Q6, Physics P1 Q27/Q37 and Physics P2 Q4. Exact ordered assertions now cover every question/task. See `question-vault/2026-question-level-verification.md`.
 
 The 2026 inventory remains 28 released components / 335 references: F/M 5/5 reviewed; M/J 23 components / 268 references pending; O/N 2026 remains pending publication.
+
+
+## 2026 May/June Maths question-level progress — 8 December 2026
+
+Completed all eight M/J/26 AS Maths components: P1 /11,/12,/13,/15 and P4 /41,/42,/43,/45 = **71/71 questions**. Corrected missing P1 cross-topic coverage in /11 Q9/Q10, /12 Q5/Q9/Q10, /13 Q6 and /15 Q4/Q6/Q8/Q9/Q11. P4 question mappings were reviewed and retained. See `question-vault/2026-question-level-verification.md`.
+
+2026 progress: F/M 5/5 components (67 refs) plus M/J Maths 8/8 (71 refs) = **13/28 components and 138/335 references**. The remaining 15 M/J Physics components account for 197 references; O/N 2026 is pending release.

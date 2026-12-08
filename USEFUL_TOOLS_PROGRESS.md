@@ -4497,3 +4497,13 @@ A post-merge regression run exposed that the F/M /33 Q2 skill array still omitte
 - Exact ordered regression assertions now cover all five components, sequential question/task numbering, mapping levels and exact direct QP sources.
 - Full arrays, rationale and Cambridge QP/MS pairs: `question-vault/2026-question-level-verification.md`.
 - 2026 inventory status: F/M 5/5 (67 references) reviewed; M/J 23 components / 268 references pending question-level review; O/N pending release. Overall inventory: 28 components / 335 references.
+
+
+## M/J 2026 AS Maths question-level review — 8 December 2026
+
+- Completed all four M/J/26 Maths P1 variants (/11,/12,/13,/15) and all four Mechanics P4 variants (/41,/42,/43,/45): **8/8 components and 71/71 questions**.
+- Added exact ordered topic-array regression assertions for every question, complete sequential numbering, topic-level mapping and exact direct QP sources.
+- Corrected P1 cross-topic coverage: /11 Q9 quadratics+functions and Q10 differentiation+integration; /12 Q5/Q9 differentiation+integration and Q10 quadratics+functions; /13 Q6 functions+differentiation; /15 Q4 functions+differentiation, Q6 coordinate geometry, Q8 circular measure+trigonometry, Q9 functions+differentiation, Q11 coordinate geometry+circular measure.
+- P4 mappings were reviewed and retained. Notably /43 Q7 covers Newton's laws and momentum in separate parts; /45 Q6 legitimately spans all five Mechanics topics.
+- Full arrays and Cambridge QP/MS pairs: `question-vault/2026-question-level-verification.md`.
+- 2026 progress: F/M 5/5 (67 refs) plus M/J Maths 8/8 (71 refs) = **13/28 components and 138/335 references**. Remaining M/J Physics 15 components / 197 references; O/N pending release.
