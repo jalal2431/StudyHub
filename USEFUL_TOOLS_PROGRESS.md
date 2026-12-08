@@ -4427,3 +4427,12 @@ A post-merge regression run exposed that the F/M /33 Q2 skill array still omitte
 - Added exact ordered assertions for all 68 additional references, including sequential question/task numbering, mapping level and direct QP source.
 - 2025 M/J is now **23/23 components and 273/273 references**. F/M remains 5/5 components and 67 references. Combined 2025 question-level progress is **28/51 components and 340/609 references**; O/N remains pending.
 - Detailed QP/MS links and final mappings: `question-vault/2025-question-level-verification.md`.
+
+
+## O/N 2025 Maths P1 — completed 8 December 2026
+
+- Reviewed all four O/N/25 Maths P1 variants: 9709/11 (11), /12 (10), /13 (11), /15 (11) = **43/43 questions**.
+- Corrected 9709/11 Q11 to include integration 1.8 alongside differentiation 1.7; the question gives the derivative and requires the curve equation through a point, and the MS integrates the derivative.
+- Added exact ordered topic-array regression assertions for all 43 questions, sequential numbering, topic-level mapping and direct QP source.
+- Cambridge QP/MS links and final arrays: `question-vault/2025-question-level-verification.md`.
+- 2025 progress: F/M 5/5 (67 references), M/J 23/23 (273 references), O/N Maths P1 4/23 (43 references). Combined **32/51 components and 383/609 references**. Remaining O/N Maths P4 and Physics P1/P2/P3 are pending.
