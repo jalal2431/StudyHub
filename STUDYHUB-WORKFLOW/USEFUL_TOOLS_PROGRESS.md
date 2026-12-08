@@ -1612,6 +1612,29 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 
 
 
+
+## 55. Current checkpoint — 9 December 2026, PR #166 merged; fourteenth 2019 Physics component
+
+### PR #166 merged
+- PR #166 (9702/22/O/N/19) passed full Useful Tools workflow **#48190153404** (run 812): all data regressions, syntax checks, and Workload Manager, Topical Navigator and Study Timer browser acceptance suites passed.
+- PR #166 was squash-merged into `main` as `04d40de2bc4c7784d9fd2261475067725fe1140f`.
+
+### Completed — 9702/23/O/N/19
+- On branch `topical/2019-9702-on-p2-v3`, added all seven 9702/23/O/N/19 Physics Paper 2 questions.
+- Exact Cambridge QP/MS pair verified: QP cover identifies 9702/23, Paper 2 AS structured, October/November 2019, seven questions, 60 marks, 17 printed pages plus three blank pages; matching MS is Published, maximum 60, 10 printed pages.
+- Direct QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w19_qp_23.pdf`; direct MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w19_ms_23.pdf`.
+- Chapter assignments reviewed question-by-question: Q1 [1,4]; Q2 [2,3,5]; Q3 [2,3,9]; Q4 [3,5,6]; Q5 [7,8]; Q6 [9,10]; Q7 [9,11].
+- Added exact-source, continuous Q1–Q7 and exact chapter-array regression assertions; browser acceptance now verifies all 21 O/N P2 questions across /21, /22 and /23 and all three direct QP links.
+- Current branch totals after /23 addition: **4,127 references** (Physics **2,624**, Maths **944**, CS **559**). 2019 Physics progress: **14 of 25 components mapped; 11 remain**.
+
+### Validation / merge status
+- This /23 change is not yet PR-tested. Run the full Useful Tools workflow on the final branch head before opening/merging.
+- Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
+
+### Resume point
+- 2019 Physics Paper 2 is now complete across F/M, M/J and O/N variants. Next: **9702/31/F/M/19**, Paper 3 practical component. Verify the exact QP/MS pair and practical task endpoints before mapping.
+- Continue remaining 2019 P3 components, preserving exact variants and AS-only scope.
+
 ## 54. Current checkpoint — 9 December 2026, PR #165 merged; thirteenth 2019 Physics component
 
 ### PR #165 merged

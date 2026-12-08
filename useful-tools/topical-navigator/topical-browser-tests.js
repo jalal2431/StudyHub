@@ -1102,7 +1102,7 @@ await page.selectOption("#tn-subject","cs");
   check(await page.locator(".tn-result").count()===120&&["9702/11/O/N/19 Q1","9702/11/O/N/19 Q40","9702/12/O/N/19 Q1","9702/12/O/N/19 Q40","9702/13/O/N/19 Q1","9702/13/O/N/19 Q40"].every(code=>on19PhysicsP1Text.includes(code)),"Physics P1 O/N 2019 exposes all 120 MCQs across variants /11, /12 and /13");
   check(["9702_w19_qp_11.pdf","9702_w19_qp_12.pdf","9702_w19_qp_13.pdf"].every(file=>on19PhysicsP1Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/"+file)),"Physics P1 O/N 2019 /11, /12 and /13 open their exact direct question papers");
 
-  // 2019 O/N Physics P2 /21 and /22: all fourteen structured questions.
+  // 2019 O/N Physics P2 /21, /22 and /23: all twenty-one structured questions.
   await page.selectOption("#tn-subject","physics");
   await page.selectOption("#tn-paper","p2");
   await page.selectOption("#tn-year","19");
@@ -1110,8 +1110,8 @@ await page.selectOption("#tn-subject","cs");
   await page.selectOption("#tn-chapter","all");
   const on19PhysicsP2Text=await page.locator("#tn-question-results").textContent();
   const on19PhysicsP2Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
-  check(await page.locator(".tn-result").count()===14&&["9702/21/O/N/19 Q1","9702/21/O/N/19 Q7","9702/22/O/N/19 Q1","9702/22/O/N/19 Q7"].every(code=>on19PhysicsP2Text.includes(code)),"Physics P2 O/N 2019 exposes all fourteen structured questions across /21 and /22");
-  check(["9702_w19_qp_21.pdf","9702_w19_qp_22.pdf"].every(file=>on19PhysicsP2Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/"+file)),"Physics P2 O/N 2019 /21 and /22 open their exact direct question papers");
+  check(await page.locator(".tn-result").count()===21&&["9702/21/O/N/19 Q1","9702/21/O/N/19 Q7","9702/22/O/N/19 Q1","9702/22/O/N/19 Q7","9702/23/O/N/19 Q1","9702/23/O/N/19 Q7"].every(code=>on19PhysicsP2Text.includes(code)),"Physics P2 O/N 2019 exposes all twenty-one structured questions across /21, /22 and /23");
+  check(["9702_w19_qp_21.pdf","9702_w19_qp_22.pdf","9702_w19_qp_23.pdf"].every(file=>on19PhysicsP2Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/"+file)),"Physics P2 O/N 2019 /21, /22 and /23 open their exact direct question papers");
 
   // February/March 2026 AS gap closure: all five released P1/P2/P3 components.
   await page.selectOption("#tn-subject","maths");
