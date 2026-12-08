@@ -27,8 +27,12 @@ for(const rec of map){
  assert.ok(subject[rec.subject],"mapped subject exists");
  const paper=(rec.code==="9608"?(subject[rec.subject].legacyPapers||[]):subject[rec.subject].papers).find(p=>p.id===rec.paperId);
  assert.ok(paper,"mapped syllabus paper exists");
- assert.ok(["chapter","topic"].includes(rec.mappingLevel),"mapping granularity is explicit");
- if(rec.mappingLevel==="topic"){
+ assert.ok(["chapter","topic","legacy"].includes(rec.mappingLevel),"mapping granularity is explicit");
+ if(rec.mappingLevel==="legacy"){
+  assert.ok(rec.legacyReason&&rec.legacyReason.length>0,"legacy/out-of-syllabus mapping explains why it is not assigned to current topics");
+  assert.deepEqual(rec.topicIds,[],"legacy mapping is not falsely assigned to a current syllabus topic");
+  assert.deepEqual(rec.chapterIds,[],"legacy mapping is not falsely assigned to a current syllabus chapter");
+ }else if(rec.mappingLevel==="topic"){
   assert.ok(rec.topicIds.length>0,"topic-level map has topic IDs");
   rec.topicIds.forEach(id=>assert.ok(paper.chapters.some(ch=>ch.topics.some(t=>t.id===id)),"topic ID belongs to mapped paper"));
  }else{
@@ -52,7 +56,7 @@ for(const rec of map){
  }
 }
 assert.deepEqual(missingPapers,[],"all mapped paper variants exist in the paper catalogue: "+missingPapers.join(", "));
-assert.equal(map.length,3689,"question map includes the first verified 2019 Maths P1 component plus five released February/March 2026 AS components");
+assert.equal(map.length,3700,"question map includes two verified 2019 Maths P1 components plus five released February/March 2026 AS components");
 /* Current-syllabus AS Computer Science: all catalogue-listed 9618 P1/P2 variants from 2021–2026. */
 const currentCSAS=map.filter(r=>r.subject==="cs"&&r.code==="9618"&&["p1","p2"].includes(r.paperId)&&Number(r.year)>=21&&Number(r.year)<=26);
 const currentCSComponents=new Set(currentCSAS.map(r=>[r.year,r.session,r.component].join("/")));
@@ -67,6 +71,15 @@ const mathsMJ19P1V11=map.filter(r=>r.subject==="maths"&&r.code==="9709"&&r.paper
 assert.equal(mathsMJ19P1V11.length,11,"9709/11/M/J/19 has all eleven questions mapped");
 assert.deepEqual(mathsMJ19P1V11.map(r=>Number(r.question)).sort((a,b)=>a-b),Array.from({length:11},(_,i)=>i+1),"9709/11/M/J/19 maps every numbered question continuously through Q11");
 assert.ok(mathsMJ19P1V11.every(r=>r.mappingLevel==="topic"&&r.topicIds.length>0&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s19_qp_11.pdf"),"9709/11/M/J/19 uses syllabus topic tags and exact catalogue QP URL");
+
+
+const mathsMJ19P1V11Legacy=map.find(r=>r.subject==="maths"&&r.code==="9709"&&r.year==="19"&&r.session==="s"&&r.component==="11"&&r.question==="7");
+assert.ok(mathsMJ19P1V11Legacy&&mathsMJ19P1V11Legacy.mappingLevel==="legacy"&&mathsMJ19P1V11Legacy.legacyReason,"9709/11/M/J/19 Q7 vectors are explicitly retained as legacy/off-syllabus rather than misclassified");
+const mathsMJ19P1V12=map.filter(r=>r.subject==="maths"&&r.code==="9709"&&r.paperId==="p1"&&r.year==="19"&&r.session==="s"&&r.component==="12");
+assert.equal(mathsMJ19P1V12.length,11,"9709/12/M/J/19 has all eleven numbered questions represented");
+assert.deepEqual(mathsMJ19P1V12.map(r=>Number(r.question)).sort((a,b)=>a-b),Array.from({length:11},(_,i)=>i+1),"9709/12/M/J/19 has a continuous Q1–Q11 sequence");
+assert.ok(mathsMJ19P1V12.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s19_qp_12.pdf"),"9709/12/M/J/19 uses the exact catalogue QP URL");
+assert.ok(mathsMJ19P1V12.find(r=>r.question==="8").mappingLevel==="legacy"&&mathsMJ19P1V12.find(r=>r.question==="8").legacyReason,"9709/12/M/J/19 Q8 vector methods are marked legacy/off-syllabus");
 
 const currentCSEndpoints={
  "21/s/11":8,"21/s/12":8,"21/s/13":8,"21/s/21":7,"21/s/22":8,"21/s/23":7,
@@ -95,7 +108,7 @@ assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p3").every(r=>r.mapp
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"Maths P1 topic-level mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"CS P1 topic-level mappings are present");
 const countsBySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
-assert.deepEqual(countsBySubject,{physics:2296,maths:834,cs:559},"subject totals include 2019 Maths P1 /11 and five February/March 2026 AS Maths and Physics components");
+assert.deepEqual(countsBySubject,{physics:2296,maths:845,cs:559},"subject totals include two 2019 Maths P1 components and five February/March 2026 AS Maths and Physics components");
 assert.ok(map.some(r=>r.subject==="maths"&&r.year==="23"&&r.component==="12"),"Maths 2023 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.year==="23"&&r.component==="12"),"CS 2023 Paper 12 topic mappings are present");
 const mj22Counts={"11":6,"12":9,"13":8,"21":8,"22":8,"23":9};
