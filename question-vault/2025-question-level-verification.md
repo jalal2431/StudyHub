@@ -611,3 +611,34 @@ Exact regression assertions now cover all 160 questions, complete sequential num
 - [9702/14 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_14.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_14.pdf)
 
 O/N 2025 question-level progress is now **12/23 components and 231 references**: Maths P1 (4/4, 43), Maths P4 (4/4, 28) and Physics P1 (4/4, 160). Physics P2/P3 remain pending.
+
+
+## October/November 2025 Physics P2 — completed 4/4 variants
+
+All four O/N/25 Physics Paper 2 variants were checked against their exact Cambridge QP and matching published MS: 9702/21, /22, /23 and /24. Each contains six structured questions, for **24/24 questions**.
+
+### Final ordered chapter assignments
+
+| Component | Ordered question-to-chapter assignments |
+|---|---|
+| 9702/21 | Q1 2+5; Q2 1+3+4; Q3 6+9; Q4 7+8; Q5 10; Q6 11 |
+| 9702/22 | Q1 1+3+4; Q2 3+4; Q3 4+6; Q4 8; Q5 10; Q6 11 |
+| 9702/23 | Q1 2+5; Q2 1+3+4; Q3 6+9; Q4 7+8; Q5 10; Q6 11 |
+| 9702/24 | Q1 2+3; Q2 4; Q3 5+6; Q4 7+8; Q5 1+9; Q6 11 |
+
+### Classification notes
+
+- **/21 and /23:** Q1 covers rocket kinematics and energy/power (2+5); Q2 covers pressure, forces and terminal motion (1+3+4); Q3 combines deformation of a wire with resistance/resistivity (6+9); Q4 covers diffraction and polarisation (7+8); Q5 covers Kirchhoff/circuit and thermistor work (10); Q6 covers particle physics (11).
+- **/22:** Q1 combines physical quantities, motion/forces and upthrust (1+3+4); Q2 covers resultant forces and moments (3+4); Q3 covers pulley forces and spring deformation (4+6); Q4 is superposition/interference (8); Q5 is an LDR circuit (10); Q6 is particle physics (11).
+- **/24:** Q1 is projectile motion and force (2+3); Q2 is torque and centre of gravity (4); Q3 combines energy and elastic deformation (5+6); Q4 covers wave behaviour and superposition (7+8); Q5 combines measurement uncertainty and resistance/resistivity (1+9); Q6 covers alpha-particle scattering (11).
+
+No chapter-map changes were needed in this batch. Exact ordered chapter-array assertions now cover all 24 questions, complete sequential numbering, chapter-level mapping and exact direct QP source for each variant.
+
+### Cambridge QP/MS source pairs
+
+- [9702/21 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_21.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_21.pdf)
+- [9702/22 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_22.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_22.pdf)
+- [9702/23 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_23.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_23.pdf)
+- [9702/24 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_24.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_ms_24.pdf)
+
+O/N 2025 question-level progress is now **16/23 components and 255 references**: Maths P1 (4/4, 43), Maths P4 (4/4, 28), Physics P1 (4/4, 160) and Physics P2 (4/4, 24). Physics P3 remains pending.
