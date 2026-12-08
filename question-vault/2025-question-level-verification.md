@@ -463,7 +463,7 @@ Final Q2 skills:
 
 ### M/J 2025 closure
 
-All 23 M/J 2025 components are now reviewed: Maths P1/P4 (70 questions), Physics P1 (160 MCQs), Physics P2 (29 structured questions) and Physics P3 (14 practical tasks). M/J is **23/23 components and 273/273 references**. Together with F/M 2025 (5 components, 67 references), O/N 2025 Maths P1 is now 4/23 components and 43 references. Overall 2025 progress is **32/51 components and 383/609 references**; the remaining O/N Maths P4 and Physics P1/P2/P3 components are pending.
+All 23 M/J 2025 components are now reviewed: Maths P1/P4 (70 questions), Physics P1 (160 MCQs), Physics P2 (29 structured questions) and Physics P3 (14 practical tasks). M/J is **23/23 components and 273/273 references**. Together with F/M 2025 (5 components, 67 references), O/N 2025 Maths P1 is 4/23 components and 43 references, and O/N Maths P4 is now also complete at 4/23 components and 28 references. Overall 2025 progress is **36/51 components and 411/609 references**; O/N Physics P1/P2/P3 remain pending.
 
 
 ## Regression follow-up — F/M 2025 Physics P3 /33 Q2
@@ -553,3 +553,29 @@ All four released October/November 2025 Pure Mathematics 1 variants were checked
 - [9709/15 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_15.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_ms_15.pdf)
 
 Exact ordered assertions cover all 43 questions, complete sequential numbering, topic-level mapping and exact direct QP sources. O/N 2025 progress is **4/23 components and 43 references**; remaining O/N components are Maths P4 and Physics P1/P2/P3.
+
+
+## O/N 2025 Mathematics P4 — completed 4/4 variants
+
+All four released October/November 2025 Mechanics variants were checked against their Cambridge QPs and published MS: 9709/41 (8 questions), /42 (7), /43 (7) and /45 (6), covering **28 questions**.
+
+### Final ordered topic assignments
+
+- **9709/41:** Q1 4.4+4.5; Q2 4.3+4.5; Q3 4.1; Q4 4.5; Q5 4.1; Q6 4.2+4.3; Q7 4.2; Q8 4.1+4.4.
+- **9709/42:** Q1 4.2; Q2 4.4; Q3 4.2+4.4+4.5; Q4 4.2+4.3; Q5 4.1+4.2+4.4+4.5; Q6 4.2; Q7 4.1+4.4.
+- **9709/43:** Q1 4.2; Q2 4.4+4.5; Q3 4.1+4.5; Q4 4.2; Q5 4.2+4.4; Q6 4.3; Q7 4.1.
+- **9709/45:** Q1 4.1; Q2 4.2; Q3 4.4+4.5; Q4 4.2; Q5 4.1+4.4; Q6 4.3+4.5.
+
+### Mapping corrections
+
+- **9709/42 Q3:** added kinematics (4.2) for the initial uniform-acceleration/time calculation. Retained Newton's laws (4.4) for the mark scheme's limited alternative method and work-energy/power (4.5) for the instructed energy-method section.
+- **9709/42 Q5:** expanded to include kinematics (4.2) and Newton's laws (4.4), alongside force resolution (4.1) and the accepted work-energy alternative (4.5). The published MS shows the standard N2L-plus-SUVAT route and a separate energy-method alternative.
+
+### Cambridge QP/MS source pairs
+
+- [9709/41 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_41.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_ms_41.pdf)
+- [9709/42 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_42.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_ms_42.pdf)
+- [9709/43 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_43.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_ms_43.pdf)
+- [9709/45 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_45.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_ms_45.pdf)
+
+Exact regression assertions cover all 28 questions, complete sequential numbering, topic-level mapping and direct QP source. O/N 2025 progress is now **8/23 components and 71 references**; O/N Physics P1/P2/P3 remain pending.

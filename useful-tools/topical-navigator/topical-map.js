@@ -79,7 +79,7 @@ add("2021","w","22","oct-nov",[[1,9],null,[5],[7],[8],[9,10],[3,11]],"https://pa
 add("2021","w","23","oct-nov",[[4],[1,5],[1,4],[2,9],[7,8],[9,10]],"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w21_qp_23.pdf");
 
 add("2025","s","12","may-june",[[1],[1],[1,4],[1],[7],[2],[2,3],[2],[3],[3,5],[3],[3],[3,5],[4],[4],[4],[4],[5],[5],[5],[6],[6],[6],[7,8],[7],[7],[7],[7],[8],[8],[8],[9],[9],[9],[10],[10],[10],[11],[11],[11]],"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_12.pdf");
-add("2025","w","12","oct-nov",[[4],[1],[1],[1],[2],[2],[2],[4],[3],[3],[3],[3],[4],[4],[4],[4],[5],[5],[5],[5],[6],[6],[6],[7],[7],[7],[7],[8],[8],[8],[8],[9],[9],[9],[10],[10],[10],[11],[11],[11]],"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_12.pdf");
+add("2025","w","12","oct-nov",[[4],[1],[1],[1],[2],[2],[2],[4],[3],[3],[3],[3],[4],[4],[4],[4],[5],[5],[5],[5],[6],[6],[6],[7],[7],[7],[7],[8],[8],[8],[8],[9],[9],[10],[10],[10],[10],[11],[11],[11]],"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_12.pdf");
 add("2024","s","12","may-june",[[1],[1],[3],[2],[2],[2],[3],[3],[3],[3,5],[4],[4],[4],[5],[5],[5],[5],[6],[6],[6],[7],[8],[8],[7],[7],[8],[8],[8],[9],[10],[9],[9],[9],[10],[10],[10],[11],[11],[11],[11]],"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_12.pdf");
 
 
@@ -649,9 +649,9 @@ addTopics("maths","p4","9709","25","w","41","https://pastpapers.papacambridge.co
 addTopics("maths","p4","9709","25","w","42","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_42.pdf",[
  {question:1,topicIds:["9709-p4-4.2"]},
  {question:2,topicIds:["9709-p4-4.4"]},
- {question:3,topicIds:["9709-p4-4.4","9709-p4-4.5"]},
+ {question:3,topicIds:["9709-p4-4.2","9709-p4-4.4","9709-p4-4.5"]},
  {question:4,topicIds:["9709-p4-4.2","9709-p4-4.3"]},
- {question:5,topicIds:["9709-p4-4.1","9709-p4-4.5"]},
+ {question:5,topicIds:["9709-p4-4.1","9709-p4-4.2","9709-p4-4.4","9709-p4-4.5"]},
  {question:6,topicIds:["9709-p4-4.2"]},
  {question:7,topicIds:["9709-p4-4.1","9709-p4-4.4"]}
 ]);

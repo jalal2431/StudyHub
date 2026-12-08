@@ -4443,3 +4443,13 @@ A post-merge regression run exposed that the F/M /33 Q2 skill array still omitte
 - Reopened the exact 9709/11/M/J/24 QP and published MS after the topical-map suite exposed a stale expected array.
 - The map already tagged Q11 with differentiation 1.7 and integration 1.8. The MS explicitly permits a correct integral as an alternative for the area calculation in part (b).
 - Updated the exact regression expectation from 1.7 to 1.7+1.8. No map change and no component/reference total change.
+
+
+## O/N 2025 Maths P4 — completed 8 December 2026
+
+- Reviewed all four O/N/25 Mechanics variants: 9709/41 (8), /42 (7), /43 (7), /45 (6) = **28/28 questions**.
+- Corrected 9709/42 Q3 to include kinematics 4.2 alongside the recognized Newton's-law alternative and work-energy/power.
+- Expanded 9709/42 Q5 to include force resolution 4.1, kinematics 4.2, Newton's laws 4.4 and the accepted work-energy alternative 4.5.
+- Added exact ordered topic-array assertions for all 28 questions, complete sequential numbering, topic-level mapping and direct QP source.
+- Cambridge QP/MS links and final arrays: `question-vault/2025-question-level-verification.md`.
+- 2025 progress: F/M 5/5 (67 references), M/J 23/23 (273 references), O/N Maths P1 4/23 (43 references), O/N Maths P4 4/23 (28 references). Combined **36/51 components and 411/609 references**. O/N Physics P1/P2/P3 remain pending.

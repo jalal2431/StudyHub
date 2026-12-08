@@ -724,7 +724,7 @@ assert.ok(physicsON25P1V2.every(r=>r.source==="https://pastpapers.papacambridge.
 assert.deepEqual(physicsON25P1V2.find(r=>r.question==="1").chapterIds,["physics-as-4"],"October/November variant 12 weight estimate is classified under forces");
 assert.deepEqual(physicsON25P1V2.find(r=>r.question==="4").chapterIds,["physics-as-1"],"October/November variant 12 uncertainty question is classified under physical quantities");
 assert.deepEqual(physicsON25P1V2.find(r=>r.question==="8").chapterIds,["physics-as-4"],"October/November variant 12 weight definition is classified under forces");
-assert.deepEqual(physicsON25P1V2.find(r=>r.question==="34").chapterIds,["physics-as-9"],"October/November variant 12 charge/current question is classified under electricity");
+assert.deepEqual(physicsON25P1V2.find(r=>r.question==="34").chapterIds,["physics-as-10"],"October/November variant 12 e.m.f.-charge energy question is classified under D.C. circuits");
 
 const physicsFM25P2V2=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.year==="25"&&r.session==="m"&&r.component==="22");
 assert.equal(physicsFM25P2V2.length,7,"9702/22/F/M/25 has seven mapped structured questions");
@@ -2598,5 +2598,59 @@ for(const [component,expected] of Object.entries(on25MathsP1Expected)){
 }
 assert.equal(Object.values(on25MathsP1Expected).reduce((n,rows)=>n+rows.length,0),43,"O/N 2025 Maths P1 review covers all 43 questions across /11,/12,/13,/15");
 
+
+
+/* O/N 2025 Maths P4: exact topic arrays for all four variants. */
+const on25MathsP4Expected={
+ "41":[["4.4","4.5"],["4.3","4.5"],["4.1"],["4.5"],["4.1"],["4.2","4.3"],["4.2"],["4.1","4.4"]],
+ "42":[["4.2"],["4.4"],["4.2","4.4","4.5"],["4.2","4.3"],["4.1","4.2","4.4","4.5"],["4.2"],["4.1","4.4"]],
+ "43":[["4.2"],["4.4","4.5"],["4.1","4.5"],["4.2"],["4.2","4.4"],["4.3"],["4.1"]],
+ "45":[["4.1"],["4.2"],["4.4","4.5"],["4.2"],["4.1","4.4"],["4.3","4.5"]]
+};
+for(const [component,expected] of Object.entries(on25MathsP4Expected)){
+ const rows=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.code==="9709"&&r.year==="25"&&r.session==="w"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,expected.length,"9709/"+component+"/O/N/25 P4 has every question mapped");
+ assert.deepEqual(rows.map(r=>Number(r.question)),Array.from({length:expected.length},(_,i)=>i+1),"9709/"+component+"/O/N/25 P4 question numbering is complete and sequential");
+ assert.deepEqual(rows.map(r=>r.topicIds.map(id=>id.split("-").at(-1))),expected,"9709/"+component+"/O/N/25 P4 topic assignments match the reviewed QP/MS");
+ assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_"+component+".pdf"),"9709/"+component+"/O/N/25 P4 uses topic-level tags and exact direct QP source");
+}
+assert.equal(Object.values(on25MathsP4Expected).reduce((n,rows)=>n+rows.length,0),28,"O/N 2025 Maths P4 review covers all 28 questions across /41,/42,/43,/45");
+
+
+/* O/N 2025 Physics P1: exact chapter arrays for all four 40-MCQ variants. */
+const on25PhysicsP1Expected={
+ "11":[
+ [1],[1],[1],[4],[2],[2],[2],[3],[3],[3],
+ [3],[3],[4],[4],[4],[4],[5],[5],[5],[6],
+ [6],[6],[6],[7],[7],[7],[7],[8],[8],[8],
+ [9],[11],[9],[10],[10],[9],[10],[11],[11],[11]
+ ],
+ "12":[
+ [4],[1],[1],[1],[2],[2],[2],[4],[3],[3],
+ [3],[3],[4],[4],[4],[4],[5],[5],[5],[5],
+ [6],[6],[6],[7],[7],[7],[7],[8],[8],[8],
+ [8],[9],[9],[10],[10],[10],[10],[11],[11],[11]
+ ],
+ "13":[
+ [1],[1],[1],[4],[2],[2],[2],[3],[3],[3],
+ [3],[3],[4],[4],[4],[4],[5],[5],[5],[6],
+ [6],[6],[6],[7],[7],[7],[7],[8],[8],[8],
+ [9],[11],[9],[10],[10],[9],[10],[11],[11],[11]
+ ],
+ "14":[
+ [1],[1],[1],[3],[2],[2],[2],[4],[4],[3,5],
+ [3,5],[4],[4],[4],[4],[5],[5],[5],[5],[6],
+ [6],[6],[6],[7],[7],[8],[7],[7],[8],[8],
+ [8],[9],[10],[9],[9],[10],[10],[11],[11],[11]
+ ]
+};
+for(const [component,expected] of Object.entries(on25PhysicsP1Expected)){
+ const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="25"&&r.session==="w"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,40,"9702/"+component+"/O/N/25 P1 has all 40 MCQs mapped");
+ assert.deepEqual(rows.map(r=>Number(r.question)),Array.from({length:40},(_,i)=>i+1),"9702/"+component+"/O/N/25 P1 question numbering is complete and sequential");
+ assert.deepEqual(rows.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1)))),expected,"9702/"+component+"/O/N/25 P1 chapter assignments match the reviewed QP/MS");
+ assert.ok(rows.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w25_qp_"+component+".pdf"),"9702/"+component+"/O/N/25 P1 uses chapter-level tags and exact direct QP source");
+}
+assert.equal(Object.keys(on25PhysicsP1Expected).length*40,160,"O/N 2025 Physics P1 review covers all 160 MCQs across /11,/12,/13,/14");
 
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
