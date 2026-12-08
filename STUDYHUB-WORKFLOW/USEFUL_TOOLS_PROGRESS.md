@@ -1451,3 +1451,28 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 - Next component: 9702/12/M/J/19, Paper 1, with exact QP/MS and Q1–Q40 endpoint verification.
 - Then M/J /13 and O/N /11–/13; complete remaining P2 variants, then P3.
 - Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
+
+
+## 43. Current checkpoint — 9 December 2026, fourth 2019 Physics component
+
+### Completed
+- Added 9702/12/M/J/19, Paper 1, to `topical/2019-9702-as`.
+- QP cover confirms 9702/12, May/June 2019, 40 MCQs, 40 marks, 20 printed pages plus four blank pages.
+- Matching published MS cover confirms 9702/12, May/June 2019, maximum 40 and three printed pages; Q1–Q40 answer entries are present.
+- Mapped all 40 MCQs to AS Physics chapters 1–11. Chapter assignments are recorded in the tracker and regression test.
+- Added exact-source, continuous Q1–Q40 and chapter-array assertions; extended browser acceptance to check all 80 M/J P1 MCQs across /11 and /12 and both exact QP links.
+- Working-branch totals: **3,926 references** (Physics **2,423**, Maths 944, CS 559).
+
+### Physics progress
+- Inventory: 25 AS components across F/M, M/J and O/N, independently reconciled.
+- Mapped: F/M P1 /12 (40 MCQs), M/J P1 /11 (40), M/J P1 /12 (40), F/M P2 /22 (7 structured questions).
+- Continue P1 first: M/J /13, then O/N /11–/13. Complete P2 after P1, then P3.
+
+### Validation / merge status
+- No PR yet. Continue the 2019 Physics batch, then run full Useful Tools CI; merge only after every required job passes.
+- Do not treat cancelled or partial runs as successful.
+
+### Resume point
+- Next component: 9702/13/M/J/19, Paper 1, with exact QP/MS and Q1–Q40 endpoint verification.
+- Then O/N /11–/13; finish remaining P2 variants, then P3.
+- Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
