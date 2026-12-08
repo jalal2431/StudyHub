@@ -1041,6 +1041,67 @@ await page.selectOption("#tn-subject","cs");
   check(await page.locator(".tn-result").count()===40&&fm23PhysicsP1Text.includes("9702/12/F/M/23 Q1")&&fm23PhysicsP1Text.includes("9702/12/F/M/23 Q40"),"Physics P1 F/M 2023 /12 exposes all 40 MCQs");
   check(fm23PhysicsP1Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m23_qp_12.pdf"),"Physics P1 F/M 2023 /12 opens its exact direct QP");
 
+
+  // 2019 F/M Physics P1 /12: all forty MCQs.
+  await page.selectOption("#tn-subject","physics");
+  await page.selectOption("#tn-paper","p1");
+  await page.selectOption("#tn-year","19");
+  await page.selectOption("#tn-session","m");
+  await page.selectOption("#tn-chapter","all");
+  const fm19PhysicsP1Text=await page.locator("#tn-question-results").textContent();
+  const fm19PhysicsP1Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  check(await page.locator(".tn-result").count()===40&&fm19PhysicsP1Text.includes("9702/12/F/M/19 Q1")&&fm19PhysicsP1Text.includes("9702/12/F/M/19 Q40"),"Physics P1 F/M 2019 /12 exposes all forty MCQs");
+  check(fm19PhysicsP1Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m19_qp_12.pdf"),"Physics P1 F/M 2019 /12 opens its exact direct question paper");
+
+
+  // 2019 F/M Physics P2 /22: all seven structured questions.
+  await page.selectOption("#tn-subject","physics");
+  await page.selectOption("#tn-paper","p2");
+  await page.selectOption("#tn-year","19");
+  await page.selectOption("#tn-session","m");
+  await page.selectOption("#tn-chapter","all");
+  const fm19PhysicsP2Text=await page.locator("#tn-question-results").textContent();
+  const fm19PhysicsP2Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  check(await page.locator(".tn-result").count()===7&&fm19PhysicsP2Text.includes("9702/22/F/M/19 Q1")&&fm19PhysicsP2Text.includes("9702/22/F/M/19 Q7"),"Physics P2 F/M 2019 /22 exposes all seven structured questions");
+  check(fm19PhysicsP2Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m19_qp_22.pdf"),"Physics P2 F/M 2019 /22 opens its exact direct question paper");
+
+
+  // 2019 M/J Physics P1 /11: all forty MCQs.
+  await page.selectOption("#tn-subject","physics");
+  await page.selectOption("#tn-paper","p1");
+  await page.selectOption("#tn-year","19");
+  await page.selectOption("#tn-session","s");
+  await page.selectOption("#tn-chapter","all");
+  const mj19PhysicsP1Text=await page.locator("#tn-question-results").textContent();
+  const mj19PhysicsP1Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  check(await page.locator(".tn-result").count()===120&&mj19PhysicsP1Text.includes("9702/11/M/J/19 Q1")&&mj19PhysicsP1Text.includes("9702/11/M/J/19 Q40")&&mj19PhysicsP1Text.includes("9702/12/M/J/19 Q1")&&mj19PhysicsP1Text.includes("9702/12/M/J/19 Q40")&&mj19PhysicsP1Text.includes("9702/13/M/J/19 Q1")&&mj19PhysicsP1Text.includes("9702/13/M/J/19 Q40"),"Physics P1 M/J 2019 exposes all 120 MCQs across variants /11, /12 and /13");
+  check(mj19PhysicsP1Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_qp_11.pdf"),"Physics P1 M/J 2019 /11 opens its exact direct question paper");
+  check(mj19PhysicsP1Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_qp_12.pdf"),"Physics P1 M/J 2019 /12 opens its exact direct question paper");
+  check(mj19PhysicsP1Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_qp_13.pdf"),"Physics P1 M/J 2019 /13 opens its exact direct question paper");
+
+
+  // 2019 M/J Physics P2 /21: all seven structured questions.
+  await page.selectOption("#tn-subject","physics");
+  await page.selectOption("#tn-paper","p2");
+  await page.selectOption("#tn-year","19");
+  await page.selectOption("#tn-session","s");
+  await page.selectOption("#tn-chapter","all");
+  const mj19PhysicsP2Text=await page.locator("#tn-question-results").textContent();
+  const mj19PhysicsP2Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  check(await page.locator(".tn-result").count()===7&&mj19PhysicsP2Text.includes("9702/21/M/J/19 Q1")&&mj19PhysicsP2Text.includes("9702/21/M/J/19 Q7"),"Physics P2 M/J 2019 /21 exposes all seven structured questions");
+  check(mj19PhysicsP2Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_qp_21.pdf"),"Physics P2 M/J 2019 /21 opens its exact direct question paper");
+
+  // 2019 O/N Physics P1 /11: all forty MCQs.
+  await page.selectOption("#tn-subject","physics");
+  await page.selectOption("#tn-paper","p1");
+  await page.selectOption("#tn-year","19");
+  await page.selectOption("#tn-session","w");
+  await page.selectOption("#tn-chapter","all");
+  const on19PhysicsP1Text=await page.locator("#tn-question-results").textContent();
+  const on19PhysicsP1Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  check(await page.locator(".tn-result").count()===120&&["9702/11/O/N/19 Q1","9702/11/O/N/19 Q40","9702/12/O/N/19 Q1","9702/12/O/N/19 Q40","9702/13/O/N/19 Q1","9702/13/O/N/19 Q40"].every(code=>on19PhysicsP1Text.includes(code)),"Physics P1 O/N 2019 exposes all 120 MCQs across variants /11, /12 and /13");
+  check(["9702_w19_qp_11.pdf","9702_w19_qp_12.pdf","9702_w19_qp_13.pdf"].every(file=>on19PhysicsP1Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/"+file)),"Physics P1 O/N 2019 /11, /12 and /13 open their exact direct question papers");
+
   // February/March 2026 AS gap closure: all five released P1/P2/P3 components.
   await page.selectOption("#tn-subject","maths");
   await page.selectOption("#tn-paper","p1");

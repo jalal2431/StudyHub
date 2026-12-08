@@ -56,7 +56,7 @@ for(const rec of map){
  }
 }
 assert.deepEqual(missingPapers,[],"all mapped paper variants exist in the paper catalogue: "+missingPapers.join(", "));
-assert.equal(map.length,3799,"question map includes seven verified 2019 Maths P1 components, seven 2019 Maths P4 components and five released February/March 2026 AS components");
+assert.equal(map.length,4093,"question map includes 2019 Maths P1/P4 coverage plus Physics P1 F/M /12, M/J /11–/13, O/N /11–/13 and F/M P2 /22 components");
 /* Current-syllabus AS Computer Science: all catalogue-listed 9618 P1/P2 variants from 2021–2026. */
 const currentCSAS=map.filter(r=>r.subject==="cs"&&r.code==="9618"&&["p1","p2"].includes(r.paperId)&&Number(r.year)>=21&&Number(r.year)<=26);
 const currentCSComponents=new Set(currentCSAS.map(r=>[r.year,r.session,r.component].join("/")));
@@ -158,6 +158,46 @@ assert.equal(mathsON19P4V43.length,7,"9709/43/O/N/19 has all seven numbered ques
 assert.deepEqual(mathsON19P4V43.map(r=>Number(r.question)).sort((a,b)=>a-b),Array.from({length:7},(_,i)=>i+1),"9709/43/O/N/19 has a continuous Q1–Q7 sequence");
 assert.ok(mathsON19P4V43.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w19_qp_43.pdf"&&r.topicIds.length>0),"9709/43/O/N/19 uses exact QP URL and current P4 topic tags for all questions");
 
+
+/* 2019 May/June Physics P2 /21: exact chapter mapping and all seven structured questions. */
+const mj19PhysicsP2V21Expected=[[1],[3],[5,6],[4,9],[7,8],[9,10],[11]];
+const mj19PhysicsP2V21=map.filter(r=>r.subject==="physics"&&r.code==="9702"&&r.paperId==="p1-p2"&&r.year==="19"&&r.session==="s"&&r.component==="21").sort((a,b)=>Number(a.question)-Number(b.question));
+assert.equal(mj19PhysicsP2V21.length,7,"9702/21/M/J/19 has all seven structured questions mapped");
+assert.deepEqual(mj19PhysicsP2V21.map(r=>Number(r.question)),Array.from({length:7},(_,i)=>i+1),"9702/21/M/J/19 question numbering is complete Q1–Q7");
+assert.deepEqual(mj19PhysicsP2V21.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1)))),mj19PhysicsP2V21Expected,"9702/21/M/J/19 chapter assignments match the reviewed question topics");
+assert.ok(mj19PhysicsP2V21.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_qp_21.pdf"),"9702/21/M/J/19 uses chapter-level mapping and exact direct QP URL");
+
+const physicsON19P1V12=map.filter(r=>r.subject==="physics"&&r.code==="9702"&&r.paperId==="p1-p2"&&r.year==="19"&&r.session==="w"&&r.component==="12");
+assert.equal(physicsON19P1V12.length,40,"9702/12/O/N/19 has all forty MCQs represented");
+assert.deepEqual(physicsON19P1V12.map(r=>Number(r.question)).sort((a,b)=>a-b),Array.from({length:40},(_,i)=>i+1),"9702/12/O/N/19 has a continuous Q1–Q40 sequence");
+assert.ok(physicsON19P1V12.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w19_qp_12.pdf"&&r.mappingLevel==="chapter"&&r.chapterIds.length>0),"9702/12/O/N/19 uses the exact QP URL and chapter-level tags for every MCQ");
+assert.deepEqual(physicsON19P1V12.map(r=>r.chapterIds),[
+ ["physics-as-1"],["physics-as-1"],["physics-as-1"],["physics-as-1"],["physics-as-1"],
+ ["physics-as-2"],["physics-as-3"],["physics-as-2","physics-as-3"],["physics-as-3"],["physics-as-3","physics-as-9"],
+ ["physics-as-4"],["physics-as-4"],["physics-as-4"],["physics-as-5"],["physics-as-5"],
+ ["physics-as-4","physics-as-5"],["physics-as-5"],["physics-as-6"],["physics-as-5","physics-as-6"],["physics-as-7"],
+ ["physics-as-7"],["physics-as-7"],["physics-as-7"],["physics-as-7"],["physics-as-8"],
+ ["physics-as-7"],["physics-as-8"],["physics-as-8"],["physics-as-9"],["physics-as-3","physics-as-9"],
+ ["physics-as-9"],["physics-as-10"],["physics-as-10"],["physics-as-10"],["physics-as-10"],
+ ["physics-as-10"],["physics-as-10"],["physics-as-11"],["physics-as-11"],["physics-as-11"]
+],"9702/12/O/N/19 has the reviewed per-question AS chapter assignments");
+
+
+const physicsON19P1V13=map.filter(r=>r.subject==="physics"&&r.code==="9702"&&r.paperId==="p1-p2"&&r.year==="19"&&r.session==="w"&&r.component==="13");
+assert.equal(physicsON19P1V13.length,40,"9702/13/O/N/19 has all forty MCQs represented");
+assert.deepEqual(physicsON19P1V13.map(r=>Number(r.question)).sort((a,b)=>a-b),Array.from({length:40},(_,i)=>i+1),"9702/13/O/N/19 has a continuous Q1–Q40 sequence");
+assert.ok(physicsON19P1V13.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w19_qp_13.pdf"&&r.mappingLevel==="chapter"&&r.chapterIds.length>0),"9702/13/O/N/19 uses the exact QP URL and chapter-level tags for every MCQ");
+assert.deepEqual(physicsON19P1V13.map(r=>r.chapterIds),[
+ ["physics-as-1"],["physics-as-1"],["physics-as-1"],["physics-as-1"],["physics-as-1","physics-as-10"],
+ ["physics-as-2"],["physics-as-3"],["physics-as-3"],["physics-as-3","physics-as-5"],["physics-as-4"],
+ ["physics-as-4"],["physics-as-4"],["physics-as-4"],["physics-as-5"],["physics-as-5"],
+ ["physics-as-5"],["physics-as-3","physics-as-5"],["physics-as-5"],["physics-as-6"],["physics-as-5","physics-as-6"],
+ ["physics-as-7"],["physics-as-7"],["physics-as-7"],["physics-as-7"],["physics-as-7"],
+ ["physics-as-8"],["physics-as-7"],["physics-as-8"],["physics-as-8"],["physics-as-8"],
+ ["physics-as-9"],["physics-as-9"],["physics-as-9"],["physics-as-10"],["physics-as-10"],
+ ["physics-as-10"],["physics-as-10"],["physics-as-10"],["physics-as-11"],["physics-as-11"]
+],"9702/13/O/N/19 has the reviewed per-question AS chapter assignments");
+
 const currentCSEndpoints={
  "21/s/11":8,"21/s/12":8,"21/s/13":8,"21/s/21":7,"21/s/22":8,"21/s/23":7,
  "21/w/11":8,"21/w/12":8,"21/w/13":8,"21/w/21":6,"21/w/22":6,"21/w/23":6,
@@ -185,7 +225,7 @@ assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p3").every(r=>r.mapp
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"Maths P1 topic-level mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"CS P1 topic-level mappings are present");
 const countsBySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
-assert.deepEqual(countsBySubject,{physics:2296,maths:944,cs:559},"subject totals include seven 2019 Maths P1 components, seven 2019 Maths P4 components and five February/March 2026 AS Maths and Physics components");
+assert.deepEqual(countsBySubject,{physics:2590,maths:944,cs:559},"subject totals include 2019 F/M P1 /12, M/J P1 /11–/13, O/N P1 /11–/13 and F/M P2 /22 Physics components and completed 2019 Maths P1/P4 coverage");
 assert.ok(map.some(r=>r.subject==="maths"&&r.year==="23"&&r.component==="12"),"Maths 2023 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.year==="23"&&r.component==="12"),"CS 2023 Paper 12 topic mappings are present");
 const mj22Counts={"11":6,"12":9,"13":8,"21":8,"22":8,"23":9};
@@ -1052,7 +1092,7 @@ for(const [sk,papersForSubject] of Object.entries(paperIds)){
  }
 }
 const bySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
-assert.equal(bySubject.physics,2296,"Physics map total includes the five February/March 2026 AS component additions");
+assert.equal(bySubject.physics,2590,"Physics map total includes 2019 F/M P1 /12, M/J P1 /11–/13 and P2 /21, O/N P1 /11–/13, F/M P2 /22 and five February/March 2026 AS component additions");
 const physicsP2_2024=[["s","21",7],["s","22",7],["s","23",6],["w","21",7],["w","22",6],["w","23",7]];
 for(const [session,component,count] of physicsP2_2024){
  const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="24"&&r.session===session&&r.component===component);
@@ -2946,5 +2986,98 @@ for(const component of ["31","32","33","34","35","37","38"]){
  assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_"+component+".pdf"),"9702/"+component+"/M/J/26 P3 uses topic-level mapping and exact direct QP source");
 }
 assert.equal(["31","32","33","34","35","37","38"].length*2,14,"2026 M/J Physics P3 review covers all 14 tasks across seven released variants");
+
+
+/* 2019 February/March Physics P1: exact chapter mapping and all 40 MCQs. */
+const fm19PhysicsP1Expected=[
+ [7],[1],[2],[1],[1],[2],[2],[3],[3],[3],
+ [3,4],[4],[4],[4],[5],[5,10],[5],[5],[6],[6],
+ [6],[7],[7],[8],[7],[7],[8],[8],[8],[9],
+ [9],[9],[10],[10],[10],[10],[10],[10],[11],[11]
+];
+const fm19PhysicsP1=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="19"&&r.session==="m"&&r.component==="12").sort((a,b)=>Number(a.question)-Number(b.question));
+assert.equal(fm19PhysicsP1.length,40,"9702/12/F/M/19 has all forty MCQs mapped");
+assert.deepEqual(fm19PhysicsP1.map(r=>Number(r.question)),Array.from({length:40},(_,i)=>i+1),"9702/12/F/M/19 question numbering is complete Q1–Q40");
+assert.deepEqual(fm19PhysicsP1.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1)))),fm19PhysicsP1Expected,"9702/12/F/M/19 chapter assignments match the reviewed question topics");
+assert.ok(fm19PhysicsP1.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m19_qp_12.pdf"),"9702/12/F/M/19 uses chapter-level mapping and exact direct QP URL");
+
+
+/* 2019 February/March Physics P2: exact chapter mapping and all seven structured questions. */
+const fm19PhysicsP2Expected=[[1],[2,3,4,5],[3,5],[4,9],[7,8],[9,10],[11]];
+const fm19PhysicsP2=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="19"&&r.session==="m"&&r.component==="22").sort((a,b)=>Number(a.question)-Number(b.question));
+assert.equal(fm19PhysicsP2.length,7,"9702/22/F/M/19 has all seven structured questions mapped");
+assert.deepEqual(fm19PhysicsP2.map(r=>Number(r.question)),Array.from({length:7},(_,i)=>i+1),"9702/22/F/M/19 question numbering is complete Q1–Q7");
+assert.deepEqual(fm19PhysicsP2.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1)))),fm19PhysicsP2Expected,"9702/22/F/M/19 chapter assignments match the reviewed question topics");
+assert.ok(fm19PhysicsP2.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m19_qp_22.pdf"),"9702/22/F/M/19 uses chapter-level mapping and exact direct QP URL");
+
+
+/* 2019 May/June Physics P1 /11: exact chapter mapping and all 40 MCQs. */
+const mj19PhysicsP1Expected=[
+ [1],[1],[2],[7],[2],[2],[2],[9],[3],[3],
+ [3],[4],[4],[4],[4],[4],[5],[2,3,5],[5],[5,6],
+ [6],[7],[7],[8],[7],[7],[8],[8],[8],[8],
+ [9],[9],[9],[10],[10],[10],[10],[10],[11],[11]
+];
+const mj19PhysicsP1=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="19"&&r.session==="s"&&r.component==="11").sort((a,b)=>Number(a.question)-Number(b.question));
+assert.equal(mj19PhysicsP1.length,40,"9702/11/M/J/19 has all forty MCQs mapped");
+assert.deepEqual(mj19PhysicsP1.map(r=>Number(r.question)),Array.from({length:40},(_,i)=>i+1),"9702/11/M/J/19 question numbering is complete Q1–Q40");
+assert.deepEqual(mj19PhysicsP1.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1)))),mj19PhysicsP1Expected,"9702/11/M/J/19 chapter assignments match the reviewed question topics");
+assert.ok(mj19PhysicsP1.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_qp_11.pdf"),"9702/11/M/J/19 uses chapter-level mapping and exact direct QP URL");
+
+
+/* 2019 May/June Physics P1 /12: exact chapter mapping and all 40 MCQs. */
+const mj19PhysicsP1V12Expected=[
+ [9],[1],[1],[4],[1,4],[1],[1],[3],[3],[3],
+ [3],[3,4],[9],[4],[4],[3,5],[5],[5,6],[5],[5,6],
+ [1,4],[6],[7],[7],[8],[7],[7],[7],[8],[8],
+ [8],[9],[9],[10],[10],[10],[10],[11],[11],[11]
+];
+const mj19PhysicsP1V12=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="19"&&r.session==="s"&&r.component==="12").sort((a,b)=>Number(a.question)-Number(b.question));
+assert.equal(mj19PhysicsP1V12.length,40,"9702/12/M/J/19 has all forty MCQs mapped");
+assert.deepEqual(mj19PhysicsP1V12.map(r=>Number(r.question)),Array.from({length:40},(_,i)=>i+1),"9702/12/M/J/19 question numbering is complete Q1–Q40");
+assert.deepEqual(mj19PhysicsP1V12.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1)))),mj19PhysicsP1V12Expected,"9702/12/M/J/19 chapter assignments match the reviewed question topics");
+assert.ok(mj19PhysicsP1V12.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_qp_12.pdf"),"9702/12/M/J/19 uses chapter-level mapping and exact direct QP URL");
+
+
+/* 2019 May/June Physics P1 /13: exact chapter mapping and all 40 MCQs. */
+const mj19PhysicsP1V13Expected=[
+ [1],[1,4],[4],[5],[1,10],[1],[2],[2,3],[3],[3,9],
+ [4],[4],[4],[4],[5],[5],[3,5],[5],[6],[5,6],
+ [7],[7],[7],[7],[7],[8],[8],[8],[8],[8],
+ [9],[9],[10],[10],[10],[10],[10],[10],[11],[11]
+];
+const mj19PhysicsP1V13=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="19"&&r.session==="s"&&r.component==="13").sort((a,b)=>Number(a.question)-Number(b.question));
+assert.equal(mj19PhysicsP1V13.length,40,"9702/13/M/J/19 has all forty MCQs mapped");
+assert.deepEqual(mj19PhysicsP1V13.map(r=>Number(r.question)),Array.from({length:40},(_,i)=>i+1),"9702/13/M/J/19 question numbering is complete Q1–Q40");
+assert.deepEqual(mj19PhysicsP1V13.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1)))),mj19PhysicsP1V13Expected,"9702/13/M/J/19 chapter assignments match the reviewed question topics");
+assert.ok(mj19PhysicsP1V13.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_qp_13.pdf"),"9702/13/M/J/19 uses chapter-level mapping and exact direct QP URL");
+
+
+/* 2019 October/November Physics P1 /11: exact chapter mapping and all 40 MCQs. */
+const on19PhysicsP1Expected=[
+ [1,7],[1,7],[2],[1],[1,10],[2,3],[3],[3],[2,3],[3],
+ [4],[4],[4],[4],[5,10],[5],[5],[5],[6],[5,6],
+ [7],[7],[8],[7],[7],[8],[8],[8],[8],[9],
+ [9],[9],[10],[10],[10],[10],[10],[10],[11],[11]
+];
+const on19PhysicsP1=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="19"&&r.session==="w"&&r.component==="11").sort((a,b)=>Number(a.question)-Number(b.question));
+assert.equal(on19PhysicsP1.length,40,"9702/11/O/N/19 has all forty MCQs mapped");
+assert.deepEqual(on19PhysicsP1.map(r=>Number(r.question)),Array.from({length:40},(_,i)=>i+1),"9702/11/O/N/19 question numbering is complete Q1–Q40");
+assert.deepEqual(on19PhysicsP1.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1)))),on19PhysicsP1Expected,"9702/11/O/N/19 chapter assignments match the reviewed question topics");
+assert.ok(on19PhysicsP1.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w19_qp_11.pdf"),"9702/11/O/N/19 uses chapter-level mapping and exact direct QP URL");
+
+
+/* 2019 October/November Physics P1 /12: exact chapter mapping and all 40 MCQs. */
+const on19PhysicsP1V12Expected=[
+ [1],[1],[1],[1],[1],[2],[3],[2,3],[3],[3,9],
+ [4],[4],[4],[5],[5],[4,5],[5],[6],[5,6],[7],
+ [7],[7],[7],[7],[8],[7],[8],[8],[9],[3,9],
+ [9],[10],[10],[10],[10],[10],[10],[11],[11],[11]
+];
+const on19PhysicsP1V12=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="19"&&r.session==="w"&&r.component==="12").sort((a,b)=>Number(a.question)-Number(b.question));
+assert.equal(on19PhysicsP1V12.length,40,"9702/12/O/N/19 has all forty MCQs mapped");
+assert.deepEqual(on19PhysicsP1V12.map(r=>Number(r.question)),Array.from({length:40},(_,i)=>i+1),"9702/12/O/N/19 question numbering is complete Q1–Q40");
+assert.deepEqual(on19PhysicsP1V12.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1)))),on19PhysicsP1V12Expected,"9702/12/O/N/19 chapter assignments match the reviewed question topics");
+assert.ok(on19PhysicsP1V12.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w19_qp_12.pdf"),"9702/12/O/N/19 uses chapter-level mapping and exact direct QP URL");
 
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
