@@ -2784,6 +2784,18 @@ addTopics("maths","p4","9709","19","s","41","https://pastpapers.papacambridge.co
  {question:6,topicIds:["9709-p4-4.1","9709-p4-4.2","9709-p4-4.4","9709-p4-4.5"]}
 ]);
 
+ 
+// 9709/42/M/J/19 — seven numbered questions, reviewed against the exact QP and matching published MS.
+addTopics("maths","p4","9709","19","s","42","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s19_qp_42.pdf",[
+ {question:1,topicIds:["9709-p4-4.1"]},
+ {question:2,topicIds:["9709-p4-4.2"]},
+ {question:3,topicIds:["9709-p4-4.1","9709-p4-4.5"]},
+ {question:4,topicIds:["9709-p4-4.4","9709-p4-4.5"]},
+ {question:5,topicIds:["9709-p4-4.2","9709-p4-4.4"]},
+ {question:6,topicIds:["9709-p4-4.1","9709-p4-4.5"]},
+ {question:7,topicIds:["9709-p4-4.2"]}
+]);
+
 var api={version:1,records:records};
 root.StudyHubTopicalQuestionMap=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
