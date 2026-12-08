@@ -51,6 +51,10 @@ const server=http.createServer((req,res)=>{
   check(await page.locator(".wtlinks a").filter({hasText:"Past Papers"}).count()===0,"Past Papers is removed from the Useful Tools top navigation");
   await page.goto("http://127.0.0.1:"+PORT+"/useful-tools/topical-navigator/index.html");
   check((await page.title()).includes("Topical Past Paper Navigator"),"navigator page loads");
+  check(await page.locator(".tn-bank-card").count()===3,"three independently sourced external topical banks are listed");
+  const externalBankText=(await page.locator(".tn-bank-panel").innerText()).toLowerCase();
+  check(!/\\b\\d[\\d,]*\\s+(questions|papers|chapters)\\b/.test(externalBankText),"external bank catalogue quantities are not presented as permanent verified counts");
+  check(externalBankText.includes("independent external collections"),"external banks are clearly distinguished from StudyHub-verified mappings");
   check(await page.locator("#tn-archive-years").textContent()===(liveArchiveRange+" paper archive"),"Topical Navigator hero displays the archive range derived from the live catalogue");
   check(await page.locator("#tn-archive-filter-years").textContent()===("Archive: "+liveArchiveRange+" · available indexed sessions"),"Topical Navigator filter note displays the same live archive range");
   check(await page.locator("#tn-subject option").count()===3,"all three subjects are available");
