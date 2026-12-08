@@ -2761,6 +2761,88 @@ addTopics("maths","p1","9709","19","w","13","https://pastpapers.papacambridge.co
  {question:11,topicIds:["9709-p1-1.7","9709-p1-1.8"]}
 ]);
 
+ 
+// 9709/42/F/M/19 — seven numbered questions, reviewed against the exact QP and matching published MS.
+addTopics("maths","p4","9709","19","m","42","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m19_qp_42.pdf",[
+ {question:1,topicIds:["9709-p4-4.1"]},
+ {question:2,topicIds:["9709-p4-4.2"]},
+ {question:3,topicIds:["9709-p4-4.1"]},
+ {question:4,topicIds:["9709-p4-4.4","9709-p4-4.5"]},
+ {question:5,topicIds:["9709-p4-4.2"]},
+ {question:6,topicIds:["9709-p4-4.2"]},
+ {question:7,topicIds:["9709-p4-4.1","9709-p4-4.4","9709-p4-4.5"]}
+]);
+
+ 
+// 9709/41/M/J/19 — six numbered questions, reviewed against the exact QP and matching published MS.
+addTopics("maths","p4","9709","19","s","41","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s19_qp_41.pdf",[
+ {question:1,topicIds:["9709-p4-4.1"]},
+ {question:2,topicIds:["9709-p4-4.2"]},
+ {question:3,topicIds:["9709-p4-4.1","9709-p4-4.5"]},
+ {question:4,topicIds:["9709-p4-4.1","9709-p4-4.4","9709-p4-4.5"]},
+ {question:5,topicIds:["9709-p4-4.2"]},
+ {question:6,topicIds:["9709-p4-4.1","9709-p4-4.2","9709-p4-4.4","9709-p4-4.5"]}
+]);
+
+ 
+// 9709/42/M/J/19 — seven numbered questions, reviewed against the exact QP and matching published MS.
+addTopics("maths","p4","9709","19","s","42","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s19_qp_42.pdf",[
+ {question:1,topicIds:["9709-p4-4.1"]},
+ {question:2,topicIds:["9709-p4-4.2"]},
+ {question:3,topicIds:["9709-p4-4.1","9709-p4-4.5"]},
+ {question:4,topicIds:["9709-p4-4.4","9709-p4-4.5"]},
+ {question:5,topicIds:["9709-p4-4.2","9709-p4-4.4"]},
+ {question:6,topicIds:["9709-p4-4.1","9709-p4-4.5"]},
+ {question:7,topicIds:["9709-p4-4.2"]}
+]);
+
+ 
+// 9709/43/M/J/19 — six numbered questions, reviewed against the exact QP and matching published MS.
+addTopics("maths","p4","9709","19","s","43","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s19_qp_43.pdf",[
+ {question:1,topicIds:["9709-p4-4.2"]},
+ {question:2,topicIds:["9709-p4-4.1"]},
+ {question:3,topicIds:["9709-p4-4.4","9709-p4-4.5"]},
+ {question:4,topicIds:["9709-p4-4.2","9709-p4-4.4"]},
+ {question:5,topicIds:["9709-p4-4.1","9709-p4-4.5"]},
+ {question:6,topicIds:["9709-p4-4.2"]}
+]);
+
+ 
+// 9709/41/O/N/19 — seven numbered questions, reviewed against the exact QP and matching published MS.
+addTopics("maths","p4","9709","19","w","41","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w19_qp_41.pdf",[
+ {question:1,topicIds:["9709-p4-4.5"]},
+ {question:2,topicIds:["9709-p4-4.5"]},
+ {question:3,topicIds:["9709-p4-4.1"]},
+ {question:4,topicIds:["9709-p4-4.2","9709-p4-4.4"]},
+ {question:5,topicIds:["9709-p4-4.1","9709-p4-4.4"]},
+ {question:6,topicIds:["9709-p4-4.2","9709-p4-4.4","9709-p4-4.5"]},
+ {question:7,topicIds:["9709-p4-4.2"]}
+]);
+
+ 
+// 9709/42/O/N/19 — seven numbered questions, reviewed against the exact QP and matching published MS.
+addTopics("maths","p4","9709","19","w","42","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w19_qp_42.pdf",[
+ {question:1,topicIds:["9709-p4-4.2"]},
+ {question:2,topicIds:["9709-p4-4.2"]},
+ {question:3,topicIds:["9709-p4-4.1"]},
+ {question:4,topicIds:["9709-p4-4.5"]},
+ {question:5,topicIds:["9709-p4-4.2"]},
+ {question:6,topicIds:["9709-p4-4.1","9709-p4-4.2","9709-p4-4.4"]},
+ {question:7,topicIds:["9709-p4-4.2","9709-p4-4.4"]}
+]);
+
+ 
+// 9709/43/O/N/19 — seven numbered questions, reviewed against the exact QP and matching published MS.
+addTopics("maths","p4","9709","19","w","43","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w19_qp_43.pdf",[
+ {question:1,topicIds:["9709-p4-4.1"]},
+ {question:2,topicIds:["9709-p4-4.5"]},
+ {question:3,topicIds:["9709-p4-4.1"]},
+ {question:4,topicIds:["9709-p4-4.2"]},
+ {question:5,topicIds:["9709-p4-4.4","9709-p4-4.5"]},
+ {question:6,topicIds:["9709-p4-4.2"]},
+ {question:7,topicIds:["9709-p4-4.2","9709-p4-4.4"]}
+]);
+
 var api={version:1,records:records};
 root.StudyHubTopicalQuestionMap=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;

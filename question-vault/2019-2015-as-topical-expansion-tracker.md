@@ -1,6 +1,6 @@
 # AS topical question-bank expansion — 2019 to 2015
 
-**Current working branch:** `topical/2019-9709-9702-as`  
+**Current working branch:** `topical/2019-9709-p4`  
 **Base branch:** `main`  
 **Start date:** 9 December 2026 (PKT)  
 **Scope:** Cambridge 9709 Mathematics P1/P4 and 9702 Physics P1/P2/P3 only  
@@ -58,6 +58,24 @@ The following are the candidate component keys present in the catalogue manifest
 - M/J 2019: P1 /11, /12, /13; P2 /21, /22, /23; P3 /31, /32, /33, /34, /35.
 - O/N 2019: P1 /11, /12, /13; P2 /21, /22, /23; P3 /31, /33, /34, /35, /36.
 
+
+## 2019 Maths P4 independent component inventory reconciliation
+
+Independent archives agree on seven Paper 4 Mechanics components for 2019:
+
+| Session | Paper 4 variants listed | Mapped |
+|---|---|---|
+| February/March 2019 | /42 only | /42 |
+| May/June 2019 | /41, /42, /43 | Pending |
+| October/November 2019 | /41, /42, /43 | Pending |
+
+Evidence:
+- AskZ 9709 archive lists F/M /42, M/J /41–/43 and O/N /41–/43: `https://askzbot.com/papers/cambridge/9709`.
+- Sir Ayaz Rao's Paper 4 yearly archive lists the same 2019 session/component set: `https://ayazrao.com/yearly-past-papers/cambridge/9709m1/`.
+- Salam Academy's yearly P4 listing independently lists the same seven papers: `https://salamacademy.online/past-papers/9709?paper=p4&view=yearly`.
+
+The archive reconciliation identifies the expected seven-component inventory; each component still requires its exact QP/MS identity and question-endpoint mapping before completion.
+
 ## Detailed progress — 2019
 
 | Subject | Session | Paper | Component | QP/MS identity | Final Q | Map status | Endpoint test |
@@ -65,11 +83,11 @@ The following are the candidate component keys present in the catalogue manifest
 | Maths | M/J | P1 | /11 | Verified exact QP + matching MS | 11 | 10 current-topic questions + Q7 legacy/off-syllabus | Added; run in PR CI |
 | Maths | M/J | P1 | /12 | Verified QP and matching MS identity via independent archive copy | 11 | 10 current-topic questions + Q8 legacy/off-syllabus | Added; run in PR CI |
 | Maths | M/J | P1 | /13 | Verified exact QP + matching published MS | 10 | 9 current-topic questions + Q6 legacy/off-syllabus | Added; run in PR CI |
-| Maths | M/J | P4 | /41 | Pending | — | Not started | Pending |
-| Maths | M/J | P4 | /42 | Pending | — | Not started | Pending |
-| Maths | M/J | P4 | /43 | Pending | — | Not started | Pending |
+| Maths | M/J | P4 | /41 | Verified exact QP + matching published MS | 6 | 6 current-topic questions | Added; run in PR CI |
+| Maths | M/J | P4 | /42 | Verified exact QP + matching published MS | 7 | 7 current-topic questions | Added; run in PR CI |
+| Maths | M/J | P4 | /43 | Verified exact QP + matching published MS | 6 | 6 current-topic questions | Added; run in PR CI |
 | Maths | F/M | P1 | /12 | Verified exact QP + published matching MS identity | 10 | 9 current-topic questions + Q5 legacy/off-syllabus | Added; run in PR CI |
-| Maths | F/M | P4 | /42 | Pending | — | Not started | Pending |
+| Maths | F/M | P4 | /42 | Verified exact QP + matching published MS | 7 | 7 current-topic questions | Added; run in PR CI |
 | Maths | O/N | P1 | /11 | Verified exact QP + matching published MS | 11 | 10 current-topic questions + Q10 legacy/off-syllabus | Added; run in PR CI |\n| Maths | O/N | P1 | /12 | Verified exact QP + matching published MS | 10 | 9 current-topic questions + Q7 legacy/off-syllabus | Added; run in PR CI |\n| Maths | O/N | P1 | /13 | Verified exact QP + matching published MS | 11 | 10 current-topic questions + Q10 legacy/off-syllabus | Added; run in PR CI |
 | Maths | O/N | P4 | /41, /42, /43 | Pending | — | Not started | Pending |
 | Physics | All 2019 | P1/P2/P3 | All | Pending | — | Not started | Pending |
@@ -120,6 +138,105 @@ The /11 assignments were classified from the printed QP and checked against the 
 - Q10 curve/line intersections, tangent and normal → Coordinate geometry (1.3) and Differentiation (1.7).
 - All ten questions are represented continuously; Q5 remains a visible legacy record, not falsely assigned to a current topic. No question wording is stored.
 
+
+
+
+
+
+
+
+
+### Seventh completed 2019 Maths P4 component — 9709/43/O/N/19
+
+- QP: `https://www.cienotes.com/wp-content/uploads/2020/01/9709_w19_qp_43.pdf`. Cover confirms 9709/43, Paper 4 Mechanics 1 (M1), October/November 2019, 50 marks, 13 printed pages and three blank pages; Q1–Q7 are present.
+- Matching published MS: `https://www.teachifyme.com/wp-content/uploads/2020/03/9709_w19_ms_43.pdf`. Cover confirms 9709/43, October/November 2019, maximum 50; 11 printed pages and Q1–Q7.
+- Catalogue QP URL retained in the topical map: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w19_qp_43.pdf`.
+- Q1 crate pulled at constant speed on rough ground; friction coefficient → Forces and equilibrium (4.1).
+- Q2 train ascending a slope; work-energy equation, KE loss, PE gain and resistance → Energy, work and power (4.5).
+- Q3 resultant of three coplanar forces → Forces and equilibrium (4.1).
+- Q4 constant-acceleration car, segment distances and average speed → Kinematics (4.2).
+- Q5 cyclist's power, resistance, steady speed and acceleration on a hill → Newton's laws (4.4) and Energy, work and power (4.5).
+- Q6 variable velocity function, integration for displacement and minimum acceleration → Kinematics (4.2).
+- Q7 connected particles over a pulley, acceleration/tension, motion after string break and velocity-time graph → Kinematics (4.2) and Newton's laws (4.4).
+- All seven questions are represented continuously; no question wording is stored.
+
+### Sixth completed 2019 Maths P4 component — 9709/42/O/N/19
+
+- QP: `https://www.teachifyme.com/wp-content/uploads/2020/03/9709_w19_qp_42.pdf`. Cover confirms 9709/42, Paper 4 Mechanics 1 (M1), October/November 2019, 50 marks, 13 printed pages and three blank pages; Q1–Q7 are present.
+- Matching published MS: `https://www.teachifyme.com/wp-content/uploads/2020/03/9709_w19_ms_42.pdf`. Cover confirms 9709/42, October/November 2019, maximum 50; scheme covers Q1–Q7.
+- Catalogue QP URL retained in the topical map: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w19_qp_42.pdf`.
+- Q1 differentiate displacement and velocity to find velocity at zero acceleration → Kinematics (4.2).
+- Q2 velocity-time graph, acceleration and distance → Kinematics (4.2).
+- Q3 particle in equilibrium with two strings → Forces and equilibrium (4.1).
+- Q4 lorry power and work-energy on a hill → Energy, work and power (4.5).
+- Q5 two vertically moving particles and collision speeds → Kinematics (4.2).
+- Q6 applied force, friction coefficient and subsequent deceleration → Forces and equilibrium (4.1), Kinematics (4.2), Newton's laws (4.4).
+- Q7 connected particles on an inclined plane, acceleration/tension and motion after the string becomes slack → Kinematics (4.2) and Newton's laws (4.4).
+- All seven questions are represented continuously; no question wording is stored.
+
+### Fifth completed 2019 Maths P4 component — 9709/41/O/N/19
+
+- QP: `https://www.teachifyme.com/wp-content/uploads/2020/03/9709_w19_qp_41.pdf`. Cover confirms 9709/41, Paper 4 Mechanics 1 (M1), October/November 2019, 50 marks, 14 printed pages and two blank pages; Q1–Q7 are present.
+- Matching published MS: `https://www.teachifyme.com/wp-content/uploads/2020/03/9709_w19_ms_41.pdf`. Cover confirms 9709/41, October/November 2019, maximum 50; the scheme covers Q1–Q7.
+- Catalogue QP URL retained in the topical map: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w19_qp_41.pdf`.
+- Q1 constant-speed crane power → Energy, work and power (4.5).
+- Q2 cyclist climbing a hill, work against resistance and changes in kinetic/potential energy → Energy, work and power (4.5).
+- Q3 rough inclined plane, limiting friction and static equilibrium → Forces and equilibrium (4.1).
+- Q4 two connected blocks on a smooth slope, acceleration/tension and travel time → Kinematics (4.2) and Newton's laws (4.4).
+- Q5 ring with coplanar forces in equilibrium, then resultant force and acceleration → Forces and equilibrium (4.1) and Newton's laws (4.4).
+- Q6 particle falling into water, energy to find entry speed, then resultant force/acceleration and velocity-time graph → Kinematics (4.2), Newton's laws (4.4), Energy/work/power (4.5).
+- Q7 velocity/displacement functions, integration and acceleration → Kinematics in a straight line (4.2).
+- All seven questions are represented continuously; no question wording is stored.
+
+### Fourth completed 2019 Maths P4 component — 9709/43/M/J/19
+
+- QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s19_qp_43.pdf`. Cover confirms 9709/43, Paper 4 Mechanics 1 (M1), May/June 2019, 50 marks and 12 printed pages; six numbered questions.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s19_ms_43.pdf`. Cover confirms 9709/43, May/June 2019, maximum 50; 11 printed pages and Q1–Q6.
+- Q1 bus velocity-time graph and distance → Kinematics in a straight line (4.2).
+- Q2 resultant of coplanar forces → Forces and equilibrium (4.1).
+- Q3 car on an incline, resultant force, acceleration and engine power → Newton's laws (4.4) and Energy, work and power (4.5).
+- Q4 connected particles, acceleration/tension and time to reach the ground after string break → Kinematics (4.2) and Newton's laws (4.4).
+- Q5 particle on an inclined plane, energy method and friction → Forces and equilibrium (4.1) and Energy, work and power (4.5).
+- Q6 variable acceleration, integration to displacement, instantaneous rest and total distance → Kinematics in a straight line (4.2).
+- All six questions are represented continuously; no question wording is stored.
+
+### Third completed 2019 Maths P4 component — 9709/42/M/J/19
+
+- QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s19_qp_42.pdf`. Cover confirms 9709/42, Paper 4 Mechanics 1 (M1), May/June 2019, 50 marks; seven numbered questions.
+- Matching published MS: `https://www.mymathscloud.com/api/download/modules/A-Level/Past-Papers/Cambridge-%28CAIE%29-9709-and-9231/Old-P4/9709_s19_ms_42.pdf?id=20055153`. Cover confirms 9709/42, May/June 2019, maximum 50; mark scheme covers Q1–Q7.
+- Q1 coplanar forces in equilibrium → Forces and equilibrium (4.1).
+- Q2 constant-acceleration car motion from two distance/time conditions → Kinematics in a straight line (4.2).
+- Q3 friction on an inclined plane, constant speed and work done → Forces and equilibrium (4.1) and Energy, work and power (4.5).
+- Q4 car moving up/down a hill, resultant force, acceleration and energy method → Newton's laws (4.4) and Energy, work and power (4.5).
+- Q5 connected particles, acceleration, tension and maximum height → Kinematics (4.2) and Newton's laws (4.4).
+- Q6 engine power, driving force and resistance → Forces and equilibrium (4.1) and Energy, work and power (4.5).
+- Q7 velocity functions, displacement and maximum separation of two particles → Kinematics in a straight line (4.2).
+- All seven questions are represented continuously; no question wording is stored.
+
+### Second completed 2019 Maths P4 component — 9709/41/M/J/19
+
+- QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s19_qp_41.pdf`. Cover confirms 9709/41, Paper 4 Mechanics 1 (M1), May/June 2019, 50 marks; six numbered questions.
+- Matching published MS: `https://www.mymathscloud.com/api/download/modules/A-Level/Past-Papers/Cambridge-%28CAIE%29-9709-and-9231/Old-P4/9709_s19_ms_41.pdf?id=20055174`. Cover confirms 9709/41, May/June 2019, maximum 50; mark scheme covers Q1–Q6.
+- Q1 coplanar forces in equilibrium → Forces and equilibrium (4.1).
+- Q2 vertical projectile motion → Kinematics in a straight line (4.2).
+- Q3 lorry climbing a hill, engine power and speed-dependent resistance → Forces and equilibrium (4.1) and Energy, work and power (4.5).
+- Q4 friction on an inclined plane, acceleration and work done against friction → Forces and equilibrium (4.1), Newton's laws (4.4) and Energy, work and power (4.5).
+- Q5 velocity function, minimum velocity and total distance via integration → Kinematics in a straight line (4.2).
+- Q6 connected particles, equilibrium, acceleration, speed and energy method → Forces and equilibrium (4.1), Kinematics (4.2), Newton's laws (4.4) and Energy, work and power (4.5).
+- All six questions are represented continuously; no question wording is stored.
+
+### First completed 2019 Maths P4 component — 9709/42/F/M/19
+
+- QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m19_qp_42.pdf`. Cover confirms Mathematics 9709/42, Paper 4 Mechanics 1 (M1), February/March 2019, 50 marks; the QP has seven numbered questions.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m19_ms_42.pdf`. Cover confirms 9709/42, March 2019, maximum 50; the mark scheme covers Q1–Q7.
+- Q1 rough-rod limiting equilibrium and friction → Forces and equilibrium (4.1).
+- Q2 vertical projection under gravity → Kinematics in a straight line (4.2).
+- Q3 coplanar force equilibrium → Forces and equilibrium (4.1).
+- Q4 car/trailer power, acceleration and tension → Newton's laws (4.4) and Energy, work and power (4.5).
+- Q5 velocity-time graph, distance and displacement → Kinematics in a straight line (4.2).
+- Q6 variable acceleration, velocity and displacement → Kinematics in a straight line (4.2).
+- Q7 friction on an inclined plane, work done, speed and change in height → Forces and equilibrium (4.1), Newton's laws (4.4) and Energy, work and power (4.5).
+- All seven questions are mapped continuously; no question wording is stored.
 
 ### Fourth completed component — 9709/13/M/J/19
 
@@ -192,9 +309,30 @@ The /11 assignments were classified from the printed QP and checked against the 
 - Q11 normal to a curve and volume of revolution → Differentiation (1.7) and Integration (1.8).
 - All eleven questions are represented continuously; Q10 remains a visible legacy record. No question wording is stored.
 
+
+## 2019 Maths P1 independent component inventory reconciliation
+
+<badge>Verified complete</badge>
+
+Independent session archives were cross-checked after all seven discovered Paper 1 components were mapped:
+
+| Session | Paper 1 variants listed | Mapped |
+|---|---|---|
+| February/March 2019 | /12 only | /12 |
+| May/June 2019 | /11, /12, /13 | /11, /12, /13 |
+| October/November 2019 | /11, /12, /13 | /11, /12, /13 |
+
+Evidence:
+- AskZ's 9709 archive lists F/M 2019 Paper 1 variant 12, M/J 2019 variants 11/12/13, and O/N 2019 variants 11/12/13: `https://askzbot.com/papers/cambridge/9709`.
+- Educate A Change's F/M archive lists seven session components and identifies Paper 1 variant 2 only: `https://educateachange.com/past-papers/as-a-level/mathematics-9709/2019/feb-march/`.
+- Pastlit independently lists M/J Paper 1 variants 11/12/13 and O/N Paper 1 variants 11/12/13: `https://pastlit.com/alevel/mathematics-9709`.
+- Papermunch independently lists the same three Paper 1 variants for M/J and O/N, and only variant 12 for F/M: `https://www.papermunch.org/cambridge/a-level/mathematics-9709/`.
+
+Conclusion: the seven mapped components are the complete Paper 1 component inventory shown by the cross-checked archives for 2019. No F/M /11 or /13 component is listed in these archives. This closes the 2019 Maths P1 inventory audit; it does not imply other papers or subjects are complete.
+
 ## Next execution order
 
-1. 2019 Maths P1 components in the catalogue are mapped for F/M /12, M/J /11–/13, O/N /11–/13. Before calling the P1 session complete, reconcile the expected released regional component set against independent session evidence; then proceed to P4.
+1. 2019 Maths P1 is complete and inventory-reconciled. 2019 Maths P4 is also now mapped across all seven independently cross-checked components (F/M /42, M/J /41–/43, O/N /41–/43). Next: run full regression/browser CI on the 2019 Maths P4 batch, merge when all checks pass, then map 2019 Physics P1/P2/P3.
 2. Complete 2019 Physics P1, P2 and P3, session by session.
 3. Run catalogue-to-map and endpoint tests; inspect source inventory discrepancies.
 4. Update year audit and mark 2019 complete only when every expected component is verified and mapped.
