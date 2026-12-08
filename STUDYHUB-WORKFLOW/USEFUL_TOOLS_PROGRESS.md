@@ -1007,7 +1007,7 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 
 ### Next actions
 - Cross-year 9709/9702 inventory consolidation merged in PR #159 as `29c998c837115779f1ea9ca7f8c858bba675bc90`; audit file: `question-vault/2020-2026-9709-9702-as-external-inventory-audit.md`.
-- Latest progress checkpoint is on `main` at `0a87cd8a0e11c4523635ce48055ff7ed8555e655`; GitHub Pages workflow **48164664898** completed successfully across build, artifact upload and deploy. This confirms the Pages deployment pipeline, not a visual/browser smoke test.
+- The `0a87cd8a0e11c4523635ce48055ff7ed8555e655` documentation checkpoint triggered GitHub Pages workflow **48164664898**, which completed successfully across build, artifact upload and deploy. This confirms the Pages deployment pipeline for that checkpoint, not a visual/browser smoke test.
 - Next: audit remaining quality gaps in topical classification or the active UI; do not start A2 expansion.
 - Public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance remain unverified.
 - Recheck O/N 2026 after Cambridge releases the exact QP/MS files; do not create placeholders.
