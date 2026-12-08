@@ -250,3 +250,8 @@ The merged work now totals **34/39 components and 465/475 references**. O/N 2024
 Completed Q1 and Q2 for all five released components (/31,/33,/34,/35,/36): **10/10 practical-question references**. The existing practical-skill topic arrays were checked against each QP and matching published MS and retained. Exact regression assertions now verify both question skill arrays, numbering, topic-level mappings and direct QP URLs for all five components. See [2024 question-level verification](2024-question-level-verification.md).
 
 This closes the full 2024 requested AS Maths/Physics question-level inventory: **39/39 components and 475/475 references**. O/N 2024 is 17/17 components and 204/204 references.
+
+
+## Regression follow-up — M/J 2024 Maths P1 /11 Q11
+
+The existing map assignment 1.7+1.8 is supported by the published MS, which permits integration as an alternative for the Q11(b) area calculation. Updated the stale exact-array regression expectation; no map or inventory change.

@@ -591,3 +591,10 @@ The syllabus skill mapping is consistent across the five variants:
 Exact ordered skill-topic assertions now cover both questions in all five components, with complete Q1/Q2 numbering and exact direct QP source URLs. The O/N 2024 Physics P3 question-level batch is complete: **5/5 components and 10/10 practical-question references**.
 
 With Physics P3 closed, the full 2024 AS Maths P1/P4 and Physics P1/P2/P3 question-level inventory is now **39/39 components and 475/475 references**.
+
+
+## M/J 2024 Maths P1 /11 Q11 regression follow-up
+
+The map's existing Q11 assignment remains **1.7 + 1.8**. The published mark scheme explicitly permits a correct integration for the area calculation in part (b), while the standard tangent/normal geometry route is also valid. The exact regression expectation has been aligned with that permitted integration alternative; no map or inventory change was made.
+
+[9709/11 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_qp_11.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_ms_11.pdf)

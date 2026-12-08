@@ -463,7 +463,7 @@ Final Q2 skills:
 
 ### M/J 2025 closure
 
-All 23 M/J 2025 components are now reviewed: Maths P1/P4 (70 questions), Physics P1 (160 MCQs), Physics P2 (29 structured questions) and Physics P3 (14 practical tasks). M/J is **23/23 components and 273/273 references**. Together with F/M 2025 (5 components, 67 references), overall 2025 progress is **28/51 components and 340/609 references**; O/N remains pending.
+All 23 M/J 2025 components are now reviewed: Maths P1/P4 (70 questions), Physics P1 (160 MCQs), Physics P2 (29 structured questions) and Physics P3 (14 practical tasks). M/J is **23/23 components and 273/273 references**. Together with F/M 2025 (5 components, 67 references), O/N 2025 Maths P1 is now 4/23 components and 43 references. Overall 2025 progress is **32/51 components and 383/609 references**; the remaining O/N Maths P4 and Physics P1/P2/P3 components are pending.
 
 
 ## Regression follow-up — F/M 2025 Physics P3 /33 Q2
@@ -528,3 +528,28 @@ Both variants' Q1 graph/measurement tasks and Q2 evaluation tasks were checked a
 - [9702/38 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_qp_38.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s25_ms_38.pdf)
 
 Exact regression assertions now cover all 68 references in these six additional variants, including complete question/task numbering, ordered topic/chapter/skill assignments, mapping level and direct QP source. M/J 2025 is now complete at **23/23 components and 273/273 references**.
+
+
+## O/N 2025 Mathematics P1 — completed 4/4 variants
+
+All four released October/November 2025 Pure Mathematics 1 variants were checked against their Cambridge QPs and published MS: 9709/11 (11 questions), /12 (10), /13 (11) and /15 (11), covering **43 questions**.
+
+### Final ordered topic assignments
+
+- **9709/11:** Q1 1.1; Q2 1.5+1.6; Q3 1.6; Q4 1.1+1.2; Q5 1.5; Q6 1.2; Q7 1.4+1.7; Q8 1.8; Q9 1.6; Q10 1.3; Q11 1.7+1.8.
+- **9709/12:** Q1 1.1; Q2 1.6; Q3 1.2; Q4 1.7+1.8; Q5 1.7+1.8; Q6 1.5; Q7 1.3; Q8 1.6; Q9 1.7+1.2; Q10 1.3+1.4.
+- **9709/13:** Q1 1.6; Q2 1.5; Q3 1.7; Q4 1.6; Q5 1.4; Q6 1.2; Q7 1.2; Q8 1.3+1.7; Q9 1.8; Q10 1.1+1.2; Q11 1.7.
+- **9709/15:** Q1 1.3; Q2 1.6; Q3 1.1+1.5; Q4 1.4; Q5 1.1; Q6 1.5; Q7 1.7; Q8 1.8; Q9 1.6; Q10 1.2; Q11 1.7+1.8.
+
+### Mapping correction
+
+- **9709/11 Q11:** added integration topic 1.8 alongside differentiation 1.7. The question gives the derivative and asks for the curve equation through a stated point; the published MS integrates the derivative to recover the curve.
+
+### Cambridge QP/MS source pairs
+
+- [9709/11 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_11.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_ms_11.pdf)
+- [9709/12 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_12.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_ms_12.pdf)
+- [9709/13 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_13.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_ms_13.pdf)
+- [9709/15 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_15.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_ms_15.pdf)
+
+Exact ordered assertions cover all 43 questions, complete sequential numbering, topic-level mapping and exact direct QP sources. O/N 2025 progress is **4/23 components and 43 references**; remaining O/N components are Maths P4 and Physics P1/P2/P3.

@@ -245,7 +245,7 @@ addTopics("maths","p1","9709","24","s","11","https://pastpapers.papacambridge.co
  {question:8,topicIds:["9709-p1-1.6"]},
  {question:9,topicIds:["9709-p1-1.8"]},
  {question:10,topicIds:["9709-p1-1.3"]},
- {question:11,topicIds:["9709-p1-1.7"]}
+ {question:11,topicIds:["9709-p1-1.7","9709-p1-1.8"]}
 ]);
 addTopics("maths","p1","9709","24","s","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s24_qp_13.pdf",[
  {question:1,topicIds:["9709-p1-1.6"]},
@@ -519,7 +519,7 @@ addTopics("maths","p1","9709","25","w","11","https://pastpapers.papacambridge.co
  {question:8,topicIds:["9709-p1-1.8"]},
  {question:9,topicIds:["9709-p1-1.6"]},
  {question:10,topicIds:["9709-p1-1.3"]},
- {question:11,topicIds:["9709-p1-1.7"]}
+ {question:11,topicIds:["9709-p1-1.7","9709-p1-1.8"]}
 ]);
 
 

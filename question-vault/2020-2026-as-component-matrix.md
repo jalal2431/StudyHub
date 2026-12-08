@@ -597,3 +597,15 @@ The 9702/35/M/J/25 QP/MS confirms that Q2 includes practical skill 1.4: candidat
 A reconciliation against the official component inventory identified six additional May/June variants beyond the original 17-component checkpoint. All six are now question-level reviewed: 9709/15 P1 (10), 9709/45 P4 (7), 9702/14 P1 (40), 9702/24 P2 (7), 9702/37 P3 (2) and 9702/38 P3 (2), adding **68 references**. Corrections: 9702/14 Q24 moves to chapter 8 for polarisation; 9702/37 Q2 adds practical skill 3.4 for limitations and improvements. Exact ordered assertions cover all six variants. See `question-vault/2025-question-level-verification.md` for the QP/MS source pairs and final assignments.
 
 M/J 2025 is now **23/23 components and 273/273 references**. F/M 2025 is 5/5 components and 67 references. Combined 2025 progress is **28/51 components and 340/609 references**; O/N 2025 remains pending.
+
+
+## O/N 2025 Maths P1 — 4/4 variants reviewed
+
+All four O/N/25 Maths P1 variants (/11,/12,/13,/15) are reviewed at question level, covering **43 questions**. The sole correction is 9709/11 Q11: add integration 1.8 alongside differentiation 1.7 because the curve must be recovered from its derivative and a point. Exact ordered regression assertions cover all four variants, sequential numbering, topic-level mapping and direct QP source. QP/MS pairs and final assignments are in `question-vault/2025-question-level-verification.md`.
+
+2025 progress: F/M 5/5, M/J 23/23, O/N Maths P1 4/23; combined **32/51 components and 383/609 references**. O/N Maths P4 and Physics P1/P2/P3 remain pending.
+
+
+## M/J 2024 Maths P1 /11 Q11 regression fixture
+
+The published 9709/11/M/J/24 MS allows integration as an alternative method for Q11(b)'s area calculation. The map already contains topics 1.7+1.8; only the regression fixture was stale. The expected array now matches the QP/MS-supported alternatives. No inventory change.
