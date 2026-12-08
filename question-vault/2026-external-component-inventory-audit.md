@@ -89,3 +89,12 @@ Completed all eight M/J/26 AS Maths components: 9709 P1 /11,/12,/13,/15 and P4 /
 Completed all four M/J/26 Physics P1 variants (/11,/12,/13,/14) and all four P2 variants (/21,/22,/23,/24): **8/8 components and 183/183 questions**. Corrections: /11 P1 Q33 retained the 9+10 cross-topic circuit/power tag; /13 P1 Q19 corrected to chapter 5; /21 P2 Q1 adds chapter 3; /24 P2 Q1 adds chapter 1. Exact ordered regression assertions cover all 183 questions and direct QP sources. Full arrays and QP/MS pairs: [2026 question-level verification](2026-question-level-verification.md).
 
 2026 progress is now **21/28 components and 321/335 references**: F/M 5/5 (67), M/J Maths 8/8 (71), M/J Physics P1/P2 8/8 (183). Remaining M/J Physics P3: seven variants / 14 tasks; O/N remains pending release.
+
+
+## Final May/June 2026 Physics P3 completion — 8 December 2026
+
+The seven released M/J Physics P3 variants (/31,/32,/33,/34,/35,/37,/38) have now been checked against their QP/MS pairs at question/task level. Both tasks in every variant are represented: **14/14 practical tasks**. The map's /32 Q2 skill set was corrected to include results-table construction, curved-graph plotting and graph read-off/interpretation, which the other six Q2 variants do not require.
+
+This completes the released 2026 AS question-level inventory: **28/28 components and 335/335 references**. F/M is 5/5 (67); M/J Maths P1/P4 is 8/8 (71); M/J Physics P1/P2 is 8/8 (183); M/J Physics P3 is 7/7 (14). O/N 2026 remains pending release. No O/N placeholders have been added.
+
+Full question-level arrays and Cambridge QP/MS source pairs: [2026 question-level verification](2026-question-level-verification.md).
