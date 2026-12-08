@@ -1053,6 +1053,18 @@ await page.selectOption("#tn-subject","cs");
   check(await page.locator(".tn-result").count()===40&&fm19PhysicsP1Text.includes("9702/12/F/M/19 Q1")&&fm19PhysicsP1Text.includes("9702/12/F/M/19 Q40"),"Physics P1 F/M 2019 /12 exposes all forty MCQs");
   check(fm19PhysicsP1Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m19_qp_12.pdf"),"Physics P1 F/M 2019 /12 opens its exact direct question paper");
 
+
+  // 2019 F/M Physics P2 /22: all seven structured questions.
+  await page.selectOption("#tn-subject","physics");
+  await page.selectOption("#tn-paper","p2");
+  await page.selectOption("#tn-year","19");
+  await page.selectOption("#tn-session","m");
+  await page.selectOption("#tn-chapter","all");
+  const fm19PhysicsP2Text=await page.locator("#tn-question-results").textContent();
+  const fm19PhysicsP2Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  check(await page.locator(".tn-result").count()===7&&fm19PhysicsP2Text.includes("9702/22/F/M/19 Q1")&&fm19PhysicsP2Text.includes("9702/22/F/M/19 Q7"),"Physics P2 F/M 2019 /22 exposes all seven structured questions");
+  check(fm19PhysicsP2Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m19_qp_22.pdf"),"Physics P2 F/M 2019 /22 opens its exact direct question paper");
+
   // February/March 2026 AS gap closure: all five released P1/P2/P3 components.
   await page.selectOption("#tn-subject","maths");
   await page.selectOption("#tn-paper","p1");
