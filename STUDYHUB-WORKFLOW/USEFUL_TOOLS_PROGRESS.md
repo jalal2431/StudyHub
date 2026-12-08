@@ -4,7 +4,7 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `3edb240032b1831cd31223e023b1c95ce2eda447`
+**Current main code checkpoint:** `9aa7867a9a596e71973182dc11b4055297ad9d7e`
 
 > This document is the authoritative continuation checkpoint for the **Useful Tools** project. It incorporates the user's supplied “Useful Tools — complete development plan” and the accompanying agreement to develop the tools in sequence, publish each completed milestone to `main`, and keep this progress document updated. It supersedes the mistaken CS-focused direction in the previous continuation.
 
@@ -920,3 +920,28 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 1. Public Pages visual deployment QA remains outstanding; perform it when a browser session is available.
 2. Continue only the targeted audit of active UI/test metadata and source-backed paper coverage. Do not begin A2 expansion unless the user explicitly changes the AS-first scope.
 3. Preserve the all-variant QP/MS verification standard; never infer missing or unreleased papers.
+
+
+## 22. Current checkpoint — 9 December 2026, after PR #156
+
+### Exact CS catalogue-to-map reconciliation guard
+- PR **#156 — test: enforce exact CS AS catalogue variant coverage** merged to `main` as `9aa7867a9a596e71973182dc11b4055297ad9d7e`.
+- Added a set-equality regression assertion in `useful-tools/topical-navigator/topical-map-tests.js`: every current-syllabus 9618 AS P1/P2 component mapped for 2021–2026 must match the corresponding component set in `past-papers/catalogue.js`, with no missing catalogue variants and no extra mapped variants.
+- Existing assertions remain: **66 components / 522 question references** for current-syllabus 9618 AS P1/P2. The change is test-only; it does not alter any paper mappings, question references, QP/MS URLs or user progress.
+- Useful Tools regression workflow **48157573585** completed successfully. The catalogue/map validation, Workload Manager browser suite, Topical Navigator browser suite and Study Timer browser suite all passed, along with calculator and syntax checks.
+- PR #156 was merged only after the full workflow passed and GitHub reported the PR mergeable/clean.
+
+### Active UI metadata audit
+- Rechecked the current Topical Navigator external-bank cards: the old provider question totals, chapter counts and 2016–2025 archive claims are absent. The four provider links remain and the copy now tells users to confirm syllabus edition and paper coverage at the provider.
+- Rechecked the active homepage and subject landing pages. Their chapter/coverage descriptions are scoped to the actual learning workspaces and retain caveats about partial or in-progress notes; no new unsupported provider totals were reintroduced.
+- The Topical Navigator archive-year display remains data-derived from the Paper Finder catalogue.
+
+### Current mainline
+- Latest code checkpoint: `9aa7867a9a596e71973182dc11b4055297ad9d7e`.
+- PR #154, #155 and #156 are merged.
+- Verified totals remain unchanged: 3,678 global topical references; 1,086 Paper Finder component records; 92 Workload Manager AS topics; 257 Maths/Physics components with 3,119 references; 66 current-syllabus CS components with 522 references; 3,641 combined current-syllabus AS references.
+
+### Next actions
+1. Continue the targeted source-backed audit of paper variants and active UI metadata; do not start A2 expansion unless the user changes the AS-first scope.
+2. Public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance remain unverified without an appropriate browser/account session.
+3. Keep the all-variant QP/MS standard. Do not infer missing or unreleased papers.
