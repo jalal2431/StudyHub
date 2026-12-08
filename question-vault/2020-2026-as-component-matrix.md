@@ -630,3 +630,10 @@ O/N 2025 progress is **12/23 components and 231 references** (Maths P1 4/4, Math
 All four Physics P2 variants (/21,/22,/23,/24) are reviewed at question level: **24 structured questions**. Exact ordered chapter arrays, complete question numbering, chapter-level classification and direct QP source assertions cover every variant. The existing map assignments were retained after QP/MS review. See `question-vault/2025-question-level-verification.md`.
 
 O/N 2025 progress is **16/23 components and 255 references** (Maths P1/P4 and Physics P1/P2 all complete). Combined 2025 question-level progress is **44/51 components and 595/609 references**; O/N Physics P3 remains pending.
+
+
+## 2025 O/N Physics P3 question-level completion — 8 December 2026
+
+All seven available Physics P3 variants (/31,/33,/34,/35,/36,/37,/38) are reviewed at practical-task level: **14 tasks**. Exact ordered skill arrays and topic-level mapping assertions cover both tasks in every variant. Two genuine omissions were fixed: /33 Q2 and /34 Q2 now include evaluation skill `3.4`, explicitly assessed in their mark schemes' limitations/improvements parts. See `question-vault/2025-question-level-verification.md`.
+
+This closes O/N 2025 at **23/23 components and 269 references**. Combined 2025 question-level progress is now **51/51 components and 609/609 references**.
