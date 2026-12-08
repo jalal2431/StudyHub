@@ -56,7 +56,7 @@ for(const rec of map){
  }
 }
 assert.deepEqual(missingPapers,[],"all mapped paper variants exist in the paper catalogue: "+missingPapers.join(", "));
-assert.equal(map.length,4099,"question map includes 2019 Maths P1/P4 coverage plus Physics P1 F/M /12, M/J /11–/13, O/N /11–/13 and F/M P2 /22 components");
+assert.equal(map.length,4106,"question map includes 2019 Maths P1/P4 coverage plus Physics P1 F/M /12, M/J /11–/13, O/N /11–/13, F/M P2 /22 and M/J P2 /21–/23 components");
 /* Current-syllabus AS Computer Science: all catalogue-listed 9618 P1/P2 variants from 2021–2026. */
 const currentCSAS=map.filter(r=>r.subject==="cs"&&r.code==="9618"&&["p1","p2"].includes(r.paperId)&&Number(r.year)>=21&&Number(r.year)<=26);
 const currentCSComponents=new Set(currentCSAS.map(r=>[r.year,r.session,r.component].join("/")));
@@ -233,7 +233,7 @@ assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p3").every(r=>r.mapp
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"Maths P1 topic-level mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"CS P1 topic-level mappings are present");
 const countsBySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
-assert.deepEqual(countsBySubject,{physics:2596,maths:944,cs:559},"subject totals include 2019 F/M P1 /12, M/J P1 /11–/13, O/N P1 /11–/13 and F/M P2 /22 Physics components and completed 2019 Maths P1/P4 coverage");
+assert.deepEqual(countsBySubject,{physics:2603,maths:944,cs:559},"subject totals include 2019 F/M P1 /12 and P2 /22, M/J P1 /11–/13 and P2 /21–/23, O/N P1 /11–/13 Physics components and completed 2019 Maths P1/P4 coverage");
 assert.ok(map.some(r=>r.subject==="maths"&&r.year==="23"&&r.component==="12"),"Maths 2023 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.year==="23"&&r.component==="12"),"CS 2023 Paper 12 topic mappings are present");
 const mj22Counts={"11":6,"12":9,"13":8,"21":8,"22":8,"23":9};
@@ -1100,7 +1100,7 @@ for(const [sk,papersForSubject] of Object.entries(paperIds)){
  }
 }
 const bySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
-assert.equal(bySubject.physics,2596,"Physics map total includes 2019 F/M P1 /12 and P2 /22, M/J P1 /11–/13 and P2 /21–/22, O/N P1 /11–/13, and five February/March 2026 AS component additions");
+assert.equal(bySubject.physics,2603,"Physics map total includes 2019 F/M P1 /12 and P2 /22, M/J P1 /11–/13 and P2 /21–/23, O/N P1 /11–/13, and five February/March 2026 AS component additions");
 const physicsP2_2024=[["s","21",7],["s","22",7],["s","23",6],["w","21",7],["w","22",6],["w","23",7]];
 for(const [session,component,count] of physicsP2_2024){
  const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="24"&&r.session===session&&r.component===component);

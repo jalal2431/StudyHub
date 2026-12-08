@@ -1608,6 +1608,15 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 - Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
 
 
+
+## 51. Current checkpoint — 9 December 2026, PR #164 regression correction
+
+- PR #164 is open for 9702/23/M/J/19: https://github.com/jalal2431/StudyHub/pull/164.
+- Initial full workflow **#48189090156** (run 807) passed grade-calculator, workload hierarchy/sync and paper catalogue checks, then stopped at the topical-map aggregate assertion. The map correctly contained **4,106** references after adding seven /23 questions, but three older aggregate assertions still expected **4,099 / Physics 2,596**.
+- Updated all three aggregate checks to **4,106 total / Physics 2,603 / Maths 944 / CS 559**, with the component description now including M/J P2 /23. The /23 per-question assertions and browser test remain intact.
+- Fix is being committed to the same PR branch; rerun the full workflow on the new PR head. No merge until all required checks and all browser suites pass.
+- Current component status remains **11/25 Physics components mapped**; 14 remain. Next after PR #164 is 9702/21/O/N/19.
+
 ## 50. Current checkpoint — 9 December 2026, eleventh 2019 Physics component
 
 ### PR #163 merged; next component in progress
@@ -1623,7 +1632,7 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 - Current branch totals after /23 addition: **4,106 references** (Physics **2,603**, Maths **944**, CS **559**). 2019 Physics progress: **11 of 25 components mapped; 14 remain**.
 
 ### Validation / merge status
-- The /23 changes are on `topical/2019-9702-as-p2-v3`; they are not yet committed/PR-tested. Run the full Useful Tools workflow on the final branch head before opening/merging the next PR.
+- PR #164 is open on `topical/2019-9702-as-p2-v3`. Run the full Useful Tools workflow on the final branch head; run 807 exposed stale aggregate counts, now corrected in the latest branch commit.
 - Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
 
 ### Resume point
