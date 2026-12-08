@@ -1,0 +1,213 @@
+# AS topical question-bank expansion — 2019 to 2015
+
+**Current working branch:** `topical/2019-9709-9702-as`  
+**Base branch:** `main`  
+**Start date:** 9 December 2026 (PKT)  
+**Scope:** Cambridge 9709 Mathematics P1/P4 and 9702 Physics P1/P2/P3 only  
+**Target years:** 2019, 2018, 2017, 2016, 2015, descending  
+**Current status:** 2019 Maths P1: four components mapped (M/J /11, /12, /13; F/M /12), with explicit legacy/off-syllabus handling and regression assertions
+
+## Operating rules
+
+1. Work year-by-year and subject-by-subject. Finish and validate a component before moving to the next.
+2. For each component, verify the exact QP and matching MS, confirm the printed component identity and final question/task, then classify every numbered question/task against the existing syllabus taxonomy.
+3. Store only question numbers and syllabus metadata in the map; do not copy question wording, diagrams, or mark-scheme content.
+4. Preserve exact session and component suffixes. Do not assume numeric gaps are missing papers or transfer variants between sessions.
+5. Keep source inventory status separate from topical-map status:
+   - **Inventory verified:** component is independently evidenced by Cambridge session documentation/thresholds.
+   - **Catalogue verified:** exact QP and matching MS URLs are present.
+   - **Mapped:** all questions/tasks have topical tags.
+   - **Endpoint verified:** map runs continuously from Q1 through the final numbered QP question/task.
+6. If a source is unavailable or unreadable, mark it blocked/pending. Never guess a topic assignment or invent a paper.
+7. After each meaningful batch, update this tracker, `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md`, and the top continuation block in `STUDYHUB-WORKFLOW/CHATGPT_HANDOVER.md`.
+8. Keep the work on a dedicated branch and use a PR with tests before merging. Avoid direct commits to main for map changes.
+
+## Existing baseline (main before this expansion)
+
+- 3,678 total topical question references.
+- Physics: 2,296 references.
+- Maths: 823 references.
+- Computer Science: 559 references (current 9618 and separately retained legacy 9608).
+- Maths/Physics catalogue years include 2016–2026 plus 2015? **No 2015 Maths/Physics manifest has been established in the current catalogue.**
+- Maths/Physics topical map contains no 2016–2019 mappings yet. Existing 2015 hits in the map are false positives from 9608 direct-file path strings and must not be counted as 2015 Maths/Physics mappings.
+- The 2020–2026 Maths/Physics bank has 257 components and 3,119 references; that is the frozen baseline for this expansion.
+
+## Year-level register
+
+| Year | Catalogue coverage | External inventory audit | Maths P1/P4 mapping | Physics P1/P2/P3 mapping | Status |
+|---|---|---|---|---|---|
+| 2019 | Present: F/M, M/J, O/N manifests | Not yet consolidated | 0 components at start | 0 components at start | In progress |
+| 2018 | Present: F/M, M/J, O/N manifests | Pending | 0 | 0 | Queued |
+| 2017 | Present: F/M, M/J, O/N manifests | Pending | 0 | 0 | Queued |
+| 2016 | Present: F/M, M/J, O/N manifests; legacy Maths P/S3 entries must be excluded from agreed P1/P4 scope | Pending | 0 | 0 | Queued |
+| 2015 | No Maths/Physics catalogue manifest confirmed | Pending source discovery and inventory | 0 | 0 | Blocked pending catalogue/source audit |
+
+**Important:** The manifest counts are catalogue records, not proof that every listed component was actually released or is relevant to the agreed AS papers. Use official Cambridge session thresholds to establish expected sets before calling a year complete. The current catalogue includes A2 components as well; exclude all outside-scope papers.
+
+## Component-level register — 2019
+
+The following are the candidate component keys present in the catalogue manifests. Each row must be reconciled against official session inventory before being treated as an expected component.
+
+### Mathematics 9709
+- F/M 2019: P1 /12, P4 /42.
+- M/J 2019: P1 /11, /12, /13; P4 /41, /42, /43.
+- O/N 2019: P1 /11, /12, /13; P4 /41, /42, /43.
+
+### Physics 9702
+- F/M 2019: P1 /12, P2 /22, P3 /33.
+- M/J 2019: P1 /11, /12, /13; P2 /21, /22, /23; P3 /31, /32, /33, /34, /35.
+- O/N 2019: P1 /11, /12, /13; P2 /21, /22, /23; P3 /31, /33, /34, /35, /36.
+
+## Detailed progress — 2019
+
+| Subject | Session | Paper | Component | QP/MS identity | Final Q | Map status | Endpoint test |
+|---|---|---|---|---|---:|---|---|
+| Maths | M/J | P1 | /11 | Verified exact QP + matching MS | 11 | 10 current-topic questions + Q7 legacy/off-syllabus | Added; run in PR CI |
+| Maths | M/J | P1 | /12 | Verified QP and matching MS identity via independent archive copy | 11 | 10 current-topic questions + Q8 legacy/off-syllabus | Added; run in PR CI |
+| Maths | M/J | P1 | /13 | Verified exact QP + matching published MS | 10 | 9 current-topic questions + Q6 legacy/off-syllabus | Added; run in PR CI |
+| Maths | M/J | P4 | /41 | Pending | — | Not started | Pending |
+| Maths | M/J | P4 | /42 | Pending | — | Not started | Pending |
+| Maths | M/J | P4 | /43 | Pending | — | Not started | Pending |
+| Maths | F/M | P1 | /12 | Verified exact QP + published matching MS identity | 10 | 9 current-topic questions + Q5 legacy/off-syllabus | Added; run in PR CI |
+| Maths | F/M | P4 | /42 | Pending | — | Not started | Pending |
+| Maths | O/N | P1 | /11 | Verified exact QP + matching published MS | 11 | 10 current-topic questions + Q10 legacy/off-syllabus | Added; run in PR CI |\n| Maths | O/N | P1 | /12 | Verified exact QP + matching published MS | 10 | 9 current-topic questions + Q7 legacy/off-syllabus | Added; run in PR CI |\n| Maths | O/N | P1 | /13 | Verified exact QP + matching published MS | 11 | 10 current-topic questions + Q10 legacy/off-syllabus | Added; run in PR CI |
+| Maths | O/N | P4 | /41, /42, /43 | Pending | — | Not started | Pending |
+| Physics | All 2019 | P1/P2/P3 | All | Pending | — | Not started | Pending |
+
+This is a starter register. Expand Physics into one row per component as each source is verified. Update statuses only after source inspection and tests.
+
+## First component source note
+
+- Component: 9709/11/M/J/19, Pure Mathematics 1.
+- QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s19_qp_11.pdf
+- MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s19_ms_11.pdf
+- QP cover confirms Cambridge 9709/11, Paper 1 P1, May/June 2019, 75 marks.
+- Matching MS cover confirms 9709/11, Paper 1, May/June 2019, 75 marks.
+- Final numbered question: Q11.
+- Question-level assignments are based on inspection of the QP and corroborated with the matching MS. The working map will store only the topic IDs, question number and QP source URL.
+
+## Latest completed components — 9709/11 and /12 M/J/19
+
+- Q1 binomial expansion → Series (1.6).
+- Q2 tangent to curve → Coordinate geometry (1.3) and differentiation (1.7).
+- Q3 sector area/perimeter → Circular measure (1.4).
+- Q4 coordinate geometry of trapezium → Coordinate geometry (1.3).
+- Q5 quadratic form, range and composite function → Quadratics (1.1) and Functions (1.2).
+- Q6 trigonometric identity/equation → Trigonometry (1.5).
+- Q7 3D vectors and scalar product → retained as legacy/off-syllabus; not falsely assigned to current P1 taxonomy.
+- Q8 geometric progression and AP/GP sums → Series (1.6).
+- Q9 trigonometric function range/graph and inverse → Functions (1.2) and Trigonometry (1.5).
+- Q10 second derivative, integration and stationary points → Differentiation (1.7) and Integration (1.8).
+- Q11 normal to curve and bounded area → Differentiation (1.7) and Integration (1.8).
+
+The /11 assignments were classified from the printed QP and checked against the matching MS. Its Q7 vector question is retained as a legacy/off-syllabus record because the current P1 taxonomy has no vector topic. The /12 paper has 11 numbered questions: Q1 series; Q2 coordinate geometry; Q3 differentiation/integration; Q4 trigonometry; Q5 circular measure; Q6 trigonometric graphs; Q7 functions; Q8 vector methods marked legacy/off-syllabus; Q9 coordinate geometry/differentiation; Q10 series; Q11 differentiation/integration. Its QP cover confirms 9709/12, M/J 2019, 75 marks; the matching MS identity is corroborated by an independent archive copy. Both QP source URLs are asserted in regression tests. Only topic IDs, question numbers and source metadata are stored.
+
+
+### Third completed component — 9709/12/F/M/19
+
+- QP source: `https://www.cienotes.com/wp-content/uploads/2020/01/9709_m19_qp_12.pdf` (exact QP file name `9709_m19_qp_12.pdf`; Cambridge cover identifies 9709/12, February/March 2019, 75 marks; ten numbered questions).
+- Matching MS: `https://www.cienotes.com/wp-content/uploads/2020/01/9709_m19_ms_12.pdf` (published Cambridge mark scheme cover identifies 9709/12, March 2019, maximum 75; Q1–Q10 are present).
+- Catalogue QP URL retained in the topical map: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m19_qp_12.pdf`.
+- Q1 binomial expansion → Series (1.6).
+- Q2 integrate a derivative and use curve points → Integration (1.8).
+- Q3 area between circular arcs/sectors → Circular measure (1.4).
+- Q4 first/second derivatives and stationary points → Differentiation (1.7).
+- Q5 3D vectors/scalar product → legacy/off-syllabus for the current AS P1 taxonomy.
+- Q6 geometric progression and arithmetic progression → Series (1.6).
+- Q7 trigonometric equation and tangent graph → Trigonometry (1.5).
+- Q8 quadratic form, decreasing interval, inverse/composite functions → Quadratics (1.1) and Functions (1.2).
+- Q9 volume of revolution and normal to a curve → Integration (1.8) and Differentiation (1.7).
+- Q10 curve/line intersections, tangent and normal → Coordinate geometry (1.3) and Differentiation (1.7).
+- All ten questions are represented continuously; Q5 remains a visible legacy record, not falsely assigned to a current topic. No question wording is stored.
+
+
+### Fourth completed component — 9709/13/M/J/19
+
+- QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s19_qp_13.pdf`. Cambridge cover identifies Mathematics 9709/13, Paper 1 Pure Mathematics 1, May/June 2019, 75 marks; the paper contains ten numbered questions.
+- Matching published MS: `https://backyang.com/pastpapers/media/pastpaper/caie/AS%20and%20A%20Level/Mathematics%20%289709%29/2019/2019%20summer/9709_s19_ms_13.pdf`. The cover identifies 9709/13, May/June 2019, maximum mark 75; the scheme includes Q1–Q10. An additional published copy is available at `https://dynamicpapers.com/wp-content/uploads/2015/09/9709_s19_ms_13.pdf`.
+- Q1 completing the square and inequality → Quadratics (1.1).
+- Q2 binomial expansion → Series (1.6).
+- Q3 sector/triangle geometry → Circular measure (1.4).
+- Q4 composite and inverse functions → Functions (1.2).
+- Q5 arithmetic and geometric progression sums → Series (1.6).
+- Q6 3D vectors and scalar product → legacy/off-syllabus for the current AS P1 taxonomy.
+- Q7 circle equation, equidistance and intersections → Coordinate geometry (1.3).
+- Q8 stationary points, integration and curve conditions → Differentiation (1.7) and Integration (1.8).
+- Q9 range and solution count for a trigonometric graph/equation → Trigonometry (1.5).
+- Q10 tangent, area between curve and tangent, and related rate → Differentiation (1.7) and Integration (1.8).
+- All ten questions are mapped continuously; Q6 is retained as a visible legacy record, not forced into a current syllabus topic. No question wording is stored.
+
+
+### Fifth completed component — 9709/11/O/N/19
+
+- QP source: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w19_qp_11.pdf`. The independently inspected Cambridge QP cover identifies 9709/11, Paper 1 Pure Mathematics 1, October/November 2019, 75 marks and 20 printed pages; Q1–Q11 are present.
+- Matching published MS: `https://www.teachifyme.com/wp-content/uploads/2020/03/9709_w19_ms_11.pdf`. The MS cover identifies 9709/11, Paper 1, October/November 2019, maximum 75; its question tables include Q1–Q11.
+- Q1 binomial expansion / term independent of x → Series (1.6).
+- Q2 increasing function and derivative sign → Differentiation (1.7).
+- Q3 tangent to cubic curve and constants → Coordinate geometry (1.3) and Differentiation (1.7).
+- Q4 geometric progression and sum → Series (1.6).
+- Q5 trigonometric equation → Trigonometry (1.5).
+- Q6 tangent line to a quadratic curve → Coordinate geometry (1.3) and Differentiation (1.7).
+- Q7 range, composite function and inverse → Functions (1.2).
+- Q8 sector arc length, perimeter and area → Circular measure (1.4).
+- Q9 integration, second derivative and stationary point → Differentiation (1.7) and Integration (1.8).
+- Q10 3D position vectors, perpendicularity and trapezium area → legacy/off-syllabus for the current AS P1 taxonomy.
+- Q11 completing the square and volume of revolution → Quadratics (1.1) and Integration (1.8).
+- All eleven questions are represented continuously; Q10 remains a visible legacy record. No question wording is stored.
+
+
+### Sixth completed component — 9709/12/O/N/19
+
+- QP: `https://www.teachifyme.com/wp-content/uploads/2020/03/9709_w19_qp_12.pdf`; Cambridge cover identifies 9709/12, Paper 1 Pure Mathematics 1, October/November 2019, 75 marks and 19 printed pages plus a blank page. The paper contains ten numbered questions.
+- Matching published MS: `https://www.cienotes.com/wp-content/uploads/2020/01/9709_w19_ms_12.pdf`; cover identifies 9709/12, Paper 1, October/November 2019, maximum 75; Q1–Q10 are present.
+- Catalogue QP URL retained in the topical map: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w19_qp_12.pdf`.
+- Q1 binomial expansion → Series (1.6).
+- Q2 midpoint and parallel line → Coordinate geometry (1.3).
+- Q3 integrate a derivative and use curve points → Integration (1.8).
+- Q4 arc length, tangent lengths and sector/segment area → Circular measure (1.4).
+- Q5 cone volume optimization and stationary maximum → Differentiation (1.7).
+- Q6 trigonometric equation and cosine-function range → Trigonometry (1.5).
+- Q7 3D position vectors, lengths and scalar product → legacy/off-syllabus for the current AS P1 taxonomy.
+- Q8 arithmetic and geometric progressions, finite and infinite sums → Series (1.6).
+- Q9 quadratic tangency/discriminant, inequality, inverse/composite functions and completing the square/range → Quadratics (1.1), Functions (1.2) and Differentiation (1.7).
+- Q10 differentiation, normal, integration and bounded area → Differentiation (1.7) and Integration (1.8).
+- All ten questions are represented continuously; Q7 remains a visible legacy record. No question wording is stored.
+
+
+### Seventh completed component — 9709/13/O/N/19
+
+- QP: `https://www.teachifyme.com/wp-content/uploads/2020/03/9709_w19_qp_13.pdf`; Cambridge cover identifies Mathematics 9709/13, Paper 1 Pure Mathematics 1, October/November 2019, 75 marks and 20 printed pages. It contains Q1–Q11.
+- Matching published MS: `https://www.teachifyme.com/wp-content/uploads/2020/03/9709_w19_ms_13.pdf`; cover identifies 9709/13, Paper 1, October/November 2019, maximum 75; its question tables include Q1–Q11.
+- Catalogue QP URL retained in the topical map: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w19_qp_13.pdf`.
+- Q1 binomial expansion → Series (1.6).
+- Q2 completing the square and inverse-function domain → Quadratics (1.1) and Functions (1.2).
+- Q3 stationary-point interval from the derivative → Differentiation (1.7).
+- Q4 circular region/sector area → Circular measure (1.4).
+- Q5 cuboid surface area/volume relation and related rates → Differentiation (1.7).
+- Q6 line/curve intersections, discriminant and tangency → Quadratics (1.1) and Coordinate geometry (1.3).
+- Q7 trigonometric identity and equation solving → Trigonometry (1.5).
+- Q8 decreasing interval and recovering the function from its derivative → Differentiation (1.7) and Integration (1.8).
+- Q9 geometric progression and sum to infinity → Series (1.6).
+- Q10 3D position vectors, collinearity, perpendicularity and triangle area → legacy/off-syllabus for the current AS P1 taxonomy.
+- Q11 normal to a curve and volume of revolution → Differentiation (1.7) and Integration (1.8).
+- All eleven questions are represented continuously; Q10 remains a visible legacy record. No question wording is stored.
+
+## Next execution order
+
+1. 2019 Maths P1 components in the catalogue are mapped for F/M /12, M/J /11–/13, O/N /11–/13. Before calling the P1 session complete, reconcile the expected released regional component set against independent session evidence; then proceed to P4.
+2. Complete 2019 Physics P1, P2 and P3, session by session.
+3. Run catalogue-to-map and endpoint tests; inspect source inventory discrepancies.
+4. Update year audit and mark 2019 complete only when every expected component is verified and mapped.
+5. Repeat for 2018, 2017, 2016.
+6. For 2015, first determine whether the requested 9709/9702 syllabuses and paper archives provide a usable, complete source set; add catalogue records only with exact QP/MS evidence.
+
+## New-chat resume instructions
+
+A new ChatGPT chat should:
+1. Read this file first.
+2. Read the latest Section in `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md`.
+3. Read the top continuation block in `STUDYHUB-WORKFLOW/CHATGPT_HANDOVER.md`.
+4. Check the current branch and PR state in GitHub before editing.
+5. Fetch the latest `topical-map.js`, `topical-map-tests.js`, `catalogue.js`, and the relevant year/component source audit.
+6. Continue from the first component whose map status is not complete. Do not repeat completed work or overwrite newer files.
+7. Keep all map work on the current topical expansion branch unless a deliberate year-specific branch split is documented here.
