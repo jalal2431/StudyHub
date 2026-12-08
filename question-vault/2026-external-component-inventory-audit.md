@@ -82,3 +82,10 @@ The wider inventory remains 28 released components / 335 references: F/M 5/5 rev
 Completed all eight M/J/26 AS Maths components: 9709 P1 /11,/12,/13,/15 and P4 /41,/42,/43,/45. Exact ordered topic assertions cover **71/71 questions**. The P1 audit corrected missing cross-topic coverage in /11 Q9/Q10, /12 Q5/Q9/Q10, /13 Q6 and /15 Q4/Q6/Q8/Q9/Q11. Mechanics assignments were reviewed and retained. Full arrays and QP/MS pairs: [2026 question-level verification](2026-question-level-verification.md).
 
 2026 question-level progress is now 13/28 components and 138/335 references: F/M 5/5 (67), M/J Maths 8/8 (71). The remaining 15 M/J Physics components account for 197 references; O/N remains pending release.
+
+
+## May/June 2026 Physics P1/P2 question-level review — 8 December 2026
+
+Completed all four M/J/26 Physics P1 variants (/11,/12,/13,/14) and all four P2 variants (/21,/22,/23,/24): **8/8 components and 183/183 questions**. Corrections: /11 P1 Q33 retained the 9+10 cross-topic circuit/power tag; /13 P1 Q19 corrected to chapter 5; /21 P2 Q1 adds chapter 3; /24 P2 Q1 adds chapter 1. Exact ordered regression assertions cover all 183 questions and direct QP sources. Full arrays and QP/MS pairs: [2026 question-level verification](2026-question-level-verification.md).
+
+2026 progress is now **21/28 components and 321/335 references**: F/M 5/5 (67), M/J Maths 8/8 (71), M/J Physics P1/P2 8/8 (183). Remaining M/J Physics P3: seven variants / 14 tasks; O/N remains pending release.
