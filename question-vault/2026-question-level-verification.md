@@ -148,3 +148,58 @@ The Mechanics map was checked and retained. In particular, /43 Q7 separates Newt
 - [9709/45 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_qp_45.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s26_ms_45.pdf)
 
 Exact ordered regression assertions cover all 71 questions, sequential numbering, topic-level mapping and exact direct QP source for each component.
+
+
+## May/June 2026 Physics P1 and P2 — completed 8/8 components
+
+All four M/J/26 Physics P1 variants and all four P2 variants were reviewed against their matching Cambridge QPs and published MSs. This batch covers **183 questions**: 160 MCQs across P1 and 23 structured questions across P2.
+
+### 9702 Physics Paper 1 — final ordered chapter assignments
+
+- **/11:** Q1–10: 1,1,1,1,2,2,2,2,3,1+3; Q11–20: 3,3,4,4,4,1,5,2+5,5,6; Q21–30: 6,6,7,7,7,7,8,8,8,8; Q31–40: 9,9,9+10,9,10,10,9+10,9+11,11,11.
+- **/12:** Q1–10: 1,1,4,1,2,2,2,2,3,3; Q11–20: 3,3,4,4,4,4,5,5,6,6; Q21–30: 6,7,7,7,7,8,8,8,8,9; Q31–40: 9,9,9,10,10,10,10,11,11,11.
+- **/13:** Q1–10: 1,1,1,1,3,2,2,3,3,3; Q11–20: 3,4,4,4,4,5,5,5,5,6; Q21–30: 6,6,7,7,7,7,8,8,8,8; Q31–40: 9,9,9,9,10,10,10,11,11,11.
+- **/14:** Q1–10: 1,1,1,1,2,2,2,3,3,3; Q11–20: 1+3,4,4,4,4,5,2+5,5,6,6; Q21–30: 6,6,7,7,7,7,7+8,8,8,8; Q31–40: 9,9,9+10,10,10,9+10,11,11,11,11.
+
+P1 corrections confirmed in this review:
+- **/11 Q33:** retained the cross-chapter 9+10 tag for resistor-network power: electricity/power plus D.C. circuit topology.
+- **/13 Q19:** corrected from chapter 6 to **chapter 5**. The question calculates useful and wasted power from fuel energy input; it is Work, Energy and Power, not Deformation of Solids.
+- Other P1 arrays were checked and retained.
+
+### 9702 Physics Paper 2 — final ordered chapter assignments
+
+| Component | Ordered question-to-chapter assignments |
+|---|---|
+| /21 | Q1 2+3; Q2 6; Q3 7; Q4 9; Q5 11 |
+| /22 | Q1 1+2; Q2 3+4+6; Q3 7+8; Q4 5+9; Q5 9+10; Q6 1+3+11 |
+| /23 | Q1 2+3; Q2 6; Q3 7+8; Q4 9+10; Q5 11 |
+| /24 | Q1 1+2+3+5; Q2 1+4+6; Q3 7+8; Q4 3+4; Q5 9+10; Q6 9; Q7 11 |
+
+P2 corrections:
+- **/21 Q1:** added chapter 3 Dynamics alongside chapter 2 Kinematics. The question defines force and assesses the rocket's changing mass, acceleration and thrust from its speed–time graph.
+- **/24 Q1:** added chapter 1 Physical Quantities and Units alongside kinematics, dynamics and energy. Part (a) explicitly tests scalar/vector classification before the motion and energy parts.
+- The remaining P2 mappings were checked and retained. /21 has five questions, /22 six, /23 five and /24 seven.
+
+### Cambridge QP/MS source pairs
+
+**Paper 1**
+- [9702/11 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_11.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_11.pdf)
+- [9702/12 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_12.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_12.pdf)
+- [9702/13 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_13.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_13.pdf)
+- [9702/14 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_14.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_14.pdf)
+
+**Paper 2**
+- [9702/21 QP](https://dynamicpapers.com/wp-content/uploads/2026/11/9702%20Physics%20June%202026%20Question%20Paper%20%2021.pdf?dl=1) · [MS](https://dynamicpapers.com/paper/2026/11/9702%20Physics%20June%202026%20Mark%20Scheme%20%2021/)
+- [9702/22 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_22.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_22.pdf)
+- [9702/23 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_23.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_23.pdf)
+- [9702/24 QP](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_qp_24.pdf) · [MS](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s26_ms_24.pdf)
+
+Exact ordered regression assertions cover all 183 questions, complete numbering, chapter-level mapping and exact direct QP source for each component.
+
+## 2026 progress checkpoint
+
+- F/M: 5/5 components, 67/67 references reviewed.
+- M/J Maths P1/P4: 8/8 components, 71/71 questions reviewed.
+- M/J Physics P1/P2: 8/8 components, 183/183 questions reviewed.
+- Combined: **21/28 components and 321/335 references**.
+- Remaining: M/J Physics P3, seven variants / 14 practical tasks. O/N 2026 remains pending publication.
