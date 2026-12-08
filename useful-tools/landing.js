@@ -52,7 +52,7 @@ if(workloadTarget){
 var archiveTarget=document.getElementById("topical-archive-range");
 if(archiveTarget){
  if(Array.isArray(catalogue)&&catalogue.length){
-  var archiveYears=catalogue.map(function(p){return String(p.year);}).filter(function(y){return /^\\d{2}$/.test(y);}).map(Number);
+  var archiveYears=catalogue.map(function(p){return String(p.year);}).filter(function(y){return /^\d{2}$/.test(y);}).map(Number);
   if(archiveYears.length){
    var archiveRange="20"+Math.min.apply(null,archiveYears)+"–20"+Math.max.apply(null,archiveYears);
    archiveTarget.textContent=archiveRange+" paper archive";
