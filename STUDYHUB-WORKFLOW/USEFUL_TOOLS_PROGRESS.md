@@ -989,6 +989,6 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 
 ### Current mainline and next actions
 - Latest production code merge remains `8b25658647cf9fcdaaa3b110615ecf616ab94eab` (PR #157).
-- Inventory-audit documentation is on the audit branch pending PR review/CI; do not describe it as merged until confirmed.
+- Cross-year 9618 inventory audit merged in PR #158 as `f12d596fb900891fd1bf435ab41ec50bd4348a46`; audit file: `question-vault/2021-2026-9618-as-external-inventory-audit.md`.
 - Next: review the documentation-only PR and its checks; then continue the separate AS Maths/Physics external inventory audit. Keep public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance marked unverified.
 - Recheck 9618 O/N 2026 after the scheduled 7 January 2027 release; do not create placeholders before the QP/MS/insert files are actually available.
