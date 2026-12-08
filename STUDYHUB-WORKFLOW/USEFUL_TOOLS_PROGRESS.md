@@ -1241,3 +1241,28 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 - Next component: 9709/43/M/J/19. Verify exact QP/MS and final question before mapping.
 - Then finish O/N /41–/43. After Maths P4, complete 2019 Physics P1/P2/P3.
 - Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
+
+
+## 35. Current checkpoint — 9 December 2026, fourth 2019 Maths P4 component
+
+### Completed
+- Added 9709/43/M/J/19 to `topical/2019-9709-p4`.
+- QP cover confirms 9709/43, Paper 4 Mechanics 1, May/June 2019, 50 marks, 12 printed pages and Q1–Q6.
+- Matching published MS cover confirms 9709/43, May/June 2019, maximum 50, 11 printed pages and Q1–Q6.
+- Mapped Q1 velocity-time kinematics; Q2 coplanar resultant forces; Q3 Newton's laws and engine power; Q4 connected particles and kinematics; Q5 inclined-plane energy/friction; Q6 variable-acceleration kinematics.
+- Added exact QP URL, continuous Q1–Q6 regression assertions and browser acceptance for all 19 M/J Mechanics questions across /41, /42 and /43, including exact /43 QP link.
+- Working-branch totals: **3,778 references** (Maths **923**, Physics 2,296, CS 559).
+
+### Current P4 status
+- Completed: F/M /42 (7 questions); M/J /41 (6), /42 (7), /43 (6).
+- Remaining: O/N /41, /42, /43.
+- Inventory: F/M /42; M/J /41–/43; O/N /41–/43.
+
+### Validation / merge status
+- No PR yet for this branch. Open after the seven-component 2019 P4 batch is complete or after a stable sub-batch, then run the full Useful Tools workflow.
+- Do not merge until all regression and browser acceptance jobs pass.
+
+### Resume point
+- Next component: 9709/41/O/N/19. Verify exact QP/MS and final question before mapping.
+- Then O/N /42 and /43. After Maths P4, complete 2019 Physics P1/P2/P3.
+- Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
