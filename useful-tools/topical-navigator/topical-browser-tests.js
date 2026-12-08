@@ -1079,6 +1079,18 @@ await page.selectOption("#tn-subject","cs");
   check(mj19PhysicsP1Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_qp_12.pdf"),"Physics P1 M/J 2019 /12 opens its exact direct question paper");
   check(mj19PhysicsP1Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_qp_13.pdf"),"Physics P1 M/J 2019 /13 opens its exact direct question paper");
 
+
+  // 2019 O/N Physics P1 /11: all forty MCQs.
+  await page.selectOption("#tn-subject","physics");
+  await page.selectOption("#tn-paper","p1");
+  await page.selectOption("#tn-year","19");
+  await page.selectOption("#tn-session","w");
+  await page.selectOption("#tn-chapter","all");
+  const on19PhysicsP1Text=await page.locator("#tn-question-results").textContent();
+  const on19PhysicsP1Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  check(await page.locator(".tn-result").count()===40&&on19PhysicsP1Text.includes("9702/11/O/N/19 Q1")&&on19PhysicsP1Text.includes("9702/11/O/N/19 Q40"),"Physics P1 O/N 2019 /11 exposes all forty MCQs");
+  check(on19PhysicsP1Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w19_qp_11.pdf"),"Physics P1 O/N 2019 /11 opens its exact direct question paper");
+
   // February/March 2026 AS gap closure: all five released P1/P2/P3 components.
   await page.selectOption("#tn-subject","maths");
   await page.selectOption("#tn-paper","p1");
