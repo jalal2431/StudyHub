@@ -3,6 +3,8 @@ on:
   push:
     branches: [main]
     paths:
+      - "useful-tools/index.html"
+      - "useful-tools/landing.js"
       - "useful-tools/grade-calculator/**"
       - "useful-tools/workload-manager/**"
       - "useful-tools/topical-navigator/**"
@@ -57,6 +59,7 @@ jobs:
           node --check useful-tools/workload-manager/workload-sync.js
           node --check useful-tools/workload-manager/workload-browser-tests.js
           node --check past-papers/catalogue.js
+          node --check useful-tools/landing.js
           node --check useful-tools/topical-navigator/topical-map.js
           node --check useful-tools/topical-navigator/topical-navigator.js
           node --check useful-tools/topical-navigator/topical-browser-tests.js
