@@ -53,6 +53,12 @@ for(const rec of map){
 }
 assert.deepEqual(missingPapers,[],"all mapped paper variants exist in the paper catalogue: "+missingPapers.join(", "));
 assert.equal(map.length,3678,"question map includes five released February/March 2026 AS components and their 67 question references");
+/* Current-syllabus AS Computer Science: all catalogue-listed 9618 P1/P2 variants from 2021–2026. */
+const currentCSAS=map.filter(r=>r.subject==="cs"&&r.code==="9618"&&["p1","p2"].includes(r.paperId)&&Number(r.year)>=21&&Number(r.year)<=26);
+const currentCSComponents=new Set(currentCSAS.map(r=>[r.year,r.session,r.component].join("/")));
+assert.equal(currentCSComponents.size,66,"all 66 released/currently catalogued 9618 AS P1/P2 components from 2021–2026 are represented");
+assert.equal(currentCSAS.length,522,"current-syllabus 9618 AS P1/P2 map contains all 522 question references; legacy 9608 remains separate");
+
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2").every(r=>r.mappingLevel==="chapter"||r.mappingLevel==="topic"),"Physics P1/P2 references use valid AS theory chapter- or topic-level mappings");
 assert.ok(map.some(r=>r.subject==="physics"&&r.year==="21"&&r.session==="m"&&r.component==="12"&&r.topicIds.includes("9702-as-9.4")),"legacy 2019–2021 electric-field AS topics are explicitly represented");
 assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p3").every(r=>r.mappingLevel==="topic"),"Physics P3 references use the existing practical-skill topic tree");
