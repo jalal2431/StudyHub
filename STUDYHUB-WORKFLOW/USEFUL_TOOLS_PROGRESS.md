@@ -4,7 +4,7 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `588208b4796476ba60f89103c38f54e1e092c222`
+**Current main code checkpoint:** `3edb240032b1831cd31223e023b1c95ce2eda447`
 
 > This document is the authoritative continuation checkpoint for the **Useful Tools** project. It incorporates the user's supplied “Useful Tools — complete development plan” and the accompanying agreement to develop the tools in sequence, publish each completed milestone to `main`, and keep this progress document updated. It supersedes the mistaken CS-focused direction in the previous continuation.
 
@@ -895,3 +895,28 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 3. Maintain exact source-backed, all-variant verification for any new AS Maths/Physics additions. Do not invent unreleased papers or infer missing variants.
 4. Keep public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance marked unverified until a working browser/account session completes them.
 5. Keep ChatGPT and Claude as the only active AI contributors; Cursor/AlphaCode automation remains retired. Do not restart setup work or introduce extra agents.
+
+
+## 21. Current checkpoint — 9 December 2026, after PR #155
+
+### Latest merge and regression
+- PR **#155 — Assert complete 2021–2026 AS Computer Science coverage** merged to `main` as `3edb240032b1831cd31223e023b1c95ce2eda447`.
+- It adds aggregate assertions that current-syllabus 9618 AS Paper 1/Paper 2 has **66 catalogue-listed components and 522 mapped question references** across 2021 through the released M/J 2026 series. Legacy 9608 is excluded.
+- Pre-merge Useful Tools workflow **48155537633** passed. This includes the topical-map validation step and all Workload Manager, Topical Navigator (305 browser checks), Study Timer, calculator, catalogue and syntax steps.
+- Post-merge push regression for this commit has not yet been independently confirmed.
+
+### Reconciled AS coverage
+- 9709 Maths P1/P4 + 9702 Physics P1/P2/P3, 2020–2026 released scope: **257 components / 3,119 question/task references**, all question-level reviewed.
+- 9618 current-syllabus CS P1/P2, 2021–released M/J 2026: **66 components / 522 references**.
+- Combined current-syllabus AS scope: **3,641 references**.
+- Global Topical Navigator: **3,678 references** (Physics 2,296; Maths 823; CS 559), including 37 legacy 9608 references outside the current-syllabus CS total.
+- O/N 2026 CS is not released at this checkpoint and remains excluded; no placeholders.
+
+### Audit-document correction
+- Added a 9 December superseding reconciliation to `question-vault/2020-2026-as-structural-audit.md`. Its 7 December snapshot remains preserved as historical evidence, but its 252/3,052 Maths/Physics and 521 CS totals are superseded by the final 257/3,119 and 66/522 totals.
+- The new test prevents the old 521 CS figure from silently returning.
+
+### Next
+1. Verify post-merge regression for `3edb240`; Pages visual deployment QA remains outstanding.
+2. Continue only the targeted audit of active UI/test metadata and source-backed paper coverage. Do not begin A2 expansion unless the user explicitly changes the AS-first scope.
+3. Preserve the all-variant QP/MS verification standard; never infer missing or unreleased papers.
