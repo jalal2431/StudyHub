@@ -2599,4 +2599,21 @@ for(const [component,expected] of Object.entries(on25MathsP1Expected)){
 assert.equal(Object.values(on25MathsP1Expected).reduce((n,rows)=>n+rows.length,0),43,"O/N 2025 Maths P1 review covers all 43 questions across /11,/12,/13,/15");
 
 
+
+/* O/N 2025 Maths P4: exact topic arrays for all four variants. */
+const on25MathsP4Expected={
+ "41":[["4.4","4.5"],["4.3","4.5"],["4.1"],["4.5"],["4.1"],["4.2","4.3"],["4.2"],["4.1","4.4"]],
+ "42":[["4.2"],["4.4"],["4.2","4.4","4.5"],["4.2","4.3"],["4.1","4.2","4.4","4.5"],["4.2"],["4.1","4.4"]],
+ "43":[["4.2"],["4.4","4.5"],["4.1","4.5"],["4.2"],["4.2","4.4"],["4.3"],["4.1"]],
+ "45":[["4.1"],["4.2"],["4.4","4.5"],["4.2"],["4.1","4.4"],["4.3","4.5"]]
+};
+for(const [component,expected] of Object.entries(on25MathsP4Expected)){
+ const rows=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.code==="9709"&&r.year==="25"&&r.session==="w"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,expected.length,"9709/"+component+"/O/N/25 P4 has every question mapped");
+ assert.deepEqual(rows.map(r=>Number(r.question)),Array.from({length:expected.length},(_,i)=>i+1),"9709/"+component+"/O/N/25 P4 question numbering is complete and sequential");
+ assert.deepEqual(rows.map(r=>r.topicIds.map(id=>id.split("-").at(-1))),expected,"9709/"+component+"/O/N/25 P4 topic assignments match the reviewed QP/MS");
+ assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_"+component+".pdf"),"9709/"+component+"/O/N/25 P4 uses topic-level tags and exact direct QP source");
+}
+assert.equal(Object.values(on25MathsP4Expected).reduce((n,rows)=>n+rows.length,0),28,"O/N 2025 Maths P4 review covers all 28 questions across /41,/42,/43,/45");
+
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
