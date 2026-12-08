@@ -2540,4 +2540,21 @@ for(const [component,expected] of Object.entries(mj25PhysicsP3Expected)){
 assert.equal(Object.values(mj25PhysicsP3Expected).reduce((n,rows)=>n+rows.length,0),10,"M/J 2025 Physics P3 review covers all 10 practical tasks across /31–/35");
 
 
+
+/* O/N 2025 Maths P1: exact question-level review of all four released variants. */
+const on25MathsP1Expected={
+ "11":[["1.1"],["1.5","1.6"],["1.6"],["1.1","1.2"],["1.5"],["1.2"],["1.4","1.7"],["1.8"],["1.6"],["1.3"],["1.7","1.8"]],
+ "12":[["1.1"],["1.6"],["1.2"],["1.7","1.8"],["1.7","1.8"],["1.5"],["1.3"],["1.6"],["1.7","1.2"],["1.3","1.4"]],
+ "13":[["1.6"],["1.5"],["1.7"],["1.6"],["1.4"],["1.2"],["1.2"],["1.3","1.7"],["1.8"],["1.1","1.2"],["1.7"]],
+ "15":[["1.3"],["1.6"],["1.1"],["1.4"],["1.1"],["1.5"],["1.7"],["1.8"],["1.6"],["1.2"],["1.7","1.8"]]
+};
+for(const [component,expected] of Object.entries(on25MathsP1Expected)){
+ const rows=map.filter(r=>r.subject==="maths"&&r.paperId==="p1"&&r.code==="9709"&&r.year==="25"&&r.session==="w"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.equal(rows.length,expected.length,"9709/"+component+"/O/N/25 P1 has every question mapped");
+ assert.deepEqual(rows.map(r=>Number(r.question)),Array.from({length:expected.length},(_,i)=>i+1),"9709/"+component+"/O/N/25 P1 question numbering is complete and sequential");
+ assert.deepEqual(rows.map(r=>r.topicIds.map(id=>id.split("-").at(-1))),expected,"9709/"+component+"/O/N/25 P1 topic assignments match the reviewed QP/MS");
+ assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w25_qp_"+component+".pdf"),"9709/"+component+"/O/N/25 P1 uses topic-level tags and exact direct QP source");
+}
+assert.equal(Object.values(on25MathsP1Expected).reduce((n,rows)=>n+rows.length,0),43,"O/N 2025 Maths P1 review covers all 43 questions across /11,/12,/13,/15");
+
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
