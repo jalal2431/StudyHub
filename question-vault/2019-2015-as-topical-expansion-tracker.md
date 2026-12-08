@@ -1,0 +1,107 @@
+# AS topical question-bank expansion — 2019 to 2015
+
+**Current working branch:** `topical/2019-9709-9702-as`  
+**Base branch:** `main`  
+**Start date:** 9 December 2026 (PKT)  
+**Scope:** Cambridge 9709 Mathematics P1/P4 and 9702 Physics P1/P2/P3 only  
+**Target years:** 2019, 2018, 2017, 2016, 2015, descending  
+**Current status:** 2019 started; first component in progress/completed in the working branch
+
+## Operating rules
+
+1. Work year-by-year and subject-by-subject. Finish and validate a component before moving to the next.
+2. For each component, verify the exact QP and matching MS, confirm the printed component identity and final question/task, then classify every numbered question/task against the existing syllabus taxonomy.
+3. Store only question numbers and syllabus metadata in the map; do not copy question wording, diagrams, or mark-scheme content.
+4. Preserve exact session and component suffixes. Do not assume numeric gaps are missing papers or transfer variants between sessions.
+5. Keep source inventory status separate from topical-map status:
+   - **Inventory verified:** component is independently evidenced by Cambridge session documentation/thresholds.
+   - **Catalogue verified:** exact QP and matching MS URLs are present.
+   - **Mapped:** all questions/tasks have topical tags.
+   - **Endpoint verified:** map runs continuously from Q1 through the final numbered QP question/task.
+6. If a source is unavailable or unreadable, mark it blocked/pending. Never guess a topic assignment or invent a paper.
+7. After each meaningful batch, update this tracker, `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md`, and the top continuation block in `STUDYHUB-WORKFLOW/CHATGPT_HANDOVER.md`.
+8. Keep the work on a dedicated branch and use a PR with tests before merging. Avoid direct commits to main for map changes.
+
+## Existing baseline (main before this expansion)
+
+- 3,678 total topical question references.
+- Physics: 2,296 references.
+- Maths: 823 references.
+- Computer Science: 559 references (current 9618 and separately retained legacy 9608).
+- Maths/Physics catalogue years include 2016–2026 plus 2015? **No 2015 Maths/Physics manifest has been established in the current catalogue.**
+- Maths/Physics topical map contains no 2016–2019 mappings yet. Existing 2015 hits in the map are false positives from 9608 direct-file path strings and must not be counted as 2015 Maths/Physics mappings.
+- The 2020–2026 Maths/Physics bank has 257 components and 3,119 references; that is the frozen baseline for this expansion.
+
+## Year-level register
+
+| Year | Catalogue coverage | External inventory audit | Maths P1/P4 mapping | Physics P1/P2/P3 mapping | Status |
+|---|---|---|---|---|---|
+| 2019 | Present: F/M, M/J, O/N manifests | Not yet consolidated | 0 components at start | 0 components at start | In progress |
+| 2018 | Present: F/M, M/J, O/N manifests | Pending | 0 | 0 | Queued |
+| 2017 | Present: F/M, M/J, O/N manifests | Pending | 0 | 0 | Queued |
+| 2016 | Present: F/M, M/J, O/N manifests; legacy Maths P/S3 entries must be excluded from agreed P1/P4 scope | Pending | 0 | 0 | Queued |
+| 2015 | No Maths/Physics catalogue manifest confirmed | Pending source discovery and inventory | 0 | 0 | Blocked pending catalogue/source audit |
+
+**Important:** The manifest counts are catalogue records, not proof that every listed component was actually released or is relevant to the agreed AS papers. Use official Cambridge session thresholds to establish expected sets before calling a year complete. The current catalogue includes A2 components as well; exclude all outside-scope papers.
+
+## Component-level register — 2019
+
+The following are the candidate component keys present in the catalogue manifests. Each row must be reconciled against official session inventory before being treated as an expected component.
+
+### Mathematics 9709
+- F/M 2019: P1 /12, P4 /42.
+- M/J 2019: P1 /11, /12, /13; P4 /41, /42, /43.
+- O/N 2019: P1 /11, /12, /13; P4 /41, /42, /43.
+
+### Physics 9702
+- F/M 2019: P1 /12, P2 /22, P3 /33.
+- M/J 2019: P1 /11, /12, /13; P2 /21, /22, /23; P3 /31, /32, /33, /34, /35.
+- O/N 2019: P1 /11, /12, /13; P2 /21, /22, /23; P3 /31, /33, /34, /35, /36.
+
+## Detailed progress — 2019
+
+| Subject | Session | Paper | Component | QP/MS identity | Final Q | Map status | Endpoint test |
+|---|---|---|---|---|---:|---|---|
+| Maths | M/J | P1 | /11 | Verified exact QP + matching MS | 11 | 11/11 questions mapped on working branch | To run |
+| Maths | M/J | P1 | /12 | Pending | — | Not started | Pending |
+| Maths | M/J | P1 | /13 | Pending | — | Not started | Pending |
+| Maths | M/J | P4 | /41 | Pending | — | Not started | Pending |
+| Maths | M/J | P4 | /42 | Pending | — | Not started | Pending |
+| Maths | M/J | P4 | /43 | Pending | — | Not started | Pending |
+| Maths | F/M | P1 | /12 | Pending | — | Not started | Pending |
+| Maths | F/M | P4 | /42 | Pending | — | Not started | Pending |
+| Maths | O/N | P1 | /11, /12, /13 | Pending | — | Not started | Pending |
+| Maths | O/N | P4 | /41, /42, /43 | Pending | — | Not started | Pending |
+| Physics | All 2019 | P1/P2/P3 | All | Pending | — | Not started | Pending |
+
+This is a starter register. Expand Physics into one row per component as each source is verified. Update statuses only after source inspection and tests.
+
+## First component source note
+
+- Component: 9709/11/M/J/19, Pure Mathematics 1.
+- QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s19_qp_11.pdf
+- MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s19_ms_11.pdf
+- QP cover confirms Cambridge 9709/11, Paper 1 P1, May/June 2019, 75 marks.
+- Matching MS cover confirms 9709/11, Paper 1, May/June 2019, 75 marks.
+- Final numbered question: Q11.
+- Question-level assignments are based on inspection of the QP and corroborated with the matching MS. The working map will store only the topic IDs, question number and QP source URL.
+
+## Next execution order
+
+1. Complete 2019 Mathematics P1 variants (F/M, M/J, O/N), then P4 variants.
+2. Complete 2019 Physics P1, P2 and P3, session by session.
+3. Run catalogue-to-map and endpoint tests; inspect source inventory discrepancies.
+4. Update year audit and mark 2019 complete only when every expected component is verified and mapped.
+5. Repeat for 2018, 2017, 2016.
+6. For 2015, first determine whether the requested 9709/9702 syllabuses and paper archives provide a usable, complete source set; add catalogue records only with exact QP/MS evidence.
+
+## New-chat resume instructions
+
+A new ChatGPT chat should:
+1. Read this file first.
+2. Read the latest Section in `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md`.
+3. Read the top continuation block in `STUDYHUB-WORKFLOW/CHATGPT_HANDOVER.md`.
+4. Check the current branch and PR state in GitHub before editing.
+5. Fetch the latest `topical-map.js`, `topical-map-tests.js`, `catalogue.js`, and the relevant year/component source audit.
+6. Continue from the first component whose map status is not complete. Do not repeat completed work or overwrite newer files.
+7. Keep all map work on the current topical expansion branch unless a deliberate year-specific branch split is documented here.
