@@ -1573,7 +1573,7 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 - 17 Physics AS components remain in the 2019 inventory.
 
 ### Validation / merge status
-- The branch is not yet in a PR. Run the full Useful Tools workflow before opening/merging; merge only after every required job passes.
+- PR #162 is open: https://github.com/jalal2431/StudyHub/pull/162. After correcting the tracker count to eight mapped components, latest head is `37d211f23041ab6e0cbed4bbb7fe8c0d5ce34a46`; Useful Tools workflow #48183381903 (run 798) is in progress. Merge only after every required job passes.
 - Do not treat cancelled or partial runs as successful.
 
 ### Resume point
