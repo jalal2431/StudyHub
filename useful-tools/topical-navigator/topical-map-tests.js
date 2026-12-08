@@ -43,7 +43,7 @@ for(const rec of map){
  const sourcePaper=papers.find(p=>p.subject===rec.subject&&p.code===rec.code&&p.year===rec.year&&p.session===rec.session&&p.component===rec.component);
  if(!sourcePaper){missingPapers.push([rec.code,rec.year,rec.session,rec.component].join("/"));continue;}
  assert.ok(sourcePaper.qp&&sourcePaper.ms,"mapped paper has QP and MS");
- const targetMap=(rec.code==="9709"&&rec.subject==="maths"&&["p1","p4"].includes(rec.paperId)&&Number(rec.year)>=20&&Number(rec.year)<=26)
+ const targetMap=(rec.code==="9709"&&rec.subject==="maths"&&["p1","p4"].includes(rec.paperId)&&Number(rec.year)>=19&&Number(rec.year)<=26)
   ||(rec.code==="9702"&&rec.subject==="physics"&&Number(rec.year)>=20&&Number(rec.year)<=26&&((rec.paperId==="p1-p2"&&["11","12","13","14","21","22","23","24"].includes(rec.component))||(rec.paperId==="p3"&&["31","32","33","34","35","36","37","38"].includes(rec.component))))
   ||(rec.code==="9618"&&rec.subject==="cs"&&["p1","p2"].includes(rec.paperId)&&Number(rec.year)>=21&&Number(rec.year)<=26&&!(rec.year==="26"&&rec.session==="w"));
  if(targetMap)assert.equal(rec.source,sourcePaper.qp,"in-scope mapping points to the catalogue's exact question-paper PDF");
@@ -60,6 +60,13 @@ assert.equal(currentCSComponents.size,66,"all 66 released/currently catalogued 9
 const currentCSCatalogueComponents=new Set(papers.filter(p=>p.subject==="cs"&&p.code==="9618"&&Number(p.year)>=21&&Number(p.year)<=26&&["11","12","13","21","22","23"].includes(p.component)).map(p=>[p.year,p.session,p.component].join("/")));
 assert.deepEqual([...currentCSComponents].sort(),[...currentCSCatalogueComponents].sort(),"current-syllabus 9618 AS P1/P2 mappings cover every catalogue-listed component exactly, with no missing or extra variants");
 assert.equal(currentCSAS.length,522,"current-syllabus 9618 AS P1/P2 map contains all 522 question references; legacy 9608 remains separate");
+
+
+/* 2019 expansion: exact source and continuous question sequence for the first completed component. */
+const mathsMJ19P1V11=map.filter(r=>r.subject==="maths"&&r.code==="9709"&&r.paperId==="p1"&&r.year==="19"&&r.session==="s"&&r.component==="11");
+assert.equal(mathsMJ19P1V11.length,11,"9709/11/M/J/19 has all eleven questions mapped");
+assert.deepEqual(mathsMJ19P1V11.map(r=>Number(r.question)).sort((a,b)=>a-b),Array.from({length:11},(_,i)=>i+1),"9709/11/M/J/19 maps every numbered question continuously through Q11");
+assert.ok(mathsMJ19P1V11.every(r=>r.mappingLevel==="topic"&&r.topicIds.length>0&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s19_qp_11.pdf"),"9709/11/M/J/19 uses syllabus topic tags and exact catalogue QP URL");
 
 const currentCSEndpoints={
  "21/s/11":8,"21/s/12":8,"21/s/13":8,"21/s/21":7,"21/s/22":8,"21/s/23":7,
@@ -88,7 +95,7 @@ assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p3").every(r=>r.mapp
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"Maths P1 topic-level mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"CS P1 topic-level mappings are present");
 const countsBySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
-assert.deepEqual(countsBySubject,{physics:2296,maths:823,cs:559},"subject totals include the five February/March 2026 AS Maths and Physics components");
+assert.deepEqual(countsBySubject,{physics:2296,maths:834,cs:559},"subject totals include 2019 Maths P1 /11 and five February/March 2026 AS Maths and Physics components");
 assert.ok(map.some(r=>r.subject==="maths"&&r.year==="23"&&r.component==="12"),"Maths 2023 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.year==="23"&&r.component==="12"),"CS 2023 Paper 12 topic mappings are present");
 const mj22Counts={"11":6,"12":9,"13":8,"21":8,"22":8,"23":9};
