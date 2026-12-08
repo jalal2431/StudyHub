@@ -1632,4 +1632,4 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 - Next component: **9702/23/M/J/19**, Paper 2. Verify its exact QP/MS and printed question endpoint before mapping.
 - Continue remaining 2019 Physics P2 variants, then P3. Keep exact session/component suffixes and AS-only scope.
 - Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
-- Branch: `topical/2019-9702-as-p2`. Open a fresh PR after implementation and CI validation; do not edit main directly.
+- PR #163: https://github.com/jalal2431/StudyHub/pull/163. Useful Tools workflow #48185552445 (run 803) passed all data regressions but failed syntax validation because the new /22 browser test reused `mj19PhysicsP2Text` and `mj19PhysicsP2Links` already declared for /21. Renamed the /22 variables to `mj19PhysicsP2V22Text` and `mj19PhysicsP2V22Links`; wait for a fresh full workflow before merge.
