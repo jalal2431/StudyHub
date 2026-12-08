@@ -2700,4 +2700,43 @@ for(const component of ["31","33","34","35","36","37","38"]){
 }
 assert.equal(["31","33","34","35","36","37","38"].length*2,14,"2025 O/N Physics P3 review covers all 14 practical tasks across seven available variants");
 
+
+/* February/March 2026: exact question-level review for the five released AS components. */
+const fm26MathsP1Expected=[
+ ["1.7"],["1.4"],["1.1","1.2"],["1.2"],["1.5"],["1.3"],
+ ["1.2","1.8"],["1.6"],["1.1"],["1.6"],["1.3","1.7","1.8"]
+];
+const fm26MathsP4Expected=[
+ ["4.1","4.5"],["4.2"],["4.1"],["4.5"],["4.1","4.2","4.4"],
+ ["4.2","4.3","4.5"],["4.2"]
+];
+for(const [paper,component,expected] of [
+ ["p1","12",fm26MathsP1Expected],
+ ["p4","42",fm26MathsP4Expected]
+]){
+ const rows=map.filter(r=>r.subject==="maths"&&r.paperId===paper&&r.code==="9709"&&r.year==="26"&&r.session==="m"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.deepEqual(rows.map(r=>r.topicIds.map(id=>id.split("-").slice(-1)[0])),expected,"9709/"+component+"/F/M/26 exact ordered topic assignments match QP/MS");
+ assert.ok(rows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m26_qp_"+component+".pdf"),"9709/"+component+"/F/M/26 uses topic-level mappings and exact direct QP source");
+}
+const fm26PhysicsP1Expected=[
+ [1],[1],[1],[2],[2,7],[2,3],[2],[3],[3],[3],
+ [3],[3],[3],[4],[4],[4],[4],[5],[5],[5],
+ [5],[6],[6],[7],[7,8],[7],[8],[7],[8],[8],
+ [8],[9],[9],[9],[10],[10],[10],[11],[11],[11]
+];
+const fm26PhysicsP2Expected=[[1,3],[3,4,5],[5],[2,4,6],[7,8],[9,10],[11]];
+for(const [paper,component,expected] of [
+ ["p1-p2","12",fm26PhysicsP1Expected],
+ ["p1-p2","22",fm26PhysicsP2Expected]
+]){
+ const rows=map.filter(r=>r.subject==="physics"&&r.paperId===paper&&r.code==="9702"&&r.year==="26"&&r.session==="m"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ assert.deepEqual(rows.map(r=>r.chapterIds.map(id=>Number(id.split("-").at(-1)))),expected,"9702/"+component+"/F/M/26 exact ordered chapter assignments match QP/MS");
+ assert.ok(rows.every(r=>r.mappingLevel==="chapter"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m26_qp_"+component+".pdf"),"9702/"+component+"/F/M/26 uses chapter-level mappings and exact direct QP source");
+}
+const fm26PhysicsP3Q1=["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"];
+const fm26PhysicsP3Q2=["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"];
+const fm26PhysicsP3=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.code==="9702"&&r.year==="26"&&r.session==="m"&&r.component==="33").sort((a,b)=>Number(a.question)-Number(b.question));
+assert.deepEqual(fm26PhysicsP3.map(r=>r.topicIds),[fm26PhysicsP3Q1,fm26PhysicsP3Q2],"9702/33/F/M/26 exact practical-skill assignments match QP/MS");
+assert.ok(fm26PhysicsP3.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m26_qp_33.pdf"),"9702/33/F/M/26 uses topic-level mapping and exact direct QP source");
+
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
