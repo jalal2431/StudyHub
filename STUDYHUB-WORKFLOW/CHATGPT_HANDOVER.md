@@ -8,7 +8,7 @@
 >
 > **Verified data totals:** 3,678 topical question references (Physics 2,296; Maths 823; CS 559); 1,086 Paper Finder component records (1,073 PapaCambridge, 6 AskZ, 7 Dynamic Papers); 92 Workload Manager AS topics (Maths 13, Physics 49, CS 30). The agreed 2020–2026 AS Maths P1/P4 and Physics P1/P2/P3 scope is complete at 257/257 components and 3,119/3,119 question/task references. Current-syllabus CS 9618 P1/P2 adds 66 components and 522 references (2021 through released M/J 2026); combined current-syllabus AS scope is 3,641 references.
 >
-> **Next:** Verify the post-merge PR #155 regression when available; public Pages visual smoke testing remains the outstanding acceptance check. Continue the targeted audit of stale UI counts, year ranges, syllabus labels and paper/variant descriptions. Keep external-provider counts out of permanent StudyHub copy. Maintain source-backed, all-variant coverage; never invent unreleased papers.
+> **Next:** Public Pages visual smoke testing remains the outstanding acceptance check; continue the targeted audit of stale UI counts, year ranges, syllabus labels and paper/variant descriptions. Continue the targeted audit of stale UI counts, year ranges, syllabus labels and paper/variant descriptions. Keep external-provider counts out of permanent StudyHub copy. Maintain source-backed, all-variant coverage; never invent unreleased papers.
 >
 > **Limitations:** Public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance remain unverified. Cursor/AlphaCode automation is retired; the active workflow is ChatGPT + Claude only. The user does not need to reconnect a browser/account for repository work to continue.
 
