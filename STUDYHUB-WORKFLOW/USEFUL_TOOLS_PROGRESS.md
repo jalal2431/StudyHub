@@ -1616,6 +1616,15 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 
 
 
+
+## 59. Current checkpoint — 9 December 2026, PR #169 subject-total correction
+
+- PR #169 is open for 9702/31/M/J/19: https://github.com/jalal2431/StudyHub/pull/169.
+- Initial Useful Tools workflow **#48191585388** (run 819) passed grade-calculator, workload, paper-catalogue and overall topical-map count checks. It failed only at the per-subject total: the new two-task component correctly raised Physics from 2,626 to **2,628**, while the expected subject total remained 2,626.
+- Updated the subject-total assertion and its component description to include 2019 M/J P3 /31. The overall total assertion (4,131) and Physics-specific total assertion (2,628) already matched.
+- Fix is committed to `topical/2019-mj-p3-v2`; wait for a fresh full CI run, including all browser suites, before merging.
+- Totals remain **4,131 references** (Physics 2,628, Maths 944, CS 559); 2019 Physics remains **16/25 mapped** with 9 components remaining. Next component: 9702/32/M/J/19.
+
 ## 58. Current checkpoint — 9 December 2026, PR #168 merged; sixteenth 2019 Physics component
 
 ### PR #168 merged
@@ -1631,7 +1640,7 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 - Current branch totals after /31 addition: **4,131 references** (Physics **2,628**, Maths **944**, CS **559**). 2019 Physics progress: **16 of 25 components mapped; 9 remain**.
 
 ### Validation / merge status
-- This /31 change is not yet PR-tested. Run the full Useful Tools workflow on the final branch head before opening/merging.
+- PR #169 is open. Initial workflow **#48191585388** (run 819) passed the catalogue and topical-map component-count assertion, then failed only at the subject-total assertion: the new two-task P3 component correctly raised Physics from 2,626 to 2,628, but the expected total had not been updated. The subject total and description are corrected; rerun the full workflow on the new PR head before merge.
 - Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
 
 ### Resume point

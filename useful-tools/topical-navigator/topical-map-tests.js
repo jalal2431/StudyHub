@@ -233,7 +233,7 @@ assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p3").every(r=>r.mapp
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"Maths P1 topic-level mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"CS P1 topic-level mappings are present");
 const countsBySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
-assert.deepEqual(countsBySubject,{physics:2626,maths:944,cs:559},"subject totals include 2019 F/M P1 /12, P2 /22 and P3 /33, M/J P1 /11–/13 and P2 /21–/23, O/N P1 /11–/13 and P2 /21–/23 Physics components and completed 2019 Maths P1/P4 coverage");
+assert.deepEqual(countsBySubject,{physics:2628,maths:944,cs:559},"subject totals include 2019 F/M P1 /12, P2 /22 and P3 /33, M/J P1 /11–/13, P2 /21–/23 and P3 /31, O/N P1 /11–/13 and P2 /21–/23 Physics components and completed 2019 Maths P1/P4 coverage");
 assert.ok(map.some(r=>r.subject==="maths"&&r.year==="23"&&r.component==="12"),"Maths 2023 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.year==="23"&&r.component==="12"),"CS 2023 Paper 12 topic mappings are present");
 const mj22Counts={"11":6,"12":9,"13":8,"21":8,"22":8,"23":9};
