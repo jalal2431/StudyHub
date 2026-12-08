@@ -159,6 +159,11 @@ addChapterTopics("19","w","21","https://pastpapers.papacambridge.com/directories
  [1,6,7],[2,3,9],[3,4,7],[5,6],[7,8],[9,10],[11]
 ]);
 
+// 2019 October/November AS Physics Paper 2, component 22 — all seven structured questions.
+addChapterTopics("19","w","22","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w19_qp_22.pdf",[
+ [1,9],[2,3,4],[3,5],[3,4],[7,8],[9,10],[11]
+]);
+
 
 // 2019 October/November AS Physics Paper 1, component 11 — all 40 MCQs.
 addChapterTopics("19","w","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w19_qp_11.pdf",[
