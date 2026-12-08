@@ -2735,8 +2735,8 @@ for(const [paper,component,expected] of [
 }
 const fm26PhysicsP3Q1=["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"];
 const fm26PhysicsP3Q2=["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"];
-const fm26PhysicsP3=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.code==="9702"&&r.year==="26"&&r.session==="m"&&r.component==="33").sort((a,b)=>Number(a.question)-Number(b.question));
-assert.deepEqual(fm26PhysicsP3.map(r=>r.topicIds),[fm26PhysicsP3Q1,fm26PhysicsP3Q2],"9702/33/F/M/26 exact practical-skill assignments match QP/MS");
-assert.ok(fm26PhysicsP3.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m26_qp_33.pdf"),"9702/33/F/M/26 uses topic-level mapping and exact direct QP source");
+const fm26PhysicsP3ExactRows=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.code==="9702"&&r.year==="26"&&r.session==="m"&&r.component==="33").sort((a,b)=>Number(a.question)-Number(b.question));
+assert.deepEqual(fm26PhysicsP3ExactRows.map(r=>r.topicIds),[fm26PhysicsP3Q1,fm26PhysicsP3Q2],"9702/33/F/M/26 exact practical-skill assignments match QP/MS");
+assert.ok(fm26PhysicsP3ExactRows.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m26_qp_33.pdf"),"9702/33/F/M/26 uses topic-level mapping and exact direct QP source");
 
 console.log("Topical Navigator data tests: "+map.length+" verified references ("+Object.entries(bySubject).map(([k,v])=>k+" "+v).join(", ")+"), all workload links and direct QP/MS references valid.");
