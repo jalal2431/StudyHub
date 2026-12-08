@@ -2813,7 +2813,7 @@ const mj26PhysicsP3Q1=["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","
 const mj26PhysicsP3Q2=["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"];
 const mj26PhysicsP3Q2WithGraph=["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"];
 for(const component of ["31","32","33","34","35","37","38"]){
- const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.code==="9702"&&r.year==="26"&&r.session==="m"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
+ const rows=map.filter(r=>r.subject==="physics"&&r.paperId==="p3"&&r.code==="9702"&&r.year==="26"&&r.session==="s"&&r.component===component).sort((a,b)=>Number(a.question)-Number(b.question));
  assert.equal(rows.length,2,"9702/"+component+"/M/J/26 P3 has both practical tasks mapped");
  assert.deepEqual(rows.map(r=>Number(r.question)),[1,2],"9702/"+component+"/M/J/26 P3 task numbering is complete");
  assert.deepEqual(rows.map(r=>r.topicIds),[mj26PhysicsP3Q1,component==="32"?mj26PhysicsP3Q2WithGraph:mj26PhysicsP3Q2],"9702/"+component+"/M/J/26 P3 exact practical-skill assignments match reviewed QP/MS");
