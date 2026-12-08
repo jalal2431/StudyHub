@@ -800,8 +800,9 @@ await page.selectOption("#tn-subject","cs");
   await page.selectOption("#tn-session","s");
   const mathsP4MJ19V42Text=await page.locator("#tn-question-results").textContent();
   const mathsP4MJ19V42Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
-  check(await page.locator(".tn-result").count()===13&&mathsP4MJ19V42Text.includes("9709/41/M/J/19 Q1")&&mathsP4MJ19V42Text.includes("9709/42/M/J/19 Q1")&&mathsP4MJ19V42Text.includes("9709/42/M/J/19 Q7"),"Maths Mechanics M/J 2019 exposes all 13 questions across variants /41 and /42");
+  check(await page.locator(".tn-result").count()===19&&mathsP4MJ19V42Text.includes("9709/41/M/J/19 Q1")&&mathsP4MJ19V42Text.includes("9709/42/M/J/19 Q1")&&mathsP4MJ19V42Text.includes("9709/42/M/J/19 Q7")&&mathsP4MJ19V42Text.includes("9709/43/M/J/19 Q1")&&mathsP4MJ19V42Text.includes("9709/43/M/J/19 Q6"),"Maths Mechanics M/J 2019 exposes all 19 questions across variants /41, /42 and /43");
   check(mathsP4MJ19V42Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s19_qp_42.pdf"),"Maths Mechanics M/J 2019 /42 opens its exact direct question paper");
+  check(mathsP4MJ19V42Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s19_qp_43.pdf"),"Maths Mechanics M/J 2019 /43 opens its exact direct question paper");
 
   // 2019 M/J Maths Mechanics: all six questions of the /41 component.
   await page.selectOption("#tn-subject","maths");
