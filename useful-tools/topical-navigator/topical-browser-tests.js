@@ -270,7 +270,8 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-topic","9702-as-4.1");
   check((await page.locator("#tn-question-results").textContent()).includes("Q2"),"changing topic updates the matching question");
   await page.selectOption("#tn-year","18");
-  check(await page.locator(".tn-result").count()===0,"year filter removes out-of-session mapped questions");
+  const year18FilteredResults=await page.locator(".tn-result").allTextContents();
+  check(year18FilteredResults.length>0&&year18FilteredResults.every(text=>text.includes("/M/J/18")),"year filter switches results to matching 2018 M/J questions only");
 
   await page.selectOption("#tn-subject","maths");
   check(await page.locator("#tn-question-type").count()===0,"no separate question-type filter exists for Maths");
