@@ -1,16 +1,18 @@
 # StudyHub — ChatGPT Handover
 
-> **Current continuation checkpoint — 10 December 2026 (PKT).** Read Section 65 at the top of `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md` for the latest source audit, totals, CI gate and resume point.
+> **Current continuation checkpoint — 10 December 2026 (PKT).** Read Section 66 at the top of `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md` for the latest source audit, totals, CI gate and stacked-branch instructions.
 >
-> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Latest merge:** `d2b60a6aa6e54e5eb5ea5adb25f33eead1010e3e` (PR #203) · **Active branch:** `topical/2018-physics-p3-v5`
+> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Latest merge:** `d2b60a6aa6e54e5eb5ea5adb25f33eead1010e3e` (PR #203) · **Active stacked branch:** `topical/2018-physics-p3-v6`
 >
-> **Current topical expansion:** 2019 is complete (14 Maths + 25 Physics AS components). 2018 inventory is reconciled at 39 components; 24/39 are mapped (Maths 14/14, Physics 10/25). The working branch has **4,423 references** (Physics 2,795; Maths 1,069; CS 559); `main` remains at 4,421 until /35 is merged.
+> **Current topical expansion:** 2019 is complete (14 Maths + 25 Physics AS components). 2018 inventory is reconciled at 39 components; 25/39 are mapped (Maths 14/14, Physics 11/25). The stacked working branch has **4,425 references** (Physics 2,797; Maths 1,069; CS 559); `main` is still 4,421 and PR #204 /35 is still awaiting full CI/merge.
 >
-> **Latest merge:** PR #203 added both tasks for 9702/34/O/N/18 and merged as `d2b60a6aa6e54e5eb5ea5adb25f33eead1010e3e`. The exact final-head workflow #48381564612, attempt 2, passed all data regressions, syntax checks, Playwright installation and all three browser suites.
+> **Latest merge:** PR #203 added both tasks for 9702/34/O/N/18 and merged as `d2b60a6aa6e54e5eb5ea5adb25f33eead1010e3e`. Its exact final-head workflow passed all data regressions, syntax checks, Playwright and all three browser suites.
 >
-> **Current branch work:** 9702/35/O/N/18 has been source-verified and mapped on `topical/2018-physics-p3-v5`: two tasks, 40 marks, QP 11 printed pages plus blank page, matching published MS 8 printed pages. Q1 covers spring extension versus rod angle and the transformed graph; Q2 covers string-pulley friction, string cross-sectional area, loading thresholds and testing a proposed relationship. The map, exact-source regression and browser acceptance now include /35. **Next action:** run the full Useful Tools workflow on the current branch head; open/merge a PR only after every required check passes.
+> **PR #204:** 9702/35/O/N/18 is open at https://github.com/jalal2431/StudyHub/pull/204. Workflow #48395415951 has passed data regressions, syntax checks and Workload Manager browser acceptance; Topical Navigator browser acceptance was still running at the last check. Wait for all browser suites and final cleanup to pass before merging.
 >
-> **Resume next:** verify and map **9702/36/O/N/18**. Keep scope to Cambridge AS Maths P1/P4 and Physics P1/P2/P3; do not add A2 or unrelated components. Preserve exact variants, QP/MS pairs, endpoints and progress checkpoints. Do not copy question wording, diagrams or mark-scheme content into StudyHub.
+> **Stacked follow-up:** 9702/36/O/N/18 has been source-verified and mapped on `topical/2018-physics-p3-v6`, which is based on PR #204's head `d11854da4f61138d21c42e1d13cd3508d5ee0bee`. QP cover: two tasks, 40 marks, 10 printed pages plus two blank pages; matching published MS: eight printed pages. Q1 covers a spring/wooden-strip equilibrium system and extension-vs-angle graph; Q2 covers hacksaw-blade oscillation, displacement/period, the T versus sqrt(y) relationship and deriving g. The map, regression and browser acceptance now include /36, with all ten O/N 2018 P3 tasks across /31, /33, /34, /35 and /36. **Important:** once PR #204 merges, recreate/rebase the /36 change onto that new main merge commit so PR #205 contains only /36; then run the full workflow.
+>
+> **Resume next:** finish PR #204, then land /36 as its own clean PR. After /36, the O/N 2018 P3 variant inventory (/31, /33, /34, /35, /36) is complete. Continue remaining 2018 components in reconciled inventory, then move backward toward 2015. Scope remains Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only. No question wording, diagrams or mark-scheme content should be copied.
 >
 > **Limitations:** Public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance remain unverified. Cursor/AlphaCode automation is retired; active workflow is ChatGPT + Claude only. Do not claim background work or live deployment checks that have not occurred.
 
