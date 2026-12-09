@@ -791,6 +791,7 @@ Conclusion: the seven mapped components are the complete Paper 1 component inven
 - Chapter assignments: Q1 [2,5]; Q2 [1,4]; Q3 [3]; Q4 [7,8]; Q5 [8]; Q6 [9,10]; Q7 [10]; Q8 [11]. These reflect projectile motion/energy; SI units and equilibrium; momentum and Newton's laws; longitudinal and stationary waves; diffraction grating; circuit quantities/resistance/power/resistivity; drift speed/current; and particle physics.
 - Regression asserts eight records, continuous Q1–Q8, exact chapter array and exact QP URL. Browser acceptance verifies all fourteen O/N 2018 P2 questions across /21 and /22 and both exact direct QP links.
 - No question wording, diagrams, answer keys or mark-scheme content is stored.
+- PR #199 is open: https://github.com/jalal2431/StudyHub/pull/199. Workflow #48372194070 (run 887) has passed the data and syntax checks; Playwright installation and browser acceptance remain pending. Do not merge until all required checks pass.
 
 ## Next execution order
 
