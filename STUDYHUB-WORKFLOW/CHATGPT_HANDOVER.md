@@ -1,16 +1,16 @@
 # StudyHub — ChatGPT Handover
 
-> **Current continuation checkpoint — 10 December 2026 (PKT).** Read Section 69 at the top of `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md` for source audits, totals, CI gate and resume point.
+> **Current continuation checkpoint — 10 December 2026 (PKT).** Read Section 70 at the top of `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md` for source audits, totals, CI gate and stacked-branch instructions.
 >
-> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Latest merge:** `76b877d063f11141691964d684c94f7ff021f6e7` (PR #207) · **Active branch:** `topical/2018-physics-mj-p1-v3`
+> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Latest merge:** `76b877d063f11141691964d684c94f7ff021f6e7` (PR #207) · **Active stacked branch:** `topical/2018-physics-mj-p2-v2`
 >
-> **Current topical expansion:** 2019 complete (14 Maths + 25 Physics AS components). 2018 inventory reconciled at 39 components; 32/39 mapped (Maths 14/14, Physics 18/25). Active branch has **4,600 references** (Physics 2,972; Maths 1,069; CS 559); main remains 4,473 until M/J additions /11, /12, /13 and /21 are merged.
+> **Current topical expansion:** 2019 complete (14 Maths + 25 Physics AS components). 2018 inventory reconciled at 39 components; 33/39 mapped (Maths 14/14, Physics 19/25). Stacked branch has **4,607 references** (Physics 2,979; Maths 1,069; CS 559); main remains 4,473 while PR #208 /11–/13 and /21 is pending.
 >
-> **Latest merge:** PR #207 added F/M 2018 Physics P2 /22 and P3 /33 and merged as `76b877d063f11141691964d684c94f7ff021f6e7`. Full workflow #48399345868 passed all 19 steps and all three browser suites on the exact PR head.
+> **PR #208:** M/J Physics P1 /11–/13 (120 MCQs) and P2 /21 (seven structured questions) are open. Initial browser failure came from expecting 40 results when the M/J P1 filter correctly displays all three variants together. Replaced with a combined 120-result test and restored the /21-specific test. Corrected PR head is `8cd20c18fa9eded0914896eca7e500edcf6b095e`; workflow #48402041259 is pending. Do not merge before full CI passes.
 >
-> **Current branch work:** M/J 2018 Physics P1 /11, /12, /13 and P2 /21 are mapped cleanly on `topical/2018-physics-mj-p1-v3`. Each P1 QP: 40 questions/40 marks, 1h15, 20 printed pages; each matching published MS: three pages, max 40, Q1–Q40 checked. P2 /21: seven structured questions, 60 marks, 1h15, QP 16 printed pages plus four blanks; published MS nine pages. All four components have ordered chapter-mapping regression and browser acceptance for full question counts and exact QP links.
+> **Stacked follow-up:** M/J Physics P2 /22 is source-verified and mapped on `topical/2018-physics-mj-p2-v2`, based on the corrected PR #208 head. QP: seven questions, 60 marks, 75 minutes, 14 printed pages plus two blanks; matching published MS: 11 printed pages, max 60. Chapter mapping Q1 [1], Q2 [1,3,5], Q3 [2,3,4,7], Q4 [7,8], Q5 [4,5], Q6 [9,10], Q7 [11]. Regression and browser acceptance cover all seven questions and exact QP URL; combined P2 browser test now checks /21 and /22 together (14 questions, both exact links).
 >
-> **Next action:** open a PR for /11, /12, /13 and /21, wait for full CI and merge only after all three browser suites pass. Next component: **9702/22/M/J/18**, Physics P2; verify exact QP/MS and endpoint before mapping. Scope remains Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only. Do not copy question wording, diagrams or mark-scheme content.
+> **Next action:** finish PR #208 CI/merge, then recreate /22 from new main and land it cleanly. Next M/J Physics component: **9702/23/M/J/18**, Paper 2; verify exact QP/MS and endpoint before mapping. Scope remains Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only. No question wording, diagrams or mark-scheme content should be copied.
 >
 > **Limitations:** Public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance remain unverified. Cursor/AlphaCode automation is retired; active workflow is ChatGPT + Claude only. Do not claim background work or live deployment checks that have not occurred.
 
