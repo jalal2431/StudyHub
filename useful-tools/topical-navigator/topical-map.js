@@ -203,6 +203,11 @@ addChapterTopics("18","m","12","https://pastpapers.papacambridge.com/directories
  [9],[10],[9],[9],[9],[10],[10],[10],[11],[11]
 ]);
 
+// 2018 February/March AS Physics Paper 2, component 22 — six structured questions.
+addChapterTopics("18","m","22","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m18_qp_22.pdf",[
+ [1,2,3],[3,5],[1,6],[7,8],[9,10],[11]
+]);
+
 // 2018 October/November AS Physics Paper 1, component 12 — all 40 MCQs.
 addChapterTopics("18","w","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_qp_12.pdf",[
  [1],[1],[1],[1],[1],[2],[3],[3],[3],[3],
