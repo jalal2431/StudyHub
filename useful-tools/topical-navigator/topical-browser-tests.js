@@ -1321,6 +1321,17 @@ await page.selectOption("#tn-subject","cs");
   check(await page.locator(".tn-result").count()===2&&["9702/31/O/N/18 Q1","9702/31/O/N/18 Q2"].every(code=>on18PhysicsP3Text.includes(code)),"Physics P3 O/N 2018 /31 exposes both practical tasks");
   check(on18PhysicsP3Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_qp_31.pdf"),"Physics P3 O/N 2018 /31 opens its exact direct QP");
 
+  // 2018 O/N Physics P3 /31 and /33: all four practical tasks and both exact direct QPs.
+  await page.selectOption("#tn-subject","physics");
+  await page.selectOption("#tn-paper","p3");
+  await page.selectOption("#tn-year","18");
+  await page.selectOption("#tn-session","w");
+  await page.selectOption("#tn-chapter","all");
+  const on18PhysicsP3AllText=await page.locator("#tn-question-results").textContent();
+  const on18PhysicsP3AllLinks=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  check(await page.locator(".tn-result").count()===4&&["9702/31/O/N/18 Q1","9702/31/O/N/18 Q2","9702/33/O/N/18 Q1","9702/33/O/N/18 Q2"].every(code=>on18PhysicsP3AllText.includes(code)),"Physics P3 O/N 2018 exposes both tasks for /31 and /33");
+  check(["https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_qp_31.pdf","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_qp_33.pdf"].every(url=>on18PhysicsP3AllLinks.includes(url)),"Physics P3 O/N 2018 /31 and /33 open their exact direct QPs");
+
   await page.click("#tn-reset");
   check(await page.locator("#tn-subject").inputValue()==="maths"&&await page.locator("#tn-paper").inputValue()==="p1"&&await page.locator("#tn-component").count()===0&&await page.locator("#tn-question-type").count()===0,"reset restores defaults and no redundant filters are rendered");
   check(errors.length===0,"no navigator runtime errors: "+errors.join("; "));
