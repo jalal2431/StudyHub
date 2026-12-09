@@ -4,7 +4,7 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `b810278ca840498296d964e89b7f09acfb8124a8`
+**Current main code checkpoint:** `100e1366ff15fe239f9a97e693c71bc36634e51a`
 
 > This document is the authoritative continuation checkpoint for the **Useful Tools** project. It incorporates the user's supplied “Useful Tools — complete development plan” and the accompanying agreement to develop the tools in sequence, publish each completed milestone to `main`, and keep this progress document updated. It supersedes the mistaken CS-focused direction in the previous continuation.
 
@@ -1628,6 +1628,33 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 
 
 
+
+
+## 72. Current checkpoint — 9 December 2026, PR #177 merged; twenty-fifth 2019 Physics component
+
+### PR #177 merged
+- PR #177 (9702/35/O/N/19) passed full Useful Tools workflow **#48276856716** (run 838): all data regressions, syntax checks, and Workload Manager, Topical Navigator and Study Timer browser acceptance suites passed.
+- PR #177 was squash-merged into `main` as `100e1366ff15fe239f9a97e693c71bc36634e51a`.
+
+### Completed source audit and mapping — 9702/36/O/N/19
+- Exact Cambridge QP identity verified: Physics 9702/36, Paper 3 Advanced Practical Skills 2, October/November 2019; two practical questions, 40 marks, 11 printed pages plus one blank page.
+- Matching published MS verified: Physics 9702/36, October/November 2019, maximum 40, Published, eight printed pages.
+- Direct QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w19_qp_36.pdf`; direct MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w19_ms_36.pdf`.
+- Readable QP/MS independently inspected at Dynamic Papers. Q1 loaded wooden-strip equilibrium with a modelling-clay cylinder, repeated x/L readings, squared-variable table/graph and gradient/intercept; Q2 wire expansion under electric current with current/voltage/height/temperature measurements, uncertainty, relationship testing, limitations and improvements.
+- Added both Q1–Q2 task references using the existing Paper 3 practical-skills taxonomy. Added exact-source, sequential endpoint and exact skill-array data assertions. Updated the O/N P3 browser check to cover all ten tasks across /31 and /33–/36 and all five direct QP links.
+- No question wording, diagrams or mark-scheme content is stored.
+
+### Current totals and 2019 Physics progress
+- **2019 Physics inventory: 25 of 25 AS components mapped.** All expected F/M, M/J and O/N P1/P2/P3 components are now covered.
+- Working branch totals after /36 O/N addition: **4,149 references** (Physics **2,646**, Maths **944**, CS **559**).
+
+### Validation / merge status
+- Active branch: `topical/2019-on-p3-finish`. The /36 change is committed to this branch; open/update its PR and require the complete Useful Tools workflow before merging.
+- Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
+
+### Resume point
+- Once the /36 PR passes and merges, 2019 is complete. Next task is an independent 2018 inventory reconciliation for 9709 Maths P1/P4 and 9702 Physics P1/P2/P3; confirm the expected released component sets from authoritative session sources before mapping.
+- Keep exact session/component suffixes, the Pakistan AS scope, and the requirement for complete data, syntax and browser CI before every merge.
 
 ## 71. Current checkpoint — 9 December 2026, PR #176 merged; twenty-fourth 2019 Physics component
 
