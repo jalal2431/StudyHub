@@ -1,11 +1,11 @@
 # AS topical question-bank expansion — 2019 to 2015
 
-**Current working branch:** `topical/2018-physics-p1-v3`  
+**Current working branch:** `topical/2018-physics-p1-v4`  
 **Base branch:** `main`  
 **Start date:** 9 December 2026 (PKT)  
 **Scope:** Cambridge 9709 Mathematics P1/P4 and 9702 Physics P1/P2/P3 only  
 **Target years:** 2019, 2018, 2017, 2016, 2015, descending  
-**Current status:** 2019 complete (14 Maths + 25 Physics AS components mapped); 2018 inventory independently reconciled (14 Maths + 25 Physics expected AS components; 39 catalogue keys present); 16 of 39 mapped (Maths 14/14, Physics 2/25)
+**Current status:** 2019 complete (14 Maths + 25 Physics AS components mapped); 2018 inventory independently reconciled (14 Maths + 25 Physics expected AS components; 39 catalogue keys present); 17 of 39 mapped (Maths 14/14, Physics 3/25)
 
 ## Operating rules
 
@@ -764,6 +764,15 @@ Conclusion: the seven mapped components are the complete Paper 1 component inven
 - Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_ms_11.pdf`; Cambridge cover confirms 9702/11, O/N 2018, maximum 40, Published, three printed pages; answer entries Q1–Q40 verified.
 - Chapter assignments: Q1–Q5 [1]; Q6–Q9 [3]; Q10 [9]; Q11–Q13 [4]; Q14–Q17 [5]; Q18–Q20 [6]; Q21–Q22 [7]; Q23–Q29 [8]; Q30–Q34 [9]; Q35–Q38 [10]; Q39–Q40 [11].
 - Regression asserts 40 records, continuous Q1–Q40, exact chapter array and exact QP URL. Browser acceptance verifies both O/N 2018 Physics P1 /11 and /12 together (80 MCQs) and both exact QP links.
+- No question wording, answer keys, diagrams or mark-scheme content is stored.
+
+
+### Seventeenth completed 2018 component — 9702/13/O/N/18
+
+- QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_qp_13.pdf`; Cambridge cover confirms Physics 9702/13, Paper 1 Multiple Choice, October/November 2018, 40 questions, 40 marks, 19 printed pages plus one blank page.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_ms_13.pdf`; cover confirms 9702/13, O/N 2018, maximum 40, Published, three printed pages; answer entries Q1–Q40 verified.
+- Chapter assignments: Q1–Q5 [1]; Q6 [2]; Q7–Q11 [3]; Q12–Q13 [4]; Q14 [1]; Q15–Q18 [5]; Q19–Q20 [6]; Q21–Q22 [7]; Q23–Q29 [8]; Q30–Q31 [9]; Q32–Q34 [10]; Q35 [9]; Q36–Q37 [10]; Q38–Q40 [11].
+- Regression asserts 40 records, continuous Q1–Q40, exact chapter array and exact QP URL. Browser acceptance verifies all 120 O/N 2018 P1 MCQs across /11, /12 and /13 and all three exact QP links.
 - No question wording, answer keys, diagrams or mark-scheme content is stored.
 
 ## Next execution order
