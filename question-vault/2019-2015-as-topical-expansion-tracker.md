@@ -1,11 +1,11 @@
 # AS topical question-bank expansion — 2019 to 2015
 
-**Current working branch:** `topical/2018-inventory-audit`  
+**Current working branch:** `topical/2018-maths-p1-fm-v2`  
 **Base branch:** `main`  
 **Start date:** 9 December 2026 (PKT)  
 **Scope:** Cambridge 9709 Mathematics P1/P4 and 9702 Physics P1/P2/P3 only  
 **Target years:** 2019, 2018, 2017, 2016, 2015, descending  
-**Current status:** 2019 complete (14 Maths + 25 Physics AS components mapped); 2018 inventory independently reconciled (14 Maths + 25 Physics expected AS components; 39 catalogue keys present); 0 of 39 2018 components mapped
+**Current status:** 2019 complete (14 Maths + 25 Physics AS components mapped); 2018 inventory independently reconciled (14 Maths + 25 Physics expected AS components; 39 catalogue keys present); 1 of 39 mapped (Maths 1/14, Physics 0/25)
 
 ## Operating rules
 
@@ -37,7 +37,7 @@
 | Year | Catalogue coverage | External inventory audit | Maths P1/P4 mapping | Physics P1/P2/P3 mapping | Status |
 |---|---|---|---|---|---|
 | 2019 | Present: F/M, M/J, O/N manifests | Verified for Maths and Physics P1/P2/P3 | 14 Maths components complete | 25 of 25 Physics components mapped | Complete |
-| 2018 | Present: F/M, M/J, O/N manifests | Verified via 9709/9702 Cambridge grade-threshold tables | 0 of 14 | 0 of 25 | Inventory complete; mapping pending |
+| 2018 | Present: F/M, M/J, O/N manifests | Verified via 9709/9702 Cambridge grade-threshold tables | 1 of 14 | 0 of 25 | Inventory complete; mapping underway |
 | 2017 | Present: F/M, M/J, O/N manifests | Pending | 0 | 0 | Queued |
 | 2016 | Present: F/M, M/J, O/N manifests; legacy Maths P/S3 entries must be excluded from agreed P1/P4 scope | Pending | 0 | 0 | Queued |
 | 2015 | No Maths/Physics catalogue manifest confirmed | Pending source discovery and inventory | 0 | 0 | Blocked pending catalogue/source audit |
@@ -616,10 +616,20 @@ Conclusion: the seven mapped components are the complete Paper 1 component inven
 - Exact paper-cover identity, readable QP/MS matching, final question/task endpoints and topical classification remain pending per component.
 - Topical map status: **0/39 mapped**. First mapping component: **9709/12/F/M/18** (Maths P1), after exact QP/MS and endpoint inspection.
 
+
+
+### First completed 2018 component — 9709/12/F/M/18
+
+- QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m18_qp_12.pdf; Cambridge cover confirms 9709/12, Paper 1 Pure Mathematics 1, February/March 2018, 75 marks, 20 printed pages.
+- Matching published MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m18_ms_12.pdf; maximum 75, Published, 13 printed pages.
+- Q1–Q11 are all mapped. Q7 three-dimensional vectors is marked legacy/off-syllabus because the current 2026–2027 P1 topic tree has no vector topic; the remaining ten questions are topic-level mapped.
+- Exact QP URL, continuous numbering, exact topic assignments and Q7 legacy status have regression coverage. Browser acceptance checks all eleven questions and the exact direct QP.
+- 2018 progress: **1/39** (Maths 1/14; Physics 0/25). Next: 9709/42/F/M/18.
+
 ## Next execution order
 
 1. **2019 is complete:** 14 Maths P1/P4 components and all 25 independently reconciled Physics AS P1/P2/P3 components are mapped and endpoint-tested.
-2. **2018 inventory is reconciled:** 14 Maths + 25 Physics components (39 total) are supported by the session grade-threshold tables and present in the catalogue. Begin mapping with 9709/12/F/M/18.
+2. **2018 inventory is reconciled:** 14 Maths + 25 Physics components (39 total) are supported by the session grade-threshold tables and present in the catalogue. Continue mapping with 9709/42/F/M/18.
 3. Map 2018 year-by-year, subject-by-subject and component-by-component; verify every exact QP/MS pair and final question/task endpoint.
 4. Run catalogue-to-map, source and endpoint regressions; mark 2018 complete only when all 39 expected components are verified and mapped.
 5. Repeat for 2017 and 2016.

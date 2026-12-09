@@ -4,7 +4,7 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `088532f8c6177e9394d7d2de9bd7266bf3744a9b`
+**Current main code checkpoint:** `a7cf5324bf373e152e549d43df122a22d552da0a`
 
 > This document is the authoritative continuation checkpoint for the **Useful Tools** project. It incorporates the user's supplied “Useful Tools — complete development plan” and the accompanying agreement to develop the tools in sequence, publish each completed milestone to `main`, and keep this progress document updated. It supersedes the mistaken CS-focused direction in the previous continuation.
 
@@ -1629,6 +1629,38 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 
 
 
+
+
+
+## 74. Current checkpoint — 9 December 2026, PR #179 merged; first 2018 Maths component mapped
+
+### PR #179 merged — 2018 inventory regression
+- PR #179 added the 2018 external inventory audit and exact catalogue assertions for all 39 in-scope component keys.
+- Full Useful Tools workflow **#48278709918** (run 842) passed: catalogue regressions, topical-map validation, syntax and all three browser suites.
+- PR #179 was squash-merged into `main` as `a7cf5324bf373e152e549d43df122a22d552da0a`.
+
+### Completed mapping — 9709/12/F/M/18
+- Exact Cambridge QP/MS pair verified: 9709/12, Paper 1 Pure Mathematics 1, February/March 2018; QP 75 marks, 20 printed pages, Q1–Q11; matching MS maximum 75, Published, 13 printed pages.
+- QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m18_qp_12.pdf`; MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m18_ms_12.pdf`.
+- Mapped all 11 questions. Q7 is a three-dimensional vector problem outside the current 2026–2027 P1 topic tree and is marked legacy/off-syllabus with an explicit reason. Other questions have topic-level mappings.
+- Added exact-source, Q1–Q11 sequence, exact topic-array and Q7 legacy regression checks; browser acceptance verifies all 11 questions and exact direct QP link.
+- 2018 progress: **1/39 mapped** (Maths 1/14; Physics 0/25). Next: 9709/42/F/M/18.
+
+
+### PR #180 CI correction — 2018 year coverage assertion
+- Initial workflow #844 (run `48279891235`) passed the catalogue inventory regression and earlier data checks, then failed at the generic topical-map year-set assertion.
+- The new 9709/12/F/M/18 mapping correctly introduces year `18`; the expected year list still began at `19`. Updated the assertion to include `18`. No question mapping or catalogue data was changed.
+- Rerun the full workflow on the updated PR head; do not merge until data, syntax and all browser suites pass.
+
+
+### PR #180 browser-count correction — include 2018 P1 questions
+- Workflow #845 (run `48280115202`) passed all data and syntax checks plus Workload Manager browser acceptance. Topical Navigator browser acceptance then failed at its default Maths P1 total.
+- The existing browser assertion expected 576 references for the 2019–2026 mapped variants. Adding all 11 questions from 9709/12/F/M/18 correctly raises that total to **587**. Updated the assertion and description to include 2018.
+- Rerun the complete workflow on the updated PR head; do not merge until all browser suites pass.
+
+### Current branch / validation
+- Active branch: `topical/2018-maths-p1-fm-v2`; PR #180 is open for the first 2018 mapping. Require full Useful Tools CI before merging.
+- 2019 remains complete: 4,149 references (Physics 2,646; Maths 944; CS 559). The 2018 component adds 11 references on the PR branch.
 
 
 ## 73. Current checkpoint — 9 December 2026, PR #178 merged; 2019 complete and 2018 inventory reconciled

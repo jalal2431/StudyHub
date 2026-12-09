@@ -80,4 +80,17 @@ Begin with **9709/12/F/M/18** (Mathematics P1). For each component:
 6. Add browser acceptance for the exact component filter and direct QP link.
 7. Update the 2018 component matrix, tracker, progress file and handover; merge only after all required CI checks pass.
 
+
+## First mapped component — 9709/12/F/M/18
+
+- QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m18_qp_12.pdf. Cambridge cover identifies Mathematics 9709/12, Paper 1 Pure Mathematics 1, February/March 2018, 75 marks and 20 printed pages. Readable QP independently inspected: https://dynamicpapers.com/paper/2015/09/9709_m18_qp_12/ .
+- Matching published MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m18_ms_12.pdf. Cover identifies 9709/12, March 2018, maximum 75, Published, 13 printed pages. Readable MS independently inspected: https://dynamicpapers.com/paper/2015/09/9709_m18_ms_12/ .
+- The QP contains 11 numbered questions (Q1–Q11), 75 marks. The final numbered question is Q11; the remaining final page is an additional page, not another question.
+- Topic mapping: Q1 integration; Q2 binomial expansion; Q3 linear/exponential growth models; Q4 coordinate geometry and trigonometry; Q5 trigonometric equation; Q6 circular measure; Q7 three-dimensional vectors; Q8 differentiation/stationary points; Q9 functions and tangents; Q10 functions, composition/inverse and differentiation; Q11 tangent and area/integration.
+- Q7 uses three-dimensional vector methods that are not in the current 2026–2027 9709 P1 topic tree. It is explicitly marked as a legacy mapping with a reason, rather than being forced into an unrelated current topic. The other ten questions have topic-level mappings.
+- Regression tests assert Q1–Q11 continuity, exact topic arrays, the Q7 legacy exception and exact QP URL. Browser acceptance verifies all eleven questions and the exact direct QP link.
+- No question wording, diagrams or mark-scheme content is stored.
+
+Updated 2018 status: **1/39 mapped** (Maths 1/14; Physics 0/25). Remaining next component: 9709/42/F/M/18.
+
 No question wording, diagrams or mark-scheme content is copied into StudyHub.
