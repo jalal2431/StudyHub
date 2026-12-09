@@ -4,7 +4,7 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `bfe7f1314d7576e11327bc83b87bd76c63343d86`
+**Current main code checkpoint:** `1efb805eb25a1a10a3cf5a3115db24b803032893`
 
 > This document is the authoritative continuation checkpoint for the **Useful Tools** project. It incorporates the user's supplied “Useful Tools — complete development plan” and the accompanying agreement to develop the tools in sequence, publish each completed milestone to `main`, and keep this progress document updated. It supersedes the mistaken CS-focused direction in the previous continuation.
 
@@ -1652,6 +1652,29 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 
 
 
+
+## 96. Current checkpoint — 9 December 2026, PR #198 merged; 2018 O/N Physics P2 /22 mapped
+
+### PR #198 merged — 9702/21/O/N/18
+- PR #198 passed the full Useful Tools regression workflow **#48369663771** (run 885): all 16 job steps completed successfully, including grade-calculator, workload, paper-catalogue, topical-map, syntax and all three browser acceptance suites.
+- PR #198 was squash-merged into `main` as `1efb805eb25a1a10a3cf5a3115db24b803032893`.
+
+### Completed source audit — 9702/22/O/N/18
+- Exact QP and matching published MS verified from readable Cambridge reproductions. QP cover identifies Physics 9702/22, Paper 2 AS Level Structured Questions, October/November 2018; eight questions, 60 marks, 15 printed pages plus one blank page. Matching MS identifies 9702/22, maximum 60, Published, nine printed pages; Q1–Q8 entries checked.
+- QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_qp_22.pdf` (readable source: https://dynamicpapers.com/paper/2015/09/9702_w18_qp_22/).
+- MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_ms_22.pdf` (readable source: https://dynamicpapers.com/paper/2015/09/9702_w18_ms_22/).
+- Chapter assignments: Q1 [2,5]; Q2 [1,4]; Q3 [3]; Q4 [7,8]; Q5 [8]; Q6 [9,10]; Q7 [10]; Q8 [11].
+- Added eight chapter-level records, exact QP URL, continuous Q1–Q8 and exact chapter-array regression assertions. Browser acceptance now checks all 14 O/N 2018 P2 questions across /21 and /22 and both exact direct QP links.
+- No question wording, diagrams, answer keys or mark-scheme content is stored.
+
+### Branch status and totals
+- Active branch: `topical/2018-physics-p2-v2`, based on `main` at `1efb805eb25a1a10a3cf5a3115db24b803032893`.
+- Working totals after this component: **4,408 references** (Physics **2,780**, Maths **1,069**, CS **559**). 2018 progress: **19/39** (Maths 14/14, Physics 5/25); 20 components remain.
+- The new component is mapped and regression/browser coverage is prepared. Run the complete Useful Tools workflow on the final branch head; do not open/merge a PR until all checks pass.
+
+### Resume point
+- Next component: **9702/23/O/N/18**, Physics P2. Verify the exact QP/MS pair and final numbered question, then map it and extend the O/N P2 browser check to /21–/23.
+- Continue 2018 Physics components before moving to 2017. Preserve the year → subject → component sequence and the AS-only scope.
 
 ## 95. Current checkpoint — 9 December 2026, PR #197 merged; 2018 O/N Physics P2 /21 mapped
 
