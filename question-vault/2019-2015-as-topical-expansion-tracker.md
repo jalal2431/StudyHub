@@ -5,7 +5,7 @@
 **Start date:** 9 December 2026 (PKT)  
 **Scope:** Cambridge 9709 Mathematics P1/P4 and 9702 Physics P1/P2/P3 only  
 **Target years:** 2019, 2018, 2017, 2016, 2015, descending  
-**Current status:** 2019 complete (14 Maths + 25 Physics AS components mapped); 2018 inventory independently reconciled (14 Maths + 25 Physics expected AS components; 39 catalogue keys present); 14 of 39 mapped (Maths 14/14, Physics 0/25)
+**Current status:** 2019 complete (14 Maths + 25 Physics AS components mapped); 2018 inventory independently reconciled (14 Maths + 25 Physics expected AS components; 39 catalogue keys present); 15 of 39 mapped (Maths 14/14, Physics 1/25)
 
 ## Operating rules
 
@@ -746,6 +746,15 @@ Conclusion: the seven mapped components are the complete Paper 1 component inven
 - Matching published MS: `https://dynamicpapers.com/wp-content/uploads/2015/09/9709_w18_ms_43.pdf?dl=1`; cover confirms 9709/43, October/November 2018, maximum 50, Published, 11 printed pages.
 - Topic assignments: Q1 ring equilibrium [4.1]; Q2 friction and horizontal force equilibrium [4.1]; Q3 work-energy [4.5]; Q4 runner/cyclist velocity-time graphs and distance [4.2]; Q5 connected particles, Newton's second law and kinematics [4.2,4.4]; Q6 power, Newton's laws, uphill motion and work-energy [4.2,4.4,4.5]; Q7 variable-acceleration kinematics [4.2].
 - Regression checks assert all seven tasks, sequential numbering, exact ordered Mechanics topic arrays and exact QP URL. Browser acceptance verifies all 21 O/N P4 tasks across /41–/43 and all three exact direct QP links.
+- No question wording, diagrams or mark-scheme content is stored.
+
+
+### Fifteenth completed 2018 component — 9702/12/O/N/18
+
+- QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_qp_12.pdf`; Cambridge cover confirms Physics 9702/12, Paper 1 Multiple Choice, October/November 2018, 40 questions, 40 marks, 19 printed pages plus one blank page; all Q1–Q40 inspected.
+- Matching published MS: `https://dynamicpapers.com/wp-content/uploads/2015/09/9702_w18_ms_12.pdf?dl=1`; Cambridge cover confirms 9702/12, October/November 2018, maximum 40, Published, three printed pages, with answer entries for Q1–Q40.
+- Chapter assignments: Q1–Q5 [1]; Q6 [2]; Q7–Q10 [3]; Q11 [9]; Q12–Q14 [4]; Q15 [6]; Q16–Q19 [5]; Q20–Q21 [6]; Q22–Q23 [7]; Q24 [8]; Q25–Q26 [7]; Q27–Q30 [8]; Q31–Q33 [9]; Q34 [10]; Q35 [9]; Q36–Q38 [10]; Q39–Q40 [11].
+- Regression checks assert all 40 questions, continuous Q1–Q40 numbering, exact ordered chapter arrays and exact direct QP URL. Browser acceptance verifies all 40 O/N 2018 /12 MCQs and the exact direct QP link.
 - No question wording, diagrams or mark-scheme content is stored.
 
 ## Next execution order
