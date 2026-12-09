@@ -1,11 +1,11 @@
 # AS topical question-bank expansion — 2019 to 2015
 
-**Current working branch:** `topical/2018-physics-p1-v4`  
+**Current working branch:** `topical/2018-physics-p2-v1`  
 **Base branch:** `main`  
 **Start date:** 9 December 2026 (PKT)  
 **Scope:** Cambridge 9709 Mathematics P1/P4 and 9702 Physics P1/P2/P3 only  
 **Target years:** 2019, 2018, 2017, 2016, 2015, descending  
-**Current status:** 2019 complete (14 Maths + 25 Physics AS components mapped); 2018 inventory independently reconciled (14 Maths + 25 Physics expected AS components; 39 catalogue keys present); 17 of 39 mapped (Maths 14/14, Physics 3/25)
+**Current status:** 2019 complete (14 Maths + 25 Physics AS components mapped); 2018 inventory independently reconciled (14 Maths + 25 Physics expected AS components; 39 catalogue keys present); 18 of 39 mapped (Maths 14/14, Physics 4/25)
 
 ## Operating rules
 
@@ -774,6 +774,15 @@ Conclusion: the seven mapped components are the complete Paper 1 component inven
 - Chapter assignments: Q1–Q5 [1]; Q6 [2]; Q7–Q11 [3]; Q12–Q13 [4]; Q14 [1]; Q15–Q18 [5]; Q19–Q20 [6]; Q21–Q22 [7]; Q23–Q29 [8]; Q30–Q31 [9]; Q32–Q34 [10]; Q35 [9]; Q36–Q37 [10]; Q38–Q40 [11].
 - Regression asserts 40 records, continuous Q1–Q40, exact chapter array and exact QP URL. Browser acceptance verifies all 120 O/N 2018 P1 MCQs across /11, /12 and /13 and all three exact QP links.
 - No question wording, answer keys, diagrams or mark-scheme content is stored.
+
+
+### Eighteenth completed 2018 component — 9702/21/O/N/18
+
+- QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_qp_21.pdf`; Cambridge cover confirms Physics 9702/21, Paper 2 AS Level Structured Questions, October/November 2018, six questions, 60 marks, 14 printed pages plus two blank pages.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_ms_21.pdf`; cover confirms 9702/21, O/N 2018, maximum 60, Published, 10 printed pages.
+- Chapter assignments: Q1 [2,5]; Q2 [3]; Q3 [4,5]; Q4 [7,8]; Q5 [9,11]; Q6 [9,10].
+- Regression asserts six records, continuous Q1–Q6, exact chapter array and exact QP URL. Browser acceptance verifies all six O/N 2018 P2 /21 questions and the exact direct QP link.
+- No question wording, diagrams or mark-scheme content is stored.
 
 ## Next execution order
 

@@ -4,7 +4,7 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `a8cfba410a4daf355755777339f0eb888abe82ed`
+**Current main code checkpoint:** `bfe7f1314d7576e11327bc83b87bd76c63343d86`
 
 > This document is the authoritative continuation checkpoint for the **Useful Tools** project. It incorporates the user's supplied “Useful Tools — complete development plan” and the accompanying agreement to develop the tools in sequence, publish each completed milestone to `main`, and keep this progress document updated. It supersedes the mistaken CS-focused direction in the previous continuation.
 
@@ -1651,6 +1651,26 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 
 
 
+
+
+## 95. Current checkpoint — 9 December 2026, PR #197 merged; 2018 O/N Physics P2 /21 mapped
+
+### PR #197 merged — 9702/13/O/N/18
+- PR #197 passed full Useful Tools workflow **#48368976394** (run 883): all data regressions, syntax checks and Workload Manager, Topical Navigator and Study Timer browser acceptance suites passed.
+- PR #197 was squash-merged into `main` as `bfe7f1314d7576e11327bc83b87bd76c63343d86`.
+
+### Completed — 9702/21/O/N/18
+- Exact Cambridge QP and matching published MS verified. QP cover identifies Physics 9702/21, Paper 2 AS Level Structured Questions, October/November 2018; six questions, 60 marks, 14 printed pages plus two blank pages. Matching MS identifies 9702/21, maximum 60, Published, 10 printed pages.
+- QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_qp_21.pdf`; MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_ms_21.pdf`.
+- Chapter assignments: Q1 projectile motion/kinematics and kinetic energy [2,5]; Q2 momentum, collisions and Newton's laws [3]; Q3 equilibrium, power, work and energy [4,5]; Q4 superposition, coherence, interference and double slit [7,8]; Q5 electric fields and radioactive decay [9,11]; Q6 Kirchhoff's laws, series/parallel resistors, potential difference/power and drift speed [9,10].
+- Added six chapter-level records, exact QP URL, continuous Q1–Q6 and exact chapter-array regressions. Browser acceptance verifies all six tasks and the exact direct QP link.
+- No question wording, diagrams or mark-scheme content is stored.
+
+### Branch status and totals
+- Active branch: `topical/2018-physics-p2-v1`, based on main `bfe7f1314d7576e11327bc83b87bd76c63343d86`.
+- Working-branch totals: **4,400 references** (Physics **2,772**, Maths **1,069**, CS **559**). 2018 progress: **18/39** (Maths 14/14, Physics 4/25); 21 components remain.
+- PR not yet opened; run full Useful Tools CI on the final branch head before opening/merging.
+- Next component: **9702/22/O/N/18**, Physics P2 variant 2. Verify exact QP/MS, all structured questions and final endpoint before mapping.
 
 ## 94. Current checkpoint — 9 December 2026, PR #196 merged; 2018 O/N Physics P1 /13 mapped
 
