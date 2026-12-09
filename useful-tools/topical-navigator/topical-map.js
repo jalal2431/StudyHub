@@ -238,6 +238,11 @@ addChapterTopics("18","s","13","https://pastpapers.papacambridge.com/directories
  [10],[10],[9],[10],[10],[10],[10],[10],[11],[11]
 ]);
 
+// 2018 May/June AS Physics Paper 2, component 21 — seven structured questions.
+addChapterTopics("18","s","21","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_qp_21.pdf",[
+ [1],[2,3,5,6],[3],[7,8],[8],[9,10],[9,11]
+]);
+
 // 2018 October/November AS Physics Paper 1, component 12 — all 40 MCQs.
 addChapterTopics("18","w","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_qp_12.pdf",[
  [1],[1],[1],[1],[1],[2],[3],[3],[3],[3],
