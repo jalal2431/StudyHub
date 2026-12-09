@@ -1,11 +1,11 @@
 # AS topical question-bank expansion — 2019 to 2015
 
-**Current working branch:** `topical/2019-9702-as-p2-v3`  
+**Current working branch:** `topical/2019-on-p3`  
 **Base branch:** `main`  
 **Start date:** 9 December 2026 (PKT)  
 **Scope:** Cambridge 9709 Mathematics P1/P4 and 9702 Physics P1/P2/P3 only  
 **Target years:** 2019, 2018, 2017, 2016, 2015, descending  
-**Current status:** 2019 Maths P1/P4 complete and merged; Physics inventory independently reconciled (25 AS components); twenty Physics components mapped (F/M P1 /12, P2 /22 and P3 /33; M/J P1 /11–/13, P2 /21–/23 and P3 /31; O/N P1 /11–/13 and P2 /21–/23)
+**Current status:** 2019 Maths P1/P4 complete and merged; Physics inventory independently reconciled (25 AS components); twenty-one Physics components mapped (F/M P1 /12, P2 /22 and P3 /33; M/J P1 /11–/13, P2 /21–/23 and P3 /31–/35; O/N P1 /11–/13, P2 /21–/23 and P3 /31)
 
 ## Operating rules
 
@@ -36,7 +36,7 @@
 
 | Year | Catalogue coverage | External inventory audit | Maths P1/P4 mapping | Physics P1/P2/P3 mapping | Status |
 |---|---|---|---|---|---|
-| 2019 | Present: F/M, M/J, O/N manifests | Verified for Maths and Physics P1/P2/P3 | 14 Maths components complete | 20 of 25 Physics components mapped | In progress |
+| 2019 | Present: F/M, M/J, O/N manifests | Verified for Maths and Physics P1/P2/P3 | 14 Maths components complete | 21 of 25 Physics components mapped | In progress |
 | 2018 | Present: F/M, M/J, O/N manifests | Pending | 0 | 0 | Queued |
 | 2017 | Present: F/M, M/J, O/N manifests | Pending | 0 | 0 | Queued |
 | 2016 | Present: F/M, M/J, O/N manifests; legacy Maths P/S3 entries must be excluded from agreed P1/P4 scope | Pending | 0 | 0 | Queued |
@@ -109,7 +109,7 @@ The archive reconciliation identifies the expected seven-component inventory; ea
 | Maths | F/M | P4 | /42 | Verified exact QP + matching published MS | 7 | 7 current-topic questions | Added; run in PR CI |
 | Maths | O/N | P1 | /11 | Verified exact QP + matching published MS | 11 | 10 current-topic questions + Q10 legacy/off-syllabus | Added; run in PR CI |\n| Maths | O/N | P1 | /12 | Verified exact QP + matching published MS | 10 | 9 current-topic questions + Q7 legacy/off-syllabus | Added; run in PR CI |\n| Maths | O/N | P1 | /13 | Verified exact QP + matching published MS | 11 | 10 current-topic questions + Q10 legacy/off-syllabus | Added; run in PR CI |
 | Maths | O/N | P4 | /41, /42, /43 | Pending | — | Not started | Pending |
-| Physics | F/M | P1 | /12 | Verified exact QP + matching published MS | 40 | 40 MCQs mapped to AS chapters | Added; run in PR CI |\n| Physics | F/M | P2 | /22 | Verified exact QP + matching published MS | 7 | 7 structured questions mapped to AS chapters | Added; run in PR CI |\n| Physics | M/J | P1 | /11 | Verified exact QP + matching published MS | 40 | 40 MCQs mapped to AS chapters | Added; run in PR CI |\n| Physics | M/J | P1 | /12 | Verified exact QP + matching published MS | 40 | 40 MCQs mapped to AS chapters | Added; run in PR CI |\n| Physics | M/J | P1 | /13 | Verified exact QP + matching published MS | 40 | 40 MCQs mapped to AS chapters | Added; run in PR CI |\n| Physics | O/N | P1 | /11 | Verified exact QP + matching published MS | 40 | 40 MCQs mapped to AS chapters | Added; run in PR CI |\n| Physics | O/N | P1 | /12 | Verified exact QP + matching published MS | 40 | 40 MCQs mapped to AS chapters | Added; run in PR CI |\n| Physics | O/N | P1 | /13 | Verified exact QP + matching published MS | 40 | 40 MCQs mapped to AS chapters | Added; run in PR CI |\n| Physics | All sessions | P1/P2/P3 | Remaining 17 components | Pending | — | Not started | Pending |
+| Physics | F/M | P1 | /12 | Verified exact QP + matching published MS | 40 | 40 MCQs mapped to AS chapters | Added; run in PR CI |\n| Physics | F/M | P2 | /22 | Verified exact QP + matching published MS | 7 | 7 structured questions mapped to AS chapters | Added; run in PR CI |\n| Physics | M/J | P1 | /11 | Verified exact QP + matching published MS | 40 | 40 MCQs mapped to AS chapters | Added; run in PR CI |\n| Physics | M/J | P1 | /12 | Verified exact QP + matching published MS | 40 | 40 MCQs mapped to AS chapters | Added; run in PR CI |\n| Physics | M/J | P1 | /13 | Verified exact QP + matching published MS | 40 | 40 MCQs mapped to AS chapters | Added; run in PR CI |\n| Physics | O/N | P1 | /11 | Verified exact QP + matching published MS | 40 | 40 MCQs mapped to AS chapters | Added; run in PR CI |\n| Physics | O/N | P1 | /12 | Verified exact QP + matching published MS | 40 | 40 MCQs mapped to AS chapters | Added; run in PR CI |\n| Physics | O/N | P1 | /13 | Verified exact QP + matching published MS | 40 | 40 MCQs mapped to AS chapters | Added; run in PR CI |\n| Physics | O/N | P3 | /31 | Verified exact QP + matching published MS | 2 | 2 practical tasks mapped to P3 skill areas | Added; run in PR CI |\n| Physics | All sessions | P1/P2/P3 | Remaining 16 components | Pending | — | Not started | Pending |
 
 This is a starter register. Expand Physics into one row per component as each source is verified. Update statuses only after source inspection and tests.
 
@@ -542,7 +542,7 @@ Conclusion: the seven mapped components are the complete Paper 1 component inven
 - Regression checks assert both task numbers Q1–Q2, exact practical-skill arrays, topic-level mapping and exact QP URL. Browser acceptance verifies all ten M/J 2019 P3 tasks across /31–/35 and the /35 direct QP link.
 - No question wording, diagrams or mark-scheme content is stored.
 
-## Next execution order
+### Twenty-first completed 2019 Physics component — 9702/31/O/N/19\n\n- QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w19_qp_31.pdf`. Cambridge cover confirms Physics 9702/31, Paper 3 Advanced Practical Skills 1, October/November 2019; two practical questions, 40 marks, 12 printed pages. Readable QP independently inspected: https://dynamicpapers.com/paper/2015/09/9702_w19_qp_31/ .\n- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w19_ms_31.pdf`. Cover confirms 9702/31, October/November 2019, maximum 40, Published, seven printed pages. Readable MS independently inspected: https://dynamicpapers.com/paper/2015/09/9702_w19_ms_31/ .\n- Practical-skill taxonomy (Q1–Q2): Q1 `["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"]`; Q2 `["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]`.\n- Q1 resistor/wire circuit with repeated resistance and distance readings, table, graph, gradient/intercept and constants; Q2 two-pendulum phase-matching investigation with length/period measurements, uncertainty, relationship testing, limitations and improvements.\n- Regression checks assert both tasks, exact skill arrays, topic-level mapping and exact QP URL. Browser acceptance verifies both tasks and exact direct QP link.\n- No question wording, diagrams or mark-scheme content is stored.\n\n## Next execution order
 
 1. 2019 Maths P1/P4 complete and merged. 2019 Physics inventory independently reconciled at 25 AS components. Mapped so far: F/M P1 /12 and P2 /22; M/J P1 /11–/13 and P2 /21–/23; O/N P1 /11–/13. P1 is complete across all 2019 AS variants; 2019 P2 is complete across F/M, M/J and O/N; F/M P3 /33 and M/J P3 /31–/35 are now mapped. Next map M/J P3 /32–/35, then O/N P3 /31 and /33–/36.
 2. Complete 2019 Physics P1, P2 and P3, session by session.
