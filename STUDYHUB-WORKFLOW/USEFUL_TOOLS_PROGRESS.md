@@ -4,7 +4,39 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `6511c668b3d0aeb1846206d27f7868d35264ee64`
+**Current main code checkpoint:** `76b877d063f11141691964d684c94f7ff021f6e7`
+
+## 69. Current checkpoint — 10 December 2026, PR #207 merged; M/J Physics P1 /11–/13 and P2 /21 mapped
+
+### PR #207 merged — 9702/22/F/M/18 and 9702/33/F/M/18
+- PR #207 added six structured questions for 9702/22/F/M/18 and both practical tasks for 9702/33/F/M/18; squash-merged into `main` as `76b877d063f11141691964d684c94f7ff021f6e7`.
+- Full Useful Tools workflow **#48399345868**, on exact PR head `5d9c4b75a3812f382811bb270fa80e9541c4e71f`, passed all 19 steps: data regressions, catalogue, syntax, Playwright, Workload Manager browser, Topical Navigator browser, Study Timer browser and cleanup.
+- The earlier apparent Playwright delay completed successfully; no required checks were skipped.
+
+### M/J 2018 Physics P1 /11, /12 and /13 — clean branch mapping
+- All three Cambridge QPs are Paper 1 Multiple Choice, May/June 2018, 1 hour 15 minutes, 40 questions/40 marks, 20 printed pages each. Matching published MS files are three printed pages each, maximum 40; all Q1–Q40 answer entries checked.
+- Exact QP/MS pairs:
+  - /11: `9702_s18_qp_11.pdf` / `9702_s18_ms_11.pdf`
+  - /12: `9702_s18_qp_12.pdf` / `9702_s18_ms_12.pdf`
+  - /13: `9702_s18_qp_13.pdf` / `9702_s18_ms_13.pdf`
+- Each variant has 40 chapter-level question references. Regression verifies count, continuous Q1–Q40, ordered chapter arrays, mapping level and exact QP URL. Browser acceptance checks all 40 results and each exact direct QP link.
+- Topic coverage across the three variants includes physical quantities, vectors, measurement and uncertainty, kinematics, dynamics and momentum, forces/pressure/density, work/energy/power, deformation and Young modulus, progressive waves/Doppler, superposition, electric fields, resistance and DC circuits, and particle physics.
+
+### M/J 2018 Physics P2 /21 — clean branch mapping
+- Exact QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_qp_21.pdf`; cover confirms Paper 2 AS Level Structured Questions, May/June 2018, 1h15, seven questions, 60 marks, 16 printed pages plus four blank pages.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_ms_21.pdf`; maximum 60, nine printed pages, all seven question sections checked.
+- Chapter mapping Q1 `[1]` (vectors), Q2 `[2,3,5,6]` (motion, dynamics, energy, deformation), Q3 `[3]` (momentum/collisions), Q4 `[7,8]` (progressive waves/superposition), Q5 `[8]` (diffraction/coherence), Q6 `[9,10]` (electricity/DC circuits), Q7 `[9,11]` (electric fields/particle physics).
+- Regression verifies seven questions, ordered chapter arrays, chapter-level mapping and exact QP URL; browser acceptance checks Q1–Q7 and exact direct link.
+- No question wording, diagrams, answers or mark-scheme content is stored.
+
+### Working totals and validation status
+- Active branch `topical/2018-physics-mj-p1-v3`: **4,600 references** (Physics **2,972**, Maths **1,069**, CS **559**). 2018 progress: **32/39** (Maths 14/14, Physics 18/25).
+- Branch is cleanly based on PR #207 merge commit `76b877d063f11141691964d684c94f7ff021f6e7`. /11, /12, /13 and /21 are mapped on this branch; open a PR and run the full workflow on the exact head. Merge only after all data, syntax and all three browser suites pass.
+
+### Resume point
+- Active branch: `topical/2018-physics-mj-p1-v3`, based on merged main commit `76b877d063f11141691964d684c94f7ff021f6e7`.
+- Next component: **9702/22/M/J/18**, Physics P2. Verify exact Cambridge QP/MS and endpoint before mapping.
+- Scope remains Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only; continue year/component-by-component toward 2015.
 
 ## 68. Current checkpoint — 10 December 2026, PR #206 merged; F/M Physics P2 /22 and P3 /33 cleanly mapped
 

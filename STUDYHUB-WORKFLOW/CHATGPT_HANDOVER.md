@@ -1,16 +1,16 @@
 # StudyHub — ChatGPT Handover
 
-> **Current continuation checkpoint — 10 December 2026 (PKT).** Read Section 68 at the top of `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md` for source audits, totals, CI gate and resume point.
+> **Current continuation checkpoint — 10 December 2026 (PKT).** Read Section 69 at the top of `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md` for source audits, totals, CI gate and resume point.
 >
-> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Latest merge:** `6511c668b3d0aeb1846206d27f7868d35264ee64` (PR #206) · **Active branch:** `topical/2018-physics-fm-p2-v2`
+> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Latest merge:** `76b877d063f11141691964d684c94f7ff021f6e7` (PR #207) · **Active branch:** `topical/2018-physics-mj-p1-v3`
 >
-> **Current topical expansion:** 2019 complete (14 Maths + 25 Physics AS components). 2018 inventory reconciled at 39 components; 28/39 mapped (Maths 14/14, Physics 14/25). Active branch has **4,473 references** (Physics 2,845; Maths 1,069; CS 559); main remains 4,465 until /22 and /33 merge.
+> **Current topical expansion:** 2019 complete (14 Maths + 25 Physics AS components). 2018 inventory reconciled at 39 components; 32/39 mapped (Maths 14/14, Physics 18/25). Active branch has **4,600 references** (Physics 2,972; Maths 1,069; CS 559); main remains 4,473 until M/J additions /11, /12, /13 and /21 are merged.
 >
-> **Latest merge:** PR #206 added all 40 MCQs for 9702/12/F/M/18 and merged as `6511c668b3d0aeb1846206d27f7868d35264ee64`. First CI failed because the Paper 1 browser test used invalid `p1-p2`; corrected to `p1`. Full workflow #48398717605 on exact corrected head passed all checks and all three browser suites.
+> **Latest merge:** PR #207 added F/M 2018 Physics P2 /22 and P3 /33 and merged as `76b877d063f11141691964d684c94f7ff021f6e7`. Full workflow #48399345868 passed all 19 steps and all three browser suites on the exact PR head.
 >
-> **Current branch work:** 9702/22/F/M/18 and 9702/33/F/M/18 are recreated cleanly on `topical/2018-physics-fm-p2-v2`. /22: six structured questions, 60 marks, 75 minutes, 14 printed pages plus two blanks; matching published MS eight pages; chapter mapping [1,2,3], [3,5], [1,6], [7,8], [9,10], [11]. /33: two practical tasks, 40 marks, QP ten printed pages plus two blanks, published MS seven pages; Q1 parallel-resistor circuit/reciprocal graph, Q2 water-drop measurement/uncertainty/relationship/evaluation. Both have data regression and browser acceptance. Paper filter values are p2 and p3.
+> **Current branch work:** M/J 2018 Physics P1 /11, /12, /13 and P2 /21 are mapped cleanly on `topical/2018-physics-mj-p1-v3`. Each P1 QP: 40 questions/40 marks, 1h15, 20 printed pages; each matching published MS: three pages, max 40, Q1–Q40 checked. P2 /21: seven structured questions, 60 marks, 1h15, QP 16 printed pages plus four blanks; published MS nine pages. All four components have ordered chapter-mapping regression and browser acceptance for full question counts and exact QP links.
 >
-> **Next action:** open a PR for /22 and /33, wait for full CI and merge only after all browser suites pass. F/M Physics /12, /22 and /33 are all mapped. Next: **9702/11/M/J/18** Physics P1; verify exact QP/MS and endpoint before mapping. Scope remains Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only. Do not copy question wording, diagrams or mark-scheme content.
+> **Next action:** open a PR for /11, /12, /13 and /21, wait for full CI and merge only after all three browser suites pass. Next component: **9702/22/M/J/18**, Physics P2; verify exact QP/MS and endpoint before mapping. Scope remains Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only. Do not copy question wording, diagrams or mark-scheme content.
 >
 > **Limitations:** Public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance remain unverified. Cursor/AlphaCode automation is retired; active workflow is ChatGPT + Claude only. Do not claim background work or live deployment checks that have not occurred.
 
