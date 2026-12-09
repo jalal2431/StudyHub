@@ -1670,7 +1670,7 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 ### Branch status and totals
 - Active branch: `topical/2018-physics-p2-v2`, based on `main` at `1efb805eb25a1a10a3cf5a3115db24b803032893`.
 - Working totals after this component: **4,408 references** (Physics **2,780**, Maths **1,069**, CS **559**). 2018 progress: **19/39** (Maths 14/14, Physics 5/25); 20 components remain.
-- The new component is mapped and regression/browser coverage is prepared. Run the complete Useful Tools workflow on the final branch head; do not open/merge a PR until all checks pass.
+- PR #199 is open: https://github.com/jalal2431/StudyHub/pull/199. Useful Tools workflow **#48372194070** (run 887) is running on the exact PR head. Grade-calculator, workload, catalogue, topical-map data regressions and JavaScript syntax checks have passed; Playwright installation is still in progress and the three browser acceptance suites are pending. Do not merge until the complete workflow passes.
 
 ### Resume point
 - Next component: **9702/23/O/N/18**, Physics P2. Verify the exact QP/MS pair and final numbered question, then map it and extend the O/N P2 browser check to /21–/23.
