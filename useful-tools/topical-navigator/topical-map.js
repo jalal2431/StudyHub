@@ -3094,6 +3094,18 @@ addTopics("maths","p4","9709","18","w","42","https://pastpapers.papacambridge.co
  {question:7,topicIds:["9709-p4-4.2","9709-p4-4.4","9709-p4-4.5"]}
 ]);
 
+// 9709/43/O/N/18 — seven questions, 50 marks; exact QP and matching published MS inspected.
+addTopics("maths","p4","9709","18","w","43","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w18_qp_43.pdf",[
+ {question:1,topicIds:["9709-p4-4.1"]},
+ {question:2,topicIds:["9709-p4-4.1"]},
+ {question:3,topicIds:["9709-p4-4.5"]},
+ {question:4,topicIds:["9709-p4-4.2"]},
+ {question:5,topicIds:["9709-p4-4.2","9709-p4-4.4"]},
+ {question:6,topicIds:["9709-p4-4.2","9709-p4-4.4","9709-p4-4.5"]},
+ {question:7,topicIds:["9709-p4-4.2"]}
+]);
+
+
 
 
 
