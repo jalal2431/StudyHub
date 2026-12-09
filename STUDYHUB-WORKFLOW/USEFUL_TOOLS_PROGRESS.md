@@ -6,6 +6,27 @@
 **Production site:** https://jalal2431.github.io/StudyHub/  
 **Current main code checkpoint:** `05dcb246e409cea58663681785964e265aa8d8c5`
 
+## 66. Current checkpoint — 10 December 2026, 9702/36/O/N/18 mapped on stacked branch
+
+### Completed source audit and working-branch mapping — 9702/36/O/N/18
+- Exact Cambridge QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_qp_36.pdf`; cover confirms Physics 9702/36, Paper 3 Advanced Practical Skills 2, October/November 2018, two hours, two questions, 40 marks, 10 printed pages plus two blank pages.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_ms_36.pdf`; cover confirms 9702/36, O/N 2018, Published, maximum 40, eight printed pages. Q1/Q2 marking entries and final evaluation sections checked.
+- Q1: equilibrium system using a spring and wooden strip; measure spring length and angle, collect six readings, calculate extension and sin(theta)cos(theta), graph extension against transformed angle quantity, derive gradient/intercept constants.
+- Q2: hacksaw-blade oscillation; measure initial and loaded heights, displacement, period from repeated oscillation timing, compare T with sqrt(y), calculate c and derive g, then evaluate uncertainties and improvements.
+- Added both tasks using the established P3 practical-skill taxonomy: Q1 `1.1–1.4, 2.1–2.3, 3.1`; Q2 `1.1–1.4, 2.2, 3.2–3.4` (prefix `9702-p3-`). Regression asserts both task numbers, ordered skill arrays, topic-level mapping and exact QP URL. Browser acceptance now checks all ten tasks across /31, /33, /34, /35 and /36 and all five exact direct QP URLs.
+- No question wording, diagrams, answers or mark-scheme content is stored.
+
+### Working totals and stacked-branch status
+- Stacked working branch `topical/2018-physics-p3-v6`: **4,425 references** (Physics **2,797**, Maths **1,069**, CS **559**). 2018 progress: **25/39** (Maths 14/14, Physics 11/25).
+- PR #204 for /35 is open at https://github.com/jalal2431/StudyHub/pull/204. Its workflow **#48395415951** has passed data regressions, syntax checks and Workload Manager browser acceptance; Topical Navigator browser acceptance is in progress at the last check. Do not merge until all remaining browser suites and final cleanup pass.
+- /36 is mapped on a stacked branch based on PR #204's head; it is not yet in main and should not be opened as an independent main-based PR until /35 is merged. After PR #204 merges, recreate/rebase the /36 change onto the merge commit so the follow-up PR contains only /36.
+
+### Resume point
+- Current stacked branch: `topical/2018-physics-p3-v6`, currently based on PR #204 head `d11854da4f61138d21c42e1d13cd3508d5ee0bee`.
+- First finish PR #204 /35 CI and merge it only after the exact PR head passes every check. Then rebase/recreate the /36 change from the new main merge commit and run the full workflow.
+- After /36, 2018 O/N Physics P3 inventory is complete (/31, /33, /34, /35, /36). Proceed to remaining 2018 P3 session components only if the reconciled inventory lists them; then continue the year/component expansion toward 2015.
+- Scope remains Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only.
+
 ## 65. Current checkpoint — 10 December 2026, PR #203 merged; 2018 Physics P3 /35 mapped
 
 ### PR #203 merged — 9702/34/O/N/18
