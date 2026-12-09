@@ -1153,6 +1153,17 @@ await page.selectOption("#tn-subject","cs");
   check(await page.locator(".tn-result").count()===120&&["9702/11/O/N/19 Q1","9702/11/O/N/19 Q40","9702/12/O/N/19 Q1","9702/12/O/N/19 Q40","9702/13/O/N/19 Q1","9702/13/O/N/19 Q40"].every(code=>on19PhysicsP1Text.includes(code)),"Physics P1 O/N 2019 exposes all 120 MCQs across variants /11, /12 and /13");
   check(["9702_w19_qp_11.pdf","9702_w19_qp_12.pdf","9702_w19_qp_13.pdf"].every(file=>on19PhysicsP1Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/"+file)),"Physics P1 O/N 2019 /11, /12 and /13 open their exact direct question papers");
 
+  // 2018 F/M Physics P3 /33: both practical tasks and the exact direct question paper.
+  await page.selectOption("#tn-subject","physics");
+  await page.selectOption("#tn-paper","p3");
+  await page.selectOption("#tn-year","18");
+  await page.selectOption("#tn-session","m");
+  await page.selectOption("#tn-chapter","all");
+  const fm18PhysicsP3Text=await page.locator("#tn-question-results").textContent();
+  const fm18PhysicsP3Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  check(await page.locator(".tn-result").count()===2&&["9702/33/F/M/18 Q1","9702/33/F/M/18 Q2"].every(code=>fm18PhysicsP3Text.includes(code)),"Physics P3 F/M 2018 /33 exposes both practical tasks");
+  check(fm18PhysicsP3Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m18_qp_33.pdf"),"Physics P3 F/M 2018 /33 opens its exact direct QP");
+
   // 2018 F/M Physics P2 /22: all six structured questions and the exact direct question paper.
   await page.selectOption("#tn-subject","physics");
   await page.selectOption("#tn-paper","p1-p2");
