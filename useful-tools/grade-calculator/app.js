@@ -52,9 +52,17 @@ function renderComponents(){
  var routeMaximum=r.components.reduce(function(sum,code){var c=subject.components[code];return sum+c.rawMax*c.factor;},0);
  components.innerHTML=r.components.map(function(code,index){
   var c=subject.components[code];
-  return '<label class="gc-component" for="gc-mark-'+code+'"><span class="gc-component-number">0'+(index+1)+'</span><span class="gc-component-copy"><b>'+esc(c.name)+'</b><small>Maximum '+c.rawMax+' raw marks · weighting factor '+c.factor+'</small></span><span class="gc-input-wrap"><input id="gc-mark-'+code+'" type="number" min="0" max="'+c.rawMax+'" step="1" inputmode="numeric" placeholder="—" data-component-mark="'+code+'" aria-label="Mark for '+esc(c.name)+'"><small>/ '+c.rawMax+'</small></span></label>';
+  return '<label class="gc-component" for="gc-mark-'+code+'"><span class="gc-component-number">0'+(index+1)+'</span><span class="gc-component-copy"><b>'+esc(c.name)+'</b><small>Maximum '+c.rawMax+' raw marks · weighting factor '+c.factor+'</small></span><span class="gc-mark-controls"><span class="gc-input-wrap"><input id="gc-mark-'+code+'" type="number" min="0" max="'+c.rawMax+'" step="1" inputmode="numeric" placeholder="—" data-component-mark="'+code+'" aria-label="Mark for '+esc(c.name)+'"><small>/ '+c.rawMax+'</small></span><input class="gc-mark-slider" type="range" min="0" max="'+c.rawMax+'" step="1" value="0" data-component-slider="'+code+'" aria-label="Slide to set mark for '+esc(c.name)+'"><span class="gc-slider-scale"><span>0</span><span>'+c.rawMax+'</span></span></span></label>';
  }).join("");
  result.innerHTML='<div class="gc-empty"><span class="gc-empty-icon">✦</span><b>Ready when you are</b><p>The selected route has a maximum weighted total of '+routeMaximum+'.</p></div>';
+}
+function renderThresholds(out){
+ var grades=out.grades&&out.grades.length?out.grades:["a","b","c","d","e"];
+ var ordered=grades.slice().sort(function(a,b){return out.thresholds[b]-out.thresholds[a];});
+ return '<section class="gc-thresholds" aria-label="All grade boundaries"><div class="gc-thresholds-heading"><div><b>All grade boundaries</b><small>Exact thresholds for this component combination</small></div><span>Weighted marks</span></div><div class="gc-threshold-grid">'+ordered.map(function(g,index){
+  var label=String(g).toUpperCase(),value=out.thresholds[g];
+  return '<div class="gc-threshold-row'+(g===out.grade?' is-current':'')+'"><b>'+esc(label)+'</b><span>'+format(value)+' / '+format(out.weightedMaximum)+'</span><small>'+(index===0?'Highest grade':(index===ordered.length-1?'Lowest passing grade':'Minimum for grade '+label))+'</small></div>';
+ }).join("")+'</div><p class="gc-threshold-note">A grade is awarded when your rounded weighted total meets or exceeds its threshold. These boundaries can change between exam series and component combinations.</p></section>';
 }
 function renderGrade(out){
  var grade=out.grade,gradeLabel=grade==="u"?"Ungraded":String(grade).toUpperCase();
@@ -63,7 +71,7 @@ function renderGrade(out){
  var levelChip=$("gc-level-chip");if(levelChip)levelChip.textContent="CAMBRIDGE "+level.toUpperCase();
  var pct=(out.weightedSum/out.weightedMaximum)*100;
  var rows=out.rows.map(function(row){return '<tr><td><b>'+esc(row.code)+'</b><small>'+esc(row.name)+'</small></td><td>'+format(row.rawMark)+' / '+row.rawMaximum+'</td><td>'+row.factor+'</td><td>'+format(row.weightedMark)+'</td></tr>';}).join("");
- result.innerHTML='<div class="gc-result-head"><div><span class="gc-result-kicker">YOUR CAMBRIDGE '+level.toUpperCase()+' RESULT</span><div class="gc-grade '+gradeClass(grade)+'">'+gradeLabel+'</div><p class="gc-result-caption">'+threshold+'</p></div><div class="gc-total"><small>Weighted syllabus total</small><strong>'+format(out.syllabusTotal)+' <i>/ '+out.weightedMaximum+'</i></strong><span>'+pct.toFixed(1)+'% of the weighted maximum · not a PUM</span></div></div><div class="gc-meter"><span style="width:'+Math.min(100,Math.max(0,pct))+'%"></span></div><div class="gc-stat-row"><div><small>Raw marks earned</small><b>'+format(out.rawSum)+' / '+out.rawMaximum+'</b></div><div><small>Weighted total before rounding</small><b>'+format(out.weightedSum)+'</b></div></div><div class="gc-table-wrap"><table class="gc-breakdown"><thead><tr><th>Component</th><th>Raw mark</th><th>Factor</th><th>Final mark</th></tr></thead><tbody>'+rows+'</tbody></table></div><p class="gc-result-note">Cambridge compares the rounded weighted syllabus total with the threshold for this exact component combination. Component grades are not averaged.</p>';
+ result.innerHTML='<div class="gc-result-head"><div><span class="gc-result-kicker">YOUR CAMBRIDGE '+level.toUpperCase()+' RESULT</span><div class="gc-grade '+gradeClass(grade)+'">'+gradeLabel+'</div><p class="gc-result-caption">'+threshold+'</p></div><div class="gc-total"><small>Weighted syllabus total</small><strong>'+format(out.syllabusTotal)+' <i>/ '+out.weightedMaximum+'</i></strong><span>'+pct.toFixed(1)+'% of the weighted maximum · not a PUM</span></div></div>'+renderThresholds(out)+'<div class="gc-meter"><span style="width:'+Math.min(100,Math.max(0,pct))+'%"></span></div><div class="gc-stat-row"><div><small>Raw marks earned</small><b>'+format(out.rawSum)+' / '+out.rawMaximum+'</b></div><div><small>Weighted total before rounding</small><b>'+format(out.weightedSum)+'</b></div></div><div class="gc-table-wrap"><table class="gc-breakdown"><thead><tr><th>Component</th><th>Raw mark</th><th>Factor</th><th>Final mark</th></tr></thead><tbody>'+rows+'</tbody></table></div><p class="gc-result-note">Cambridge compares the rounded weighted syllabus total with the threshold for this exact component combination. Component grades are not averaged.</p>';
 }
 function renderTarget(out){
  var title=out.alreadyReached?"You have already reached this target.":"Estimated score needed across remaining papers";
@@ -80,6 +88,35 @@ function renderSources(){
  html+='<a href="'+esc(data.sources.thresholdsIndex)+'" target="_blank" rel="noopener noreferrer">Cambridge · Grade threshold tables ↗</a>';
  $("gc-source-links").innerHTML=html;
 }
+function syncMarkControls(source){
+ var code=source.dataset.componentMark||source.dataset.componentSlider;
+ var number=components.querySelector('[data-component-mark="'+code+'"]');
+ var slider=components.querySelector('[data-component-slider="'+code+'"]');
+ if(!number||!slider)return;
+ if(source===slider)number.value=slider.value;
+ else{
+  var value=number.value.trim();
+  if(value!==""&&Number.isFinite(Number(value)))slider.value=String(Math.min(Number(slider.max),Math.max(0,Number(value))));
+ }
+}
+function updateLiveResult(){
+ try{
+  var entered=marks(),values=Object.keys(entered).filter(function(k){return entered[k]!==null;});
+  if(state.mode==="calculate"){
+   if(values.length!==currentRouteData().components.length)return;
+   renderGrade(calc.calculateGrade(preparedRoute(),entered));
+  }else if(values.length){
+   renderTarget(calc.planTarget(preparedRoute(),entered,targetSelect.value));
+  }
+ }catch(error){/* Keep the last valid result while an entry is being edited. */}
+}
+components.addEventListener("input",function(event){
+ if(event.target.matches("[data-component-mark],[data-component-slider]")){
+  syncMarkControls(event.target);
+  updateLiveResult();
+ }
+});
+targetSelect.addEventListener("change",updateLiveResult);
 subjectSelect.addEventListener("change",function(){
  state.subject=subjectSelect.value;state.routeId=null;
  renderSeriesOptions();renderRoutes();renderSources();setMode(state.mode);
@@ -92,7 +129,7 @@ seriesSelect.addEventListener("change",function(){
 routeSelect.addEventListener("change",function(){state.routeId=routeSelect.value;renderTargetGrades();renderComponents();setMode(state.mode);});
 $("gc-mode-calculate").addEventListener("click",function(){setMode("calculate");});
 $("gc-mode-target").addEventListener("click",function(){setMode("target");});
-$("gc-clear").addEventListener("click",function(){components.querySelectorAll("[data-component-mark]").forEach(function(input){input.value="";});setMode(state.mode);});
+$("gc-clear").addEventListener("click",function(){components.querySelectorAll("[data-component-mark]").forEach(function(input){input.value="";});components.querySelectorAll("[data-component-slider]").forEach(function(input){input.value="0";});setMode(state.mode);});
 run.addEventListener("click",function(){
  try{var r=preparedRoute(),entered=marks();if(state.mode==="calculate")renderGrade(calc.calculateGrade(r,entered));else renderTarget(calc.planTarget(r,entered,targetSelect.value));}
  catch(error){result.innerHTML='<div class="gc-error" role="alert"><b>Check your entries</b><p>'+esc(error.message)+'</p></div>';}
