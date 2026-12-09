@@ -1218,6 +1218,16 @@ await page.selectOption("#tn-subject","cs");
   const fm18MathsP1Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9709/12/F/M/18 Q1",exact:true})});
   check(await fm18MathsP1Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m18_qp_12.pdf","Maths P1 F/M 2018 /12 opens its exact direct QP");
 
+
+  await page.selectOption("#tn-paper","p4");
+  await page.selectOption("#tn-year","18");
+  await page.selectOption("#tn-session","m");
+  await page.selectOption("#tn-chapter","all");
+  const fm18MathsP4Text=await page.locator("#tn-question-results").textContent();
+  check(await page.locator(".tn-result").count()===7&&["9709/42/F/M/18 Q1","9709/42/F/M/18 Q7"].every(code=>fm18MathsP4Text.includes(code)),"Maths Mechanics F/M 2018 /42 exposes all seven questions");
+  const fm18MathsP4Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9709/42/F/M/18 Q1",exact:true})});
+  check(await fm18MathsP4Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m18_qp_42.pdf","Maths Mechanics F/M 2018 /42 opens its exact direct QP");
+
   await page.click("#tn-reset");
   check(await page.locator("#tn-subject").inputValue()==="maths"&&await page.locator("#tn-paper").inputValue()==="p1"&&await page.locator("#tn-component").count()===0&&await page.locator("#tn-question-type").count()===0,"reset restores defaults and no redundant filters are rendered");
   check(errors.length===0,"no navigator runtime errors: "+errors.join("; "));

@@ -4,7 +4,7 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `a7cf5324bf373e152e549d43df122a22d552da0a`
+**Current main code checkpoint:** `87878196398655d329e9a91566951200cbace2cd`
 
 > This document is the authoritative continuation checkpoint for the **Useful Tools** project. It incorporates the user's supplied “Useful Tools — complete development plan” and the accompanying agreement to develop the tools in sequence, publish each completed milestone to `main`, and keep this progress document updated. It supersedes the mistaken CS-focused direction in the previous continuation.
 
@@ -1630,6 +1630,26 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 
 
 
+
+
+
+## 75. Current checkpoint — 9 December 2026, PR #180 merged; second 2018 Maths component mapped
+
+### PR #180 merged — 9709/12/F/M/18
+- PR #180 added all 11 questions from 9709/12/F/M/18. Q7's three-dimensional vectors are explicitly marked legacy/off-syllabus because the current 2026–2027 P1 topic tree has no vector topic.
+- Full Useful Tools workflow **#48280398707** (run 846) passed: data regressions, syntax and all three browser suites.
+- PR #180 was squash-merged into `main` as `87878196398655d329e9a91566951200cbace2cd`.
+
+### Completed mapping — 9709/42/F/M/18
+- Exact Cambridge QP/MS pair verified: 9709/42, Paper 4 Mechanics 1, February/March 2018; QP 50 marks, 12 printed pages, Q1–Q7; matching MS maximum 50, Published, nine printed pages.
+- QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m18_qp_42.pdf`; MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m18_ms_42.pdf`.
+- Mapped all seven questions to Mechanics topics: Newton's laws, forces/equilibrium, energy/work/power and straight-line kinematics.
+- Added exact-source, Q1–Q7 sequence and topic-array regression checks; browser acceptance verifies all seven questions and exact direct QP link.
+- 2018 progress: **2/39 mapped** (Maths 2/14; Physics 0/25). Next: 9709/11/M/J/18.
+
+### Current branch / validation
+- Active branch: `topical/2018-maths-p4-fm`; PR #181 is open for the second 2018 Maths component. Require full Useful Tools CI before merging.
+- Current branch totals: **4,167 references** (Physics 2,646; Maths 962; CS 559). 2019 remains complete.
 
 
 ## 74. Current checkpoint — 9 December 2026, PR #179 merged; first 2018 Maths component mapped

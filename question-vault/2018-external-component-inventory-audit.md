@@ -65,8 +65,8 @@ The catalogue manifests also include out-of-scope A2 components; those are not c
 | Independently expected AS components | 39 |
 | Expected keys present in catalogue | 39/39 |
 | Matching QP/MS filename patterns | 39/39 |
-| 2018 topical-map groups currently present | 0/39 |
-| QP/MS content and final endpoints audited per component | Pending |
+| 2018 topical-map groups currently present | 2/39 |
+| QP/MS content and final endpoints audited per component | 2/39 |
 
 ## Mapping sequence
 
@@ -92,5 +92,17 @@ Begin with **9709/12/F/M/18** (Mathematics P1). For each component:
 - No question wording, diagrams or mark-scheme content is stored.
 
 Updated 2018 status: **1/39 mapped** (Maths 1/14; Physics 0/25). Remaining next component: 9709/42/F/M/18.
+
+
+## Second mapped component — 9709/42/F/M/18
+
+- QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m18_qp_42.pdf. Cambridge cover identifies Mathematics 9709/42, Paper 4 Mechanics 1, February/March 2018, 50 marks and 12 printed pages. Readable QP independently inspected: https://dynamicpapers.com/paper/2015/09/9709_m18_qp_42/ .
+- Matching published MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m18_ms_42.pdf. Cover identifies 9709/42, March 2018, maximum 50, Published, nine printed pages. Readable MS independently inspected: https://dynamicpapers.com/paper/2015/09/9709_m18_ms_42/ .
+- The QP contains seven numbered questions (Q1–Q7), 50 marks. Q7 is the final numbered question.
+- Topic mapping: Q1 Newton's laws; Q2 forces and equilibrium; Q3 energy, work and power; Q4 forces and equilibrium on a rough inclined plane; Q5 straight-line kinematics; Q6 Newton's laws plus energy/work/power; Q7 straight-line kinematics.
+- Regression tests assert Q1–Q7 continuity, exact topic arrays, topic-level mapping and exact QP URL. Browser acceptance verifies all seven questions and the exact direct QP link.
+- No question wording, diagrams or mark-scheme content is stored.
+
+Updated 2018 status: **2/39 mapped** (Maths 2/14; Physics 0/25). Next mapping component: **9709/11/M/J/18**.
 
 No question wording, diagrams or mark-scheme content is copied into StudyHub.
