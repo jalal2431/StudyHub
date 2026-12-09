@@ -1,11 +1,11 @@
 # AS topical question-bank expansion — 2019 to 2015
 
-**Current working branch:** `topical/2018-maths-mj-p1-v13`  
+**Current working branch:** `topical/2018-maths-mj-p4-v41`  
 **Base branch:** `main`  
 **Start date:** 9 December 2026 (PKT)  
 **Scope:** Cambridge 9709 Mathematics P1/P4 and 9702 Physics P1/P2/P3 only  
 **Target years:** 2019, 2018, 2017, 2016, 2015, descending  
-**Current status:** 2019 complete (14 Maths + 25 Physics AS components mapped); 2018 inventory independently reconciled (14 Maths + 25 Physics expected AS components; 39 catalogue keys present); 5 of 39 mapped (Maths 5/14, Physics 0/25)
+**Current status:** 2019 complete (14 Maths + 25 Physics AS components mapped); 2018 inventory independently reconciled (14 Maths + 25 Physics expected AS components; 39 catalogue keys present); 6 of 39 mapped (Maths 6/14, Physics 0/25)
 
 ## Operating rules
 
@@ -37,7 +37,7 @@
 | Year | Catalogue coverage | External inventory audit | Maths P1/P4 mapping | Physics P1/P2/P3 mapping | Status |
 |---|---|---|---|---|---|
 | 2019 | Present: F/M, M/J, O/N manifests | Verified for Maths and Physics P1/P2/P3 | 14 Maths components complete | 25 of 25 Physics components mapped | Complete |
-| 2018 | Present: F/M, M/J, O/N manifests | Verified via 9709/9702 Cambridge grade-threshold tables | 5 of 14 | 0 of 25 | Inventory complete; mapping underway |
+| 2018 | Present: F/M, M/J, O/N manifests | Verified via 9709/9702 Cambridge grade-threshold tables | 6 of 14 | 0 of 25 | Inventory complete; mapping underway |
 | 2017 | Present: F/M, M/J, O/N manifests | Pending | 0 | 0 | Queued |
 | 2016 | Present: F/M, M/J, O/N manifests; legacy Maths P/S3 entries must be excluded from agreed P1/P4 scope | Pending | 0 | 0 | Queued |
 | 2015 | No Maths/Physics catalogue manifest confirmed | Pending source discovery and inventory | 0 | 0 | Blocked pending catalogue/source audit |
@@ -664,10 +664,19 @@ Conclusion: the seven mapped components are the complete Paper 1 component inven
 - Regression coverage asserts Q1–Q11 sequence, exact ordered topic arrays, exact direct QP URL and Q9 legacy reason. Browser acceptance verifies all 32 M/J 2018 P1 questions across /11, /12 and /13 and all three exact QP links.
 - 2018 progress: **5/39** (Maths 5/14; Physics 0/25). Next: **9709/41/O/N/18**? Check year-level execution order; continue M/J P1 first, then the remaining M/J P4 variants.
 
+
+### Sixth completed 2018 component — 9709/41/M/J/18
+
+- QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s18_qp_41.pdf`; Cambridge cover confirms Mathematics 9709/41, Paper 4 Mechanics 1, May/June 2018, 50 marks, 14 printed pages plus two blank pages, Q1–Q7.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s18_ms_41.pdf`; Cambridge cover confirms 9709/41, May/June 2018, maximum 50, Published, 10 printed pages.
+- Question-by-question Mechanics taxonomy: Q1 vertical motion [4.2]; Q2 forces in equilibrium [4.1]; Q3 forces on an inclined plane and Newton's second law [4.1,4.4]; Q4 displacement/velocity and minimum velocity [4.2]; Q5 constant-acceleration motion and displacement-time graph [4.2]; Q6 engine power and work-energy [4.5]; Q7 connected particles, Newton's second law, friction and limiting equilibrium [4.1,4.4].
+- Regression coverage asserts Q1–Q7 sequence, exact ordered Mechanics topic arrays and exact direct QP URL. Browser acceptance verifies all seven questions and the exact /41 QP link.
+- 2018 progress: **6/39** (Maths 6/14; Physics 0/25). Next: **9709/42/M/J/18**.
+
 ## Next execution order
 
 1. **2019 is complete:** 14 Maths P1/P4 components and all 25 independently reconciled Physics AS P1/P2/P3 components are mapped and endpoint-tested.
-2. **2018 inventory is reconciled:** 14 Maths + 25 Physics components (39 total) are supported by the session grade-threshold tables and present in the catalogue. Continue mapping with 2018 M/J Maths P4 variants, starting at /41.
+2. **2018 inventory is reconciled:** 14 Maths + 25 Physics components (39 total) are supported by the session grade-threshold tables and present in the catalogue. Continue mapping with 2018 M/J Maths P4 variants, next /42.
 3. Map 2018 year-by-year, subject-by-subject and component-by-component; verify every exact QP/MS pair and final question/task endpoint.
 4. Run catalogue-to-map, source and endpoint regressions; mark 2018 complete only when all 39 expected components are verified and mapped.
 5. Repeat for 2017 and 2016.
