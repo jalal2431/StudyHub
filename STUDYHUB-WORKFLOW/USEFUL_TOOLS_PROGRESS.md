@@ -6,6 +6,30 @@
 **Production site:** https://jalal2431.github.io/StudyHub/  
 **Current main code checkpoint:** `6511c668b3d0aeb1846206d27f7868d35264ee64`
 
+## 69. Current checkpoint — 10 December 2026, M/J 2018 Physics P1 /11 mapped on stacked branch
+
+### PR #207 — F/M Physics P2 /22 and P3 /33
+- PR #207 is open: https://github.com/jalal2431/StudyHub/pull/207. It contains the six-question /22 and two-task /33 additions on a clean main-based branch.
+- Workflow **#48399345868** has passed all data regressions, catalogue checks, syntax checks and Workload Manager checks; Playwright installation was still in progress at the last check. Do not merge until all three browser suites and final cleanup pass.
+- /22 QP/MS source audit: 1h15, six questions, 60 marks, QP 14 printed pages plus two blank pages, matching published MS eight pages. Chapter mapping Q1 `[1,2,3]`, Q2 `[3,5]`, Q3 `[1,6]`, Q4 `[7,8]`, Q5 `[9,10]`, Q6 `[11]`.
+- /33 QP/MS source audit: Paper 3 Advanced Practical Skills 1, two hours, two tasks, 40 marks, QP ten printed pages plus two blank pages, matching published MS seven pages. Q1 parallel-resistor circuit/reciprocal graph; Q2 water-drop measurement/uncertainty/relationship/evaluation. Both tasks use established P3 skill arrays.
+
+### M/J 2018 Physics P1 /11 — stacked mapping
+- Exact QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_qp_11.pdf`; cover confirms Physics 9702/11, Paper 1 Multiple Choice, May/June 2018, 1 hour 15 minutes, 40 questions, 40 marks, 20 printed pages.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_ms_11.pdf`; maximum 40, three printed pages, answer entries Q1–Q40 verified.
+- All 40 MCQs inspected and mapped at chapter level. Topic groups span units/stress, vectors and forces, measurement uncertainty, kinematics/dynamics/momentum, moments/pressure, work-energy-power, deformation, progressive waves/Doppler, superposition, electric fields/current/resistance, DC circuits and particle physics.
+- Added all 40 references with ordered chapter arrays. Regression checks count, continuous Q1–Q40, exact chapter arrays, mapping level and exact QP URL. Browser acceptance checks 40 results and exact direct QP link.
+- No question wording, diagrams, answers or mark-scheme content is stored.
+
+### Working totals and validation status
+- Stacked branch `topical/2018-physics-mj-p1-v1`: **4,513 references** (Physics **2,885**, Maths **1,069**, CS **559**). 2018 progress: **29/39** (Maths 14/14, Physics 15/25).
+- /11 is stacked on PR #207's head. After PR #207 passes and merges, recreate /11 from the new main merge commit so its PR contains only this component. Run full CI on the clean branch; merge only after every check passes.
+
+### Resume point
+- Active stacked branch: `topical/2018-physics-mj-p1-v1`, based on PR #207 head `5d9c4b75a3812f382811bb270fa80e9541c4e71f`.
+- M/J Physics next: **9702/12/M/J/18**, Paper 1. Verify exact QP/MS and endpoint, then continue /13 and M/J P2/P3 variants.
+- Scope remains Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only; continue year/component-by-component toward 2015.
+
 ## 68. Current checkpoint — 10 December 2026, PR #206 merged; F/M Physics P2 /22 and P3 /33 cleanly mapped
 
 ### PR #206 merged — 9702/12/F/M/18
