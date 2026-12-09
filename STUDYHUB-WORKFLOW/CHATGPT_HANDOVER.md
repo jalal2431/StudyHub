@@ -1,16 +1,16 @@
 # StudyHub — ChatGPT Handover
 
-> **Current continuation checkpoint — 10 December 2026 (PKT).** Read Section 66 at the top of `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md` for the latest source audit, totals, CI gate and resume point.
+> **Current continuation checkpoint — 10 December 2026 (PKT).** Read Section 67 at the top of `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md` for the latest source audit, totals, CI gate and resume point.
 >
-> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Latest merge:** `49437afedc7f4662649436bbea82f0a2b60e670a` (PR #204) · **Active branch:** `topical/2018-physics-p3-v7`
+> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Latest merge:** `5ed859a3a880fbc4ec4bb451702d76a388c7096c` (PR #205) · **Active branch:** `topical/2018-physics-fm-p1-v1`
 >
-> **Current topical expansion:** 2019 is complete (14 Maths + 25 Physics AS components). 2018 inventory is reconciled at 39 components; 25/39 are mapped (Maths 14/14, Physics 11/25). The active working branch has **4,425 references** (Physics 2,797; Maths 1,069; CS 559); `main` remains 4,423 until /36 is merged.
+> **Current topical expansion:** 2019 is complete (14 Maths + 25 Physics AS components). 2018 inventory is reconciled at 39 components; 26/39 are mapped (Maths 14/14, Physics 12/25). The active working branch has **4,465 references** (Physics 2,837; Maths 1,069; CS 559); `main` remains 4,425 until F/M Physics P1 /12 is merged.
 >
-> **Latest merge:** PR #204 added both tasks for 9702/35/O/N/18 and merged as `49437afedc7f4662649436bbea82f0a2b60e670a`. Full Useful Tools workflow #48395415951 (run 904) passed all data regressions, syntax checks, Playwright and all three browser suites.
+> **Latest merge:** PR #205 added both tasks for 9702/36/O/N/18 and merged as `5ed859a3a880fbc4ec4bb451702d76a388c7096c`. Full Useful Tools workflow #48396449218 passed all data regressions, syntax checks, Playwright and all three browser suites on the exact PR head.
 >
-> **Current branch work:** 9702/36/O/N/18 is source-verified and mapped on `topical/2018-physics-p3-v7`, recreated cleanly from the PR #204 merge commit. QP cover: two tasks, 40 marks, 10 printed pages plus two blank pages; matching published MS: eight printed pages. Q1 covers spring/wooden-strip equilibrium and extension versus sin(theta)cos(theta); Q2 covers hacksaw-blade oscillation, displacement/period, the T versus sqrt(y) relationship and deriving g. Regression and browser acceptance include /36; the O/N 2018 P3 browser check now expects all ten tasks across /31, /33, /34, /35 and /36. **Next action:** open a clean PR for /36 and wait for the full workflow, including all three browser suites, before merge.
+> **Current branch work:** 9702/12/F/M/18 has been source-verified and mapped on `topical/2018-physics-fm-p1-v1`: Cambridge QP 40 MCQs/40 marks, 1h15, 19 printed pages plus one blank; matching published MS, 40 marks, three printed pages, answer entries Q1–Q40 verified. All forty questions have chapter-level mappings, exact-source regression and browser acceptance. No question text, answers or diagrams are copied. **Next action:** run the full Useful Tools workflow on this branch/PR head and merge only after all three browser suites pass.
 >
-> **Resume next:** after /36 is merged, reconcile remaining 2018 AS components and continue year/component expansion toward 2015. Scope remains Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only. Do not copy question wording, diagrams or mark-scheme content.
+> **Resume next:** verify and map **9702/22/F/M/18**, Physics P2. F/M Physics remaining after /12: P2 /22 and P3 /33. Then continue through M/J Physics P1/P2/P3 variants. Scope remains Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only.
 >
 > **Limitations:** Public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance remain unverified. Cursor/AlphaCode automation is retired; active workflow is ChatGPT + Claude only. Do not claim background work or live deployment checks that have not occurred.
 

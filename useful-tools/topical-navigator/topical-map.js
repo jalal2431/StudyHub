@@ -195,6 +195,14 @@ addChapterTopics("19","w","13","https://pastpapers.papacambridge.com/directories
  [9],[9],[9],[10],[10],[10],[10],[10],[11],[11]
 ]);
 
+// 2018 February/March AS Physics Paper 1, component 12 — all 40 MCQs.
+addChapterTopics("18","m","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m18_qp_12.pdf",[
+ [1],[1],[1],[4],[1],[7],[3],[2],[2],[3],
+ [4],[9],[3],[4,5],[5],[5],[5],[5],[6],[6],
+ [7],[7],[7],[7],[7],[8],[8],[8],[8],[9],
+ [9],[10],[9],[9],[9],[10],[10],[10],[11],[11]
+]);
+
 // 2018 October/November AS Physics Paper 1, component 12 — all 40 MCQs.
 addChapterTopics("18","w","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_qp_12.pdf",[
  [1],[1],[1],[1],[1],[2],[3],[3],[3],[3],

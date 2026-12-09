@@ -4,7 +4,30 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `49437afedc7f4662649436bbea82f0a2b60e670a`
+**Current main code checkpoint:** `5ed859a3a880fbc4ec4bb451702d76a388c7096c`
+
+## 67. Current checkpoint — 10 December 2026, PR #205 merged; F/M 2018 Physics P1 /12 mapped
+
+### PR #205 merged — 9702/36/O/N/18
+- PR #205 added both practical tasks for 9702/36/O/N/18 and was squash-merged into `main` as `5ed859a3a880fbc4ec4bb451702d76a388c7096c`.
+- Full Useful Tools workflow **#48396449218**, on the exact final PR head `8a2e24a4878f8559f0243fedd26f912b420ae5d5`, passed all 19 steps: data/calculator regressions, workload checks, catalogue and topical-map checks, syntax, Playwright, Workload Manager browser acceptance, Topical Navigator browser acceptance, Study Timer browser acceptance and cleanup.
+- O/N 2018 Physics P3 inventory is now complete: /31, /33, /34, /35 and /36. The five variants contribute ten practical task references.
+
+### Completed source audit and working-branch mapping — 9702/12/F/M/18
+- Exact Cambridge QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m18_qp_12.pdf`; cover confirms Physics 9702/12, Paper 1 Multiple Choice, February/March 2018, 1 hour 15 minutes, 40 questions, 40 marks, 19 printed pages plus one blank page.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m18_ms_12.pdf`; cover confirms 9702/12, March 2018, Published, maximum 40, three printed pages; all answer entries Q1–Q40 verified.
+- All 40 numbered questions were inspected and mapped at chapter level. Topic groups include units/vectors/measurement, density, CRO and progressive waves, kinematics/dynamics/momentum, equilibrium and moments, work/energy/power, deformation/stress, superposition, electric fields, circuit behaviour/resistance/potential dividers and particle physics.
+- Added all 40 question references with chapter assignments, continuous Q1–Q40 regression, exact ordered chapter-array regression and exact direct QP URL. Browser acceptance checks all 40 results and the exact direct QP link.
+- No question wording, diagrams, answers or mark-scheme content is stored.
+
+### Working totals and validation status
+- Active branch `topical/2018-physics-fm-p1-v1`: **4,465 references** (Physics **2,837**, Maths **1,069**, CS **559**). 2018 progress: **26/39** (Maths 14/14, Physics 12/25).
+- F/M 2018 Physics progress: P1 /12 mapped; P2 /22 and P3 /33 remain. /12 is mapped on this branch but not yet in `main`. Run the full Useful Tools workflow on the current PR head before merge; all data, syntax and three browser suites must pass.
+
+### Resume point
+- Active branch: `topical/2018-physics-fm-p1-v1`, based on merged main commit `5ed859a3a880fbc4ec4bb451702d76a388c7096c`.
+- Next component: **9702/22/F/M/18**, Physics P2. Verify the exact Cambridge QP/MS pair and final question endpoint before mapping.
+- Scope remains Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only. Continue year/component-by-component toward 2015.
 
 ## 66. Current checkpoint — 10 December 2026, PR #204 merged; 9702/36/O/N/18 mapped
 
