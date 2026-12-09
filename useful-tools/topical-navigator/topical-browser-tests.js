@@ -1233,11 +1233,13 @@ await page.selectOption("#tn-subject","cs");
    await page.selectOption("#tn-session","s");
    await page.selectOption("#tn-chapter","all");
    const mj18MathsP4Text=await page.locator("#tn-question-results").textContent();
-   check(await page.locator(".tn-result").count()===14&&["9709/41/M/J/18 Q1","9709/41/M/J/18 Q7","9709/42/M/J/18 Q1","9709/42/M/J/18 Q7"].every(code=>mj18MathsP4Text.includes(code)),"Maths Mechanics M/J 2018 exposes all 14 questions across /41 and /42");
+   check(await page.locator(".tn-result").count()===21&&["9709/41/M/J/18 Q1","9709/41/M/J/18 Q7","9709/42/M/J/18 Q1","9709/42/M/J/18 Q7","9709/43/M/J/18 Q1","9709/43/M/J/18 Q7"].every(code=>mj18MathsP4Text.includes(code)),"Maths Mechanics M/J 2018 exposes all 21 questions across /41, /42 and /43");
    const mj18MathsP4Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9709/41/M/J/18 Q1",exact:true})});
    check(await mj18MathsP4Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s18_qp_41.pdf","Maths Mechanics M/J 2018 /41 opens its exact direct QP");
     const mj18MathsP4V42Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9709/42/M/J/18 Q1",exact:true})});
     check(await mj18MathsP4V42Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s18_qp_42.pdf","Maths Mechanics M/J 2018 /42 opens its exact direct QP");
+     const mj18MathsP4V43Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9709/43/M/J/18 Q1",exact:true})});
+     check(await mj18MathsP4V43Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s18_qp_43.pdf","Maths Mechanics M/J 2018 /43 opens its exact direct QP");
 
 
 
