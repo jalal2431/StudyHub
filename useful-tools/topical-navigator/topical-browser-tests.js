@@ -1249,8 +1249,9 @@ await page.selectOption("#tn-subject","cs");
    await page.selectOption("#tn-chapter","all");
    const on18MathsP4Text=await page.locator("#tn-question-results").textContent();
    const on18MathsP4Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
-   check(await page.locator(".tn-result").count()===7&&["9709/41/O/N/18 Q1","9709/41/O/N/18 Q7"].every(code=>on18MathsP4Text.includes(code)),"Maths Mechanics O/N 2018 /41 exposes all seven questions");
+   check(await page.locator(".tn-result").count()===14&&["9709/41/O/N/18 Q1","9709/41/O/N/18 Q7","9709/42/O/N/18 Q1","9709/42/O/N/18 Q7"].every(code=>on18MathsP4Text.includes(code)),"Maths Mechanics O/N 2018 exposes all 14 questions across /41 and /42");
    check(on18MathsP4Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w18_qp_41.pdf"),"Maths Mechanics O/N 2018 /41 opens its exact direct QP");
+   check(on18MathsP4Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w18_qp_42.pdf"),"Maths Mechanics O/N 2018 /42 opens its exact direct QP");
 
 
 
