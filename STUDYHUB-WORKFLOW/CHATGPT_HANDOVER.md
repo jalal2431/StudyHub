@@ -1,18 +1,18 @@
 # StudyHub — ChatGPT Handover
 
-> **Current continuation checkpoint — 10 December 2026 (PKT).** Read Section 68 at the top of `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md` for the latest source audit, totals, CI gate and stacked-branch instructions.
+> **Current continuation checkpoint — 10 December 2026 (PKT).** Read Section 69 at the top of `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md` for source audits, totals, CI gate and stacked-branch instructions.
 >
-> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Latest merge:** `5ed859a3a880fbc4ec4bb451702d76a388c7096c` (PR #205) · **Active stacked branch:** `topical/2018-physics-fm-p2-v1`
+> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Latest merge:** `5ed859a3a880fbc4ec4bb451702d76a388c7096c` (PR #205) · **Active stacked branch:** `topical/2018-physics-fm-p3-v1`
 >
-> **Current topical expansion:** 2019 complete (14 Maths + 25 Physics AS components). 2018 inventory reconciled at 39 components; 27/39 mapped (Maths 14/14, Physics 13/25). Stacked branch has **4,471 references** (Physics 2,843; Maths 1,069; CS 559); `main` remains 4,425 until F/M /12 and /22 land.
+> **Current topical expansion:** 2019 complete (14 Maths + 25 Physics AS components). 2018 inventory reconciled at 39 components; 28/39 mapped (Maths 14/14, Physics 14/25). Stacked branch has **4,473 references** (Physics 2,845; Maths 1,069; CS 559); `main` remains 4,425 while PR #206 /12 is pending.
 >
-> **Latest merge:** PR #205 added both tasks for 9702/36/O/N/18 and merged as `5ed859a3a880fbc4ec4bb451702d76a388c7096c`. Full Useful Tools workflow #48396449218 passed all checks and all three browser suites on exact PR head.
+> **Latest merge:** PR #205 added both tasks for 9702/36/O/N/18 and merged as `5ed859a3a880fbc4ec4bb451702d76a388c7096c`. Its exact-head workflow #48396449218 passed all data regressions, syntax, Playwright and all three browser suites.
 >
-> **PR #206:** 9702/12/F/M/18 has all 40 MCQs mapped at chapter level on the PR branch. Workflow #48397394558 has passed data regressions and syntax checks; Playwright installation was still in progress at last check. Do not merge before all three browser suites and cleanup pass.
+> **PR #206:** 9702/12/F/M/18 has all 40 MCQs mapped at chapter level. Workflow #48397394558 passed data regressions, syntax, Playwright installation and Workload Manager browser acceptance; Topical Navigator browser acceptance was still running at last check. Do not merge before all browser suites and cleanup pass.
 >
-> **Stacked follow-up:** 9702/22/F/M/18 is source-verified and mapped on `topical/2018-physics-fm-p2-v1`, based on PR #206's head. QP cover: six structured questions, 60 marks, 75 minutes, 14 printed pages plus two blank pages; matching published MS: eight printed pages. Chapter assignments are Q1 [1,2,3], Q2 [3,5], Q3 [1,6], Q4 [7,8], Q5 [9,10], Q6 [11]. Regression and browser acceptance cover all six questions and exact QP link. **Important:** once PR #206 merges, recreate /22 from the new main merge commit so the follow-up PR contains only /22.
+> **Stacked follow-ups:** 9702/22/F/M/18 and 9702/33/F/M/18 are mapped on `topical/2018-physics-fm-p3-v1`, stacked on the PR #206 head through the F/M P2 branch. /22: six questions, 60 marks, 75 minutes, 14 printed pages plus two blanks; matching published MS eight pages; Q1–Q6 chapter mappings [1,2,3], [3,5], [1,6], [7,8], [9,10], [11]. /33: two practical tasks, 40 marks, QP ten printed pages plus two blanks, matching published MS seven pages; Q1 parallel-resistor circuit and reciprocal graph, Q2 water-drop measurement/uncertainty/relationship/evaluation. Both have regression and browser acceptance. **Important:** after PR #206 merges, recreate /22 and /33 on the new main merge commit so the next PR contains only these follow-ups.
 >
-> **Resume next:** finish PR #206 CI/merge, then land /22 as a clean PR. Next F/M Physics component is **9702/33/F/M/18** (Paper 3); verify exact QP/MS and task endpoint before mapping. Scope remains Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only. No question wording, diagrams or mark-scheme content should be copied.
+> **Resume next:** finish PR #206 CI/merge, then land /22 and /33 cleanly. F/M Physics /12, /22, /33 are now mapped. Next: **9702/11/M/J/18** Physics P1; verify exact QP/MS and endpoint before mapping. Scope remains Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only. No question wording, diagrams or mark-scheme content should be copied.
 >
 > **Limitations:** Public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance remain unverified. Cursor/AlphaCode automation is retired; active workflow is ChatGPT + Claude only. Do not claim background work or live deployment checks that have not occurred.
 
