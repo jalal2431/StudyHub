@@ -827,7 +827,7 @@ Conclusion: the seven mapped components are the complete Paper 1 component inven
 - Q2: sphere rolling along tracks of different widths; geometry and timing measurements, percentage uncertainty, speed calculation, testing a relationship and evaluating limitations/improvements.
 - Mapped both tasks using the established P3 practical-skill taxonomy: Q1 `1.1–1.4, 2.1–2.3, 3.1`; Q2 `1.1–1.4, 2.2, 3.2–3.4` (prefix `9702-p3-`). Regression verifies both task numbers, ordered skill arrays, topic-level mapping and exact QP URL. Browser acceptance now verifies all six tasks across /31, /33 and /34 and all three exact direct QP links.
 - Working-branch totals: **4,421 references** (Physics **2,793**, Maths **1,069**, CS **559**). 2018 progress: **23/39** (Maths 14/14, Physics 9/25).
-- No question wording, diagrams, answers or mark-scheme content is stored. PR for /34 is not yet opened; full CI must pass first.
+- No question wording, diagrams, answers or mark-scheme content is stored. PR #203 is open; workflow #48381315095 has passed data regressions and Workload Manager syntax, but Playwright installation/browser suites are still pending. Do not merge before full CI passes.
 
 ## Next execution order
 
