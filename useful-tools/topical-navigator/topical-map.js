@@ -222,6 +222,22 @@ addChapterTopics("18","s","11","https://pastpapers.papacambridge.com/directories
  [9],[9],[10],[10],[10],[10],[10],[11],[11],[11]
 ]);
 
+// 2018 May/June AS Physics Paper 1, component 12 — all 40 MCQs.
+addChapterTopics("18","s","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_qp_12.pdf",[
+ [11],[1,3,4],[1,9],[1,9],[2],[2,3],[3],[3],[3,5],[4],
+ [3],[4],[4],[4],[1,3],[5,9],[4],[2,5],[5],[6],
+ [6],[7],[7],[8],[7],[8],[7],[8],[8],[9],
+ [9],[9,10],[10],[10],[10],[10],[10],[10],[11],[11]
+]);
+
+// 2018 May/June AS Physics Paper 1, component 13 — all 40 MCQs.
+addChapterTopics("18","s","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_qp_13.pdf",[
+ [1],[1],[1,3],[1],[1,6],[2,3],[3,4],[2,3],[3],[4],
+ [4],[4],[4],[5],[5],[5],[5],[6],[6],[7],
+ [7],[7],[7],[8],[8],[8],[9],[9],[9],[9],
+ [10],[10],[9],[10],[10],[10],[10],[10],[11],[11]
+]);
+
 // 2018 October/November AS Physics Paper 1, component 12 — all 40 MCQs.
 addChapterTopics("18","w","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_qp_12.pdf",[
  [1],[1],[1],[1],[1],[2],[3],[3],[3],[3],
