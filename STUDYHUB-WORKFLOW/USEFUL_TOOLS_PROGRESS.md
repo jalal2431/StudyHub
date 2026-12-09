@@ -4,7 +4,7 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `1efb805eb25a1a10a3cf5a3115db24b803032893`
+**Current main code checkpoint:** `c3dfeb9b5e68753c1b21724a27fca0e35e7e5123`
 
 > This document is the authoritative continuation checkpoint for the **Useful Tools** project. It incorporates the user's supplied “Useful Tools — complete development plan” and the accompanying agreement to develop the tools in sequence, publish each completed milestone to `main`, and keep this progress document updated. It supersedes the mistaken CS-focused direction in the previous continuation.
 
@@ -1652,6 +1652,26 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 
 
 
+
+## 97. Current checkpoint — 9 December 2026, PR #199 merged; 2018 O/N Physics P2 /22 complete
+
+### PR #199 merged — 9702/22/O/N/18
+- PR #199 passed full Useful Tools workflow **#48372520730** (run 889) on the final PR head `e6daf282a98971529f3f59a9419f8d4f465ee3e5`.
+- All 19 workflow steps passed: grade-calculator data/UI, Workload Manager hierarchy and cloud-sync tests, paper catalogue, topical-map regression, Study Timer presets, JavaScript syntax, Playwright installation, and Workload Manager, Topical Navigator and Study Timer browser acceptance.
+- PR #199 was squash-merged into `main` as `c3dfeb9b5e68753c1b21724a27fca0e35e7e5123`.
+
+### Completed — 9702/22/O/N/18
+- Eight structured questions mapped, Q1–Q8, with exact QP/MS source pair verified.
+- Regression checks confirm eight records, continuous question numbering, exact chapter assignments and exact QP URL.
+- Browser acceptance confirms all fourteen O/N 2018 P2 questions across /21 and /22 and both exact direct QP links.
+- Tracker, progress file and handover are synchronized. No question wording, diagrams, answer keys or mark-scheme content is stored.
+
+### Current totals and next component
+- Main totals: **4,408 references** (Physics **2,780**, Maths **1,069**, CS **559**).
+- 2018 progress: **19/39 components mapped** (Maths 14/14, Physics 5/25).
+- New continuation branch: `topical/2018-physics-p2-v3`, based on the merged main commit above.
+- Next component: **9702/23/O/N/18**, Physics P2. Verify the exact QP/MS pair and final numbered question before mapping.
+- Continue the 2018 Physics component sequence, then proceed to 2017. Preserve the year → subject → component organization and AS-only scope.
 
 ## 96. Current checkpoint — 9 December 2026, PR #198 merged; 2018 O/N Physics P2 /22 mapped
 
