@@ -4,7 +4,7 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `4fac0319ea4f668ca64d7c8abc6311adab24feff`
+**Current main code checkpoint:** `7d5cd0d5025c6a276cc735610b9e771515191f78`
 
 > This document is the authoritative continuation checkpoint for the **Useful Tools** project. It incorporates the user's supplied “Useful Tools — complete development plan” and the accompanying agreement to develop the tools in sequence, publish each completed milestone to `main`, and keep this progress document updated. It supersedes the mistaken CS-focused direction in the previous continuation.
 
@@ -1619,6 +1619,29 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 
 
 
+
+
+## 63. Current checkpoint — 9 December 2026, PR #170 merged; eighteenth 2019 Physics component
+
+### PR #170 merged
+- PR #170 (9702/32/M/J/19) passed full Useful Tools workflow **#48192685765** (run 824): all data regressions, syntax checks, and Workload Manager, Topical Navigator and Study Timer browser acceptance suites passed.
+- PR #170 was squash-merged into `main` as `7d5cd0d5025c6a276cc735610b9e771515191f78`.
+
+### Completed — 9702/33/M/J/19
+- Exact Cambridge QP/MS pair verified: QP cover identifies Physics 9702/33, Paper 3 Advanced Practical Skills 1, May/June 2019; two practical questions, 40 marks, 11 printed pages plus one blank page. Matching MS is Published, maximum 40, eight printed pages.
+- Direct QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_qp_33.pdf`; direct MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_ms_33.pdf`.
+- On branch `topical/2019-mj-p3-last`, added both task references using the established P3 practical-skills taxonomy.
+- Q1 metre-rule oscillations with end masses, period measurements, table/graph and derived constants; Q2 bouncing-ball trajectory on an inclined board, angle/distance/height measurements, uncertainty, relationship testing, limitations and improvements.
+- Added exact-source, sequential Q1–Q2 and exact skill-array regression assertions; browser acceptance verifies all six M/J P3 tasks across /31, /32 and /33, including the /33 direct QP link.
+- Current branch totals after /33 addition: **4,135 references** (Physics **2,632**, Maths **944**, CS **559**). 2019 Physics progress: **18 of 25 components mapped; 7 remain**.
+
+### Validation / merge status
+- This /33 change is not yet PR-tested. Run the full Useful Tools workflow on the final branch head before opening/merging.
+- Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
+
+### Resume point
+- Next component: **9702/34/M/J/19**, Paper 3 Advanced Practical Skills. Verify its exact QP/MS pair and two task endpoints before mapping.
+- Then complete M/J P3 /35 and O/N P3 /31 and /33–/36. Preserve exact variants and AS-only scope.
 
 ## 62. Current checkpoint — 9 December 2026, PR #170 combined-session browser assertion fix
 
