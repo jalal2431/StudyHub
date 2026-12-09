@@ -1,16 +1,16 @@
 # StudyHub — ChatGPT Handover
 
-> **Current continuation checkpoint — 10 December 2026 (PKT).** Read Section 68 at the top of `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md` for source audits, totals, CI gate and resume point.
+> **Current continuation checkpoint — 10 December 2026 (PKT).** Read Section 69 at the top of `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md` for source audits, totals, CI gate and stacked-branch instructions.
 >
-> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Latest merge:** `6511c668b3d0aeb1846206d27f7868d35264ee64` (PR #206) · **Active branch:** `topical/2018-physics-fm-p2-v2`
+> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Latest merge:** `6511c668b3d0aeb1846206d27f7868d35264ee64` (PR #206) · **Active stacked branch:** `topical/2018-physics-mj-p1-v1`
 >
-> **Current topical expansion:** 2019 complete (14 Maths + 25 Physics AS components). 2018 inventory reconciled at 39 components; 28/39 mapped (Maths 14/14, Physics 14/25). Active branch has **4,473 references** (Physics 2,845; Maths 1,069; CS 559); main remains 4,465 until /22 and /33 merge.
+> **Current topical expansion:** 2019 complete (14 Maths + 25 Physics AS components). 2018 inventory reconciled at 39 components; 29/39 mapped (Maths 14/14, Physics 15/25). Stacked branch has **4,513 references** (Physics 2,885; Maths 1,069; CS 559); main remains 4,465 while PR #207 /22+/33 awaits CI/merge.
 >
-> **Latest merge:** PR #206 added all 40 MCQs for 9702/12/F/M/18 and merged as `6511c668b3d0aeb1846206d27f7868d35264ee64`. First CI failed because the Paper 1 browser test used invalid `p1-p2`; corrected to `p1`. Full workflow #48398717605 on exact corrected head passed all checks and all three browser suites.
+> **PR #207:** F/M 2018 Physics /22 and /33 are open together. Workflow #48399345868 passed data regressions, syntax and Workload Manager checks; Playwright installation was still in progress at last check. Do not merge before all three browser suites and cleanup pass.
 >
-> **Current branch work:** 9702/22/F/M/18 and 9702/33/F/M/18 are recreated cleanly on `topical/2018-physics-fm-p2-v2`. /22: six structured questions, 60 marks, 75 minutes, 14 printed pages plus two blanks; matching published MS eight pages; chapter mapping [1,2,3], [3,5], [1,6], [7,8], [9,10], [11]. /33: two practical tasks, 40 marks, QP ten printed pages plus two blanks, published MS seven pages; Q1 parallel-resistor circuit/reciprocal graph, Q2 water-drop measurement/uncertainty/relationship/evaluation. Both have data regression and browser acceptance. Paper filter values are p2 and p3.
+> **Stacked follow-up:** 9702/11/M/J/18 has all 40 MCQs mapped at chapter level on `topical/2018-physics-mj-p1-v1`, stacked on PR #207. QP: 1h15, 40 questions/40 marks, 20 printed pages; matching published MS: three pages, max 40. Regression covers count, continuous numbering, ordered chapter arrays, mapping level and exact QP URL; browser acceptance checks all 40 and exact link. Paper filter uses `p1`, session `s`.
 >
-> **Next action:** open a PR for /22 and /33, wait for full CI and merge only after all browser suites pass. F/M Physics /12, /22 and /33 are all mapped. Next: **9702/11/M/J/18** Physics P1; verify exact QP/MS and endpoint before mapping. Scope remains Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only. Do not copy question wording, diagrams or mark-scheme content.
+> **Next action:** finish PR #207 CI/merge, then recreate /11 from the new main merge commit and open its own PR. Next M/J Physics component: **9702/12/M/J/18**, Paper 1; verify exact QP/MS and endpoint before mapping. Scope remains Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only. No question wording, diagrams or mark-scheme content should be copied.
 >
 > **Limitations:** Public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance remain unverified. Cursor/AlphaCode automation is retired; active workflow is ChatGPT + Claude only. Do not claim background work or live deployment checks that have not occurred.
 
