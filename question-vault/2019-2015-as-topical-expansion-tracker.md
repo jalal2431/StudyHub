@@ -1,11 +1,11 @@
 # AS topical question-bank expansion — 2019 to 2015
 
-**Current working branch:** `topical/2018-physics-p2-v3`  
+**Current working branch:** `topical/2018-physics-p3-v1`  
 **Base branch:** `main`  
 **Start date:** 9 December 2026 (PKT)  
 **Scope:** Cambridge 9709 Mathematics P1/P4 and 9702 Physics P1/P2/P3 only  
 **Target years:** 2019, 2018, 2017, 2016, 2015, descending  
-**Current status:** 2019 complete (14 Maths + 25 Physics AS components mapped); 2018 inventory independently reconciled (14 Maths + 25 Physics expected AS components; 39 catalogue keys present); 20 of 39 mapped (Maths 14/14, Physics 6/25)
+**Current status:** 2019 complete (14 Maths + 25 Physics AS components mapped); 2018 inventory independently reconciled (14 Maths + 25 Physics expected AS components; 39 catalogue keys present); 21 of 39 mapped (Maths 14/14, Physics 7/25)
 
 ## Operating rules
 
@@ -801,10 +801,19 @@ Conclusion: the seven mapped components are the complete Paper 1 component inven
 - Regression asserts seven records, continuous Q1–Q7, exact chapter array and exact QP URL. Browser acceptance verifies all twenty-one O/N 2018 P2 questions across /21, /22 and /23 and all three exact direct QP links.
 - No question wording, diagrams, answer keys or mark-scheme content is stored.
 
+### Twenty-first completed 2018 component — 9702/31/O/N/18
+
+- Exact Cambridge QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_qp_31.pdf`; 9702/31 Paper 3 Advanced Practical Skills 1, O/N 2018, 2 hours, two tasks, 40 marks, 11 printed pages plus one blank page.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_ms_31.pdf`; Published, maximum 40, seven printed pages. Q1/Q2 marking entries and final evaluation subparts checked.
+- Q1: wooden-strip oscillation measurements and graph/gradient analysis. Q2: paper-clip chain, friction/slipping, uncertainty, relationship testing and evaluation.
+- Mapped two task records with the established P3 skill taxonomy: Q1 `1.1–1.4, 2.1–2.3, 3.1`; Q2 `1.1–1.4, 2.2, 3.2–3.4` (all under prefix `9702-p3-`). Regression verifies both tasks, exact ordered skill arrays, topic-level mapping and exact QP URL. Browser test verifies both task cards and exact QP link.
+- Working totals: **4,417 references** (Physics **2,789**, Maths **1,069**, CS **559**). 2018 progress: **21/39** (Maths 14/14, Physics 7/25).
+- No question wording, diagrams, answer keys or mark-scheme content is stored.
+
 ## Next execution order
 
 1. **2019 is complete:** 14 Maths P1/P4 components and all 25 independently reconciled Physics AS P1/P2/P3 components are mapped and endpoint-tested.
-2. **2018 inventory is reconciled:** 14 Maths + 25 Physics components (39 total) are supported by the session grade-threshold tables and present in the catalogue. Continue mapping with 2018 O/N Physics P3 variants, next /31.
+2. **2018 inventory is reconciled:** 14 Maths + 25 Physics components (39 total) are supported by the session grade-threshold tables and present in the catalogue. Continue mapping with 2018 O/N Physics P3 variants, next /33 (the inventory lists /31 and /33–/36; /32 is not listed).
 3. Map 2018 year-by-year, subject-by-subject and component-by-component; verify every exact QP/MS pair and final question/task endpoint.
 4. Run catalogue-to-map, source and endpoint regressions; mark 2018 complete only when all 39 expected components are verified and mapped.
 5. Repeat for 2017 and 2016.
