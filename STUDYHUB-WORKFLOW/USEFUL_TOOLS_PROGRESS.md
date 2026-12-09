@@ -1646,6 +1646,12 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 - Added exact-source, Q1–Q11 sequence, exact topic-array and Q7 legacy regression checks; browser acceptance verifies all 11 questions and exact direct QP link.
 - 2018 progress: **1/39 mapped** (Maths 1/14; Physics 0/25). Next: 9709/42/F/M/18.
 
+
+### PR #180 CI correction — 2018 year coverage assertion
+- Initial workflow #844 (run `48279891235`) passed the catalogue inventory regression and earlier data checks, then failed at the generic topical-map year-set assertion.
+- The new 9709/12/F/M/18 mapping correctly introduces year `18`; the expected year list still began at `19`. Updated the assertion to include `18`. No question mapping or catalogue data was changed.
+- Rerun the full workflow on the updated PR head; do not merge until data, syntax and all browser suites pass.
+
 ### Current branch / validation
 - Active branch: `topical/2018-maths-p1-fm-v2`; PR #180 is open for the first 2018 mapping. Require full Useful Tools CI before merging.
 - 2019 remains complete: 4,149 references (Physics 2,646; Maths 944; CS 559). The 2018 component adds 11 references on the PR branch.

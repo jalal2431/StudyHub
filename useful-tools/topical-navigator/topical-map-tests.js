@@ -859,7 +859,7 @@ const csON11=map.filter(r=>r.subject==="cs"&&r.paperId==="p1"&&r.year==="25"&&r.
 assert.ok(csON11.find(r=>r.question==="8").topicIds.includes("9618-p1-7.1"),"O/N 9618/11 Q8 covers ethics and ownership");
 assert.ok(csON11.find(r=>r.question==="10").topicIds.includes("9618-p1-3.1"),"O/N 9618/11 Q10 covers hardware/output devices");
 
-assert.deepEqual(Array.from(new Set(map.map(r=>r.year))).sort(),["19","20","21","22","23","24","25","26"],"question map includes only years with matching paper files in the existing catalogue");
+assert.deepEqual(Array.from(new Set(map.map(r=>r.year))).sort(),["18","19","20","21","22","23","24","25","26"],"question map includes only years with matching paper files in the existing catalogue");
 assert.ok(map.some(r=>r.component==="23")&&map.some(r=>r.component==="21")&&map.some(r=>r.component==="22"),"map includes all available Paper 2 variants");
 assert.ok(map.some(r=>r.component==="12"&&r.year==="25"&&r.session==="s"),"map includes verified Paper 1 multiple-choice questions");
 
