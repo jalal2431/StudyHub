@@ -1650,6 +1650,17 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 
 
 
+
+## 93. Current checkpoint — 9 December 2026, PR #196 browser assertion correction
+
+- PR #196 adds 9702/11/O/N/18 and all 40 MCQs on `topical/2018-physics-p1-v3`.
+- Workflow #48367639088 (run 880) passed all data regressions, calculator integration, workload checks, paper catalogue validation, topical-map validation, Study Timer presets, JavaScript syntax and Workload Manager browser acceptance.
+- Topical Navigator browser acceptance then failed at the pre-existing /12-only O/N 2018 assertion: after /11 was added, the correct session result count became 80, but the old assertion still expected 40.
+- Updated that assertion to expect all 80 results and verify /11 Q1/Q40 plus /12 Q1/Q20/Q40. The same assertion now checks both exact direct QP links; removed the redundant second combined-session browser block.
+- No map or mapping data changed. Totals remain **4,354 references** (Physics 2,726, Maths 1,069, CS 559); 2018 progress remains **16/39** (Maths 14/14, Physics 2/25).
+- Correction is committed to the same PR branch. A fresh full Useful Tools workflow is required; do not merge until all three browser suites and every other required check pass.
+- Next component source audit: **9702/13/O/N/18**, Physics P1 variant 3. Exact QP/MS identities and all 40 questions are independently confirmed; topic sequence has been reviewed against the readable QP and Paperstreak index. Do not add it until PR #196 is validated and merged.
+
 ## 92. Current checkpoint — 9 December 2026, 2018 O/N Physics P1 /11 mapped
 
 ### Completed — 9702/11/O/N/18
