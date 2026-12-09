@@ -1,11 +1,11 @@
 # AS topical question-bank expansion — 2019 to 2015
 
-**Current working branch:** `topical/2018-physics-p2-v1`  
+**Current working branch:** `topical/2018-physics-p2-v2`  
 **Base branch:** `main`  
 **Start date:** 9 December 2026 (PKT)  
 **Scope:** Cambridge 9709 Mathematics P1/P4 and 9702 Physics P1/P2/P3 only  
 **Target years:** 2019, 2018, 2017, 2016, 2015, descending  
-**Current status:** 2019 complete (14 Maths + 25 Physics AS components mapped); 2018 inventory independently reconciled (14 Maths + 25 Physics expected AS components; 39 catalogue keys present); 18 of 39 mapped (Maths 14/14, Physics 4/25)
+**Current status:** 2019 complete (14 Maths + 25 Physics AS components mapped); 2018 inventory independently reconciled (14 Maths + 25 Physics expected AS components; 39 catalogue keys present); 19 of 39 mapped (Maths 14/14, Physics 5/25)
 
 ## Operating rules
 
@@ -784,10 +784,18 @@ Conclusion: the seven mapped components are the complete Paper 1 component inven
 - Regression asserts six records, continuous Q1–Q6, exact chapter array and exact QP URL. Browser acceptance verifies all six O/N 2018 P2 /21 questions and the exact direct QP link.
 - No question wording, diagrams or mark-scheme content is stored.
 
+### Nineteenth completed 2018 component — 9702/22/O/N/18
+
+- QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_qp_22.pdf`; Cambridge cover confirms Physics 9702/22, Paper 2 AS Level Structured Questions, October/November 2018; eight numbered questions, 60 marks, 15 printed pages plus one blank page.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_ms_22.pdf`; cover confirms 9702/22, O/N 2018, maximum 60, Published, nine printed pages; Q1–Q8 marking entries verified.
+- Chapter assignments: Q1 [2,5]; Q2 [1,4]; Q3 [3]; Q4 [7,8]; Q5 [8]; Q6 [9,10]; Q7 [10]; Q8 [11]. These reflect projectile motion/energy; SI units and equilibrium; momentum and Newton's laws; longitudinal and stationary waves; diffraction grating; circuit quantities/resistance/power/resistivity; drift speed/current; and particle physics.
+- Regression asserts eight records, continuous Q1–Q8, exact chapter array and exact QP URL. Browser acceptance verifies all fourteen O/N 2018 P2 questions across /21 and /22 and both exact direct QP links.
+- No question wording, diagrams, answer keys or mark-scheme content is stored.
+
 ## Next execution order
 
 1. **2019 is complete:** 14 Maths P1/P4 components and all 25 independently reconciled Physics AS P1/P2/P3 components are mapped and endpoint-tested.
-2. **2018 inventory is reconciled:** 14 Maths + 25 Physics components (39 total) are supported by the session grade-threshold tables and present in the catalogue. Continue mapping with 2018 O/N Maths P1 variants, next /13.
+2. **2018 inventory is reconciled:** 14 Maths + 25 Physics components (39 total) are supported by the session grade-threshold tables and present in the catalogue. Continue mapping with 2018 O/N Physics P2 variants, next /23.
 3. Map 2018 year-by-year, subject-by-subject and component-by-component; verify every exact QP/MS pair and final question/task endpoint.
 4. Run catalogue-to-map, source and endpoint regressions; mark 2018 complete only when all 39 expected components are verified and mapped.
 5. Repeat for 2017 and 2016.
