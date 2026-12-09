@@ -1,16 +1,16 @@
 # StudyHub — ChatGPT Handover
 
-> **Current continuation checkpoint — 10 December 2026 (PKT).** Read Section 67 at the top of `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md` for the latest source audit, totals, CI gate and resume point.
+> **Current continuation checkpoint — 10 December 2026 (PKT).** Read Section 68 at the top of `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md` for source audits, totals, CI gate and resume point.
 >
-> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Latest merge:** `5ed859a3a880fbc4ec4bb451702d76a388c7096c` (PR #205) · **Active branch:** `topical/2018-physics-fm-p1-v1`
+> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Latest merge:** `6511c668b3d0aeb1846206d27f7868d35264ee64` (PR #206) · **Active branch:** `topical/2018-physics-fm-p2-v2`
 >
-> **Current topical expansion:** 2019 is complete (14 Maths + 25 Physics AS components). 2018 inventory is reconciled at 39 components; 26/39 are mapped (Maths 14/14, Physics 12/25). The active working branch has **4,465 references** (Physics 2,837; Maths 1,069; CS 559); `main` remains 4,425 until F/M Physics P1 /12 is merged.
+> **Current topical expansion:** 2019 complete (14 Maths + 25 Physics AS components). 2018 inventory reconciled at 39 components; 28/39 mapped (Maths 14/14, Physics 14/25). Active branch has **4,473 references** (Physics 2,845; Maths 1,069; CS 559); main remains 4,465 until /22 and /33 merge.
 >
-> **Latest merge:** PR #205 added both tasks for 9702/36/O/N/18 and merged as `5ed859a3a880fbc4ec4bb451702d76a388c7096c`. Full Useful Tools workflow #48396449218 passed all data regressions, syntax checks, Playwright and all three browser suites on the exact PR head.
+> **Latest merge:** PR #206 added all 40 MCQs for 9702/12/F/M/18 and merged as `6511c668b3d0aeb1846206d27f7868d35264ee64`. First CI failed because the Paper 1 browser test used invalid `p1-p2`; corrected to `p1`. Full workflow #48398717605 on exact corrected head passed all checks and all three browser suites.
 >
-> **Current branch work:** 9702/12/F/M/18 has been source-verified and mapped on `topical/2018-physics-fm-p1-v1`: Cambridge QP 40 MCQs/40 marks, 1h15, 19 printed pages plus one blank; matching published MS, 40 marks, three printed pages, answer entries Q1–Q40 verified. All forty questions have chapter-level mappings, exact-source regression and browser acceptance. No question text, answers or diagrams are copied. **Next action:** run the full Useful Tools workflow on this branch/PR head and merge only after all three browser suites pass.
+> **Current branch work:** 9702/22/F/M/18 and 9702/33/F/M/18 are recreated cleanly on `topical/2018-physics-fm-p2-v2`. /22: six structured questions, 60 marks, 75 minutes, 14 printed pages plus two blanks; matching published MS eight pages; chapter mapping [1,2,3], [3,5], [1,6], [7,8], [9,10], [11]. /33: two practical tasks, 40 marks, QP ten printed pages plus two blanks, published MS seven pages; Q1 parallel-resistor circuit/reciprocal graph, Q2 water-drop measurement/uncertainty/relationship/evaluation. Both have data regression and browser acceptance. Paper filter values are p2 and p3.
 >
-> **Resume next:** verify and map **9702/22/F/M/18**, Physics P2. F/M Physics remaining after /12: P2 /22 and P3 /33. Then continue through M/J Physics P1/P2/P3 variants. Scope remains Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only.
+> **Next action:** open a PR for /22 and /33, wait for full CI and merge only after all browser suites pass. F/M Physics /12, /22 and /33 are all mapped. Next: **9702/11/M/J/18** Physics P1; verify exact QP/MS and endpoint before mapping. Scope remains Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only. Do not copy question wording, diagrams or mark-scheme content.
 >
 > **Limitations:** Public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance remain unverified. Cursor/AlphaCode automation is retired; active workflow is ChatGPT + Claude only. Do not claim background work or live deployment checks that have not occurred.
 

@@ -4,7 +4,29 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `5ed859a3a880fbc4ec4bb451702d76a388c7096c`
+**Current main code checkpoint:** `6511c668b3d0aeb1846206d27f7868d35264ee64`
+
+## 68. Current checkpoint — 10 December 2026, PR #206 merged; F/M Physics P2 /22 and P3 /33 cleanly mapped
+
+### PR #206 merged — 9702/12/F/M/18
+- PR #206 added all 40 MCQs for 9702/12/F/M/18 and was squash-merged into `main` as `6511c668b3d0aeb1846206d27f7868d35264ee64`.
+- The first full browser run failed because the new Physics Paper 1 test selected invalid `p1-p2`; the UI uses `p1` for Paper 1 and `p2` for Paper 2. Corrected the selector and reran the full workflow.
+- Full Useful Tools workflow **#48398717605**, on exact final PR head `cdaa83064ce5bf00ea8af9a9a5b8c15783078ba5`, passed all 19 steps including data regressions, syntax, Playwright and all three browser suites.
+
+### Clean follow-up mapping — 9702/22/F/M/18 and 9702/33/F/M/18
+- Both components have been recreated cleanly on `topical/2018-physics-fm-p2-v2`, based on the PR #206 merge commit. Browser tests use correct filter values (`p2` and `p3`).
+- **9702/22/F/M/18:** QP confirms Paper 2 AS Structured Questions, 1h15, six questions, 60 marks, 14 printed pages plus two blanks. Matching published MS: 60 marks, eight pages. Chapter mapping Q1 `[1,2,3]`, Q2 `[3,5]`, Q3 `[1,6]`, Q4 `[7,8]`, Q5 `[9,10]`, Q6 `[11]`. Regression covers six questions, ordered chapter arrays, chapter mapping and exact QP URL; browser acceptance checks all six and exact link.
+- **9702/33/F/M/18:** QP confirms Paper 3 Advanced Practical Skills 1, two hours, two tasks, 40 marks, 10 printed pages plus two blanks. Matching published MS: 40 marks, seven pages. Q1: parallel-resistor electrical circuit, n/L readings and reciprocal graph; Q2: water-drop measurement between plates, uncertainty, relationship test and evaluation. Both tasks use established P3 skill arrays: Q1 `1.1–1.4, 2.1–2.3, 3.1`; Q2 `1.1–1.4, 2.2, 3.2–3.4`. Regression and browser acceptance verify both tasks and exact QP URL.
+- No question wording, diagrams, answers or mark-scheme content is stored.
+
+### Working totals and validation status
+- Active branch `topical/2018-physics-fm-p2-v2`: **4,473 references** (Physics **2,845**, Maths **1,069**, CS **559**). 2018 progress: **28/39** (Maths 14/14, Physics 14/25).
+- /22 and /33 are mapped on a clean main-based branch. Open a PR and run the full Useful Tools workflow on its exact head; merge only after all data, syntax and three browser suites pass.
+
+### Resume point
+- Active branch: `topical/2018-physics-fm-p2-v2`, based on merged main commit `6511c668b3d0aeb1846206d27f7868d35264ee64`.
+- F/M Physics /12, /22 and /33 are all mapped. Next: **9702/11/M/J/18**, Physics P1. Verify exact QP/MS and endpoint before mapping.
+- Scope remains Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only; continue year/component-by-component toward 2015.
 
 ## 67. Current checkpoint — 10 December 2026, PR #205 merged; F/M 2018 Physics P1 /12 mapped
 
