@@ -255,7 +255,7 @@ const server=http.createServer((req,res)=>{
   check(await page.locator("#tn-chapter option").count()===4,"Physics Paper 3 exposes its practical syllabus chapters");
   check((await page.locator("#tn-archive-results").textContent()).includes("9702/33")&&!((await page.locator("#tn-archive-results").textContent()).includes("9702/22")),"Paper 3 archive contains practical papers only");
   const initialP3Matches=await page.locator(".tn-result").allTextContents();
-  check(initialP3Matches.length>0&&initialP3Matches.every(text=>text.includes("9702/3")&&/\/(?:21|22|23|24|25|26) Q[12]/.test(text)),"Paper 3 initial matches contain only verified 2021–2026 practical question references");
+  check(initialP3Matches.length>0&&initialP3Matches.every(text=>text.includes("9702/3")&&/\/(?:19|20|21|22|23|24|25|26) Q[12]/.test(text)),"Paper 3 initial matches contain only verified 2019–2026 practical question references");
   await page.selectOption("#tn-paper","p2");
   await page.selectOption("#tn-chapter","physics-as-1");
   await page.selectOption("#tn-topic","9702-as-1.1");
@@ -849,6 +849,17 @@ await page.selectOption("#tn-subject","cs");
   const physicsP3FM19Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
   check(await page.locator(".tn-result").count()===2&&physicsP3FM19Text.includes("9702/33/F/M/19 Q1")&&physicsP3FM19Text.includes("9702/33/F/M/19 Q2"),"Physics P3 F/M 2019 exposes both practical tasks of variant /33");
   check(physicsP3FM19Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m19_qp_33.pdf"),"Physics P3 F/M 2019 /33 opens its exact direct question paper");
+
+  // 2019 M/J Physics P3: both practical tasks for component /31.
+  await page.selectOption("#tn-subject","physics");
+  await page.selectOption("#tn-paper","p3");
+  await page.selectOption("#tn-year","19");
+  await page.selectOption("#tn-session","s");
+  const physicsP3MJ19Text=await page.locator("#tn-question-results").textContent();
+  const physicsP3MJ19Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  check(await page.locator(".tn-result").count()===2&&physicsP3MJ19Text.includes("9702/31/M/J/19 Q1")&&physicsP3MJ19Text.includes("9702/31/M/J/19 Q2"),"Physics P3 M/J 2019 exposes both practical tasks of variant /31");
+  check(physicsP3MJ19Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_qp_31.pdf"),"Physics P3 M/J 2019 /31 opens its exact direct question paper");
+
 
 
 

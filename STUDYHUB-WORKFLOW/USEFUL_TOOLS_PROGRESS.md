@@ -4,7 +4,7 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `af96dcf570a20f7ce9eaee2a7269656558bcfa8a`
+**Current main code checkpoint:** `cbe86277d870b8813b902865d552b3e4e8f88e21`
 
 > This document is the authoritative continuation checkpoint for the **Useful Tools** project. It incorporates the user's supplied “Useful Tools — complete development plan” and the accompanying agreement to develop the tools in sequence, publish each completed milestone to `main`, and keep this progress document updated. It supersedes the mistaken CS-focused direction in the previous continuation.
 
@@ -1614,6 +1614,48 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 
 
 
+
+
+
+
+## 60. Current checkpoint — 9 December 2026, PR #169 Paper 3 browser-year filter fix
+
+- PR #169 remains open for 9702/31/M/J/19: https://github.com/jalal2431/StudyHub/pull/169.
+- Run 819 (#48191585388) identified and corrected the per-subject Physics count (2,626 → 2,628) after adding two practical tasks.
+- Run 820 (#48191723071) passed all data regressions, syntax checks and Workload Manager browser acceptance. Topical Navigator browser acceptance then failed at its general initial Paper 3 result filter, which only admitted years 2021–2026.
+- The new 2019 practical references are intentional and verified. Updated the initial Paper 3 result-year assertion to admit 2019–2026; component-specific /33 F/M and /31 M/J browser checks remain.
+- Fix is committed to `topical/2019-mj-p3-v2`; wait for a fresh full run, including all three browser suites, before merge.
+- Totals remain **4,131 references** (Physics 2,628, Maths 944, CS 559); 2019 Physics remains **16/25 mapped** with 9 components remaining. Next component: 9702/32/M/J/19.
+
+## 59. Current checkpoint — 9 December 2026, PR #169 subject-total correction
+
+- PR #169 is open for 9702/31/M/J/19: https://github.com/jalal2431/StudyHub/pull/169.
+- Initial Useful Tools workflow **#48191585388** (run 819) passed grade-calculator, workload, paper-catalogue and overall topical-map count checks. It failed only at the per-subject total: the new two-task component correctly raised Physics from 2,626 to **2,628**, while the expected subject total remained 2,626.
+- Updated the subject-total assertion and its component description to include 2019 M/J P3 /31. The overall total assertion (4,131) and Physics-specific total assertion (2,628) already matched.
+- Fix is committed to `topical/2019-mj-p3-v2`; wait for a fresh full CI run, including all browser suites, before merging.
+- Totals remain **4,131 references** (Physics 2,628, Maths 944, CS 559); 2019 Physics remains **16/25 mapped** with 9 components remaining. Next component: 9702/32/M/J/19.
+
+## 58. Current checkpoint — 9 December 2026, PR #168 merged; sixteenth 2019 Physics component
+
+### PR #168 merged
+- PR #168 (9702/33/F/M/19) passed full Useful Tools workflow **#48191201912** (run 817): all data regressions, syntax checks, and Workload Manager, Topical Navigator and Study Timer browser acceptance suites passed.
+- PR #168 was squash-merged into `main` as `cbe86277d870b8813b902865d552b3e4e8f88e21`.
+
+### Completed — 9702/31/M/J/19
+- Exact Cambridge QP/MS pair verified: QP cover identifies Physics 9702/31, Paper 3 Advanced Practical Skills, May/June 2019; two practical questions, 40 marks, 11 printed pages plus one blank page. Matching MS is Published, maximum 40, seven printed pages.
+- Direct QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_qp_31.pdf`; direct MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_ms_31.pdf`.
+- On branch `topical/2019-mj-p3-v2`, added both task references using the established P3 practical-skills taxonomy.
+- Q1 metre-rule equilibrium with spring and mass hanger, repeated readings, graph and derived mass; Q2 upthrust on floating lids, dimensions/volume, uncertainty, coin loading, relationship testing, limitations and improvements.
+- Added exact-source, sequential Q1–Q2 and exact skill-array regression assertions; browser acceptance verifies both tasks and the exact direct QP link.
+- Current branch totals after /31 addition: **4,131 references** (Physics **2,628**, Maths **944**, CS **559**). 2019 Physics progress: **16 of 25 components mapped; 9 remain**.
+
+### Validation / merge status
+- PR #169 is open. Run 819 (#48191585388) exposed a stale subject-total assertion (corrected from Physics 2,626 to 2,628). Run 820 (#48191723071) then passed all data and syntax checks plus Workload Manager browser acceptance, but the Topical Navigator browser suite found a hard-coded initial Paper 3 result-year filter that only allowed 2021–2026. The map now includes verified 2019 P3 records, so the filter is updated to allow 2019–2026; rerun the full workflow on the new PR head before merge.
+- Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
+
+### Resume point
+- Next component: **9702/32/M/J/19**, Paper 3 Advanced Practical Skills. Verify its exact QP/MS pair and two task endpoints before mapping.
+- Then complete M/J P3 /33–/35 and O/N P3 /31 and /33–/36. Preserve exact variants and AS-only scope.
 
 ## 57. Current checkpoint — 9 December 2026, PR #168 regression-order fix
 
