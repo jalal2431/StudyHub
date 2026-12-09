@@ -6,6 +6,30 @@
 **Production site:** https://jalal2431.github.io/StudyHub/  
 **Current main code checkpoint:** `05dcb246e409cea58663681785964e265aa8d8c5`
 
+## 65. Current checkpoint — 10 December 2026, PR #203 merged; 2018 Physics P3 /35 mapped
+
+### PR #203 merged — 9702/34/O/N/18
+- PR #203 added both practical tasks for 9702/34/O/N/18 and was squash-merged into `main` as `d2b60a6aa6e54e5eb5ea5adb25f33eead1010e3e`.
+- The final PR-head workflow **#48381564612**, attempt 2, passed all 19 steps: calculator/data regressions, workload checks, paper catalogue, topical-map regression, syntax checks, Playwright installation, Workload Manager browser acceptance, Topical Navigator browser acceptance, Study Timer browser acceptance and cleanup. The passing run head exactly matched PR #203 head `7501c85f25870d029d402200f5ac264f32b55d7d`.
+- An earlier workflow on the same PR head had been cancelled during Playwright installation; the rerun completed successfully. The PR was merged only after that complete pass.
+
+### Completed source audit and working-branch mapping — 9702/35/O/N/18
+- Exact Cambridge QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_qp_35.pdf`; cover confirms Physics 9702/35, Paper 3 Advanced Practical Skills 1, October/November 2018, two hours, two questions, 40 marks, 11 printed pages plus one blank page.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_ms_35.pdf`; cover confirms 9702/35, O/N 2018, Published, maximum 40, eight printed pages. Q1/Q2 marking entries and final evaluation sections were checked.
+- Q1: spring extension measured at different inclined-rod angles; six sets of x and theta, calculate extension and transformed quantities, graph e/cos(theta) against tan(theta), determine gradient/intercept and constants.
+- Q2: friction between string and pulley; compare thicker and thinner strings using diameter/cross-sectional area and paper-clip loading thresholds, calculate two values of k for the proposed relationship, assess agreement, then identify limitations and improvements.
+- Added both tasks using the established P3 practical-skill taxonomy: Q1 `1.1–1.4, 2.1–2.3, 3.1`; Q2 `1.1–1.4, 2.2, 3.2–3.4` (prefix `9702-p3-`). Regression asserts both task numbers, ordered skill arrays, topic-level mapping and exact QP URL. Browser acceptance now checks all eight tasks across /31, /33, /34 and /35 and all four exact direct QP URLs.
+- No question wording, diagrams, answers or mark-scheme content is stored.
+
+### Working totals and validation status
+- Working branch `topical/2018-physics-p3-v5`: **4,423 references** (Physics **2,795**, Maths **1,069**, CS **559**). 2018 progress: **24/39** (Maths 14/14, Physics 10/25).
+- /35 is mapped on the active branch but not yet in `main`. Run the full Useful Tools workflow on the current branch head before opening a PR; do not merge until all data, syntax and three browser suites pass.
+
+### Resume point
+- Active branch: `topical/2018-physics-p3-v5`, based on merged main commit `d2b60a6aa6e54e5eb5ea5adb25f33eead1010e3e`.
+- Next component: **9702/36/O/N/18**, Physics P3. Verify the exact Cambridge QP/MS pair, cover identity and two-task endpoint before mapping.
+- Scope remains Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only. Keep exact variant suffixes and continue year-by-year to 2015.
+
 ## 64. Current checkpoint — 9 December 2026, PR #202 merged; 2018 Physics P3 /34 mapped
 
 ### PR #202 merged — 9702/33/O/N/18
