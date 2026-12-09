@@ -1621,6 +1621,47 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 
 
 
+
+
+## 65. Current checkpoint — 9 December 2026, PR #171 merged; nineteenth 2019 Physics component
+
+### PR #171 merged
+- PR #171 (9702/33/M/J/19) passed full Useful Tools workflow **#48193094329** (run 826): all data regressions, syntax checks, and Workload Manager, Topical Navigator and Study Timer browser acceptance suites passed.
+- PR #171 was squash-merged into `main` as `bd778f4f1fed08c8ecc5020a0159f705b5ccd3dd`.
+
+### Completed — 9702/34/M/J/19
+- Exact Cambridge QP/MS pair verified: QP cover identifies Physics 9702/34, Paper 3 Advanced Practical Skills 2, May/June 2019; two practical questions, 40 marks, 11 printed pages plus one blank page. Matching MS is Published, maximum 40, seven printed pages.
+- Direct QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_qp_34.pdf`; direct MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_ms_34.pdf`.
+- On branch `topical/2019-mj-p3-34-35`, added both task references using the established P3 practical-skills taxonomy.
+- Q1 cardboard-triangle equilibrium, angle/distance measurements, table, graph and constants; Q2 irregular-object force equilibrium with submerged rocks, buoyancy, uncertainty, density, relationship testing, limitations and improvements.
+- Added exact-source, sequential Q1–Q2 and exact skill-array regression assertions; browser acceptance verifies all eight M/J P3 tasks across /31–/34 and the /34 direct QP link.
+- Current branch totals after /34 addition: **4,137 references** (Physics **2,634**, Maths **944**, CS **559**). 2019 Physics progress: **19 of 25 components mapped; 6 remain**.
+
+### Validation / merge status
+- This /34 change is not yet PR-tested. Run the full Useful Tools workflow on the final branch head before opening/merging.
+- Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
+
+### Resume point
+- Next component: **9702/35/M/J/19**, Paper 3 Advanced Practical Skills. Verify its exact QP/MS pair and two task endpoints before mapping.
+- Then complete O/N P3 /31 and /33–/36. Preserve exact variants and AS-only scope.
+
+## 64. Current checkpoint — 9 December 2026, PR #171 merged; M/J P3 /31–/33 complete
+
+### PR #171 merged
+- PR #171 (9702/33/M/J/19) passed full Useful Tools workflow **#48193094329** (run 826): all data regressions, syntax checks, and Workload Manager, Topical Navigator and Study Timer browser acceptance suites passed.
+- PR #171 was squash-merged into `main` as `bd778f4f1fed08c8ecc5020a0159f705b5ccd3dd`.
+
+### Current mapped inventory
+- All 2019 AS Physics P1 and P2 variants are complete.
+- M/J P3 now has /31, /32 and /33 mapped (two practical tasks each); F/M P3 /33 is also complete.
+- Current main totals: **4,135 references** (Physics **2,632**, Maths **944**, CS **559**). 2019 Physics progress: **18 of 25 components mapped; 7 remain**.
+
+### Next execution branch
+- Created `topical/2019-mj-p3-34-35` from latest main.
+- Next component: **9702/34/M/J/19**, Paper 3 Advanced Practical Skills. Verify exact QP/MS pair and two task endpoints before mapping.
+- Then complete M/J P3 /35 and O/N P3 /31 and /33–/36.
+- Keep the tracker and handover updated with every completed component and CI result.
+
 ## 63. Current checkpoint — 9 December 2026, PR #170 merged; eighteenth 2019 Physics component
 
 ### PR #170 merged
