@@ -1617,6 +1617,16 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 
 
 
+
+## 60. Current checkpoint — 9 December 2026, PR #169 Paper 3 browser-year filter fix
+
+- PR #169 remains open for 9702/31/M/J/19: https://github.com/jalal2431/StudyHub/pull/169.
+- Run 819 (#48191585388) identified and corrected the per-subject Physics count (2,626 → 2,628) after adding two practical tasks.
+- Run 820 (#48191723071) passed all data regressions, syntax checks and Workload Manager browser acceptance. Topical Navigator browser acceptance then failed at its general initial Paper 3 result filter, which only admitted years 2021–2026.
+- The new 2019 practical references are intentional and verified. Updated the initial Paper 3 result-year assertion to admit 2019–2026; component-specific /33 F/M and /31 M/J browser checks remain.
+- Fix is committed to `topical/2019-mj-p3-v2`; wait for a fresh full run, including all three browser suites, before merge.
+- Totals remain **4,131 references** (Physics 2,628, Maths 944, CS 559); 2019 Physics remains **16/25 mapped** with 9 components remaining. Next component: 9702/32/M/J/19.
+
 ## 59. Current checkpoint — 9 December 2026, PR #169 subject-total correction
 
 - PR #169 is open for 9702/31/M/J/19: https://github.com/jalal2431/StudyHub/pull/169.
@@ -1640,7 +1650,7 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 - Current branch totals after /31 addition: **4,131 references** (Physics **2,628**, Maths **944**, CS **559**). 2019 Physics progress: **16 of 25 components mapped; 9 remain**.
 
 ### Validation / merge status
-- PR #169 is open. Initial workflow **#48191585388** (run 819) passed the catalogue and topical-map component-count assertion, then failed only at the subject-total assertion: the new two-task P3 component correctly raised Physics from 2,626 to 2,628, but the expected total had not been updated. The subject total and description are corrected; rerun the full workflow on the new PR head before merge.
+- PR #169 is open. Run 819 (#48191585388) exposed a stale subject-total assertion (corrected from Physics 2,626 to 2,628). Run 820 (#48191723071) then passed all data and syntax checks plus Workload Manager browser acceptance, but the Topical Navigator browser suite found a hard-coded initial Paper 3 result-year filter that only allowed 2021–2026. The map now includes verified 2019 P3 records, so the filter is updated to allow 2019–2026; rerun the full workflow on the new PR head before merge.
 - Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
 
 ### Resume point

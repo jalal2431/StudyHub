@@ -255,7 +255,7 @@ const server=http.createServer((req,res)=>{
   check(await page.locator("#tn-chapter option").count()===4,"Physics Paper 3 exposes its practical syllabus chapters");
   check((await page.locator("#tn-archive-results").textContent()).includes("9702/33")&&!((await page.locator("#tn-archive-results").textContent()).includes("9702/22")),"Paper 3 archive contains practical papers only");
   const initialP3Matches=await page.locator(".tn-result").allTextContents();
-  check(initialP3Matches.length>0&&initialP3Matches.every(text=>text.includes("9702/3")&&/\/(?:21|22|23|24|25|26) Q[12]/.test(text)),"Paper 3 initial matches contain only verified 2021–2026 practical question references");
+  check(initialP3Matches.length>0&&initialP3Matches.every(text=>text.includes("9702/3")&&/\/(?:19|20|21|22|23|24|25|26) Q[12]/.test(text)),"Paper 3 initial matches contain only verified 2019–2026 practical question references");
   await page.selectOption("#tn-paper","p2");
   await page.selectOption("#tn-chapter","physics-as-1");
   await page.selectOption("#tn-topic","9702-as-1.1");
