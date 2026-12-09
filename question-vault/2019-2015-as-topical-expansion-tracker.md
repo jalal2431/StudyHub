@@ -1,11 +1,11 @@
 # AS topical question-bank expansion — 2019 to 2015
 
-**Current working branch:** `topical/2018-maths-on-p1-v12`  
+**Current working branch:** `topical/2018-maths-on-p1-v13`  
 **Base branch:** `main`  
 **Start date:** 9 December 2026 (PKT)  
 **Scope:** Cambridge 9709 Mathematics P1/P4 and 9702 Physics P1/P2/P3 only  
 **Target years:** 2019, 2018, 2017, 2016, 2015, descending  
-**Current status:** 2019 complete (14 Maths + 25 Physics AS components mapped); 2018 inventory independently reconciled (14 Maths + 25 Physics expected AS components; 39 catalogue keys present); 10 of 39 mapped (Maths 10/14, Physics 0/25)
+**Current status:** 2019 complete (14 Maths + 25 Physics AS components mapped); 2018 inventory independently reconciled (14 Maths + 25 Physics expected AS components; 39 catalogue keys present); 11 of 39 mapped (Maths 11/14, Physics 0/25)
 
 ## Operating rules
 
@@ -710,6 +710,16 @@ Conclusion: the seven mapped components are the complete Paper 1 component inven
 - Q7 is explicitly legacy because the current 2026–2027 9709 P1 topic tree has no 3D vector topic. No forced assignment to an unrelated current topic.
 - Regression coverage asserts Q1–Q11 sequence, exact ordered topic arrays, exact direct QP URL and Q7 legacy reason. Browser acceptance verifies all 22 O/N 2018 P1 questions across /11 and /12 and both exact QP links.
 - 2018 progress: **10/39** (Maths 10/14; Physics 0/25). Next: **9709/13/O/N/18**.
+
+
+### Eleventh completed 2018 component — 9709/13/O/N/18
+
+- QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w18_qp_13.pdf`; Cambridge cover confirms Mathematics 9709/13, Paper 1 Pure Mathematics 1, October/November 2018, 75 marks, 20 printed pages; all eleven questions Q1–Q11 inspected.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w18_ms_13.pdf`; Cambridge cover confirms 9709/13, October/November 2018, maximum 75, Published, 15 printed pages.
+- Question-by-question topic classification: Q1 binomial expansion [1.6]; Q2 increasing/decreasing functions [1.7]; Q3 circular measure and sector/segment geometry [1.4]; Q4 straight-line geometry and distance [1.3]; Q5 arithmetic progression [1.6]; Q6 three-dimensional vectors [legacy/off-syllabus]; Q7 trigonometric identity/equation [1.5]; Q8 integration of a gradient and stationary point [1.7,1.8]; Q9 quadratic discriminant and line/curve tangency [1.1,1.3]; Q10 volume of revolution and normal to a curve [1.7,1.8]; Q11 completing the square, inverse and composite functions [1.1,1.2].
+- Q6 is explicitly legacy because the current 2026–2027 9709 P1 taxonomy contains no 3D vector topic. Q10's volume of revolution is current P1 integration content (1.8), and its normal is differentiation (1.7), per the official 2026–2027 syllabus.
+- Regression coverage asserts Q1–Q11 sequence, exact ordered topic arrays, exact direct QP URL and Q6 legacy reason. Browser acceptance verifies all 33 O/N 2018 P1 questions across /11, /12 and /13 and the exact /13 QP link.
+- No question wording, diagrams or mark-scheme content is stored.
 
 ## Next execution order
 
