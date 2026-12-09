@@ -1643,6 +1643,15 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 
 
 
+
+## 86. Current checkpoint — 9 December 2026, PR #191 CI runner pin
+
+- PR #191's first run #868 exposed a stale default Maths P1 browser total (641 → 652); that test was corrected.
+- Retry #869 then passed all data regressions and syntax checks but failed before browser execution during `npx playwright install --with-deps chromium`: the moving `ubuntu-latest` runner resolved to a newer Ubuntu image whose apt repositories no longer supplied several font package names expected by Playwright's dependency installer.
+- Pinned the Useful Tools workflow runner from `ubuntu-latest` to `ubuntu-24.04` to keep the browser-test environment stable and compatible with the existing Playwright dependency setup. This is a CI environment reliability adjustment, not an application-code change.
+- Rerun full CI on the updated PR head. Do not merge until the three browser suites and final syntax checks pass.
+- PR #191 remains open; branch totals **4,253 references** (Physics 2,646, Maths 1,048, CS 559); 2018 progress **11/39** (Maths 11/14, Physics 0/25).
+
 ## 85. Current checkpoint — 9 December 2026, PR #191 browser total correction
 
 - PR #191 adds 9709/13/O/N/18 on `topical/2018-maths-on-p1-v13`.
