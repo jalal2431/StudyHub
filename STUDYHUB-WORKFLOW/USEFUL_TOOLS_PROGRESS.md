@@ -4,7 +4,7 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `91dfcdaaf221af2d996743818b6d288c9f8c6181`
+**Current main code checkpoint:** `652d76224873fab270be50fb03edfce5db86b4`
 
 > This document is the authoritative continuation checkpoint for the **Useful Tools** project. It incorporates the user's supplied “Useful Tools — complete development plan” and the accompanying agreement to develop the tools in sequence, publish each completed milestone to `main`, and keep this progress document updated. It supersedes the mistaken CS-focused direction in the previous continuation.
 
@@ -1652,6 +1652,30 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 
 
 
+
+## 100. Current checkpoint — 9 December 2026, 2018 O/N Physics P3 /33 mapped
+
+### PR #201 closed successfully — 9702/31/O/N/18
+- The stale `bySubject.physics` aggregate assertion was corrected from 2,787 to 2,789.
+- Final workflow **#48375262885** (run 895) passed all 19 steps, including calculator, workload data/sync, paper catalogue, topical-map regression, syntax checks, Playwright installation and all three browser suites.
+- PR #201 was squash-merged into `main` as `652d76224873fab270be50fb03edfce5db86b4`.
+
+### Next component mapped on continuation branch — 9702/33/O/N/18
+- Exact QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_qp_33.pdf`. Cambridge cover confirms Physics 9702/33, Paper 3 Advanced Practical Skills 1, October/November 2018, two hours, 12 printed pages, both questions required; Q1 and Q2 each carry 20 marks, total 40.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_ms_33.pdf`. Cover confirms 9702/33, O/N 2018, Published, maximum 40, seven printed pages; Q1 and Q2 marking entries checked through final evaluation parts.
+- Q1 practical focus: electrical circuit/resistor measurements, repeated data, graph and gradient/intercept analysis, deriving constants and e.m.f.
+- Q2 practical focus: equilibrium of three springs, extension/angle measurements, uncertainty, testing a relationship, deriving a spring constant and evaluating limitations/improvements.
+- Both tasks use the established P3 practical-skills taxonomy: Q1 `9702-p3-1.1`–`1.4`, `2.1`–`2.3`, `3.1`; Q2 `1.1`–`1.4`, `2.2`, `3.2`–`3.4`.
+- Added two task records with exact QP source; regression asserts both tasks, ordered skill arrays and topic-level mapping. Browser acceptance checks all four O/N 2018 P3 tasks across /31 and /33 and both exact QP links.
+- No question wording, diagrams, answer keys or mark-scheme content is stored.
+
+### Branch, totals and resume point
+- Latest main merge: PR #201, commit `652d76224873fab270be50fb03edfce5db86b4`.
+- Active branch: `topical/2018-physics-p3-v2`.
+- Working totals: **4,419 references** (Physics **2,791**, Maths **1,069**, CS **559**).
+- 2018 progress: **22/39 components mapped** (Maths 14/14, Physics 8/25); 17 remain.
+- Data and browser tests have been updated. Open PR and require the complete Useful Tools workflow to pass before merging.
+- Next component: **9702/34/O/N/18**, Physics P3. Continue only with catalogue-listed variants; preserve exact suffixes and AS-only scope.
 
 ## 99. Current checkpoint — 9 December 2026, 2018 O/N Physics P3 /31 mapped
 
