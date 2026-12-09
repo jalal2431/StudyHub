@@ -4,7 +4,7 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `1e7d7a3c6a03510cc94891b9fc9361af663e661a`
+**Current main code checkpoint:** `f4a94ada4da0a5ebd1662fcaec80b45bd08d7b84`
 
 > This document is the authoritative continuation checkpoint for the **Useful Tools** project. It incorporates the user's supplied “Useful Tools — complete development plan” and the accompanying agreement to develop the tools in sequence, publish each completed milestone to `main`, and keep this progress document updated. It supersedes the mistaken CS-focused direction in the previous continuation.
 
@@ -1648,6 +1648,22 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 
 
 
+
+
+## 92. Current checkpoint — 9 December 2026, 2018 O/N Physics P1 /11 mapped
+
+### Completed — 9702/11/O/N/18
+- Verified exact QP and matching published MS. QP cover identifies Cambridge Physics 9702/11, Paper 1 Multiple Choice, October/November 2018, 40 questions, 40 marks, 21 printed pages plus three blank pages. Matching MS cover identifies 9702/11, O/N 2018, maximum 40, Published, three printed pages, with answers for Q1–Q40.
+- QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_qp_11.pdf`; MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_ms_11.pdf`.
+- Independently reviewed the 40-question topic sequence against the readable QP and Paperstreak index. Chapter assignments Q1–Q5 [1]; Q6–Q9 [3]; Q10 [9]; Q11–Q13 [4]; Q14–Q17 [5]; Q18–Q20 [6]; Q21–Q22 [7]; Q23–Q29 [8]; Q30–Q34 [9]; Q35–Q38 [10]; Q39–Q40 [11].
+- Added 40 chapter-level records, exact QP URL, continuous Q1–Q40 and exact chapter-array regression checks. Browser acceptance now verifies both 2018 O/N P1 variants /11 and /12 together (80 MCQs) and both direct QP links.
+- No question wording, answer keys, diagrams or mark-scheme content is stored.
+
+### Branch status and totals
+- Active branch: `topical/2018-physics-p1-v3`, based on main `f4a94ada4da0a5ebd1662fcaec80b45bd08d7b84`.
+- Working-branch totals: **4,354 references** (Physics **2,726**, Maths **1,069**, CS **559**). 2018 progress: **16/39** (Maths 14/14, Physics 2/25); 23 components remain.
+- PR not yet opened; run full Useful Tools CI on the final branch head before opening/merging.
+- Next component: **9702/13/O/N/18**, Physics P1 variant 3. Verify exact QP/MS, all 40 MCQs and endpoint before mapping.
 
 ## 91. Current checkpoint — 9 December 2026, PR #194 merged; fifteenth 2018 component mapped
 
