@@ -1652,6 +1652,12 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 - The new 9709/12/F/M/18 mapping correctly introduces year `18`; the expected year list still began at `19`. Updated the assertion to include `18`. No question mapping or catalogue data was changed.
 - Rerun the full workflow on the updated PR head; do not merge until data, syntax and all browser suites pass.
 
+
+### PR #180 browser-count correction — include 2018 P1 questions
+- Workflow #845 (run `48280115202`) passed all data and syntax checks plus Workload Manager browser acceptance. Topical Navigator browser acceptance then failed at its default Maths P1 total.
+- The existing browser assertion expected 576 references for the 2019–2026 mapped variants. Adding all 11 questions from 9709/12/F/M/18 correctly raises that total to **587**. Updated the assertion and description to include 2018.
+- Rerun the complete workflow on the updated PR head; do not merge until all browser suites pass.
+
 ### Current branch / validation
 - Active branch: `topical/2018-maths-p1-fm-v2`; PR #180 is open for the first 2018 mapping. Require full Useful Tools CI before merging.
 - 2019 remains complete: 4,149 references (Physics 2,646; Maths 944; CS 559). The 2018 component adds 11 references on the PR branch.
