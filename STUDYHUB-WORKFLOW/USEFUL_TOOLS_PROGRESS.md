@@ -4,7 +4,7 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `7d5cd0d5025c6a276cc735610b9e771515191f78`
+**Current main code checkpoint:** `0916d1d1bb3300531b04126302004f67a79de1e9`
 
 > This document is the authoritative continuation checkpoint for the **Useful Tools** project. It incorporates the user's supplied “Useful Tools — complete development plan” and the accompanying agreement to develop the tools in sequence, publish each completed milestone to `main`, and keep this progress document updated. It supersedes the mistaken CS-focused direction in the previous continuation.
 
@@ -1622,6 +1622,47 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 
 
 
+
+
+
+## 67. Current checkpoint — 9 December 2026, PR #172 merged; twentieth 2019 Physics component
+
+### PR #172 merged
+- PR #172 (9702/34/M/J/19) passed full Useful Tools workflow **#48193963880** (run 828): all data regressions, syntax checks, and Workload Manager, Topical Navigator and Study Timer browser acceptance suites passed.
+- PR #172 was squash-merged into `main` as `0916d1d1bb3300531b04126302004f67a79de1e9`.
+
+### Completed — 9702/35/M/J/19
+- Exact Cambridge QP/MS pair verified: QP cover identifies Physics 9702/35, Paper 3 Advanced Practical Skills 1, May/June 2019; two practical questions, 40 marks, 11 printed pages plus one blank page. Matching MS is Published, maximum 40, seven printed pages.
+- Direct QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_qp_35.pdf`; direct MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_ms_35.pdf`.
+- On branch `topical/2019-mj-p3-35`, added both task references using the established P3 practical-skills taxonomy.
+- Q1 electrical circuit and meter-rule measurements, data table, graph and constants; Q2 pendulum with wooden strip and bob, period/length measurements, uncertainty, relationship testing, limitations and improvements.
+- Added exact-source, sequential Q1–Q2 and exact skill-array regression assertions; browser acceptance verifies all ten M/J P3 tasks across /31–/35 and the /35 direct QP link.
+- Current branch totals after /35 addition: **4,139 references** (Physics **2,636**, Maths **944**, CS **559**). 2019 Physics progress: **20 of 25 components mapped; 5 remain**.
+
+### Validation / merge status
+- This /35 change is not yet PR-tested. Run the full Useful Tools workflow on the final branch head before opening/merging.
+- Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
+
+### Resume point
+- M/J P3 /31–/35 is complete. Next component: **9702/31/O/N/19**, Paper 3 Advanced Practical Skills. Verify its exact QP/MS pair and two task endpoints before mapping.
+- Then complete O/N P3 /33–/36. Preserve exact variants and AS-only scope.
+
+## 66. Current checkpoint — 9 December 2026, PR #172 merged; M/J P3 /31–/34 complete
+
+### PR #172 merged
+- PR #172 (9702/34/M/J/19) passed full Useful Tools workflow **#48193963880** (run 828): all data regressions, syntax checks, and Workload Manager, Topical Navigator and Study Timer browser acceptance suites passed.
+- PR #172 was squash-merged into `main` as `0916d1d1bb3300531b04126302004f67a79de1e9`.
+
+### Current mapped inventory
+- All 2019 AS Physics P1 and P2 variants are complete.
+- F/M P3 /33 is mapped; M/J P3 /31–/34 are mapped (two practical tasks each).
+- Current main totals: **4,137 references** (Physics **2,634**, Maths **944**, CS **559**). 2019 Physics progress: **19 of 25 components mapped; 6 remain**.
+
+### Next execution branch
+- Created `topical/2019-mj-p3-35` from latest main.
+- Next component: **9702/35/M/J/19**, Paper 3 Advanced Practical Skills. Verify exact QP/MS pair and two task endpoints before mapping.
+- Then complete O/N P3 /31 and /33–/36.
+- Keep the tracker and handover updated with every completed component and CI result.
 
 ## 65. Current checkpoint — 9 December 2026, PR #171 merged; nineteenth 2019 Physics component
 
