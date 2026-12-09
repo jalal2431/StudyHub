@@ -1162,8 +1162,8 @@ await page.selectOption("#tn-subject","cs");
   await page.selectOption("#tn-topic","all");
   const on18PhysicsP1Text=await page.locator("#tn-question-results").textContent();
   const on18PhysicsP1Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
-  check(await page.locator(".tn-result").count()===40&&["9702/12/O/N/18 Q1","9702/12/O/N/18 Q20","9702/12/O/N/18 Q40"].every(code=>on18PhysicsP1Text.includes(code)),"Physics P1 O/N 2018 /12 exposes all forty MCQs");
-  check(on18PhysicsP1Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_qp_12.pdf"),"Physics P1 O/N 2018 /12 opens its exact direct QP");
+  check(await page.locator(".tn-result").count()===80&&["9702/11/O/N/18 Q1","9702/11/O/N/18 Q40","9702/12/O/N/18 Q1","9702/12/O/N/18 Q20","9702/12/O/N/18 Q40"].every(code=>on18PhysicsP1Text.includes(code)),"Physics P1 O/N 2018 exposes all eighty MCQs across /11 and /12");
+  check(["9702_w18_qp_11.pdf","9702_w18_qp_12.pdf"].every(file=>on18PhysicsP1Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/"+file)),"Physics P1 O/N 2018 /11 and /12 open their exact direct QPs");
 
   // 2019 O/N Physics P2 /21, /22 and /23: all twenty-one structured questions.
   await page.selectOption("#tn-subject","physics");
