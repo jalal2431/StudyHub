@@ -1642,6 +1642,15 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 
 
 
+
+## 85. Current checkpoint — 9 December 2026, PR #191 browser total correction
+
+- PR #191 adds 9709/13/O/N/18 on `topical/2018-maths-on-p1-v13`.
+- Workflow #868 (`48353037094`) passed grade/calculator, workload, paper catalogue, topical-map data regression, Study Timer data and Workload Manager browser acceptance. Topical Navigator browser acceptance then exposed one stale aggregate browser count: default Maths P1 expected 641 mapped questions, but the newly added eleven /13 questions make the correct count **652**.
+- Updated the browser assertion from 641 to 652 and its description to include O/N 2018 /13. The year-specific O/N 2018 assertion already checks all 33 questions across /11–/13 and exact QP links.
+- Rerun full Useful Tools CI on the new PR head; do not merge until all three browser suites and final syntax checks pass.
+- Branch totals remain **4,253 references** (Physics 2,646, Maths 1,048, CS 559); 2018 progress remains **11/39** (Maths 11/14, Physics 0/25).
+
 ## 84. Current checkpoint — 9 December 2026, PR #190 merged; eleventh 2018 Maths component mapped
 
 ### PR #190 merged — 9709/12/O/N/18
