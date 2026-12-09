@@ -6,6 +6,38 @@
 **Production site:** https://jalal2431.github.io/StudyHub/  
 **Current main code checkpoint:** `5ed859a3a880fbc4ec4bb451702d76a388c7096c`
 
+## 69. Current checkpoint — 10 December 2026, F/M 2018 Physics P3 /33 mapped on stacked branch
+
+### PR #205 merged — 9702/36/O/N/18
+- PR #205 added both tasks for 9702/36/O/N/18 and merged as `5ed859a3a880fbc4ec4bb451702d76a388c7096c`. Its exact-head workflow #48396449218 passed all 19 steps and all three browser suites.
+
+### F/M 2018 Physics P1 /12 — PR #206 pending CI
+- Exact QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m18_qp_12.pdf`; 9702/12 Paper 1 Multiple Choice, February/March 2018, 1h15, 40 questions/40 marks, 19 printed pages plus one blank.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m18_ms_12.pdf`; maximum 40, three printed pages, Q1–Q40 entries checked. All 40 MCQs are mapped at chapter level.
+- PR #206 remains open at https://github.com/jalal2431/StudyHub/pull/206. Workflow #48397394558 has passed data regressions, syntax, Playwright installation and Workload Manager browser acceptance; Topical Navigator browser acceptance was in progress at the last check. Do not merge until all three browser suites and cleanup pass.
+
+### F/M 2018 Physics P2 /22 — stacked mapping
+- Exact QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m18_qp_22.pdf`; 9702/22 Paper 2 AS Level Structured Questions, February/March 2018, 1h15, six questions/60 marks, 14 printed pages plus two blank pages.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m18_ms_22.pdf`; maximum 60, eight printed pages, all six sections checked.
+- Chapter mapping: Q1 `[1,2,3]` (vectors/projectile motion), Q2 `[3,5]` (momentum/force and energy), Q3 `[1,6]` (measurement and deformation), Q4 `[7,8]` (waves/superposition), Q5 `[9,10]` (electricity/DC circuits), Q6 `[11]` (particle physics). Six-question numbering, ordered chapter arrays, mapping level and exact QP URL are covered by regression and browser tests.
+
+### F/M 2018 Physics P3 /33 — stacked mapping
+- Exact QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m18_qp_33.pdf`; cover confirms 9702/33 Paper 3 Advanced Practical Skills 1, February/March 2018, two hours, two questions, 40 marks, 10 printed pages plus two blank pages.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m18_ms_33.pdf`; Published, maximum 40, seven printed pages; Q1/Q2 marking entries and evaluation sections checked.
+- Q1: electrical circuit with parallel resistor groups; collect n and L readings, graph 1/L against 1/n, obtain gradient/intercept and derive constants.
+- Q2: water drop between glass/Perspex plates; measure two wire diameters and drop widths, estimate uncertainty, calculate two k values for the suggested relationship, test agreement, then evaluate limitations/improvements.
+- Both tasks use the established P3 practical-skills taxonomy: Q1 `1.1–1.4, 2.1–2.3, 3.1`; Q2 `1.1–1.4, 2.2, 3.2–3.4` (prefix `9702-p3-`). Regression checks both tasks, ordered skill arrays, topic-level mapping and exact QP URL; browser acceptance checks both task results and exact QP link.
+- No question wording, diagrams, answers or mark-scheme content is stored.
+
+### Working totals and validation status
+- Stacked branch `topical/2018-physics-fm-p3-v1`: **4,473 references** (Physics **2,845**, Maths **1,069**, CS **559**). 2018 progress: **28/39** (Maths 14/14, Physics 14/25).
+- This branch stacks /22 and /33 on PR #206's /12 head. After PR #206 passes and merges, recreate /22+/33 from the new main merge commit so the next PR contains only those two components. Run full CI on that clean branch; do not merge before all checks pass.
+
+### Resume point
+- Active stacked branch: `topical/2018-physics-fm-p3-v1`, based on the F/M P2 branch, itself based on PR #206 head `cf57e74160d9e845cf8e4e834c0ec54087648948`.
+- F/M Physics components /12, /22 and /33 are all mapped. Next remaining 2018 Physics group is M/J: start with **9702/11/M/J/18** (P1), after verifying exact QP/MS and endpoint.
+- Scope remains Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only; continue year/component-by-component toward 2015.
+
 ## 68. Current checkpoint — 10 December 2026, F/M 2018 Physics P2 /22 mapped on stacked branch
 
 ### PR #205 merged — 9702/36/O/N/18
