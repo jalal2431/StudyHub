@@ -65,8 +65,8 @@ The catalogue manifests also include out-of-scope A2 components; those are not c
 | Independently expected AS components | 39 |
 | Expected keys present in catalogue | 39/39 |
 | Matching QP/MS filename patterns | 39/39 |
-| 2018 topical-map groups currently present | 2/39 |
-| QP/MS content and final endpoints audited per component | 2/39 |
+| 2018 topical-map groups currently present | 3/39 |
+| QP/MS content and final endpoints audited per component | 3/39 |
 
 ## Mapping sequence
 
@@ -104,5 +104,18 @@ Updated 2018 status: **1/39 mapped** (Maths 1/14; Physics 0/25). Remaining next 
 - No question wording, diagrams or mark-scheme content is stored.
 
 Updated 2018 status: **2/39 mapped** (Maths 2/14; Physics 0/25). Next mapping component: **9709/11/M/J/18**.
+
+
+## Third mapped component — 9709/11/M/J/18
+
+- QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s18_qp_11.pdf. Cambridge cover identifies Mathematics 9709/11, Paper 1 Pure Mathematics 1, May/June 2018, 75 marks and 19 printed pages plus one blank page. Readable QP independently inspected: https://dynamicpapers.com/paper/2015/09/9709_s18_qp_11/ .
+- Matching published MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s18_ms_11.pdf. Cover identifies 9709/11, May/June 2018, maximum 75, Published, 15 printed pages. Readable MS independently inspected: https://dynamicpapers.com/paper/2015/09/9709_s18_ms_11/ .
+- The QP contains ten numbered questions (Q1–Q10), 75 marks. Q10 is the final numbered question.
+- Topic mapping: Q1 binomial expansion; Q2 related rates/differentiation; Q3 integration; Q4 trigonometric identity/equation; Q5 coordinate geometry; Q6 circular measure; Q7 three-dimensional vectors; Q8 geometric and arithmetic progressions; Q9 functions/composite/inverse; Q10 differentiation and integration.
+- Q7 is explicitly marked legacy/off-syllabus because three-dimensional vectors are absent from the current 2026–2027 P1 topic tree. The other nine questions have topic-level mappings.
+- Regression tests assert Q1–Q10 continuity, exact topic arrays, Q7 legacy reason and exact QP URL. Browser acceptance verifies all ten questions and exact direct QP link.
+- No question wording, diagrams or mark-scheme content is stored.
+
+Updated 2018 status: **3/39 mapped** (Maths 3/14; Physics 0/25). Next mapping component: **9709/12/M/J/18**.
 
 No question wording, diagrams or mark-scheme content is copied into StudyHub.
