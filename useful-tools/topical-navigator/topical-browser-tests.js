@@ -68,7 +68,7 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-paper","p1");
   check((await page.locator("#tn-syllabus-count").textContent()).includes("8 syllabus topics"),"selected syllabus coverage count is visible");
   check(await page.locator(".tn-archive-card").count()>0,"indexed paper catalogue populates full-paper archive");
-  check(await page.locator(".tn-result").count()===619,"default Maths P1 includes all mapped questions across the audited 2018–2026 variants, including 2018 F/M /12 and M/J /11–/13");
+  check(await page.locator(".tn-result").count()===630,"default Maths P1 includes all mapped questions across the audited 2018–2026 variants, including 2018 F/M /12, M/J /11–/13 and O/N /11");
   await page.selectOption("#tn-year","24");
   await page.selectOption("#tn-session","w");
   const onMathsP1Text=await page.locator("#tn-question-results").textContent();
@@ -1256,6 +1256,16 @@ await page.selectOption("#tn-subject","cs");
    check(await mj18MathsP1V12Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s18_qp_12.pdf","Maths P1 M/J 2018 /12 opens its exact direct QP");
    const mj18MathsP1V13Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9709/13/M/J/18 Q1",exact:true})});
    check(await mj18MathsP1V13Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s18_qp_13.pdf","Maths P1 M/J 2018 /13 opens its exact direct QP");
+   await page.selectOption("#tn-subject","maths");
+   await page.selectOption("#tn-paper","p1");
+   await page.selectOption("#tn-year","18");
+   await page.selectOption("#tn-session","w");
+   await page.selectOption("#tn-chapter","all");
+   const on18MathsP1Text=await page.locator("#tn-question-results").textContent();
+   check(await page.locator(".tn-result").count()===11&&["9709/11/O/N/18 Q1","9709/11/O/N/18 Q8","9709/11/O/N/18 Q11"].every(code=>on18MathsP1Text.includes(code)),"Maths P1 O/N 2018 /11 exposes all eleven questions, including the legacy-vector item");
+   const on18MathsP1Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9709/11/O/N/18 Q1",exact:true})});
+   check(await on18MathsP1Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w18_qp_11.pdf","Maths P1 O/N 2018 /11 opens its exact direct QP");
+
 
   await page.click("#tn-reset");
   check(await page.locator("#tn-subject").inputValue()==="maths"&&await page.locator("#tn-paper").inputValue()==="p1"&&await page.locator("#tn-component").count()===0&&await page.locator("#tn-question-type").count()===0,"reset restores defaults and no redundant filters are rendered");
