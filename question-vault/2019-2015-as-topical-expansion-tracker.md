@@ -1,11 +1,11 @@
 # AS topical question-bank expansion — 2019 to 2015
 
-**Current working branch:** `topical/2018-physics-mj-p1-v3`  
+**Current working branch:** `topical/2018-physics-mj-p2-v3`  
 **Base branch:** `main`  
 **Start date:** 9 December 2026 (PKT)  
 **Scope:** Cambridge 9709 Mathematics P1/P4 and 9702 Physics P1/P2/P3 only  
 **Target years:** 2019, 2018, 2017, 2016, 2015, descending  
-**Current status:** 2019 complete (14 Maths + 25 Physics AS components mapped); 2018 inventory independently reconciled (14 Maths + 25 Physics expected AS components; 39 catalogue keys present); 32 of 39 mapped (Maths 14/14, Physics 18/25)
+**Current status:** 2019 complete (14 Maths + 25 Physics AS components mapped); 2018 inventory independently reconciled (14 Maths + 25 Physics expected AS components; 39 catalogue keys present); 33 of 39 mapped (Maths 14/14, Physics 19/25)
 
 ## Operating rules
 
@@ -37,7 +37,7 @@
 | Year | Catalogue coverage | External inventory audit | Maths P1/P4 mapping | Physics P1/P2/P3 mapping | Status |
 |---|---|---|---|---|---|
 | 2019 | Present: F/M, M/J, O/N manifests | Verified for Maths and Physics P1/P2/P3 | 14 Maths components complete | 25 of 25 Physics components mapped | Complete |
-| 2018 | Present: F/M, M/J, O/N manifests | Verified via 9709/9702 Cambridge grade-threshold tables | 14 of 14 | 18 of 25 | Inventory complete; mapping underway |
+| 2018 | Present: F/M, M/J, O/N manifests | Verified via 9709/9702 Cambridge grade-threshold tables | 14 of 14 | 19 of 25 | Inventory complete; mapping underway |
 | 2017 | Present: F/M, M/J, O/N manifests | Pending | 0 | 0 | Queued |
 | 2016 | Present: F/M, M/J, O/N manifests; legacy Maths P/S3 entries must be excluded from agreed P1/P4 scope | Pending | 0 | 0 | Queued |
 | 2015 | No Maths/Physics catalogue manifest confirmed | Pending source discovery and inventory | 0 | 0 | Blocked pending catalogue/source audit |
@@ -873,6 +873,14 @@ Conclusion: the seven mapped components are the complete Paper 1 component inven
 - **P2 /21:** Cambridge QP confirms seven structured questions, 60 marks, 1h15, 16 printed pages plus four blanks; matching published MS is nine pages. Chapter mapping Q1 `[1]`, Q2 `[2,3,5,6]`, Q3 `[3]`, Q4 `[7,8]`, Q5 `[8]`, Q6 `[9,10]`, Q7 `[9,11]`. Regression and browser tests verify all seven and exact direct QP URL.
 - Active-branch totals: **4,600 references** (Physics **2,972**, Maths **1,069**, CS **559**). 2018 progress: **32/39** (Maths 14/14, Physics 18/25).
 - No question wording, diagrams, answers or mark-scheme content is stored. These four additions await their own PR/full CI.
+
+### Thirty-third mapped 2018 component — 9702/22/M/J/18 (clean branch)
+
+- Exact Cambridge QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_qp_22.pdf`; cover confirms Paper 2 AS Level Structured Questions, May/June 2018, 1h15, seven questions, 60 marks, 14 printed pages plus two blanks.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_ms_22.pdf`; Published, maximum 60, 11 printed pages; all seven question sections checked.
+- Chapter mapping Q1 `[1]`, Q2 `[1,3,5]`, Q3 `[2,3,4,7]`, Q4 `[7,8]`, Q5 `[4,5]`, Q6 `[9,10]`, Q7 `[11]`. Regression verifies all seven questions, ordered chapter arrays, chapter-level mapping and exact QP URL. Browser acceptance checks fourteen questions across /21 and /22 and both exact direct QP links.
+- Active-branch totals: **4,607 references** (Physics **2,979**, Maths **1,069**, CS **559**). 2018 progress: **33/39** (Maths 14/14, Physics 19/25).
+- No question wording, diagrams, answers or mark-scheme content is stored. /22 awaits its own PR/full CI.
 
 ## Next execution order
 
