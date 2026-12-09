@@ -1619,6 +1619,15 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 
 
 
+
+## 62. Current checkpoint — 9 December 2026, PR #170 combined-session browser assertion fix
+
+- PR #170 is open for 9702/32/M/J/19: https://github.com/jalal2431/StudyHub/pull/170.
+- Initial Useful Tools workflow **#48192348852** (run 823) passed all data regressions, syntax checks and Workload Manager browser acceptance. The Topical Navigator browser suite failed only at the older M/J 2019 /31 browser check, which still expected two results.
+- The same M/J 2019 P3 session now contains four tasks because both /31 and /32 are mapped. Updated the /31 browser assertion to expect four session results while checking that both /31 tasks are still present; the following /31+/32 combined check also asserts all four task codes and the /32 direct QP link.
+- Fix is committed to `topical/2019-mj-p3-next`; wait for a fresh full CI run, including all three browser suites, before merge.
+- Totals remain **4,133 references** (Physics 2,630, Maths 944, CS 559); 2019 Physics remains **17/25 mapped** with 8 components remaining. Next component: 9702/33/M/J/19.
+
 ## 61. Current checkpoint — 9 December 2026, PR #169 merged; seventeenth 2019 Physics component
 
 ### PR #169 merged
@@ -1634,7 +1643,7 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 - Current branch totals after /32 addition: **4,133 references** (Physics **2,630**, Maths **944**, CS **559**). 2019 Physics progress: **17 of 25 components mapped; 8 remain**.
 
 ### Validation / merge status
-- This /32 change is not yet PR-tested. Run the full Useful Tools workflow on the final branch head before opening/merging.
+- PR #170 is open. Initial workflow **#48192348852** (run 823) passed all data regressions, syntax checks and Workload Manager browser acceptance, then failed in the Topical Navigator browser suite because the older M/J /31 check still expected two results. With /32 now mapped, the same M/J 2019 P3 filter correctly returns four tasks across /31 and /32. Updated the /31 check to expect the combined four results while asserting both /31 tasks remain present; rerun the full workflow on the new PR head before merge.
 - Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
 
 ### Resume point
