@@ -1155,7 +1155,7 @@ await page.selectOption("#tn-subject","cs");
 
   // 2018 F/M Physics P1 /12: all forty MCQs and the exact direct question paper.
   await page.selectOption("#tn-subject","physics");
-  await page.selectOption("#tn-paper","p1-p2");
+  await page.selectOption("#tn-paper","p1");
   await page.selectOption("#tn-year","18");
   await page.selectOption("#tn-session","m");
   await page.selectOption("#tn-chapter","all");
