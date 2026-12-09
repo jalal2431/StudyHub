@@ -4,7 +4,7 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `379900ba83017b0af6ee3f8ccd9e52bb55858f24`
+**Current main code checkpoint:** `89a0d77a28013c2b62a28df48232403142dab8c6`
 
 > This document is the authoritative continuation checkpoint for the **Useful Tools** project. It incorporates the user's supplied “Useful Tools — complete development plan” and the accompanying agreement to develop the tools in sequence, publish each completed milestone to `main`, and keep this progress document updated. It supersedes the mistaken CS-focused direction in the previous continuation.
 
@@ -1643,6 +1643,43 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 
 
 
+
+
+
+## 88. Current checkpoint — 9 December 2026, twelfth 2018 component mapped
+
+### Completed — 9709/41/O/N/18
+- Exact Cambridge QP/MS pair verified. QP cover identifies Mathematics 9709/41, Paper 4 Mechanics 1, October/November 2018, 50 marks, 12 printed pages; seven questions Q1–Q7 inspected. Matching MS is Published, maximum 50, 11 printed pages.
+- Direct QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w18_qp_41.pdf`; direct MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w18_ms_41.pdf`.
+- Added all seven question references on `topical/2018-maths-p4-v1` using existing Mechanics taxonomy. Topic arrays: Q1 [4.2,4.4]; Q2 [4.4,4.5]; Q3 [4.5]; Q4 [4.1,4.2,4.4]; Q5 [4.1]; Q6 [4.1,4.2,4.4]; Q7 [4.2].
+- Added exact-source, continuous Q1–Q7, exact topic-array regressions and browser acceptance for all seven questions plus the exact QP link.
+- Working-branch totals: **4,260 references** (Physics **2,646**, Maths **1,055**, CS **559**). 2018 progress: **12/39** (Maths 12/14, Physics 0/25).
+
+### Validation / merge status
+- The /41 mapping is committed on `topical/2018-maths-p4-v1` and is not yet PR-tested. Run full Useful Tools CI, including all browser suites, before opening/merging.
+- The Useful Tools workflow is pinned to `ubuntu-24.04` following the Playwright dependency installation failure on the moving `ubuntu-latest` image; run #870 passed with the pin.
+- Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
+
+### Resume point
+- Next component: **9709/42/O/N/18**, Maths Mechanics Paper 4 variant 2. Verify exact QP/MS pair and all seven questions before mapping. Then complete O/N /43 and proceed to remaining 2018 Physics P1/P2/P3 variants.
+
+## 87. Current checkpoint — 9 December 2026, PR #191 merged; eleventh 2018 Maths component mapped
+
+### PR #191 merged — 9709/13/O/N/18
+- PR #191 added all eleven questions from 9709/13/O/N/18. Q6's three-dimensional vectors are explicitly marked legacy/off-syllabus; Q10 maps to current P1 integration and differentiation.
+- The first workflow #868 corrected the overall Maths P1 browser total from 641 to 652. A subsequent Playwright dependency setup failure on the moving `ubuntu-latest` runner was resolved by pinning the Useful Tools workflow to `ubuntu-24.04`.
+- Full Useful Tools workflow **#48353735665** (run 870) passed all data regressions, syntax checks and all three browser acceptance suites.
+- PR #191 was squash-merged into `main` as `89a0d77a28013c2b62a28df48232403142dab8c6`.
+
+### 2018 Maths progress
+- 2018 inventory: 14 Maths + 25 Physics AS components (39 total).
+- Mapped: **11/39** (Maths 11/14; Physics 0/25). The 2018 Maths P1 set is now complete across F/M, M/J and O/N variants. Four P4 components are mapped; remaining O/N P4 /41–/43 are next.
+- Main totals after PR #191: **4,253 references** (Physics 2,646, Maths 1,048, CS 559).
+
+### Resume point
+- Next component: **9709/41/O/N/18**, Maths Mechanics Paper 4. Verify exact QP/MS pair and all seven questions, then map against the existing Mechanics taxonomy. Do not expand Maths P2; the agreed Maths scope is P1/P4 only.
+- Active branch: `topical/2018-maths-on-p2-v1` (rename/recreate if needed; no P2 work has been committed).
+- Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
 
 ## 86. Current checkpoint — 9 December 2026, PR #191 CI runner pin
 
