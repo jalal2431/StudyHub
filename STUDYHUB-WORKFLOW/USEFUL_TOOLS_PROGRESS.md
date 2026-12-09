@@ -23,7 +23,7 @@
 
 ### Working totals and validation status
 - Working branch `topical/2018-physics-p3-v3`: **4,421 references** (Physics **2,793**, Maths **1,069**, CS **559**). 2018 progress: **23/39** (Maths 14/14, Physics 9/25).
-- PR #202 is merged; /34 is mapped on the active branch but not yet in `main`. Run the full Useful Tools workflow on the current branch head before opening a PR. Do not merge until all data, syntax and three browser suites pass.
+- PR #203 is open: https://github.com/jalal2431/StudyHub/pull/203. Full Useful Tools workflow **#48381315095** is running on final head `858544b46170fcae1a3a96d67f5ed070daef26a7`. All data regressions and Workload Manager syntax checks have passed; Playwright installation is still in progress, so the three browser suites and final job conclusion remain pending. Do not merge until all checks pass.
 
 ### Resume point
 - Active branch: `topical/2018-physics-p3-v3`, based on merged main commit `05dcb246e409cea58663681785964e265aa8d8c5`.
