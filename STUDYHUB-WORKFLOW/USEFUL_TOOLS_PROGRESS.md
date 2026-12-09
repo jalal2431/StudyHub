@@ -4,7 +4,7 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `c3dfeb9b5e68753c1b21724a27fca0e35e7e5123`
+**Current main code checkpoint:** `91dfcdaaf221af2d996743818b6d288c9f8c6181`
 
 > This document is the authoritative continuation checkpoint for the **Useful Tools** project. It incorporates the user's supplied “Useful Tools — complete development plan” and the accompanying agreement to develop the tools in sequence, publish each completed milestone to `main`, and keep this progress document updated. It supersedes the mistaken CS-focused direction in the previous continuation.
 
@@ -1652,6 +1652,28 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 
 
 
+
+## 99. Current checkpoint — 9 December 2026, 2018 O/N Physics P3 /31 mapped
+
+### Source verification — 9702/31/O/N/18
+- Exact QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_qp_31.pdf`. Cambridge cover confirms Physics 9702/31, Paper 3 Advanced Practical Skills 1, October/November 2018, two hours, both questions required, 11 printed pages plus one blank page (12 PDF pages). Q1 and Q2 each carry 20 marks; total 40.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_ms_31.pdf`. Cover confirms 9702/31, October/November 2018, Published, maximum 40, seven printed pages. Marking entries for both Q1 and Q2 were checked through the final evaluation subparts.
+- Q1 practical focus: motion/oscillation of a wooden strip; repeated measurements, transformed quantities, graph, best-fit line, gradient/intercept and constants.
+- Q2 practical focus: paper-clip chain and slipping/friction; mass measurements, repeated readings, uncertainty, testing a proposed relationship, limitations and improvements.
+- Practical-skill taxonomy: Q1 uses `9702-p3-1.1`–`1.4`, `2.1`–`2.3`, `3.1`; Q2 uses `1.1`–`1.4`, `2.2`, `3.2`–`3.4`. This follows the established audited P3 skill arrays, rather than forcing practical tasks into the P1/P2 chapter taxonomy.
+- Added exactly two task records, Q1 and Q2; regression checks assert complete numbering, exact ordered skill arrays, topic-level mapping and exact QP URL. Browser acceptance checks both result cards and the exact direct QP link.
+- No question wording, diagrams, answer keys or mark-scheme content is stored.
+
+### Branch and totals
+- Latest main merge: PR #200, commit `91dfcdaaf221af2d996743818b6d288c9f8c6181` (2018 O/N Physics P2 /23).
+- Active branch: `topical/2018-physics-p3-v1`, based on that main commit.
+- Working totals: **4,417 references** (Physics **2,789**, Maths **1,069**, CS **559**).
+- 2018 progress: **21/39 components mapped** (Maths 14/14, Physics 7/25); 18 remain.
+
+### Validation and resume point
+- Data regression and browser acceptance have been updated; run the complete Useful Tools workflow on the final branch head and require all checks to pass before merge.
+- Next component: **9702/33/O/N/18**, Physics P3. /32 is not listed in the independently checked O/N 2018 component inventory; do not invent it. Continue with the next catalogue-listed variant.
+- Continue 2018 Physics components, preserving exact session/component variants and the AS-only scope.
 
 ## 98. Current checkpoint — 9 December 2026, 2018 O/N Physics P2 /23 mapped
 
