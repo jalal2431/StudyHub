@@ -1,16 +1,16 @@
 # StudyHub — ChatGPT Handover
 
-> **Current continuation checkpoint — 9 December 2026 (PKT).** Read Section 64 at the top of `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md` for the latest source audit, code totals, CI gate and resume point.
+> **Current continuation checkpoint — 10 December 2026 (PKT).** Read Section 65 at the top of `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md` for the latest source audit, totals, CI gate and resume point.
 >
-> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Latest merge:** `05dcb246e409cea58663681785964e265aa8d8c5` (PR #202) · **Active branch:** `topical/2018-physics-p3-v3`
+> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Latest merge:** `d2b60a6aa6e54e5eb5ea5adb25f33eead1010e3e` (PR #203) · **Active branch:** `topical/2018-physics-p3-v5`
 >
-> **Current topical expansion:** 2019 is complete (14 Maths + 25 Physics AS components). 2018 inventory is reconciled at 39 components; 23/39 are mapped (Maths 14/14, Physics 9/25). The working branch has **4,421 references** (Physics 2,793; Maths 1,069; CS 559); `main` remains at 4,419 until the /34 branch is merged.
+> **Current topical expansion:** 2019 is complete (14 Maths + 25 Physics AS components). 2018 inventory is reconciled at 39 components; 24/39 are mapped (Maths 14/14, Physics 10/25). The working branch has **4,423 references** (Physics 2,795; Maths 1,069; CS 559); `main` remains at 4,421 until /35 is merged.
 >
-> **Latest merge:** PR #202 added both tasks for 9702/33/O/N/18 and merged as `05dcb246e409cea58663681785964e265aa8d8c5`. Full Useful Tools workflow #48380660904 (run 898) passed all data regressions, syntax checks and all three browser suites. Its earlier failure was a redundant /31-only browser assertion; removing that assertion restored the correct combined year/session filter test.
+> **Latest merge:** PR #203 added both tasks for 9702/34/O/N/18 and merged as `d2b60a6aa6e54e5eb5ea5adb25f33eead1010e3e`. The exact final-head workflow #48381564612, attempt 2, passed all data regressions, syntax checks, Playwright installation and all three browser suites.
 >
-> **Current branch work:** 9702/34/O/N/18 has been source-verified and mapped on `topical/2018-physics-p3-v3`: two practical tasks, 40 marks, QP 11 printed pages plus blank page, matching published MS 8 printed pages. Q1 covers the parallel-resistor circuit and t vs 1/n graph; Q2 covers sphere rolling on different-width tracks, uncertainty, speed, relationship testing and evaluation. The map, data regression and combined browser acceptance now include /34. **PR #203 is open:** https://github.com/jalal2431/StudyHub/pull/203. Workflow #48381315095 is running on final head `858544b46170fcae1a3a96d67f5ed070daef26a7`; all data regressions and Workload Manager syntax checks passed, while Playwright installation and all browser suites remain pending. Do not merge until the entire workflow passes.
+> **Current branch work:** 9702/35/O/N/18 has been source-verified and mapped on `topical/2018-physics-p3-v5`: two tasks, 40 marks, QP 11 printed pages plus blank page, matching published MS 8 printed pages. Q1 covers spring extension versus rod angle and the transformed graph; Q2 covers string-pulley friction, string cross-sectional area, loading thresholds and testing a proposed relationship. The map, exact-source regression and browser acceptance now include /35. **Next action:** run the full Useful Tools workflow on the current branch head; open/merge a PR only after every required check passes.
 >
-> **Resume next:** verify and map **9702/35/O/N/18**. Keep scope to Cambridge AS Maths P1/P4 and Physics P1/P2/P3; do not add A2 or unrelated components. Preserve exact variants, QP/MS pairs, endpoints and progress checkpoints. No question wording, diagrams or mark-scheme content is to be copied into StudyHub.
+> **Resume next:** verify and map **9702/36/O/N/18**. Keep scope to Cambridge AS Maths P1/P4 and Physics P1/P2/P3; do not add A2 or unrelated components. Preserve exact variants, QP/MS pairs, endpoints and progress checkpoints. Do not copy question wording, diagrams or mark-scheme content into StudyHub.
 >
 > **Limitations:** Public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance remain unverified. Cursor/AlphaCode automation is retired; active workflow is ChatGPT + Claude only. Do not claim background work or live deployment checks that have not occurred.
 
