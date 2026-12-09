@@ -4,7 +4,7 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `100e1366ff15fe239f9a97e693c71bc36634e51a`
+**Current main code checkpoint:** `088532f8c6177e9394d7d2de9bd7266bf3744a9b`
 
 > This document is the authoritative continuation checkpoint for the **Useful Tools** project. It incorporates the user's supplied “Useful Tools — complete development plan” and the accompanying agreement to develop the tools in sequence, publish each completed milestone to `main`, and keep this progress document updated. It supersedes the mistaken CS-focused direction in the previous continuation.
 
@@ -1629,6 +1629,31 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 
 
 
+
+
+## 73. Current checkpoint — 9 December 2026, PR #178 merged; 2019 complete and 2018 inventory reconciled
+
+### PR #178 merged — final 2019 Physics component
+- PR #178 (9702/36/O/N/19) passed full Useful Tools workflow **#48277572144** (run 840): all data regressions, syntax checks, and Workload Manager, Topical Navigator and Study Timer browser acceptance suites passed.
+- PR #178 was squash-merged into `main` as `088532f8c6177e9394d7d2de9bd7266bf3744a9b`.
+- 2019 is now complete: 14 Maths P1/P4 components and 25 Physics P1/P2/P3 components mapped and endpoint-tested. Total topical references: **4,149** (Physics 2,646; Maths 944; CS 559).
+
+### 2018 external inventory audit
+- Reconciled the 2018 Cambridge AS component inventory using the F/M, M/J and O/N 9709 Mathematics and 9702 Physics grade-threshold tables.
+- Expected scope: **14 Maths components** (F/M /12 and /42; M/J and O/N /11–/13 and /41–/43) plus **25 Physics components** (F/M /12, /22, /33; M/J /11–/13, /21–/23, /31–/35; O/N /11–/13, /21–/23, /31, /33–/36). Total **39**.
+- All 39 expected component keys are present in the existing 2018 catalogue manifests. Added regression coverage to `past-papers/catalogue-tests.js` to assert the exact session-specific AS component sets and matching direct QP/MS filename patterns.
+- The catalogue manifests include out-of-scope A2 components; those are explicitly excluded from AS totals.
+- No 2018 topical-map groups are present yet: **0/39 mapped**. This audit does not claim QP/MS content or final endpoints have been inspected.
+
+### Current branch / validation
+- Active branch: `topical/2018-inventory-audit`. Documentation and catalogue-inventory regression changes are committed; open the documentation/test PR and require full CI before merge.
+- Audit: `question-vault/2018-external-component-inventory-audit.md`.
+- Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
+
+### Resume point
+- Begin 2018 mapping with **9709/12/F/M/18** (Maths P1). Verify exact QP/MS pair, cover identity, final question and matching endpoint before classifying questions.
+- Then continue Maths P4 and Physics P1/P2/P3 component-by-component. Preserve the verified session-specific gaps: O/N Physics P3 has no /32; M/J Physics P3 has no /36.
+- Keep the 2020–2015 scope AS-only and require full data, syntax and browser CI before every merge.
 
 ## 72. Current checkpoint — 9 December 2026, PR #177 merged; twenty-fifth 2019 Physics component
 
