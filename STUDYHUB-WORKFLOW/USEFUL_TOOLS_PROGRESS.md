@@ -6,6 +6,29 @@
 **Production site:** https://jalal2431.github.io/StudyHub/  
 **Current main code checkpoint:** `6511c668b3d0aeb1846206d27f7868d35264ee64`
 
+## 70. Current checkpoint — 10 December 2026, M/J 2018 Physics P1 /12 and /13 mapped on stacked branch
+
+### PR #207 — F/M Physics P2 /22 and P3 /33
+- PR #207 remains open: https://github.com/jalal2431/StudyHub/pull/207. It contains six structured questions for /22 and two practical tasks for /33.
+- Workflow **#48399345868** has passed data regressions, catalogue checks, syntax checks and Workload Manager validations; Playwright installation is still in progress at the last check. Do not merge until all three browser suites and final cleanup pass.
+
+### M/J 2018 Physics P1 /11, /12 and /13 — stacked mapping
+- **/11** exact QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_qp_11.pdf`; Paper 1 Multiple Choice, May/June 2018, 1h15, 40 questions/40 marks, 20 printed pages. Matching published MS: three printed pages, maximum 40, Q1–Q40 entries verified.
+- **/12** exact QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_qp_12.pdf`; cover confirms 9702/12 Paper 1 Multiple Choice, May/June 2018, 1h15, 40 questions/40 marks, 20 printed pages. Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_ms_12.pdf`, maximum 40, three printed pages, answer entries Q1–Q40 verified.
+- **/13** exact QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_qp_13.pdf`; cover confirms 9702/13 Paper 1 Multiple Choice, May/June 2018, 1h15, 40 questions/40 marks, 20 printed pages. Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_ms_13.pdf`, maximum 40, three printed pages, answer entries Q1–Q40 verified.
+- All 40 MCQs in /12 and /13 were inspected and mapped at chapter level. /12 spans particle structure, units/dimensional analysis, measurement uncertainty, kinematics/projectiles, dynamics/momentum, density/upthrust, moments/equilibrium, energy/power, deformation, waves/superposition, electric fields, circuits/diodes/internal resistance and particle physics. /13 spans physical quantities/vectors, measurement, Young modulus, kinematics/dynamics, forces/pressure/density, work-energy-power, deformation, progressive waves/Doppler, resonance/diffraction/interference, electric fields, drift current, circuits/potential dividers and particle physics.
+- Each variant has regressions for 40 records, continuous Q1–Q40, exact ordered chapter arrays, chapter-level mapping and exact QP URL. Browser acceptance checks all 40 results and each exact direct QP link.
+- No question wording, diagrams, answers or mark-scheme content is stored.
+
+### Working totals and validation status
+- Stacked branch `topical/2018-physics-mj-p1-v2`: **4,593 references** (Physics **2,965**, Maths **1,069**, CS **559**). 2018 progress: **31/39** (Maths 14/14, Physics 17/25).
+- This branch stacks /11, /12 and /13 on PR #207's F/M /22+/33 branch. After PR #207 passes and merges, recreate all five additions (/22, /33, /11, /12, /13) from the new main merge commit so the follow-up PR is clean. Run full CI on the clean branch before merge.
+
+### Resume point
+- Active stacked branch: `topical/2018-physics-mj-p1-v2`, based on `topical/2018-physics-mj-p1-v1`, itself based on PR #207 head.
+- M/J Physics P1 /11–/13 are all mapped. Next: **9702/21/M/J/18**, Physics P2. Verify exact QP/MS and endpoint before mapping.
+- Scope remains Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only; continue year/component-by-component toward 2015.
+
 ## 69. Current checkpoint — 10 December 2026, M/J 2018 Physics P1 /11 mapped on stacked branch
 
 ### PR #207 — F/M Physics P2 /22 and P3 /33
