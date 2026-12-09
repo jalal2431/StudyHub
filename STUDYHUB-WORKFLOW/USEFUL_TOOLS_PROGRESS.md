@@ -6,6 +6,35 @@
 **Production site:** https://jalal2431.github.io/StudyHub/  
 **Current main code checkpoint:** `5ed859a3a880fbc4ec4bb451702d76a388c7096c`
 
+## 68. Current checkpoint — 10 December 2026, F/M 2018 Physics P2 /22 mapped on stacked branch
+
+### PR #205 merged — 9702/36/O/N/18
+- PR #205 added both practical tasks for 9702/36/O/N/18 and was squash-merged into `main` as `5ed859a3a880fbc4ec4bb451702d76a388c7096c`.
+- Full Useful Tools workflow **#48396449218**, on exact final PR head `8a2e24a4878f8559f0243fedd26f912b420ae5d5`, passed all 19 steps, including data regressions, syntax, Playwright and all three browser suites.
+- O/N 2018 Physics P3 inventory is complete: /31, /33, /34, /35 and /36 (ten practical tasks).
+
+### F/M 2018 Physics P1 /12 — PR #206
+- Exact QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m18_qp_12.pdf`; 9702/12 Paper 1 Multiple Choice, February/March 2018, 1 hour 15 minutes, 40 questions/40 marks, 19 printed pages plus one blank.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m18_ms_12.pdf`; maximum 40, three printed pages, answer entries Q1–Q40 verified.
+- All 40 MCQs were inspected and mapped at chapter level. Regression covers count, continuous numbering, ordered chapter arrays and exact QP URL; browser acceptance checks all 40 results and exact link.
+- PR #206 is open: https://github.com/jalal2431/StudyHub/pull/206. Workflow **#48397394558** has passed all data regressions and syntax checks; Playwright installation is still in progress at the last check. Do not merge until all three browser suites and final cleanup pass.
+
+### F/M 2018 Physics P2 /22 — stacked mapping
+- Exact QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m18_qp_22.pdf`; cover confirms 9702/22 Paper 2 AS Level Structured Questions, February/March 2018, 1 hour 15 minutes, six questions, 60 marks, 14 printed pages plus two blank pages.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m18_ms_22.pdf`; Published, maximum 60, eight printed pages; all six question sections and marking entries checked.
+- Q1: scalars/vectors and horizontal projectile motion; Q2: work/kinetic energy, GPE, resistive force and momentum; Q3: stress, strain, Young modulus and elastic energy; Q4: stationary waves, sound/CRO and resonance in an air column; Q5: Kirchhoff's second law, circuit currents, drift speed and power; Q6: beta decay and charge/current from emitted particles.
+- Added six question references at chapter level: Q1 `[1,2,3]`, Q2 `[3,5]`, Q3 `[1,6]`, Q4 `[7,8]`, Q5 `[9,10]`, Q6 `[11]`. Regression verifies all six questions, ordered chapter arrays, mapping level and exact QP URL; browser acceptance checks Q1–Q6 and exact link.
+- No question wording, diagrams, answers or mark-scheme content is stored.
+
+### Working totals and validation status
+- Stacked branch `topical/2018-physics-fm-p2-v1`: **4,471 references** (Physics **2,843**, Maths **1,069**, CS **559**). 2018 progress: **27/39** (Maths 14/14, Physics 13/25).
+- This branch is stacked on PR #206's head. After PR #206 passes and merges, recreate /22 from the new main merge commit so the follow-up PR contains only /22. Run the full workflow on the clean branch; merge only after every required check passes.
+
+### Resume point
+- Current stacked branch: `topical/2018-physics-fm-p2-v1`, based on PR #206 head `cf57e74160d9e845cf8e4e834c0ec54087648948`.
+- F/M Physics remaining after /12 and /22: **9702/33/F/M/18**, Paper 3. Verify QP/MS and practical-task endpoint before mapping.
+- Scope remains Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only; continue year/component-by-component toward 2015.
+
 ## 67. Current checkpoint — 10 December 2026, PR #205 merged; F/M 2018 Physics P1 /12 mapped
 
 ### PR #205 merged — 9702/36/O/N/18
