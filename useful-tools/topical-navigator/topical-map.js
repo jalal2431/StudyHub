@@ -229,6 +229,11 @@ addChapterTopics("18","w","22","https://pastpapers.papacambridge.com/directories
  [2,5],[1,4],[3],[7,8],[8],[9,10],[10],[11]
 ]);
 
+// 2018 October/November AS Physics Paper 2, component 23 — seven structured questions.
+addChapterTopics("18","w","23","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_qp_23.pdf",[
+ [1,4,6],[4,5],[3,4],[7,8],[9,11],[10],[10]
+]);
+
 
 // 2024 May/June Paper 1 variants 11 and 13 — 40 MCQs each; QP/MS covers verified.
 addChapterTopics("24","s","11","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s24_qp_11.pdf",[

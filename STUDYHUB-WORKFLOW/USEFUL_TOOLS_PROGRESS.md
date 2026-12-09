@@ -1653,6 +1653,25 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 
 
 
+## 98. Current checkpoint — 9 December 2026, 2018 O/N Physics P2 /23 mapped
+
+### Completed source audit — 9702/23/O/N/18
+- Exact QP and matching published MS verified from readable Cambridge reproductions. QP cover identifies Physics 9702/23, Paper 2 AS Level Structured Questions, October/November 2018; seven questions, 60 marks, 15 printed pages plus one blank page. Matching MS identifies 9702/23, maximum 60, Published, nine printed pages; Q1–Q7 entries checked.
+- QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_qp_23.pdf` (readable source: https://dynamicpapers.com/paper/2015/09/9702_w18_qp_23/).
+- MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_ms_23.pdf` (readable source: https://dynamicpapers.com/paper/2015/09/9702_w18_ms_23/).
+- Chapter assignments: Q1 [1,4,6]; Q2 [4,5]; Q3 [3,4]; Q4 [7,8]; Q5 [9,11]; Q6 [10]; Q7 [10].
+- Added seven chapter-level records, exact QP URL, continuous Q1–Q7 and exact chapter-array regression assertions. Browser acceptance now checks all 21 O/N 2018 P2 questions across /21–/23 and all three exact direct QP links.
+- No question wording, diagrams, answer keys or mark-scheme content is stored.
+
+### Branch status and totals
+- Active branch: `topical/2018-physics-p2-v3`, based on main `c3dfeb9b5e68753c1b21724a27fca0e35e7e5123` plus the synchronized Section 97 documentation checkpoint.
+- Working totals after this component: **4,415 references** (Physics **2,787**, Maths **1,069**, CS **559**). 2018 progress: **20/39** (Maths 14/14, Physics 6/25); 19 components remain.
+- Regression and browser coverage are prepared. Open a PR for the final branch head and require the complete Useful Tools workflow to pass before merging.
+
+### Resume point
+- Next component: **9702/31/O/N/18**, Physics Paper 3 practical. Verify exact QP/MS and practical-task endpoint before mapping.
+- Continue 2018 Physics components, preserving exact session/component variants and the AS-only scope.
+
 ## 97. Current checkpoint — 9 December 2026, PR #199 merged; 2018 O/N Physics P2 /22 complete
 
 ### PR #199 merged — 9702/22/O/N/18
