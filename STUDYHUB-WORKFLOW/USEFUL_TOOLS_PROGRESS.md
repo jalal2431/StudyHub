@@ -4,7 +4,7 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `cbe86277d870b8813b902865d552b3e4e8f88e21`
+**Current main code checkpoint:** `4fac0319ea4f668ca64d7c8abc6311adab24feff`
 
 > This document is the authoritative continuation checkpoint for the **Useful Tools** project. It incorporates the user's supplied “Useful Tools — complete development plan” and the accompanying agreement to develop the tools in sequence, publish each completed milestone to `main`, and keep this progress document updated. It supersedes the mistaken CS-focused direction in the previous continuation.
 
@@ -1617,6 +1617,38 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 
 
 
+
+
+
+## 62. Current checkpoint — 9 December 2026, PR #170 combined-session browser assertion fix
+
+- PR #170 is open for 9702/32/M/J/19: https://github.com/jalal2431/StudyHub/pull/170.
+- Initial Useful Tools workflow **#48192348852** (run 823) passed all data regressions, syntax checks and Workload Manager browser acceptance. The Topical Navigator browser suite failed only at the older M/J 2019 /31 browser check, which still expected two results.
+- The same M/J 2019 P3 session now contains four tasks because both /31 and /32 are mapped. Updated the /31 browser assertion to expect four session results while checking that both /31 tasks are still present; the following /31+/32 combined check also asserts all four task codes and the /32 direct QP link.
+- Fix is committed to `topical/2019-mj-p3-next`; wait for a fresh full CI run, including all three browser suites, before merge.
+- Totals remain **4,133 references** (Physics 2,630, Maths 944, CS 559); 2019 Physics remains **17/25 mapped** with 8 components remaining. Next component: 9702/33/M/J/19.
+
+## 61. Current checkpoint — 9 December 2026, PR #169 merged; seventeenth 2019 Physics component
+
+### PR #169 merged
+- PR #169 (9702/31/M/J/19) passed full Useful Tools workflow **#48191989856** (run 821): all data regressions, syntax checks, and Workload Manager, Topical Navigator and Study Timer browser acceptance suites passed.
+- PR #169 was squash-merged into `main` as `4fac0319ea4f668ca64d7c8abc6311adab24feff`.
+
+### Completed — 9702/32/M/J/19
+- Exact Cambridge QP/MS pair verified: QP cover identifies Physics 9702/32, Paper 3 Advanced Practical Skills 2, May/June 2019; two practical questions, 40 marks, 10 printed pages plus two blank pages. Matching MS is Published, maximum 40, seven printed pages.
+- Direct QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_qp_32.pdf`; direct MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s19_ms_32.pdf`.
+- On branch `topical/2019-mj-p3-next`, added both task references using the established P3 practical-skills taxonomy.
+- Q1 electrical circuit/meter bridge, repeated x/y readings, reciprocal table, graph and constants; Q2 friction on an inclined board, force/angle measurements, uncertainty, coefficient, relationship testing, limitations and improvements.
+- Added exact-source, sequential Q1–Q2 and exact skill-array regression assertions; browser acceptance verifies both M/J P3 /31 and /32 tasks and the /32 direct QP link.
+- Current branch totals after /32 addition: **4,133 references** (Physics **2,630**, Maths **944**, CS **559**). 2019 Physics progress: **17 of 25 components mapped; 8 remain**.
+
+### Validation / merge status
+- PR #170 is open. Initial workflow **#48192348852** (run 823) passed all data regressions, syntax checks and Workload Manager browser acceptance, then failed in the Topical Navigator browser suite because the older M/J /31 check still expected two results. With /32 now mapped, the same M/J 2019 P3 filter correctly returns four tasks across /31 and /32. Updated the /31 check to expect the combined four results while asserting both /31 tasks remain present; rerun the full workflow on the new PR head before merge.
+- Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
+
+### Resume point
+- Next component: **9702/33/M/J/19**, Paper 3 Advanced Practical Skills. Verify its exact QP/MS pair and two task endpoints before mapping.
+- Then complete M/J P3 /34–/35 and O/N P3 /31 and /33–/36. Preserve exact variants and AS-only scope.
 
 ## 60. Current checkpoint — 9 December 2026, PR #169 Paper 3 browser-year filter fix
 
