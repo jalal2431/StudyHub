@@ -4,7 +4,31 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `652d76224873fab270be50fb03edfce5db86b4`
+**Current main code checkpoint:** `05dcb246e409cea58663681785964e265aa8d8c5`
+
+## 64. Current checkpoint — 9 December 2026, PR #202 merged; 2018 Physics P3 /34 mapped
+
+### PR #202 merged — 9702/33/O/N/18
+- PR #202 added both practical tasks for 9702/33/O/N/18 and was squash-merged into `main` as `05dcb246e409cea58663681785964e265aa8d8c5`.
+- Full Useful Tools workflow **#48380660904** (run 898) passed on final PR head `6a71fbe923e456d112f1f9d568b26e21a03b1e46`: all data regressions, syntax checks and Workload Manager, Topical Navigator and Study Timer browser acceptance suites passed.
+- The failed earlier run #897 was traced to a redundant /31 browser assertion that expected only two results even though the UI correctly displays all mapped variants for the selected year/session. Removed that duplicate variant-only assertion; the combined /31+/33 test remains and now passes.
+
+### Completed source audit and working-branch mapping — 9702/34/O/N/18
+- Exact Cambridge QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_qp_34.pdf`; cover confirms Physics 9702/34, Paper 3 Advanced Practical Skills 2, October/November 2018, two hours, two tasks, 40 marks, 11 printed pages plus one blank page.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_ms_34.pdf`; cover confirms 9702/34, O/N 2018, Published, maximum 40, eight printed pages. Both Q1/Q2 marking entries and final evaluation parts were checked.
+- Q1: electrical circuit with groups of parallel resistors; collect six n/t sets, calculate 1/n, graph t against 1/n, determine gradient/intercept and derive constants.
+- Q2: sphere rolling along tracks of different widths; measure sphere/track geometry and travel time, estimate percentage uncertainty, calculate speed, compare the suggested relationship and describe limitations/improvements.
+- Added both tasks using the established P3 practical-skill taxonomy: Q1 `1.1–1.4, 2.1–2.3, 3.1`; Q2 `1.1–1.4, 2.2, 3.2–3.4` (prefix `9702-p3-`). Regression asserts both task numbers, ordered skill arrays, topic-level mapping and exact QP URL. Browser acceptance now checks all six tasks across /31, /33 and /34 and all three exact direct QP URLs.
+- No question wording, diagrams, answers or mark-scheme content is stored.
+
+### Working totals and validation status
+- Working branch `topical/2018-physics-p3-v3`: **4,421 references** (Physics **2,793**, Maths **1,069**, CS **559**). 2018 progress: **23/39** (Maths 14/14, Physics 9/25).
+- PR #203 is open: https://github.com/jalal2431/StudyHub/pull/203. Full Useful Tools workflow **#48381315095** is running on final head `858544b46170fcae1a3a96d67f5ed070daef26a7`. All data regressions and Workload Manager syntax checks have passed; Playwright installation is still in progress, so the three browser suites and final job conclusion remain pending. Do not merge until all checks pass.
+
+### Resume point
+- Active branch: `topical/2018-physics-p3-v3`, based on merged main commit `05dcb246e409cea58663681785964e265aa8d8c5`.
+- Next component after /34 is **9702/35/O/N/18**, Physics P3. Verify the exact Cambridge QP/MS pair, cover identity and two-task endpoint before mapping.
+- Scope remains Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only. Keep exact variant suffixes and continue year-by-year to 2015.
 
 > This document is the authoritative continuation checkpoint for the **Useful Tools** project. It incorporates the user's supplied “Useful Tools — complete development plan” and the accompanying agreement to develop the tools in sequence, publish each completed milestone to `main`, and keep this progress document updated. It supersedes the mistaken CS-focused direction in the previous continuation.
 
