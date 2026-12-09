@@ -4,7 +4,7 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `74b9fc051fc77dfd112247eac3011690b04c834b`
+**Current main code checkpoint:** `c6ba6e8ef60eb844b92d76f20c603c11febb8815`
 
 > This document is the authoritative continuation checkpoint for the **Useful Tools** project. It incorporates the user's supplied “Useful Tools — complete development plan” and the accompanying agreement to develop the tools in sequence, publish each completed milestone to `main`, and keep this progress document updated. It supersedes the mistaken CS-focused direction in the previous continuation.
 
@@ -1634,6 +1634,27 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 
 
 
+
+
+## 78. Current checkpoint — 9 December 2026, PR #183 merged; fifth 2018 Maths component mapped
+
+### PR #183 merged — 9709/12/M/J/18
+- PR #183 added all eleven questions from 9709/12/M/J/18. Q5's three-dimensional vectors are explicitly marked legacy/off-syllabus.
+- Full Useful Tools workflow **#48324251656** (run 852) passed all data regressions, syntax checks and all three browser acceptance suites.
+- PR #183 was squash-merged into `main` as `c6ba6e8ef60eb844b92d76f20c603c11febb8815`.
+
+### Completed mapping — 9709/13/M/J/18
+- Exact Cambridge QP/MS pair verified. QP cover identifies Mathematics 9709/13, Paper 1 Pure Mathematics 1, May/June 2018, 75 marks, 20 printed pages; all 11 questions Q1–Q11 inspected. Matching MS cover identifies 9709/13, May/June 2018, maximum 75, Published, 17 printed pages.
+- QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s18_qp_13.pdf`; MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s18_ms_13.pdf`.
+- Mapped Q1 [1.1], Q2 [1.6], Q3 [1.6], Q4 [1.8], Q5 [1.4], Q6 [1.3], Q7 [1.5], Q8 [1.7], Q9 legacy/off-syllabus 3D vectors, Q10 [1.1,1.2], Q11 [1.7,1.8].
+- Q9 is deliberately not forced into a current topic because the 2026–2027 P1 tree has no 3D vector topic.
+- Added exact-source, continuous Q1–Q11, exact ordered topic-array and legacy-reason regression assertions. Browser acceptance checks all 32 M/J 2018 P1 questions across /11, /12 and /13 and all three direct QP links.
+- Working-branch totals: **4,199 references** (Physics **2,646**, Maths **994**, CS **559**). 2018 progress: **5/39 mapped** (Maths 5/14; Physics 0/25). 2019 remains complete.
+
+### Current branch / validation
+- Active branch: `topical/2018-maths-mj-p1-v13`. PR #184 is to be opened for 9709/13/M/J/18; require the full Useful Tools workflow, including all three browser suites, before merging.
+- Next component: continue 2018 M/J Maths P4 variants /41–/43 after closing M/J P1 /13.
+- Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
 
 ## 77. Current checkpoint — 9 December 2026, PR #182 merged; fourth 2018 Maths component mapped
 
