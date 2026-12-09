@@ -2462,6 +2462,12 @@ addTopics("physics","p3","9702","19","s","35","https://pastpapers.papacambridge.
  {question:2,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]}
 ]);
 
+// 2019 October/November Physics P3 variant 31 — two practical tasks using the established P3 skills taxonomy.
+addTopics("physics","p3","9702","19","w","31","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w19_qp_31.pdf",[
+ {question:1,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"]},
+ {question:2,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]}
+]);
+
 
 /* 2021 February/March Pakistan-first AS batch: all five catalogue-listed variants. */
 addTopics("maths","p1","9709","21","m","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m21_qp_12.pdf",[

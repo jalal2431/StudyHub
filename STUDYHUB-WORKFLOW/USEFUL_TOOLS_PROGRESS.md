@@ -4,7 +4,7 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `0916d1d1bb3300531b04126302004f67a79de1e9`
+**Current main code checkpoint:** `f165f2d35c1f769cb5b51322566b356d515018a1`
 
 > This document is the authoritative continuation checkpoint for the **Useful Tools** project. It incorporates the user's supplied “Useful Tools — complete development plan” and the accompanying agreement to develop the tools in sequence, publish each completed milestone to `main`, and keep this progress document updated. It supersedes the mistaken CS-focused direction in the previous continuation.
 
@@ -1624,6 +1624,34 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 
 
 
+
+
+## 68. Current checkpoint — 9 December 2026, PR #173 merged; twenty-first 2019 Physics component
+
+### PR #173 merged
+- PR #173 (9702/35/M/J/19) passed full Useful Tools workflow **#48194496569** (run 830): all data regressions, syntax checks, and Workload Manager, Topical Navigator and Study Timer browser acceptance suites passed.
+- PR #173 was squash-merged into `main` as `f165f2d35c1f769cb5b51322566b356d515018a1`. PR #172 (/34 M/J) was already merged in `0916d1d1bb3300531b04126302004f67a79de1e9`.
+
+### Completed source audit and mapping — 9702/31/O/N/19
+- Exact Cambridge QP identity verified: Physics 9702/31, Paper 3 Advanced Practical Skills 1, October/November 2019; two practical questions, 40 marks, 12 printed pages.
+- Matching published MS verified: Physics 9702/31, October/November 2019, maximum 40, Published, seven printed pages.
+- Direct QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w19_qp_31.pdf`; direct MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w19_ms_31.pdf`.
+- Readable QP/MS independently inspected at Dynamic Papers. Q1 is a resistor/wire circuit investigation: repeated resistance and distance readings, table and graph, gradient/intercept and constants. Q2 investigates two pendulums: lengths, phase matching, uncertainty, relationship testing, period and free-fall acceleration, limitations and improvements.
+- Added both Q1–Q2 task references using the existing Paper 3 practical-skills taxonomy (measurement, repeated readings, tabulation, graphing, uncertainty, evaluation, limitations and improvements). No question wording, diagrams or mark-scheme content is stored.
+- Added exact-source, sequential Q1–Q2 and exact skill-array data assertions; browser acceptance checks both tasks and the exact direct QP link.
+
+### Current totals and 2019 Physics progress
+- 2019 Physics inventory remains 25 independently reconciled AS components.
+- **21 of 25 mapped; 4 remain.** All 2019 P1/P2 variants are complete. Paper 3 mapped: F/M /33; M/J /31–/35; O/N /31.
+- Working branch totals after /31 O/N addition: **4,141 references** (Physics **2,638**, Maths **944**, CS **559**).
+
+### Validation / merge status
+- Active branch: `topical/2019-on-p3`. The /31 change is committed to this branch; open/update its PR and require the complete Useful Tools workflow before merging.
+- Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
+
+### Resume point
+- Next components: **9702/33/O/N/19, /34/O/N/19, /35/O/N/19 and /36/O/N/19**. Verify each exact QP/MS pair, paper identity and two-task endpoint independently before mapping.
+- After completing all 25 2019 Physics components, reconcile the year-level audit and begin 2018. Preserve exact variant/session suffixes and the AS-only P1/P2/P3 scope.
 
 ## 67. Current checkpoint — 9 December 2026, PR #172 merged; twentieth 2019 Physics component
 
