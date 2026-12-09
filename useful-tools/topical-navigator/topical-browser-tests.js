@@ -1207,6 +1207,17 @@ await page.selectOption("#tn-subject","cs");
   const fm26PhysicsP3Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9702/33/F/M/26 Q1",exact:true})});
   check(await fm26PhysicsP3Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_m26_qp_33.pdf","Physics P3 F/M 2026 /33 opens its exact QP");
 
+
+  await page.selectOption("#tn-subject","maths");
+  await page.selectOption("#tn-paper","p1");
+  await page.selectOption("#tn-year","18");
+  await page.selectOption("#tn-session","m");
+  await page.selectOption("#tn-chapter","all");
+  const fm18MathsP1Text=await page.locator("#tn-question-results").textContent();
+  check(await page.locator(".tn-result").count()===11&&["9709/12/F/M/18 Q1","9709/12/F/M/18 Q11","9709/12/F/M/18 Q7"].every(code=>fm18MathsP1Text.includes(code)),"Maths P1 F/M 2018 /12 exposes all eleven questions including the legacy-vector item");
+  const fm18MathsP1Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9709/12/F/M/18 Q1",exact:true})});
+  check(await fm18MathsP1Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m18_qp_12.pdf","Maths P1 F/M 2018 /12 opens its exact direct QP");
+
   await page.click("#tn-reset");
   check(await page.locator("#tn-subject").inputValue()==="maths"&&await page.locator("#tn-paper").inputValue()==="p1"&&await page.locator("#tn-component").count()===0&&await page.locator("#tn-question-type").count()===0,"reset restores defaults and no redundant filters are rendered");
   check(errors.length===0,"no navigator runtime errors: "+errors.join("; "));
