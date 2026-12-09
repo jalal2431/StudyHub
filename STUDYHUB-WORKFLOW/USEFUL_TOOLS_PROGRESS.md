@@ -4,7 +4,29 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `76b877d063f11141691964d684c94f7ff021f6e7`
+**Current main code checkpoint:** `5aeb7c50d6ebce8ff577cf55f4517c236c623fd9`
+
+## 70. Current checkpoint — 10 December 2026, PR #208 merged; M/J Physics P2 /22 mapped
+
+### PR #208 merged — M/J Physics P1 /11–/13 and P2 /21
+- PR #208 added all 40 MCQs for each of 9702/11, /12 and /13 M/J 2018 plus seven structured questions for 9702/21/M/J/18; squash-merged into `main` as `5aeb7c50d6ebce8ff577cf55f4517c236c623fd9`.
+- Initial Topical Navigator browser failure occurred because the M/J P1 filter displays all three variants together (120 MCQs), not 40 per variant. Replaced three separate checks with one combined 120-result check and restored the /21-specific check.
+- Full Useful Tools workflow **#48402041259**, on exact corrected PR head `8cd20c18fa9eded0914896eca7e500edcf6b095e`, passed all 19 steps including all three browser suites and cleanup.
+
+### M/J 2018 Physics P2 /22 — clean branch mapping
+- Exact QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_qp_22.pdf`; cover confirms Paper 2 AS Level Structured Questions, May/June 2018, 1h15, seven questions, 60 marks, 14 printed pages plus two blank pages.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_ms_22.pdf`; Published, maximum 60, 11 printed pages, all seven question sections checked.
+- Chapter mapping Q1 `[1]`, Q2 `[1,3,5]`, Q3 `[2,3,4,7]`, Q4 `[7,8]`, Q5 `[4,5]`, Q6 `[9,10]`, Q7 `[11]`. Regression verifies all seven questions, ordered chapter arrays, chapter-level mapping and exact QP URL. Browser acceptance checks fourteen questions across /21 and /22 and both exact direct QP links.
+- No question wording, diagrams, answers or mark-scheme content is stored.
+
+### Working totals and validation status
+- Active branch `topical/2018-physics-mj-p2-v3`: **4,607 references** (Physics **2,979**, Maths **1,069**, CS **559**). 2018 progress: **33/39** (Maths 14/14, Physics 19/25).
+- /22 has been recreated cleanly on top of PR #208 merge commit `5aeb7c50d6ebce8ff577cf55f4517c236c623fd9`. It is not yet in a PR. Open a PR and run the full workflow on its exact head; merge only after all data, syntax and all three browser suites pass.
+
+### Resume point
+- Active branch: `topical/2018-physics-mj-p2-v3`, based on merged main commit `5aeb7c50d6ebce8ff577cf55f4517c236c623fd9`.
+- Next component: **9702/23/M/J/18**, Physics P2. Verify exact Cambridge QP/MS and endpoint before mapping.
+- Scope remains Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only; continue year/component-by-component toward 2015.
 
 ## 69. Current checkpoint — 10 December 2026, PR #207 merged; M/J Physics P1 /11–/13 and P2 /21 mapped
 
