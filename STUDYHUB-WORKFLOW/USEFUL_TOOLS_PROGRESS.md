@@ -1645,6 +1645,24 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 
 
 
+
+## 88. Current checkpoint — 9 December 2026, twelfth 2018 component mapped
+
+### Completed — 9709/41/O/N/18
+- Exact Cambridge QP/MS pair verified. QP cover identifies Mathematics 9709/41, Paper 4 Mechanics 1, October/November 2018, 50 marks, 12 printed pages; seven questions Q1–Q7 inspected. Matching MS is Published, maximum 50, 11 printed pages.
+- Direct QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w18_qp_41.pdf`; direct MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w18_ms_41.pdf`.
+- Added all seven question references on `topical/2018-maths-p4-v1` using existing Mechanics taxonomy. Topic arrays: Q1 [4.2,4.4]; Q2 [4.4,4.5]; Q3 [4.5]; Q4 [4.1,4.2,4.4]; Q5 [4.1]; Q6 [4.1,4.2,4.4]; Q7 [4.2].
+- Added exact-source, continuous Q1–Q7, exact topic-array regressions and browser acceptance for all seven questions plus the exact QP link.
+- Working-branch totals: **4,260 references** (Physics **2,646**, Maths **1,055**, CS **559**). 2018 progress: **12/39** (Maths 12/14, Physics 0/25).
+
+### Validation / merge status
+- The /41 mapping is committed on `topical/2018-maths-p4-v1` and is not yet PR-tested. Run full Useful Tools CI, including all browser suites, before opening/merging.
+- The Useful Tools workflow is pinned to `ubuntu-24.04` following the Playwright dependency installation failure on the moving `ubuntu-latest` image; run #870 passed with the pin.
+- Tracker: `question-vault/2019-2015-as-topical-expansion-tracker.md`.
+
+### Resume point
+- Next component: **9709/42/O/N/18**, Maths Mechanics Paper 4 variant 2. Verify exact QP/MS pair and all seven questions before mapping. Then complete O/N /43 and proceed to remaining 2018 Physics P1/P2/P3 variants.
+
 ## 87. Current checkpoint — 9 December 2026, PR #191 merged; eleventh 2018 Maths component mapped
 
 ### PR #191 merged — 9709/13/O/N/18

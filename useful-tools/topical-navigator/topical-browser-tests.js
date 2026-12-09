@@ -1241,6 +1241,18 @@ await page.selectOption("#tn-subject","cs");
      const mj18MathsP4V43Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9709/43/M/J/18 Q1",exact:true})});
      check(await mj18MathsP4V43Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s18_qp_43.pdf","Maths Mechanics M/J 2018 /43 opens its exact direct QP");
 
+   // 2018 O/N Maths Mechanics: variant /41 is the first mapped O/N P4 component.
+   await page.selectOption("#tn-subject","maths");
+   await page.selectOption("#tn-paper","p4");
+   await page.selectOption("#tn-year","18");
+   await page.selectOption("#tn-session","w");
+   await page.selectOption("#tn-chapter","all");
+   const on18MathsP4Text=await page.locator("#tn-question-results").textContent();
+   const on18MathsP4Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+   check(await page.locator(".tn-result").count()===7&&["9709/41/O/N/18 Q1","9709/41/O/N/18 Q7"].every(code=>on18MathsP4Text.includes(code)),"Maths Mechanics O/N 2018 /41 exposes all seven questions");
+   check(on18MathsP4Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w18_qp_41.pdf"),"Maths Mechanics O/N 2018 /41 opens its exact direct QP");
+
+
 
 
   await page.selectOption("#tn-subject","maths");

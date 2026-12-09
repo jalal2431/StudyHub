@@ -5,7 +5,7 @@
 **Start date:** 9 December 2026 (PKT)  
 **Scope:** Cambridge 9709 Mathematics P1/P4 and 9702 Physics P1/P2/P3 only  
 **Target years:** 2019, 2018, 2017, 2016, 2015, descending  
-**Current status:** 2019 complete (14 Maths + 25 Physics AS components mapped); 2018 inventory independently reconciled (14 Maths + 25 Physics expected AS components; 39 catalogue keys present); 11 of 39 mapped (Maths 11/14, Physics 0/25)
+**Current status:** 2019 complete (14 Maths + 25 Physics AS components mapped); 2018 inventory independently reconciled (14 Maths + 25 Physics expected AS components; 39 catalogue keys present); 12 of 39 mapped (Maths 12/14, Physics 0/25)
 
 ## Operating rules
 
@@ -719,6 +719,15 @@ Conclusion: the seven mapped components are the complete Paper 1 component inven
 - Question-by-question topic classification: Q1 binomial expansion [1.6]; Q2 increasing/decreasing functions [1.7]; Q3 circular measure and sector/segment geometry [1.4]; Q4 straight-line geometry and distance [1.3]; Q5 arithmetic progression [1.6]; Q6 three-dimensional vectors [legacy/off-syllabus]; Q7 trigonometric identity/equation [1.5]; Q8 integration of a gradient and stationary point [1.7,1.8]; Q9 quadratic discriminant and line/curve tangency [1.1,1.3]; Q10 volume of revolution and normal to a curve [1.7,1.8]; Q11 completing the square, inverse and composite functions [1.1,1.2].
 - Q6 is explicitly legacy because the current 2026–2027 9709 P1 taxonomy contains no 3D vector topic. Q10's volume of revolution is current P1 integration content (1.8), and its normal is differentiation (1.7), per the official 2026–2027 syllabus.
 - Regression coverage asserts Q1–Q11 sequence, exact ordered topic arrays, exact direct QP URL and Q6 legacy reason. Browser acceptance verifies all 33 O/N 2018 P1 questions across /11, /12 and /13 and the exact /13 QP link.
+- No question wording, diagrams or mark-scheme content is stored.
+
+
+### Twelfth completed 2018 component — 9709/41/O/N/18
+
+- QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w18_qp_41.pdf`; Cambridge cover confirms Mathematics 9709/41, Paper 4 Mechanics 1, October/November 2018, 50 marks, 12 printed pages; all seven questions Q1–Q7 inspected.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w18_ms_41.pdf`; cover confirms 9709/41, October/November 2018, maximum 50, Published, 11 printed pages.
+- Topic assignments: Q1 constant acceleration + Newton's second law [4.2,4.4]; Q2 power, resistance, inclined track and force balance [4.4,4.5]; Q3 work-energy [4.5]; Q4 connected particles, pulley, tension and acceleration [4.1,4.2,4.4]; Q5 coplanar resultants and resolving forces [4.1]; Q6 rough inclined plane, friction and constant acceleration [4.1,4.2,4.4]; Q7 variable acceleration, velocity and displacement [4.2].
+- Regression checks assert all seven tasks, sequential numbering, exact ordered Mechanics topic arrays and exact QP URL. Browser acceptance verifies the seven /41 tasks and direct QP link.
 - No question wording, diagrams or mark-scheme content is stored.
 
 ## Next execution order
