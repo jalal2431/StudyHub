@@ -1621,6 +1621,24 @@ This is the newest continuation checkpoint. It supersedes earlier active-task no
 
 
 
+
+## 64. Current checkpoint — 9 December 2026, PR #171 merged; M/J P3 /31–/33 complete
+
+### PR #171 merged
+- PR #171 (9702/33/M/J/19) passed full Useful Tools workflow **#48193094329** (run 826): all data regressions, syntax checks, and Workload Manager, Topical Navigator and Study Timer browser acceptance suites passed.
+- PR #171 was squash-merged into `main` as `bd778f4f1fed08c8ecc5020a0159f705b5ccd3dd`.
+
+### Current mapped inventory
+- All 2019 AS Physics P1 and P2 variants are complete.
+- M/J P3 now has /31, /32 and /33 mapped (two practical tasks each); F/M P3 /33 is also complete.
+- Current main totals: **4,135 references** (Physics **2,632**, Maths **944**, CS **559**). 2019 Physics progress: **18 of 25 components mapped; 7 remain**.
+
+### Next execution branch
+- Created `topical/2019-mj-p3-34-35` from latest main.
+- Next component: **9702/34/M/J/19**, Paper 3 Advanced Practical Skills. Verify exact QP/MS pair and two task endpoints before mapping.
+- Then complete M/J P3 /35 and O/N P3 /31 and /33–/36.
+- Keep the tracker and handover updated with every completed component and CI result.
+
 ## 63. Current checkpoint — 9 December 2026, PR #170 merged; eighteenth 2019 Physics component
 
 ### PR #170 merged
