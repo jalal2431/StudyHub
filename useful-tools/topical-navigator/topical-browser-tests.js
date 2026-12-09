@@ -1262,9 +1262,12 @@ await page.selectOption("#tn-subject","cs");
    await page.selectOption("#tn-session","w");
    await page.selectOption("#tn-chapter","all");
    const on18MathsP1Text=await page.locator("#tn-question-results").textContent();
-   check(await page.locator(".tn-result").count()===22&&["9709/11/O/N/18 Q1","9709/11/O/N/18 Q8","9709/11/O/N/18 Q11","9709/12/O/N/18 Q1","9709/12/O/N/18 Q7","9709/12/O/N/18 Q11"].every(code=>on18MathsP1Text.includes(code)),"Maths P1 O/N 2018 exposes all 22 questions across /11 and /12, including both legacy-vector items");
+   check(await page.locator(".tn-result").count()===33&&["9709/11/O/N/18 Q1","9709/11/O/N/18 Q8","9709/11/O/N/18 Q11","9709/12/O/N/18 Q1","9709/12/O/N/18 Q7","9709/12/O/N/18 Q11","9709/13/O/N/18 Q1","9709/13/O/N/18 Q6","9709/13/O/N/18 Q11"].every(code=>on18MathsP1Text.includes(code)),"Maths P1 O/N 2018 exposes all 33 questions across /11, /12 and /13, including all three legacy-vector items");
    const on18MathsP1Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9709/11/O/N/18 Q1",exact:true})});
    check(await on18MathsP1Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w18_qp_11.pdf","Maths P1 O/N 2018 /11 opens its exact direct QP");
+    const on18MathsP1V13Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9709/13/O/N/18 Q1",exact:true})});
+    check(await on18MathsP1V13Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w18_qp_13.pdf","Maths P1 O/N 2018 /13 opens its exact direct QP");
+
     const on18MathsP1V12Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9709/12/O/N/18 Q1",exact:true})});
     check(await on18MathsP1V12Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w18_qp_12.pdf","Maths P1 O/N 2018 /12 opens its exact direct QP");
 

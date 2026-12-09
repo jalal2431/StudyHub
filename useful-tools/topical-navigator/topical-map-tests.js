@@ -56,7 +56,7 @@ for(const rec of map){
  }
 }
 assert.deepEqual(missingPapers,[],"all mapped paper variants exist in the paper catalogue: "+missingPapers.join(", "));
-assert.equal(map.length,4242,"question map includes 2018 F/M Maths P1 /12 and P4 /42, M/J P1 /11–/13 and P4 /41–/43, O/N P1 /11–/12, plus completed 2019 Maths P1/P4 and Physics P1/P2/P3 coverage");
+assert.equal(map.length,4253,"question map includes 2018 F/M Maths P1 /12 and P4 /42, M/J P1 /11–/13 and P4 /41–/43, O/N P1 /11–/13, plus completed 2019 Maths P1/P4 and Physics P1/P2/P3 coverage");
 /* Current-syllabus AS Computer Science: all catalogue-listed 9618 P1/P2 variants from 2021–2026. */
 const currentCSAS=map.filter(r=>r.subject==="cs"&&r.code==="9618"&&["p1","p2"].includes(r.paperId)&&Number(r.year)>=21&&Number(r.year)<=26);
 const currentCSComponents=new Set(currentCSAS.map(r=>[r.year,r.session,r.component].join("/")));
@@ -119,6 +119,19 @@ assert.ok(mathsON18P1V12.filter(r=>r.question!=="7").every(r=>r.mappingLevel==="
 
 
 
+
+/* 2018 O/N Maths P1 /13: exact QP source, complete Q1–Q11 sequence and legacy-vector handling. */
+const mathsON18P1V13=map.filter(r=>r.subject==="maths"&&r.code==="9709"&&r.paperId==="p1"&&r.year==="18"&&r.session==="w"&&r.component==="13").sort((a,b)=>Number(a.question)-Number(b.question));
+assert.equal(mathsON18P1V13.length,11,"9709/13/O/N/18 has all eleven questions mapped");
+assert.deepEqual(mathsON18P1V13.map(r=>Number(r.question)),Array.from({length:11},(_,i)=>i+1),"9709/13/O/N/18 question numbering is continuous Q1–Q11");
+assert.deepEqual(mathsON18P1V13.map(r=>r.topicIds),[["9709-p1-1.6"],["9709-p1-1.7"],["9709-p1-1.4"],["9709-p1-1.3"],["9709-p1-1.6"],[],["9709-p1-1.5"],["9709-p1-1.7","9709-p1-1.8"],["9709-p1-1.1","9709-p1-1.3"],["9709-p1-1.7","9709-p1-1.8"],["9709-p1-1.1","9709-p1-1.2"]],"9709/13/O/N/18 topic assignments match the reviewed question content");
+assert.ok(mathsON18P1V13.every(r=>r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w18_qp_13.pdf"),"9709/13/O/N/18 uses the exact catalogue QP URL");
+const mathsON18P1V13Legacy=mathsON18P1V13.find(r=>r.question==="6");
+assert.ok(mathsON18P1V13Legacy&&mathsON18P1V13Legacy.mappingLevel==="legacy"&&mathsON18P1V13Legacy.legacyReason,"9709/13/O/N/18 Q6 three-dimensional vectors are explicitly retained as legacy/off-syllabus");
+assert.ok(mathsON18P1V13.filter(r=>r.question!=="6").every(r=>r.mappingLevel==="topic"&&r.topicIds.length>0),"all current-syllabus 9709/13/O/N/18 questions have topic-level mappings");
+
+/* 2018 O/N Maths P1 component set: /11, /12 and /13 each have eleven questions. */
+assert.equal(map.filter(r=>r.subject==="maths"&&r.paperId==="p1"&&r.code==="9709"&&r.year==="18"&&r.session==="w").length,33,"2018 O/N Maths P1 has all 33 questions across /11, /12 and /13");
 
 /* 2018 F/M Maths P4 /42: exact QP source, complete seven-question endpoint and topic assignments. */
 const mathsFM18P4V42=map.filter(r=>r.subject==="maths"&&r.code==="9709"&&r.paperId==="p4"&&r.year==="18"&&r.session==="m"&&r.component==="42").sort((a,b)=>Number(a.question)-Number(b.question));
@@ -328,7 +341,7 @@ assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p3").every(r=>r.mapp
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"Maths P1 topic-level mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"CS P1 topic-level mappings are present");
 const countsBySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
-assert.deepEqual(countsBySubject,{physics:2646,maths:1037,cs:559},"subject totals include 2018 F/M Maths P1 /12 and P4 /42, M/J P1 /11–/13 and P4 /41–/43, O/N P1 /11–/12, plus completed 2019 Maths P1/P4 and Physics P1/P2/P3 coverage");
+assert.deepEqual(countsBySubject,{physics:2646,maths:1048,cs:559},"subject totals include 2018 F/M Maths P1 /12 and P4 /42, M/J P1 /11–/13 and P4 /41–/43, O/N P1 /11–/13, plus completed 2019 Maths P1/P4 and Physics P1/P2/P3 coverage");
 assert.ok(map.some(r=>r.subject==="maths"&&r.year==="23"&&r.component==="12"),"Maths 2023 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.year==="23"&&r.component==="12"),"CS 2023 Paper 12 topic mappings are present");
 const mj22Counts={"11":6,"12":9,"13":8,"21":8,"22":8,"23":9};
@@ -1206,7 +1219,7 @@ for(const [session,component,count] of physicsP2_2024){
 const physicsP2_2024_all=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="24"&&["s","w"].includes(r.session)&&["21","22","23"].includes(r.component));
 assert.equal(physicsP2_2024_all.length,40,"all six M/J and O/N 2024 Physics P2 variants have 40 mapped questions");
 
-assert.equal(bySubject.maths,1037,"Maths map total includes 2018 F/M P1 /12 and P4 /42, M/J P1 /11–/13 and P4 /41–/43, O/N P1 /11–/12, seven 2019 P1 components, seven 2019 P4 components and February/March 2026 additions");
+assert.equal(bySubject.maths,1048,"Maths map total includes 2018 F/M P1 /12 and P4 /42, M/J P1 /11–/13 and P4 /41–/43, O/N P1 /11–/13, seven 2019 P1 components, seven 2019 P4 components and February/March 2026 additions");
 for(const [component,count] of [["41",8],["42",7],["43",7]]){
  const rows=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.year==="24"&&r.session==="w"&&r.component===component);
  assert.equal(rows.length,count,"9709/"+component+"/O/N/24 has every numbered question mapped");
