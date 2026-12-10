@@ -4,7 +4,7 @@
 >
 > **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Latest merge:** `9ec4e64efd1b17d1f0f8988c1c10583c62d5d1f5` (PR #223) · **Working branch:** `topical/2017-9709-p4-s17-43-v1`.
 >
-> **Topical-bank status:** 2019 complete; 2018 complete (39/39); 2017 inventory verified (39/39 expected). 2017 mapping is **9/39**: Maths 9/14, Physics 0/25. Mapped components: 9709/12/F/M/17, 9709/42/F/M/17, 9709/11/M/J/17, 9709/12/M/J/17, 9709/13/M/J/17, 9709/41/M/J/17, 9709/42/M/J/17 and 9709/43/M/J/17 on the current working branch.
+> **Topical-bank status:** 2019 complete; 2018 complete (39/39); 2017 inventory verified (39/39 expected). 2017 mapping is **8/39**: Maths 8/14, Physics 0/25. Mapped components: 9709/12/F/M/17, 9709/42/F/M/17, 9709/11/M/J/17, 9709/12/M/J/17, 9709/13/M/J/17, 9709/41/M/J/17, 9709/42/M/J/17 and 9709/43/M/J/17 on the current working branch.
 >
 > **Latest merge:** PR #223 added all six questions from 9709/42/M/J/17 and merged as `9ec4e64efd1b17d1f0f8988c1c10583c62d5d1f5`. Workflow #48662099252 passed the full suite after updating the M/J 2017 P4 filter to include both /41 and /42 (13 questions).
 >
