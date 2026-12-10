@@ -1,11 +1,11 @@
 # AS topical question-bank expansion — 2019 to 2015
 
-**Current working branch:** `topical/2018-physics-mj-p3-33`  
+**Current working branch:** `topical/2018-physics-mj-p3-34`  
 **Base branch:** `main`  
 **Start date:** 9 December 2026 (PKT)  
 **Scope:** Cambridge 9709 Mathematics P1/P4 and 9702 Physics P1/P2/P3 only  
 **Target years:** 2019, 2018, 2017, 2016, 2015, descending  
-**Current status:** 2019 complete (14 Maths + 25 Physics AS components mapped); 2018 inventory independently reconciled (14 Maths + 25 Physics expected AS components; 39 catalogue keys present); 37 of 39 mapped (Maths 14/14, Physics 23/25)
+**Current status:** 2019 complete (14 Maths + 25 Physics AS components mapped); 2018 inventory independently reconciled (14 Maths + 25 Physics expected AS components; 39 catalogue keys present); 38 of 39 mapped (Maths 14/14, Physics 24/25)
 
 ## Operating rules
 
@@ -916,6 +916,15 @@ Conclusion: the seven mapped components are the complete Paper 1 component inven
 - Both tasks mapped with the established P3 skills: Q1 `1.1–1.4, 2.1–2.3, 3.1`; Q2 `1.1–1.4, 2.2, 3.2–3.4` (prefix `9702-p3-`). Regression verifies both tasks, ordered skill arrays, topic-level mapping and exact QP URL. Browser acceptance verifies all six M/J P3 tasks across /31, /32 and /33 and all three exact QP links.
 - Working-branch totals: **4,620 references** (Physics **2,992**, Maths **1,069**, CS **559**). 2018 progress: **37/39** (Maths 14/14, Physics 23/25).
 - No question wording, diagrams, answers or mark-scheme content is stored. /33 awaits full CI and its PR.
+
+### Thirty-eighth mapped 2018 component — 9702/34/M/J/18 (active branch)
+
+- Exact QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_qp_34.pdf`; cover confirms Paper 3 Advanced Practical Skills 2, May/June 2018, two hours, two tasks, 40 marks, 11 printed pages plus one blank.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_ms_34.pdf`; Published, maximum 40, seven printed pages; both tasks and final evaluation parts checked.
+- Q1: parallel-component electrical circuit; six n/V sets, graph 1/V against n, gradient/intercept constants. Q2: floating plastic bottle oscillations in water; mass/period readings, uncertainty, test M=kT², calculate bottle cross-sectional area and water density, evaluate procedure.
+- Both tasks mapped with the established P3 skills: Q1 `1.1–1.4, 2.1–2.3, 3.1`; Q2 `1.1–1.4, 2.2, 3.2–3.4` (prefix `9702-p3-`). Regression verifies both tasks, ordered skill arrays, topic-level mapping and exact QP URL. Browser acceptance checks all eight M/J P3 tasks across /31–/34 and all four exact QP links.
+- Working-branch totals: **4,622 references** (Physics **2,994**, Maths **1,069**, CS **559**). 2018 progress: **38/39** (Maths 14/14, Physics 24/25).
+- No question wording, diagrams, answers or mark-scheme content is stored. /34 awaits full CI and its PR.
 
 ## Next execution order
 
