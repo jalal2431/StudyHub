@@ -1,11 +1,11 @@
 # AS topical question-bank expansion — 2019 to 2015
 
-**Current working branch:** `topical/2018-physics-mj-p3-35`  
+**Current working branch:** `topical/2017-inventory-audit`  
 **Base branch:** `main`  
 **Start date:** 9 December 2026 (PKT)  
 **Scope:** Cambridge 9709 Mathematics P1/P4 and 9702 Physics P1/P2/P3 only  
 **Target years:** 2019, 2018, 2017, 2016, 2015, descending  
-**Current status:** 2019 complete (14 Maths + 25 Physics AS components mapped); 2018 inventory independently reconciled (14 Maths + 25 Physics expected AS components; 39 catalogue keys present); 39 of 39 mapped (Maths 14/14, Physics 25/25)
+**Current status:** 2019 complete (14 Maths + 25 Physics AS components mapped); 2018 complete (39/39 mapped: Maths 14/14, Physics 25/25); 2017 inventory reconciliation now starting.
 
 ## Operating rules
 
@@ -938,7 +938,7 @@ Conclusion: the seven mapped components are the complete Paper 1 component inven
 ## Next execution order
 
 1. **2019 is complete:** 14 Maths P1/P4 components and all 25 independently reconciled Physics AS P1/P2/P3 components are mapped and endpoint-tested.
-2. **2018 is complete:** all 39 catalogue-listed AS components are mapped and validated (Maths 14/14, Physics 25/25), including every expected variant for P1/P2/P3 and P1/P4 within scope. No 2018 component remains pending. Begin the 2017 inventory reconciliation next.
+2. **2018 is complete:** all 39 expected AS components are mapped and validated (Maths 14/14, Physics 25/25), including every expected variant for P1/P2/P3 and P1/P4 within scope. No 2018 component remains pending. The 2017 inventory reconciliation is now the active task.
 3. Map 2017 year-by-year, subject-by-subject and component-by-component; verify every exact QP/MS pair and final question/task endpoint.
 4. Run catalogue-to-map, source and endpoint regressions; mark 2018 complete only when all 39 expected components are verified and mapped.
 5. Repeat for 2017 and 2016.
