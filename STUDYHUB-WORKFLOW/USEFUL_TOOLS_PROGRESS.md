@@ -1,10 +1,34 @@
 # StudyHub — Governing Development Plan & Live Progress
 
-**Last updated:** 9 December 2026 (PKT)  
+**Last updated:** 11 December 2026 (PKT)  
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `2d9150d21ee3189ed01051b17300495718223065`
+**Current main code checkpoint:** `988877d4c62db4bc136aa5667ce8fdfc3b2114db`
+
+## 78. Current checkpoint — 11 December 2026, 2017 inventory reconciled
+
+### Main-branch checkpoint and 2018 completion
+- The latest main commit is 988877d4c62db4bc136aa5667ce8fdfc3b2114db, adding both practical tasks for 9702/35/M/J/18 and marking the 2018 inventory complete.
+- The full Useful Tools workflow #48606655441 completed successfully on that exact main commit.
+- The prior M/J /35 working branch and all six changed files are byte-for-byte identical to main; no duplicate PR is required. Main remains at **4,624 references** (Physics **2,996**, Maths **1,069**, CS **559**).
+
+### 2017 independent inventory audit — complete
+- Scope: 9709 Mathematics P1/P4 and 9702 Physics P1/P2/P3 only.
+- Independently checked the F/M, M/J and O/N 2017 component-grade-threshold tables for both syllabuses. Expected sets:
+  - Maths F/M: /12 and /42; M/J and O/N: /11–/13 and /41–/43.
+  - Physics F/M: /12, /22 and /33; M/J: /11–/13, /21–/23 and /31–/35; O/N: /11–/13, /21–/23 and /31, /33, /34, /35 and /36.
+- Total expected inventory: **39 components** (Maths **14**, Physics **25**). All six subject/session sets match the existing catalogue manifests exactly. Every in-scope record uses the expected syllabus code, PapaCambridge provider and matching direct QP/MS filename pattern.
+- Added a catalogue regression for all 39 keys, including exact set membership and QP/MS filename correspondence. No catalogue records or topical question references were added because the manifest was already complete.
+- Grade-threshold sources are recorded in the tracker under “2017 independent AS component inventory reconciliation”: 9709 F/M, M/J and O/N; 9702 F/M, M/J and O/N.
+- **2017 inventory: verified 39/39. Topical mapping: 0/39.** Inventory verification is not being misreported as question-level mapping.
+
+### Current branch and resume point
+- Working branch: topical/2017-inventory-audit-v1, based on main 988877d4c62db4bc136aa5667ce8fdfc3b2114db.
+- Working totals remain **4,624 references** (Physics 2,996; Maths 1,069; CS 559).
+- Next component: **9709/12/F/M/17**, Maths Paper 1. Verify the exact Cambridge QP and matching published MS, cover identity, question count and final endpoint before mapping.
+- Keep scope to Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only. Preserve exact session/variant suffixes, and continue year-by-year toward 2015.
+- Do not copy question wording, diagrams or mark-scheme content.
 
 ## 77. Current checkpoint — 10 December 2026, PR #214 merged; 2018 inventory complete
 
