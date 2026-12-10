@@ -1,16 +1,16 @@
 # StudyHub — ChatGPT Handover
 
-> **Current continuation checkpoint — 10 December 2026 (PKT).** Read Section 76 at the top of `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md` for the latest source audit, totals, CI gate and resume point.
+> **Current continuation checkpoint — 10 December 2026 (PKT).** Read Section 77 at the top of `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md` for the latest source audit, 2018 completion status, totals, CI gate and resume point.
 >
-> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Latest merge:** `64947267ccf69556a2ef4f79f388cbad996f1a53` (PR #213) · **Active branch:** `topical/2018-physics-mj-p3-34`
+> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Latest merge:** `2d9150d21ee3189ed01051b17300495718223065` (PR #214) · **Active branch:** `topical/2018-physics-mj-p3-35`
 >
-> **Current topical expansion:** 2019 complete. 2018 inventory reconciled at 39 components; 38/39 mapped (Maths 14/14, Physics 24/25). Active branch has **4,622 references** (Physics 2,994; Maths 1,069; CS 559).
+> **Current topical expansion:** 2019 complete. **2018 complete: 39/39 components** (Maths 14/14, Physics 25/25). Active branch has **4,624 references** (Physics 2,996; Maths 1,069; CS 559).
 >
-> **Latest merge:** PR #213 added both tasks for 9702/33/M/J/18, merged as `64947267ccf69556a2ef4f79f388cbad996f1a53`. Full workflow #48604658453 passed all 19 steps and all three browser suites.
+> **Latest merge:** PR #214 added both tasks for 9702/34/M/J/18, merged as `2d9150d21ee3189ed01051b17300495718223065`. Full workflow #48605343090 passed all 19 steps and all three browser suites.
 >
-> **Current branch work:** 9702/34/M/J/18 P3 is source-verified and mapped: two tasks, 40 marks, two hours, QP 11 printed pages plus one blank; matching published MS seven pages. Q1 parallel-component circuit and 1/V vs n graph; Q2 floating bottle oscillations, period relationship, cross-sectional area/density and evaluation. Both use the established P3 practical-skills arrays. Regression and browser acceptance cover all eight M/J P3 tasks across /31–/34 and all exact QP links. **This branch has not yet had a PR/full CI run.**
+> **Current branch work:** 9702/35/M/J/18 P3 is source-verified and mapped: two tasks, 40 marks, two hours, QP 11 printed pages plus one blank; matching published MS seven pages. Q1 metre-rule equilibrium, y vs x graph and unknown mass; Q2 induced current in a coil with oscillating magnet, period/frequency, coil turns, current and relationship testing. Both use established P3 practical-skill arrays. Regression and browser acceptance cover all ten M/J P3 tasks across /31–/35 and all five exact QP links. **This branch has not yet had a PR/full CI run.**
 >
-> **Resume next:** verify and map **9702/35/M/J/18**, Physics P3, then verify the full 2018 inventory is 39/39. Keep scope to Cambridge AS Maths P1/P4 and Physics P1/P2/P3; preserve exact variants and do not copy question wording, diagrams or mark-scheme content.
+> **Resume next:** after /35 is fully validated and merged, begin the **2017 inventory audit** using session grade-threshold tables and catalogue evidence. Then map Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only, year-by-year to 2015. Preserve exact variants; do not copy question wording, diagrams or mark-scheme content.
 >
 > **Limitations:** Public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance remain unverified. Cursor/AlphaCode automation is retired; active workflow is ChatGPT + Claude only.
 
