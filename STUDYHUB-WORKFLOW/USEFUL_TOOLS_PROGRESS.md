@@ -4,7 +4,23 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `2d9150d21ee3189ed01051b17300495718223065`
+**Current main code checkpoint:** `988877d4c62db4bc136aa5667ce8fdfc3b2114db`
+
+## 78. Current checkpoint — 10 December 2026, PR #215 merged; 2018 complete
+
+### PR #215 merged — M/J 2018 Physics P3 /35
+- PR #215 added both practical tasks from 9702/35/M/J/18; squash-merged as `988877d4c62db4bc136aa5667ce8fdfc3b2114db`.
+- Full Useful Tools workflow **#48606117718**, on exact PR head `052cd033437027417a06f297134411e5784053a4`, passed all 19 steps including data regressions, catalogue validation, syntax checks and all three browser suites.
+
+### 2018 AS inventory — complete
+- All **39/39** expected 2018 catalogue components in the scoped AS set are mapped and validated: Maths **14/14** and Physics **25/25**.
+- The final 2018 totals are **4,624 references** (Physics **2,996**, Maths **1,069**, CS **559**). 2018 O/N P3 /31, /33–/36; F/M P1 /12, P2 /22, P3 /33; M/J P1 /11–/13, P2 /21–/23, P3 /31–/35; plus all scoped Maths P1/P4 variants have been mapped.
+- No question wording, diagrams, answers or mark-scheme content is stored.
+
+### Resume point — 2017 inventory reconciliation
+- Active branch: `topical/2017-inventory-audit`, based on merged main `988877d4c62db4bc136aa5667ce8fdfc3b2114db`.
+- Before mapping 2017, independently reconcile the expected Cambridge AS components from the 2017 session grade-threshold tables and cross-check against the paper catalogue. Record each session/component/variant key and confirm the exact QP/MS pair is available. Do not assume that 2018 variant inventory repeats in 2017.
+- Scope remains Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only. Continue year-by-year toward 2015; maintain exact variant coverage and source/endpoint regression tests.
 
 ## 77. Current checkpoint — 10 December 2026, PR #214 merged; 2018 inventory complete
 
