@@ -1,18 +1,18 @@
 # StudyHub — ChatGPT Handover
 
-> **Current continuation checkpoint — 11 December 2026 (PKT).** Read Section 87 at the top of `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md` and the 2017 inventory/component register in `question-vault/2019-2015-as-topical-expansion-tracker.md`.
+> **Current continuation checkpoint — 11 December 2026 (PKT).** Read Section 88 at the top of `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md` and the 2017 inventory/component register in `question-vault/2019-2015-as-topical-expansion-tracker.md`.
 >
-> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Latest merge:** `c78e68d626406988a95867c3b4e8dec8cbaf1a27` (PR #224) · **Working branch:** `topical/2017-9709-p1-w17-11-v1`.
+> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Latest merge:** `0dc650fd58aa8fb243f9db9bcec2cbbee0814167` (PR #225) · **Working branch:** `topical/2017-9709-p1-w17-12-v1`.
 >
-> **Topical-bank status:** 2019 complete; 2018 complete (39/39); 2017 inventory verified (39/39 expected). 2017 mapping is **9/39**: Maths 9/14, Physics 0/25. Mapped components: 9709/12/F/M/17, 9709/42/F/M/17, 9709/11/M/J/17, 9709/12/M/J/17, 9709/13/M/J/17, 9709/41/M/J/17, 9709/42/M/J/17, 9709/43/M/J/17 and 9709/11/O/N/17 on the current working branch.
+> **Topical-bank status:** 2019 complete; 2018 complete (39/39); 2017 inventory verified (39/39 expected). 2017 mapping is **10/39**: Maths 10/14, Physics 0/25. Mapped components: 9709/12/F/M/17, 9709/42/F/M/17, 9709/11/M/J/17, 9709/12/M/J/17, 9709/13/M/J/17, 9709/41/M/J/17, 9709/42/M/J/17, 9709/43/M/J/17, 9709/11/O/N/17 and 9709/12/O/N/17 on the current working branch.
 >
-> **Latest merge:** PR #224 added all seven questions from 9709/43/M/J/17 and merged as `c78e68d626406988a95867c3b4e8dec8cbaf1a27`. Workflow #48662923104 passed the full suite, including the combined 20-question M/J 2017 P4 browser test.
+> **Latest merge:** PR #225 added all ten numbered questions from 9709/11/O/N/17 and merged as `0dc650fd58aa8fb243f9db9bcec2cbbee0814167`. Workflow #48663714356 passed the full suite.
 >
-> **Current branch work:** 9709/11/O/N/17 is source-verified and mapped on `topical/2017-9709-p1-w17-11-v1`: QP 75 marks, ten numbered questions, 19 printed pages plus one blank; matching published MS 14 printed pages, maximum 75. Q8 three-dimensional vectors is explicitly retained as legacy/off-syllabus. Regression checks all ten questions, ordered topic assignments and exact QP URL; browser acceptance checks all ten cards and the direct QP link. **PR not yet opened; open it and wait for full CI before merge.**
+> **Current branch work:** 9709/12/O/N/17 is source-verified and mapped on `topical/2017-9709-p1-w17-12-v1`: QP 75 marks, ten numbered questions, 19 printed pages plus one blank; matching published MS 15 printed pages, maximum 75. Q9 vector geometry is explicitly retained as legacy/off-syllabus. Regression checks all ten questions, ordered topic assignments and exact QP URL; browser acceptance checks all 20 O/N 2017 P1 questions across /11 and /12, both legacy questions and both direct QP links. **PR not yet opened; open it and wait for full CI before merge.**
 >
-> **Resume next:** verify and map **9709/12/O/N/17** (Maths Paper 1 variant 2). Inspect the exact Cambridge QP and matching published MS, confirm cover identity, question count and final endpoint. Continue 2017 Maths P1/P4 and Physics P1/P2/P3 only, preserving exact variants through 2015.
+> **Resume next:** verify and map **9709/13/O/N/17** (Maths Paper 1 variant 3). Inspect the exact Cambridge QP and matching published MS, confirm cover identity, question count and final endpoint. Continue 2017 Maths P1/P4 and Physics P1/P2/P3 only, preserving exact variants through 2015.
 >
-> **Working totals:** 4,701 references (Physics 2,996; Maths 1,146; CS 559). Main remains at 4,691 until the current component is merged.
+> **Working totals:** 4,711 references (Physics 2,996; Maths 1,156; CS 559). Main remains at 4,701 until the current component is merged.
 >
 > **Limitations:** Public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance remain unverified. Cursor/AlphaCode automation is retired; active workflow is ChatGPT + Claude only.
 
