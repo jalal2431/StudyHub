@@ -4,7 +4,29 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `5bb09712355ed78d6c810cba2b32219a38986f20`
+**Current main code checkpoint:** `e360551cca1be3bf1019b4196f4aafb68d660901`
+
+## 80. Current checkpoint — 11 December 2026, PR #217 merged; second 2017 Maths component mapped
+
+### PR #217 merged — 9709/12/F/M/17
+- PR #217 added all ten questions from 9709/12/F/M/17 and merged as e360551cca1be3bf1019b4196f4aafb68d660901.
+- Full Useful Tools workflow #48649411190 passed all 19 steps on final PR head cefb0e53679298024708ec431a36671b6ad1c2d5, including data regressions, catalogue validation, syntax checks and all three browser suites.
+- The initial workflow caught two stale assertions: the mapped-year list still started at 2018, and the default Maths P1 browser count was 652. Both were updated to include 2017; the final run passed.
+- Q6 three-dimensional vectors are explicitly marked legacy/off-syllabus. No question wording, diagrams or mark-scheme content is stored.
+
+### Completed source audit and mapping — 9709/42/F/M/17
+- Exact QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m17_qp_42.pdf. Cover confirms Mathematics 9709/42, Paper 4 Mechanics 1, February/March 2017, 1 hour 15 minutes, 50 marks, 11 printed pages plus one blank page.
+- Matching published MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m17_ms_42.pdf. Cover confirms 9709/42, March 2017, Published, maximum 50, seven printed pages. Q1–Q6 marking entries were checked.
+- Endpoint: six numbered questions; Q6(ii) is the final part; total 50 marks.
+- Topic assignments: Q1 energy/work/power (4.5); Q2 forces/equilibrium (4.1); Q3 friction and limiting equilibrium (4.1); Q4 kinematics, Newton’s laws, energy/work/power (4.2, 4.4, 4.5); Q5 velocity-time graph and distance (4.2); Q6 connected particles, Newton’s laws and motion (4.2, 4.4).
+- Added six question references, exact topic-array assertions, Q1–Q6 endpoint coverage and browser acceptance for all six cards and the exact direct QP link.
+
+### Working totals and resume point
+- Working branch: topical/2017-9709-p4-m17-v1, based on merged main e360551cca1be3bf1019b4196f4aafb68d660901.
+- Working totals: **4,640 references** (Physics **2,996**, Maths **1,085**, CS **559**).
+- 2017 mapping: **2/39** (Maths **2/14**, Physics **0/25**); independent inventory verified 39/39.
+- Next component: **9709/11/M/J/17**, Maths Paper 1 variant 1. Verify exact QP/MS, identity, question count and final endpoint before mapping.
+- Keep scope to Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only; preserve exact variants and continue toward 2015.
 
 ## 79. Current checkpoint — 11 December 2026, PR #216 merged; first 2017 Maths P1 mapped
 
