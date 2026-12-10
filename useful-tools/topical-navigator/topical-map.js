@@ -3243,6 +3243,17 @@ addTopics("maths","p1","9709","17","s","13","https://pastpapers.papacambridge.co
  {question:11,topicIds:["9709-p1-1.6","9709-p1-1.7","9709-p1-1.8"]}
 ]);
 
+// 9709/41/M/J/17 — seven questions, 50 marks; exact QP and matching published MS inspected.
+addTopics("maths","p4","9709","17","s","41","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s17_qp_41.pdf",[
+ {question:1,topicIds:["9709-p4-4.5"]},
+ {question:2,topicIds:["9709-p4-4.1","9709-p4-4.2","9709-p4-4.4"]},
+ {question:3,topicIds:["9709-p4-4.1"]},
+ {question:4,topicIds:["9709-p4-4.5"]},
+ {question:5,topicIds:["9709-p4-4.2"]},
+ {question:6,topicIds:["9709-p4-4.2"]},
+ {question:7,topicIds:["9709-p4-4.1","9709-p4-4.4"]}
+]);
+
 // 9709/42/F/M/17 — six questions, 50 marks; exact QP and matching published MS inspected.
 addTopics("maths","p4","9709","17","m","42","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m17_qp_42.pdf",[
  {question:1,topicIds:["9709-p4-4.5"]},
