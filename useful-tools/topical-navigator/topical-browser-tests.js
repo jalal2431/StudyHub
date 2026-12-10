@@ -1324,6 +1324,7 @@ await page.selectOption("#tn-subject","cs");
   await page.selectOption("#tn-year","17");
   await page.selectOption("#tn-session","w");
   await page.selectOption("#tn-chapter","all");
+  // O/N 2017 P1 year/session filter includes each mapped variant; keep the full-series total asserted below.
   const on17MathsP1Text=await page.locator("#tn-question-results").textContent();
   check(await page.locator(".tn-result").count()===31&&["9709/11/O/N/17 Q1","9709/11/O/N/17 Q10","9709/11/O/N/17 Q8","9709/12/O/N/17 Q1","9709/12/O/N/17 Q10","9709/12/O/N/17 Q9","9709/13/O/N/17 Q1","9709/13/O/N/17 Q11","9709/13/O/N/17 Q9"].every(code=>on17MathsP1Text.includes(code)),"Maths P1 O/N 2017 exposes all 31 questions across /11, /12 and /13, including all legacy-vector questions");
   const on17MathsP1V11Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9709/11/O/N/17 Q1",exact:true})});
