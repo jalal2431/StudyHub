@@ -1313,10 +1313,11 @@ await page.selectOption("#tn-subject","cs");
   await page.selectOption("#tn-session","s");
   await page.selectOption("#tn-chapter","all");
   const mj17MathsP1Text=await page.locator("#tn-question-results").textContent();
-  check(await page.locator(".tn-result").count()===20&&["9709/11/M/J/17 Q1","9709/11/M/J/17 Q10","9709/11/M/J/17 Q2","9709/12/M/J/17 Q1","9709/12/M/J/17 Q10","9709/12/M/J/17 Q8"].every(code=>mj17MathsP1Text.includes(code)),"Maths P1 M/J 2017 exposes both /11 and /12 variants with all twenty questions and both legacy-vector items");
+  check(await page.locator(".tn-result").count()===31&&["9709/11/M/J/17 Q1","9709/11/M/J/17 Q10","9709/11/M/J/17 Q2","9709/12/M/J/17 Q1","9709/12/M/J/17 Q10","9709/12/M/J/17 Q8","9709/13/M/J/17 Q1","9709/13/M/J/17 Q11","9709/13/M/J/17 Q4"].every(code=>mj17MathsP1Text.includes(code)),"Maths P1 M/J 2017 exposes /11, /12 and /13 with all 31 questions and all legacy-vector items");
   const mj17MathsP1V11Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9709/11/M/J/17 Q1",exact:true})});
   const mj17MathsP1V12Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9709/12/M/J/17 Q1",exact:true})});
-  check(await mj17MathsP1V11Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s17_qp_11.pdf"&&await mj17MathsP1V12Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s17_qp_12.pdf","Maths P1 M/J 2017 /11 and /12 open their exact direct QPs");
+  const mj17MathsP1V13Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9709/13/M/J/17 Q1",exact:true})});
+  check(await mj17MathsP1V11Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s17_qp_11.pdf"&&await mj17MathsP1V12Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s17_qp_12.pdf"&&await mj17MathsP1V13Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s17_qp_13.pdf","Maths P1 M/J 2017 /11, /12 and /13 open their exact direct QPs");
 
   await page.selectOption("#tn-session","m");
   await page.selectOption("#tn-paper","p4");
