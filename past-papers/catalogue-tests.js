@@ -185,6 +185,35 @@ for (const [subject, sessions] of Object.entries(expected2018ASInventory)) {
 }
 assert.equal(expected2018ASCount,39,'2018 agreed AS inventory contains 14 Maths and 25 Physics components');
 
+// 2017 independent AS inventory: Cambridge 9709 P1/P4 and 9702 P1/P2/P3 component tables by session.
+const expected2017ASInventory = {
+  maths: {
+    m: ['12','42'],
+    s: ['11','12','13','41','42','43'],
+    w: ['11','12','13','41','42','43']
+  },
+  physics: {
+    m: ['12','22','33'],
+    s: ['11','12','13','21','22','23','31','32','33','34','35'],
+    w: ['11','12','13','21','22','23','31','33','34','35','36']
+  }
+};
+let expected2017ASCount = 0;
+for (const [subject, sessions] of Object.entries(expected2017ASInventory)) {
+  for (const [session, components] of Object.entries(sessions)) {
+    const actual = papers.filter(p => p.subject === subject && p.year === '17' && p.session === session && components.includes(p.component)).map(p => p.component).sort();
+    assert.equal(actual.join(','), components.slice().sort().join(','), '2017 '+subject+' '+session+' catalogue keys match the independently verified AS inventory');
+    expected2017ASCount += components.length;
+    for (const component of components) {
+      const paper = papers.find(p => p.subject === subject && p.year === '17' && p.session === session && p.component === component);
+      const prefix = subject === 'maths' ? '9709' : '9702';
+      assert.ok(paper && paper.code === prefix && paper.source === 'PapaCambridge', '2017 '+prefix+'/'+component+'/'+session.toUpperCase()+'/17 uses the primary catalogue record');
+      assert.ok(paper.qp.endsWith('/'+prefix+'_'+session+'17_qp_'+component+'.pdf') && paper.ms.endsWith('/'+prefix+'_'+session+'17_ms_'+component+'.pdf'), '2017 '+prefix+'/'+component+'/'+session.toUpperCase()+'/17 has matching direct QP/MS filenames');
+    }
+  }
+}
+assert.equal(expected2017ASCount,39,'2017 agreed AS inventory contains 14 Maths and 25 Physics components');
+
 console.log("Past-paper catalogue tests passed: "+papers.length+" direct PDF component records checked ("+Object.entries(providerCounts).map(([provider,count])=>count+" "+provider).join(", ")+").");
 
 assert.ok(papers.some(paper=>paper.subject==="physics"&&paper.year==="21"&&paper.session==="w"&&paper.component==="36"&&paper.title==="Advanced Practical Skills"),"2021 O/N Physics /36 is labelled as Paper 3 Advanced Practical Skills");
