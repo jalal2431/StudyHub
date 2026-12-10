@@ -6,6 +6,22 @@
 **Production site:** https://jalal2431.github.io/StudyHub/  
 **Current main code checkpoint:** `26a829080841b64cb877646acea15b18ddbd4bd2`
 
+## 72. Current checkpoint — 10 December 2026, 9702/23 and 9702/31 M/J 2018 mapped
+
+### M/J 2018 Physics P2 /23 and P3 /31 — source audit and mapping
+- **9702/23/M/J/18 P2:** QP `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_qp_23.pdf`; seven questions, 60 marks, 1h15, 15 printed pages plus one blank. Matching published MS `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_ms_23.pdf`; ten printed pages. Question-topic arrays: Q1 `[1,9]`, Q2 `[3,4,5,7]`, Q3 `[2,3,5]`, Q4 `[5,6]`, Q5 `[7,8]`, Q6 `[9,10]`, Q7 `[11]`. Regression verifies all seven ordered questions, chapter arrays, mapping level and exact QP URL; browser acceptance covers 21 questions across /21, /22 and /23 and all three QP links.
+- **9702/31/M/J/18 P3:** QP `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_qp_31.pdf`; Paper 3 Advanced Practical Skills 1, two hours, two tasks, 40 marks, 12 printed pages. Matching published MS `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_ms_31.pdf`; maximum 40, seven printed pages. Q1 investigates mass/spring oscillations with five sets of s and T, T² vs s graph, gradient/intercept and constants. Q2 investigates magnet oscillations with/without a metal plate, gap and displacement measurements, uncertainty, testing a relationship and evaluating limitations/improvements. Both tasks use the established practical-skills arrays: Q1 `1.1–1.4, 2.1–2.3, 3.1`; Q2 `1.1–1.4, 2.2, 3.2–3.4` (prefix `9702-p3-`). Regression verifies both task numbers, skill arrays, topic-level mapping and exact QP URL; browser acceptance checks both tasks and the direct link.
+- No question wording, diagrams, answers or mark-scheme content is stored.
+
+### Working totals and validation status
+- Branch `topical/2018-physics-mj-p2-23`, based on current main `26a829080841b64cb877646acea15b18ddbd4bd2`: **4,616 references** (Physics **2,988**, Maths **1,069**, CS **559**). 2018 progress: **35/39** (Maths 14/14, Physics 21/25).
+- Both components are mapped on the active branch. Full Useful Tools CI has not yet been run on this combined branch head; open a PR and require all data regressions, syntax checks and all three browser suites to pass before merge.
+
+### Resume point
+- Active branch: `topical/2018-physics-mj-p2-23`.
+- Next component: **9702/32/M/J/18**, Physics P3. Verify its exact Cambridge QP/MS, task count and endpoint before mapping. Then continue /33–/35.
+- Scope remains Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only, year-by-year toward 2015.
+
 ## 71. Current checkpoint — 10 December 2026, 9702/23/M/J/18 mapped
 
 ### Repository alignment and completed merges
