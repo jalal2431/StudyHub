@@ -1368,7 +1368,7 @@ await page.selectOption("#tn-subject","cs");
     check(await on18MathsP1V12Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w18_qp_12.pdf","Maths P1 O/N 2018 /12 opens its exact direct QP");
 
 
-  // 2018 M/J Physics P3 /31 and /32: all four practical tasks and exact direct QPs.
+  // 2018 M/J Physics P3 /31, /32 and /33: all six practical tasks and exact direct QPs.
   await page.selectOption("#tn-subject","physics");
   await page.selectOption("#tn-paper","p3");
   await page.selectOption("#tn-year","18");
@@ -1376,8 +1376,8 @@ await page.selectOption("#tn-subject","cs");
   await page.selectOption("#tn-chapter","all");
   const mj18PhysicsP3Text=await page.locator("#tn-question-results").textContent();
   const mj18PhysicsP3Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
-  check(await page.locator(".tn-result").count()===4&&["9702/31/M/J/18 Q1","9702/31/M/J/18 Q2","9702/32/M/J/18 Q1","9702/32/M/J/18 Q2"].every(code=>mj18PhysicsP3Text.includes(code)),"Physics P3 M/J 2018 exposes both tasks for /31 and /32");
-  check(["9702_s18_qp_31.pdf","9702_s18_qp_32.pdf"].every(file=>mj18PhysicsP3Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/"+file)),"Physics P3 M/J 2018 /31 and /32 open their exact direct QPs");
+  check(await page.locator(".tn-result").count()===6&&["9702/31/M/J/18 Q1","9702/31/M/J/18 Q2","9702/32/M/J/18 Q1","9702/32/M/J/18 Q2","9702/33/M/J/18 Q1","9702/33/M/J/18 Q2"].every(code=>mj18PhysicsP3Text.includes(code)),"Physics P3 M/J 2018 exposes both tasks for /31, /32 and /33");
+  check(["9702_s18_qp_31.pdf","9702_s18_qp_32.pdf","9702_s18_qp_33.pdf"].every(file=>mj18PhysicsP3Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/"+file)),"Physics P3 M/J 2018 /31, /32 and /33 open their exact direct QPs");
 
   // 2018 O/N Physics P3 /31, /33, /34, /35 and /36: all ten practical tasks and exact direct QPs.
   await page.selectOption("#tn-subject","physics");
