@@ -8,10 +8,10 @@
 
 ## 73. Current checkpoint — 10 December 2026, PR #210 Topical Navigator filter correction
 
-- PR #210 is open: https://github.com/jalal2431/StudyHub/pull/210. Current working branch: `topical/2018-physics-mj-p2-23`.
+- PR #210's first run failed on a stale year filter and was superseded by PR #211 on `topical/2018-physics-mj-p2-23-ci2` so the corrected exact head receives a fresh full workflow. PR #211: https://github.com/jalal2431/StudyHub/pull/211.
 - First full workflow **#48602229485** passed all data regressions, catalogue validation, JavaScript syntax checks and Workload Manager browser acceptance. The Topical Navigator browser suite failed at its initial Paper 3 results assertion because the year allowlist only accepted 2019–2026 and omitted newly verified 2018 practical tasks.
 - Corrected the initial P3 browser filter allowlist to include 2018 (`18|19|20|21|22|23|24|25|26`). This is a test expectation correction; no map records or production UI behavior changed in this fix.
-- The correction is committed as `d6a0db244097416cfb3a4775d3d69878c11d8b12`. A fresh full workflow on the updated PR head is required; do not merge until all 19 steps and all three browser suites pass.
+- The correction is committed as `d6a0db244097416cfb3a4775d3d69878c11d8b12`. A fresh full workflow on PR #211's exact head is required; do not merge until all 19 steps and all three browser suites pass.
 - Working totals remain **4,616 references** (Physics 2,988; Maths 1,069; CS 559), with 2018 at **35/39** (Maths 14/14, Physics 21/25). Next source component remains 9702/32/M/J/18 after PR #210 validation.
 
 ## 72. Current checkpoint — 10 December 2026, 9702/23 and 9702/31 M/J 2018 mapped
@@ -22,11 +22,11 @@
 - No question wording, diagrams, answers or mark-scheme content is stored.
 
 ### Working totals and validation status
-- Branch `topical/2018-physics-mj-p2-23`, based on current main `26a829080841b64cb877646acea15b18ddbd4bd2`: **4,616 references** (Physics **2,988**, Maths **1,069**, CS **559**). 2018 progress: **35/39** (Maths 14/14, Physics 21/25).
+- Branch `topical/2018-physics-mj-p2-23-ci2`, based on current main `26a829080841b64cb877646acea15b18ddbd4bd2`: **4,616 references** (Physics **2,988**, Maths **1,069**, CS **559**). 2018 progress: **35/39** (Maths 14/14, Physics 21/25).
 - Both components are mapped on the active branch. Full Useful Tools CI has not yet been run on this combined branch head; open a PR and require all data regressions, syntax checks and all three browser suites to pass before merge.
 
 ### Resume point
-- Active branch: `topical/2018-physics-mj-p2-23`.
+- Active branch: `topical/2018-physics-mj-p2-23-ci2`.
 - Next component: **9702/32/M/J/18**, Physics P3. Verify its exact Cambridge QP/MS, task count and endpoint before mapping. Then continue /33–/35.
 - Scope remains Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only, year-by-year toward 2015.
 
@@ -45,11 +45,11 @@
 - No question wording, diagrams, answers or mark-scheme content is stored.
 
 ### Working totals and validation status
-- Branch `topical/2018-physics-mj-p2-23`, based on current main `26a829080841b64cb877646acea15b18ddbd4bd2`: **4,614 references** (Physics **2,986**, Maths **1,069**, CS **559**). 2018 progress: **34/39** (Maths 14/14, Physics 20/25).
+- Branch `topical/2018-physics-mj-p2-23-ci2`, based on current main `26a829080841b64cb877646acea15b18ddbd4bd2`: **4,614 references** (Physics **2,986**, Maths **1,069**, CS **559**). 2018 progress: **34/39** (Maths 14/14, Physics 20/25).
 - /23 is mapped on the active branch but not yet merged. Run the full Useful Tools workflow on the exact PR head; merge only after all data regressions, syntax checks and all three browser acceptance suites pass.
 
 ### Resume point
-- Active branch: `topical/2018-physics-mj-p2-23`.
+- Active branch: `topical/2018-physics-mj-p2-23-ci2`.
 - Next component: **9702/31/M/J/18**, Physics P3. Verify its exact Cambridge QP/MS, task count and endpoint before mapping. Then continue /32–/35; preserve all component suffixes.
 - Scope remains Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only, year-by-year toward 2015.
 
