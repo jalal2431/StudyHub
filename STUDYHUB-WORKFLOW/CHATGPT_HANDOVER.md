@@ -1,18 +1,16 @@
 # StudyHub — ChatGPT Handover
 
-> **Current continuation checkpoint — 10 December 2026 (PKT).** Read Section 72 at the top of `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md` for source audits, totals, CI gate and resume point.
+> **Current continuation checkpoint — 10 December 2026 (PKT).** Read Section 73 at the top of `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md` for current CI status and Section 72 for the /23 and /31 source audits.
 >
-> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Current main:** `26a829080841b64cb877646acea15b18ddbd4bd2` · **Active branch:** `topical/2018-physics-mj-p2-23`
+> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Current main:** `26a829080841b64cb877646acea15b18ddbd4bd2` · **Active branch:** `topical/2018-physics-mj-p2-23` · **PR:** #210 (open)
 >
-> **Current topical expansion:** 2019 complete (14 Maths + 25 Physics AS components). 2018 inventory reconciled at 39 components; 35/39 mapped (Maths 14/14, Physics 21/25). Active branch has **4,616 references** (Physics 2,988; Maths 1,069; CS 559).
+> **Current topical expansion:** 2019 complete. 2018 inventory reconciled at 39 components; 35/39 mapped (Maths 14/14, Physics 21/25). Active branch has **4,616 references** (Physics 2,988; Maths 1,069; CS 559).
 >
-> **Recent completed work:** PR #203 added 9702/34/O/N/18 and merged as `d2b60a6aa6e54e5eb5ea5adb25f33eead1010e3e`; full workflow #48381564612 passed all 19 steps. Current main includes 9702/22/M/J/18 in commit `e0e1615d0a94e78c1fdd887c65b5d384c3f9b036`; prior branch workflow #48402980773 passed all 19 steps and all three browser suites. Do not continue from the stale branch `topical/2018-physics-mj-p2-v3`.
+> **Current PR #210 work:** 9702/23/M/J/18 P2 and 9702/31/M/J/18 P3 are source-verified and mapped. The first workflow #48602229485 passed data/catalogue/syntax checks and Workload Manager browser acceptance, but failed Topical Navigator browser acceptance because an initial Paper 3 year filter allowlist omitted 2018. Updated the allowlist in commit `d6a0db244097416cfb3a4775d3d69878c11d8b12`; the full workflow must rerun on the new head. Do not merge until all 19 steps and all three browser suites pass.
 >
-> **Current branch work:** 9702/23/M/J/18 P2 and 9702/31/M/J/18 P3 are source-verified and mapped. P2 /23 has seven questions, 60 marks, 75 minutes; chapter arrays Q1 [1,9], Q2 [3,4,5,7], Q3 [2,3,5], Q4 [5,6], Q5 [7,8], Q6 [9,10], Q7 [11]. P3 /31 has two practical tasks, 40 marks, two hours; both use the established practical-skill taxonomy. Regression and browser acceptance cover both components and the exact QP links. **No PR has been opened for this combined branch yet; full CI remains pending.**
+> **Resume next:** after PR #210 is fully validated and merged, verify and map **9702/32/M/J/18**, Physics P3, then /33–/35. Keep scope to Cambridge AS Maths P1/P4 and Physics P1/P2/P3. Do not copy question wording, diagrams or mark-scheme content.
 >
-> **Resume next:** verify and map **9702/32/M/J/18**, Physics P3, then /33–/35. Keep scope to Cambridge AS Maths P1/P4 and Physics P1/P2/P3; preserve exact variants and do not copy question wording, diagrams or mark-scheme content.
->
-> **Limitations:** Public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance remain unverified. Cursor/AlphaCode automation is retired; active workflow is ChatGPT + Claude only. Do not claim background work or live deployment checks that have not occurred.
+> **Limitations:** Public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance remain unverified. Cursor/AlphaCode automation is retired; active workflow is ChatGPT + Claude only.
 
 
 **Last updated:** 9 December 2026  
