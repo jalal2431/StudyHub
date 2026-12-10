@@ -14,7 +14,8 @@
 >
 > **Limitations:** Public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance remain unverified. Cursor/AlphaCode automation is retired; active workflow is ChatGPT + Claude only.
 
-**Last updated:** 9 December 2026  
+
+**Last updated:** 11 December 2026 (PKT)  **Last updated:** 9 December 2026  
 **Repository:** `jalal2431/StudyHub`  
 **Primary Paper 2 branch:** `cs/paper2-notes`  
 **Pseudocode workshop branch:** `cs/pseudocode-workshop`
