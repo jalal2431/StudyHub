@@ -24,7 +24,7 @@
 ### Working totals and validation status
 - Working branch: `topical/2017-9709-p4-s17-43-v1`, based on merged main `9ec4e64efd1b17d1f0f8988c1c10583c62d5d1f5`.
 - Working totals: **4,691 references** (Physics **2,996**, Maths **1,136**, CS **559**). Main remains at 4,684 until this component merges.
-- 2017 mapping: **9/39** (Maths **9/14**, Physics **0/25**); independent inventory verified 39/39.
+- 2017 mapping: **8/39** (Maths **8/14**, Physics **0/25**); independent inventory verified 39/39.
 - Full CI is triggered when PR is opened. Do not merge until all data regressions, catalogue validation, syntax checks and all three browser acceptance suites pass.
 
 ### Resume point
