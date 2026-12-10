@@ -3228,6 +3228,21 @@ addTopics("maths","p1","9709","17","s","12","https://pastpapers.papacambridge.co
  {question:10,topicIds:["9709-p1-1.2","9709-p1-1.5"]}
 ]);
 
+// 9709/13/M/J/17 — eleven questions, 75 marks; Q4 three-dimensional vectors retained as legacy/off-syllabus.
+addTopics("maths","p1","9709","17","s","13","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s17_qp_13.pdf",[
+ {question:1,topicIds:["9709-p1-1.6"]},
+ {question:2,topicIds:["9709-p1-1.6"]},
+ {question:3,topicIds:["9709-p1-1.1"]},
+ {question:4,topicIds:[],mappingLevel:"legacy",legacyReason:"Three-dimensional vector methods are present in the 2017 paper but are not a topic in the current 2026–2027 9709 P1 taxonomy."},
+ {question:5,topicIds:["9709-p1-1.5"]},
+ {question:6,topicIds:["9709-p1-1.7"]},
+ {question:7,topicIds:["9709-p1-1.4"]},
+ {question:8,topicIds:["9709-p1-1.3"]},
+ {question:9,topicIds:["9709-p1-1.1","9709-p1-1.2"]},
+ {question:10,topicIds:["9709-p1-1.7","9709-p1-1.8"]},
+ {question:11,topicIds:["9709-p1-1.6","9709-p1-1.7","9709-p1-1.8"]}
+]);
+
 // 9709/42/F/M/17 — six questions, 50 marks; exact QP and matching published MS inspected.
 addTopics("maths","p4","9709","17","m","42","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m17_qp_42.pdf",[
  {question:1,topicIds:["9709-p4-4.5"]},
