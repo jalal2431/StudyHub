@@ -1308,7 +1308,7 @@ for(const [session,component,count] of physicsP2_2024){
 const physicsP2_2024_all=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="24"&&["s","w"].includes(r.session)&&["21","22","23"].includes(r.component));
 assert.equal(physicsP2_2024_all.length,40,"all six M/J and O/N 2024 Physics P2 variants have 40 mapped questions");
 
-assert.equal(bySubject.maths,1129,"Maths map total includes 2017 F/M P1 /12 and P4 /42, M/J P1 /11–/13 and P4 /41–/43; 2018 F/M P1 /12 and P4 /42, M/J P1 /11–/13 and P4 /41–/43, O/N P1 /11–/13 and P4 /41–/43, seven 2019 P1 components, seven 2019 P4 components and February/March 2026 additions");
+assert.equal(bySubject.maths,1136,"Maths map total includes 2017 F/M P1 /12 and P4 /42, M/J P1 /11–/13 and P4 /41–/43; 2018 F/M P1 /12 and P4 /42, M/J P1 /11–/13 and P4 /41–/43, O/N P1 /11–/13 and P4 /41–/43, seven 2019 P1 components, seven 2019 P4 components and February/March 2026 additions");
 for(const [component,count] of [["41",8],["42",7],["43",7]]){
  const rows=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.year==="24"&&r.session==="w"&&r.component===component);
  assert.equal(rows.length,count,"9709/"+component+"/O/N/24 has every numbered question mapped");
