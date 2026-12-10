@@ -1,19 +1,20 @@
 # StudyHub — ChatGPT Handover
 
-> **Current continuation checkpoint — 11 December 2026 (PKT).** Read Section 78 at the top of STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md and the 2017 inventory section in question-vault/2019-2015-as-topical-expansion-tracker.md.
+> **Current continuation checkpoint — 11 December 2026 (PKT).** Read Section 79 at the top of STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md and the 2017 inventory plus first-component sections in question-vault/2019-2015-as-topical-expansion-tracker.md.
 >
-> **Repository:** jalal2431/StudyHub · **Production branch:** main · **Latest main commit:** 988877d4c62db4bc136aa5667ce8fdfc3b2114db · **Working branch:** topical/2017-inventory-audit-v1 (based on that main commit).
+> **Repository:** jalal2431/StudyHub · **Production branch:** main · **Latest merge:** 5bb09712355ed78d6c810cba2b32219a38986f20 (PR #216) · **Working branch:** topical/2017-9709-p1-m17-v1.
 >
-> **Topical-bank status:** 2019 complete. 2018 complete: **39/39 components mapped** (Maths 14/14, Physics 25/25). 2017 independent inventory is now verified: **39 expected components** (Maths 14, Physics 25) across F/M, M/J and O/N, all matching the existing catalogue manifests. 2017 question mapping is **0/39**; do not confuse inventory verification with topical mapping.
+> **Topical-bank status:** 2019 complete. 2018 complete: 39/39 mapped. 2017 inventory verified: 39/39 expected components (Maths 14, Physics 25). 2017 mapping is now **1/39**: 9709/12/F/M/17 (Maths P1) is mapped and regression/browser-tested; Maths 1/14, Physics 0/25.
 >
-> **Validation:** the full Useful Tools workflow #48606655441 passed on the exact latest main commit. Added past-papers/catalogue-tests.js coverage for all six 2017 subject/session sets, exact component membership and matching direct QP/MS filename patterns. The 2017 threshold sources and expected component lists are documented in the tracker.
+> **Latest merge and validation:** PR #216 added exact 2017 inventory regression coverage and merged as 5bb09712355ed78d6c810cba2b32219a38986f20. Workflow #48648126123 passed all 19 steps and all three browser suites.
 >
-> **Resume next:** start mapping **9709/12/F/M/17** (Maths P1). First verify the exact Cambridge QP and matching published MS, cover identity, question count and final endpoint. Then classify every numbered question and add exact-source/endpoint regression and browser acceptance. Continue 2017 Maths P1/P4 and Physics P1/P2/P3 only; preserve every exact variant and work toward 2015.
+> **Current branch work:** 9709/12/F/M/17 is source-verified and mapped: QP 20 printed pages, 75 marks, ten questions; matching published MS 13 printed pages, maximum 75. Q1–Q5, Q7–Q10 have current P1 topic tags; Q6 is three-dimensional vectors and is explicitly marked legacy/off-syllabus with no current topic ID. The map, exact topic-array tests, endpoint test and browser acceptance are updated. **PR for this mapping has not yet been opened; full CI must pass before merge.**
 >
-> **Current totals:** 4,624 references (Physics 2,996; Maths 1,069; CS 559). The 2017 inventory audit adds no question references; it only makes the expected component inventory testable.
+> **Resume next:** verify and map **9709/42/F/M/17** (Maths P4). Inspect the exact Cambridge QP and matching published MS, confirm cover identity, question count and final endpoint, then map each question. Continue 2017 Maths P1/P4 and Physics P1/P2/P3 only, preserving exact variants through 2015.
+>
+> **Current totals:** 4,634 references (Physics 2,996; Maths 1,079; CS 559).
 >
 > **Limitations:** Public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance remain unverified. Cursor/AlphaCode automation is retired; active workflow is ChatGPT + Claude only.
-
 
 **Last updated:** 11 December 2026 (PKT)  **Last updated:** 9 December 2026  
 **Repository:** `jalal2431/StudyHub`  
