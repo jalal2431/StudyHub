@@ -2,11 +2,11 @@
 
 > **Current continuation checkpoint — 10 December 2026 (PKT).** Read Section 73 at the top of `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md` for current CI status and Section 72 for the /23 and /31 source audits.
 >
-> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Current main:** `26a829080841b64cb877646acea15b18ddbd4bd2` · **Active branch:** `topical/2018-physics-mj-p2-23` · **PR:** #210 (open)
+> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Current main:** `26a829080841b64cb877646acea15b18ddbd4bd2` · **Active branch:** `topical/2018-physics-mj-p2-23-ci2` · **PR:** #211 (open)
 >
 > **Current topical expansion:** 2019 complete. 2018 inventory reconciled at 39 components; 35/39 mapped (Maths 14/14, Physics 21/25). Active branch has **4,616 references** (Physics 2,988; Maths 1,069; CS 559).
 >
-> **Current PR #210 work:** 9702/23/M/J/18 P2 and 9702/31/M/J/18 P3 are source-verified and mapped. The first workflow #48602229485 passed data/catalogue/syntax checks and Workload Manager browser acceptance, but failed Topical Navigator browser acceptance because an initial Paper 3 year filter allowlist omitted 2018. Updated the allowlist in commit `d6a0db244097416cfb3a4775d3d69878c11d8b12`; the full workflow must rerun on the new head. Do not merge until all 19 steps and all three browser suites pass.
+> **Current PR #210 work:** 9702/23/M/J/18 P2 and 9702/31/M/J/18 P3 are source-verified and mapped. The first PR #210 workflow #48602229485 passed data/catalogue/syntax checks and Workload Manager browser acceptance, but failed Topical Navigator browser acceptance because an initial Paper 3 year filter allowlist omitted 2018. Updated the allowlist in commit `d6a0db244097416cfb3a4775d3d69878c11d8b12`; PR #211 carries the corrected head for a fresh full workflow. Do not merge until all 19 steps and all three browser suites pass.
 >
 > **Resume next:** after PR #210 is fully validated and merged, verify and map **9702/32/M/J/18**, Physics P3, then /33–/35. Keep scope to Cambridge AS Maths P1/P4 and Physics P1/P2/P3. Do not copy question wording, diagrams or mark-scheme content.
 >
