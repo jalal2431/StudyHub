@@ -6,6 +6,14 @@
 **Production site:** https://jalal2431.github.io/StudyHub/  
 **Current main code checkpoint:** `26a829080841b64cb877646acea15b18ddbd4bd2`
 
+## 73. Current checkpoint — 10 December 2026, PR #210 Topical Navigator filter correction
+
+- PR #210 is open: https://github.com/jalal2431/StudyHub/pull/210. Current working branch: `topical/2018-physics-mj-p2-23`.
+- First full workflow **#48602229485** passed all data regressions, catalogue validation, JavaScript syntax checks and Workload Manager browser acceptance. The Topical Navigator browser suite failed at its initial Paper 3 results assertion because the year allowlist only accepted 2019–2026 and omitted newly verified 2018 practical tasks.
+- Corrected the initial P3 browser filter allowlist to include 2018 (`18|19|20|21|22|23|24|25|26`). This is a test expectation correction; no map records or production UI behavior changed in this fix.
+- The correction is committed as `d6a0db244097416cfb3a4775d3d69878c11d8b12`. A fresh full workflow on the updated PR head is required; do not merge until all 19 steps and all three browser suites pass.
+- Working totals remain **4,616 references** (Physics 2,988; Maths 1,069; CS 559), with 2018 at **35/39** (Maths 14/14, Physics 21/25). Next source component remains 9702/32/M/J/18 after PR #210 validation.
+
 ## 72. Current checkpoint — 10 December 2026, 9702/23 and 9702/31 M/J 2018 mapped
 
 ### M/J 2018 Physics P2 /23 and P3 /31 — source audit and mapping
