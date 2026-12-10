@@ -4,7 +4,32 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `4ea0461f3e1d116f4127260443d53005300e98f3`
+**Current main code checkpoint:** `bae2c2e129e5cf7262d210989163c003e37b7908`
+
+## 90. Current checkpoint — 11 December 2026, PR #227 merged; twelfth 2017 Maths component mapped on working branch
+
+### PR #227 merged — 9709/13/O/N/17
+- PR #227 added all eleven questions from 9709/13/O/N/17 and merged into `main` as `bae2c2e129e5cf7262d210989163c003e37b7908`.
+- Full Useful Tools workflow **#48665652344** passed all required checks: data regressions, catalogue validation, syntax checks and all three browser acceptance suites.
+- The browser suite verifies all 31 questions across O/N 2017 P1 /11, /12 and /13, including all three legacy-vector items and exact QP links.
+
+### Completed source audit and working-branch mapping — 9709/41/O/N/17
+- Exact Cambridge QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w17_qp_41.pdf`. Cover confirms Mathematics 9709/41, Paper 4 Mechanics 1, October/November 2017, 1 hour 15 minutes, 50 marks, 11 printed pages plus one blank page.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w17_ms_41.pdf`. Cover confirms 9709/41, October/November 2017, Published, maximum 50, seven printed pages. Q1–Q7 marking entries were checked.
+- Endpoint: **seven numbered questions**, Q7(ii) is the final part; total 50 marks.
+- Question classification: Q1 angled force, Newton's second law and displacement (4.2, 4.4); Q2 tractor power, uphill acceleration and constant speed (4.4, 4.5); Q3 work against resistance and work-energy (4.5); Q4 velocity-time graph and distance (4.2); Q5 piecewise velocity, acceleration and integration for distance (4.2); Q6 coplanar forces and equilibrium (4.1); Q7 connected particles on inclined planes, Newton's laws and limiting equilibrium with friction (4.1, 4.4).
+- Added all seven question references, exact ordered Mechanics topic-array regression, continuous Q1–Q7 endpoint check and exact QP URL check. Browser acceptance checks all seven O/N 2017 P4 /41 questions and its exact direct QP link.
+- No question wording, diagrams, answers or mark-scheme content is stored.
+
+### Working totals and validation status
+- Working branch: `topical/2017-9709-p4-w17-41-v1`, based on merged main `bae2c2e129e5cf7262d210989163c003e37b7908`.
+- Working totals: **4,729 references** (Physics **2,996**, Maths **1,174**, CS **559**). Main remains at 4,722 until this component merges.
+- 2017 mapping: **12/39** (Maths **12/14**, Physics **0/25**); independent inventory verified 39/39.
+- Full CI is triggered when PR is opened. Do not merge until all data regressions, catalogue validation, syntax checks and all three browser acceptance suites pass.
+
+### Resume point
+- Next component: **9709/42/O/N/17**, Maths Paper 4 Mechanics, variant 2. Verify exact QP/MS identity and final question endpoint before mapping.
+- Continue 2017 in the reconciled session/component order; then 2016 and 2015 source audit. Scope remains AS Maths P1/P4 and Physics P1/P2/P3 only.
 
 ## 89. Current checkpoint — 11 December 2026, PR #226 merged; eleventh 2017 Maths component mapped on working branch
 
