@@ -1,18 +1,16 @@
 # StudyHub — ChatGPT Handover
 
-> **Current continuation checkpoint — 10 December 2026 (PKT).** Read Section 70 at the top of `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md` for source audits, totals, CI gate and resume point.
+> **Current continuation checkpoint — 10 December 2026 (PKT).** Read Section 73 at the top of `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md` for current CI status and Section 72 for the /23 and /31 source audits.
 >
-> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Latest merge:** `5aeb7c50d6ebce8ff577cf55f4517c236c623fd9` (PR #208) · **Active branch:** `topical/2018-physics-mj-p2-v3`
+> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Current main:** `26a829080841b64cb877646acea15b18ddbd4bd2` · **Active branch:** `topical/2018-physics-mj-p2-23-ci2` · **PR:** #211 (open)
 >
-> **Current topical expansion:** 2019 complete (14 Maths + 25 Physics AS components). 2018 inventory reconciled at 39 components; 33/39 mapped (Maths 14/14, Physics 19/25). Active branch has **4,607 references** (Physics 2,979; Maths 1,069; CS 559); main remains 4,600 until M/J P2 /22 is merged.
+> **Current topical expansion:** 2019 complete. 2018 inventory reconciled at 39 components; 35/39 mapped (Maths 14/14, Physics 21/25). Active branch has **4,616 references** (Physics 2,988; Maths 1,069; CS 559).
 >
-> **Latest merge:** PR #208 added all 40 MCQs for M/J Physics P1 /11–/13 and seven structured questions for P2 /21, merged as `5aeb7c50d6ebce8ff577cf55f4517c236c623fd9`. Full workflow #48402041259 passed all 19 steps and all three browser suites. The initial browser issue was corrected by testing the three P1 variants together as 120 results.
+> **Current PR #210 work:** 9702/23/M/J/18 P2 and 9702/31/M/J/18 P3 are source-verified and mapped. The first PR #210 workflow #48602229485 passed data/catalogue/syntax checks and Workload Manager browser acceptance, but failed Topical Navigator browser acceptance because an initial Paper 3 year filter allowlist omitted 2018. Updated the allowlist in commit `d6a0db244097416cfb3a4775d3d69878c11d8b12`; PR #211 carries the corrected head for a fresh full workflow. Do not merge until all 19 steps and all three browser suites pass.
 >
-> **Current branch work:** M/J Physics P2 /22 is source-verified and mapped cleanly on `topical/2018-physics-mj-p2-v3`. QP: seven questions, 60 marks, 75 minutes, 14 printed pages plus two blanks; matching published MS: 11 printed pages. Chapter mapping Q1 [1], Q2 [1,3,5], Q3 [2,3,4,7], Q4 [7,8], Q5 [4,5], Q6 [9,10], Q7 [11]. Regression and browser acceptance cover all seven questions and exact QP URL; combined P2 browser test checks /21 and /22 together (14 questions, both exact links).
+> **Resume next:** after PR #210 is fully validated and merged, verify and map **9702/32/M/J/18**, Physics P3, then /33–/35. Keep scope to Cambridge AS Maths P1/P4 and Physics P1/P2/P3. Do not copy question wording, diagrams or mark-scheme content.
 >
-> **Next action:** open a PR for /22, wait for full CI and merge only after all three browser suites pass. Next component: **9702/23/M/J/18**, Physics P2; verify exact QP/MS and endpoint before mapping. Scope remains Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only. Do not copy question wording, diagrams or mark-scheme content.
->
-> **Limitations:** Public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance remain unverified. Cursor/AlphaCode automation is retired; active workflow is ChatGPT + Claude only. Do not claim background work or live deployment checks that have not occurred.
+> **Limitations:** Public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance remain unverified. Cursor/AlphaCode automation is retired; active workflow is ChatGPT + Claude only.
 
 
 **Last updated:** 9 December 2026  

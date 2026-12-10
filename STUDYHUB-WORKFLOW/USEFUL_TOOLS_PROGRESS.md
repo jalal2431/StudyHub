@@ -4,7 +4,54 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `5aeb7c50d6ebce8ff577cf55f4517c236c623fd9`
+**Current main code checkpoint:** `26a829080841b64cb877646acea15b18ddbd4bd2`
+
+## 73. Current checkpoint — 10 December 2026, PR #210 Topical Navigator filter correction
+
+- PR #210's first run failed on a stale year filter and was superseded by PR #211 on `topical/2018-physics-mj-p2-23-ci2` so the corrected exact head receives a fresh full workflow. PR #211: https://github.com/jalal2431/StudyHub/pull/211.
+- First full workflow **#48602229485** passed all data regressions, catalogue validation, JavaScript syntax checks and Workload Manager browser acceptance. The Topical Navigator browser suite failed at its initial Paper 3 results assertion because the year allowlist only accepted 2019–2026 and omitted newly verified 2018 practical tasks.
+- Corrected the initial P3 browser filter allowlist to include 2018 (`18|19|20|21|22|23|24|25|26`). This is a test expectation correction; no map records or production UI behavior changed in this fix.
+- The correction is committed as `d6a0db244097416cfb3a4775d3d69878c11d8b12`. A fresh full workflow on PR #211's exact head is required; do not merge until all 19 steps and all three browser suites pass.
+- Working totals remain **4,616 references** (Physics 2,988; Maths 1,069; CS 559), with 2018 at **35/39** (Maths 14/14, Physics 21/25). Next source component remains 9702/32/M/J/18 after PR #210 validation.
+
+## 72. Current checkpoint — 10 December 2026, 9702/23 and 9702/31 M/J 2018 mapped
+
+### M/J 2018 Physics P2 /23 and P3 /31 — source audit and mapping
+- **9702/23/M/J/18 P2:** QP `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_qp_23.pdf`; seven questions, 60 marks, 1h15, 15 printed pages plus one blank. Matching published MS `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_ms_23.pdf`; ten printed pages. Question-topic arrays: Q1 `[1,9]`, Q2 `[3,4,5,7]`, Q3 `[2,3,5]`, Q4 `[5,6]`, Q5 `[7,8]`, Q6 `[9,10]`, Q7 `[11]`. Regression verifies all seven ordered questions, chapter arrays, mapping level and exact QP URL; browser acceptance covers 21 questions across /21, /22 and /23 and all three QP links.
+- **9702/31/M/J/18 P3:** QP `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_qp_31.pdf`; Paper 3 Advanced Practical Skills 1, two hours, two tasks, 40 marks, 12 printed pages. Matching published MS `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_ms_31.pdf`; maximum 40, seven printed pages. Q1 investigates mass/spring oscillations with five sets of s and T, T² vs s graph, gradient/intercept and constants. Q2 investigates magnet oscillations with/without a metal plate, gap and displacement measurements, uncertainty, testing a relationship and evaluating limitations/improvements. Both tasks use the established practical-skills arrays: Q1 `1.1–1.4, 2.1–2.3, 3.1`; Q2 `1.1–1.4, 2.2, 3.2–3.4` (prefix `9702-p3-`). Regression verifies both task numbers, skill arrays, topic-level mapping and exact QP URL; browser acceptance checks both tasks and the direct link.
+- No question wording, diagrams, answers or mark-scheme content is stored.
+
+### Working totals and validation status
+- Branch `topical/2018-physics-mj-p2-23-ci2`, based on current main `26a829080841b64cb877646acea15b18ddbd4bd2`: **4,616 references** (Physics **2,988**, Maths **1,069**, CS **559**). 2018 progress: **35/39** (Maths 14/14, Physics 21/25).
+- Both components are mapped on the active branch. Full Useful Tools CI has not yet been run on this combined branch head; open a PR and require all data regressions, syntax checks and all three browser suites to pass before merge.
+
+### Resume point
+- Active branch: `topical/2018-physics-mj-p2-23-ci2`.
+- Next component: **9702/32/M/J/18**, Physics P3. Verify its exact Cambridge QP/MS, task count and endpoint before mapping. Then continue /33–/35.
+- Scope remains Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only, year-by-year toward 2015.
+
+## 71. Current checkpoint — 10 December 2026, 9702/23/M/J/18 mapped
+
+### Repository alignment and completed merges
+- PR #203 (9702/34/O/N/18 Physics P3) passed the full rerun workflow **#48381564612**, all 19 steps including Workload Manager, Topical Navigator and Study Timer browser suites, and merged as `d2b60a6aa6e54e5eb5ea5adb25f33eead1010e3e`.
+- The repository advanced beyond that checkpoint. Current `main` is `26a829080841b64cb877646acea15b18ddbd4bd2`; it includes the M/J 2018 Physics P2 /22 mapping in commit `e0e1615d0a94e78c1fdd887c65b5d384c3f9b036` and the latest Maths Chapter 8 integration. The prior branch `topical/2018-physics-mj-p2-v3` had the /22 work but was two commits behind main; do not continue from that stale branch.
+- Full Useful Tools workflow **#48402980773** passed all 19 steps on the prior /22 branch, including all three browser suites. The current work is based directly on current main.
+
+### M/J 2018 Physics P2 /23 — source audit and mapping
+- Exact QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_qp_23.pdf`; cover confirms 9702/23 Paper 2 AS Level Structured Questions, May/June 2018, 1 hour 15 minutes, seven questions, 60 marks, 15 printed pages plus one blank page.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_ms_23.pdf`; Published, maximum 60, ten printed pages. All seven question sections and the final Q7 section were checked.
+- Question-topic audit: Q1 measurement errors/uncertainty and electrical power; Q2 work, density/upthrust, dynamics/drag and Doppler effect; Q3 vertical motion, energy, Newton's laws and momentum; Q4 Young modulus, Hooke's law and strain energy; Q5 wave intensity and interference; Q6 resistivity and DC circuit analysis; Q7 alpha/beta decay and fundamental particles.
+- Chapter arrays (9702 AS chapters): Q1 `[1,9]`; Q2 `[3,4,5,7]`; Q3 `[2,3,5]`; Q4 `[5,6]`; Q5 `[7,8]`; Q6 `[9,10]`; Q7 `[11]`. Added seven chapter-level records, ordered Q1–Q7, with the exact direct QP URL. Regression checks all chapter arrays, endpoint, mapping level and source URL. Browser acceptance now expects 21 questions across M/J /21, /22 and /23 and all three exact direct QP links.
+- No question wording, diagrams, answers or mark-scheme content is stored.
+
+### Working totals and validation status
+- Branch `topical/2018-physics-mj-p2-23-ci2`, based on current main `26a829080841b64cb877646acea15b18ddbd4bd2`: **4,614 references** (Physics **2,986**, Maths **1,069**, CS **559**). 2018 progress: **34/39** (Maths 14/14, Physics 20/25).
+- /23 is mapped on the active branch but not yet merged. Run the full Useful Tools workflow on the exact PR head; merge only after all data regressions, syntax checks and all three browser acceptance suites pass.
+
+### Resume point
+- Active branch: `topical/2018-physics-mj-p2-23-ci2`.
+- Next component: **9702/31/M/J/18**, Physics P3. Verify its exact Cambridge QP/MS, task count and endpoint before mapping. Then continue /32–/35; preserve all component suffixes.
+- Scope remains Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only, year-by-year toward 2015.
 
 ## 70. Current checkpoint — 10 December 2026, PR #208 merged; M/J Physics P2 /22 mapped
 

@@ -255,7 +255,7 @@ const server=http.createServer((req,res)=>{
   check(await page.locator("#tn-chapter option").count()===4,"Physics Paper 3 exposes its practical syllabus chapters");
   check((await page.locator("#tn-archive-results").textContent()).includes("9702/33")&&!((await page.locator("#tn-archive-results").textContent()).includes("9702/22")),"Paper 3 archive contains practical papers only");
   const initialP3Matches=await page.locator(".tn-result").allTextContents();
-  check(initialP3Matches.length>0&&initialP3Matches.every(text=>text.includes("9702/3")&&/\/(?:19|20|21|22|23|24|25|26) Q[12]/.test(text)),"Paper 3 initial matches contain only verified 2019–2026 practical question references");
+  check(initialP3Matches.length>0&&initialP3Matches.every(text=>text.includes("9702/3")&&/\/(?:18|19|20|21|22|23|24|25|26) Q[12]/.test(text)),"Paper 3 initial matches contain only verified 2019–2026 practical question references");
   await page.selectOption("#tn-paper","p2");
   await page.selectOption("#tn-chapter","physics-as-1");
   await page.selectOption("#tn-topic","9702-as-1.1");
@@ -1199,7 +1199,7 @@ await page.selectOption("#tn-subject","cs");
   check(await page.locator(".tn-result").count()===120&&["9702/11/M/J/18 Q1","9702/11/M/J/18 Q40","9702/12/M/J/18 Q1","9702/12/M/J/18 Q40","9702/13/M/J/18 Q1","9702/13/M/J/18 Q20","9702/13/M/J/18 Q40"].every(code=>mj18PhysicsP1Text.includes(code)),"Physics P1 M/J 2018 exposes all 120 MCQs across /11, /12 and /13");
   check(["9702_s18_qp_11.pdf","9702_s18_qp_12.pdf","9702_s18_qp_13.pdf"].every(file=>mj18PhysicsP1Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/"+file)),"Physics P1 M/J 2018 /11, /12 and /13 open their exact direct QPs");
 
-  // 2018 M/J Physics P2 /21 and /22: all fourteen structured questions and exact direct QPs.
+  // 2018 M/J Physics P2 /21, /22 and /23: all twenty-one structured questions and exact direct QPs.
   await page.selectOption("#tn-subject","physics");
   await page.selectOption("#tn-paper","p2");
   await page.selectOption("#tn-year","18");
@@ -1208,8 +1208,8 @@ await page.selectOption("#tn-subject","cs");
   await page.selectOption("#tn-topic","all");
   const mj18PhysicsP2Text=await page.locator("#tn-question-results").textContent();
   const mj18PhysicsP2Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
-  check(await page.locator(".tn-result").count()===14&&["9702/21/M/J/18 Q1","9702/21/M/J/18 Q7","9702/22/M/J/18 Q1","9702/22/M/J/18 Q7"].every(code=>mj18PhysicsP2Text.includes(code)),"Physics P2 M/J 2018 exposes all fourteen questions across /21 and /22");
-  check(["9702_s18_qp_21.pdf","9702_s18_qp_22.pdf"].every(file=>mj18PhysicsP2Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/"+file)),"Physics P2 M/J 2018 /21 and /22 open their exact direct QPs");
+  check(await page.locator(".tn-result").count()===21&&["9702/21/M/J/18 Q1","9702/21/M/J/18 Q7","9702/22/M/J/18 Q1","9702/22/M/J/18 Q7","9702/23/M/J/18 Q1","9702/23/M/J/18 Q7"].every(code=>mj18PhysicsP2Text.includes(code)),"Physics P2 M/J 2018 exposes all twenty-one questions across /21, /22 and /23");
+  check(["9702_s18_qp_21.pdf","9702_s18_qp_22.pdf","9702_s18_qp_23.pdf"].every(file=>mj18PhysicsP2Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/"+file)),"Physics P2 M/J 2018 /21, /22 and /23 open their exact direct QPs");
 
   // 2018 O/N Physics P1 /12: all forty MCQs and the exact direct question paper.
   await page.selectOption("#tn-subject","physics");
@@ -1367,6 +1367,17 @@ await page.selectOption("#tn-subject","cs");
     const on18MathsP1V12Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9709/12/O/N/18 Q1",exact:true})});
     check(await on18MathsP1V12Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w18_qp_12.pdf","Maths P1 O/N 2018 /12 opens its exact direct QP");
 
+
+  // 2018 M/J Physics P3 /31: both practical tasks and the exact direct QP.
+  await page.selectOption("#tn-subject","physics");
+  await page.selectOption("#tn-paper","p3");
+  await page.selectOption("#tn-year","18");
+  await page.selectOption("#tn-session","s");
+  await page.selectOption("#tn-chapter","all");
+  const mj18PhysicsP3Text=await page.locator("#tn-question-results").textContent();
+  const mj18PhysicsP3Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
+  check(await page.locator(".tn-result").count()===2&&["9702/31/M/J/18 Q1","9702/31/M/J/18 Q2"].every(code=>mj18PhysicsP3Text.includes(code)),"Physics P3 M/J 2018 /31 exposes both practical tasks");
+  check(mj18PhysicsP3Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_qp_31.pdf"),"Physics P3 M/J 2018 /31 opens its exact direct QP");
 
   // 2018 O/N Physics P3 /31, /33, /34, /35 and /36: all ten practical tasks and exact direct QPs.
   await page.selectOption("#tn-subject","physics");
