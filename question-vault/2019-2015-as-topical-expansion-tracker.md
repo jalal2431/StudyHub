@@ -897,7 +897,7 @@ Conclusion: the seven mapped components are the complete Paper 1 component inven
 - Q1: mass/spring oscillations, repeated s/T readings, T² against s graph, gradient/intercept and constants. Q2: magnet oscillations with/without metal plate, gap/displacement measurements, uncertainty, relationship testing and practical evaluation.
 - Both tasks mapped with the established P3 skills: Q1 `1.1–1.4, 2.1–2.3, 3.1`; Q2 `1.1–1.4, 2.2, 3.2–3.4` (prefix `9702-p3-`). Regression verifies both task numbers, ordered skill arrays, topic-level mapping and exact QP URL. Browser acceptance verifies both tasks and the exact direct link.
 - Working-branch totals: **4,616 references** (Physics **2,988**, Maths **1,069**, CS **559**). 2018 progress: **35/39** (Maths 14/14, Physics 21/25).
-- No question wording, diagrams, answers or mark-scheme content is stored. This and /23 await full CI and PR review.
+- No question wording, diagrams, answers or mark-scheme content is stored. PR #210 is open. Its first workflow passed data/catalogue/syntax and Workload Manager browser checks but failed the initial Topical Navigator Paper 3 year allowlist, which omitted 2018. Corrected the allowlist in commit `d6a0db244097416cfb3a4775d3d69878c11d8b12`; rerun full CI before merge.
 
 ## Next execution order
 
