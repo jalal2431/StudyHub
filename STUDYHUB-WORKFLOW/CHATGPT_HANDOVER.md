@@ -1,18 +1,18 @@
 # StudyHub — ChatGPT Handover
 
-> **Current continuation checkpoint — 11 December 2026 (PKT).** Read Section 82 at the top of STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md and the 2017 inventory plus component-mapping sections in question-vault/2019-2015-as-topical-expansion-tracker.md.
+> **Current continuation checkpoint — 11 December 2026 (PKT).** Read Section 83 at the top of `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md` and the 2017 inventory/component register in `question-vault/2019-2015-as-topical-expansion-tracker.md`.
 >
-> **Repository:** jalal2431/StudyHub · **Production branch:** main · **Latest merge:** 80d9a93f99959f1d04d4652f9bfcc19625a389ac (PR #219) · **Working branch:** topical/2017-9709-p1-s17-12-v1.
+> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Latest merge:** `6e391c70a867509419799c0ab7334a59b0d6b2c5` (PR #220) · **Working branch:** `topical/2017-9709-p1-s17-13-v2`.
 >
-> **Topical-bank status:** 2019 complete. 2018 complete: 39/39 mapped. 2017 inventory verified: 39/39 expected components. 2017 mapping is **4/39**: 9709/12/F/M/17, 9709/42/F/M/17, 9709/11/M/J/17 and 9709/12/M/J/17 are mapped; Maths 4/14, Physics 0/25.
+> **Topical-bank status:** 2019 complete; 2018 complete (39/39); 2017 inventory verified (39/39 expected). 2017 mapping is **5/39**: Maths 5/14, Physics 0/25. Components mapped: 9709/12/F/M/17, 9709/42/F/M/17, 9709/11/M/J/17, 9709/12/M/J/17, and 9709/13/M/J/17 on the current working branch.
 >
-> **Latest merge and validation:** PR #219 added ten questions from 9709/11/M/J/17 and merged as 80d9a93f99959f1d04d4652f9bfcc19625a389ac. Workflow #48651203674 passed all 19 steps and all three browser suites.
+> **Latest main:** PR #220 merged 9709/12/M/J/17 as `6e391c70a867509419799c0ab7334a59b0d6b2c5`.
 >
-> **Current branch work:** 9709/12/M/J/17 is source-verified and mapped: QP 19 printed pages plus one blank, 75 marks, ten questions; matching published MS 11 printed pages, maximum 75. Q1–Q10 are covered; Q8 three-dimensional vectors is explicitly marked legacy/off-syllabus. Regression and browser acceptance cover the endpoint, exact topic arrays and direct QP link. **PR for this mapping has not yet been opened; full CI must pass before merge.**
+> **Current branch work:** 9709/13/M/J/17 is source-verified and mapped on `topical/2017-9709-p1-s17-13-v2`: QP 75 marks, 11 numbered questions, 19 printed pages plus one blank; matching published MS 14 printed pages, maximum 75. Q4 three-dimensional vectors is explicitly retained as legacy/off-syllabus. Regression checks all 11 questions, ordered topic assignments and exact QP URL. Browser acceptance checks all 31 M/J 2017 P1 questions across /11, /12 and /13 and all three exact QP links. **PR not yet opened; open it and wait for full CI before merge.**
 >
-> **Resume next:** verify and map **9709/13/M/J/17** (Maths P1 variant 3). Inspect the exact Cambridge QP and matching published MS, confirm cover identity, question count and final endpoint, then map every question. Continue 2017 Maths P1/P4 and Physics P1/P2/P3 only, preserving exact variants through 2015.
+> **Resume next:** verify and map **9709/41/M/J/17** (Maths Paper 4 Mechanics variant 1). Inspect the exact Cambridge QP and matching published MS, confirm cover identity, question count and final endpoint. Continue 2017 Maths P1/P4 and Physics P1/P2/P3 only, preserving exact variants through 2015.
 >
-> **Current totals:** 4,660 references (Physics 2,996; Maths 1,105; CS 559).
+> **Working totals:** 4,671 references (Physics 2,996; Maths 1,116; CS 559). Main remains at 4,660 until the current component is merged.
 >
 > **Limitations:** Public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance remain unverified. Cursor/AlphaCode automation is retired; active workflow is ChatGPT + Claude only.
 

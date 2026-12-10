@@ -4,7 +4,31 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `e360551cca1be3bf1019b4196f4aafb68d660901`
+**Current main code checkpoint:** `6e391c70a867509419799c0ab7334a59b0d6b2c5`
+
+## 83. Current checkpoint — 11 December 2026, PR #220 merged; fifth 2017 Maths component mapped on working branch
+
+### Latest main checkpoint — PR #220 merged
+- PR #220 added all ten questions from 9709/12/M/J/17 and merged into `main` as `6e391c70a867509419799c0ab7334a59b0d6b2c5`.
+- The previous PR #219 and #220 both passed their complete Useful Tools validation workflows before merge.
+
+### Completed source audit and working-branch mapping — 9709/13/M/J/17
+- Exact Cambridge QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s17_qp_13.pdf`. The cover identifies Mathematics 9709/13, Paper 1 Pure Mathematics 1, May/June 2017, 1 hour 45 minutes, 75 marks, 19 printed pages plus one blank page.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s17_ms_13.pdf`. The cover identifies 9709/13, May/June 2017, Published, maximum 75, 14 printed pages. The Q1–Q11 marking entries were checked.
+- Endpoint: **11 numbered questions**, Q11(iii) is the final part; 75 marks. The question paper and matching mark scheme were inspected via readable Dynamic Papers copies, with the exact direct Cambridge archive URLs retained in the map.
+- Question classification: Q1 binomial expansion (1.6); Q2 geometric progression and sum to infinity (1.6); Q3 curve intersections solved using a quadratic substitution (1.1); Q4 three-dimensional vectors (legacy/off-syllabus); Q5 trigonometric identity/equation (1.5); Q6 tangent/normal and differentiation (1.7); Q7 radians, sectors and circular measure (1.4); Q8 straight-line geometry (1.3); Q9 completing the square and inverse functions/domain (1.1, 1.2); Q10 integration/area/volume of revolution and rate of change (1.7, 1.8); Q11 differentiation, arithmetic progression condition and recovering a curve from its gradient (1.6, 1.7, 1.8).
+- Added all 11 question references, exact ordered topic-array regression, continuous Q1–Q11 endpoint check, exact QP URL check, and explicit legacy handling for Q4. Browser acceptance now checks all 31 questions across M/J P1 /11, /12 and /13, all three exact QP links, and all legacy-vector items.
+- No question wording, diagrams, answers or mark-scheme content is stored.
+
+### Working totals and validation status
+- Working branch: `topical/2017-9709-p1-s17-13-v2`, based on main `6e391c70a867509419799c0ab7334a59b0d6b2c5`.
+- Working totals: **4,671 references** (Physics **2,996**, Maths **1,116**, CS **559**). Main remains at 4,660 until this component merges.
+- 2017 mapping: **5/39** (Maths **5/14**, Physics **0/25**); independent inventory verified 39/39.
+- Full CI is triggered when PR is opened. Do not merge until all data regressions, syntax checks and all three browser acceptance suites pass.
+
+### Resume point
+- Next component: **9709/41/M/J/17**, Maths Paper 4 Mechanics, variant 1. Verify exact QP/MS identity and final question endpoint before mapping.
+- Continue 2017 in the reconciled session/component order; then 2016 and 2015 source audit. Scope remains AS Maths P1/P4 and Physics P1/P2/P3 only.
 
 ## 82. Current checkpoint — 11 December 2026, PR #219 merged; fourth 2017 Maths component mapped
 
