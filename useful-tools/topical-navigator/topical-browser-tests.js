@@ -68,7 +68,7 @@ const server=http.createServer((req,res)=>{
   await page.selectOption("#tn-paper","p1");
   check((await page.locator("#tn-syllabus-count").textContent()).includes("8 syllabus topics"),"selected syllabus coverage count is visible");
   check(await page.locator(".tn-archive-card").count()>0,"indexed paper catalogue populates full-paper archive");
-  check(await page.locator(".tn-result").count()===682,"default Maths P1 includes all mapped questions across the audited 2017–2026 variants, including 2017 F/M /12 and M/J /11–/12 plus all audited 2018–2026 variants");
+  check(await page.locator(".tn-result").count()===693,"default Maths P1 includes all mapped questions across the audited 2017–2026 variants, including 2017 F/M /12 and M/J /11–/13 plus all audited 2018–2026 variants");
   await page.selectOption("#tn-year","24");
   await page.selectOption("#tn-session","w");
   const onMathsP1Text=await page.locator("#tn-question-results").textContent();
