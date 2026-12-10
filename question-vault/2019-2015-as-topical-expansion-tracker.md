@@ -1,11 +1,11 @@
 # AS topical question-bank expansion — 2019 to 2015
 
-**Current working branch:** `topical/2018-physics-mj-p2-23-ci2`  
+**Current working branch:** `topical/2018-physics-mj-p3-32`  
 **Base branch:** `main`  
 **Start date:** 9 December 2026 (PKT)  
 **Scope:** Cambridge 9709 Mathematics P1/P4 and 9702 Physics P1/P2/P3 only  
 **Target years:** 2019, 2018, 2017, 2016, 2015, descending  
-**Current status:** 2019 complete (14 Maths + 25 Physics AS components mapped); 2018 inventory independently reconciled (14 Maths + 25 Physics expected AS components; 39 catalogue keys present); 35 of 39 mapped (Maths 14/14, Physics 21/25)
+**Current status:** 2019 complete (14 Maths + 25 Physics AS components mapped); 2018 inventory independently reconciled (14 Maths + 25 Physics expected AS components; 39 catalogue keys present); 36 of 39 mapped (Maths 14/14, Physics 22/25)
 
 ## Operating rules
 
@@ -898,6 +898,15 @@ Conclusion: the seven mapped components are the complete Paper 1 component inven
 - Both tasks mapped with the established P3 skills: Q1 `1.1–1.4, 2.1–2.3, 3.1`; Q2 `1.1–1.4, 2.2, 3.2–3.4` (prefix `9702-p3-`). Regression verifies both task numbers, ordered skill arrays, topic-level mapping and exact QP URL. Browser acceptance verifies both tasks and the exact direct link.
 - Working-branch totals: **4,616 references** (Physics **2,988**, Maths **1,069**, CS **559**). 2018 progress: **35/39** (Maths 14/14, Physics 21/25).
 - No question wording, diagrams, answers or mark-scheme content is stored. PR #211 is open on the corrected branch. PR #210's first workflow passed data/catalogue/syntax and Workload Manager browser checks but failed the initial Topical Navigator Paper 3 year allowlist, which omitted 2018. Corrected the allowlist in commit `d6a0db244097416cfb3a4775d3d69878c11d8b12`; require a fresh full CI pass before merge.
+
+### Thirty-sixth mapped 2018 component — 9702/32/M/J/18 (active branch)
+
+- Exact QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_qp_32.pdf`; cover confirms Paper 3 Advanced Practical Skills 2, May/June 2018, two hours, two tasks, 40 marks, 12 printed pages.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_ms_32.pdf`; Published, maximum 40, seven printed pages; both tasks and final evaluation parts checked.
+- Q1: rolling sphere on a track; six height/time readings, 1/t² vs h graph, gradient/intercept and constants. Q2: stationary-wave patterns on strings of two diameters; length and blade displacement, uncertainty, wavelength/frequency, relationship testing and evaluation.
+- Both tasks mapped with the established P3 skills: Q1 `1.1–1.4, 2.1–2.3, 3.1`; Q2 `1.1–1.4, 2.2, 3.2–3.4` (prefix `9702-p3-`). Regression verifies both tasks, ordered skill arrays, topic-level mapping and exact QP URL. Browser acceptance checks all four M/J P3 tasks across /31 and /32 and both exact direct QP links.
+- Working-branch totals: **4,618 references** (Physics **2,990**, Maths **1,069**, CS **559**). 2018 progress: **36/39** (Maths 14/14, Physics 22/25).
+- No question wording, diagrams, answers or mark-scheme content is stored. /32 awaits full CI and its PR.
 
 ## Next execution order
 
