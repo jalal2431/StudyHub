@@ -1,21 +1,21 @@
 # StudyHub — ChatGPT Handover
 
-> **Current continuation checkpoint — 10 December 2026 (PKT).** Read Section 77 at the top of `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md` for the latest source audit, 2018 completion status, totals, CI gate and resume point.
+> **Current continuation checkpoint — 11 December 2026 (PKT).** Read Section 78 at the top of STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md and the 2017 inventory section in question-vault/2019-2015-as-topical-expansion-tracker.md.
 >
-> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Latest merge:** `2d9150d21ee3189ed01051b17300495718223065` (PR #214) · **Active branch:** `topical/2018-physics-mj-p3-35`
+> **Repository:** jalal2431/StudyHub · **Production branch:** main · **Latest main commit:** 988877d4c62db4bc136aa5667ce8fdfc3b2114db · **Working branch:** topical/2017-inventory-audit-v1 (based on that main commit).
 >
-> **Current topical expansion:** 2019 complete. **2018 complete: 39/39 components** (Maths 14/14, Physics 25/25). Active branch has **4,624 references** (Physics 2,996; Maths 1,069; CS 559).
+> **Topical-bank status:** 2019 complete. 2018 complete: **39/39 components mapped** (Maths 14/14, Physics 25/25). 2017 independent inventory is now verified: **39 expected components** (Maths 14, Physics 25) across F/M, M/J and O/N, all matching the existing catalogue manifests. 2017 question mapping is **0/39**; do not confuse inventory verification with topical mapping.
 >
-> **Latest merge:** PR #214 added both tasks for 9702/34/M/J/18, merged as `2d9150d21ee3189ed01051b17300495718223065`. Full workflow #48605343090 passed all 19 steps and all three browser suites.
+> **Validation:** the full Useful Tools workflow #48606655441 passed on the exact latest main commit. Added past-papers/catalogue-tests.js coverage for all six 2017 subject/session sets, exact component membership and matching direct QP/MS filename patterns. The 2017 threshold sources and expected component lists are documented in the tracker.
 >
-> **Current branch work:** 9702/35/M/J/18 P3 is source-verified and mapped: two tasks, 40 marks, two hours, QP 11 printed pages plus one blank; matching published MS seven pages. Q1 metre-rule equilibrium, y vs x graph and unknown mass; Q2 induced current in a coil with oscillating magnet, period/frequency, coil turns, current and relationship testing. Both use established P3 practical-skill arrays. Regression and browser acceptance cover all ten M/J P3 tasks across /31–/35 and all five exact QP links. **This branch has not yet had a PR/full CI run.**
+> **Resume next:** start mapping **9709/12/F/M/17** (Maths P1). First verify the exact Cambridge QP and matching published MS, cover identity, question count and final endpoint. Then classify every numbered question and add exact-source/endpoint regression and browser acceptance. Continue 2017 Maths P1/P4 and Physics P1/P2/P3 only; preserve every exact variant and work toward 2015.
 >
-> **Resume next:** after /35 is fully validated and merged, begin the **2017 inventory audit** using session grade-threshold tables and catalogue evidence. Then map Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only, year-by-year to 2015. Preserve exact variants; do not copy question wording, diagrams or mark-scheme content.
+> **Current totals:** 4,624 references (Physics 2,996; Maths 1,069; CS 559). The 2017 inventory audit adds no question references; it only makes the expected component inventory testable.
 >
 > **Limitations:** Public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance remain unverified. Cursor/AlphaCode automation is retired; active workflow is ChatGPT + Claude only.
 
 
-**Last updated:** 9 December 2026  
+**Last updated:** 11 December 2026 (PKT)  **Last updated:** 9 December 2026  
 **Repository:** `jalal2431/StudyHub`  
 **Primary Paper 2 branch:** `cs/paper2-notes`  
 **Pseudocode workshop branch:** `cs/pseudocode-workshop`
