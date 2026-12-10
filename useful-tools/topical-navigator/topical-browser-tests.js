@@ -1199,7 +1199,7 @@ await page.selectOption("#tn-subject","cs");
   check(await page.locator(".tn-result").count()===120&&["9702/11/M/J/18 Q1","9702/11/M/J/18 Q40","9702/12/M/J/18 Q1","9702/12/M/J/18 Q40","9702/13/M/J/18 Q1","9702/13/M/J/18 Q20","9702/13/M/J/18 Q40"].every(code=>mj18PhysicsP1Text.includes(code)),"Physics P1 M/J 2018 exposes all 120 MCQs across /11, /12 and /13");
   check(["9702_s18_qp_11.pdf","9702_s18_qp_12.pdf","9702_s18_qp_13.pdf"].every(file=>mj18PhysicsP1Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/"+file)),"Physics P1 M/J 2018 /11, /12 and /13 open their exact direct QPs");
 
-  // 2018 M/J Physics P2 /21 and /22: all fourteen structured questions and exact direct QPs.
+  // 2018 M/J Physics P2 /21, /22 and /23: all twenty-one structured questions and exact direct QPs.
   await page.selectOption("#tn-subject","physics");
   await page.selectOption("#tn-paper","p2");
   await page.selectOption("#tn-year","18");
@@ -1208,8 +1208,8 @@ await page.selectOption("#tn-subject","cs");
   await page.selectOption("#tn-topic","all");
   const mj18PhysicsP2Text=await page.locator("#tn-question-results").textContent();
   const mj18PhysicsP2Links=await page.locator('.tn-result a:has-text("Open question paper")').evaluateAll(links=>links.map(link=>link.getAttribute("href")));
-  check(await page.locator(".tn-result").count()===14&&["9702/21/M/J/18 Q1","9702/21/M/J/18 Q7","9702/22/M/J/18 Q1","9702/22/M/J/18 Q7"].every(code=>mj18PhysicsP2Text.includes(code)),"Physics P2 M/J 2018 exposes all fourteen questions across /21 and /22");
-  check(["9702_s18_qp_21.pdf","9702_s18_qp_22.pdf"].every(file=>mj18PhysicsP2Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/"+file)),"Physics P2 M/J 2018 /21 and /22 open their exact direct QPs");
+  check(await page.locator(".tn-result").count()===21&&["9702/21/M/J/18 Q1","9702/21/M/J/18 Q7","9702/22/M/J/18 Q1","9702/22/M/J/18 Q7","9702/23/M/J/18 Q1","9702/23/M/J/18 Q7"].every(code=>mj18PhysicsP2Text.includes(code)),"Physics P2 M/J 2018 exposes all twenty-one questions across /21, /22 and /23");
+  check(["9702_s18_qp_21.pdf","9702_s18_qp_22.pdf","9702_s18_qp_23.pdf"].every(file=>mj18PhysicsP2Links.includes("https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/"+file)),"Physics P2 M/J 2018 /21, /22 and /23 open their exact direct QPs");
 
   // 2018 O/N Physics P1 /12: all forty MCQs and the exact direct question paper.
   await page.selectOption("#tn-subject","physics");
