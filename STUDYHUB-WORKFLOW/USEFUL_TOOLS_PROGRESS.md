@@ -4,7 +4,31 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `26a829080841b64cb877646acea15b18ddbd4bd2`
+**Current main code checkpoint:** `975431c9bb7163df2b71ef46e232c6f50c5298b6`
+
+## 74. Current checkpoint — 10 December 2026, PR #211 merged; 9702/32 M/J 2018 mapped
+
+### PR #211 merged — M/J 2018 Physics P2 /23 and P3 /31
+- PR #211 added all seven structured questions from 9702/23/M/J/18 and both practical tasks from 9702/31/M/J/18; squash-merged as `975431c9bb7163df2b71ef46e232c6f50c5298b6`.
+- Full Useful Tools workflow **#48603055194**, on exact PR #211 head `231c015d05634e1a74db32ef406e3046bda7bf57`, passed all 19 steps: data regressions, catalogue validation, syntax checks, Playwright installation, Workload Manager, Topical Navigator and Study Timer browser suites, and cleanup.
+- The initial PR #210 run exposed a stale initial Paper 3 browser-year allowlist that excluded 2018. Corrected it to include 2018 and opened PR #211 on a fresh branch to ensure full CI ran on the corrected exact head. PR #210 was closed unmerged; PR #211 is the merged source of truth.
+
+### M/J 2018 Physics P3 /32 — source audit and mapping
+- Exact QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_qp_32.pdf`; cover confirms Physics 9702/32, Paper 3 Advanced Practical Skills 2, May/June 2018, two hours, two tasks, 40 marks, 12 printed pages.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_ms_32.pdf`; Published, maximum 40, seven printed pages; both task sections and final evaluation parts checked.
+- Q1: rolling sphere on a track; six height/time sets, calculate 1/t², graph 1/t² against h, derive gradient/intercept constants.
+- Q2: stationary-wave patterns on strings of two diameters; measure string length and blade displacement, estimate uncertainty, calculate wavelength/frequency, test a relationship and evaluate limitations/improvements.
+- Both tasks use the established P3 practical-skill arrays: Q1 `1.1–1.4, 2.1–2.3, 3.1`; Q2 `1.1–1.4, 2.2, 3.2–3.4` (prefix `9702-p3-`). Regression verifies both task numbers, ordered skill arrays, topic-level mapping and exact QP URL. Browser acceptance now checks all four M/J P3 tasks across /31 and /32 and both exact direct QP links.
+- No question wording, diagrams, answers or mark-scheme content is stored.
+
+### Working totals and validation status
+- Branch `topical/2018-physics-mj-p3-32`, based on merged main `975431c9bb7163df2b71ef46e232c6f50c5298b6`: **4,618 references** (Physics **2,990**, Maths **1,069**, CS **559**). 2018 progress: **36/39** (Maths 14/14, Physics 22/25).
+- /32 is mapped on the active branch but not yet in a PR. Run the full Useful Tools workflow on the exact PR head and merge only after all data, syntax and three browser suites pass.
+
+### Resume point
+- Active branch: `topical/2018-physics-mj-p3-32`.
+- Next component: **9702/33/M/J/18**, Physics P3. Verify exact Cambridge QP/MS, task count and endpoint before mapping; then continue /34 and /35.
+- Scope remains Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only, year-by-year toward 2015.
 
 ## 73. Current checkpoint — 10 December 2026, PR #210 Topical Navigator filter correction
 
