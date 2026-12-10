@@ -1334,9 +1334,14 @@ await page.selectOption("#tn-subject","cs");
   await page.selectOption("#tn-session","s");
   await page.selectOption("#tn-chapter","all");
   const mj17MathsP4V41Text=await page.locator("#tn-question-results").textContent();
-  check(await page.locator(".tn-result").count()===7&&["9709/41/M/J/17 Q1","9709/41/M/J/17 Q7"].every(code=>mj17MathsP4V41Text.includes(code)),"Maths Mechanics M/J 2017 /41 exposes all seven questions");
+  check(await page.locator(".tn-result").count()===13&&["9709/41/M/J/17 Q1","9709/41/M/J/17 Q7","9709/42/M/J/17 Q1","9709/42/M/J/17 Q6"].every(code=>mj17MathsP4V41Text.includes(code)),"Maths Mechanics M/J 2017 exposes all 13 questions across /41 and /42");
   const mj17MathsP4V41Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9709/41/M/J/17 Q1",exact:true})});
   check(await mj17MathsP4V41Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s17_qp_41.pdf","Maths Mechanics M/J 2017 /41 opens its exact direct QP");
+
+  const mj17MathsP4AllText=await page.locator("#tn-question-results").textContent();
+  const mj17MathsP4V42Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9709/42/M/J/17 Q1",exact:true})});
+  check(await page.locator(".tn-result").count()===13&&["9709/41/M/J/17 Q1","9709/41/M/J/17 Q7","9709/42/M/J/17 Q1","9709/42/M/J/17 Q6"].every(code=>mj17MathsP4AllText.includes(code)),"Maths Mechanics M/J 2017 exposes all 13 questions across /41 and /42");
+  check(await mj17MathsP4V42Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s17_qp_42.pdf","Maths Mechanics M/J 2017 /42 opens its exact direct QP");
 
   await page.selectOption("#tn-year","18");
   await page.selectOption("#tn-session","m");

@@ -1,18 +1,18 @@
 # StudyHub — ChatGPT Handover
 
-> **Current continuation checkpoint — 11 December 2026 (PKT).** Read Section 84 at the top of `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md` and the 2017 inventory/component register in `question-vault/2019-2015-as-topical-expansion-tracker.md`.
+> **Current continuation checkpoint — 11 December 2026 (PKT).** Read Section 85 at the top of `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md` and the 2017 inventory/component register in `question-vault/2019-2015-as-topical-expansion-tracker.md`.
 >
-> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Latest merge:** `fa213b6756deab9488906f632fedab62b0c65f44` (PR #221) · **Working branch:** `topical/2017-9709-p4-s17-41-v1`.
+> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Latest merge:** `befc6827acb4dd5be269282ff95867bb2bf09bc5` (PR #222) · **Working branch:** `topical/2017-9709-p4-s17-42-v1`.
 >
-> **Topical-bank status:** 2019 complete; 2018 complete (39/39); 2017 inventory verified (39/39 expected). 2017 mapping is **6/39**: Maths 6/14, Physics 0/25. Mapped components: 9709/12/F/M/17, 9709/42/F/M/17, 9709/11/M/J/17, 9709/12/M/J/17, 9709/13/M/J/17, and 9709/41/M/J/17 on the current working branch.
+> **Topical-bank status:** 2019 complete; 2018 complete (39/39); 2017 inventory verified (39/39 expected). 2017 mapping is **7/39**: Maths 7/14, Physics 0/25. Mapped components: 9709/12/F/M/17, 9709/42/F/M/17, 9709/11/M/J/17, 9709/12/M/J/17, 9709/13/M/J/17, 9709/41/M/J/17 and 9709/42/M/J/17 on the current working branch.
 >
-> **Latest merge:** PR #221 added all eleven questions from 9709/13/M/J/17 and merged as `fa213b6756deab9488906f632fedab62b0c65f44`. Workflow #48660315948 passed the full suite. The first run had a stale default Maths P1 total (682); updated to 693 and the full rerun passed.
+> **Latest merge:** PR #222 added all seven questions from 9709/41/M/J/17 and merged as `befc6827acb4dd5be269282ff95867bb2bf09bc5`. Workflow #48661302458 passed the full suite after relocating the /41 browser assertion into the correct Maths P4 test section.
 >
-> **Current branch work:** 9709/41/M/J/17 is source-verified and mapped on `topical/2017-9709-p4-s17-41-v1`: QP 50 marks, seven numbered questions, 11 printed pages plus one blank; matching published MS 10 printed pages, maximum 50. All Q1–Q7 topic arrays and exact QP URL have regression coverage; browser acceptance checks all seven cards and the direct QP link. **PR not yet opened; open it and wait for full CI before merge.**
+> **Current branch work:** 9709/42/M/J/17 is source-verified and mapped on `topical/2017-9709-p4-s17-42-v1`: QP 50 marks, six numbered questions, 11 printed pages plus one blank; matching published MS nine printed pages, maximum 50. Regression checks all six questions, ordered Mechanics topic assignments and exact QP URL. Browser acceptance checks all 13 M/J 2017 P4 questions across /41 and /42 and both exact QP links. **PR not yet opened; open it and wait for full CI before merge.**
 >
-> **Resume next:** verify and map **9709/42/M/J/17** (Maths Paper 4 Mechanics variant 2). Inspect the exact Cambridge QP and matching published MS, confirm cover identity, question count and final endpoint. Continue 2017 Maths P1/P4 and Physics P1/P2/P3 only, preserving exact variants through 2015.
+> **Resume next:** verify and map **9709/43/M/J/17** (Maths Paper 4 Mechanics variant 3). Inspect the exact Cambridge QP and matching published MS, confirm cover identity, question count and final endpoint. Continue 2017 Maths P1/P4 and Physics P1/P2/P3 only, preserving exact variants through 2015.
 >
-> **Working totals:** 4,678 references (Physics 2,996; Maths 1,123; CS 559). Main remains at 4,671 until the current component is merged.
+> **Working totals:** 4,684 references (Physics 2,996; Maths 1,129; CS 559). Main remains at 4,678 until the current component is merged.
 >
 > **Limitations:** Public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance remain unverified. Cursor/AlphaCode automation is retired; active workflow is ChatGPT + Claude only.
 
