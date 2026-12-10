@@ -1,14 +1,16 @@
 # StudyHub — ChatGPT Handover
 
-> **Current continuation checkpoint — 10 December 2026 (PKT).** Read Section 73 at the top of `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md` for current CI status and Section 72 for the /23 and /31 source audits.
+> **Current continuation checkpoint — 10 December 2026 (PKT).** Read Section 74 at the top of `STUDYHUB-WORKFLOW/USEFUL_TOOLS_PROGRESS.md` for the latest source audit, totals, CI gate and resume point.
 >
-> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Current main:** `26a829080841b64cb877646acea15b18ddbd4bd2` · **Active branch:** `topical/2018-physics-mj-p2-23-ci2` · **PR:** #211 (open)
+> **Repository:** `jalal2431/StudyHub` · **Production branch:** `main` · **Latest merge:** `975431c9bb7163df2b71ef46e232c6f50c5298b6` (PR #211) · **Active branch:** `topical/2018-physics-mj-p3-32`
 >
-> **Current topical expansion:** 2019 complete. 2018 inventory reconciled at 39 components; 35/39 mapped (Maths 14/14, Physics 21/25). Active branch has **4,616 references** (Physics 2,988; Maths 1,069; CS 559).
+> **Current topical expansion:** 2019 complete (14 Maths + 25 Physics AS components). 2018 inventory reconciled at 39 components; 36/39 mapped (Maths 14/14, Physics 22/25). Active branch has **4,618 references** (Physics 2,990; Maths 1,069; CS 559).
 >
-> **Current PR #210 work:** 9702/23/M/J/18 P2 and 9702/31/M/J/18 P3 are source-verified and mapped. The first PR #210 workflow #48602229485 passed data/catalogue/syntax checks and Workload Manager browser acceptance, but failed Topical Navigator browser acceptance because an initial Paper 3 year filter allowlist omitted 2018. Updated the allowlist in commit `d6a0db244097416cfb3a4775d3d69878c11d8b12`; PR #211 carries the corrected head for a fresh full workflow. Do not merge until all 19 steps and all three browser suites pass.
+> **Latest merge:** PR #211 added all seven questions for 9702/23/M/J/18 and both practical tasks for 9702/31/M/J/18, merged as `975431c9bb7163df2b71ef46e232c6f50c5298b6`. Full workflow #48603055194 passed all 19 steps and all three browser suites. PR #210's stale P3 year allowlist issue was fixed and PR #210 closed unmerged; PR #211 is the validated merged result.
 >
-> **Resume next:** after PR #210 is fully validated and merged, verify and map **9702/32/M/J/18**, Physics P3, then /33–/35. Keep scope to Cambridge AS Maths P1/P4 and Physics P1/P2/P3. Do not copy question wording, diagrams or mark-scheme content.
+> **Current branch work:** 9702/32/M/J/18 P3 is source-verified and mapped: two tasks, 40 marks, two hours, QP 12 pages; matching published MS seven pages. Q1 rolling-sphere motion and 1/t² vs h graph; Q2 stationary waves on two strings, wavelength/frequency, uncertainty and evaluation. Both use the established P3 practical-skills arrays. Regression and browser acceptance cover both tasks, all four M/J P3 tasks across /31 and /32, and exact QP links. **This branch has not yet had a PR/full CI run.**
+>
+> **Resume next:** verify and map **9702/33/M/J/18**, Physics P3, then /34 and /35. Keep scope to Cambridge AS Maths P1/P4 and Physics P1/P2/P3; preserve exact variants and do not copy question wording, diagrams or mark-scheme content.
 >
 > **Limitations:** Public Pages visual smoke testing and real-account Supabase sign-in/cross-device acceptance remain unverified. Cursor/AlphaCode automation is retired; active workflow is ChatGPT + Claude only.
 
