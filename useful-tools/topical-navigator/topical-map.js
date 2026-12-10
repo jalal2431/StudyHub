@@ -271,6 +271,12 @@ addTopics("physics","p3","9702","18","s","33","https://pastpapers.papacambridge.
  {question:2,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]}
 ]);
 
+// 2018 May/June AS Physics Paper 3, component 34 — two practical tasks.
+addTopics("physics","p3","9702","18","s","34","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_qp_34.pdf",[
+ {question:1,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.1","9702-p3-2.2","9702-p3-2.3","9702-p3-3.1"]},
+ {question:2,topicIds:["9702-p3-1.1","9702-p3-1.2","9702-p3-1.3","9702-p3-1.4","9702-p3-2.2","9702-p3-3.2","9702-p3-3.3","9702-p3-3.4"]}
+]);
+
 // 2018 October/November AS Physics Paper 1, component 12 — all 40 MCQs.
 addChapterTopics("18","w","12","https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w18_qp_12.pdf",[
  [1],[1],[1],[1],[1],[2],[3],[3],[3],[3],
