@@ -1310,6 +1310,14 @@ await page.selectOption("#tn-subject","cs");
   check(await fm17MathsP1Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m17_qp_12.pdf","Maths P1 F/M 2017 /12 opens its exact direct QP");
 
   await page.selectOption("#tn-paper","p4");
+  await page.selectOption("#tn-year","17");
+  await page.selectOption("#tn-session","m");
+  await page.selectOption("#tn-chapter","all");
+  const fm17MathsP4Text=await page.locator("#tn-question-results").textContent();
+  check(await page.locator(".tn-result").count()===6&&["9709/42/F/M/17 Q1","9709/42/F/M/17 Q6"].every(code=>fm17MathsP4Text.includes(code)),"Maths Mechanics F/M 2017 /42 exposes all six questions");
+  const fm17MathsP4Card=page.locator(".tn-result").filter({has:page.getByRole("heading",{name:"9709/42/F/M/17 Q1",exact:true})});
+  check(await fm17MathsP4Card.locator('a:has-text("Open question paper")').getAttribute("href")==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m17_qp_42.pdf","Maths Mechanics F/M 2017 /42 opens its exact direct QP");
+
   await page.selectOption("#tn-year","18");
   await page.selectOption("#tn-session","m");
   await page.selectOption("#tn-chapter","all");
