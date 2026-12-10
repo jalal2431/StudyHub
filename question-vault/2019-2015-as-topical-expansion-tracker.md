@@ -1,11 +1,11 @@
 # AS topical question-bank expansion — 2019 to 2015
 
-**Current working branch:** `topical/2018-physics-mj-p3-34`  
+**Current working branch:** `topical/2018-physics-mj-p3-35`  
 **Base branch:** `main`  
 **Start date:** 9 December 2026 (PKT)  
 **Scope:** Cambridge 9709 Mathematics P1/P4 and 9702 Physics P1/P2/P3 only  
 **Target years:** 2019, 2018, 2017, 2016, 2015, descending  
-**Current status:** 2019 complete (14 Maths + 25 Physics AS components mapped); 2018 inventory independently reconciled (14 Maths + 25 Physics expected AS components; 39 catalogue keys present); 38 of 39 mapped (Maths 14/14, Physics 24/25)
+**Current status:** 2019 complete (14 Maths + 25 Physics AS components mapped); 2018 inventory independently reconciled (14 Maths + 25 Physics expected AS components; 39 catalogue keys present); 39 of 39 mapped (Maths 14/14, Physics 25/25)
 
 ## Operating rules
 
@@ -926,11 +926,20 @@ Conclusion: the seven mapped components are the complete Paper 1 component inven
 - Working-branch totals: **4,622 references** (Physics **2,994**, Maths **1,069**, CS **559**). 2018 progress: **38/39** (Maths 14/14, Physics 24/25).
 - No question wording, diagrams, answers or mark-scheme content is stored. /34 awaits full CI and its PR.
 
+### Thirty-ninth mapped 2018 component — 9702/35/M/J/18 (active branch)
+
+- Exact QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_qp_35.pdf`; cover confirms Paper 3 Advanced Practical Skills 1, May/June 2018, two hours, two tasks, 40 marks, 11 printed pages plus one blank.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_ms_35.pdf`; Published, maximum 40, seven printed pages; both tasks and final evaluation parts checked.
+- Q1: metre-rule equilibrium with two masses; six x/y readings, y against x graph, gradient/intercept and unknown mass. Q2: induced current in a coil with oscillating magnet; period/frequency, coil turns and maximum current, uncertainty, I=knf relationship and evaluation.
+- Both tasks mapped with established P3 skills: Q1 `1.1–1.4, 2.1–2.3, 3.1`; Q2 `1.1–1.4, 2.2, 3.2–3.4` (prefix `9702-p3-`). Regression verifies both tasks, ordered skill arrays, topic-level mapping and exact QP URL. Browser acceptance verifies all ten M/J P3 tasks across /31–/35 and all five exact QP links.
+- Working-branch totals: **4,624 references** (Physics **2,996**, Maths **1,069**, CS **559**). 2018 progress: **39/39** (Maths 14/14, Physics 25/25).
+- No question wording, diagrams, answers or mark-scheme content is stored. /35 awaits full CI and its PR.
+
 ## Next execution order
 
 1. **2019 is complete:** 14 Maths P1/P4 components and all 25 independently reconciled Physics AS P1/P2/P3 components are mapped and endpoint-tested.
-2. **2018 inventory is reconciled:** 14 Maths + 25 Physics components (39 total) are supported by the session grade-threshold tables and present in the catalogue. 2018 O/N Physics P3 variants /31, /33, /34, /35 and /36 are all mapped. F/M Physics P1 /12, P2 /22 and P3 /33 are mapped. M/J Physics P1 /11–/13 and P2 /21 are mapped on a clean branch; next: validate/merge these four, then map M/J P2 /22–/23 and P3 /31–/35.
-3. Map 2018 year-by-year, subject-by-subject and component-by-component; verify every exact QP/MS pair and final question/task endpoint.
+2. **2018 is complete:** all 39 catalogue-listed AS components are mapped and validated (Maths 14/14, Physics 25/25), including every expected variant for P1/P2/P3 and P1/P4 within scope. No 2018 component remains pending. Begin the 2017 inventory reconciliation next.
+3. Map 2017 year-by-year, subject-by-subject and component-by-component; verify every exact QP/MS pair and final question/task endpoint.
 4. Run catalogue-to-map, source and endpoint regressions; mark 2018 complete only when all 39 expected components are verified and mapped.
 5. Repeat for 2017 and 2016.
 6. For 2015, first determine whether the requested 9709/9702 syllabuses and paper archives provide a usable, complete source set; add catalogue records only with exact QP/MS evidence.
