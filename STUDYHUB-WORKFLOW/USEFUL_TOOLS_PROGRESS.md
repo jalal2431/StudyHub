@@ -4,7 +4,29 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `988877d4c62db4bc136aa5667ce8fdfc3b2114db`
+**Current main code checkpoint:** `5bb09712355ed78d6c810cba2b32219a38986f20`
+
+## 79. Current checkpoint — 11 December 2026, PR #216 merged; first 2017 Maths P1 mapped
+
+### PR #216 merged — 2017 AS inventory regression
+- PR #216 added exact 2017 catalogue inventory coverage and merged as 5bb09712355ed78d6c810cba2b32219a38986f20.
+- Full Useful Tools workflow #48648126123 passed all 19 steps, including paper-catalogue tests, topical-map/catalogue validation, syntax checks and all three browser acceptance suites.
+- The six 2017 expected component sets remain verified at **39/39** (Maths 14, Physics 25). No topical references were added by the inventory-only PR.
+
+### Completed source audit and mapping — 9709/12/F/M/17
+- Exact Cambridge QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m17_qp_12.pdf. Cover confirms Mathematics 9709/12, Paper 1 Pure Mathematics 1, February/March 2017, 1 hour 45 minutes, 75 marks and 20 printed pages.
+- Matching published MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_m17_ms_12.pdf. Cover confirms 9709/12, March 2017, Published, maximum 75 and 13 printed pages. Q1–Q10 marking entries were checked.
+- Endpoint: ten numbered questions; Q10(iv) is the final part. Total 75 marks.
+- Topic assignments: Q1 quadratics (1.1); Q2 binomial expansion (1.6); Q3 related rates/differentiation (1.7); Q4 circular measure (1.4); Q5 trigonometry (1.5); Q6 three-dimensional vectors (legacy/off-syllabus); Q7 geometric progression and derivatives (1.6, 1.7); Q8 composite/inverse functions and domain (1.2); Q9 tangent/normal on a curve (1.2, 1.7); Q10 stationary point/integration/area (1.7, 1.8).
+- Added ten records with the exact QP source, sequential Q1–Q10 endpoint regression, exact topic arrays and explicit legacy handling for Q6. Browser acceptance checks all ten result cards and the exact direct QP link.
+- No question wording, diagrams, answers or mark-scheme content is stored.
+
+### Working totals and resume point
+- Working branch: topical/2017-9709-p1-m17-v1, based on merged main 5bb09712355ed78d6c810cba2b32219a38986f20.
+- Working totals: **4,634 references** (Physics **2,996**, Maths **1,079**, CS **559**).
+- 2017 mapping: **1/39** (Maths **1/14**, Physics **0/25**); the independent inventory is verified at 39/39.
+- Next component: **9709/42/F/M/17**, Maths Paper 4 Mechanics. Verify exact QP/MS, paper identity, question count and final endpoint before mapping.
+- Keep the scope to Cambridge AS Maths P1/P4 and Physics P1/P2/P3; preserve exact variants and continue toward 2015.
 
 ## 78. Current checkpoint — 11 December 2026, 2017 inventory reconciled
 
