@@ -86,7 +86,7 @@ const m=await open('maths/series.html',{width:390,height:800});
 ok(await m.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'series page: no horizontal scroll at 390px');
 ok(await m.evaluate(()=>[...document.querySelectorAll('[data-tool] svg')].every(s=>s.getBoundingClientRect().width<=window.innerWidth)),'tool graphs fit at 390px');
 const h=await open('maths/index.html');
-ok(await h.locator('#cards .card.soon').count()===1,'hub: 1 chapter in progress');
+ok(await h.locator('#cards .card.soon').count()===0,'hub: no chapters in progress (all 8 written)');
 ok(await h.locator('#cards a[href="series.html"]').count()>=1,'hub: link to the Series chapter');
 ok(await h.evaluate(()=>FORMULAS.filter(f=>f.ch==='se').length===7&&DEFS.filter(d=>d.ch==='se').length===7),'hub: Series formulas (7) and definitions (7)');
 ok(await h.evaluate(()=>FORMULAS.filter(f=>f.ch==='se').every(f=>FSEC.some(r=>r[0]==='se'&&r[1].test(f.name)))&&DEFS.filter(d=>d.ch==='se').every(d=>DSEC.some(r=>r[0]==='se'&&r[1].test(d.term)))),'hub: every Series formula and definition links to a section');

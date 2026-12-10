@@ -1,0 +1,254 @@
+<section class="csec" id="intro">
+<h2>Before you start</h2>
+<p>Integration answers the reverse of the differentiation question: <b>if I know how fast something changes, what is the total?</b> If you know the gradient everywhere, integration rebuilds the curve. If you add up lots of thin strips under a curve, integration gives the exact area, and spinning that area round an axis gives a volume.</p>
+<div class="note"><b>What the syllabus asks for.</b> Four skills, numbered 1.8.1 to 1.8.4 on this site: integrate \((ax+b)^n\) for rational \(n\) (not \(-1\)), with constant multiples, sums and differences, as the reverse of differentiation; find a constant of integration from a point on the curve; evaluate definite integrals, including simple improper cases; and find areas (between a curve and lines parallel to the axes, a line, or another curve) and the volume of revolution about one of the axes. <b>Not in this paper:</b> \(e^x\), \(\dfrac1{ax+b}\), trigonometric integrands, substitution, integration by parts, partial fractions and differential equations (all Paper 3), and the trapezium rule (Paper 2). One small caution: the exact wording of the improper-integral cases was checked only second-hand, so this chapter sticks to the safe, simple kinds.</div>
+<p><b>You will need</b> differentiation (Chapter 7), indices, expanding brackets and solving quadratics. <b>Calculator:</b> a scientific calculator, but it must not be used to integrate. Show the antiderivative and both substituted limits. Non-exact answers go to 3 significant figures; keep exact values until the last line.</p>
+<p class="trap"><b>The volume formulas are not given to you.</b> Learn \(V=\pi\displaystyle\int y^2\,dx\) (about the \(x\)-axis) and \(V=\pi\displaystyle\int x^2\,dy\) (about the \(y\)-axis).</p>
+</section>
+
+<section class="csec" id="strips">
+<h2>1.8.1 Why strips add up to an area</h2>
+<p>To find the area under a curve, cut it into thin vertical strips. Each strip is almost a rectangle: its height is the value of the curve and its width is a small step. So each strip has area about \(f(x)\times\) width, and the total is the sum of all of them. Make the strips thinner and the sum closes in on the exact area. That limit is what \(\displaystyle\int f(x)\,dx\) means: a sum of "\(f(x)\) times a small width".</p>
+<p>Take \(y=x^2\) from \(x=0\) to \(x=3\). With 3 strips of width 1, using the right-hand edge for the height, the sum is \(1+4+9=14\). Using the left-hand edge it is \(0+1+4=5\). The true area (found below) is 9, between the two. With 6 strips the bounds tighten to \(5.125\) and \(11.375\).</p>
+<div class="lab" data-tool="strips"><h3>Strip slider</h3>
+<p class="sub">Pick a curve, a rule for the height of each strip and the number of strips. The estimate approaches the exact area as the strips get thinner.</p>
+<div class="ctl"><label for="st-c">curve</label><select id="st-c"><option value="sq">y = x², 0 to 3</option><option value="cu">y = x³, 0 to 2</option><option value="sr">y = √x, 0 to 4</option><option value="iv">y = 1/x², 1 to 3</option></select></div>
+<div class="ctl"><label for="st-r">height taken at</label><select id="st-r"><option value="L">left edge</option><option value="R">right edge</option><option value="M">midpoint</option></select></div>
+<div class="ctl"><label for="st-n">strips</label><input id="st-n" type="range" min="1" max="200" step="1" value="3"><output id="st-no"></output></div>
+<svg id="st-svg" viewBox="0 0 440 260" role="img" aria-label="Thin rectangles under a curve"></svg>
+<div id="st-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="reverse">
+<h2>1.8.1 Integration as reverse differentiation</h2>
+<p>Differentiating \(x^3\) gives \(3x^2\). So the thing whose derivative is \(3x^2\) is \(x^3\). Going backwards gives the rule: for any rational \(n\) except \(-1\),</p>
+<p style="text-align:center">\(\displaystyle\int x^n\,dx=\dfrac{x^{n+1}}{n+1}+c\): <b>raise the power by one, then divide by the new power</b>.</p>
+<ul>
+<li>A constant multiple stays: \(\displaystyle\int kx^n\,dx=\dfrac{kx^{n+1}}{n+1}+c\).</li>
+<li>Sums and differences are done term by term.</li>
+<li>A constant \(k\) is \(kx^0\), so it integrates to \(kx\).</li>
+<li>Always add \(+c\) for an indefinite integral. A constant disappears when you differentiate, so it must come back when you integrate.</li>
+</ul>
+<div class="ex"><div class="exh">Example 1: a polynomial</div>
+<p>\(\displaystyle\int(6x^2-4x+5)\,dx=2x^3-2x^2+5x+c\). Check by differentiating: \(6x^2-4x+5\). Correct.</p></div>
+<h3>Rewrite first</h3>
+<p>Like differentiation, the rule works on powers of \(x\), so rewrite roots and reciprocals as powers, split fractions and expand brackets first. There is no product or quotient rule for integration here.</p>
+<div class="ex"><div class="exh">Example 2: roots and reciprocals</div>
+<p>\(\displaystyle\int\left(\sqrt x+\dfrac6{x^2}\right)dx=\int(x^{1/2}+6x^{-2})\,dx=\dfrac23x^{3/2}-6x^{-1}+c=\dfrac23x^{3/2}-\dfrac6x+c\).</p></div>
+<div class="ex"><div class="exh">Example 3: split the fraction</div>
+<p>\(\displaystyle\int\dfrac{x^3+4}{x^2}\,dx=\int(x+4x^{-2})\,dx=\dfrac{x^2}2-4x^{-1}+c=\dfrac{x^2}2-\dfrac4x+c\).</p></div>
+<div class="ex"><div class="exh">Example 4: expand first</div>
+<p>\(\displaystyle\int(2x-1)(x+3)\,dx=\int(2x^2+5x-3)\,dx=\dfrac{2x^3}3+\dfrac{5x^2}2-3x+c\).</p></div>
+<div class="lab" data-tool="rewrite"><h3>Rewrite, then integrate</h3>
+<p class="sub">Each expression is a single term. Write it as \(kx^n\), integrate, and type the coefficient and the power of your answer as whole numbers or fractions such as 2/3 (leave out the \(+c\)).</p>
+<div id="rw-q" class="note"></div>
+<div class="ctl"><label for="rw-k">coefficient</label><input id="rw-k" type="text" inputmode="text" size="6" autocomplete="off"></div>
+<div class="ctl"><label for="rw-p">power of x</label><input id="rw-p" type="text" inputmode="text" size="6" autocomplete="off"></div>
+<div class="row"><button class="btn" id="rw-go" type="button">Check</button><button class="btn g" id="rw-next" type="button">Next</button><span id="rw-score" class="tag" role="status"></span></div>
+<div id="rw-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="linear">
+<h2>1.8.1 Powers of a linear bracket</h2>
+<p>The syllabus also asks for \((ax+b)^n\). This is the chain rule backwards. Differentiating \((ax+b)^{n+1}\) gives \((n+1)(ax+b)^n\times a\), so to undo it you divide by <b>both</b> the new power and the inner derivative \(a\):</p>
+<p style="text-align:center">\(\displaystyle\int(ax+b)^n\,dx=\dfrac{(ax+b)^{n+1}}{a(n+1)}+c\), for \(n\neq-1\).</p>
+<p>This only works because the inside is <b>linear</b>. A bracket such as \((x^2+1)^3\) needs a different method (substitution, in Paper 3), and here you would expand it instead.</p>
+<div class="ex"><div class="exh">Example 5</div>
+<p>\(\displaystyle\int(3x+1)^5\,dx=\dfrac{(3x+1)^6}{3\times6}+c=\dfrac{(3x+1)^6}{18}+c\).</p></div>
+<div class="ex"><div class="exh">Example 6: a negative power</div>
+<p>\(\displaystyle\int\dfrac1{(2x-3)^2}\,dx=\int(2x-3)^{-2}dx=\dfrac{(2x-3)^{-1}}{2\times(-1)}+c=-\dfrac1{2(2x-3)}+c\).</p></div>
+<div class="ex"><div class="exh">Example 7: a fractional power</div>
+<p>\(\displaystyle\int\dfrac6{\sqrt{4x+1}}\,dx=\int6(4x+1)^{-1/2}dx=\dfrac{6(4x+1)^{1/2}}{4\times\tfrac12}+c=3\sqrt{4x+1}+c\).</p></div>
+<div class="ex"><div class="exh">Example 8: a negative coefficient of \(x\)</div>
+<p>\(\displaystyle\int(5-2x)^3\,dx=\dfrac{(5-2x)^4}{(-2)\times4}+c=-\dfrac{(5-2x)^4}{8}+c\). The inner derivative is \(-2\), so the sign flips.</p></div>
+<div class="lab" data-tool="linear"><h3>Which antiderivative?</h3>
+<p class="sub">Choose the correct integral. The wrong choices are the usual slips: forgetting the inner derivative, multiplying by it, or dividing by the old power.</p>
+<div id="ln2-q" class="note"></div>
+<div id="ln2-opts" class="optlist"></div>
+<div class="row"><button class="btn g" id="ln2-next" type="button">Next</button><span id="ln2-score" class="tag" role="status"></span></div>
+<div id="ln2-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="constant">
+<h2>1.8.2 The constant of integration</h2>
+<p>\(\dfrac{dy}{dx}=2x+1\) does not describe one curve. It describes a whole <b>family</b>: \(y=x^2+x+c\) for every value of \(c\), the same shape shifted up or down. A single point on the curve fixes \(c\).</p>
+<ol>
+<li>Integrate and keep the \(+c\).</li>
+<li>Substitute the given point's \(x\) and \(y\).</li>
+<li>Solve for \(c\).</li>
+<li>Write the full equation, starting "\(y=\ldots\)".</li>
+</ol>
+<div class="ex"><div class="exh">Example 9: a curve from its gradient</div>
+<p>\(\dfrac{dy}{dx}=2x+1\), through \((1,-2)\). Then \(y=x^2+x+c\). At \((1,-2)\): \(1+1+c=-2\), so \(c=-4\), and \(y=x^2+x-4\).</p></div>
+<div class="ex"><div class="exh">Example 10: from the second derivative</div>
+<p>\(f''(x)=6x-2\), \(f'(1)=4\), \(f(1)=3\). Then \(f'(x)=3x^2-2x+c_1\) and \(3-2+c_1=4\) gives \(c_1=3\). So \(f'(x)=3x^2-2x+3\), \(f(x)=x^3-x^2+3x+c_2\), and \(1-1+3+c_2=3\) gives \(c_2=0\). Hence \(f(x)=x^3-x^2+3x\).</p></div>
+<div class="ex"><div class="exh">Example 11: a bracket</div>
+<p>\(\dfrac{dy}{dx}=\sqrt{2x+1}\), through \((4,10)\). \(y=\dfrac{(2x+1)^{3/2}}{2\times\tfrac32}+c=\dfrac{(2x+1)^{3/2}}3+c\). At \(x=4\): \(\dfrac{9^{3/2}}3=9\), so \(9+c=10\), \(c=1\). Then \(y=\dfrac{(2x+1)^{3/2}}3+1\).</p></div>
+<div class="lab" data-tool="family"><h3>Find the curve</h3>
+<p class="sub">The pale curves are the family for different \(c\). Move the point; the bold curve is the one member that passes through it.</p>
+<div class="ctl"><label for="fm-c">gradient function</label><select id="fm-c"><option value="a">dy/dx = 2x + 1</option><option value="b">dy/dx = 3x² − 6x</option><option value="c">dy/dx = 6x − 2</option></select></div>
+<div class="ctl"><label for="fm-x">point x</label><input id="fm-x" type="range" min="-2" max="3" step="1" value="1"><output id="fm-xo"></output></div>
+<div class="ctl"><label for="fm-y">point y</label><input id="fm-y" type="range" min="-6" max="10" step="1" value="-2"><output id="fm-yo"></output></div>
+<svg id="fm-svg" viewBox="0 0 440 260" role="img" aria-label="A family of curves and the one through the chosen point"></svg>
+<div id="fm-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="definite">
+<h2>1.8.3 Definite integrals</h2>
+<p>A <b>definite integral</b> has limits. If \(F\) is any antiderivative of \(f\), then</p>
+<p style="text-align:center">\(\displaystyle\int_a^bf(x)\,dx=\bigl[F(x)\bigr]_a^b=F(b)-F(a)\).</p>
+<p>The \(+c\) cancels in the subtraction, so leave it out. Write the antiderivative in square brackets with the limits, then substitute the upper limit, then the lower, then subtract. The exam expects you to show this line.</p>
+<div class="ex"><div class="exh">Example 12</div>
+<p>\(\displaystyle\int_1^3(2x+1)\,dx=\bigl[x^2+x\bigr]_1^3=(9+3)-(1+1)=10\).</p></div>
+<div class="ex"><div class="exh">Example 13: roots and reciprocals</div>
+<p>\(\displaystyle\int_1^4\left(\sqrt x+\dfrac1{x^2}\right)dx=\left[\dfrac23x^{3/2}-\dfrac1x\right]_1^4=\left(\dfrac{16}3-\dfrac14\right)-\left(\dfrac23-1\right)=\dfrac{65}{12}\).</p></div>
+<div class="ex"><div class="exh">Example 14: the answer can be zero or small</div>
+<p>\(\displaystyle\int_0^2(3x^2-4x+1)\,dx=\bigl[x^3-2x^2+x\bigr]_0^2=(8-8+2)-0=2\).</p></div>
+<p>Notation reminders: \(\displaystyle\int_a^b f\,dx=-\int_b^a f\,dx\), and \(\displaystyle\int_a^b f\,dx+\int_b^c f\,dx=\int_a^c f\,dx\).</p>
+</section>
+
+<section class="csec" id="signed">
+<h2>1.8.4 Area under a curve: net and total</h2>
+<p>The area between a curve, the \(x\)-axis and two vertical lines is \(\displaystyle\int_a^b y\,dx\) when the curve is <b>above</b> the axis. Where the curve is below the axis, each strip has a negative height, so the integral is <b>negative</b>. A real area cannot be negative.</p>
+<ul>
+<li>The integral over the whole range is the <b>net</b> (signed) area: above-axis parts count positive, below-axis parts negative.</li>
+<li>The <b>total</b> area needs each region on its own. Find where the curve crosses the axis, integrate between consecutive roots, and add the <em>positive</em> sizes of the pieces.</li>
+</ul>
+<div class="ex"><div class="exh">Example 15: net versus total</div>
+<p>\(y=x^2-3x\) crosses the axis at \(x=0\) and \(x=3\). From 0 to 3: \(\displaystyle\int_0^3(x^2-3x)\,dx=\left[\dfrac{x^3}3-\dfrac{3x^2}2\right]_0^3=-\dfrac92\), so that area is \(\dfrac92\). From 3 to 4: \(\displaystyle\int_3^4(x^2-3x)\,dx=\dfrac{11}6\). The net integral from 0 to 4 is \(-\dfrac92+\dfrac{11}6=-\dfrac83\), but the total area is \(\dfrac92+\dfrac{11}6=\dfrac{19}3\).</p></div>
+<div class="ex"><div class="exh">Example 16: an area under a curve</div>
+<p>The area between \(y=x^2+1\), the \(x\)-axis, \(x=1\) and \(x=3\): \(\left[\dfrac{x^3}3+x\right]_1^3=12-\dfrac43=\dfrac{32}3\).</p></div>
+<div class="lab" data-tool="signed"><h3>Net or total?</h3>
+<p class="sub">Choose a curve and the limits. Shaded above the axis is positive, below is negative. The panel gives the net integral, the total area and the roots in the range.</p>
+<div class="ctl"><label for="sa-c">curve</label><select id="sa-c"><option value="a">y = x² − 3x</option><option value="b">y = x³ − 4x</option><option value="c">y = x² − 4</option></select></div>
+<div class="ctl"><label for="sa-a">lower limit a</label><input id="sa-a" type="range" min="-3" max="4" step="1" value="0"><output id="sa-ao"></output></div>
+<div class="ctl"><label for="sa-b">upper limit b</label><input id="sa-b" type="range" min="-3" max="4" step="1" value="4"><output id="sa-bo"></output></div>
+<svg id="sa-svg" viewBox="0 0 440 260" role="img" aria-label="A curve with the area between it and the x-axis shaded"></svg>
+<div id="sa-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="improper">
+<h2>1.8.3 Simple improper integrals</h2>
+<p>Sometimes a limit is \(\infty\), or the function is not defined at a limit. You handle it by replacing that limit with a letter, integrating, and asking what happens as the letter heads to infinity (or to the bad point). Keep to these two simple kinds:</p>
+<ul>
+<li>an infinite upper limit, where the antiderivative has a <b>negative power</b>, so it tends to 0;</li>
+<li>a lower limit of 0 for a power between \(-1\) and 0, such as \(x^{-1/2}\).</li>
+</ul>
+<div class="ex"><div class="exh">Example 17: three improper integrals</div>
+<p>(a) \(\displaystyle\int_1^\infty x^{-2}\,dx=\left[-\dfrac1x\right]_1^\infty=0-(-1)=1\), because \(-\dfrac1a\to0\) as \(a\to\infty\).</p>
+<p>(b) \(\displaystyle\int_0^1x^{-1/2}\,dx=\bigl[2x^{1/2}\bigr]_0^1=2-0=2\).</p>
+<p>(c) \(\displaystyle\int_4^\infty6x^{-3/2}\,dx=\bigl[-12x^{-1/2}\bigr]_4^\infty=0-(-6)=6\).</p></div>
+<p class="trap"><b>Not every infinite integral has a value.</b> \(\displaystyle\int_1^\infty x^{-1/2}\,dx\) has antiderivative \(2x^{1/2}\), which grows without limit, so it has no finite value. A curve can stretch to infinity and still enclose a finite area, but only when its antiderivative settles down.</p>
+</section>
+
+<section class="csec" id="between">
+<h2>1.8.4 Area between two curves</h2>
+<p>For a region bounded above by \(y=f(x)\) and below by \(y=g(x)\):</p>
+<p style="text-align:center">\(\text{Area}=\displaystyle\int_a^b\bigl(f(x)-g(x)\bigr)\,dx\) = <b>top minus bottom</b>.</p>
+<ol>
+<li>Find where the curves meet: set them equal and solve. These are usually the limits.</li>
+<li>Decide which is on top by testing a value between the limits.</li>
+<li>Subtract (top − bottom), simplify, then integrate.</li>
+</ol>
+<p>If the region is a curve and a line, the line is often one boundary. A line \(y=k\) is just another curve.</p>
+<div class="ex"><div class="exh">Example 18: a line and a parabola</div>
+<p>\(y=2x\) and \(y=x^2\) meet where \(x^2=2x\), so \(x=0\) and \(x=2\). At \(x=1\) the line is at 2 and the parabola at 1, so the line is on top. Area \(=\displaystyle\int_0^2(2x-x^2)\,dx=\left[x^2-\dfrac{x^3}3\right]_0^2=4-\dfrac83=\dfrac43\).</p></div>
+<div class="ex"><div class="exh">Example 19: a horizontal line above a curve</div>
+<p>\(y=x^2-4x+6\) meets \(y=3\) where \(x^2-4x+3=0\), so \(x=1\) and \(x=3\). Between them the curve is below the line. Area \(=\displaystyle\int_1^3\bigl(3-(x^2-4x+6)\bigr)dx=\int_1^3(-x^2+4x-3)\,dx=\left[-\dfrac{x^3}3+2x^2-3x\right]_1^3=\dfrac43\).</p></div>
+<div class="lab" data-tool="between"><h3>Top minus bottom</h3>
+<p class="sub">Pick a pair of curves. The tool shows the meeting points, the shaded region and the integral. Tick the box to subtract the wrong way round and see what happens to the sign.</p>
+<div class="ctl"><label for="ab-c">pair</label><select id="ab-c"><option value="a">y = 2x and y = x²</option><option value="b">y = 3 and y = x² − 4x + 6</option><option value="c">y = √x and y = x²</option><option value="d">y = 8 − x² and y = 4</option></select></div>
+<div class="ctl"><label for="ab-w">subtract bottom − top</label><input id="ab-w" type="checkbox"></div>
+<svg id="ab-svg" viewBox="0 0 440 260" role="img" aria-label="Two curves with the region between them shaded"></svg>
+<div id="ab-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="volume">
+<h2>1.8.4 Volumes of revolution</h2>
+<p>Rotate a region through \(360^\circ\) (\(2\pi\) radians) about an axis and it sweeps out a solid. Slice that solid perpendicular to the axis and every slice is a thin <b>disc</b>. For rotation about the \(x\)-axis the disc at \(x\) has radius \(y\), so its area is \(\pi y^2\), and thickness \(dx\). Adding them up:</p>
+<p style="text-align:center">\(V=\pi\displaystyle\int_a^by^2\,dx\) about the \(x\)-axis. About the \(y\)-axis: \(V=\pi\displaystyle\int_c^dx^2\,dy\).</p>
+<ul>
+<li><b>Square the function first</b>, then integrate. Squaring the answer of the integral is wrong.</li>
+<li>For the \(y\)-axis, rewrite \(x^2\) in terms of \(y\) and use <b>\(y\)-limits</b>.</li>
+<li>Keep \(\pi\) as a symbol and leave exact answers as a multiple of \(\pi\).</li>
+</ul>
+<div class="ex"><div class="exh">Example 20: about the \(x\)-axis</div>
+<p>The region under \(y=x^2\) from \(x=0\) to \(x=2\): \(V=\pi\displaystyle\int_0^2x^4\,dx=\pi\left[\dfrac{x^5}5\right]_0^2=\dfrac{32\pi}5\).</p></div>
+<div class="ex"><div class="exh">Example 21: a square root</div>
+<p>Under \(y=\sqrt x\) from 0 to 4: \(V=\pi\displaystyle\int_0^4x\,dx=\pi\left[\dfrac{x^2}2\right]_0^4=8\pi\), because \((\sqrt x)^2=x\).</p></div>
+<h3>Two curves: washers</h3>
+<p>When the region lies between two curves, the slices are discs with a hole (washers). The area of a slice is the outer disc minus the inner disc: \(\pi(y_{\text{top}}^2-y_{\text{bottom}}^2)\). It is the <b>difference of the squares</b>, not the square of the difference.</p>
+<div class="ex"><div class="exh">Example 22: a washer</div>
+<p>The region between \(y=8-x^2\) and \(y=4\) (they meet at \(x=\pm2\)) is rotated about the \(x\)-axis. \(V=\pi\displaystyle\int_{-2}^{2}\bigl[(8-x^2)^2-16\bigr]dx=\pi\int_{-2}^2(48-16x^2+x^4)\,dx=\pi\left[48x-\dfrac{16x^3}3+\dfrac{x^5}5\right]_{-2}^{2}=\dfrac{1792\pi}{15}\).</p></div>
+<h3>About the \(y\)-axis</h3>
+<div class="ex"><div class="exh">Example 23</div>
+<p>The region between \(y=x^2\), the \(y\)-axis and \(y=4\), rotated about the \(y\)-axis. Here \(x^2=y\), so \(V=\pi\displaystyle\int_0^4y\,dy=\pi\left[\dfrac{y^2}2\right]_0^4=8\pi\).</p></div>
+<div class="lab" data-tool="disc"><h3>Spin the region</h3>
+<p class="sub">Choose a region and its limit. The outline of the solid is the region and its mirror image. The tool gives the volume in terms of \(\pi\) and checks it against a stack of 20 000 thin discs.</p>
+<div class="ctl"><label for="dv-c">region</label><select id="dv-c"><option value="a">y = x², about x-axis</option><option value="b">y = √x, about x-axis</option><option value="c">y = 8 − x² above y = 4, about x-axis</option><option value="d">y = x², about y-axis</option></select></div>
+<div class="ctl"><label for="dv-l">limit</label><input id="dv-l" type="range" min="1" max="4" step="1" value="2"><output id="dv-lo"></output></div>
+<svg id="dv-svg" viewBox="0 0 440 260" role="img" aria-label="A region and its reflection forming the solid of revolution"></svg>
+<div id="dv-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="worked">
+<h2>Worked chain</h2>
+<p>One problem, built up over several parts, in the style of a long last question.</p>
+<div class="ex"><div class="exh">Original problem</div>
+<p>A curve has gradient \(\dfrac{dy}{dx}=3x^2-6x\) and passes through \((2,0)\).</p>
+<p><b>(a)</b> Find \(y\). Integrate: \(y=x^3-3x^2+c\). At \((2,0)\): \(8-12+c=0\), so \(c=4\). \(y=x^3-3x^2+4\).</p>
+<p><b>(b)</b> Show that \(y=(x+1)(x-2)^2\). Expand: \((x+1)(x^2-4x+4)=x^3-3x^2+4\). Equal, so the curve crosses the axis at \(x=-1\) and touches it at \(x=2\).</p>
+<p><b>(c)</b> Area between the curve and the \(x\)-axis for \(-1\le x\le2\). The curve is above the axis here, so \(\displaystyle\int_{-1}^2(x^3-3x^2+4)\,dx=\left[\dfrac{x^4}4-x^3+4x\right]_{-1}^2=4-\left(-\dfrac{11}4\right)=\dfrac{27}4\).</p>
+<p><b>(d)</b> Volume when the region under the curve from \(x=0\) to \(x=2\) is rotated about the \(x\)-axis. Square first: \(y^2=x^6-6x^5+9x^4+8x^3-24x^2+16\). So \(V=\pi\left[\dfrac{x^7}7-x^6+\dfrac{9x^5}5+2x^4-8x^3+16x\right]_0^2=\dfrac{416\pi}{35}\).</p></div>
+</section>
+
+<section class="csec" id="traps">
+<h2>Exam traps</h2>
+<ul>
+<li><b>No \(+c\).</b> An indefinite integral always needs it, and a curve from its gradient needs \(c\) found.</li>
+<li><b>Differentiating instead.</b> Multiplying by the power is the wrong direction. Raise the power, divide by it.</li>
+<li><b>Linear bracket.</b> Divide by the inner derivative \(a\) as well, and take care when \(a\) is negative.</li>
+<li><b>Not rewriting.</b> \(\dfrac1{x^2}\) and \(\sqrt x\) must become powers first. Do not integrate top and bottom separately.</li>
+<li><b>One limit.</b> Substitute both limits and subtract. Show both substitutions.</li>
+<li><b>Area below the axis.</b> A negative integral means the curve is below the axis. For total area split at the roots and add the positive sizes.</li>
+<li><b>Top minus bottom.</b> Test a point to see which curve is higher before subtracting.</li>
+<li><b>Volume.</b> Square the function (not the integral), do not forget \(\pi\), use the difference of the squares for two curves, and give \(y\)-limits for a \(y\)-axis integral.</li>
+<li><b>Rounding.</b> Keep exact values and \(\pi\) until the last line. Round to 3 significant figures only at the end.</li>
+<li><b>No calculator integration.</b> Graphical and symbolic integration are not allowed, and an unsupported calculator answer earns no marks.</li>
+</ul>
+<div class="lab" data-tool="detective"><h3>Spot the mistake</h3>
+<p class="sub">Each solution has exactly one slip. Choose what went wrong, then see the corrected answer.</p>
+<div id="dt-case" class="note"></div>
+<div id="dt-opts" class="optlist"></div>
+<div class="row"><button class="btn g" id="dt-next" type="button">Next case</button><span id="dt-score" class="tag" role="status"></span></div>
+<div id="dt-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="practice">
+<h2>Practice</h2>
+<h3>Quick checks (multiple choice)</h3>
+<p class="sub">Choose an answer to see whether it is right. Your answers are counted for this chapter on the hub.</p>
+<div id="mcq"></div>
+<div id="mcq-score" class="note" role="status"></div>
+<h3>Structured questions</h3>
+<p class="sub">Original questions in the style of Paper 1. Write your own working first, then open each part. The M, A and B labels are this site's own convention, not an official mark scheme.</p>
+<div id="sqs"></div>
+</section>
+
+<section class="csec" id="cheat">
+<h2>Cheat sheet</h2>
+<div class="cheat">
+<ul>
+<li>\(\displaystyle\int x^n\,dx=\dfrac{x^{n+1}}{n+1}+c\) for rational \(n\neq-1\). Constants stay, sums term by term, always \(+c\).</li>
+<li>Rewrite first: \(\sqrt x=x^{1/2}\), \(\dfrac1{x^n}=x^{-n}\); split \(\dfrac{x^3+4}{x^2}\); expand brackets.</li>
+<li>\(\displaystyle\int(ax+b)^n\,dx=\dfrac{(ax+b)^{n+1}}{a(n+1)}+c\).</li>
+<li>Curve from \(\dfrac{dy}{dx}\): integrate, substitute the point, solve for \(c\), write "\(y=\ldots\)".</li>
+<li>\(\displaystyle\int_a^bf\,dx=F(b)-F(a)\). Show the bracket and both substitutions.</li>
+<li>Area under a curve above the axis: \(\displaystyle\int_a^by\,dx\). Below the axis the integral is negative; total area = split at roots, add positive pieces.</li>
+<li>Between curves: \(\displaystyle\int_a^b(\text{top}-\text{bottom})\,dx\). Limits from where the curves meet.</li>
+<li>Improper: replace the bad limit by \(a\), integrate, let \(a\to\infty\) (a negative power tends to 0).</li>
+<li>Volume about \(x\)-axis \(=\pi\displaystyle\int y^2\,dx\); about \(y\)-axis \(=\pi\displaystyle\int x^2\,dy\). Two curves: \(\pi\int(y_{\text{top}}^2-y_{\text{bottom}}^2)\,dx\).</li>
+<li>Keep exact values and \(\pi\); 3 s.f. at the end. No calculator integration.</li>
+</ul></div>
+<div class="row"><span id="bmslot"></span></div>
+</section>

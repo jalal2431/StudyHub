@@ -557,12 +557,83 @@
   "slug": "integration",
   "title": "Integration",
   "blurb": "Integration as reverse differentiation, definite integrals, areas and volumes.",
-  "built": false,
+  "built": true,
   "los": [
    "1.8.1 Integrate as reverse differentiation, including (ax + b) to a power",
    "1.8.2 Find a constant of integration from a given point",
    "1.8.3 Evaluate definite integrals",
    "1.8.4 Find areas and volumes of revolution"
+  ],
+  "page": "integration.html",
+  "secs": [
+   [
+    "strips",
+    "Strips and area (1.8.1)"
+   ],
+   [
+    "reverse",
+    "Reverse differentiation (1.8.1)"
+   ],
+   [
+    "linear",
+    "Powers of a linear bracket (1.8.1)"
+   ],
+   [
+    "constant",
+    "The constant of integration (1.8.2)"
+   ],
+   [
+    "definite",
+    "Definite integrals (1.8.3)"
+   ],
+   [
+    "signed",
+    "Net and total area (1.8.4)"
+   ],
+   [
+    "improper",
+    "Simple improper integrals (1.8.3)"
+   ],
+   [
+    "between",
+    "Area between curves (1.8.4)"
+   ],
+   [
+    "volume",
+    "Volumes of revolution (1.8.4)"
+   ],
+   [
+    "worked",
+    "Worked chain"
+   ],
+   [
+    "traps",
+    "Exam traps"
+   ],
+   [
+    "practice",
+    "Practice"
+   ],
+   [
+    "cheat",
+    "Cheat sheet"
+   ]
+  ],
+  "labs": [
+   "strips",
+   "rewrite",
+   "linear",
+   "family",
+   "signed",
+   "between",
+   "disc",
+   "detective"
+  ],
+  "lomap": [
+   "reverse",
+   "constant",
+   "definite",
+   "between"
   ]
  }
 ]

@@ -23,7 +23,7 @@ await p.waitForTimeout(300);
 ok(p._errs.length===0,'maths hub js errors '+p._errs);
 ok(await p.locator('#plt-bar').count()===1,'switcher bar on maths hub');
 ok(await p.locator('#cards .card').count()===8,'8 chapter cards');
-ok(await p.locator('#cards .card.soon').count()===1,'1 chapter flagged in progress');
+ok(await p.locator('#cards .card.soon').count()===0,'no chapters flagged in progress');
 await p.screenshot({path:'/tmp/claude-0/-home-claude/e59da737-e4e4-5e81-be2e-4f82f44b0c69/scratchpad/hub.png',fullPage:true});
 await p.click('nav.tabs a[href="#syllabus"]');await p.waitForTimeout(150);
 await p.evaluate(()=>document.querySelectorAll('#sylbox details').forEach(d=>d.open=true));

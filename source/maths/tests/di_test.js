@@ -126,7 +126,7 @@ const m=await open('maths/differentiation.html',{width:390,height:800});
 ok(await m.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'differentiation page: no horizontal scroll at 390px');
 ok(await m.evaluate(()=>[...document.querySelectorAll('[data-tool] svg')].every(s=>s.getBoundingClientRect().width<=window.innerWidth)),'tool graphs fit at 390px');
 const h=await open('maths/index.html');
-ok(await h.locator('#cards .card.soon').count()===1,'hub: 1 chapter in progress');
+ok(await h.locator('#cards .card.soon').count()===0,'hub: no chapters in progress (all 8 written)');
 ok(await h.locator('#cards a[href="differentiation.html"]').count()>=1,'hub: link to the Differentiation chapter');
 ok(await h.evaluate(()=>FORMULAS.filter(f=>f.ch==='di').length===8&&DEFS.filter(d=>d.ch==='di').length===10),'hub: Differentiation formulas (8) and definitions (10)');
 ok(await h.evaluate(()=>FORMULAS.filter(f=>f.ch==='di').every(f=>FSEC.some(r=>r[0]==='di'&&r[1].test(f.name)))&&DEFS.filter(d=>d.ch==='di').every(d=>DSEC.some(r=>r[0]==='di'&&r[1].test(d.term)))),'hub: every formula and definition links to a section');
