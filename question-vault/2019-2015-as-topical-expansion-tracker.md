@@ -5,7 +5,7 @@
 **Start date:** 9 December 2026 (PKT)  
 **Scope:** Cambridge 9709 Mathematics P1/P4 and 9702 Physics P1/P2/P3 only  
 **Target years:** 2019, 2018, 2017, 2016, 2015, descending  
-**Current status:** 2019 complete (14 Maths + 25 Physics AS components mapped); 2018 inventory independently reconciled (14 Maths + 25 Physics expected AS components; 39 catalogue keys present); 34 of 39 mapped (Maths 14/14, Physics 20/25)
+**Current status:** 2019 complete (14 Maths + 25 Physics AS components mapped); 2018 inventory independently reconciled (14 Maths + 25 Physics expected AS components; 39 catalogue keys present); 35 of 39 mapped (Maths 14/14, Physics 21/25)
 
 ## Operating rules
 
@@ -889,6 +889,15 @@ Conclusion: the seven mapped components are the complete Paper 1 component inven
 - Chapter mapping Q1 `[1,9]`, Q2 `[3,4,5,7]`, Q3 `[2,3,5]`, Q4 `[5,6]`, Q5 `[7,8]`, Q6 `[9,10]`, Q7 `[11]`. Regression verifies Q1–Q7, ordered chapter arrays, chapter-level mapping and exact QP URL. Browser acceptance checks all 21 questions across /21, /22 and /23 and all three direct QP links.
 - Working-branch totals: **4,614 references** (Physics **2,986**, Maths **1,069**, CS **559**). 2018 progress: **34/39** (Maths 14/14, Physics 20/25).
 - No question wording, diagrams, answers or mark-scheme content is stored. /23 awaits full CI and its PR.
+
+### Thirty-fifth mapped 2018 component — 9702/31/M/J/18 (active branch)
+
+- Exact QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_qp_31.pdf`; cover confirms Paper 3 Advanced Practical Skills 1, May/June 2018, two hours, two tasks, 40 marks, 12 printed pages.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_ms_31.pdf`; Published, maximum 40, seven printed pages. Both task sections and final evaluation sections checked.
+- Q1: mass/spring oscillations, repeated s/T readings, T² against s graph, gradient/intercept and constants. Q2: magnet oscillations with/without metal plate, gap/displacement measurements, uncertainty, relationship testing and practical evaluation.
+- Both tasks mapped with the established P3 skills: Q1 `1.1–1.4, 2.1–2.3, 3.1`; Q2 `1.1–1.4, 2.2, 3.2–3.4` (prefix `9702-p3-`). Regression verifies both task numbers, ordered skill arrays, topic-level mapping and exact QP URL. Browser acceptance verifies both tasks and the exact direct link.
+- Working-branch totals: **4,616 references** (Physics **2,988**, Maths **1,069**, CS **559**). 2018 progress: **35/39** (Maths 14/14, Physics 21/25).
+- No question wording, diagrams, answers or mark-scheme content is stored. This and /23 await full CI and PR review.
 
 ## Next execution order
 
