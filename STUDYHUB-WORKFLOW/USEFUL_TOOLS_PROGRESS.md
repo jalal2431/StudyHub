@@ -6,6 +6,28 @@
 **Production site:** https://jalal2431.github.io/StudyHub/  
 **Current main code checkpoint:** `e360551cca1be3bf1019b4196f4aafb68d660901`
 
+## 81. Current checkpoint — 11 December 2026, PR #218 merged; third 2017 Maths component mapped
+
+### PR #218 merged — 9709/42/F/M/17
+- PR #218 added all six questions from 9709/42/F/M/17 and merged as 6418996ee8b7d4862e936f5efb276ae047bff162.
+- Full Useful Tools workflow #48650062462 passed all 19 steps on final PR head 4e5e34d6d7bff96eb1eb78c441424eb2ca880899, including data regressions, catalogue validation, syntax checks and all three browser suites.
+- The question-level map now includes the second 2017 F/M Maths component, with all six Mechanics questions classified and endpoint-tested.
+
+### Completed source audit and mapping — 9709/11/M/J/17
+- Exact QP: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s17_qp_11.pdf. Cover confirms Mathematics 9709/11, Paper 1 Pure Mathematics 1, May/June 2017, 1 hour 45 minutes, 75 marks, 19 printed pages plus one blank page.
+- Matching published MS: https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s17_ms_11.pdf. Cover confirms 9709/11, May/June 2017, Published, maximum 75, 12 printed pages. Q1–Q10 marking entries were checked.
+- Endpoint: ten numbered questions; Q10(ii) is the final part; total 75 marks.
+- Topic assignments: Q1 binomial expansion (1.6); Q2 three-dimensional vectors (legacy/off-syllabus); Q3 trigonometry (1.5); Q4 arithmetic/geometric progressions (1.6); Q5 trigonometry and coordinate geometry (1.3, 1.5); Q6 stationary-value optimization (1.7); Q7 integration and algebraic inequality (1.1, 1.8); Q8 circular measure (1.4); Q9 inverse/composite functions and equal roots (1.1, 1.2); Q10 normal and volume of revolution (1.7, 1.8).
+- Added ten question references, exact topic-array assertions, sequential Q1–Q10 endpoint checks, explicit legacy handling for Q2 and browser acceptance for all ten result cards and exact QP link.
+- No question wording, diagrams, answers or mark-scheme content is stored.
+
+### Working totals and resume point
+- Working branch: topical/2017-9709-p1-s17-11-v1, based on merged main 6418996ee8b7d4862e936f5efb276ae047bff162.
+- Working totals: **4,650 references** (Physics **2,996**, Maths **1,095**, CS **559**).
+- 2017 mapping: **3/39** (Maths **3/14**, Physics **0/25**); independent inventory verified 39/39.
+- Next component: **9709/12/M/J/17**, Maths Paper 1 variant 2. Verify exact QP/MS, identity, question count and final endpoint before mapping.
+- Keep scope to Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only; preserve exact variants and continue toward 2015.
+
 ## 80. Current checkpoint — 11 December 2026, PR #217 merged; second 2017 Maths component mapped
 
 ### PR #217 merged — 9709/12/F/M/17
