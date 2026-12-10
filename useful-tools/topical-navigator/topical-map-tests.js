@@ -467,7 +467,7 @@ assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p3").every(r=>r.mapp
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"Maths P1 topic-level mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"CS P1 topic-level mappings are present");
 const countsBySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
-assert.deepEqual(countsBySubject,{physics:2996,maths:1174,cs:559},"subject totals include 2017 F/M Maths P1 /12 and P4 /42, M/J P1 /11–/13 and P4 /41–/43, O/N P1 /11–/13 and P4 /41; 2018 F/M Physics P1 /12, P2 /22 and P3 /33; Maths P1 /12 and P4 /42; M/J P1 /11–/13, P2 /21–/23 and P3 /31–/35; O/N P1 /11–/13 and P4 /41–/43; and Physics P1 /11–/13, P2 /21–/23 and P3 /31, /33, /34, /35 and /36, plus completed 2019 coverage");
+assert.deepEqual(countsBySubject,{physics:2996,maths:1174,cs:559},"subject totals include 2017 F/M Maths P1 /12 and P4 /42, M/J P1 /11–/13 and P4 /41–/43, O/N P1 /11–/13 and P4 /41; 2018 F/M Physics P1 /12, P2 /22 and P3 /33; Maths P1 /12 and P4 /42; M/J P1 /11–/13, P2 /21–/23 and P3 /31–/35; O/N P1 /11–/13 and P4 /41; and Physics P1 /11–/13, P2 /21–/23 and P3 /31, /33, /34, /35 and /36, plus completed 2019 coverage");
 assert.ok(map.some(r=>r.subject==="maths"&&r.year==="23"&&r.component==="12"),"Maths 2023 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.year==="23"&&r.component==="12"),"CS 2023 Paper 12 topic mappings are present");
 const mj22Counts={"11":6,"12":9,"13":8,"21":8,"22":8,"23":9};
@@ -1345,7 +1345,7 @@ for(const [session,component,count] of physicsP2_2024){
 const physicsP2_2024_all=map.filter(r=>r.subject==="physics"&&r.paperId==="p1-p2"&&r.code==="9702"&&r.year==="24"&&["s","w"].includes(r.session)&&["21","22","23"].includes(r.component));
 assert.equal(physicsP2_2024_all.length,40,"all six M/J and O/N 2024 Physics P2 variants have 40 mapped questions");
 
-assert.equal(bySubject.maths,1174,"Maths map total includes 2017 F/M P1 /12 and P4 /42, M/J P1 /11–/13 and P4 /41–/43, O/N P1 /11–/13; 2018 F/M P1 /12 and P4 /42, M/J P1 /11–/13 and P4 /41–/43, O/N P1 /11–/13 and P4 /41–/43, seven 2019 P1 components, seven 2019 P4 components and February/March 2026 additions");
+assert.equal(bySubject.maths,1174,"Maths map total includes 2017 F/M P1 /12 and P4 /42, M/J P1 /11–/13 and P4 /41–/43, O/N P1 /11–/13; 2018 F/M P1 /12 and P4 /42, M/J P1 /11–/13 and P4 /41–/43, O/N P1 /11–/13 and P4 /41, seven 2019 P1 components, seven 2019 P4 components and February/March 2026 additions");
 for(const [component,count] of [["41",8],["42",7],["43",7]]){
  const rows=map.filter(r=>r.subject==="maths"&&r.paperId==="p4"&&r.year==="24"&&r.session==="w"&&r.component===component);
  assert.equal(rows.length,count,"9709/"+component+"/O/N/24 has every numbered question mapped");
