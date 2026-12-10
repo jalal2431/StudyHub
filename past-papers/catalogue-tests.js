@@ -201,7 +201,8 @@ const expected2017ASInventory = {
 let expected2017ASCount = 0;
 for (const [subject, sessions] of Object.entries(expected2017ASInventory)) {
   for (const [session, components] of Object.entries(sessions)) {
-    const actual = papers.filter(p => p.subject === subject && p.year === '17' && p.session === session && components.includes(p.component)).map(p => p.component).sort();
+    const inScopePrefixes = subject === 'maths' ? ['1','4'] : ['1','2','3'];
+    const actual = papers.filter(p => p.subject === subject && p.year === '17' && p.session === session && inScopePrefixes.some(prefix => p.component.startsWith(prefix))).map(p => p.component).sort();
     assert.equal(actual.join(','), components.slice().sort().join(','), '2017 '+subject+' '+session+' catalogue keys match the independently verified AS inventory');
     expected2017ASCount += components.length;
     for (const component of components) {
