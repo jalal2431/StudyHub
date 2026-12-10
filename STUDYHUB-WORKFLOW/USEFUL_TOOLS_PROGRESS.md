@@ -4,7 +4,30 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `975431c9bb7163df2b71ef46e232c6f50c5298b6`
+**Current main code checkpoint:** `2839ca3da88e907b45bb7f12fd017c6ccb7f11cb`
+
+## 75. Current checkpoint — 10 December 2026, PR #212 merged; 9702/33 M/J 2018 mapped
+
+### PR #212 merged — M/J 2018 Physics P3 /32
+- PR #212 added both practical tasks from 9702/32/M/J/18; squash-merged as `2839ca3da88e907b45bb7f12fd017c6ccb7f11cb`.
+- Full Useful Tools workflow **#48603972598**, on exact PR head `d502bfe1d922037cb75ad3f9a3d24db6571b8309`, passed all 19 steps including data regressions, catalogue validation, syntax checks and all three browser suites.
+
+### M/J 2018 Physics P3 /33 — source audit and mapping
+- Exact QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_qp_33.pdf`; cover confirms Physics 9702/33, Paper 3 Advanced Practical Skills 1, May/June 2018, two hours, two tasks, 40 marks, 11 printed pages plus one blank page.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_ms_33.pdf`; Published, maximum 40, seven printed pages; both task sections and final evaluation parts checked.
+- Q1: electrical circuit with a variable wire length; six sets of x, V1 and V2, graph (V2−V1) against V1/x, derive gradient/intercept constants.
+- Q2: interrupted pendulum; measure length and angles, period, calculate the derived d value, test the suggested period relationship and evaluate limitations/improvements.
+- Both tasks use the established P3 practical-skill arrays: Q1 `1.1–1.4, 2.1–2.3, 3.1`; Q2 `1.1–1.4, 2.2, 3.2–3.4` (prefix `9702-p3-`). Regression verifies both tasks, ordered skill arrays, topic-level mapping and exact QP URL. Browser acceptance now checks all six M/J P3 tasks across /31, /32 and /33 and all three exact QP links.
+- No question wording, diagrams, answers or mark-scheme content is stored.
+
+### Working totals and validation status
+- Branch `topical/2018-physics-mj-p3-33`, based on merged main `2839ca3da88e907b45bb7f12fd017c6ccb7f11cb`: **4,620 references** (Physics **2,992**, Maths **1,069**, CS **559**). 2018 progress: **37/39** (Maths 14/14, Physics 23/25).
+- /33 is mapped on the active branch but not yet in a PR. Run the full Useful Tools workflow on the exact PR head and merge only after all data, syntax and three browser suites pass.
+
+### Resume point
+- Active branch: `topical/2018-physics-mj-p3-33`.
+- Next component: **9702/34/M/J/18**, Physics P3. Verify exact Cambridge QP/MS, task count and endpoint before mapping; then finish /35.
+- Scope remains Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only, year-by-year toward 2015.
 
 ## 74. Current checkpoint — 10 December 2026, PR #211 merged; 9702/32 M/J 2018 mapped
 
