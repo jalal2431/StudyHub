@@ -256,6 +256,13 @@ assert.deepEqual(mathsMJ17P4V42.map(r=>Number(r.question)),Array.from({length:6}
 assert.deepEqual(mathsMJ17P4V42.map(r=>r.topicIds),[["9709-p4-4.5"],["9709-p4-4.2","9709-p4-4.5"],["9709-p4-4.2"],["9709-p4-4.4","9709-p4-4.5"],["9709-p4-4.1"],["9709-p4-4.1","9709-p4-4.2","9709-p4-4.4","9709-p4-4.5"]],"9709/42/M/J/17 topic assignments match the reviewed mechanics questions");
 assert.ok(mathsMJ17P4V42.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s17_qp_42.pdf"),"9709/42/M/J/17 uses topic-level mapping and the exact catalogue QP URL");
 
+/* 2017 M/J Maths P4 /43: exact QP source, seven-question endpoint and Mechanics topic assignments. */
+const mathsMJ17P4V43=map.filter(r=>r.subject==="maths"&&r.code==="9709"&&r.paperId==="p4"&&r.year==="17"&&r.session==="s"&&r.component==="43").sort((a,b)=>Number(a.question)-Number(b.question));
+assert.equal(mathsMJ17P4V43.length,7,"9709/43/M/J/17 has all seven questions mapped");
+assert.deepEqual(mathsMJ17P4V43.map(r=>Number(r.question)),Array.from({length:7},(_,i)=>i+1),"9709/43/M/J/17 question numbering is continuous Q1–Q7");
+assert.deepEqual(mathsMJ17P4V43.map(r=>r.topicIds),[["9709-p4-4.2","9709-p4-4.4","9709-p4-4.5"],["9709-p4-4.1"],["9709-p4-4.2"],["9709-p4-4.2"],["9709-p4-4.2"],["9709-p4-4.4","9709-p4-4.5"],["9709-p4-4.1","9709-p4-4.2","9709-p4-4.4","9709-p4-4.5"]],"9709/43/M/J/17 topic assignments match the reviewed mechanics questions");
+assert.ok(mathsMJ17P4V43.every(r=>r.mappingLevel==="topic"&&r.source==="https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_s17_qp_43.pdf"),"9709/43/M/J/17 uses topic-level mapping and the exact catalogue QP URL");
+
 /* 2019 expansion: exact source and continuous question sequence for the first completed component. */
 const mathsMJ19P1V11=map.filter(r=>r.subject==="maths"&&r.code==="9709"&&r.paperId==="p1"&&r.year==="19"&&r.session==="s"&&r.component==="11");
 assert.equal(mathsMJ19P1V11.length,11,"9709/11/M/J/19 has all eleven questions mapped");
@@ -423,7 +430,7 @@ assert.ok(map.filter(r=>r.subject==="physics"&&r.paperId==="p3").every(r=>r.mapp
 assert.ok(map.some(r=>r.subject==="maths"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"Maths P1 topic-level mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.paperId==="p1"&&r.mappingLevel==="topic"),"CS P1 topic-level mappings are present");
 const countsBySubject=map.reduce((out,r)=>{out[r.subject]=(out[r.subject]||0)+1;return out;},{});
-assert.deepEqual(countsBySubject,{physics:2996,maths:1129,cs:559},"subject totals include 2017 F/M Maths P1 /12 and P4 /42, M/J P1 /11–/13 and P4 /41–/42; 2018 F/M Physics P1 /12, P2 /22 and P3 /33; Maths P1 /12 and P4 /42; M/J P1 /11–/13, P2 /21–/23 and P3 /31–/35; O/N P1 /11–/13 and P4 /41–/43; and Physics P1 /11–/13, P2 /21–/23 and P3 /31, /33, /34, /35 and /36, plus completed 2019 coverage");
+assert.deepEqual(countsBySubject,{physics:2996,maths:1129,cs:559},"subject totals include 2017 F/M Maths P1 /12 and P4 /42, M/J P1 /11–/13 and P4 /41–/43; 2018 F/M Physics P1 /12, P2 /22 and P3 /33; Maths P1 /12 and P4 /42; M/J P1 /11–/13, P2 /21–/23 and P3 /31–/35; O/N P1 /11–/13 and P4 /41–/43; and Physics P1 /11–/13, P2 /21–/23 and P3 /31, /33, /34, /35 and /36, plus completed 2019 coverage");
 assert.ok(map.some(r=>r.subject==="maths"&&r.year==="23"&&r.component==="12"),"Maths 2023 Paper 12 topic mappings are present");
 assert.ok(map.some(r=>r.subject==="cs"&&r.year==="23"&&r.component==="12"),"CS 2023 Paper 12 topic mappings are present");
 const mj22Counts={"11":6,"12":9,"13":8,"21":8,"22":8,"23":9};
