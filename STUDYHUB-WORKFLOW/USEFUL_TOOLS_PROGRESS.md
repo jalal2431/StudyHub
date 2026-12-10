@@ -4,7 +4,31 @@
 **Repository:** `jalal2431/StudyHub`  
 **Production branch:** `main`  
 **Production site:** https://jalal2431.github.io/StudyHub/  
-**Current main code checkpoint:** `64947267ccf69556a2ef4f79f388cbad996f1a53`
+**Current main code checkpoint:** `2d9150d21ee3189ed01051b17300495718223065`
+
+## 77. Current checkpoint — 10 December 2026, PR #214 merged; 2018 inventory complete
+
+### PR #214 merged — M/J 2018 Physics P3 /34
+- PR #214 added both practical tasks from 9702/34/M/J/18; squash-merged as `2d9150d21ee3189ed01051b17300495718223065`.
+- Full Useful Tools workflow **#48605343090**, on exact PR head `be6047a2f5ba7db5684d5877e7687c56a3442fc1`, passed all 19 steps including data regressions, catalogue validation, syntax checks and all three browser suites.
+
+### M/J 2018 Physics P3 /35 — source audit and mapping
+- Exact QP: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_qp_35.pdf`; cover confirms Physics 9702/35, Paper 3 Advanced Practical Skills 1, May/June 2018, two hours, two tasks, 40 marks, 11 printed pages plus one blank page.
+- Matching published MS: `https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_s18_ms_35.pdf`; Published, maximum 40, seven printed pages; both task sections and final evaluation parts checked.
+- Q1: equilibrium of a metre rule with two masses; six x/y readings, graph y against x, derive gradient/intercept constants and calculate the unknown mass.
+- Q2: current induced in a coil by an oscillating magnet; measure period/frequency, coil turns and maximum current, estimate uncertainty, test I=knf and evaluate limitations/improvements.
+- Both tasks use the established P3 practical-skill arrays: Q1 `1.1–1.4, 2.1–2.3, 3.1`; Q2 `1.1–1.4, 2.2, 3.2–3.4` (prefix `9702-p3-`). Regression verifies both tasks, ordered skill arrays, topic-level mapping and exact QP URL. Browser acceptance now checks all ten M/J P3 tasks across /31–/35 and all five exact QP links.
+- No question wording, diagrams, answers or mark-scheme content is stored.
+
+### 2018 completion and working totals
+- 2018 inventory is now fully mapped: **39/39 components** (Maths **14/14**, Physics **25/25**). All catalogue-listed AS variants in the scoped components have been checked; no component is left pending.
+- Branch `topical/2018-physics-mj-p3-35`, based on merged main `2d9150d21ee3189ed01051b17300495718223065`: **4,624 references** (Physics **2,996**, Maths **1,069**, CS **559**). 2018 progress: **39/39**.
+- /35 is mapped on the active branch but not yet in a PR. Run the full Useful Tools workflow on the exact PR head and merge only after all data, syntax and three browser suites pass.
+
+### Resume point — start 2017
+- Active branch: `topical/2018-physics-mj-p3-35`.
+- 2018 is complete. Next, independently reconcile the 2017 inventory against the session grade-threshold tables and paper catalogue before mapping any 2017 component. Preserve the same scope: Cambridge AS Maths P1/P4 and Physics P1/P2/P3 only.
+- After inventory reconciliation, continue component-by-component and year-by-year toward 2015.
 
 ## 76. Current checkpoint — 10 December 2026, PR #213 merged; 9702/34 M/J 2018 mapped
 
