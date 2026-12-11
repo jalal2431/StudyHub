@@ -144,6 +144,8 @@
 <p>\(A=\pi r^2\), so \(\dfrac{dA}{dr}=2\pi r\). The radius grows at 0.2 cm/s. When \(r=5\): \(\dfrac{dA}{dt}=2\pi(5)(0.2)=2\pi=6.28\) cm\(^2\)/s.</p></div>
 <div class="ex"><div class="exh">Example 21: a sphere</div>
 <p>\(V=\tfrac43\pi r^3\), \(\dfrac{dV}{dr}=4\pi r^2\). Volume increases at 36 cm\(^3\)/s. When \(r=3\), \(\dfrac{dr}{dt}=\dfrac{36}{4\pi(9)}=\dfrac1\pi=0.318\) cm/s.</p></div>
+<div class="ex"><div class="exh">Example 21b: a chain of three quantities</div>
+<p>The same sphere has surface area \(A=4\pi r^2\), so \(\dfrac{dA}{dr}=8\pi r\). With \(\dfrac{dV}{dt}=36\), the radius changes at \(\dfrac{dr}{dt}=\dfrac1\pi\) when \(r=3\), so \(\dfrac{dA}{dt}=\dfrac{dA}{dr}\times\dfrac{dr}{dt}=24\pi\times\dfrac1\pi=24\) cm\(^2\)/s. Find \(\dfrac{dr}{dt}\) first: it links \(V\) and \(A\).</p></div>
 <div class="ex"><div class="exh">Example 22: a cone of water</div>
 <p>Water fills a cone in which the radius at depth \(h\) is also \(h\), so \(V=\tfrac13\pi h^3\) and \(\dfrac{dV}{dh}=\pi h^2\). If \(\dfrac{dV}{dt}=12\pi\), at \(h=6\) we get \(\dfrac{dh}{dt}=\dfrac{12\pi}{36\pi}=\dfrac13\) cm/s.</p></div>
 <div class="ex"><div class="exh">Example 23: a point moving on a curve</div>
@@ -237,7 +239,7 @@
 <li><b>Power goes down.</b> \(\sqrt x\) gives \(\tfrac12x^{-1/2}\); \(x^{-2}\) gives \(-2x^{-3}\).</li>
 <li><b>Setting the wrong thing to zero.</b> Stationary points need \(\dfrac{dy}{dx}=0\), not \(y=0\).</li>
 <li><b>Stopping before \(y\).</b> "Find the coordinates" needs both. Substitute into the <em>original</em> equation.</li>
-<li><b>Losing a root.</b> \(3x^2-12x=0\) factorises to \(3x(x-4)\): the root \(x=0\) counts. Never divide both sides by \(x\), and never use the quadratic formula on a two-term quadratic if it makes you drop a root. \(x^2=4\) gives \(\pm2\); reject one only if the question's range excludes it, and say why.</li>
+<li><b>Losing a root.</b> \(3x^2-12x=0\) factorises to \(3x(x-4)\): the root \(x=0\) counts. Never divide both sides by \(x\): that throws the root \(x=0\) away. \(x^2=4\) gives \(\pm2\); reject one only if the question's range excludes it, and say why.</li>
 <li><b>Normal gradient.</b> Flip <em>and</em> change sign. A horizontal tangent gives a vertical normal, \(x=\) constant.</li>
 <li><b>\(f''=0\).</b> The second-derivative test is silent. Use the sign of \(f'\) either side.</li>
 <li><b>Connected rates.</b> Differentiate the formula before putting in the numbers. Then divide or multiply correctly: \(\dfrac{dr}{dt}=\dfrac{dV}{dt}\div\dfrac{dV}{dr}\).</li>

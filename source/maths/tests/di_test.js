@@ -17,7 +17,7 @@ ok(await p.locator('.katex-error').count()===0,'no KaTeX errors');
 ok(!/\\\(|\\\[/.test(await p.evaluate(()=>document.querySelector('main').innerText)),'no raw LaTeX delimiters on the page');
 ok(await p.locator('#mcq .rw').count()===16,'16 MCQs');ok(await p.locator('#sqs article').count()===5,'5 structured questions');
 ok(await p.locator('.chapter-reference-link').count()===1,'reference link present');
-ok(await p.locator('.ex').count()===31,'31 worked examples');
+ok(await p.locator('.ex').count()===32,'32 worked examples');
 // ---- pure maths against independent numerics ----
 ok(await p.evaluate(()=>{const S=window.MPD;const nd=(f,x)=>(f(x+1e-6)-f(x-1e-6))/2e-6;
   for(const it of S.RW){if(!S.same(it.e,[...it.e]))return 'self';for(const x of [0.7,1.3,2.1,3.4]){if(Math.abs(S.ev(it.e,x)-it.f(x))>1e-9*Math.max(1,Math.abs(it.f(x))))return 'rewrite '+it.tex;

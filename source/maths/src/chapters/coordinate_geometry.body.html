@@ -3,7 +3,7 @@
 <p>This chapter puts algebra onto a grid. You will describe points and lines with numbers (gradient, midpoint, distance), write equations of straight lines, decide when two lines are parallel or perpendicular, find where a line meets a curve, and then meet a new shape: the <b>circle</b>. Nearly every question reuses the same small toolkit, so it pays to learn the toolkit well and then watch it get used again and again.</p>
 <div class="note"><b>What the syllabus asks for.</b> Five skills, which this site numbers 1.3.1 to 1.3.5: find the equation of a straight line from given information; use the three forms of a line together with distance, gradient, midpoint, parallel and perpendicular conditions and points of intersection; know and use the equation of a circle, including the form \(x^2+y^2+2gx+2fy+c=0\); solve problems with lines and circles using algebra and basic circle facts (a tangent is perpendicular to the radius, the angle in a semicircle is a right angle); and link intersections of graphs to solutions of equations, including when a line meets, touches or misses a curve. Implicit differentiation is not part of this section.</div>
 <p><b>You will need</b> the discriminant and completing the square from Chapter 1, because "does the line touch the curve?" becomes "is the discriminant zero?". A scientific calculator is enough. Give non-exact answers to 3 significant figures, and keep exact values (fractions and surds) in your working.</p>
-<p class="trap"><b>Sketch first.</b> A rough sketch with the points marked catches most sign slips before they happen, and examiners say that candidates who drew a diagram usually chose better methods.</p>
+<p class="trap"><b>Sketch first.</b> A rough sketch with the points marked catches most sign slips before they happen, and it usually shows which method is shortest.</p>
 </section>
 
 <section class="csec" id="points">
@@ -99,7 +99,7 @@
 <p>The bisector meets the \(x\)-axis where \(3x=14\), at \(\left(\dfrac{14}{3},0\right)\). Check the distances: from \(A\), \(\left(\dfrac{14}{3}+1\right)^2+4=\dfrac{289}{9}+\dfrac{36}{9}=\dfrac{325}{9}\); from \(B\), \(\left(\dfrac{14}{3}-5\right)^2+36=\dfrac19+\dfrac{324}{9}=\dfrac{325}{9}\). They match. ✓</p></div>
 <div class="ex"><div class="exh">Example 10: proving a right angle</div>
 <p>\(A(1,1)\), \(B(4,2)\), \(C(3,5)\). Show that angle \(ABC\) is a right angle and find the fourth corner \(D\) of the square \(ABCD\).</p>
-<p>Gradient \(AB=\dfrac13\) and gradient \(BC=\dfrac{5-2}{3-4}=-3\). The product is \(-1\), so \(AB\perp BC\). Both lengths are \(\sqrt{10}\), so the shape is a square and its area is \(10\).</p>
+<p>Gradient \(AB=\dfrac13\) and gradient \(BC=\dfrac{5-2}{3-4}=-3\). The product is \(-1\), so \(AB\perp BC\). Both lengths are \(\sqrt{10}\), so a square on these sides has area \(10\).</p>
 <p>Moving from \(B\) to \(A\) is the move \(\binom{-3}{-1}\), so \(D=C+\binom{-3}{-1}=(0,4)\). Check: \(CD\) has gradient \(\dfrac{4-5}{0-3}=\dfrac13\), parallel to \(AB\). ✓</p></div>
 </section>
 
@@ -157,8 +157,13 @@
 <p>\(A(1,2)\) and \(B(7,10)\) are the ends of a diameter. The centre is the midpoint \((4,6)\) and the radius is half of \(AB\). From Example 1, \(AB=10\), so \(r=5\).</p>
 <p>The equation is \((x-4)^2+(y-6)^2=25\). Does \((0,9)\) lie on it? \((0-4)^2+(9-6)^2=16+9=25\). Yes. By the angle-in-a-semicircle fact, \(\angle A(0,9)B\) must be a right angle.</p></div>
 <div class="ex"><div class="exh">Example 17: circles that touch an axis</div>
-<p>A circle with centre \((3,4)\) that <b>touches the \(x\)-axis</b> has radius 4 (the distance from the centre down to the axis is its \(y\)-coordinate): \((x-3)^2+(y-4)^2=16\). If it touched the \(y\)-axis instead, the radius would be 3.</p>
+<p>A circle with centre \((3,4)\) that <b>touches the \(x\)-axis</b> has radius 4 (the distance from the centre to the axis is the size of its \(y\)-coordinate, taken positive: a circle with centre \((2,-3)\) touching the \(x\)-axis has radius 3): \((x-3)^2+(y-4)^2=16\). If it touched the \(y\)-axis instead, the radius would be 3.</p>
 <p>A circle with centre \((2,-3)\) passing through \((5,1)\) has \(r^2=(5-2)^2+(1+3)^2=25\), so \((x-2)^2+(y+3)^2=25\). The point \((1,1)\) gives \((1-2)^2+(1+3)^2=17&lt;25\), so it is <b>inside</b> the circle.</p></div>
+<div class="ex"><div class="exh">Example 17b: finding an unknown circle</div>
+<p>(a) A circle passes through \(A(3,6)\) and \(B(5,2)\), and its centre lies on the line \(y=x+1\). Find its equation.</p>
+<p>The centre is equally far from \(A\) and \(B\), so it lies on the perpendicular bisector of \(AB\). Midpoint \((4,4)\); gradient \(AB=\dfrac{2-6}{5-3}=-2\), so the bisector has gradient \(\dfrac12\): \(y-4=\tfrac12(x-4)\), that is \(y=\tfrac12x+2\). Meeting \(y=x+1\): \(x+1=\tfrac12x+2\), so \(x=2\), \(y=3\). The radius is \(CA\): \(r^2=(3-2)^2+(6-3)^2=10\). Equation: \((x-2)^2+(y-3)^2=10\). Check with \(B\): \(9+1=10\). &#10003;</p>
+<p>(b) Where does this circle meet the \(x\)-axis? Put \(y=0\): \((x-2)^2+9=10\), so \(x=1\) or \(3\).</p>
+<p>(c) A circle touches the \(x\)-axis, has its centre on \(y=x\), and passes through \((8,4)\). Let the centre be \((a,a)\); touching the \(x\)-axis gives \(r=a\). Then \((8-a)^2+(4-a)^2=a^2\), so \(a^2-24a+80=0\) and \(a=4\) or \(20\). Two circles fit: centre \((4,4)\) radius 4, and centre \((20,20)\) radius 20.</p></div>
 </section>
 
 <section class="csec" id="linecircle">
@@ -232,7 +237,7 @@
 <li><b>Radius squared.</b> \((x-a)^2+(y-b)^2=r^2\). The number on the right is \(r^2\): if it is 49, the radius is 7. And the centre signs are opposite to the brackets.</li>
 <li><b>Discriminant of the wrong quadratic.</b> Use the quadratic you get <b>after</b> substituting the line, not the curve on its own. Then read it correctly: \(&gt;0\) two points, \(=0\) tangent, \(&lt;0\) none.</li>
 <li><b>Half an answer.</b> Find <b>both</b> intersection points and give <b>both</b> coordinates before using a length formula.</li>
-<li><b>An inequality for \(k\).</b> "Two points" needs a range of values, not just the critical values. Reject values the question rules out (for example \(k=0\) if the line must be non-horizontal).</li>
+<li><b>An inequality for \(k\).</b> "Two points" needs a range of values, not just the critical values. If the quadratic you substitute into has a leading coefficient containing \(k\) (such as \(kx^2+\ldots\)), it is only a quadratic when \(k\neq0\): say so.</li>
 <li><b>The tangent gradient.</b> At a point on a circle the tangent is perpendicular to the radius. It is not parallel to it, and the radius must go to the centre, not to the origin.</li>
 <li><b>Unsupported calculator answers.</b> Show the quadratic and how you solved it. Do not round part-way: keep exact values or at least 4 significant figures until the last step.</li></ul>
 <div class="lab" data-tool="detective"><h3>Game: mistake detective</h3>

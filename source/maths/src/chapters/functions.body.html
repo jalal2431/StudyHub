@@ -1,7 +1,7 @@
 <section class="csec" id="intro">
 <h2>Before you start</h2>
-<p>This chapter is about <b>functions</b>: rules that turn an input into an output. You will describe them precisely (domain and range), combine them (composite functions), reverse them (inverse functions), and change their graphs (transformations). In Paper 1 these ideas usually arrive as one long question, often worth 8 to 11 marks, so it pays to learn them as a chain.</p>
-<div class="note"><b>What the syllabus asks for.</b> Five skills, which this site numbers 1.2.1 to 1.2.5: understand the terms function, domain, range, one-one function, inverse function and composition; find the range of a function in simple cases; test whether a function is one-one and find its inverse; know that the graph of an inverse is the reflection of the function's graph in \(y=x\); and use the transformations \(y=f(x)+a\), \(y=f(x+a)\), \(y=af(x)\) and \(y=f(ax)\), described in words as translations, reflections and stretches. The numbering is this site's own, and the wording is my paraphrase of the official syllabus. Scientific calculator only. Give answers to 3 significant figures unless exact values are asked for.</div>
+<p>This chapter is about <b>functions</b>: rules that turn an input into an output. You will describe them precisely (domain and range), combine them (composite functions), reverse them (inverse functions), and change their graphs (transformations). In Paper 1 these ideas usually arrive as one long question, often a high-mark question, so it pays to learn them as a chain.</p>
+<div class="note"><b>What the syllabus asks for.</b> Five skills, which this site numbers 1.2.1 to 1.2.5: understand the terms function, domain, range, one-one function, inverse function and composition; find the range of a function in simple cases; test whether a function is one-one and find its inverse; know that the graph of an inverse is the reflection of the function's graph in \(y=x\); and use the transformations \(y=f(x)+a\), \(y=f(x+a)\), \(y=af(x)\) and \(y=f(ax)\), described in words as translations, reflections and stretches. The numbering is this site's own, and the wording is a paraphrase of the official syllabus. Scientific calculator only. Give answers to 3 significant figures unless exact values are asked for.</div>
 <p><b>You will need</b> completing the square from Chapter 1. Almost every range question starts there.</p>
 </section>
 
@@ -79,6 +79,11 @@
 <div class="ex"><div class="exh">Example 10</div>
 <p>Show that \(f(x)=\dfrac{2x+1}{x-3}\) is one-one.</p>
 <p>Suppose \(\dfrac{2a+1}{a-3}=\dfrac{2b+1}{b-3}\). Cross-multiply: \((2a+1)(b-3)=(2b+1)(a-3)\). Expanding gives \(2ab-6a+b-3=2ab-6b+a-3\), so \(7b=7a\) and \(a=b\). Different inputs always give different outputs.</p></div>
+<h3>Proving one-one with a gradient</h3>
+<p>If you know that \(f'(x)>0\) for every \(x\) in the domain (or \(f'(x)<0\) throughout), \(f\) is always increasing (or always decreasing), so it is one-one. This needs the Differentiation chapter.</p>
+<div class="ex"><div class="exh">Example 10b</div>
+<p>\(f(x)=x^3-3x\) for \(x\ge k\). Find the least \(k\) for which \(f\) is one-one.</p>
+<p>\(f'(x)=3x^2-3=3(x-1)(x+1)\), which is \(\ge0\) for \(x\ge1\) and zero only at \(x=1\). So \(f\) is increasing for \(x\ge1\), but for any \(k<1\) the curve turns at \(x=1\) and some outputs repeat. The least \(k\) is 1.</p></div>
 </section>
 
 <section class="csec" id="inverse">
@@ -106,6 +111,11 @@
 <div class="ex"><div class="exh">Example 16: square root</div>
 <p>\(f(x)=\sqrt{2x-6}+1\) for \(x\ge3\).</p>
 <p>\(y-1=\sqrt{2x-6}\), so \((y-1)^2=2x-6\) and \(x=\tfrac12(y-1)^2+3\). Hence \(f^{-1}(x)=\tfrac12(x-1)^2+3\), with domain \(x\ge1\) (the range of \(f\)).</p></div>
+<div class="ex"><div class="exh">Example 16b: values and combinations of an inverse</div>
+<p>\(f(x)=x^2-4x+1\) for \(x\ge2\). (a) Find \(f^{-1}(6)\). (b) Solve \(f^{-1}(x)=3\).</p>
+<p>(a) \(f^{-1}(6)\) is the input that gives 6: \(x^2-4x+1=6\), \(x^2-4x-5=0\), \(x=5\) or \(-1\). The domain is \(x\ge2\), so \(f^{-1}(6)=5\). You do not need the formula for \(f^{-1}\).</p>
+<p>(b) \(f^{-1}(x)=3\) means \(f(3)=x\), so \(x=9-12+1=-2\).</p>
+<p>In a combination such as \(f^{-1}g(x)\), work from the right: \(g\) first, then \(f^{-1}\).</p></div>
 <div class="lab" data-tool="undo"><h3>Undo the steps</h3>
 <p class="sub">A function is a chain of steps. The inverse undoes the steps in the <b>opposite order</b>. Choose an input and watch the number go forward, then come back. Try the "square" and "reciprocal" chains to see where the domain matters.</p>
 <div class="row"><label>Chain <select id="us-mode"><option value="lin">Random linear chain</option><option value="sq">With a square (x ≥ 2)</option><option value="rec">With a reciprocal (x ≠ 2)</option></select></label><button type="button" class="btn g" id="us-new">New chain</button></div>
@@ -117,7 +127,7 @@
 <p>\(f^{-1}(11)=3\) means \(f(3)=11\). So \(a+b=5\) and \(3a+b=11\). Subtracting, \(2a=6\), \(a=3\), and \(b=2\).</p></div>
 <div class="ex"><div class="exh">Example 18: a function that is its own inverse</div>
 <p>\(f(x)=\dfrac{3x+5}{x+p}\) satisfies \(f^{-1}=f\). Find \(p\).</p>
-<p>Find the inverse in terms of \(p\): \(y(x+p)=3x+5\), so \(x(y-3)=5-py\) and \(f^{-1}(x)=\dfrac{5-px}{x-3}\). For this to equal \(\dfrac{3x+5}{x+p}\) we need the denominators and numerators to match: \(x+p\) matches \(x-3\) when \(p=-3\), and then \(\dfrac{5+3x}{x-3}\) matches the numerator \(3x+5\). So \(p=-3\).</p></div>
+<p>Find the inverse in terms of \(p\): \(y(x+p)=3x+5\), so \(x(y-3)=5-py\) and \(f^{-1}(x)=\dfrac{5-px}{x-3}\). For \(f^{-1}=f\) we need \(\dfrac{5-px}{x-3}=\dfrac{3x+5}{x+p}\) for every \(x\). Cross-multiply: \((5-px)(x+p)=(3x+5)(x-3)\), so \(-px^2+(5-p^2)x+5p=3x^2-4x-15\). Comparing the \(x^2\) terms, \(-p=3\), so \(p=-3\). Check the others: \(5-p^2=-4\) and \(5p=-15\). &#10003; So \(p=-3\).</p></div>
 <h3>Extension: an inverse of a trig function (restricted domain)</h3>
 <p>Section 1.5 of the syllabus treats \(\sin^{-1}\) as the inverse of \(\sin\) on a restricted domain. The same four steps work.</p>
 <div class="ex"><div class="exh">Example 19</div>
@@ -138,7 +148,7 @@
 <p>\(f\) first, then \(g\): \(gf(x)=(\sqrt{x-1})^2+2=x+1\), but only for \(x\ge1\) (the domain of \(f\)). The range of \(gf\) is \(\ge2\), not all real numbers, even though the expression \(x+1\) looks unrestricted.</p></div>
 <div class="ex"><div class="exh">Example 22: choosing a domain so that \(fg\) exists</div>
 <p>\(f(x)=\sqrt{x-4}\) for \(x\ge4\), and \(g(x)=(x-1)^2+1\) for \(x\ge a\). Find the least \(a\) for which \(fg\) exists.</p>
-<p>We need \(g(x)\ge4\) for every \(x\ge a\). \((x-1)^2+1\ge4\) gives \((x-1)^2\ge3\), so \(x\ge1+\sqrt3\) (for the right-hand branch). The least value is \(a=1+\sqrt3\approx2.73\). Then \(fg(x)=\sqrt{(x-1)^2-3}\) and its range is \(\ge0\).</p></div>
+<p>We need \(g(x)\ge4\) for every \(x\ge a\). \((x-1)^2+1\ge4\) gives \((x-1)^2\ge3\), so \(x\ge1+\sqrt3\) or \(x\le1-\sqrt3\). The domain \(x\ge a\) runs to the right, so it must sit inside the first of these. The least value is \(a=1+\sqrt3\approx2.73\). Then \(fg(x)=\sqrt{(x-1)^2-3}\) and its range is \(\ge0\).</p></div>
 <div class="ex"><div class="exh">Example 23: the range of a composite</div>
 <p>\(f(x)=x^2-4x+5\) for all real \(x\), and \(g(x)=\dfrac1x\) for \(x>0\). \(f(x)=(x-2)^2+1\ge1\), so the range of \(f\) is inside the domain of \(g\) and \(gf\) exists: \(gf(x)=\dfrac{1}{x^2-4x+5}\). Since \(f(x)\) takes every value from 1 upwards, \(gf(x)\) takes values greater than 0 up to 1. The range is \(0&lt;gf(x)\le1\).</p></div>
 <div class="ex"><div class="exh">Example 24: a restriction that appears in the answer</div>
@@ -213,7 +223,7 @@
 <p>\(x^2+2x=(x+1)^2-1\), vertex \((-1,-1)\). \(x^2-6x+5=(x-3)^2-4\), vertex \((3,-4)\). The translation is \(\dbinom{4}{-3}\).</p></div>
 <div class="ex"><div class="exh">Example 32: stretch and reflection</div>
 <p>\(h(x)=x^3-3x\). The curve \(y=-2h(x)\) is a stretch parallel to the \(y\)-axis with scale factor 2 and a reflection in the \(x\)-axis. The curve \(y=h(\tfrac x3)\) is a stretch parallel to the \(x\)-axis with scale factor 3.</p>
-<p>\(y=3f(-x)\) in the table above, for the curve \(f(x)=x^2-4x+1\), is the reflection in the \(y\)-axis combined with a stretch parallel to the \(y\)-axis with scale factor 3. Its equation is \(y=3x^2+12x+3\). Two transformations need two descriptions.</p></div>
+<p>Combining two: for \(f(x)=x^2-4x+1\), the curve \(y=3f(-x)\) is the reflection in the \(y\)-axis combined with a stretch parallel to the \(y\)-axis with scale factor 3. Its equation is \(y=3x^2+12x+3\). Two transformations need two descriptions.</p></div>
 <div class="ex"><div class="exh">Example 33: from a reciprocal graph</div>
 <p>The curve \(y=\dfrac1x\) is transformed onto \(y=\dfrac{2}{x-1}+3\). The stretch is parallel to the \(y\)-axis with scale factor 2. The translation is \(\dbinom13\). The curve crosses the \(y\)-axis at \((0,1)\), because \(\dfrac{2}{-1}+3=1\), and the \(x\)-axis at \((\tfrac13,0)\). The asymptotes are \(x=1\) and \(y=3\).</p></div>
 <div class="lab" data-tool="transform"><h3>Transformation explorer</h3>

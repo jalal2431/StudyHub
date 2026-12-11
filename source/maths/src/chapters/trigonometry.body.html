@@ -106,6 +106,7 @@
 <tr><td>\(\sin^{-1}k\)</td><td>\(-1\le k\le1\)</td><td>\(-90^\circ\le\theta\le90^\circ\)</td></tr>
 <tr><td>\(\cos^{-1}k\)</td><td>\(-1\le k\le1\)</td><td>\(0^\circ\le\theta\le180^\circ\)</td></tr>
 <tr><td>\(\tan^{-1}k\)</td><td>any \(k\)</td><td>\(-90^\circ&lt;\theta&lt;90^\circ\)</td></tr></table></div>
+<p>In radians the same ranges are \(-\dfrac\pi2\le\sin^{-1}k\le\dfrac\pi2\), \(0\le\cos^{-1}k\le\pi\) and \(-\dfrac\pi2&lt;\tan^{-1}k&lt;\dfrac\pi2\).</p>
 <p>These are the inverse functions from Chapter 2: they undo sine, cosine and tangent on a <b>restricted</b> domain so that each is one-one. This is why the calculator can return a negative angle or an angle outside your interval, and why the principal value is only the <b>start</b> of solving an equation. Notation: \(\sin^{-1}k\) is also written \(\arcsin k\), and it does <b>not</b> mean \(\dfrac1{\sin k}\).</p>
 <div class="ex"><div class="exh">Example 11: principal values</div>
 <p>\(\sin^{-1}0.5=30^\circ\). \(\cos^{-1}(-0.5)=120^\circ\). \(\tan^{-1}(-1)=-45^\circ\) (negative: outside \(0^\circ\) to \(360^\circ\)). \(\sin^{-1}\left(-\dfrac{\sqrt3}{2}\right)=-60^\circ\). Angles like \(240^\circ\) and \(300^\circ\) also have sine \(-\dfrac{\sqrt3}2\), but they are not principal values.</p></div>
@@ -165,6 +166,9 @@
 <p>\(\sin x=-0.4\), \(-180^\circ\le x\le180^\circ\). The calculator gives \(\alpha=-23.58^\circ\), which is in the interval. The second angle is \(180^\circ-(-23.58^\circ)=203.58^\circ\), which is out. Subtract \(360^\circ\): \(-156.42^\circ\). So \(x=-23.6^\circ\) or \(-156.4^\circ\).</p></div>
 <div class="ex"><div class="exh">Example 20: no solutions</div>
 <p>\(\sin x=1.4\) has <b>no solutions</b>, because sine never exceeds 1. Say so; do not leave the answer blank.</p></div>
+<div class="ex"><div class="exh">Example 20b: a squared function</div>
+<p>Solve \(\tan^2x=3\) for \(0^\circ\le x\le360^\circ\).</p>
+<p>Take the square root and keep <b>both</b> signs: \(\tan x=\sqrt3\) or \(\tan x=-\sqrt3\). The first gives \(x=60^\circ,240^\circ\); the second gives \(x=120^\circ,300^\circ\). Four solutions: \(60^\circ,120^\circ,240^\circ,300^\circ\). Writing only \(\tan x=\sqrt3\) loses half of them.</p></div>
 <h3>Never divide by a function that could be zero</h3>
 <p>If an equation has \(\sin x\) or \(\cos x\) on both sides, do <b>not</b> cancel it. You lose the solutions where it is zero. Move everything to one side and <b>factorise</b>. And where the equation has sine on one side and cosine on the other, divide to make a tangent only when the dividing function is non-zero at your solutions (they are: \(\cos x=0\) would make \(\sin x\) zero too, which is impossible).</p>
 <div class="ex"><div class="exh">Example 21: sine and cosine together</div>
@@ -250,7 +254,7 @@
 <li><b>Cancelling \(\sin x\) or \(\cos x\).</b> Factorise instead; cancelling loses solutions.</li>
 <li><b>Impossible values.</b> \(\sin x=-1.2\) and \(\cos x=-2\) have no solutions: say so.</li>
 <li><b>Only the principal value.</b> The calculator gives one angle; find all the others in the interval.</li>
-<li><b>Wrong quadrant.</b> Use \(180^\circ-\alpha\) for sine, \(360^\circ-\alpha\) for cosine, \(180^\circ+\alpha\) for tangent in the third quadrant.</li>
+<li><b>Wrong quadrant.</b> The other angle depends on the <b>sign</b> of the value. For \(\sin x=+k\) it is \(180^\circ-\alpha\); for \(\sin x=-k\) the angles are \(180^\circ+\alpha\) and \(360^\circ-\alpha\). Use CAST or a quick graph every time, not a memorised list.</li>
 <li><b>Calculator mode.</b> A radian interval needs radian mode, a degree interval needs degree mode.</li>
 <li><b>Treating sine as a multiplier.</b> \(\sin2x\ne2\sin x\) and \(\sin(A+B)\ne\sin A+\sin B\). Sine is a function, not a number you can factor out.</li>
 <li><b>Proving an identity by testing one angle.</b> Checking \(x=45^\circ\) shows nothing. Use algebra.</li></ul>

@@ -1,7 +1,7 @@
 <section class="csec" id="intro">
 <h2>Before you start</h2>
 <p>Integration answers the reverse of the differentiation question: <b>if I know how fast something changes, what is the total?</b> If you know the gradient everywhere, integration rebuilds the curve. If you add up lots of thin strips under a curve, integration gives the exact area, and spinning that area round an axis gives a volume.</p>
-<div class="note"><b>What the syllabus asks for.</b> Four skills, numbered 1.8.1 to 1.8.4 on this site: integrate \((ax+b)^n\) for rational \(n\) (not \(-1\)), with constant multiples, sums and differences, as the reverse of differentiation; find a constant of integration from a point on the curve; evaluate definite integrals, including simple improper cases; and find areas (between a curve and lines parallel to the axes, a line, or another curve) and the volume of revolution about one of the axes. <b>Not in this paper:</b> \(e^x\), \(\dfrac1{ax+b}\), trigonometric integrands, substitution, integration by parts, partial fractions and differential equations (all Paper 3), and the trapezium rule (Paper 2). One small caution: the exact wording of the improper-integral cases was checked only second-hand, so this chapter sticks to the safe, simple kinds.</div>
+<div class="note"><b>What the syllabus asks for.</b> Four skills, numbered 1.8.1 to 1.8.4 on this site: integrate \((ax+b)^n\) for rational \(n\) (not \(-1\)), with constant multiples, sums and differences, as the reverse of differentiation; find a constant of integration from a point on the curve; evaluate definite integrals, including simple improper cases; and find areas (between a curve and lines parallel to the axes, a line, or another curve) and the volume of revolution about one of the axes. <b>Not in this paper:</b> \(e^x\), \(\dfrac1{ax+b}\), trigonometric integrands, substitution, integration by parts, partial fractions and differential equations (all Paper 3), and the trapezium rule (Paper 2).</div>
 <p><b>You will need</b> differentiation (Chapter 7), indices, expanding brackets and solving quadratics. <b>Calculator:</b> a scientific calculator, but it must not be used to integrate. Show the antiderivative and both substituted limits. Non-exact answers go to 3 significant figures; keep exact values until the last line.</p>
 <p class="trap"><b>The volume formulas are not given to you.</b> Learn \(V=\pi\displaystyle\int y^2\,dx\) (about the \(x\)-axis) and \(V=\pi\displaystyle\int x^2\,dy\) (about the \(y\)-axis).</p>
 </section>
@@ -9,7 +9,7 @@
 <section class="csec" id="strips">
 <h2>1.8.1 Why strips add up to an area</h2>
 <p>To find the area under a curve, cut it into thin vertical strips. Each strip is almost a rectangle: its height is the value of the curve and its width is a small step. So each strip has area about \(f(x)\times\) width, and the total is the sum of all of them. Make the strips thinner and the sum closes in on the exact area. That limit is what \(\displaystyle\int f(x)\,dx\) means: a sum of "\(f(x)\) times a small width".</p>
-<p>Take \(y=x^2\) from \(x=0\) to \(x=3\). With 3 strips of width 1, using the right-hand edge for the height, the sum is \(1+4+9=14\). Using the left-hand edge it is \(0+1+4=5\). The true area (found below) is 9, between the two. With 6 strips the bounds tighten to \(5.125\) and \(11.375\).</p>
+<p>Take \(y=x^2\) from \(x=0\) to \(x=3\). With 3 strips of width 1, using the right-hand edge for the height, the sum is \(1+4+9=14\). Using the left-hand edge it is \(0+1+4=5\). The true area (found below) is 9, between the two. With 6 strips the bounds tighten to \(6.875\) and \(11.375\).</p>
 <div class="lab" data-tool="strips"><h3>Strip slider</h3>
 <p class="sub">Pick a curve, a rule for the height of each strip and the number of strips. The estimate approaches the exact area as the strips get thinner.</p>
 <div class="ctl"><label for="st-c">curve</label><select id="st-c"><option value="sq">y = x², 0 to 3</option><option value="cu">y = x³, 0 to 2</option><option value="sr">y = √x, 0 to 4</option><option value="iv">y = 1/x², 1 to 3</option></select></div>
@@ -136,7 +136,7 @@
 </ul>
 <div class="ex"><div class="exh">Example 17: three improper integrals</div>
 <p>(a) \(\displaystyle\int_1^\infty x^{-2}\,dx=\left[-\dfrac1x\right]_1^\infty=0-(-1)=1\), because \(-\dfrac1a\to0\) as \(a\to\infty\).</p>
-<p>(b) \(\displaystyle\int_0^1x^{-1/2}\,dx=\bigl[2x^{1/2}\bigr]_0^1=2-0=2\).</p>
+<p>(b) \(\displaystyle\int_0^1x^{-1/2}\,dx=\lim_{a\to0^+}\bigl[2x^{1/2}\bigr]_a^1=2-0=2\), because \(2a^{1/2}\to0\) as \(a\to0\). (The integrand is undefined at 0, so the lower limit is a limit.)</p>
 <p>(c) \(\displaystyle\int_4^\infty6x^{-3/2}\,dx=\bigl[-12x^{-1/2}\bigr]_4^\infty=0-(-6)=6\).</p></div>
 <p class="trap"><b>Not every infinite integral has a value.</b> \(\displaystyle\int_1^\infty x^{-1/2}\,dx\) has antiderivative \(2x^{1/2}\), which grows without limit, so it has no finite value. A curve can stretch to infinity and still enclose a finite area, but only when its antiderivative settles down.</p>
 </section>
@@ -155,6 +155,12 @@
 <p>\(y=2x\) and \(y=x^2\) meet where \(x^2=2x\), so \(x=0\) and \(x=2\). At \(x=1\) the line is at 2 and the parabola at 1, so the line is on top. Area \(=\displaystyle\int_0^2(2x-x^2)\,dx=\left[x^2-\dfrac{x^3}3\right]_0^2=4-\dfrac83=\dfrac43\).</p></div>
 <div class="ex"><div class="exh">Example 19: a horizontal line above a curve</div>
 <p>\(y=x^2-4x+6\) meets \(y=3\) where \(x^2-4x+3=0\), so \(x=1\) and \(x=3\). Between them the curve is below the line. Area \(=\displaystyle\int_1^3\bigl(3-(x^2-4x+6)\bigr)dx=\int_1^3(-x^2+4x-3)\,dx=\left[-\dfrac{x^3}3+2x^2-3x\right]_1^3=\dfrac43\).</p></div>
+<div class="ex"><div class="exh">Example 19b: a tangent as one boundary</div>
+<p>The tangent to \(y=x^2\) at \((2,4)\) is \(y=4x-4\). Find the area between the curve, this tangent and the \(y\)-axis.</p>
+<p>The curve and tangent meet where \(x^2=4x-4\), that is \((x-2)^2=0\): a double root, so they touch only at \(x=2\). The region runs from the \(y\)-axis (\(x=0\)) to \(x=2\). At \(x=1\) the curve is at 1 and the tangent at 0, so the curve is on top. Area \(=\displaystyle\int_0^2\bigl(x^2-(4x-4)\bigr)dx=\int_0^2(x-2)^2\,dx=\left[\dfrac{(x-2)^3}3\right]_0^2=\dfrac83\).</p></div>
+<div class="ex"><div class="exh">Example 19c: area measured along the \(y\)-axis, and an unknown limit</div>
+<p>(a) Find the area between \(y=x^2\), the \(y\)-axis and the lines \(y=1\) and \(y=4\) (\(x\ge0\)). Slices across this region are horizontal, so integrate \(x\) with respect to \(y\), with \(x=\sqrt y\) and \(y\)-limits: \(\displaystyle\int_1^4y^{1/2}\,dy=\left[\dfrac23y^{3/2}\right]_1^4=\dfrac{16}3-\dfrac23=\dfrac{14}3\).</p>
+<p>(b) Given \(\displaystyle\int_1^k(2x+3)\,dx=14\) with \(k>1\), find \(k\). \(\bigl[x^2+3x\bigr]_1^k=k^2+3k-4=14\), so \(k^2+3k-18=0\), \((k-3)(k+6)=0\). Since \(k>1\), \(k=3\).</p></div>
 <div class="lab" data-tool="between"><h3>Top minus bottom</h3>
 <p class="sub">Pick a pair of curves. The tool shows the meeting points, the shaded region and the integral. Tick the box to subtract the wrong way round and see what happens to the sign.</p>
 <div class="ctl"><label for="ab-c">pair</label><select id="ab-c"><option value="a">y = 2x and y = x²</option><option value="b">y = 3 and y = x² − 4x + 6</option><option value="c">y = √x and y = x²</option><option value="d">y = 8 − x² and y = 4</option></select></div>
@@ -183,6 +189,10 @@
 <h3>About the \(y\)-axis</h3>
 <div class="ex"><div class="exh">Example 23</div>
 <p>The region between \(y=x^2\), the \(y\)-axis and \(y=4\), rotated about the \(y\)-axis. Here \(x^2=y\), so \(V=\pi\displaystyle\int_0^4y\,dy=\pi\left[\dfrac{y^2}2\right]_0^4=8\pi\).</p></div>
+<div class="ex"><div class="exh">Example 23b: a washer about the \(y\)-axis</div>
+<p>The region between the line \(y=2x\) and the curve \(y=x^2\) is rotated about the \(y\)-axis. Write both boundaries as \(x\) in terms of \(y\): the line is \(x=\dfrac y2\) and the curve is \(x=\sqrt y\). They meet at \(y=0\) and \(y=4\), and between them \(\sqrt y\ge\dfrac y2\) (at \(y=1\): \(1\) against \(0.5\)). So the curve is the outer radius and the line the inner:</p>
+<p>\(V=\pi\displaystyle\int_0^4\left(y-\dfrac{y^2}4\right)dy=\pi\left[\dfrac{y^2}2-\dfrac{y^3}{12}\right]_0^4=\pi\left(8-\dfrac{16}3\right)=\dfrac{8\pi}3\).</p>
+<p class="trap">The limits are <b>\(y\)-values</b> (0 and 4), not the \(x\)-values (0 and 2) where the curves meet.</p></div>
 <div class="lab" data-tool="disc"><h3>Spin the region</h3>
 <p class="sub">Choose a region and its limit. The outline of the solid is the region and its mirror image. The tool gives the volume in terms of \(\pi\) and checks it against a stack of 20 000 thin discs.</p>
 <div class="ctl"><label for="dv-c">region</label><select id="dv-c"><option value="a">y = x², about x-axis</option><option value="b">y = √x, about x-axis</option><option value="c">y = 8 − x² above y = 4, about x-axis</option><option value="d">y = x², about y-axis</option></select></div>

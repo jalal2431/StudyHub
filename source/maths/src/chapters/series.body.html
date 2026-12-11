@@ -63,7 +63,7 @@
 
 <section class="csec" id="findcoef">
 <h2>1.6.1 Finding coefficients and unknowns</h2>
-<p>You rarely need the whole expansion. You pick out the one term you need with the general term.</p>
+<p>You rarely need the whole expansion. You pick out the one term you need with the general term. The term containing \(b^r\) is the \((r+1)\)th term, so "the fourth term" has \(r=3\).</p>
 <div class="ex"><div class="exh">Example 5: one coefficient</div>
 <p>Find the coefficient of \(x^3\) in \((2+5x)^6\).</p>
 <p>\(r=3\): \(\dbinom63\,2^{3}\,5^3=20\times8\times125=20\,000\).</p></div>
@@ -82,15 +82,18 @@
 <p>Find the coefficient of \(x^3\) in \((1+2x)(1-x)^5\).</p>
 <p>First \((1-x)^5=1-5x+10x^2-10x^3+5x^4-x^5\). The \(x^3\) term arises from two products: \(1\times(-10x^3)\) and \(2x\times10x^2\). The coefficient is \(-10+20=10\).</p>
 <p>Check with \(x^2\): \(1\times10+2\times(-5)=0\). The \(x^2\) term vanishes.</p></div>
+<div class="ex"><div class="exh">Example 7b: a product of two expansions</div>
+<p>Find the coefficient of \(x^2\) in \((1+x)^5(1-2x)^4\).</p>
+<p>\((1+x)^5=1+5x+10x^2+\cdots\) and \((1-2x)^4=1-8x+24x^2+\cdots\). The \(x^2\) term comes from three pairings: \(1\times24x^2\), \(5x\times(-8x)\) and \(10x^2\times1\). The coefficient is \(24-40+10=-6\).</p></div>
 <div class="ex"><div class="exh">Example 8: an unknown in the bracket</div>
 <p>The coefficient of \(x^2\) in \((1+kx)(2-x)^6\) is \(240-192k\), because \((2-x)^6=64-192x+240x^2-\cdots\). Find \(k\) so that it is zero.</p>
 <p>\(240-192k=0\), so \(k=\dfrac{240}{192}=\dfrac54\).</p></div>
 <div class="ex"><div class="exh">Example 9: finding \(n\) or \(a\)</div>
-<p>(a) The coefficient of \(x^2\) in \((1+x)^n\) is 45. Find \(n\). \(\dbinom n2=45\), so \(n(n-1)=90\), which gives \(n=10\).</p>
+<p>(a) The coefficient of \(x^2\) in \((1+x)^n\) is 45. Find \(n\). \(\dbinom n2=45\), so \(n(n-1)=90\), which gives \((n-10)(n+9)=0\). Since \(n\) is a positive integer, \(n=10\) and \(n=-9\) is rejected.</p>
 <p>(b) In \((1+ax)^7\) the coefficients of \(x\) and \(x^2\) are equal, with \(a\ne0\). \(7a=21a^2\), so \(a=\dfrac13\).</p></div>
 <div class="ex"><div class="exh">Example 10: a negative inside</div>
 <p>Find the term independent of \(x\) in \(\left(x^2-\dfrac2x\right)^9\). The power of \(x\) is \(18-3r\), zero when \(r=6\). The term is \(\dbinom96(-2)^6=84\times64=5376\).</p>
-<p class="note">Syllabus note: the term independent of \(x\) is a natural extension that appears in many Paper 1 style questions, but the syllabus text only names the expansion of \((a+b)^n\). Treat it as worth knowing.</p></div>
+<p class="note">"Independent of \(x\)" just means the power of \(x\) is 0. It is an ordinary \((a+b)^n\) expansion where \(a\) and \(b\) contain \(x\), so it is squarely in scope.</p></div>
 </section>
 
 <section class="csec" id="recog">
@@ -157,6 +160,10 @@
 <div class="ex"><div class="exh">Example 18: a sum bigger than a target</div>
 <p>The AP \(7,11,15,\dots\) has \(S_n=\dfrac n2(14+4(n-1))=2n^2+5n\). Find the least \(n\) with \(S_n&gt;1000\).</p>
 <p>\(S_{21}=987\) is too small and \(S_{22}=1078\) works, so \(n=22\). Always show both neighbours.</p></div>
+<div class="ex"><div class="exh">Example 18b: \(S_n\) equal to a value, and a block of terms</div>
+<p>The AP \(3,5,7,\dots\) has \(S_n=\dfrac n2(6+2(n-1))=n^2+2n\).</p>
+<p>(a) Find \(n\) when \(S_n=168\). \(n^2+2n-168=0\), \((n-12)(n+14)=0\). A number of terms cannot be negative, so \(n=12\).</p>
+<p>(b) Find the sum of the 5th to the 10th terms. Take the first ten terms and remove the first <b>four</b>: \(S_{10}-S_4=120-24=96\). (Subtract \(S_4\), not \(S_5\), or you lose the 5th term.)</p></div>
 <div class="lab" data-tool="thresh"><h3>How many terms until the total passes a target?</h3>
 <p class="sub">Choose an AP or a GP, the numbers and a target. The tool finds the least \(n\) by trying values, and shows \(S_{n-1}\) and \(S_n\) side by side.</p>
 <div class="ctl"><label for="th-t">type</label><select id="th-t"><option value="ap">AP (a, d)</option><option value="gp">GP (a, r)</option></select></div>
@@ -167,7 +174,7 @@
 <div class="ex"><div class="exh">Example 19: counting terms</div>
 <p>How many terms does \(4+10+16+\cdots+100\) have, and what is the sum? The \(n\)th term is \(4+(n-1)6=100\), so \(n-1=16\) and \(n=17\). \(S_{17}=\tfrac{17}2(4+100)=884\).</p></div>
 <div class="ex"><div class="exh">Example 20: geometric threshold</div>
-<p>The GP with \(a=100\), \(r=0.9\). Find the least \(n\) so that \(S_n&gt;900\). \(S_n=1000(1-0.9^n)\). Then \(0.9^n&lt;0.1\), so \(n&gt;21.85\ldots\); trying values: \(S_{21}=890.58\) and \(S_{22}=901.52\). So \(n=22\).</p></div>
+<p>The GP with \(a=100\), \(r=0.9\). Find the least \(n\) so that \(S_n&gt;900\). \(S_n=1000(1-0.9^n)\). Then \(0.9^n&lt;0.1\). Logarithms are not part of this paper, so test values: \(S_{21}=890.58\) (not enough) and \(S_{22}=901.52\) (enough). So \(n=22\).</p></div>
 <div class="ex"><div class="exh">Example 21: negative ratio</div>
 <p>\(8-4+2-1+\cdots\) has \(r=-\tfrac12\). The sum of the first 6 terms is \(\dfrac{8(1-(-\frac12)^6)}{1-(-\frac12)}=\dfrac{21}4=5.25\).</p></div>
 <div class="ex"><div class="exh">Example 22: money</div>
@@ -226,12 +233,12 @@
 <ul class="traps">
 <li><b>Power of the whole term.</b> In \((3-2x)^5\) the coefficient of \(x^2\) uses \((-2)^2=4\) and \(3^3\). Forgetting either power is the commonest binomial error.</li>
 <li><b>Wrong power of \(a\).</b> The power of \(a\) is \(n-r\), not \(r\), and not \(n\).</li>
-<li><b>Sign of a negative \(b\).</b> Odd powers give a minus, even powers a plus. \((-2)^3=-8\) but \(-2^3\) written carelessly may be read differently.</li>
+<li><b>Sign of a negative \(b\).</b> Odd powers give a minus, even powers a plus. \((-2)^2=4\) but \(-2^2\) means \(-(2^2)=-4\). Put a negative number in brackets, in the working and on the calculator.</li>
 <li><b>Product of brackets.</b> Collect <em>every</em> pairing that gives the required power. Missing the second pairing is common.</li>
 <li><b>\(n\) versus \(n-1\).</b> \(u_n=a+(n-1)d\) and \(u_n=ar^{n-1}\): the \(n-1\) is not optional.</li>
 <li><b>Term versus sum.</b> If the question says "the 10th term" do not use \(S_{10}\).</li>
 <li><b>Sum to infinity without checking \(|r|&lt;1\).</b> For \(3+6+12+\cdots\) the formula would give \(-3\), which is nonsense. A sum to infinity does not exist when \(|r|\ge1\).</li>
-<li><b>"Least \(n\)" by rounding.</b> Show \(S_{n-1}\) and \(S_n\), or solve an inequality carefully (dividing by a number below 1 or taking logs of a fraction flips an inequality).</li>
+<li><b>"Least \(n\)" by rounding.</b> Show \(S_{n-1}\) and \(S_n\), by testing values on your calculator. Logarithms are not in this paper, so do not plan to solve \(0.9^n&lt;0.1\) with them.</li>
 <li><b>Recurring decimal as \(\dfrac{45}{100}\).</b> \(0.4545\ldots\) is not \(0.45\). It is \(\dfrac{45}{99}=\dfrac5{11}\).</li>
 </ul>
 <div class="lab" data-tool="detective"><h3>Spot the mistake</h3>

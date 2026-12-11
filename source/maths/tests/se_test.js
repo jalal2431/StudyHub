@@ -16,7 +16,7 @@ ok(await p.locator('.katex-error').count()===0,'no KaTeX errors');
 ok(!/\\\(|\\\[/.test(await p.evaluate(()=>document.querySelector('main').innerText)),'no raw LaTeX delimiters on the page');
 ok(await p.locator('#mcq .rw').count()===16,'16 MCQs');ok(await p.locator('#sqs article').count()===5,'5 structured questions');
 ok(await p.locator('.chapter-reference-link').count()===1,'reference link present');
-ok(await p.locator('.ex').count()===30,'30 worked examples');
+ok(await p.locator('.ex').count()===32,'32 worked examples');
 // pure functions against independent brute force
 ok(await p.evaluate(()=>{const S=window.MPS;
   const pm=(a,b)=>{const r=Array(a.length+b.length-1).fill(0);a.forEach((x,i)=>b.forEach((y,j)=>r[i+j]+=x*y));return r;};

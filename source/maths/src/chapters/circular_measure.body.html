@@ -88,6 +88,10 @@
 <p>A sector with radius 8 cm has area 40 cm². \(40=\tfrac12(64)\theta=32\theta\), so \(\theta=\dfrac{40}{32}=1.25\) radians.</p></div>
 <div class="ex"><div class="exh">Example 10: starting from the perimeter</div>
 <p>A sector with radius 6 cm has perimeter 30 cm. The arc is \(30-2(6)=18\) cm, so \(\theta=\dfrac{18}{6}=3\) radians. Its area is \(\tfrac12(36)(3)=54\) cm².</p></div>
+<div class="ex"><div class="exh">Example 10b: perimeter and area both given</div>
+<p>A sector has perimeter 20 cm and area 9 cm². Find \(r\) and \(\theta\).</p>
+<p>Two unknowns, two facts. Perimeter: \(2r+r\theta=20\), so \(r\theta=20-2r\). Area: \(\tfrac12r^2\theta=\tfrac12r(r\theta)=\tfrac12r(20-2r)=10r-r^2=9\). So \(r^2-10r+9=0\) and \(r=1\) or \(9\).</p>
+<p>Then \(\theta=\dfrac{20-2r}{r}\). For \(r=1\) this is 18, more than one full turn (\(2\pi\approx6.28\)), so reject it. For \(r=9\): \(\theta=\dfrac29\approx0.222\). Check: \(18+9\times\tfrac29=20\) and \(\tfrac12(81)\tfrac29=9\). &#10003;</p></div>
 </section>
 
 <section class="csec" id="segment">
@@ -136,6 +140,10 @@
 <p>A circle, centre \(O\), radius 6. \(\angle AOB=\dfrac{2\pi}{3}\). Tangents at \(A\) and \(B\) meet at \(T\). A tangent is perpendicular to the radius, so \(\angle OAT=\dfrac\pi2\). By symmetry \(\angle AOT=\dfrac\pi3\), so \(AT=6\tan\dfrac\pi3=6\sqrt3\).</p>
 <p>Quadrilateral \(OATB\) is two right-angled triangles: \(2\times\tfrac12\times6\times6\sqrt3=36\sqrt3\). Sector \(OAB=\tfrac12(36)\dfrac{2\pi}3=12\pi\).</p>
 <p>The region between the tangents and the arc has area \(36\sqrt3-12\pi\approx24.7\) cm² and perimeter \(12\sqrt3+4\pi\approx33.4\) cm (the two tangent lengths plus the arc \(6\times\dfrac{2\pi}{3}=4\pi\)).</p></div>
+<div class="ex"><div class="exh">Example 15b: triangle minus sector</div>
+<p>\(ABC\) is an equilateral triangle with side 6 cm. An arc with centre \(A\) and radius 3 cm cuts \(AB\) at \(P\) and \(AC\) at \(Q\). Find the area and perimeter of the region \(PBCQ\) (inside the triangle, outside the arc).</p>
+<p>Here you subtract: triangle \(-\) sector. Triangle \(=\tfrac12(6)(6)\sin\dfrac\pi3=9\sqrt3\). Sector \(APQ=\tfrac12(9)\dfrac\pi3=\dfrac{3\pi}2\). Area \(=9\sqrt3-\dfrac{3\pi}2\approx10.9\) cm².</p>
+<p>Walk the boundary once: \(PB=3\), \(BC=6\), \(CQ=3\), then the arc \(QP=3\times\dfrac\pi3=\pi\). Perimeter \(=12+\pi\approx15.1\) cm. The straight pieces \(AP\) and \(AQ\) are <b>not</b> part of the boundary.</p></div>
 <div class="ex"><div class="exh">Example 16: finding the angle first</div>
 <p>Triangle \(ABC\) has \(AB=AC=8\) and \(BC=6\). An arc with centre \(A\) and radius 8 joins \(B\) to \(C\). Find the angle \(\theta=\angle BAC\) with the cosine rule: \(\cos\theta=\dfrac{64+64-36}{128}=0.71875\), so \(\theta=0.7688\ldots\approx0.769\) radians.</p>
 <p>Arc \(=8\theta=6.15\) cm. Sector \(=\tfrac12(64)\theta=24.6\) cm². Triangle \(=\tfrac12(64)\sin\theta=22.2\) cm². The region between the chord and the arc has area \(24.60-22.25=2.35\) cm² and perimeter \(6.15+6=12.2\) cm.</p></div>
@@ -162,6 +170,7 @@
 <li><b>Perimeter of a segment</b> is arc \(+\) <b>chord</b>, not two radii.</li>
 <li><b>Wrong quantity.</b> Segment area when the question asks for the perimeter (or the other way round). Underline what is asked.</li>
 <li><b>Wrong angle or radius carried forward.</b> Use the radius of <b>this</b> circle and the angle at <b>this</b> centre. When a tangent is involved, an angle may be \(\dfrac\pi2-\theta\), not \(\theta\).</li>
+<li><b>Angles bigger than \(\pi\).</b> The sector formulas still work for a major sector, and \(\tfrac12r^2(\theta-\sin\theta)\) still gives the segment because \(\sin\theta\) is then negative. Do not reject \(\theta>\pi\) unless it exceeds \(2\pi\).</li>
 <li><b>Assuming a right angle</b> without a reason. Say "tangent perpendicular to radius" or "angle in a semicircle".</li>
 <li><b>Rounding too early.</b> Keep the unrounded angle in your calculator memory, round only at the end, and give 3 significant figures (or exact if the question says "exact").</li>
 <li><b>\(\pi=180\).</b> It is \(\pi\) radians that equals \(180^\circ\).</li></ul>
