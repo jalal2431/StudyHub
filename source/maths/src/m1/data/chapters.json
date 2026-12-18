@@ -1,0 +1,92 @@
+[
+ {
+  "code": "fe",
+  "n": 1,
+  "slug": "forces",
+  "title": "Forces and equilibrium",
+  "blurb": "Forces as vectors, components and resultants, equilibrium, friction and Newton's third law.",
+  "built": false,
+  "los": [
+   "4.1.1 Identify the forces acting in a situation and draw a force diagram",
+   "4.1.2 Resolve forces into components and find resultants by calculation",
+   "4.1.3 Use equilibrium: the forces (or their components) sum to zero",
+   "4.1.4 Model a contact force as normal and friction components; smooth contact",
+   "4.1.5 Use F = μR and F ≤ μR, and limiting equilibrium",
+   "4.1.6 Use Newton's third law"
+  ],
+  "page": "forces.html",
+  "secs": [],
+  "labs": [],
+  "lomap": []
+ },
+ {
+  "code": "kn",
+  "n": 2,
+  "slug": "kinematics",
+  "title": "Kinematics of motion in a straight line",
+  "blurb": "Distance, displacement, speed, velocity and acceleration, motion graphs, calculus and constant acceleration.",
+  "built": false,
+  "los": [
+   "4.2.1 Distinguish scalars (distance, speed) from vectors (displacement, velocity, acceleration) in one dimension",
+   "4.2.2 Sketch and interpret displacement-time and velocity-time graphs",
+   "4.2.3 Use differentiation and integration with respect to time",
+   "4.2.4 Use the constant acceleration equations, including vertical motion under gravity"
+  ],
+  "page": "kinematics.html",
+  "secs": [],
+  "labs": [],
+  "lomap": []
+ },
+ {
+  "code": "mo",
+  "n": 3,
+  "slug": "momentum",
+  "title": "Momentum",
+  "blurb": "Linear momentum, conservation of momentum and direct collisions in one dimension.",
+  "built": false,
+  "los": [
+   "4.3.1 Use the definition of linear momentum and its vector nature in one dimension",
+   "4.3.2 Use conservation of momentum for direct impacts, including bodies that join"
+  ],
+  "page": "momentum.html",
+  "secs": [],
+  "labs": [],
+  "lomap": []
+ },
+ {
+  "code": "nl",
+  "n": 4,
+  "slug": "newtons_laws",
+  "title": "Newton's laws of motion",
+  "blurb": "F = ma for a particle: friction, tension, thrust, weight, inclined planes and connected particles.",
+  "built": false,
+  "los": [
+   "4.4.1 Apply Newton's laws to a particle of constant mass under constant forces",
+   "4.4.2 Use the relationship between mass and weight",
+   "4.4.3 Solve problems on vertical motion and on an inclined plane",
+   "4.4.4 Solve problems on connected particles"
+  ],
+  "page": "newtons_laws.html",
+  "secs": [],
+  "labs": [],
+  "lomap": []
+ },
+ {
+  "code": "ew",
+  "n": 5,
+  "slug": "energy",
+  "title": "Energy, work and power",
+  "blurb": "Work done by a force, kinetic and potential energy, conservation of energy and power.",
+  "built": false,
+  "los": [
+   "4.5.1 Calculate the work done by a constant force, including when the displacement is not parallel to the force",
+   "4.5.2 Use gravitational potential energy and kinetic energy",
+   "4.5.3 Use the work-energy principle and conservation of energy",
+   "4.5.4 Use power as the rate of working, P = Fv"
+  ],
+  "page": "energy.html",
+  "secs": [],
+  "labs": [],
+  "lomap": []
+ }
+]

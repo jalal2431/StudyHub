@@ -34,7 +34,9 @@ for c in ch:
     open(out+'/'+c['page'],'w',encoding='utf-8').write(page)
 shutil.copy(b+'src/shell/chapter.js',out+'/chapter.js')
 # sync engine with objective-code map
-loc={c['code']:[l.split(' ')[0] for l in c['los']] for c in ch}
+# the sync engine knows every chapter of every paper (P1 here, M1 from src/m1) so that either hub's pull/push keeps the other's progress
+allch=ch+(json.load(open(b+'src/m1/data/chapters.json')) if os.path.exists(b+'src/m1/data/chapters.json') else [])
+loc={c['code']:[l.split(' ')[0] for l in c['los']] for c in allch}
 open(out+'/sync.js','w').write(rd('src/sync/sync.js').replace('/*LOC*/{}',json.dumps(loc)))
 # vendored KaTeX (woff2 fonts only)
 kd='/opt/npm-tools/node_modules/katex/'
