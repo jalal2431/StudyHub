@@ -22,7 +22,7 @@ await p.goto(BASE+'m1/index.html');await p.waitForTimeout(500);
 ok(errs.length===0,'M1 hub loads without script errors: '+errs);
 ok((await p.title()).includes('M1'),'title names M1');
 ok(await p.locator('#cards .card').count()===5,'five chapter cards');
-ok(await p.locator('#cards .card.soon').count()===5,'all five cards flagged "Notes in progress"');
+ok(await p.locator('#cards .card.soon').count()===4,'four cards still flagged "Notes in progress" (Chapter 1 is built)');
 ok((await p.textContent('#stats')).includes('0 / 20')&&(await p.textContent('#stats')).includes('0 / 5'),'stats show 20 objectives and 5 chapters');
 ok(await p.evaluate(()=>CHAPTERS.map(c=>c.code).join()==='fe,kn,mo,nl,ew'&&CHAPTERS.reduce((s,c)=>s+c.los.length,0)===20&&CHAPTERS.every(c=>c.los.every((l,i)=>l.startsWith('4.'+c.n+'.'+(i+1)+' ')))),'chapter codes and objective numbers 4.n.m');
 ok(await p.evaluate(()=>CHAPTERS.map(c=>c.los.length).join()==='6,4,2,4,4'),'objectives per chapter 6,4,2,4,4');

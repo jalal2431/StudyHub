@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Forces and equilibrium | AS Maths M1</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap">
+<link rel="stylesheet" href="../katex/katex.min.css"><link rel="stylesheet" href="../maths.css">
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><div class="bar"><a class="brand" href="index.html"><i></i>AS Maths M1</a><a class="btn g" href="index.html#syllabus" style="flex:none;white-space:nowrap">Back to hub</a></div>
+<nav class="tabs" id="secnav" aria-label="Sections in this chapter"></nav></div></header>
+<main class="wrap chapter" id="main" tabindex="-1">
+<h1>Chapter 1: Forces and equilibrium</h1><p class="sub">Forces as vectors, components and resultants, equilibrium, friction and Newton's third law.</p>
+<section class="csec" id="intro">
+<h2>Before you start</h2>
+<p>Mechanics begins with one idea: <b>a force is a push or a pull with a size and a direction</b>. If you can draw the forces on a particle and break each one into components along two chosen lines, you can solve almost any statics problem. Most marks in this chapter are lost on three small things: the wrong trigonometric function, a missing force, and friction treated as if it were always at its limit.</p>
+<div class="note"><b>What the syllabus asks for.</b> Identify the forces acting in a situation and draw a force diagram; treat a force as a vector, with components and resultants found by calculation (not scale drawing); use the fact that a particle in equilibrium has zero resultant, so the sums of the components in any two directions are zero; model a contact force as a normal reaction plus friction, with a smooth surface as the case where friction is negligible; use \(F=\mu R\) at limiting friction and \(F\le\mu R\) otherwise; and use Newton's third law. On this site these are numbered 4.1.1 to 4.1.6. <b>Not in this paper:</b> vector notation, moments, and motion with acceleration (Newton's second law, in Chapter 4). Only <b>particles</b> are modelled, so there is no turning effect to consider. Check the wording against the current syllabus on Cambridge's website.</div>
+<p><b>Conventions.</b> Take \(g=10\ \text{m s}^{-2}\), so a mass of \(m\) kg has weight \(10m\) N. The normal reaction is written \(R\) and friction \(F\). Give non-exact answers to 3 significant figures and angles to 1 decimal place, and keep full calculator values until the last line. Scientific calculator only; answers with no working earn no marks.</p>
+<p><b>You will need</b> right-angled trigonometry (\(\sin\), \(\cos\), \(\tan\) of an angle and their inverses), Pythagoras, solving simultaneous equations, and the fact that \(\sin(90^\circ-\theta)=\cos\theta\).</p>
+<p class="trap"><b>Nothing here is given to you.</b> The formula list for this paper only contains the constant-acceleration equations. Components, resultants and \(F=\mu R\) are for you to remember or derive.</p>
+</section>
+
+<section class="csec" id="forces">
+<h2>4.1.1 Forces and force diagrams</h2>
+<p>A <b>force</b> is an interaction between two bodies: one body pushes or pulls another. It is a vector (size and direction), measured in newtons (N). Every force on a particle in these problems is one of a small set:</p>
+<ul>
+<li><b>Weight</b> \(W=mg\): the Earth pulls the particle, vertically downwards.</li>
+<li><b>Normal reaction</b> \(R\): a surface pushes the particle, <b>perpendicular to the surface</b>, away from it.</li>
+<li><b>Friction</b> \(F\): a rough surface acts <b>along</b> the surface, opposing the sliding that would otherwise happen.</li>
+<li><b>Tension</b> \(T\): a string or rope pulls the particle <b>along the string</b>. A string can only pull.</li>
+<li><b>Thrust</b>: a rod or strut can also <b>push</b> along its length, so a rod can supply a tension or a thrust.</li>
+<li><b>An applied force</b>: a push or pull from a hand, an engine or a rope, with its own size and direction.</li>
+</ul>
+<p>Two modelling words appear in every question. <b>Smooth</b> means friction is negligible, so the only contact force is the normal reaction. <b>Light</b> means the mass is negligible, so a light string has the same tension all the way along it. A particle is a point: its size and any turning effect are ignored.</p>
+<h3>Drawing a force diagram</h3>
+<ol>
+<li>Draw the particle as a dot or a small block.</li>
+<li>Ask of each thing touching it: is it pulling, pushing or rubbing? Add the force it exerts <b>on the particle</b>. Then add the weight.</li>
+<li>Label every force and mark every angle you will use.</li>
+<li>Do <b>not</b> draw forces the particle exerts on something else, forces "of motion", or both a force and its components.</li>
+</ol>
+<div class="note">A force exists only while something is acting. Nothing keeps pushing a ball once it has left the hand, so after release only the weight acts (ignoring air). A body moving at constant velocity needs no resultant force. These two ideas are the usual source of extra arrows.</div>
+<figure class="fig"><svg viewBox="0 0 360 200" role="img" aria-label="Force diagram for a block on a rough slope pulled up the slope: weight, normal reaction, friction up the slope and the applied force">
+<line x1="30" y1="170" x2="330" y2="170" stroke="currentColor" stroke-opacity=".4" stroke-dasharray="4 4"/><line x1="30" y1="170" x2="310" y2="60" stroke="currentColor" stroke-width="3"/>
+<g transform="translate(170 115) rotate(-21.4)"><rect x="-24" y="-32" width="48" height="32" fill="none" stroke="currentColor" stroke-width="2"/></g>
+<defs><marker id="fhW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c47a00"/></marker><marker id="fhR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2e8b57"/></marker><marker id="fhP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2c6fbb"/></marker><marker id="fhF" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c0392b"/></marker></defs><g stroke-width="2.6" fill="none"><line x1="170" y1="98" x2="170" y2="166" stroke="#c47a00" marker-end="url(#fhW)"/><line x1="170" y1="98" x2="153" y2="32" stroke="#2e8b57" marker-end="url(#fhR)"/><line x1="170" y1="98" x2="234" y2="73" stroke="#2c6fbb" marker-end="url(#fhP)"/><line x1="170" y1="98" x2="144" y2="108" stroke="#c0392b" marker-end="url(#fhF)"/></g>
+<text x="176" y="166" font-size="12" fill="#c47a00">W</text><text x="132" y="36" font-size="12" fill="#2e8b57">R</text><text x="240" y="70" font-size="12" fill="#2c6fbb">P</text><text x="118" y="114" font-size="12" fill="#c0392b">F</text><text x="74" y="168" font-size="12" fill="currentColor">θ</text></svg>
+<figcaption>A block on a rough slope pulled up the plane: weight \(W\) (down), normal reaction \(R\) (perpendicular to the plane), the applied force \(P\), and friction \(F\) (along the plane, here acting down the slope because the block is about to slide up). Four forces, no components.</figcaption></figure>
+<div class="ex"><div class="exh">Example 1: which forces?</div>
+<p>A crate is dragged at constant speed across a rough floor by a rope inclined upwards. Forces on the crate: weight (down), normal reaction \(R\) (up), tension \(T\) (along the rope, up and forward), friction \(F\) (backwards along the floor). That is all four. There is no "force of motion", and the crate pulling the rope is a force on the <b>rope</b>.</p></div>
+<div class="ex"><div class="exh">Example 2: a force that is not there</div>
+<p>A stone is thrown upwards and is at its highest point. Only its weight acts on it. At that instant its velocity is zero, but the stone is <b>not</b> in equilibrium, because the resultant force (its weight) is not zero.</p></div>
+<div class="lab" data-tool="fbd"><h3>Which forces act on the particle?</h3>
+<p class="sub">Tick the forces that really act on the particle in each scenario, then check. Wrong ticks and missing ticks are both reported.</p>
+<div id="fd-case" class="note"></div>
+<div id="fd-opts" class="optlist"></div>
+<div class="row"><button class="btn" id="fd-go" type="button">Check</button><button class="btn g" id="fd-next" type="button">Next scenario</button></div>
+<div id="fd-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="components">
+<h2>4.1.2 Components and resultants</h2>
+<h3>Resolving a force</h3>
+<p>A force \(F\) at angle \(\theta\) to a line can be replaced by two forces at right angles: one <b>along</b> the line and one <b>across</b> it. In the right-angled triangle, the component along the line is the side that <b>touches the angle</b>:</p>
+<p style="text-align:center">along the reference line: \(F\cos\theta\) &nbsp;&nbsp; across it: \(F\sin\theta\)</p>
+<p>This is the single most important habit in the chapter. <b>Say which line the angle is measured from</b>, then the component along that line gets \(\cos\) and the other gets \(\sin\). If the angle is measured from the vertical, the vertical component is \(F\cos\theta\) and the horizontal one is \(F\sin\theta\), the opposite of the usual case. Test the answer with a limit: at \(\theta=0^\circ\) the whole force lies along the line, so the along-component must equal \(F\).</p>
+<p>A force and its components are two descriptions of the <b>same</b> thing. Use one or the other, never both.</p>
+<div class="ex"><div class="exh">Example 3: resolving</div>
+<p>A force of 20 N acts at \(35^\circ\) above the horizontal. Horizontal component: \(20\cos35^\circ=16.4\) N. Vertical component: \(20\sin35^\circ=11.5\) N. Check: \(\sqrt{16.4^2+11.5^2}=20\) N. The same force makes \(55^\circ\) with the vertical, and \(20\sin55^\circ=16.4\) N agrees.</p></div>
+<div class="lab" data-tool="resolve"><h3>Angle-referent resolver</h3>
+<p class="sub">Choose which line the angle is measured from, move the force, and see which component takes \(\cos\). Tick the box to hide the numbers and predict first.</p>
+<div class="ctl"><label for="rs-ref">angle measured from</label><select id="rs-ref"><option value="h">the horizontal</option><option value="v">the vertical</option></select><span></span></div>
+<div class="ctl"><label for="rs-f">force F</label><input id="rs-f" type="range" min="1" max="50" step="1" value="20"><output id="rs-fo"></output></div>
+<div class="ctl"><label for="rs-t">angle θ</label><input id="rs-t" type="range" min="0" max="90" step="1" value="35"><output id="rs-to"></output></div>
+<div class="row"><label><input type="checkbox" id="rs-hide"> hide the components (predict first)</label></div>
+<svg id="rs-svg" viewBox="0 0 440 260" role="img" aria-label="A force with dashed horizontal and vertical components"></svg>
+<div id="rs-out" class="outs" aria-live="polite"></div></div>
+<h3>Resultant of forces</h3>
+<p>The <b>resultant</b> of several forces is the single force with the same effect. For forces at right angles with components \(X\) and \(Y\):</p>
+<p style="text-align:center">\(R=\sqrt{X^2+Y^2}\), &nbsp; \(\tan\theta=\dfrac{|Y|}{|X|}\) (the angle with the \(x\)-axis)</p>
+<p>For any number of forces, resolve each along two perpendicular directions, add the components with their signs (\(\Sigma X\) and \(\Sigma Y\)), then combine. The signs tell you the quadrant: the calculator gives only the acute angle, so sketch \(\Sigma X\) and \(\Sigma Y\) and place the resultant yourself. The syllabus requires calculation, so do not rely on a scale drawing.</p>
+<div class="ex"><div class="exh">Example 4: perpendicular forces</div>
+<p>Forces of 12 N and 5 N act at right angles. \(R=\sqrt{12^2+5^2}=13\) N, at \(\tan^{-1}\dfrac5{12}=22.6^\circ\) to the 12 N force.</p></div>
+<div class="ex"><div class="exh">Example 5: three forces</div>
+<p>Forces 10 N at \(0^\circ\), 8 N at \(60^\circ\) and 5 N at \(150^\circ\) (angles anticlockwise from the positive \(x\)-axis). \(X=10+8\cos60^\circ+5\cos150^\circ=10+4-4.330=9.67\) and \(Y=8\sin60^\circ+5\sin150^\circ=6.928+2.5=9.43\). Then \(R=\sqrt{9.67^2+9.43^2}=13.5\) N, at \(\tan^{-1}\dfrac{9.43}{9.67}=44.3^\circ\) above the \(x\)-axis. Both sums are positive, so this is a first-quadrant direction.</p></div>
+<div class="lab" data-tool="resultant"><h3>Resultant by components</h3>
+<p class="sub">Up to three forces, each with a size and a direction measured anticlockwise from the positive x-axis. The head-to-tail diagram shows the same sum geometrically.</p>
+<div class="ctl"><label for="rt-f1">F₁</label><input id="rt-f1" type="range" min="1" max="20" step="1" value="10"><output id="rt-f1o"></output></div>
+<div class="ctl"><label for="rt-a1">direction of F₁</label><input id="rt-a1" type="range" min="0" max="355" step="5" value="0"><output id="rt-a1o"></output></div>
+<div class="row"><label><input type="checkbox" id="rt-on2" checked> include F₂</label></div>
+<div class="ctl"><label for="rt-f2">F₂</label><input id="rt-f2" type="range" min="1" max="20" step="1" value="8"><output id="rt-f2o"></output></div>
+<div class="ctl"><label for="rt-a2">direction of F₂</label><input id="rt-a2" type="range" min="0" max="355" step="5" value="60"><output id="rt-a2o"></output></div>
+<div class="row"><label><input type="checkbox" id="rt-on3" checked> include F₃</label></div>
+<div class="ctl"><label for="rt-f3">F₃</label><input id="rt-f3" type="range" min="1" max="20" step="1" value="5"><output id="rt-f3o"></output></div>
+<div class="ctl"><label for="rt-a3">direction of F₃</label><input id="rt-a3" type="range" min="0" max="355" step="5" value="150"><output id="rt-a3o"></output></div>
+<svg id="rt-svg" viewBox="0 0 440 260" role="img" aria-label="Forces drawn head to tail with the resultant dashed"></svg>
+<div id="rt-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="equil">
+<h2>4.1.3 Equilibrium</h2>
+<p>A particle is in <b>equilibrium</b> when the resultant force on it is zero. In components this is two equations: the forces sum to zero in <b>any</b> two (non-parallel) directions. Choose directions so that an unknown force drops out of an equation:</p>
+<p style="text-align:center">\(\Sigma X=0\) and \(\Sigma Y=0\) &nbsp; (or along and perpendicular to a slope)</p>
+<div class="note"><b>Method.</b> (1) Draw the diagram with every force. (2) Choose two perpendicular directions. (3) Write "Resolving \(\rightarrow\):" or "Resolving \(\uparrow\):" and the full equation with each force's component. (4) Solve. (5) Check by substituting back. The equation is where the method marks are, so write it down before any arithmetic.</div>
+<div class="ex"><div class="exh">Example 6: two strings</div>
+<p>A particle of weight 50 N hangs from two strings making \(30^\circ\) and \(50^\circ\) with the horizontal on either side. Let the tensions be \(T_1\) (at \(30^\circ\)) and \(T_2\).<br>Resolving \(\rightarrow\): \(T_1\cos30^\circ=T_2\cos50^\circ\). Resolving \(\uparrow\): \(T_1\sin30^\circ+T_2\sin50^\circ=50\).<br>Eliminating: \(T_1=\dfrac{50\cos50^\circ}{\sin80^\circ}=32.6\) N and \(T_2=\dfrac{50\cos30^\circ}{\sin80^\circ}=44.0\) N. The tension in the shallower string is the larger. Check horizontally: \(32.6\cos30^\circ=28.2\) and \(44.0\cos50^\circ=28.3\); the small gap is rounding.</p></div>
+<div class="lab" data-tool="strings"><h3>Hanging weight on two strings</h3>
+<p class="sub">Change the weight and the two angles. Watch the tensions and see that shallow strings must pull harder than the weight.</p>
+<div class="ctl"><label for="tw-w">weight W</label><input id="tw-w" type="range" min="10" max="100" step="1" value="50"><output id="tw-wo"></output></div>
+<div class="ctl"><label for="tw-a">angle α (left)</label><input id="tw-a" type="range" min="10" max="80" step="1" value="30"><output id="tw-ao"></output></div>
+<div class="ctl"><label for="tw-b">angle β (right)</label><input id="tw-b" type="range" min="10" max="80" step="1" value="50"><output id="tw-bo"></output></div>
+<svg id="tw-svg" viewBox="0 0 440 260" role="img" aria-label="A weight hanging from two strings with the tension arrows"></svg>
+<div id="tw-out" class="outs" aria-live="polite"></div></div>
+<div class="ex"><div class="exh">Example 7: unknown force and angle</div>
+<p>A particle is in equilibrium under 7 N at \(0^\circ\), 10 N at \(120^\circ\) and a third force \(Q\). The first two give \(X=7+10\cos120^\circ=2\) and \(Y=10\sin120^\circ=8.66\). So \(Q\) has components \(-2\) and \(-8.66\): magnitude \(\sqrt{2^2+8.66^2}=8.89\) N. Both components are negative, so \(Q\) points down and to the left, \(\tan^{-1}\dfrac{8.66}{2}=77.0^\circ\) below the negative \(x\)-axis, which is \(257.0^\circ\) anticlockwise from \(Ox\).</p></div>
+<div class="ex"><div class="exh">Example 8: using a given ratio</div>
+<p>A particle of weight \(W\) hangs from a string at angle \(\alpha\) to the vertical and is held there by a horizontal force of 15 N, with \(\sin\alpha=\dfrac35\), so \(\cos\alpha=\dfrac45\). Resolving \(\rightarrow\): \(T\sin\alpha=15\), so \(T=25\) N. Resolving \(\uparrow\): \(T\cos\alpha=W\), so \(W=25\times\dfrac45=20\) N. Using the ratios directly keeps the working exact and avoids rounding.</p></div>
+<div class="lab" data-tool="unknown"><h3>Unknown force and angle: predict, then reveal</h3>
+<p class="sub">A new random problem each time. Work out the third force on paper, type your answers, then check. The working is shown after you check.</p>
+<div id="un-q" class="note"></div>
+<svg id="un-svg" viewBox="0 0 440 260" role="img" aria-label="The two known forces drawn from the origin"></svg>
+<div class="ctl"><label for="un-m">magnitude of Q (N)</label><input id="un-m" type="text" inputmode="decimal" size="8" autocomplete="off"><span></span></div>
+<div class="ctl"><label for="un-d">direction of Q (degrees)</label><input id="un-d" type="text" inputmode="decimal" size="8" autocomplete="off"><span></span></div>
+<div class="row"><button class="btn" id="un-go" type="button">Check</button><button class="btn g" id="un-next" type="button">New problem</button><span id="un-score" class="tag" role="status"></span></div>
+<div id="un-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="contact">
+<h2>4.1.4 Contact forces: normal reaction, and smooth surfaces</h2>
+<p>When a surface pushes on a particle the force is not necessarily along any special line, so we split it. The <b>normal reaction</b> \(R\) is the part perpendicular to the surface. The <b>friction</b> \(F\) is the part along it. On a <b>smooth</b> surface \(F=0\), so the contact force is just \(R\).</p>
+<p>The normal reaction is whatever the surface must supply to stop the particle moving into it. That is why \(R\ge0\) always, and why \(R\) is <b>not always equal to the weight</b>. It is found by resolving perpendicular to the surface.</p>
+<h3>Level surface, slanted force</h3>
+<p>A pull at angle \(\alpha\) above the horizontal has a vertical part \(P\sin\alpha\) that helps support the block, so \(R=W-P\sin\alpha\). A push at \(\alpha\) below the horizontal adds to the weight: \(R=W+P\sin\alpha\). If the upward part of a pull reaches \(W\), then \(R=0\) and the block leaves the surface.</p>
+<div class="ex"><div class="exh">Example 9</div>
+<p>A block of mass 5 kg is pulled by 20 N at \(30^\circ\) above a horizontal table. Resolving \(\uparrow\): \(R+20\sin30^\circ=50\), so \(R=40\) N. If it were pushed at \(30^\circ\) below the horizontal instead, \(R=50+10=60\) N.</p></div>
+<div class="lab" data-tool="normal"><h3>Normal-reaction explorer</h3>
+<p class="sub">Pull or push a block at an angle and watch the normal reaction change. The weight stays the same.</p>
+<div class="ctl"><label for="nr-mode">force is a</label><select id="nr-mode"><option value="pull">pull, upwards at the angle</option><option value="push">push, downwards at the angle</option></select><span></span></div>
+<div class="ctl"><label for="nr-m">mass</label><input id="nr-m" type="range" min="1" max="10" step="1" value="5"><output id="nr-mo"></output></div>
+<div class="ctl"><label for="nr-p">force P</label><input id="nr-p" type="range" min="0" max="100" step="1" value="20"><output id="nr-po"></output></div>
+<div class="ctl"><label for="nr-a">angle α</label><input id="nr-a" type="range" min="0" max="80" step="1" value="30"><output id="nr-ao"></output></div>
+<svg id="nr-svg" viewBox="0 0 440 260" role="img" aria-label="A block on a table with weight, reaction and a slanted force"></svg>
+<div id="nr-out" class="outs" aria-live="polite"></div></div>
+<h3>Smooth inclined plane</h3>
+<p>For a particle on a plane inclined at \(\theta\) to the horizontal, the weight \(W\) is not along either of the natural directions, so resolve <b>along and perpendicular to the plane</b>. The angle between the weight and the perpendicular to the plane is \(\theta\), so</p>
+<p style="text-align:center">perpendicular to the plane: \(R=W\cos\theta\) &nbsp;&nbsp; along the plane (down): \(W\sin\theta\)</p>
+<p>Limit checks help: on a flat plane (\(\theta=0\)) the weight has no component along it and \(R=W\); on a vertical plane (\(\theta=90^\circ\)) there is no reaction at all. A force parallel to a smooth plane that holds the particle at rest, pointing up the plane, is \(P=W\sin\theta\).</p>
+<div class="ex"><div class="exh">Example 10: smooth slope with a slanted force</div>
+<p>A particle of weight 30 N rests on a smooth plane at \(30^\circ\), held by a force \(P\) up the plane: \(P=30\sin30^\circ=15\) N and \(R=30\cos30^\circ=26.0\) N. If instead the force were horizontal and pushed the particle towards the plane, resolve along the plane: \(P\cos30^\circ=30\sin30^\circ\), so \(P=17.3\) N, and perpendicular: \(R=30\cos30^\circ+P\sin30^\circ=34.6\) N.</p></div>
+</section>
+
+<section class="csec" id="friction">
+<h2>4.1.5 Friction and limiting equilibrium</h2>
+<p>Friction is a <b>reaction</b>: it takes whatever value is needed to prevent sliding, up to a maximum. For a rough contact with coefficient of friction \(\mu\),</p>
+<p style="text-align:center">\(F\le\mu R\), with \(F=\mu R\) only in <b>limiting equilibrium</b>, when the particle is <b>about to slip</b> (or is sliding).</p>
+<ul>
+<li><b>Not limiting:</b> find \(F\) from the equilibrium equations, then check \(F\le\mu R\). Do <b>not</b> write \(F=\mu R\).</li>
+<li><b>Limiting (about to slip or move):</b> write \(F=\mu R\) and use it with the equilibrium equations.</li>
+<li><b>Direction:</b> friction opposes the motion that would happen. About to slide up the slope: friction acts down. About to slide down: friction acts up.</li>
+</ul>
+<p>"Is the particle in equilibrium?" and "does it move?" questions are answered by comparing the friction <b>needed</b> to hold the particle with the <b>most available</b>, \(\mu R\). Find \(R\) first, then the friction needed, then compare.</p>
+<div class="note"><b>The question to ask.</b> If I remove friction, which way would the particle slide? Friction acts the other way. Then ask: is it just about to slip? Only then does \(F=\mu R\) belong.</div>
+<div class="lab" data-tool="friction"><h3>Friction responder</h3>
+<p class="sub">Push a block horizontally. The block holds as long as the push is no more than the most friction available. Notice the friction force only equals the push while the block holds.</p>
+<div class="ctl"><label for="fr-m">mass</label><input id="fr-m" type="range" min="1" max="10" step="1" value="4"><output id="fr-mo"></output></div>
+<div class="ctl"><label for="fr-mu">coefficient of friction μ</label><input id="fr-mu" type="range" min="0.1" max="1" step="0.05" value="0.4"><output id="fr-muo"></output></div>
+<div class="ctl"><label for="fr-p">horizontal push P</label><input id="fr-p" type="range" min="0" max="60" step="1" value="0"><output id="fr-po"></output></div>
+<svg id="fr-svg" viewBox="0 0 440 230" role="img" aria-label="Bars comparing the push, the most friction available and the friction acting"></svg>
+<div id="fr-out" class="outs" aria-live="polite"></div></div>
+<h3>Rough horizontal surface</h3>
+<div class="ex"><div class="exh">Example 11: is it in equilibrium?</div>
+<p>A block of mass 4 kg is pulled by 11 N at \(30^\circ\) above a rough horizontal floor, \(\mu=0.3\). Resolving \(\uparrow\): \(R=40-11\sin30^\circ=34.5\) N, so \(\mu R=10.35\) N. The horizontal pull is \(11\cos30^\circ=9.53\) N. Since \(9.53<10.35\) the block does not move, and \(F=9.53\) N (not \(\mu R\)). With a 12 N pull it would be \(12\cos30^\circ=10.39>0.3\times34=10.2\), and it would move.</p></div>
+<div class="ex"><div class="exh">Example 12: limiting push</div>
+<p>A block of weight 60 N is pushed by \(P\) at \(30^\circ\) below the horizontal, \(\mu=0.25\), and is about to move. \(R=60+P\sin30^\circ\) and \(P\cos30^\circ=0.25R\). So \(P(\cos30^\circ-0.25\sin30^\circ)=15\), giving \(P=20.2\) N. If the push is steep enough that \(\tan\alpha\ge\dfrac1\mu\), the denominator \(\cos\alpha-\mu\sin\alpha\) is not positive and no push, however large, can move the block (it "jams").</p></div>
+<h3>Rough inclined plane</h3>
+<p>On a slope the weight resolves to \(W\sin\theta\) down the plane and \(W\cos\theta\) into it, so \(R=W\cos\theta\) when nothing else acts. A block at rest needs friction \(F=W\sin\theta\), and it stays at rest if \(W\sin\theta\le\mu W\cos\theta\), that is, \(\tan\theta\le\mu\). The mass cancels. At the <b>limiting angle</b> \(\tan\theta=\mu\) the block is about to slip.</p>
+<div class="ex"><div class="exh">Example 13: a block at rest</div>
+<p>A block of mass 5 kg on a rough plane at \(25^\circ\), \(\mu=0.6\). \(R=50\cos25^\circ=45.3\) N, friction needed \(50\sin25^\circ=21.1\) N, and the most available is \(0.6\times45.3=27.2\) N. Since \(21.1<27.2\) it stays at rest with \(F=21.1\) N. Equivalently \(\tan25^\circ=0.466<0.6\).</p></div>
+<div class="lab" data-tool="plank"><h3>Tilting plank</h3>
+<p class="sub">Raise the plank until the block slips. Set \(\mu=0\) for a smooth plank. The mass cancels, so try other masses.</p>
+<div class="ctl"><label for="pl-t">plank angle θ</label><input id="pl-t" type="range" min="0" max="60" step="1" value="20"><output id="pl-to"></output></div>
+<div class="ctl"><label for="pl-mu">coefficient of friction μ</label><input id="pl-mu" type="range" min="0" max="1.2" step="0.05" value="0.5"><output id="pl-muo"></output></div>
+<div class="ctl"><label for="pl-m">mass</label><input id="pl-m" type="range" min="1" max="10" step="1" value="5"><output id="pl-mo"></output></div>
+<svg id="pl-svg" viewBox="0 0 440 260" role="img" aria-label="A block on a tilted plank with weight, reaction and friction"></svg>
+<div id="pl-out" class="outs" aria-live="polite"></div></div>
+<h3>An applied force on a slope</h3>
+<p>This is the most demanding case. Let a force \(P\) pull the block up the slope at angle \(\phi\) above the plane. Resolve along and perpendicular to the plane:</p>
+<p style="text-align:center">perpendicular: \(R=W\cos\theta-P\sin\phi\) &nbsp;&nbsp; parallel: \(P\cos\phi=W\sin\theta\pm F\)</p>
+<p>The perpendicular equation <b>includes the component of \(P\)</b>, so \(R\) is smaller than \(W\cos\theta\). In limiting equilibrium:</p>
+<ul>
+<li><b>About to slide up</b> (friction down): \(P\cos\phi=W\sin\theta+\mu R\), so \(P=\dfrac{W(\sin\theta+\mu\cos\theta)}{\cos\phi+\mu\sin\phi}\). This is the <b>greatest</b> \(P\) for equilibrium.</li>
+<li><b>About to slide down</b> (friction up): \(P\cos\phi+\mu R=W\sin\theta\), so \(P=\dfrac{W(\sin\theta-\mu\cos\theta)}{\cos\phi-\mu\sin\phi}\). This is the <b>least</b> \(P\) for equilibrium (when positive).</li>
+</ul>
+<p>Between those two values friction is not limiting and \(F\le\mu R\). Do not memorise the two formulas: derive them from the two resolving equations each time, which is also where the marks are.</p>
+<div class="ex"><div class="exh">Example 14: least and greatest P</div>
+<p>A particle of mass 3 kg on a rough plane at \(30^\circ\), \(\mu=0.3\), pulled up the plane by \(P\) at \(20^\circ\) above the plane. \(W=30\). Least \(P\) (about to slide down): \(P(\cos20^\circ-0.3\sin20^\circ)=30(\sin30^\circ-0.3\cos30^\circ)\), so \(P=\dfrac{30\times0.2402}{0.8371}=8.61\) N. Greatest \(P\) (about to slide up): \(P(\cos20^\circ+0.3\sin20^\circ)=30(\sin30^\circ+0.3\cos30^\circ)\), so \(P=\dfrac{30\times0.7598}{1.0423}=21.9\) N. The particle rests for \(8.61\le P\le21.9\).</p></div>
+<div class="lab" data-tool="slope"><h3>Rough slope with a slanted pull</h3>
+<p class="sub">The centrepiece. Set the slope, the friction and the direction of the pull, then slide P. The green bar shows the values of P that hold the block; the red arrow is the friction needed and flips direction at the limits.</p>
+<div class="ctl"><label for="sl-t">slope angle θ</label><input id="sl-t" type="range" min="5" max="60" step="1" value="30"><output id="sl-to"></output></div>
+<div class="ctl"><label for="sl-mu">coefficient of friction μ</label><input id="sl-mu" type="range" min="0" max="1" step="0.05" value="0.3"><output id="sl-muo"></output></div>
+<div class="ctl"><label for="sl-m">mass</label><input id="sl-m" type="range" min="1" max="10" step="1" value="3"><output id="sl-mo"></output></div>
+<div class="ctl"><label for="sl-f">pull direction φ above the slope</label><input id="sl-f" type="range" min="0" max="60" step="1" value="20"><output id="sl-fo"></output></div>
+<div class="ctl"><label for="sl-p">pull P</label><input id="sl-p" type="range" min="0" max="150" step="0.5" value="15"><output id="sl-po"></output></div>
+<svg id="sl-svg" viewBox="0 0 440 280" role="img" aria-label="A block on a rough slope with weight, reaction, pull and friction arrows and a bar showing the holding range"></svg>
+<div id="sl-out" class="outs" aria-live="polite"></div></div>
+<h3>The least force</h3>
+<p>If you pull a block along a rough level floor, the force needed to start it is \(P=\dfrac{\mu W}{\cos\alpha+\mu\sin\alpha}\). It is smallest when the pull is a little <b>upwards</b>: \(\tan\alpha=\mu\), giving \(P_{\min}=\dfrac{\mu W}{\sqrt{1+\mu^2}}\). Pulling upward reduces \(R\), and so the friction, by more than it costs you in horizontal force. At \(\alpha=0\) the pull is \(\mu W\).</p>
+<div class="ex"><div class="exh">Example 15: the least pull</div>
+<p>A block of weight 60 N on a rough floor with \(\mu=\dfrac34\). A horizontal pull needs \(\mu W=45\) N. The best angle has \(\tan\alpha=\dfrac34\), so \(\alpha=36.9^\circ\), \(\cos\alpha=\dfrac45\), \(\sin\alpha=\dfrac35\), and \(P=\dfrac{45}{0.8+0.75\times0.6}=\dfrac{45}{1.25}=36\) N. This beats the horizontal pull by 9 N.</p></div>
+<div class="lab" data-tool="minpull"><h3>Least pulling force</h3>
+<p class="sub">Plot the force needed to start the block against the angle of the pull. The green dot is the minimum and sits at tan α = μ. Move the angle slider to compare.</p>
+<div class="ctl"><label for="mp-mu">coefficient of friction μ</label><input id="mp-mu" type="range" min="0.1" max="1.5" step="0.05" value="0.75"><output id="mp-muo"></output></div>
+<div class="ctl"><label for="mp-m">mass</label><input id="mp-m" type="range" min="1" max="10" step="1" value="6"><output id="mp-mo"></output></div>
+<div class="ctl"><label for="mp-a">pull angle α</label><input id="mp-a" type="range" min="0" max="80" step="1" value="0"><output id="mp-ao"></output></div>
+<svg id="mp-svg" viewBox="0 0 440 250" role="img" aria-label="A graph of the force needed against the angle of the pull, with its minimum marked"></svg>
+<div id="mp-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="third">
+<h2>4.1.6 Newton's third law</h2>
+<p><b>Newton's third law:</b> if body \(A\) exerts a force on body \(B\), then \(B\) exerts a force on \(A\) that is <b>equal in magnitude, opposite in direction, and of the same type</b>. The two forces of a pair act on <b>different</b> bodies, so they never appear together on one force diagram and they never "cancel" in an equilibrium equation.</p>
+<p>The classic confusion: a book on a table. Its weight (Earth pulls book) and the table's reaction (table pushes book) are equal and opposite, but they act on the <b>same</b> body and are different types of force. They balance only because the book is in equilibrium. The third-law partner of the weight is the book pulling the Earth; the partner of the table's push is the book pushing the table.</p>
+<p>The law matters in practice for strings and rods. A light string pulls equally on the objects at both ends, so a connecting string has one tension throughout. A rod in <b>compression</b> pushes outwards on both its ends (a <b>thrust</b>), while a rod in <b>tension</b> pulls inwards on both. Draw the force on the particle you are considering, not on the rod.</p>
+<div class="ex"><div class="exh">Example 16: contact force</div>
+<p>A block has \(R=24\) N and \(F=7\) N. The total contact force from the surface has magnitude \(\sqrt{24^2+7^2}=25\) N and makes \(\tan^{-1}\dfrac7{24}=16.3^\circ\) with the normal. At limiting friction this angle is \(\tan^{-1}\mu\), so it can never be more than that.</p></div>
+<div class="ex"><div class="exh">Example 17: tension and thrust</div>
+<p>A lamp of weight 60 N hangs from end \(B\) of a light horizontal rod \(AB\) hinged to a wall at \(A\). A string \(BC\) at \(40^\circ\) above the horizontal runs to the wall. At \(B\): resolving \(\uparrow\): \(T\sin40^\circ=60\), so \(T=93.3\) N. Resolving \(\rightarrow\): the string pulls \(B\) towards the wall with \(T\cos40^\circ=71.5\) N, so the rod must push \(B\) away from the wall with a <b>thrust</b> of 71.5 N. The rod is in compression.</p></div>
+<div class="lab" data-tool="pairs"><h3>Third-law partners</h3>
+<p class="sub">Choose the partner force. A partner acts on the other body and is the same type of force.</p>
+<div id="pr-case" class="note"></div>
+<div id="pr-opts" class="optlist"></div>
+<div class="row"><button class="btn g" id="pr-next" type="button">Next case</button><span id="pr-score" class="tag" role="status"></span></div>
+<div id="pr-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="worked">
+<h2>Worked chain</h2>
+<p>One problem, built up over several parts, in the style of a long last question.</p>
+<div class="ex"><div class="exh">Original problem</div>
+<p>A particle of mass 5 kg is on a rough plane inclined at \(30^\circ\) to the horizontal. The coefficient of friction is 0.4. Take \(g=10\).</p>
+<p><b>(a)</b> Show that the particle cannot rest on the plane with no other force. If nothing else acts, friction would have to equal \(W\sin30^\circ=25\) N, but the most available is \(0.4\times50\cos30^\circ=17.3\) N. Equivalently \(\tan30^\circ=0.577>0.4\). It slides.</p>
+<p><b>(b)</b> A force \(P\) acts up the plane at \(20^\circ\) above the plane. Find the least \(P\) for equilibrium. About to slide <b>down</b>, so friction acts <b>up</b>. Perpendicular: \(R=50\cos30^\circ-P\sin20^\circ\). Parallel: \(P\cos20^\circ+0.4R=50\sin30^\circ\). So \(P(\cos20^\circ-0.4\sin20^\circ)=25-20\cos30^\circ\), giving \(P=\dfrac{7.679}{0.8029}=9.56\) N.</p>
+<p><b>(c)</b> Find the greatest \(P\). About to slide <b>up</b>, so friction acts <b>down</b>: \(P\cos20^\circ=25+0.4R\), so \(P(\cos20^\circ+0.4\sin20^\circ)=25+20\cos30^\circ\) and \(P=\dfrac{42.32}{1.0765}=39.3\) N.</p>
+<p><b>(d)</b> When \(P=25\) N, find the friction force and state its direction. \(R=50\cos30^\circ-25\sin20^\circ=34.8\) N. Along the plane, \(P\cos20^\circ=23.49\) N is less than \(W\sin30^\circ=25\) N, so friction must supply \(25-23.49=1.51\) N <b>up</b> the plane. This is much less than \(\mu R=13.9\) N, so the particle is in equilibrium and \(F\ne\mu R\).</p></div>
+</section>
+
+<section class="csec" id="traps">
+<h2>Exam traps</h2>
+<ul>
+<li><b>Sine and cosine swapped.</b> Mark the line the angle is measured from. The component <b>along</b> that line is \(F\cos\theta\). Check with \(\theta=0\).</li>
+<li><b>Missing force.</b> List every contact and the weight before resolving. A tension component is often forgotten in the perpendicular equation, and so \(R\) is wrong.</li>
+<li><b>Extra forces.</b> A force "of motion", a force that has ended, or both the weight and its components are not allowed on the diagram.</li>
+<li><b>\(F=\mu R\) when not limiting.</b> Use it only when the particle is about to slip or is sliding. Otherwise find \(F\) from equilibrium and test \(F\le\mu R\).</li>
+<li><b>Friction in the wrong direction.</b> Ask which way it would slide without friction. "Least \(P\)" means about to slide down, so friction acts up.</li>
+<li><b>\(R=W\) by habit.</b> On a slope or with a slanted force, \(R\) is found by resolving perpendicular to the surface.</li>
+<li><b>Quadrant.</b> The calculator's inverse tangent gives an acute angle. Use the signs of \(\Sigma X\) and \(\Sigma Y\) to place the direction.</li>
+<li><b>Tension versus thrust.</b> A string can only pull. A rod may push or pull. Decide before you draw the arrow.</li>
+<li><b>Negative answer.</b> A negative value means the force acts opposite to the direction you assumed. Say so, do not drop the sign.</li>
+<li><b>Rounding.</b> Keep full values until the last line. Give 3 significant figures and angles to 1 decimal place, with \(g=10\).</li>
+<li><b>Unlabelled working.</b> Write "Resolving \(\parallel\) plane:" before each equation. The marks go to the equations.</li>
+</ul>
+<div class="lab" data-tool="detective"><h3>Spot the mistake</h3>
+<p class="sub">Each solution has exactly one slip. Choose what went wrong, then see the corrected working.</p>
+<div id="dt-case" class="note"></div>
+<div id="dt-opts" class="optlist"></div>
+<div class="row"><button class="btn g" id="dt-next" type="button">Next case</button><span id="dt-score" class="tag" role="status"></span></div>
+<div id="dt-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="practice">
+<h2>Practice</h2>
+<h3>Quick checks (multiple choice)</h3>
+<p class="sub">Choose an answer to see whether it is right. Your answers are counted for this chapter on the hub.</p>
+<div id="mcq"></div>
+<div id="mcq-score" class="note" role="status"></div>
+<h3>Structured questions</h3>
+<p class="sub">Original questions in the style of Paper 4. Draw a force diagram and write your own working first, then open each part. The M, A and B labels are this site's own convention, not an official mark scheme.</p>
+<div id="sqs"></div>
+</section>
+
+<section class="csec" id="cheat">
+<h2>Cheat sheet</h2>
+<div class="cheat">
+<ul>
+<li>Weight \(W=mg\) with \(g=10\). Normal reaction \(R\) perpendicular to the surface. Friction \(F\) along the surface, opposing sliding. Tension pulls along a string; a rod can also give a thrust.</li>
+<li>Component <b>along</b> the line the angle is measured from: \(F\cos\theta\). Across it: \(F\sin\theta\). Check with \(\theta=0\).</li>
+<li>Resultant: \(X=\Sigma\) of horizontal components, \(Y=\Sigma\) of vertical; \(R=\sqrt{X^2+Y^2}\), \(\tan\theta=|Y|/|X|\), quadrant from the signs.</li>
+<li>Equilibrium: \(\Sigma X=0\) and \(\Sigma Y=0\) (any two directions). Write the equation, then solve.</li>
+<li>Level surface, pull at \(\alpha\) above horizontal: \(R=W-P\sin\alpha\). Push below: \(R=W+P\sin\alpha\). The block lifts if \(R\) would be 0.</li>
+<li>Smooth or rough plane at \(\theta\): \(R=W\cos\theta\), component down the plane \(W\sin\theta\). Add the components of any applied force.</li>
+<li>Friction: \(F\le\mu R\). \(F=\mu R\) only when about to slip. Friction opposes the sliding that would happen.</li>
+<li>Block at rest on a rough slope with nothing else: stays if \(\tan\theta\le\mu\). Limiting angle \(\tan\theta=\mu\) (mass cancels).</li>
+<li>Pull \(\phi\) above the slope: up-slope limit \(P=\dfrac{W(\sin\theta+\mu\cos\theta)}{\cos\phi+\mu\sin\phi}\); down-slope limit \(P=\dfrac{W(\sin\theta-\mu\cos\theta)}{\cos\phi-\mu\sin\phi}\). Derive them from the two equations.</li>
+<li>Least level pull: \(\tan\alpha=\mu\), \(P_{\min}=\dfrac{\mu W}{\sqrt{1+\mu^2}}\).</li>
+<li>Third law: equal, opposite, same type, <b>different</b> bodies. Weight and reaction on a book are not a third-law pair.</li>
+<li>3 s.f., angles to 1 d.p., \(g=10\). No calculator-only answers. Keep full values until the end.</li>
+</ul></div>
+<div class="row"><span id="bmslot"></span></div>
+</section>
+
+<section class="csec" id="map"><h2>Objective checklist</h2><p class="sub">Set a status for each objective. This is the same checklist as in the hub's Syllabus tracker.</p><div id="maplist"></div></section>
+</main>
+<script>window.CHAPTER={"code": "fe", "n": 1, "slug": "forces", "title": "Forces and equilibrium", "blurb": "Forces as vectors, components and resultants, equilibrium, friction and Newton's third law.", "built": true, "los": ["4.1.1 Identify the forces acting in a situation and draw a force diagram", "4.1.2 Resolve forces into components and find resultants by calculation", "4.1.3 Use equilibrium: the forces (or their components) sum to zero", "4.1.4 Model a contact force as normal and friction components; smooth contact", "4.1.5 Use F = μR and F ≤ μR, and limiting equilibrium", "4.1.6 Use Newton's third law"], "page": "forces.html", "secs": [["forces", "Forces and force diagrams (4.1.1)"], ["components", "Components and resultants (4.1.2)"], ["equil", "Equilibrium (4.1.3)"], ["contact", "Contact forces and smooth surfaces (4.1.4)"], ["friction", "Friction and limiting equilibrium (4.1.5)"], ["third", "Newton's third law (4.1.6)"], ["worked", "Worked chain"], ["traps", "Exam traps"], ["practice", "Practice"], ["cheat", "Cheat sheet"]], "labs": ["fbd", "resolve", "resultant", "strings", "unknown", "normal", "friction", "plank", "slope", "minpull", "pairs", "detective"], "lomap": ["forces", "components", "equil", "contact", "friction", "third"]};window.QBANK={"fe": [{"stem": "A force of 20 N acts at \\(30^\\circ\\) above the horizontal. What is its horizontal component?", "o": ["17.3 N", "10 N", "34.6 N", "11.5 N"], "a": 0, "w": "The horizontal line touches the \\(30^\\circ\\) angle, so the component along it uses cosine: \\(20\\cos30^\\circ=17.3\\) N. \\(20\\sin30^\\circ=10\\) N is the vertical component.", "t": "4.1"}, {"stem": "A force of 8 N acts at \\(60^\\circ\\) to the vertical. What is its horizontal component?", "o": ["4 N", "8 N", "13.9 N", "6.93 N"], "a": 3, "w": "The angle is measured from the vertical, so the vertical component is \\(8\\cos60^\\circ=4\\) N and the horizontal one is \\(8\\sin60^\\circ=6.93\\) N. Always ask which line the angle is measured from.", "t": "4.1"}, {"stem": "Two forces of 9 N and 12 N act at a point at right angles to each other. What is the magnitude of their resultant?", "o": ["21 N", "3 N", "15 N", "10.5 N"], "a": 2, "w": "\\(\\sqrt{9^2+12^2}=15\\) N. Adding the magnitudes (21 N) only works when the forces point the same way.", "t": "4.1"}, {"stem": "The 9 N and 12 N forces in the previous question act at right angles. What angle does their resultant make with the 12 N force?", "o": ["\\(53.1^\\circ\\)", "\\(36.9^\\circ\\)", "\\(48.6^\\circ\\)", "\\(45^\\circ\\)"], "a": 1, "w": "The 9 N force is opposite the angle, the 12 N force is adjacent, so \\(\\tan\\theta=\\dfrac9{12}\\) and \\(\\theta=36.9^\\circ\\). \\(53.1^\\circ\\) is the angle with the 9 N force.", "t": "4.1"}, {"stem": "A particle is in equilibrium under the action of a 6 N force due east, an 8 N force due north and a third force \\(P\\). What is the magnitude of \\(P\\)?", "o": ["10 N", "14 N", "2 N", "7 N"], "a": 0, "w": "The third force must balance the resultant of the other two, which has magnitude \\(\\sqrt{6^2+8^2}=10\\) N, and it acts in the opposite direction.", "t": "4.1"}, {"stem": "A particle of weight 30 N rests in equilibrium on a smooth plane inclined at \\(30^\\circ\\) to the horizontal, held by a force acting up the plane. What is the magnitude of that force?", "o": ["26.0 N", "30 N", "10 N", "15 N"], "a": 3, "w": "Resolving along the plane: \\(P=30\\sin30^\\circ=15\\) N. The component of the weight <b>along</b> the plane uses \\(\\sin\\) of the plane's angle. \\(30\\cos30^\\circ=26.0\\) N is the component perpendicular to the plane.", "t": "4.1"}, {"stem": "A particle of mass 4 kg is at rest on a smooth plane inclined at \\(60^\\circ\\) to the horizontal. Taking \\(g=10\\), what is the normal reaction?", "o": ["40 N", "34.6 N", "20 N", "23.1 N"], "a": 2, "w": "Weight \\(=40\\) N. Perpendicular to the plane: \\(R=40\\cos60^\\circ=20\\) N. The reaction is less than the weight on a slope.", "t": "4.1"}, {"stem": "A block of mass 5 kg rests on a horizontal table. A string pulls it with a force of 20 N at \\(30^\\circ\\) above the horizontal and the block stays on the table. Taking \\(g=10\\), what is the normal reaction?", "o": ["50 N", "40 N", "32.7 N", "60 N"], "a": 1, "w": "Resolving vertically: \\(R+20\\sin30^\\circ=50\\), so \\(R=40\\) N. The upward component of the pull takes some of the weight off the table.", "t": "4.1"}, {"stem": "A block of mass 5 kg rests on a horizontal table. It is pushed by a force of 20 N acting at \\(30^\\circ\\) below the horizontal. Taking \\(g=10\\), what is the normal reaction?", "o": ["60 N", "40 N", "50 N", "67.3 N"], "a": 0, "w": "Resolving vertically: \\(R=50+20\\sin30^\\circ=60\\) N. A downward-slanting push adds to the weight.", "t": "4.1"}, {"stem": "A block of mass 2 kg rests on a rough horizontal surface with \\(\\mu=0.3\\). A horizontal force of 4 N is applied and the block does not move. Taking \\(g=10\\), what is the friction force?", "o": ["6 N", "0 N", "20 N", "4 N"], "a": 3, "w": "The block is in equilibrium, so friction balances the push: \\(F=4\\) N. The limiting value \\(\\mu R=0.3\\times20=6\\) N is only the <b>most</b> friction that can act, and \\(F=\\mu R\\) is not used here.", "t": "4.1"}, {"stem": "For the block in the previous question, what is the greatest horizontal force that can be applied with the block still in equilibrium?", "o": ["20 N", "2 N", "6 N", "0.3 N"], "a": 2, "w": "The block is on the point of moving when friction reaches its limit: \\(F=\\mu R=0.3\\times20=6\\) N. A force of 6 N is the greatest that leaves it at rest.", "t": "4.1"}, {"stem": "A block on a rough plane is just about to slip when the plane is tilted to angle \\(\\theta\\). The coefficient of friction is 0.75. What is \\(\\theta\\)?", "o": ["\\(53.1^\\circ\\)", "\\(36.9^\\circ\\)", "\\(41.4^\\circ\\)", "\\(48.6^\\circ\\)"], "a": 1, "w": "At the point of slipping \\(mg\\sin\\theta=\\mu mg\\cos\\theta\\), so \\(\\tan\\theta=\\mu=0.75\\) and \\(\\theta=36.9^\\circ\\). The mass cancels.", "t": "4.1"}, {"stem": "A particle of mass 3 kg rests on a rough plane inclined at \\(20^\\circ\\) to the horizontal, with \\(\\mu=0.5\\). Taking \\(g=10\\), what is the friction force?", "o": ["10.3 N", "14.1 N", "28.2 N", "30 N"], "a": 0, "w": "The particle is at rest, so friction balances the component of weight down the plane: \\(F=30\\sin20^\\circ=10.3\\) N. The limiting value \\(\\mu R=0.5\\times30\\cos20^\\circ=14.1\\) N is larger, so the particle does not slip. Using \\(\\mu R\\) here would be wrong.", "t": "4.1"}, {"stem": "A block on a rough slope is pulled up the slope by a force that is just large enough to make the block <b>about to slide up</b>. In which direction does friction act on the block?", "o": ["Up the slope", "Perpendicular to the slope", "It is zero", "Down the slope"], "a": 3, "w": "Friction opposes the motion that would happen, so it acts <b>down</b> the slope. If the block were about to slide <b>down</b>, friction would act up the slope.", "t": "4.1"}, {"stem": "A book rests on a table. The Earth pulls the book downwards with its weight. Which force is the Newton's third law partner of the book's weight?", "o": ["The table pushing the book upwards", "The book pressing down on the table", "The book pulling the Earth upwards", "The table's weight"], "a": 2, "w": "A third-law pair acts on <b>different</b> bodies and is of the same type. The Earth pulls the book, so the partner is the book pulling the Earth. The table's push on the book only balances the weight because the book is in equilibrium: that is not a third-law pair.", "t": "4.1"}, {"stem": "A particle of weight 60 N hangs from two light strings which are attached to the same horizontal ceiling and each make \\(30^\\circ\\) with it. What is the tension in each string?", "o": ["30 N", "60 N", "120 N", "52.0 N"], "a": 1, "w": "By symmetry the tensions are equal. Resolving vertically: \\(2T\\sin30^\\circ=60\\), so \\(T=60\\) N. Each string's tension is as big as the weight even though the strings are only \\(30^\\circ\\) from flat.", "t": "4.1"}]};window.SQ=[{"ch": "fe", "title": "Three forces on a particle", "q": "Three forces of magnitudes 10 N, 8 N and 6 N act on a particle at the origin \\(O\\). In the \\(x\\)-\\(y\\) plane, the 10 N force acts along \\(Ox\\), the 8 N force acts at \\(60^\\circ\\) anticlockwise from \\(Ox\\), and the 6 N force acts at \\(150^\\circ\\) anticlockwise from \\(Ox\\).", "parts": [["Find the sum of the components of the three forces in the \\(x\\)-direction and in the \\(y\\)-direction.", 4, "\\(X=10+8\\cos60^\\circ+6\\cos150^\\circ\\) <b>(M1)</b> \\(=10+4-5.196=8.8\\) <b>(A1)</b>. \\(Y=8\\sin60^\\circ+6\\sin150^\\circ\\) <b>(M1)</b> \\(=6.928+3=9.93\\) <b>(A1)</b>."], ["Find the magnitude of the resultant of the three forces and the angle it makes with \\(Ox\\).", 3, "\\(R=\\sqrt{8.80^2+9.93^2}=13.3\\) N <b>(M1 A1)</b>. \\(\\tan\\theta=\\dfrac{9.93}{8.80}\\), so \\(\\theta=48.4^\\circ\\) above \\(Ox\\) <b>(A1)</b>. Both components are positive, so the resultant is in the first quadrant."], ["A fourth force \\(Q\\) is now applied so that the particle is in equilibrium. State the magnitude of \\(Q\\) and its direction.", 2, "\\(Q\\) is equal and opposite to the resultant: magnitude 13.3 N <b>(B1)</b>, acting at \\(48.4^\\circ\\) below the negative \\(x\\)-direction (\\(228.4^\\circ\\) anticlockwise from \\(Ox\\)) <b>(B1)</b>."]]}, {"ch": "fe", "title": "A particle pulled aside", "q": "A particle of weight 20 N hangs in equilibrium at the end of a light inextensible string whose other end is fixed to a point \\(A\\). A horizontal force of magnitude \\(H\\) N pulls the particle sideways until the string makes an angle of \\(35^\\circ\\) with the downward vertical.", "parts": [["Draw a force diagram for the particle and find the tension in the string.", 4, "<b>(B1)</b> for a diagram with weight 20 N down, tension \\(T\\) along the string towards \\(A\\) and the horizontal force \\(H\\). Resolving vertically: \\(T\\cos35^\\circ=20\\) <b>(M1 A1)</b>, so \\(T=24.4\\) N <b>(A1)</b>."], ["Find \\(H\\).", 2, "Resolving horizontally: \\(H=T\\sin35^\\circ\\) <b>(M1)</b> \\(=20\\tan35^\\circ=14\\) N <b>(A1)</b>. (Using the unrounded \\(T\\) keeps the answer accurate.)"], ["The string will break if the tension exceeds 30 N. Find the greatest angle the string can make with the vertical, and the value of \\(H\\) at that angle.", 4, "\\(T\\cos\\alpha=20\\) with \\(T=30\\): \\(\\cos\\alpha=\\dfrac23\\) <b>(M1 A1)</b>, so \\(\\alpha=48.2^\\circ\\) <b>(A1)</b>. \\(H=30\\sin\\alpha=20\\tan\\alpha=22.4\\) N <b>(A1)</b>."]]}, {"ch": "fe", "title": "Dragging a block with a rope", "q": "A block of mass 8 kg is on a rough horizontal floor. The coefficient of friction between the block and the floor is 0.4. The block is pulled along the floor by a light rope which makes an angle of \\(25^\\circ\\) above the horizontal. The tension in the rope is \\(T\\) N. Take \\(g=10\\).", "parts": [["Show that the normal reaction is \\((80-T\\sin25^\\circ)\\) N.", 2, "Resolving vertically: \\(R+T\\sin25^\\circ=8\\times10\\) <b>(M1)</b>, so \\(R=80-T\\sin25^\\circ\\) <b>(A1)</b> (given)."], ["Find the value of \\(T\\) for which the block is about to move.", 4, "Limiting equilibrium: \\(F=\\mu R=0.4(80-T\\sin25^\\circ)\\) <b>(B1)</b>. Resolving horizontally: \\(T\\cos25^\\circ=F\\) <b>(M1)</b>. \\(T\\cos25^\\circ+0.4T\\sin25^\\circ=32\\) <b>(A1)</b>, so \\(T=29.8\\) N <b>(A1)</b>."], ["Find the least tension which would lift the block off the floor if the rope stayed at \\(25^\\circ\\).", 2, "The block leaves the floor when \\(R=0\\): \\(T\\sin25^\\circ=80\\) <b>(M1)</b>, \\(T=189\\) N <b>(A1)</b>."], ["The angle of the rope can now be changed. Find the angle that makes the tension needed to move the block as small as possible, and find that least tension.", 3, "Writing \\(T=\\dfrac{\\mu W}{\\cos\\alpha+\\mu\\sin\\alpha}\\), the tension is least when \\(\\cos\\alpha+\\mu\\sin\\alpha\\) is greatest, which happens when \\(\\tan\\alpha=\\mu=0.4\\) <b>(M1)</b>: \\(\\alpha=21.8^\\circ\\) <b>(A1)</b>. Then \\(T_{\\min}=\\dfrac{\\mu W}{\\sqrt{1+\\mu^2}}=29.7\\) N <b>(A1)</b>. It is slightly less than the \\(29.8\\) N found at \\(25^\\circ\\)."]]}, {"ch": "fe", "title": "A block on a rough plane", "q": "A block of mass 6 kg is at rest on a rough plane inclined at \\(20^\\circ\\) to the horizontal. The coefficient of friction between the block and the plane is 0.5. Take \\(g=10\\).", "parts": [["Find the normal reaction and the friction force acting on the block.", 3, "Perpendicular to the plane: \\(R=60\\cos20^\\circ=56.4\\) N <b>(M1 A1)</b>. Parallel to the plane: \\(F=60\\sin20^\\circ=20.5\\) N <b>(A1)</b>."], ["Show that the block is not on the point of slipping.", 2, "Greatest friction available \\(=\\mu R=0.5\\times56.4=28.2\\) N <b>(M1)</b>. \\(20.5\\ &lt;\\ 28.2\\), so friction has not reached its limit and the block is not about to slip <b>(A1)</b>."], ["A force \\(P\\) N acting up the plane, parallel to a line of greatest slope, is applied. Find the greatest value of \\(P\\) for which the block stays at rest.", 4, "The greatest \\(P\\) has the block about to slide up, so friction acts <b>down</b> the plane at its limit <b>(B1)</b>. Parallel to the plane: \\(P=60\\sin20^\\circ+0.5R\\) <b>(M1 A1)</b>. \\(P=20.52+28.19=48.7\\) N <b>(A1)</b>."], ["The plane is now tilted, with no force \\(P\\), until the block is about to slip. Find the angle of the plane at that moment.", 2, "Limiting equilibrium: \\(\\tan\\theta=\\mu=0.5\\) <b>(M1)</b>, so \\(\\theta=26.6^\\circ\\) <b>(A1)</b>."]]}, {"ch": "fe", "title": "A slanted pull on a slope", "q": "A particle of mass 4 kg is on a rough plane inclined at \\(30^\\circ\\) to the horizontal, with coefficient of friction 0.25. A force of magnitude \\(P\\) N acts on the particle at an angle \\(\\phi\\) above the line of greatest slope, in the vertical plane containing that line and directed up the slope, where \\(\\cos\\phi=0.8\\) and \\(\\sin\\phi=0.6\\). Take \\(g=10\\).", "parts": [["Draw a force diagram for the particle when it is about to slide up the plane, and show that the normal reaction is \\((20\\sqrt3-0.6P)\\) N.", 3, "<b>(B1)</b> for a diagram: weight 40 N down, \\(P\\) at \\(\\phi\\) above the slope, \\(R\\) perpendicular to the plane, friction \\(F\\) <b>down</b> the plane. Perpendicular to the plane: \\(R+P\\sin\\phi=40\\cos30^\\circ\\) <b>(M1)</b>, so \\(R=20\\sqrt3-0.6P\\) <b>(A1)</b>."], ["Find the value of \\(P\\) for which the particle is about to slide up the plane.", 4, "Parallel to the plane: \\(P\\cos\\phi=40\\sin30^\\circ+F\\) <b>(M1 A1)</b> with \\(F=0.25R\\) <b>(M1)</b>. \\(0.8P=20+0.25(20\\sqrt3-0.6P)\\), so \\(0.95P=20+5\\sqrt3\\) and \\(P=30.2\\) N <b>(A1)</b>."], ["Find the value of \\(P\\) for which the particle is about to slide down the plane.", 3, "Friction now acts <b>up</b> the plane <b>(B1)</b>: \\(P\\cos\\phi+F=40\\sin30^\\circ\\) with \\(F=0.25R\\). \\(0.8P+0.25(20\\sqrt3-0.6P)=20\\), so \\(0.65P=20-5\\sqrt3\\) <b>(M1)</b> and \\(P=17.4\\) N <b>(A1)</b>."]]}];</script>
+<script defer src="../../config.js"></script><script defer src="../katex/katex.min.js"></script><script defer src="../katex/auto-render.min.js"></script><script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script><script defer src="../sync.js"></script>
+<script defer src="../chapter.js"></script><script defer src="tools_fe.js"></script><script defer src="../../platform/switcher.js"></script>
+</body></html>

@@ -1,1 +1,122 @@
-[]
+[
+{
+"ch": "fe",
+"title": "Three forces on a particle",
+"q": "Three forces of magnitudes 10 N, 8 N and 6 N act on a particle at the origin \\(O\\). In the \\(x\\)-\\(y\\) plane, the 10 N force acts along \\(Ox\\), the 8 N force acts at \\(60^\\circ\\) anticlockwise from \\(Ox\\), and the 6 N force acts at \\(150^\\circ\\) anticlockwise from \\(Ox\\).",
+"parts": [
+[
+"Find the sum of the components of the three forces in the \\(x\\)-direction and in the \\(y\\)-direction.",
+4,
+"\\(X=10+8\\cos60^\\circ+6\\cos150^\\circ\\) <b>(M1)</b> \\(=10+4-5.196=8.8\\) <b>(A1)</b>. \\(Y=8\\sin60^\\circ+6\\sin150^\\circ\\) <b>(M1)</b> \\(=6.928+3=9.93\\) <b>(A1)</b>."
+],
+[
+"Find the magnitude of the resultant of the three forces and the angle it makes with \\(Ox\\).",
+3,
+"\\(R=\\sqrt{8.80^2+9.93^2}=13.3\\) N <b>(M1 A1)</b>. \\(\\tan\\theta=\\dfrac{9.93}{8.80}\\), so \\(\\theta=48.4^\\circ\\) above \\(Ox\\) <b>(A1)</b>. Both components are positive, so the resultant is in the first quadrant."
+],
+[
+"A fourth force \\(Q\\) is now applied so that the particle is in equilibrium. State the magnitude of \\(Q\\) and its direction.",
+2,
+"\\(Q\\) is equal and opposite to the resultant: magnitude 13.3 N <b>(B1)</b>, acting at \\(48.4^\\circ\\) below the negative \\(x\\)-direction (\\(228.4^\\circ\\) anticlockwise from \\(Ox\\)) <b>(B1)</b>."
+]
+]
+},
+{
+"ch": "fe",
+"title": "A particle pulled aside",
+"q": "A particle of weight 20 N hangs in equilibrium at the end of a light inextensible string whose other end is fixed to a point \\(A\\). A horizontal force of magnitude \\(H\\) N pulls the particle sideways until the string makes an angle of \\(35^\\circ\\) with the downward vertical.",
+"parts": [
+[
+"Draw a force diagram for the particle and find the tension in the string.",
+4,
+"<b>(B1)</b> for a diagram with weight 20 N down, tension \\(T\\) along the string towards \\(A\\) and the horizontal force \\(H\\). Resolving vertically: \\(T\\cos35^\\circ=20\\) <b>(M1 A1)</b>, so \\(T=24.4\\) N <b>(A1)</b>."
+],
+[
+"Find \\(H\\).",
+2,
+"Resolving horizontally: \\(H=T\\sin35^\\circ\\) <b>(M1)</b> \\(=20\\tan35^\\circ=14\\) N <b>(A1)</b>. (Using the unrounded \\(T\\) keeps the answer accurate.)"
+],
+[
+"The string will break if the tension exceeds 30 N. Find the greatest angle the string can make with the vertical, and the value of \\(H\\) at that angle.",
+4,
+"\\(T\\cos\\alpha=20\\) with \\(T=30\\): \\(\\cos\\alpha=\\dfrac23\\) <b>(M1 A1)</b>, so \\(\\alpha=48.2^\\circ\\) <b>(A1)</b>. \\(H=30\\sin\\alpha=20\\tan\\alpha=22.4\\) N <b>(A1)</b>."
+]
+]
+},
+{
+"ch": "fe",
+"title": "Dragging a block with a rope",
+"q": "A block of mass 8 kg is on a rough horizontal floor. The coefficient of friction between the block and the floor is 0.4. The block is pulled along the floor by a light rope which makes an angle of \\(25^\\circ\\) above the horizontal. The tension in the rope is \\(T\\) N. Take \\(g=10\\).",
+"parts": [
+[
+"Show that the normal reaction is \\((80-T\\sin25^\\circ)\\) N.",
+2,
+"Resolving vertically: \\(R+T\\sin25^\\circ=8\\times10\\) <b>(M1)</b>, so \\(R=80-T\\sin25^\\circ\\) <b>(A1)</b> (given)."
+],
+[
+"Find the value of \\(T\\) for which the block is about to move.",
+4,
+"Limiting equilibrium: \\(F=\\mu R=0.4(80-T\\sin25^\\circ)\\) <b>(B1)</b>. Resolving horizontally: \\(T\\cos25^\\circ=F\\) <b>(M1)</b>. \\(T\\cos25^\\circ+0.4T\\sin25^\\circ=32\\) <b>(A1)</b>, so \\(T=29.8\\) N <b>(A1)</b>."
+],
+[
+"Find the least tension which would lift the block off the floor if the rope stayed at \\(25^\\circ\\).",
+2,
+"The block leaves the floor when \\(R=0\\): \\(T\\sin25^\\circ=80\\) <b>(M1)</b>, \\(T=189\\) N <b>(A1)</b>."
+],
+[
+"The angle of the rope can now be changed. Find the angle that makes the tension needed to move the block as small as possible, and find that least tension.",
+3,
+"Writing \\(T=\\dfrac{\\mu W}{\\cos\\alpha+\\mu\\sin\\alpha}\\), the tension is least when \\(\\cos\\alpha+\\mu\\sin\\alpha\\) is greatest, which happens when \\(\\tan\\alpha=\\mu=0.4\\) <b>(M1)</b>: \\(\\alpha=21.8^\\circ\\) <b>(A1)</b>. Then \\(T_{\\min}=\\dfrac{\\mu W}{\\sqrt{1+\\mu^2}}=29.7\\) N <b>(A1)</b>. It is slightly less than the \\(29.8\\) N found at \\(25^\\circ\\)."
+]
+]
+},
+{
+"ch": "fe",
+"title": "A block on a rough plane",
+"q": "A block of mass 6 kg is at rest on a rough plane inclined at \\(20^\\circ\\) to the horizontal. The coefficient of friction between the block and the plane is 0.5. Take \\(g=10\\).",
+"parts": [
+[
+"Find the normal reaction and the friction force acting on the block.",
+3,
+"Perpendicular to the plane: \\(R=60\\cos20^\\circ=56.4\\) N <b>(M1 A1)</b>. Parallel to the plane: \\(F=60\\sin20^\\circ=20.5\\) N <b>(A1)</b>."
+],
+[
+"Show that the block is not on the point of slipping.",
+2,
+"Greatest friction available \\(=\\mu R=0.5\\times56.4=28.2\\) N <b>(M1)</b>. \\(20.5\\ &lt;\\ 28.2\\), so friction has not reached its limit and the block is not about to slip <b>(A1)</b>."
+],
+[
+"A force \\(P\\) N acting up the plane, parallel to a line of greatest slope, is applied. Find the greatest value of \\(P\\) for which the block stays at rest.",
+4,
+"The greatest \\(P\\) has the block about to slide up, so friction acts <b>down</b> the plane at its limit <b>(B1)</b>. Parallel to the plane: \\(P=60\\sin20^\\circ+0.5R\\) <b>(M1 A1)</b>. \\(P=20.52+28.19=48.7\\) N <b>(A1)</b>."
+],
+[
+"The plane is now tilted, with no force \\(P\\), until the block is about to slip. Find the angle of the plane at that moment.",
+2,
+"Limiting equilibrium: \\(\\tan\\theta=\\mu=0.5\\) <b>(M1)</b>, so \\(\\theta=26.6^\\circ\\) <b>(A1)</b>."
+]
+]
+},
+{
+"ch": "fe",
+"title": "A slanted pull on a slope",
+"q": "A particle of mass 4 kg is on a rough plane inclined at \\(30^\\circ\\) to the horizontal, with coefficient of friction 0.25. A force of magnitude \\(P\\) N acts on the particle at an angle \\(\\phi\\) above the line of greatest slope, in the vertical plane containing that line and directed up the slope, where \\(\\cos\\phi=0.8\\) and \\(\\sin\\phi=0.6\\). Take \\(g=10\\).",
+"parts": [
+[
+"Draw a force diagram for the particle when it is about to slide up the plane, and show that the normal reaction is \\((20\\sqrt3-0.6P)\\) N.",
+3,
+"<b>(B1)</b> for a diagram: weight 40 N down, \\(P\\) at \\(\\phi\\) above the slope, \\(R\\) perpendicular to the plane, friction \\(F\\) <b>down</b> the plane. Perpendicular to the plane: \\(R+P\\sin\\phi=40\\cos30^\\circ\\) <b>(M1)</b>, so \\(R=20\\sqrt3-0.6P\\) <b>(A1)</b>."
+],
+[
+"Find the value of \\(P\\) for which the particle is about to slide up the plane.",
+4,
+"Parallel to the plane: \\(P\\cos\\phi=40\\sin30^\\circ+F\\) <b>(M1 A1)</b> with \\(F=0.25R\\) <b>(M1)</b>. \\(0.8P=20+0.25(20\\sqrt3-0.6P)\\), so \\(0.95P=20+5\\sqrt3\\) and \\(P=30.2\\) N <b>(A1)</b>."
+],
+[
+"Find the value of \\(P\\) for which the particle is about to slide down the plane.",
+3,
+"Friction now acts <b>up</b> the plane <b>(B1)</b>: \\(P\\cos\\phi+F=40\\sin30^\\circ\\) with \\(F=0.25R\\). \\(0.8P+0.25(20\\sqrt3-0.6P)=20\\), so \\(0.65P=20-5\\sqrt3\\) <b>(M1)</b> and \\(P=17.4\\) N <b>(A1)</b>."
+]
+]
+}
+]

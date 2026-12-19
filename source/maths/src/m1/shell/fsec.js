@@ -1,2 +1,2 @@
-const FSEC=[];
-const DSEC=[];
+const FSEC=[['fe',/^weight/i,'forces'],['fe',/component|resultant/i,'components'],['fe',/equilibrium cond/i,'equil'],['fe',/normal reaction|slanted/i,'contact'],['fe',/friction|limiting|pull/i,'friction']];
+const DSEC=[['fe',/^(force|tension|thrust|smooth|light)/i,'forces'],['fe',/resultant|component/i,'components'],['fe',/^equilibrium/i,'equil'],['fe',/normal reaction/i,'contact'],['fe',/friction|limiting/i,'friction'],['fe',/third law/i,'third']];

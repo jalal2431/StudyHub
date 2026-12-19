@@ -25,3 +25,8 @@ Platform decision (1 Dec 2026): one unified platform in one repo (this one), not
 - Maths chapters 1 to 8 are written. Open caveats for Chapter 8: the exact improper-integral wording in the syllabus was only checked second-hand (kept to simple cases), the y-axis volume frequency in past papers is unknown, and tool effectiveness is unverified with students. `ui_test.js` is stale (expects a removed Formulas tab and portal links).
 - Computer Science: separate approved migration (`cs_*`), then build.
 - Owner steps: add redirect URL in Supabase; custom SMTP before inviting many students; enable leaked-password protection.
+
+### M1 Chapter 1: Forces and equilibrium (code fe), built
+- Sections 4.1.1 to 4.1.6, 17 numbered examples plus a worked chain, 12 interactive tools (`src/m1/shell/tools_fe.js`, pure functions in `window.MPF`), 16 original MCQs, 5 original structured questions (17 parts, 51 marks), 10 formulas, 13 definitions, cheat sheet.
+- Every number is asserted in `scripts/fe_content.py` (component sums, bisection on net-force residuals for the friction limits, brute-force scans). Test: `tests/fe_test.js` (71 checks).
+- Research: three researchers plus a report writer (`/home/claude/reports/M1 forces and equilibrium.md`). Caveats: syllabus bullets came through a summarising fetch and are paraphrased (the six objective statements are our own numbering of seven unnumbered outcomes); the 4.1/4.4 boundary and MF19 contents were not seen directly; Lami's theorem is omitted as not in the reported bullets; question archetypes are synthesis, not sourced.

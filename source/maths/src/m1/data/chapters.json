@@ -5,7 +5,7 @@
   "slug": "forces",
   "title": "Forces and equilibrium",
   "blurb": "Forces as vectors, components and resultants, equilibrium, friction and Newton's third law.",
-  "built": false,
+  "built": true,
   "los": [
    "4.1.1 Identify the forces acting in a situation and draw a force diagram",
    "4.1.2 Resolve forces into components and find resultants by calculation",
@@ -15,9 +15,70 @@
    "4.1.6 Use Newton's third law"
   ],
   "page": "forces.html",
-  "secs": [],
-  "labs": [],
-  "lomap": []
+  "secs": [
+   [
+    "forces",
+    "Forces and force diagrams (4.1.1)"
+   ],
+   [
+    "components",
+    "Components and resultants (4.1.2)"
+   ],
+   [
+    "equil",
+    "Equilibrium (4.1.3)"
+   ],
+   [
+    "contact",
+    "Contact forces and smooth surfaces (4.1.4)"
+   ],
+   [
+    "friction",
+    "Friction and limiting equilibrium (4.1.5)"
+   ],
+   [
+    "third",
+    "Newton's third law (4.1.6)"
+   ],
+   [
+    "worked",
+    "Worked chain"
+   ],
+   [
+    "traps",
+    "Exam traps"
+   ],
+   [
+    "practice",
+    "Practice"
+   ],
+   [
+    "cheat",
+    "Cheat sheet"
+   ]
+  ],
+  "labs": [
+   "fbd",
+   "resolve",
+   "resultant",
+   "strings",
+   "unknown",
+   "normal",
+   "friction",
+   "plank",
+   "slope",
+   "minpull",
+   "pairs",
+   "detective"
+  ],
+  "lomap": [
+   "forces",
+   "components",
+   "equil",
+   "contact",
+   "friction",
+   "third"
+  ]
  },
  {
   "code": "kn",
