@@ -192,5 +192,199 @@
 "w": "By symmetry the tensions are equal. Resolving vertically: \\(2T\\sin30^\\circ=60\\), so \\(T=60\\) N. Each string's tension is as big as the weight even though the strings are only \\(30^\\circ\\) from flat.",
 "t": "4.1"
 }
+],
+"kn": [
+{
+"stem": "A particle travels 5 m due east and then 12 m due north along a path made of two straight lines. What is its displacement from the start?",
+"o": [
+"17 m",
+"13 m",
+"7 m",
+"8.5 m"
+],
+"a": 1,
+"w": "Displacement is the straight-line vector from start to finish: \\(\\sqrt{5^2+12^2}=13\\) m. The distance travelled is \\(5+12=17\\) m.",
+"t": "4.2"
+},
+{
+"stem": "A particle moves in a straight line, 6 m in the positive direction and then 2 m in the negative direction, taking 4 s in total. What are its average speed and average velocity?",
+"o": [
+"speed \\(2\\) m s\\(^{-1}\\), velocity \\(1\\) m s\\(^{-1}\\)",
+"speed \\(1\\) m s\\(^{-1}\\), velocity \\(2\\) m s\\(^{-1}\\)",
+"speed \\(2\\) m s\\(^{-1}\\), velocity \\(2\\) m s\\(^{-1}\\)",
+"speed \\(1\\) m s\\(^{-1}\\), velocity \\(1\\) m s\\(^{-1}\\)"
+],
+"a": 0,
+"w": "Average speed \\(=\\) distance \\(\\div\\) time \\(=8\\div4=2\\). Average velocity \\(=\\) displacement \\(\\div\\) time \\(=4\\div4=1\\) m s\\(^{-1}\\) in the positive direction.",
+"t": "4.2"
+},
+{
+"stem": "On a displacement-time graph, a straight line passes through \\((2\\text{ s},6\\text{ m})\\) and \\((8\\text{ s},30\\text{ m})\\). What is the velocity?",
+"o": [
+"\\(3.75\\) m s\\(^{-1}\\)",
+"\\(0.25\\) m s\\(^{-1}\\)",
+"\\(36\\) m s\\(^{-1}\\)",
+"\\(4\\) m s\\(^{-1}\\)"
+],
+"a": 3,
+"w": "Velocity is the gradient of the displacement-time graph: \\(\\dfrac{30-6}{8-2}=4\\) m s\\(^{-1}\\). Dividing a coordinate by its time (\\(30\\div8\\)) only works for a line through the origin.",
+"t": "4.2"
+},
+{
+"stem": "A particle's velocity increases uniformly from 0 to 10 m s\\(^{-1}\\) in 5 s, then stays constant for 3 s. What distance does it travel in these 8 s?",
+"o": [
+"80 m",
+"50 m",
+"55 m",
+"30 m"
+],
+"a": 2,
+"w": "Area under the velocity-time graph: triangle \\(\\tfrac12\\times5\\times10=25\\) plus rectangle \\(10\\times3=30\\), giving 55 m. Using \\(10\\times8=80\\) m ignores the speeding-up stage.",
+"t": "4.2"
+},
+{
+"stem": "A particle's velocity changes uniformly from \\(12\\) m s\\(^{-1}\\) to \\(-4\\) m s\\(^{-1}\\) in 8 s. What is its acceleration?",
+"o": [
+"\\(1\\) m s\\(^{-2}\\)",
+"\\(-2\\) m s\\(^{-2}\\)",
+"\\(2\\) m s\\(^{-2}\\)",
+"\\(-1\\) m s\\(^{-2}\\)"
+],
+"a": 1,
+"w": "\\(a=\\dfrac{v-u}{t}=\\dfrac{-4-12}{8}=-2\\) m s\\(^{-2}\\). The change in velocity is \\(-16\\), not \\(8\\): keep the sign of the final velocity.",
+"t": "4.2"
+},
+{
+"stem": "A particle's velocity falls uniformly from \\(6\\) m s\\(^{-1}\\) to \\(0\\) over 3 s and then continues falling uniformly to \\(-6\\) m s\\(^{-1}\\) over the next 3 s. What are its displacement and total distance over the 6 s?",
+"o": [
+"0 m and 18 m",
+"18 m and 18 m",
+"0 m and 0 m",
+"9 m and 18 m"
+],
+"a": 0,
+"w": "The area above the axis is \\(\\tfrac12\\times3\\times6=9\\) and the area below is \\(-9\\). The displacement is the signed total, \\(0\\) m. The distance adds magnitudes: \\(9+9=18\\) m.",
+"t": "4.2"
+},
+{
+"stem": "A particle starts from rest with constant acceleration \\(3\\) m s\\(^{-2}\\). How far does it travel in the first 4 s?",
+"o": [
+"12 m",
+"48 m",
+"36 m",
+"24 m"
+],
+"a": 3,
+"w": "\\(s=ut+\\tfrac12at^2=0+\\tfrac12\\times3\\times16=24\\) m. Missing the \\(\\tfrac12\\) gives 48 m.",
+"t": "4.2"
+},
+{
+"stem": "A car decelerates uniformly from \\(12\\) m s\\(^{-1}\\) to rest over a distance of 18 m. What is its acceleration?",
+"o": [
+"\\(-8\\) m s\\(^{-2}\\)",
+"\\(-2\\) m s\\(^{-2}\\)",
+"\\(-4\\) m s\\(^{-2}\\)",
+"\\(-0.67\\) m s\\(^{-2}\\)"
+],
+"a": 2,
+"w": "The unknowns are \\(a\\) and not \\(t\\), so use \\(v^2=u^2+2as\\): \\(0=144+36a\\), so \\(a=-4\\) m s\\(^{-2}\\). Check: the time is \\(12\\div4=3\\) s, and \\(\\tfrac12\\times12\\times3=18\\) m.",
+"t": "4.2"
+},
+{
+"stem": "A ball is thrown vertically upwards at 15 m s\\(^{-1}\\) from ground level. Taking \\(g=10\\), what is the greatest height it reaches?",
+"o": [
+"22.5 m",
+"11.25 m",
+"1.5 m",
+"15 m"
+],
+"a": 1,
+"w": "At the top \\(v=0\\): \\(0=15^2-2\\times10\\,h\\), so \\(h=\\dfrac{225}{20}=11.25\\) m. (A rise time of 1.5 s with a mean speed of 7.5 m s\\(^{-1}\\) agrees.)",
+"t": "4.2"
+},
+{
+"stem": "For the ball in the previous question, how long is it in the air before it returns to the ground?",
+"o": [
+"3 s",
+"1.5 s",
+"2 s",
+"4.5 s"
+],
+"a": 0,
+"w": "It rises for \\(15\\div10=1.5\\) s and takes the same time to fall back, so the flight time is 3 s. Check: \\(0=15t-5t^2\\) gives \\(t=0\\) or \\(t=3\\).",
+"t": "4.2"
+},
+{
+"stem": "A particle moves in a straight line with displacement \\(s=2t^3-3t^2\\) metres at time \\(t\\) seconds. What is its velocity when \\(t=2\\)?",
+"o": [
+"\\(4\\) m s\\(^{-1}\\)",
+"\\(24\\) m s\\(^{-1}\\)",
+"\\(8\\) m s\\(^{-1}\\)",
+"\\(12\\) m s\\(^{-1}\\)"
+],
+"a": 3,
+"w": "\\(v=\\dfrac{ds}{dt}=6t^2-6t\\), so at \\(t=2\\): \\(24-12=12\\) m s\\(^{-1}\\). Substituting into \\(s\\) itself gives the displacement (\\(4\\) m), not the velocity.",
+"t": "4.2"
+},
+{
+"stem": "A particle moving in a straight line has velocity \\(v=4t-t^2\\) m s\\(^{-1}\\) for \\(0\\le t\\le3\\). What is its displacement over these 3 s from the start?",
+"o": [
+"3 m",
+"15 m",
+"9 m",
+"6 m"
+],
+"a": 2,
+"w": "\\(s=\\displaystyle\\int_0^3(4t-t^2)\\,dt=\\left[2t^2-\\tfrac{t^3}{3}\\right]_0^3=18-9=9\\) m. Velocity is positive throughout (it is zero only at \\(t=0\\) and \\(t=4\\)), so this equals the distance.",
+"t": "4.2"
+},
+{
+"stem": "A particle has velocity \\(v=t^2-6t+8\\) m s\\(^{-1}\\). At which times is it instantaneously at rest?",
+"o": [
+"\\(t=3\\) only",
+"\\(t=2\\) and \\(t=4\\)",
+"\\(t=0\\) and \\(t=6\\)",
+"\\(t=-2\\) and \\(t=-4\\)"
+],
+"a": 1,
+"w": "Instantaneous rest means \\(v=0\\): \\((t-2)(t-4)=0\\). Setting the <b>acceleration</b> \\(2t-6\\) to zero gives \\(t=3\\), which is where the speed is least, not where it is at rest.",
+"t": "4.2"
+},
+{
+"stem": "A ball is thrown vertically upwards. At the instant it reaches its highest point, what is its acceleration (taking \\(g=10\\))?",
+"o": [
+"\\(10\\) m s\\(^{-2}\\) downwards",
+"\\(0\\)",
+"\\(10\\) m s\\(^{-2}\\) upwards",
+"It cannot be found without the speed of projection"
+],
+"a": 0,
+"w": "The velocity is momentarily zero but the acceleration is \\(10\\) m s\\(^{-2}\\) downwards at every instant of the flight: gravity does not switch off. If \\(a\\) were zero the ball would stay there.",
+"t": "4.2"
+},
+{
+"stem": "Particle \\(A\\) moves at a constant \\(10\\) m s\\(^{-1}\\). Particle \\(B\\) starts at the same place and time from rest with constant acceleration \\(2\\) m s\\(^{-2}\\), moving the same way. After how many seconds does \\(B\\) draw level with \\(A\\)?",
+"o": [
+"5 s",
+"20 s",
+"7.07 s",
+"10 s"
+],
+"a": 3,
+"w": "Equal displacements: \\(10t=\\tfrac12\\times2\\times t^2=t^2\\), so \\(t=0\\) or \\(t=10\\). At \\(t=5\\) the speeds are equal, which is when the gap is <b>greatest</b>, not zero.",
+"t": "4.2"
+},
+{
+"stem": "At one instant a particle moving on a straight line has velocity \\(-4\\) m s\\(^{-1}\\) and acceleration \\(-2\\) m s\\(^{-2}\\). Which statement is correct?",
+"o": [
+"It is slowing down, because the acceleration is negative",
+"It is at rest, because the velocity is negative",
+"It is speeding up, because velocity and acceleration have the same sign",
+"It is slowing down, because the velocity is negative"
+],
+"a": 2,
+"w": "Speed increases when velocity and acceleration point the same way. Both are negative, so the particle is moving in the negative direction and gaining speed: after 1 s its velocity is \\(-6\\) m s\\(^{-1}\\). A negative acceleration only means slowing down if the velocity is positive.",
+"t": "4.2"
+}
 ]
 }

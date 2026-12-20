@@ -1,0 +1,291 @@
+<section class="csec" id="intro">
+<h2>Before you start</h2>
+<p>Kinematics describes motion <b>without asking what causes it</b>. You are given a few facts about a particle moving along a straight line (how fast it started, how it sped up, how far it went) and you find the rest. There are really only three tools: <b>read a graph</b>, <b>use one of the five constant-acceleration equations</b>, or <b>differentiate and integrate</b>. The skill is choosing the right one, and that depends on one question: <b>is the acceleration constant?</b></p>
+<div class="note"><b>What the syllabus asks for.</b> Distinguish between distance and displacement, speed and velocity (4.2.1); sketch and interpret displacement-time and velocity-time graphs, using gradient and area (4.2.2); use differentiation and integration with respect to time to relate displacement, velocity and acceleration (4.2.3); and use the constant-acceleration equations, including motion under gravity (4.2.4). The calculus is limited to the techniques from Pure Mathematics 1: powers of \(t\) (including negative and fractional powers) and powers of linear expressions. <b>Not in this paper:</b> vector notation, and trigonometric or exponential functions of time. Check the wording against the current syllabus on Cambridge's website.</div>
+<p><b>Conventions.</b> Motion is along a straight line, so direction is shown by a <b>sign</b>: choose a positive direction first, and then every displacement, velocity and acceleration carries a plus or minus. Take \(g=10\ \text{m s}^{-2}\). Give non-exact answers to 3 significant figures. Scientific calculator only; an answer with no working earns no method marks.</p>
+<p><b>You will need</b> differentiation and integration of powers from Pure Mathematics 1, solving linear and quadratic equations, and the area of a triangle and trapezium.</p>
+<p class="trap"><b>The one formula you should not trust blindly.</b> The five equations of the next sections are only true when the acceleration is <b>constant</b>. A question that gives \(v\) or \(a\) as a formula in \(t\) is telling you the acceleration is changing, so use calculus instead.</p>
+</section>
+
+<section class="csec" id="quantities">
+<h2>4.2.1 Scalars and vectors in one dimension</h2>
+<p>Some quantities are described by a size alone (<b>scalars</b>); others also need a direction (<b>vectors</b>). On a straight line, direction is just a sign.</p>
+<table class="tbl"><thead><tr><th>Scalar (size only)</th><th>Vector (size and direction)</th><th>Link</th></tr></thead><tbody>
+<tr><td><b>distance</b> travelled</td><td><b>displacement</b> \(s\): change in position, from the start</td><td>Distance \(\ge|s|\)</td></tr>
+<tr><td><b>speed</b> \(|v|\)</td><td><b>velocity</b> \(v\): rate of change of displacement</td><td>Speed is the size of velocity</td></tr>
+<tr><td></td><td><b>acceleration</b> \(a\): rate of change of velocity</td><td>Unit \(\text{m s}^{-2}\)</td></tr>
+</tbody></table>
+<p>Choose which way is positive and <b>say so on your diagram</b>. A particle moving left at \(5\ \text{m s}^{-1}\) has velocity \(-5\) but speed \(5\).</p>
+<div class="ex"><div class="exh">Example 1: out and back</div>
+<p>A runner goes \(30\) m east, turns, and runs \(12\) m west, taking \(14\) s in total. Taking east as positive: displacement \(=30-12=+18\) m (18 m east of the start); distance \(=30+12=42\) m. Average speed \(=\dfrac{42}{14}=3.00\ \text{m s}^{-1}\). Average velocity \(=\dfrac{18}{14}=1.29\ \text{m s}^{-1}\) east.</p></div>
+<h3>Speeding up, slowing down, and the sign of \(a\)</h3>
+<p>Whether a particle speeds up depends on <b>both</b> signs. If \(v\) and \(a\) have the <b>same</b> sign it speeds up; if they have <b>opposite</b> signs it slows down. So a negative acceleration does not mean "slowing down": a particle moving in the negative direction with a negative acceleration is speeding up. When \(v=0\) but \(a\ne0\) the particle is <b>instantaneously at rest</b> and about to change direction: it is not in equilibrium.</p>
+<div class="lab" data-tool="signs"><h3>Sign convention</h3>
+<p class="sub">Set the velocity and acceleration. Tick the box first to hide the answer, predict whether the particle speeds up or slows down, then untick it to check.</p>
+<div class="ctl"><label for="sn-v">velocity v</label><input id="sn-v" type="range" min="-10" max="10" step="1" value="6"><output id="sn-vo"></output></div>
+<div class="ctl"><label for="sn-a">acceleration a</label><input id="sn-a" type="range" min="-6" max="6" step="1" value="-3"><output id="sn-ao"></output></div>
+<div class="row"><label><input type="checkbox" id="sn-hide"> hide the answer (predict first)</label></div>
+<svg id="sn-svg" viewBox="0 0 440 190" role="img" aria-label="A particle on a line with arrows for its velocity and acceleration"></svg>
+<div id="sn-out" class="outs" aria-live="polite"></div></div>
+<div class="ex"><div class="exh">Example 2: reading the signs</div>
+<p>Take upwards as positive. (i) \(v=-6,\ a=-3\): same sign, so <b>speeding up</b> (falling faster). (ii) \(v=+6,\ a=-3\): opposite signs, so <b>slowing down</b>; its velocity is \(+3\) after 1 s. (iii) \(v=0,\ a=-3\): at rest for an instant at the top, then moving down.</p></div>
+</section>
+
+<section class="csec" id="graphs">
+<h2>4.2.2 Motion graphs</h2>
+<p>A motion graph is a <b>picture of one motion</b> in three linked ways. Two rules do almost all the work:</p>
+<table class="tbl"><thead><tr><th></th><th>Gradient</th><th>Area under the graph</th></tr></thead><tbody>
+<tr><td><b>displacement-time</b> (\(s\)-\(t\))</td><td>velocity</td><td>no useful meaning</td></tr>
+<tr><td><b>velocity-time</b> (\(v\)-\(t\))</td><td>acceleration</td><td>displacement (change in \(s\))</td></tr>
+<tr><td><b>acceleration-time</b> (\(a\)-\(t\))</td><td>(not needed)</td><td>change in velocity</td></tr>
+</tbody></table>
+<p>The graphs of one motion do <b>not</b> look alike. A constant acceleration gives a straight line on the \(v\)-\(t\) graph but a <b>curve</b> on the \(s\)-\(t\) graph. Always ask "what is on the vertical axis?" before reading a graph. The graph below shows all three for one particle with constant acceleration: drag the sliders and watch the gradients.</p>
+<div class="lab" data-tool="motion"><h3>One motion, three graphs</h3>
+<p class="sub">Set the starting velocity and the constant acceleration, and move the time marker. The gradient of the top graph is the middle graph; the gradient of the middle graph is the bottom one.</p>
+<div class="ctl"><label for="mv-u">initial velocity u</label><input id="mv-u" type="range" min="-10" max="20" step="1" value="10"><output id="mv-uo"></output></div>
+<div class="ctl"><label for="mv-a">acceleration a</label><input id="mv-a" type="range" min="-6" max="6" step="1" value="-4"><output id="mv-ao"></output></div>
+<div class="ctl"><label for="mv-t">time t</label><input id="mv-t" type="range" min="0" max="10" step="0.5" value="4"><output id="mv-to"></output></div>
+<svg id="mv-svg" viewBox="0 0 440 312" role="img" aria-label="A car on a line with linked displacement-time, velocity-time and acceleration-time graphs"></svg>
+<div id="mv-out" class="outs" aria-live="polite"></div></div>
+<h3>Reading \(s\)-\(t\) graphs</h3>
+<p>On a displacement-time graph a <b>horizontal</b> segment means the particle is at rest (gradient zero); a <b>straight</b> sloping segment means constant velocity; a steepening curve means increasing speed; a <b>negative</b> gradient means moving in the negative direction. Where the graph crosses the \(t\)-axis the particle is at the starting point.</p>
+<div class="ex"><div class="exh">Example 3: a displacement-time graph</div>
+<p>A particle's \(s\)-\(t\) graph is straight from \((0,0)\) to \((4,12)\), horizontal to \((7,12)\), then straight back to \((13,0)\). Velocities: \(\dfrac{12}{4}=3\ \text{m s}^{-1}\); \(0\); \(\dfrac{0-12}{6}=-2\ \text{m s}^{-1}\). Total distance \(=24\) m, so the average speed is \(\dfrac{24}{13}=1.85\ \text{m s}^{-1}\). The displacement is \(0\), so the average velocity is \(0\).</p></div>
+<div class="lab" data-tool="graphquiz"><h3>Which graph is it?</h3>
+<p class="sub">Five motions described in words. Pick the correct graph for the quantity asked, \(s\)-\(t\) or \(v\)-\(t\).</p>
+<div id="gq-case" class="note"></div>
+<div id="gq-opts" style="display:grid;grid-template-columns:repeat(2,1fr);gap:.5rem;margin:.6rem 0"></div>
+<div class="row"><button class="btn g" id="gq-next" type="button">Next graph</button><span id="gq-score" class="tag" role="status"></span></div>
+<div id="gq-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="area">
+<h2>Areas under velocity-time graphs</h2>
+<p>The area between a \(v\)-\(t\) graph and the \(t\)-axis is the <b>displacement</b>. For straight-line segments it is a sum of triangles, rectangles and trapezia:</p>
+<p style="text-align:center">triangle \(\tfrac12bh\) &nbsp;&nbsp; rectangle \(bh\) &nbsp;&nbsp; trapezium \(\tfrac12(a+b)h\) (the parallel sides are the vertical ones)</p>
+<p>The common slip is to forget the \(\tfrac12\) on a triangle (a speeding-up stage from rest is a <b>triangle</b>, not a rectangle).</p>
+<h3>When the velocity changes sign</h3>
+<p>Area <b>above</b> the \(t\)-axis is positive displacement; area <b>below</b> is negative. So:</p>
+<ul>
+<li><b>Displacement</b> \(=\) (area above) \(-\) (area below): the signed total.</li>
+<li><b>Distance</b> \(=\) (area above) \(+\) (area below): add the magnitudes.</li>
+</ul>
+<p>Find where the graph crosses the axis, and split the area there. That crossing is the instant of rest.</p>
+<div class="ex"><div class="exh">Example 4: reading a velocity-time graph</div>
+<p>The graph joins \((0,0)\), \((4,8)\), \((10,8)\), \((14,-8)\) with straight lines. <b>Accelerations</b> (gradients): \(\dfrac{8}{4}=2\), \(0\), \(\dfrac{-16}{4}=-4\ \text{m s}^{-2}\). The graph crosses the axis half way down the last segment, at \(t=12\). <b>Areas</b>: \(\tfrac12(4)(8)=16\); \(6\times8=48\); \(\tfrac12(2)(8)=8\) above; \(\tfrac12(2)(8)=8\) below. Displacement \(=16+48+8-8=64\) m. Distance \(=16+48+8+8=80\) m. The particle is \(16\) m short of where it would be had it not turned back.</p></div>
+<div class="lab" data-tool="vtgraph"><h3>Build a velocity-time graph</h3>
+<p class="sub">Set the velocity at four times and the length of each stage. The tool shows each area, the displacement (with signs) and the distance (magnitudes). Make the graph cross the axis and watch the two totals separate.</p>
+<div class="ctl"><label for="vb-v0">v at start</label><input id="vb-v0" type="range" min="-10" max="10" step="1" value="0"><output id="vb-v0o"></output></div>
+<div class="ctl"><label for="vb-v1">v after stage 1</label><input id="vb-v1" type="range" min="-10" max="10" step="1" value="8"><output id="vb-v1o"></output></div>
+<div class="ctl"><label for="vb-v2">v after stage 2</label><input id="vb-v2" type="range" min="-10" max="10" step="1" value="8"><output id="vb-v2o"></output></div>
+<div class="ctl"><label for="vb-v3">v after stage 3</label><input id="vb-v3" type="range" min="-10" max="10" step="1" value="-8"><output id="vb-v3o"></output></div>
+<div class="ctl"><label for="vb-d1">length of stage 1</label><input id="vb-d1" type="range" min="1" max="10" step="1" value="4"><output id="vb-d1o"></output></div>
+<div class="ctl"><label for="vb-d2">length of stage 2</label><input id="vb-d2" type="range" min="1" max="10" step="1" value="6"><output id="vb-d2o"></output></div>
+<div class="ctl"><label for="vb-d3">length of stage 3</label><input id="vb-d3" type="range" min="1" max="10" step="1" value="4"><output id="vb-d3o"></output></div>
+<svg id="vb-svg" viewBox="0 0 440 250" role="img" aria-label="A piecewise linear velocity-time graph with shaded areas, red dots where the velocity is zero"></svg>
+<div id="vb-out" class="outs" aria-live="polite"></div></div>
+<h3>Finding an unknown time from a given distance</h3>
+<p>A frequent question gives a trapezium-shaped graph (speed up, cruise, slow down) with the total distance, and asks for the cruising time. Write the area as a sum and solve for the unknown.</p>
+<div class="ex"><div class="exh">Example 5: the cruising time</div>
+<p>A train speeds up uniformly from rest to \(20\ \text{m s}^{-1}\) in 10 s, then travels at constant speed for \(T\) s, then brakes uniformly to rest in 5 s. The total distance is \(600\) m. Areas: \(\tfrac12(20)(10)=100\); \(20T\); \(\tfrac12(20)(5)=50\). So \(100+20T+50=600\), giving \(T=22.5\) s. The whole journey takes \(10+22.5+5=37.5\) s.</p></div>
+<div class="lab" data-tool="trapezium"><h3>Trapezium with a given distance</h3>
+<p class="sub">Change the speed, the two end times and the total distance. The tool solves for the cruising time and says when the distance is impossible.</p>
+<div class="ctl"><label for="tz-v">top speed V</label><input id="tz-v" type="range" min="10" max="30" step="1" value="20"><output id="tz-vo"></output></div>
+<div class="ctl"><label for="tz-a">time speeding up</label><input id="tz-a" type="range" min="2" max="20" step="1" value="10"><output id="tz-ao"></output></div>
+<div class="ctl"><label for="tz-b">time slowing down</label><input id="tz-b" type="range" min="2" max="20" step="1" value="5"><output id="tz-bo"></output></div>
+<div class="ctl"><label for="tz-d">total distance</label><input id="tz-d" type="range" min="100" max="1000" step="10" value="600"><output id="tz-do"></output></div>
+<svg id="tz-svg" viewBox="0 0 440 230" role="img" aria-label="A trapezium velocity-time graph divided into three areas"></svg>
+<div id="tz-out" class="outs" aria-live="polite"></div></div>
+<div class="ex"><div class="exh">Example 6: average speed over a multi-stage journey</div>
+<p>A cyclist accelerates uniformly to \(12\ \text{m s}^{-1}\) in 10 s, keeps that speed for 20 s, then brakes uniformly to rest in 4 s. Acceleration in the first stage: \(\dfrac{12}{10}=1.2\ \text{m s}^{-2}\). Distances: \(\tfrac12(12)(10)=60\), \(12\times20=240\), \(\tfrac12(12)(4)=24\); total \(324\) m in \(34\) s. Average speed \(=\dfrac{324}{34}=9.53\ \text{m s}^{-1}\) (not the mean of the speeds).</p></div>
+</section>
+
+<section class="csec" id="suvat">
+<h2>4.2.4 Constant acceleration: the five equations</h2>
+<p>When the acceleration \(a\) is <b>constant</b>, five quantities describe the motion: \(s\) (displacement), \(u\) (initial velocity), \(v\) (final velocity), \(a\) and \(t\). Any three of them fix the other two, using one of these:</p>
+<table class="tbl"><thead><tr><th>Equation</th><th>Absent</th><th>Use it when you have</th></tr></thead><tbody>
+<tr><td>\(v=u+at\)</td><td>\(s\)</td><td>\(u,v,a,t\)</td></tr>
+<tr><td>\(s=\tfrac12(u+v)t\)</td><td>\(a\)</td><td>\(s,u,v,t\)</td></tr>
+<tr><td>\(s=ut+\tfrac12at^2\)</td><td>\(v\)</td><td>\(s,u,a,t\)</td></tr>
+<tr><td>\(s=vt-\tfrac12at^2\)</td><td>\(u\)</td><td>\(s,v,a,t\)</td></tr>
+<tr><td>\(v^2=u^2+2as\)</td><td>\(t\)</td><td>\(s,u,v,a\)</td></tr>
+</tbody></table>
+<p>The middle column says which quantity is <b>absent</b> from the equation. That is how you choose: write down what you know, mark what you want, and pick the equation that has exactly those four letters and not the fifth.</p>
+<h3>A reliable method</h3>
+<ol>
+<li><b>Sketch</b> and choose a positive direction. Mark it.</li>
+<li><b>List</b> \(s,u,v,a,t\), with signs, writing "?" for the unknown and a dash for the one you neither know nor want.</li>
+<li><b>Choose</b> the equation with the four letters you need.</li>
+<li><b>Solve</b>. A quadratic in \(t\) can give two answers: reject any that make no physical sense (such as a negative time), and keep both if both do.</li>
+<li><b>Check</b> the sign and size: does it fit the sketch?</li>
+</ol>
+<p><b>Starts from rest</b> means \(u=0\). <b>Comes to rest</b> means \(v=0\). <b>Brakes</b> means \(a\) is opposite to \(v\).</p>
+<div class="ex"><div class="exh">Example 7: finding the acceleration</div>
+<p>A car passes a point at \(3\ \text{m s}^{-1}\), accelerates uniformly, and reaches \(15\ \text{m s}^{-1}\) after travelling \(45\) m. Knowns: \(u=3,\ v=15,\ s=45\). Unknown \(a\) and \(t\). Use \(s=\tfrac12(u+v)t\): \(45=9t\), so \(t=5\) s. Then \(a=\dfrac{v-u}{t}=\dfrac{12}{5}=2.4\ \text{m s}^{-2}\). Check with \(v^2=u^2+2as\): \(225=9+2(2.4)(45)=225\). ✓</p></div>
+<div class="ex"><div class="exh">Example 8: braking distance</div>
+<p>A car travelling at \(30\ \text{m s}^{-1}\) brakes with constant deceleration \(6\ \text{m s}^{-2}\). Take the direction of motion as positive: \(u=30,\ v=0,\ a=-6\). From \(v^2=u^2+2as\): \(0=900-12s\), so \(s=75\) m. From \(v=u+at\): \(0=30-6t\), so \(t=5\) s.</p></div>
+<div class="ex"><div class="exh">Example 9: two answers for \(t\)</div>
+<p>A particle moves with \(u=12\), \(a=-4\). When is it \(16\) m from its starting point, on the positive side? \(16=12t-2t^2\), so \(t^2-6t+8=0\), \((t-2)(t-4)=0\). Both are valid: \(t=2\) (moving out, \(v=12-8=4\)) and \(t=4\) (coming back, \(v=12-16=-4\)). The particle passes the point twice because it turns round at \(t=3\).</p></div>
+<div class="lab" data-tool="suvat"><h3>Which equation, and what answer?</h3>
+<p class="sub">Type three of the five quantities and leave two boxes empty. The tool shows which equation finds each unknown, and gives every physical solution (including both roots of a quadratic).</p>
+<div class="ctl"><label for="su-s">s</label><input id="su-s" type="text" inputmode="decimal" value="45" aria-label="s displacement"><span></span></div>
+<div class="ctl"><label for="su-u">u</label><input id="su-u" type="text" inputmode="decimal" value="3" aria-label="u initial velocity"><span></span></div>
+<div class="ctl"><label for="su-v">v</label><input id="su-v" type="text" inputmode="decimal" value="15" aria-label="v final velocity"><span></span></div>
+<div class="ctl"><label for="su-a">a</label><input id="su-a" type="text" inputmode="decimal" value="" aria-label="a acceleration"><span></span></div>
+<div class="ctl"><label for="su-t">t</label><input id="su-t" type="text" inputmode="decimal" value="" aria-label="t time"><span></span></div>
+<div id="su-out" class="outs" aria-live="polite"></div></div>
+<h3>Why only for constant \(a\)?</h3>
+<p>Every equation above comes from the \(v\)-\(t\) graph being a <b>straight line</b>. If the acceleration changes, the graph is not straight, and the equations give the wrong answer. This tool shows how wrong.</p>
+<div class="lab" data-tool="varying"><h3>When suvat fails</h3>
+<p class="sub">The acceleration is \(a=a_0+kt\). With \(k=0\) it is constant. Increase \(k\) and compare the true displacement (from integration) with the answer from \(s=\tfrac12(u+v)t\).</p>
+<div class="ctl"><label for="vr-u">initial velocity u</label><input id="vr-u" type="range" min="0" max="10" step="1" value="0"><output id="vr-uo"></output></div>
+<div class="ctl"><label for="vr-a">starting acceleration a₀</label><input id="vr-a" type="range" min="-4" max="4" step="1" value="0"><output id="vr-ao"></output></div>
+<div class="ctl"><label for="vr-k">rate of change k</label><input id="vr-k" type="range" min="-2" max="4" step="0.5" value="2"><output id="vr-ko"></output></div>
+<div class="ctl"><label for="vr-t">time t</label><input id="vr-t" type="range" min="0" max="6" step="0.5" value="3"><output id="vr-to"></output></div>
+<svg id="vr-svg" viewBox="0 0 440 240" role="img" aria-label="True displacement against the displacement wrongly found with constant acceleration formulae"></svg>
+<div id="vr-out" class="outs" aria-live="polite"></div></div>
+<div class="ex"><div class="exh">Example 10: the formula that does not apply</div>
+<p>A particle starts from rest with \(a=2t\). Find \(s\) when \(t=3\). <b>Wrong:</b> at \(t=3\) the acceleration is \(6\), so \(s=\tfrac12(6)(3^2)=27\) m. That treats \(a\) as constant. <b>Right:</b> \(v=\displaystyle\int2t\,dt=t^2\) (the constant is 0 because \(v=0\) at \(t=0\)), then \(s=\displaystyle\int_0^3t^2\,dt=\left[\dfrac{t^3}{3}\right]_0^3=9\) m. Constant-acceleration formulae are not allowed whenever \(a\) is a function of \(t\).</p></div>
+</section>
+
+<section class="csec" id="vertical">
+<h2>Motion under gravity</h2>
+<p>An object moving freely under gravity (no air resistance) has constant acceleration \(g=10\ \text{m s}^{-2}\) <b>downwards</b>, so the five equations apply. The only new skill is the sign: <b>decide whether up or down is positive</b> and keep it. Taking <b>up</b> as positive, \(a=-10\) for the whole flight, <b>including the moment at the top</b> and on the way down.</p>
+<ul>
+<li>At the highest point, \(v=0\) (and still \(a=-10\)).</li>
+<li>From a point back to the same height the speed is the same, so rising and falling take equal times.</li>
+<li>Time to the top \(=\dfrac ug\); total flight from the ground \(=\dfrac{2u}{g}\). If it lands somewhere lower, solve a quadratic for the <b>total</b> time and reject the negative root.</li>
+</ul>
+<div class="ex"><div class="exh">Example 11: thrown up from the ground</div>
+<p>A ball is thrown up at \(20\ \text{m s}^{-1}\). Up positive, \(u=20,\ a=-10\). Greatest height: \(0=400-20s\), \(s=20\) m. Time to the top: \(0=20-10t\), \(t=2\) s. Time back on the ground: \(0=20t-5t^2\), so \(t=4\) s. It is at height \(15\) m when \(15=20t-5t^2\), i.e. \(t^2-4t+3=0\), \(t=1\) and \(t=3\): once on the way up and once on the way down.</p></div>
+<div class="ex"><div class="exh">Example 12: thrown from a window</div>
+<p>A ball is thrown up at \(15\ \text{m s}^{-1}\) from a window \(20\) m above the ground. Up positive: \(u=15,\ a=-10\); the ground is at \(s=-20\). Greatest height above the ground: rise \(\dfrac{15^2}{20}=11.25\), so \(31.25\) m, at \(t=1.5\) s. Landing: \(-20=15t-5t^2\), \(t^2-3t-4=0\), \((t-4)(t+1)=0\), so \(t=4\) s (reject \(t=-1\)). Velocity on landing: \(15-40=-25\), a speed of \(25\ \text{m s}^{-1}\) downwards.</p></div>
+<div class="lab" data-tool="ball"><h3>Thrown-ball explorer</h3>
+<p class="sub">Choose the launch height and speed, then move the time. The height-time graph is a parabola; the velocity-time graph is a straight line with gradient \(-10\).</p>
+<div class="ctl"><label for="bl-h">launch height h₀</label><input id="bl-h" type="range" min="0" max="40" step="1" value="0"><output id="bl-ho"></output></div>
+<div class="ctl"><label for="bl-u">launch speed (up) u</label><input id="bl-u" type="range" min="0" max="30" step="1" value="20"><output id="bl-uo"></output></div>
+<div class="ctl"><label for="bl-t">time t</label><input id="bl-t" type="range" min="0" max="10" step="0.05" value="1"><output id="bl-to"></output></div>
+<svg id="bl-svg" viewBox="0 0 440 260" role="img" aria-label="A ball moving vertically with height-time and velocity-time graphs"></svg>
+<div id="bl-out" class="outs" aria-live="polite"></div></div>
+<div class="ex"><div class="exh">Example 13: stopping distance</div>
+<p>A driver travelling at \(30\ \text{m s}^{-1}\) reacts after \(0.7\) s and then brakes at \(6\ \text{m s}^{-2}\). During the reaction time there is no braking: \(30\times0.7=21\) m. Braking: \(\dfrac{30^2}{12}=75\) m. Total stopping distance \(96\) m. At twice the speed (\(60\ \text{m s}^{-1}\)) it is \(42+300=342\) m: the thinking distance doubles but the braking distance <b>quadruples</b>.</p></div>
+<div class="lab" data-tool="stopping"><h3>Stopping distance</h3>
+<p class="sub">Change the speed, the braking deceleration and the reaction time. Compare with a car travelling twice as fast.</p>
+<div class="ctl"><label for="st-v">speed v</label><input id="st-v" type="range" min="10" max="40" step="1" value="30"><output id="st-vo"></output></div>
+<div class="ctl"><label for="st-a">deceleration</label><input id="st-a" type="range" min="3" max="10" step="0.5" value="6"><output id="st-ao"></output></div>
+<div class="ctl"><label for="st-r">reaction time</label><input id="st-r" type="range" min="0" max="2" step="0.1" value="0.7"><output id="st-ro"></output></div>
+<svg id="st-svg" viewBox="0 0 440 180" role="img" aria-label="Bars showing thinking distance and braking distance at two speeds"></svg>
+<div id="st-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="calculus">
+<h2>4.2.3 Calculus in kinematics</h2>
+<p>When the motion is given by a formula in \(t\), calculus links the three quantities. Going <b>down</b> the chain is differentiation; going <b>up</b> is integration:</p>
+<p style="text-align:center">\(s\ \xrightarrow{\ d/dt\ }\ v\ \xrightarrow{\ d/dt\ }\ a\)  and  \(a\ \xrightarrow{\ \int dt\ }\ v\ \xrightarrow{\ \int dt\ }\ s\)</p>
+<p>For example, \(v=\dfrac{ds}{dt}\), \(a=\dfrac{dv}{dt}=\dfrac{d^2s}{dt^2}\), \(v=\displaystyle\int a\,dt\) and \(s=\displaystyle\int v\,dt\). The techniques are those of Pure Mathematics 1: \(\dfrac{d}{dt}t^n=nt^{n-1}\), \(\displaystyle\int t^n\,dt=\dfrac{t^{n+1}}{n+1}+c\), and powers of linear expressions such as \((2t+1)^3\).</p>
+<h3>Three habits that decide the marks</h3>
+<ol>
+<li><b>The constant of integration.</b> When you integrate to go from \(a\) to \(v\) or from \(v\) to \(s\), add \(+c\), then use a given condition (such as \(v=9\) when \(t=0\)) to find it.</li>
+<li><b>Instantaneous rest means \(v=0\)</b>, not \(a=0\). Solve \(v=0\) for the times of rest. Solve \(a=0\) only when asked for the greatest or least speed, or when the velocity is a maximum.</li>
+<li><b>Displacement versus distance.</b> \(\displaystyle\int_0^Tv\,dt\) is the <b>displacement</b>. To find the distance, find the times when \(v=0\), integrate over each part separately, and add the <b>magnitudes</b>.</li>
+</ol>
+<div class="ex"><div class="exh">Example 14: from displacement to acceleration</div>
+<p>A particle moves with \(s=t^3-6t^2+9t\) (metres, \(t\) in seconds, \(t\ge0\)). Then \(v=3t^2-12t+9\) and \(a=6t-12\). At rest: \(3(t-1)(t-3)=0\), so \(t=1\) and \(t=3\). Positions: \(s(1)=4\), \(s(3)=0\), \(s(4)=4\). Over \(0\le t\le4\): displacement \(=4\) m, but the particle goes \(4\) m out, \(4\) m back and \(4\) m out again, so the distance is \(12\) m.</p></div>
+<div class="ex"><div class="exh">Example 15: from acceleration, with a constant</div>
+<p>A particle has \(a=6t-12\) and \(v=9\) when \(t=0\), with \(s=0\) at \(t=0\). Then \(v=3t^2-12t+c\) and \(c=9\), so \(v=3t^2-12t+9\). Then \(s=t^3-6t^2+9t+c'\) with \(c'=0\). It is the particle of Example 14: forgetting either constant gives a different (wrong) motion.</p></div>
+<div class="ex"><div class="exh">Example 16: greatest velocity</div>
+<p>\(v=12t-3t^2\) for \(t\ge0\). The acceleration is \(a=12-6t\), which is \(0\) at \(t=2\), where \(v=12\), the greatest velocity (the \(v\)-\(t\) graph is a downward parabola). The particle is at rest when \(12t-3t^2=0\), at \(t=4\) (and \(t=0\)). Displacement in the first \(4\) s: \(\displaystyle\int_0^4(12t-3t^2)\,dt=\left[6t^2-t^3\right]_0^4=96-64=32\) m. The velocity does not change sign on \(0&lt;t&lt;4\), so this is also the distance.</p></div>
+<div class="lab" data-tool="calc"><h3>Calculus explorer</h3>
+<p class="sub">Define \(v=c_0+c_1t+c_2t^2+c_3t^3\). The tool finds \(a\), \(s\), the times of rest, and the displacement and distance over your time interval. The default is Example 14.</p>
+<div class="ctl"><label for="cl-c0">constant c₀</label><input id="cl-c0" type="range" min="-20" max="20" step="1" value="9"><output id="cl-c0o"></output></div>
+<div class="ctl"><label for="cl-c1">coefficient of t, c₁</label><input id="cl-c1" type="range" min="-20" max="20" step="1" value="-12"><output id="cl-c1o"></output></div>
+<div class="ctl"><label for="cl-c2">coefficient of t², c₂</label><input id="cl-c2" type="range" min="-10" max="10" step="1" value="3"><output id="cl-c2o"></output></div>
+<div class="ctl"><label for="cl-c3">coefficient of t³, c₃</label><input id="cl-c3" type="range" min="-3" max="3" step="1" value="0"><output id="cl-c3o"></output></div>
+<div class="ctl"><label for="cl-T">time interval 0 to T</label><input id="cl-T" type="range" min="1" max="6" step="0.5" value="4"><output id="cl-To"></output></div>
+<div class="ctl"><label for="cl-s0">starting position s(0)</label><input id="cl-s0" type="range" min="0" max="20" step="1" value="0"><output id="cl-s0o"></output></div>
+<svg id="cl-svg" viewBox="0 0 440 220" role="img" aria-label="A velocity-time curve with shaded regions above and below the axis and the times of rest marked"></svg>
+<div id="cl-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="multi">
+<h2>Two particles and multi-stage problems</h2>
+<p>The longest questions combine the tools above. Two habits keep them manageable.</p>
+<h3>Two particles: write one equation for each, then connect them</h3>
+<p>Give both particles the <b>same time origin</b> and the <b>same positive direction</b>. Write the position of each from a common point. The connecting fact is "they meet", so the positions are equal, or "they are a distance apart", so the positions differ by that distance. The motion with a lead or a delay changes only the constants, not the method. A catching-up problem usually ends in a quadratic: one root is a negative time, which you reject.</p>
+<div class="ex"><div class="exh">Example 17: catching up</div>
+<p>At \(t=0\) particle \(A\) starts from rest at \(O\) with acceleration \(2\ \text{m s}^{-2}\). Particle \(B\) is \(20\) m ahead and moves at a constant \(8\ \text{m s}^{-1}\) in the same direction. \(s_A=t^2\), \(s_B=20+8t\). They meet when \(t^2=20+8t\): \(t^2-8t-20=0\), \((t-10)(t+2)=0\). So \(t=10\) s (reject \(-2\)). They meet \(100\) m from \(O\), when \(A\) has speed \(2\times10=20\ \text{m s}^{-1}\). The gap was greatest at \(t=4\), when both had the same speed, \(8\ \text{m s}^{-1}\).</p></div>
+<div class="lab" data-tool="meet"><h3>Catching up</h3>
+<p class="sub">Particle A accelerates from rest; particle B starts ahead at a constant speed. Move the sliders and see when and where they meet on the \(s\)-\(t\) graph.</p>
+<div class="ctl"><label for="me-a">acceleration of A</label><input id="me-a" type="range" min="0.5" max="4" step="0.5" value="2"><output id="me-ao"></output></div>
+<div class="ctl"><label for="me-v">speed of B</label><input id="me-v" type="range" min="0" max="15" step="1" value="8"><output id="me-vo"></output></div>
+<div class="ctl"><label for="me-d">B's head start</label><input id="me-d" type="range" min="5" max="60" step="5" value="20"><output id="me-do"></output></div>
+<svg id="me-svg" viewBox="0 0 440 240" role="img" aria-label="Displacement-time graphs of two particles crossing where they meet"></svg>
+<div id="me-out" class="outs" aria-live="polite"></div></div>
+<h3>Multi-stage journeys</h3>
+<p>Treat each stage separately, with its own \(u\), \(v\), \(a\), \(t\), and let the <b>end of one stage be the start of the next</b>: the final velocity of stage 1 is the initial velocity of stage 2. A sketch of the \(v\)-\(t\) graph usually does the whole problem as areas. Where two quantities are linked by the same unknown (such as the same time for two particles), form an equation and solve.</p>
+</section>
+
+<section class="csec" id="worked">
+<h2>Worked chain</h2>
+<p>One motion, examined in several parts, in the style of a long last question.</p>
+<div class="ex"><div class="exh">Original problem</div>
+<p>A particle moves on a straight line, passing the point \(O\) when \(t=0\). Its velocity at time \(t\) seconds is \(v=t^2-7t+10\ \text{m s}^{-1}\) for \(0\le t\le6\).</p>
+<p><b>(a)</b> Show that the particle is at rest at \(t=2\) and \(t=5\). \(t^2-7t+10=(t-2)(t-5)\), so \(v=0\) at \(t=2\) and \(t=5\).</p>
+<p><b>(b)</b> Find the acceleration at \(t=2\). \(a=\dfrac{dv}{dt}=2t-7\), so \(a=-3\ \text{m s}^{-2}\). The particle is at rest with a negative acceleration: it is about to move in the negative direction.</p>
+<p><b>(c)</b> Find the displacement of the particle from \(O\) when \(t=6\). \(s=\displaystyle\int_0^6(t^2-7t+10)\,dt=\left[\dfrac{t^3}{3}-\dfrac{7t^2}{2}+10t\right]_0^6=72-126+60=6\) m.</p>
+<p><b>(d)</b> Find the total distance travelled in the first 6 s. Split at \(t=2\) and \(t=5\). Over \(0\)–\(2\): \(\left[\dfrac{t^3}{3}-\dfrac{7t^2}{2}+10t\right]_0^2=\dfrac83-14+20=\dfrac{26}{3}\). Over \(2\)–\(5\): \(s(5)-s(2)=\dfrac{125}{3}-\dfrac{175}{2}+50-\dfrac{26}{3}=-4.5\), a magnitude of \(4.5\). Over \(5\)–\(6\): \(s(6)-s(5)=6-\left(\dfrac{125}{3}-87.5+50\right)=6-\dfrac{25}{6}=\dfrac{11}{6}\). The distance is \(\dfrac{26}{3}+4.5+\dfrac{11}{6}=15\) m. The displacement is only \(6\) m because of the 4.5 m moved backwards.</p></div>
+</section>
+
+<section class="csec" id="traps">
+<h2>Exam traps</h2>
+<ul>
+<li><b>Constant-acceleration formulae with a changing acceleration.</b> If \(a\) or \(v\) is given as a formula in \(t\), use calculus. The five equations need \(a\) constant.</li>
+<li><b>Distance instead of displacement.</b> A definite integral of \(v\) gives displacement. If the velocity changes sign, split at \(v=0\) and add magnitudes.</li>
+<li><b>Forgetting the constant of integration.</b> Use a given condition at \(t=0\) (or another time) to find it, for both \(v\) and \(s\).</li>
+<li><b>Solving \(a=0\) when you need \(v=0\).</b> "At rest" means \(v=0\). The velocity is greatest or least where \(a=0\).</li>
+<li><b>Forgetting the \(\tfrac12\) on a triangle.</b> A uniform speed-up from rest covers \(\tfrac12vt\), not \(vt\).</li>
+<li><b>Time to the top versus the flight time.</b> From the ground the ball takes \(u/g\) to rise and \(2u/g\) in all. Read what the question asks for.</li>
+<li><b>Sign of \(g\).</b> With up positive, \(a=-10\) all the time. A negative time in your answer usually means a sign slip.</li>
+<li><b>Dropping a root.</b> A quadratic in \(t\) can give two valid times. Reject only a negative time (or a time outside the interval).</li>
+<li><b>Mixing \(u\) and \(v\).</b> Braking to rest has \(v=0\), not \(u=0\). Starting from rest has \(u=0\).</li>
+<li><b>Speed versus velocity.</b> A negative velocity has a positive speed. Check whether the question asks for speed or velocity.</li>
+<li><b>Average speed is not the mean of two speeds.</b> It is total distance divided by total time.</li>
+<li><b>A calculator-only "show that".</b> A "show that" question needs the working that arrives at the given value: write the integral, the limits and the substitution, not just the final number.</li>
+</ul>
+<div class="lab" data-tool="detective"><h3>Spot the mistake</h3>
+<p class="sub">Each solution has exactly one slip. Choose what went wrong, then see the corrected working.</p>
+<div id="dk-case" class="note"></div>
+<div id="dk-opts" class="optlist"></div>
+<div class="row"><button class="btn g" id="dk-next" type="button">Next case</button><span id="dk-score" class="tag" role="status"></span></div>
+<div id="dk-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="practice">
+<h2>Practice</h2>
+<h3>Quick checks (multiple choice)</h3>
+<p class="sub">Choose an answer to see whether it is right. Your answers are counted for this chapter on the hub.</p>
+<div id="mcq"></div>
+<div id="mcq-score" class="note" role="status"></div>
+<h3>Structured questions</h3>
+<p class="sub">Original questions in the style of Paper 4. Sketch the motion and write your own working first, then open each part. The M, A and B labels are this site's own convention, not an official mark scheme.</p>
+<div id="sqs"></div>
+</section>
+
+<section class="csec" id="cheat">
+<h2>Cheat sheet</h2>
+<div class="cheat">
+<ul>
+<li>Choose a positive direction and keep it. Scalars: distance, speed. Vectors: displacement \(s\), velocity \(v\), acceleration \(a\).</li>
+<li>\(v\) and \(a\) the same sign: speeding up. Opposite signs: slowing down. \(v=0\) with \(a\ne0\): instantaneous rest.</li>
+<li>\(s\)-\(t\): gradient \(=v\). \(v\)-\(t\): gradient \(=a\), area \(=\) displacement. \(a\)-\(t\): area \(=\) change in \(v\).</li>
+<li>Area: triangle \(\tfrac12bh\), trapezium \(\tfrac12(a+b)h\). Below the axis counts negative for displacement, positive for distance. Split where the graph crosses the axis.</li>
+<li><b>Constant \(a\) only:</b> \(v=u+at\); \(s=\tfrac12(u+v)t\); \(s=ut+\tfrac12at^2\); \(s=vt-\tfrac12at^2\); \(v^2=u^2+2as\). Pick the one with the four letters you need.</li>
+<li>Vertical motion (up positive): \(a=-10\) throughout; \(v=0\) at the top; rise time \(u/g\); flight time from the ground \(2u/g\); from a height, solve the quadratic and reject the negative root.</li>
+<li>Calculus: \(v=\dfrac{ds}{dt}\), \(a=\dfrac{dv}{dt}\); \(v=\int a\,dt\), \(s=\int v\,dt\). Add \(+c\) and use a given condition.</li>
+<li>At rest: \(v=0\). Greatest or least \(v\): \(a=0\). Distance: split at \(v=0\), add magnitudes. Displacement: the whole definite integral.</li>
+<li>Two particles: same origin, same positive direction, equate positions. Reject a negative time.</li>
+<li>Stopping distance \(=\) thinking \((vt_r)\) \(+\) braking \(\left(\dfrac{v^2}{2a}\right)\). Doubling the speed quadruples the braking distance.</li>
+<li>Average speed \(=\dfrac{\text{total distance}}{\text{total time}}\). 3 s.f., \(g=10\). Show working for every "show that".</li>
+</ul></div>
+<div class="row"><span id="bmslot"></span></div>
+</section>

@@ -86,7 +86,7 @@
   "slug": "kinematics",
   "title": "Kinematics of motion in a straight line",
   "blurb": "Distance, displacement, speed, velocity and acceleration, motion graphs, calculus and constant acceleration.",
-  "built": false,
+  "built": true,
   "los": [
    "4.2.1 Distinguish scalars (distance, speed) from vectors (displacement, velocity, acceleration) in one dimension",
    "4.2.2 Sketch and interpret displacement-time and velocity-time graphs",
@@ -94,9 +94,72 @@
    "4.2.4 Use the constant acceleration equations, including vertical motion under gravity"
   ],
   "page": "kinematics.html",
-  "secs": [],
-  "labs": [],
-  "lomap": []
+  "secs": [
+   [
+    "quantities",
+    "Scalars and vectors (4.2.1)"
+   ],
+   [
+    "graphs",
+    "Motion graphs (4.2.2)"
+   ],
+   [
+    "area",
+    "Areas under velocity-time graphs"
+   ],
+   [
+    "suvat",
+    "Constant acceleration (4.2.4)"
+   ],
+   [
+    "vertical",
+    "Motion under gravity"
+   ],
+   [
+    "calculus",
+    "Calculus in kinematics (4.2.3)"
+   ],
+   [
+    "multi",
+    "Two particles and multi-stage problems"
+   ],
+   [
+    "worked",
+    "Worked chain"
+   ],
+   [
+    "traps",
+    "Exam traps"
+   ],
+   [
+    "practice",
+    "Practice"
+   ],
+   [
+    "cheat",
+    "Cheat sheet"
+   ]
+  ],
+  "labs": [
+   "signs",
+   "motion",
+   "graphquiz",
+   "vtgraph",
+   "trapezium",
+   "suvat",
+   "varying",
+   "ball",
+   "stopping",
+   "calc",
+   "meet",
+   "detective"
+  ],
+  "lomap": [
+   "quantities",
+   "graphs",
+   "calculus",
+   "suvat"
+  ]
  },
  {
   "code": "mo",
