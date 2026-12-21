@@ -167,15 +167,76 @@
   "slug": "momentum",
   "title": "Momentum",
   "blurb": "Linear momentum, conservation of momentum and direct collisions in one dimension.",
-  "built": false,
+  "built": true,
   "los": [
    "4.3.1 Use the definition of linear momentum and its vector nature in one dimension",
    "4.3.2 Use conservation of momentum for direct impacts, including bodies that join"
   ],
   "page": "momentum.html",
-  "secs": [],
-  "labs": [],
-  "lomap": []
+  "secs": [
+   [
+    "momentum",
+    "Momentum (4.3.1)"
+   ],
+   [
+    "conservation",
+    "Conservation of momentum (4.3.2)"
+   ],
+   [
+    "separating",
+    "Collisions where bodies separate"
+   ],
+   [
+    "coalescing",
+    "Coalescing"
+   ],
+   [
+    "recoil",
+    "Recoil and explosions"
+   ],
+   [
+    "energy",
+    "Energy lost in a collision"
+   ],
+   [
+    "chaining",
+    "Chaining with other motion"
+   ],
+   [
+    "worked",
+    "Worked chain"
+   ],
+   [
+    "traps",
+    "Exam traps"
+   ],
+   [
+    "practice",
+    "Practice"
+   ],
+   [
+    "cheat",
+    "Cheat sheet"
+   ]
+  ],
+  "labs": [
+   "psign",
+   "table",
+   "collide",
+   "solver",
+   "coalesce",
+   "cmline",
+   "predict",
+   "recoil",
+   "kebars",
+   "slide",
+   "chain",
+   "detective"
+  ],
+  "lomap": [
+   "momentum",
+   "conservation"
+  ]
  },
  {
   "code": "nl",

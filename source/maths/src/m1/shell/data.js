@@ -20,6 +20,12 @@ const FORMULAS=[
 {"ch": "kn", "name": "Motion under gravity", "eq": "\\(a=-g=-10\\text{ m s}^{-2}\\) (up positive)", "sym": "g = 10 m s⁻² on this paper.", "units": "m s⁻²", "cond": "Free motion, no air resistance.", "use": "Rise time u/g; flight time from the ground 2u/g.", "mistake": "Using a = +10 for the way down while up is positive."},
 {"ch": "kn", "name": "Integration of acceleration and velocity", "eq": "\\(v=\\int a\\,dt,\\quad s=\\int v\\,dt\\)", "sym": "Include +c and find it from a given condition.", "units": "m s⁻¹, m", "cond": "Acceleration or velocity given as a function of t.", "use": "Use whenever the acceleration is not constant.", "mistake": "Forgetting the constant of integration."},
 {"ch": "kn", "name": "Stopping distance", "eq": "\\(\\text{thinking}+\\text{braking}=vt_r+\\dfrac{v^2}{2a}\\)", "sym": "t_r is the reaction time; a is the deceleration.", "units": "m", "cond": "Constant speed during the reaction time, constant braking.", "use": "Compare speeds: braking distance is proportional to v².", "mistake": "Including braking during the reaction time."},
+{"ch": "mo", "name": "Linear momentum", "eq": "\\(p=mv\\)", "sym": "m mass, v velocity (signed).", "units": "kg m s⁻¹", "cond": "Any particle; direction given by the sign.", "use": "Total momentum is the signed sum over all particles.", "mistake": "Dropping the sign of a particle moving the other way."},
+{"ch": "mo", "name": "Conservation of linear momentum", "eq": "\\(m_1u_1+m_2u_2=m_1v_1+m_2v_2\\)", "sym": "u velocities before, v velocities after.", "units": "kg m s⁻¹", "cond": "Direct impact on a smooth surface; no external horizontal force.", "use": "The total is conserved, not each particle's momentum.", "mistake": "Using it for one particle, or across a friction stage."},
+{"ch": "mo", "name": "Coalescing collision", "eq": "\\(m_1u_1+m_2u_2=(m_1+m_2)v\\)", "sym": "v common velocity after.", "units": "m s⁻¹", "cond": "The two bodies join and move together.", "use": "Single unknown, so solve directly.", "mistake": "Using the wrong total mass, or unit grams."},
+{"ch": "mo", "name": "Recoil from rest", "eq": "\\(0=m_1v_1+m_2v_2\\)", "sym": "Total momentum zero before and after.", "units": "kg m s⁻¹", "cond": "System initially at rest.", "use": "The parts move in opposite directions with equal momentum.", "mistake": "Forgetting the recoil direction is opposite."},
+{"ch": "mo", "name": "Kinetic energy", "eq": "\\(\\text{KE}=\\tfrac12mv^2\\)", "sym": "m mass, v speed.", "units": "J", "cond": "Used to find energy lost in a collision.", "use": "Loss = total KE before minus total KE after.", "mistake": "Using KE conservation to find unknown speeds."},
+{"ch": "mo", "name": "Kinetic energy lost on coalescing", "eq": "\\(\\dfrac{m_1m_2}{2(m_1+m_2)}(u_1-u_2)^2\\)", "sym": "u₁ and u₂ the velocities before.", "units": "J", "cond": "Two bodies that coalesce.", "use": "A check on the energy-by-energy working.", "mistake": "Quoting only one body's energy loss."},
 ];
 const DEFS=[
 {"ch": "fe", "term": "Force", "def": "A push or pull on a body, with size and direction, measured in newtons.", "note": "Always say which body acts on which."},
@@ -45,6 +51,12 @@ const DEFS=[
 {"ch": "kn", "term": "Instantaneous rest", "def": "The particle's velocity is zero at one instant.", "note": "It may still be accelerating and turn round."},
 {"ch": "kn", "term": "Free fall", "def": "Motion under gravity alone, with acceleration 10 m s⁻² downwards.", "note": "No air resistance on this paper."},
 {"ch": "kn", "term": "Average speed", "def": "Total distance travelled divided by total time taken.", "note": "Not the mean of two speeds."},
+{"ch": "mo", "term": "Linear momentum", "def": "The product of mass and velocity of a body.", "note": "A vector: its sign gives the direction."},
+{"ch": "mo", "term": "Direct impact", "def": "A collision in which the bodies move along the same straight line before and after.", "note": "One-dimensional motion only on this paper."},
+{"ch": "mo", "term": "Conservation of momentum", "def": "The total momentum of a system is unchanged when no external force acts.", "note": "Applies to the whole system of two bodies."},
+{"ch": "mo", "term": "Coalesce", "def": "Two bodies join on impact and move together as one.", "note": "Combined mass is the sum of the two masses."},
+{"ch": "mo", "term": "Recoil", "def": "The backward motion of a body when it fires or ejects another body.", "note": "Total momentum stays zero if it starts at rest."},
+{"ch": "mo", "term": "Smooth surface", "def": "A surface that exerts no friction on the particles.", "note": "The only horizontal forces are those between the particles."},
 ];
 const SOURCES=[
 ['Notes and worked examples','Written for this site from the Cambridge 9709 Paper 4 syllabus content. Every worked answer is checked by calculation.'],

@@ -1,0 +1,246 @@
+<section class="csec" id="intro">
+<h2>Before you start</h2>
+<p>This chapter has one big idea and it is short: <b>when two bodies interact with each other and nothing else pushes them along the line, their total momentum does not change.</b> Everything else (collisions, particles that stick together, a gun that kicks back) is that one statement, written carefully with signs. The marks are lost not on the idea but on <b>signs, units and chaining</b> the result into other parts of the question.</p>
+<div class="note"><b>What the syllabus asks for.</b> Two outcomes: use the definition of linear momentum and show understanding of its vector nature (4.3.1), and use conservation of linear momentum to solve problems that may be modelled as the <b>direct impact of two bodies</b> (4.3.2). Motion is in <b>one dimension</b> only, and collisions where the bodies <b>coalesce</b> (join) are included. Knowledge of impulse and of the coefficient of restitution is <b>not</b> required. Recoil is not named in the syllabus but is the same conservation equation, so it is covered here as an application. Check the wording against the current syllabus on Cambridge's website.</div>
+<p><b>Conventions.</b> Bodies are particles on a <b>smooth horizontal surface</b>, so no horizontal force other than the push between the bodies acts on them. Choose a positive direction first. Take \(g=10\ \text{m s}^{-2}\) where it is needed, and give non-exact answers to 3 significant figures. Kinetic energy is \(\tfrac12mv^2\) (met in full in Chapter 5), and the formula list does not give momentum or kinetic energy, so learn both.</p>
+<p><b>You will need</b> signed velocities and the constant-acceleration equations from Chapter 2, and solving linear equations.</p>
+<p class="trap"><b>The one rule to remember.</b> To find an unknown speed after a collision, write <i>one</i> momentum equation with signs. Do <b>not</b> write "kinetic energy before = kinetic energy after": kinetic energy is lost when bodies coalesce, and the syllabus gives you no restitution to settle an elastic collision.</p>
+</section>
+
+<section class="csec" id="momentum">
+<h2>4.3.1 Momentum is mass times velocity</h2>
+<p>The <b>linear momentum</b> of a particle of mass \(m\) moving with velocity \(v\) is</p>
+<p style="text-align:center">\(p=mv\)</p>
+<p>Its unit is \(\text{kg m s}^{-1}\). Because velocity is a vector, so is momentum: in one dimension its <b>sign</b> gives its direction. Heavy and slow can match light and fast: a \(3\) kg particle at \(4\ \text{m s}^{-1}\) and a \(12\) kg particle at \(1\ \text{m s}^{-1}\) have the same momentum, \(12\) kg m s\(^{-1}\).</p>
+<p>The <b>total momentum</b> of a system is the sum of the signed momenta of its parts. Two particles moving towards each other have momenta of opposite sign, so they partly cancel.</p>
+<div class="ex"><div class="exh">Example 1: signed momenta</div>
+<p>Take right as positive. A \(3\) kg particle moving right at \(4\ \text{m s}^{-1}\) has \(p=3\times4=12\). A \(2\) kg particle moving left at \(5\ \text{m s}^{-1}\) has velocity \(-5\), so \(p=2\times(-5)=-10\). Their total is \(12-10=2\) kg m s\(^{-1}\), to the right.</p></div>
+<div class="lab" data-tool="psign"><h3>The sign is the direction</h3>
+<p class="sub">Set a particle's mass and velocity, then tick the box to choose the opposite positive direction. Every sign flips; the physical motion does not.</p>
+<div class="ctl"><label for="ps-m">mass</label><input id="ps-m" type="range" min="0.5" max="10" step="0.5" value="3"><output id="ps-mo"></output></div>
+<div class="ctl"><label for="ps-v">velocity (right is +)</label><input id="ps-v" type="range" min="-10" max="10" step="1" value="4"><output id="ps-vo"></output></div>
+<div class="row"><label><input type="checkbox" id="ps-flip"> choose the positive direction to the LEFT</label></div>
+<svg id="ps-svg" viewBox="0 0 440 180" role="img" aria-label="A particle with its velocity arrow and the chosen positive direction"></svg>
+<div id="ps-out" class="outs" aria-live="polite"></div></div>
+<p class="trap"><b>Speed or velocity?</b> If a question asks for a <b>speed</b>, give a positive number and say the direction in words (for example "\(2\ \text{m s}^{-1}\) to the left"). If it asks for a <b>velocity</b>, give the sign.</p>
+</section>
+
+<section class="csec" id="conservation">
+<h2>4.3.2 Conservation of momentum</h2>
+<p>When two particles collide, each pushes the other with a force of the same size and opposite direction (Newton's third law, Chapter 4), for the same time. So each gains exactly the momentum the other loses, and the total does not change. This holds as long as no <b>external</b> horizontal force acts on the pair: on a smooth surface the only such forces are the ones between the particles.</p>
+<p style="text-align:center">\(\text{total momentum before}=\text{total momentum after}\)</p>
+<p style="text-align:center">\(m_1u_1+m_2u_2=m_1v_1+m_2v_2\)</p>
+<p>Here \(u\) means velocity <b>before</b> and \(v\) means velocity <b>after</b>. Each particle's own momentum changes, but the total is the same.</p>
+<h3>A routine that does not fail</h3>
+<ol>
+<li><b>Sketch</b> the situation <b>before</b> and <b>after</b>, with an arrow for each velocity.</li>
+<li><b>Choose</b> a positive direction and write it on the diagram.</li>
+<li><b>Write</b> every velocity with its sign, then the equation \(\sum mu=\sum mv\).</li>
+<li><b>Solve</b>. Keep the sign of the answer.</li>
+<li><b>Check</b>: does the result agree with the sketch? Is total momentum the same?</li>
+</ol>
+<p>When it is a <b>direct impact</b>, the particles move along the same straight line before and after, with no change of line.</p>
+<div class="lab" data-tool="table"><h3>Before and after table</h3>
+<p class="sub">For each scenario, work out the four momenta, enter them and check. The tool also tells you whether your totals balance.</p>
+<div id="tb-case" class="note"></div>
+<div class="ctl"><label for="tb-pa0">A before</label><input id="tb-pa0" type="text" inputmode="decimal" aria-label="momentum of A before"><span></span></div>
+<div class="ctl"><label for="tb-pb0">B before</label><input id="tb-pb0" type="text" inputmode="decimal" aria-label="momentum of B before"><span></span></div>
+<div class="ctl"><label for="tb-pa1">A after</label><input id="tb-pa1" type="text" inputmode="decimal" aria-label="momentum of A after"><span></span></div>
+<div class="ctl"><label for="tb-pb1">B after</label><input id="tb-pb1" type="text" inputmode="decimal" aria-label="momentum of B after"><span></span></div>
+<div class="row"><button class="btn" id="tb-check" type="button">Check</button><button class="btn g" id="tb-next" type="button">Next scenario</button></div>
+<div id="tb-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="separating">
+<h2>Collisions where the bodies separate</h2>
+<p>After a collision, the two particles may move on separately. The equation has two unknowns if neither final velocity is given, so the question will supply one (for example, "A is brought to rest" or "A rebounds at \(2\ \text{m s}^{-1}\)"). The syllabus does not use a coefficient of restitution, so the extra fact always comes from the wording.</p>
+<div class="ex"><div class="exh">Example 2: same direction</div>
+<p>\(A\) (\(2\) kg, \(5\ \text{m s}^{-1}\)) catches up with \(B\) (\(3\) kg, \(1\ \text{m s}^{-1}\)) moving the same way. After the impact \(A\) moves at \(1\ \text{m s}^{-1}\) in the same direction. Direction of motion positive: \(2(5)+3(1)=2(1)+3v\), so \(13=2+3v\) and \(v=\dfrac{11}{3}=3.67\ \text{m s}^{-1}\). \(B\) is now moving faster than \(A\) and is ahead of it, so there is no second collision.</p></div>
+<div class="ex"><div class="exh">Example 3: opposite directions</div>
+<p>\(A\) (\(4\) kg) moves right at \(6\ \text{m s}^{-1}\) and \(B\) (\(2\) kg) moves left at \(3\ \text{m s}^{-1}\). After the impact \(A\) moves right at \(2\ \text{m s}^{-1}\). Right positive: \(4(6)+2(-3)=4(2)+2v\), so \(18=8+2v\) and \(v=5\ \text{m s}^{-1}\) to the right: \(B\) has been turned round.</p></div>
+<div class="ex"><div class="exh">Example 4: finding an unknown mass</div>
+<p>A \(3\) kg particle at \(4\ \text{m s}^{-1}\) hits a stationary particle of mass \(m\). Afterwards the \(3\) kg particle moves at \(1\ \text{m s}^{-1}\) and \(m\) moves at \(3\ \text{m s}^{-1}\), both in the original direction. \(3(4)=3(1)+3m\), so \(12=3+3m\) and \(m=3\) kg.</p></div>
+<div class="ex"><div class="exh">Example 5: a rebound</div>
+<p>A \(2\) kg particle at \(6\ \text{m s}^{-1}\) hits a stationary \(4\) kg particle and rebounds at \(2\ \text{m s}^{-1}\). Its velocity afterwards is \(-2\). \(2(6)=2(-2)+4v\), so \(16=4v\) and \(v=4\ \text{m s}^{-1}\) in the original direction.</p></div>
+<div class="lab" data-tool="collide"><h3>Collision lab</h3>
+<p class="sub">Set the masses and velocities before the impact, then choose A's velocity afterwards. B's velocity follows from conservation. The bars show the momentum of each body, and the totals always match.</p>
+<div class="ctl"><label for="co-m1">mass of A</label><input id="co-m1" type="range" min="0.5" max="10" step="0.5" value="2"><output id="co-m1o"></output></div>
+<div class="ctl"><label for="co-u1">A before</label><input id="co-u1" type="range" min="-10" max="10" step="1" value="5"><output id="co-u1o"></output></div>
+<div class="ctl"><label for="co-m2">mass of B</label><input id="co-m2" type="range" min="0.5" max="10" step="0.5" value="3"><output id="co-m2o"></output></div>
+<div class="ctl"><label for="co-u2">B before</label><input id="co-u2" type="range" min="-10" max="10" step="1" value="1"><output id="co-u2o"></output></div>
+<div class="ctl"><label for="co-v1">A after</label><input id="co-v1" type="range" min="-10" max="10" step="0.5" value="1"><output id="co-v1o"></output></div>
+<svg id="co-svg" viewBox="0 0 440 180" role="img" aria-label="Two particles before and after a collision with velocity arrows"></svg>
+<svg id="co-bars" viewBox="0 0 440 168" role="img" aria-label="Momentum bars for each particle and the totals before and after"></svg>
+<div id="co-out" class="outs" aria-live="polite"></div></div>
+<h3>Finding any one unknown</h3>
+<div class="lab" data-tool="solver"><h3>Find the unknown</h3>
+<p class="sub">Choose the quantity to find. The tool writes the momentum equation with your numbers, solves it, and substitutes back to check.</p>
+<div class="ctl"><label for="sv-mode">find</label><select id="sv-mode"><option value="v2">the velocity of B after</option><option value="m2">the mass of B</option><option value="u1">the velocity of A before</option></select><span></span></div>
+<div class="ctl"><label for="sv-m1">mass of A</label><input id="sv-m1" type="range" min="0.5" max="10" step="0.5" value="2"><output id="sv-m1o"></output></div>
+<div class="ctl"><label for="sv-u1">A before</label><input id="sv-u1" type="range" min="-10" max="10" step="1" value="5"><output id="sv-u1o"></output></div>
+<div class="ctl"><label for="sv-m2">mass of B</label><input id="sv-m2" type="range" min="0.5" max="10" step="0.5" value="3"><output id="sv-m2o"></output></div>
+<div class="ctl"><label for="sv-u2">B before</label><input id="sv-u2" type="range" min="-10" max="10" step="1" value="1"><output id="sv-u2o"></output></div>
+<div class="ctl"><label for="sv-v1">A after</label><input id="sv-v1" type="range" min="-10" max="10" step="0.5" value="1"><output id="sv-v1o"></output></div>
+<div class="ctl"><label for="sv-v2">B after</label><input id="sv-v2" type="range" min="-10" max="10" step="0.5" value="3"><output id="sv-v2o"></output></div>
+<div id="sv-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="coalescing">
+<h2>Coalescing: the bodies stick together</h2>
+<p>If the particles join and move as one, they share one velocity after the collision, and the combined mass is the sum. The equation has a single unknown:</p>
+<p style="text-align:center">\(m_1u_1+m_2u_2=(m_1+m_2)v\)</p>
+<div class="ex"><div class="exh">Example 6: head-on coalescence</div>
+<p>A \(3\) kg particle moving right at \(4\ \text{m s}^{-1}\) collides with a \(5\) kg particle moving left at \(2\ \text{m s}^{-1}\) and they coalesce. Right positive: \(3(4)+5(-2)=8v\), so \(v=\dfrac{2}{8}=0.25\ \text{m s}^{-1}\) to the right.</p></div>
+<div class="ex"><div class="exh">Example 7: coming to rest</div>
+<p>A \(5\) kg particle at \(2\ \text{m s}^{-1}\) and a \(2\) kg particle at \(-5\ \text{m s}^{-1}\) coalesce: \(5(2)+2(-5)=0\), so \(7v=0\) and the combined particle stops. The two momenta were equal and opposite.</p></div>
+<div class="lab" data-tool="coalesce"><h3>Coalescing collision</h3>
+<p class="sub">Two particles stick together. Change any value and see the common velocity, including when it is zero or reversed.</p>
+<div class="ctl"><label for="cs-m1">mass of A</label><input id="cs-m1" type="range" min="0.5" max="10" step="0.5" value="3"><output id="cs-m1o"></output></div>
+<div class="ctl"><label for="cs-u1">A before</label><input id="cs-u1" type="range" min="-10" max="10" step="1" value="4"><output id="cs-u1o"></output></div>
+<div class="ctl"><label for="cs-m2">mass of B</label><input id="cs-m2" type="range" min="0.5" max="10" step="0.5" value="5"><output id="cs-m2o"></output></div>
+<div class="ctl"><label for="cs-u2">B before</label><input id="cs-u2" type="range" min="-10" max="10" step="1" value="-2"><output id="cs-u2o"></output></div>
+<svg id="cs-svg" viewBox="0 0 440 180" role="img" aria-label="Two particles before and after coalescing"></svg>
+<svg id="cs-bars" viewBox="0 0 440 110" role="img" aria-label="Momentum bars before and after"></svg>
+<div id="cs-out" class="outs" aria-live="polite"></div></div>
+<h3>Why the common velocity is the "centre of mass" velocity</h3>
+<p>The pair has a single balance point, the <b>centre of mass</b>, which moves in a straight line at constant velocity \(\dfrac{m_1u_1+m_2u_2}{m_1+m_2}\) <i>before, during and after</i> the collision, because the total momentum never changes. When the particles coalesce they both end up moving at that velocity.</p>
+<div class="lab" data-tool="cmline"><h3>Position-time graph of a coalescing pair</h3>
+<p class="sub">A is a distance behind B and catches it. Watch the dashed centre-of-mass line stay straight through the impact.</p>
+<div class="ctl"><label for="cm-m1">mass of A</label><input id="cm-m1" type="range" min="0.5" max="10" step="0.5" value="3"><output id="cm-m1o"></output></div>
+<div class="ctl"><label for="cm-u1">A before</label><input id="cm-u1" type="range" min="-10" max="10" step="1" value="4"><output id="cm-u1o"></output></div>
+<div class="ctl"><label for="cm-m2">mass of B</label><input id="cm-m2" type="range" min="0.5" max="10" step="0.5" value="5"><output id="cm-m2o"></output></div>
+<div class="ctl"><label for="cm-u2">B before</label><input id="cm-u2" type="range" min="-10" max="10" step="1" value="-2"><output id="cm-u2o"></output></div>
+<div class="ctl"><label for="cm-d">starting gap</label><input id="cm-d" type="range" min="2" max="40" step="1" value="20"><output id="cm-do"></output></div>
+<svg id="cm-svg" viewBox="0 0 440 240" role="img" aria-label="Position-time lines for two particles that meet and then move together, with the centre-of-mass line"></svg>
+<div id="cm-out" class="outs" aria-live="polite"></div></div>
+<div class="lab" data-tool="predict"><h3>Which way do they go?</h3>
+<p class="sub">Work out the sign of the total momentum, then choose. No calculator needed.</p>
+<div id="pd-case" class="note"></div>
+<div id="pd-opts" class="optlist"><button type="button" class="btn g" data-d="left">To the left</button><button type="button" class="btn g" data-d="right">To the right</button><button type="button" class="btn g" data-d="rest">They stop</button></div>
+<div class="row"><button class="btn g" id="pd-next" type="button">Next case</button><span id="pd-score" class="tag" role="status"></span></div>
+<div id="pd-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="recoil">
+<h2>Recoil and explosions</h2>
+<p>When a gun fires a bullet, a trolley is pushed apart from another, or a body splits into two, the system often starts at <b>rest</b>, so the total momentum is <b>zero</b> before and after:</p>
+<p style="text-align:center">\(0=m_1v_1+m_2v_2\ \ \Rightarrow\ \ m_1v_1=-m_2v_2\)</p>
+<p>The two parts move in <b>opposite directions</b> with <b>equal and opposite momenta</b>, so the lighter part moves faster. The gun "recoils".</p>
+<div class="ex"><div class="exh">Example 8: a gun and a bullet</div>
+<p>A gun of mass \(4\) kg fires a bullet of mass \(0.05\) kg at \(300\ \text{m s}^{-1}\). Bullet's direction positive: \(4V+0.05(300)=0\), so \(V=-\dfrac{15}{4}=-3.75\). The gun recoils at \(3.75\ \text{m s}^{-1}\) in the opposite direction.</p></div>
+<div class="lab" data-tool="recoil"><h3>Recoil</h3>
+<p class="sub">Fire a bullet from a free gun. Change the masses and the bullet's speed and watch the gun's recoil.</p>
+<div class="ctl"><label for="rc-M">mass of gun</label><input id="rc-M" type="range" min="1" max="20" step="0.5" value="4"><output id="rc-Mo"></output></div>
+<div class="ctl"><label for="rc-m">mass of bullet</label><input id="rc-m" type="range" min="0.01" max="0.5" step="0.01" value="0.05"><output id="rc-mo"></output></div>
+<div class="ctl"><label for="rc-v">bullet speed</label><input id="rc-v" type="range" min="100" max="500" step="10" value="300"><output id="rc-vo"></output></div>
+<svg id="rc-svg" viewBox="0 0 440 150" role="img" aria-label="A gun recoiling backwards as a bullet moves forwards"></svg>
+<div id="rc-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="energy">
+<h2>Energy lost in a collision</h2>
+<p>Momentum is conserved in every collision on a smooth surface, but <b>kinetic energy is not</b>: when particles coalesce, some kinetic energy becomes heat, sound and deformation. Questions often ask you to <b>find</b> or <b>show</b> the loss. Use \(\text{KE}=\tfrac12mv^2\) for each particle <b>before</b> and <b>after</b>, then subtract (total before \(-\) total after).</p>
+<div class="ex"><div class="exh">Example 9: kinetic energy lost</div>
+<p>For Example 6: before, \(\tfrac12(3)(4^2)+\tfrac12(5)(2^2)=24+10=34\) J. After, \(\tfrac12(8)(0.25^2)=0.25\) J. Loss \(=34-0.25=33.75\) J. For two bodies that <b>coalesce</b> the loss is \(\dfrac{m_1m_2}{2(m_1+m_2)}(u_1-u_2)^2\), which is \(\dfrac{15}{16}\times36=33.75\) J: a useful check, but write out the energies in an exam.</p></div>
+<div class="lab" data-tool="kebars"><h3>Where did the energy go?</h3>
+<p class="sub">Change a coalescing pair and compare kinetic energy and momentum before and after. Momentum matches exactly; the kinetic energy does not.</p>
+<div class="ctl"><label for="ke-m1">mass of A</label><input id="ke-m1" type="range" min="0.5" max="10" step="0.5" value="3"><output id="ke-m1o"></output></div>
+<div class="ctl"><label for="ke-u1">A before</label><input id="ke-u1" type="range" min="-10" max="10" step="1" value="4"><output id="ke-u1o"></output></div>
+<div class="ctl"><label for="ke-m2">mass of B</label><input id="ke-m2" type="range" min="0.5" max="10" step="0.5" value="5"><output id="ke-m2o"></output></div>
+<div class="ctl"><label for="ke-u2">B before</label><input id="ke-u2" type="range" min="-10" max="10" step="1" value="-2"><output id="ke-u2o"></output></div>
+<svg id="ke-svg" viewBox="0 0 440 150" role="img" aria-label="Bars for kinetic energy before, after and lost, with the momentum totals"></svg>
+<div id="ke-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="chaining">
+<h2>Chaining: collisions followed by other motion</h2>
+<p>The longest questions pass the result of the collision into another idea. The rule that organises all of them: <b>momentum is conserved across the impact, and only across the impact.</b> Before the impact and after it, treat each stage by its own rules.</p>
+<h3>Collision, then sliding on a rough surface</h3>
+<p>Use momentum to find the speed just after the impact, then use constant-acceleration equations for the slide (friction is an external force, so momentum is no longer conserved).</p>
+<div class="ex"><div class="exh">Example 10: collide and slide</div>
+<p>A \(3\) kg particle moving at \(5\ \text{m s}^{-1}\) coalesces with a stationary \(2\) kg particle. The combined body slides with constant deceleration \(2.5\ \text{m s}^{-2}\). Collision: \(3(5)=5v\), so \(v=3\ \text{m s}^{-1}\). Slide: \(0=3^2-2(2.5)s\), so \(s=1.8\) m, and \(0=3-2.5t\), so \(t=1.2\) s.</p></div>
+<div class="lab" data-tool="slide"><h3>Collide, then slide</h3>
+<p class="sub">A moving particle hits a stationary one and they stick, then slide to rest. The shaded triangle is the sliding distance.</p>
+<div class="ctl"><label for="sl-m1">mass of moving particle</label><input id="sl-m1" type="range" min="0.5" max="10" step="0.5" value="3"><output id="sl-m1o"></output></div>
+<div class="ctl"><label for="sl-u1">its speed</label><input id="sl-u1" type="range" min="1" max="10" step="1" value="5"><output id="sl-u1o"></output></div>
+<div class="ctl"><label for="sl-m2">mass of stationary particle</label><input id="sl-m2" type="range" min="0.5" max="10" step="0.5" value="2"><output id="sl-m2o"></output></div>
+<div class="ctl"><label for="sl-a">deceleration while sliding</label><input id="sl-a" type="range" min="0.5" max="6" step="0.5" value="2.5"><output id="sl-ao"></output></div>
+<svg id="sl-svg" viewBox="0 0 440 210" role="img" aria-label="Speed-time graph of the slide after the collision"></svg>
+<div id="sl-out" class="outs" aria-live="polite"></div></div>
+<h3>Three bodies in turn</h3>
+<p>If a combined body hits a third, apply momentum conservation again with the new "before" values. The total is the same as doing it in one step.</p>
+<div class="ex"><div class="exh">Example 11: a chain</div>
+<p>\(A\) (\(2\) kg) at \(6\ \text{m s}^{-1}\) coalesces with \(B\) (\(1\) kg, at rest): \(2(6)=3v_1\), so \(v_1=4\). The pair coalesce with \(C\) (\(3\) kg, at rest): \(3(4)=6v_2\), so \(v_2=2\ \text{m s}^{-1}\). Check in one step: \(2(6)=6v\), \(v=2\). \(\checkmark\)</p></div>
+<div class="lab" data-tool="chain"><h3>Two collisions in a row</h3>
+<p class="sub">A strikes B and sticks, then the pair strikes C and sticks. See both stages and the one-step check.</p>
+<div class="ctl"><label for="cn-m1">mass of A</label><input id="cn-m1" type="range" min="0.5" max="10" step="0.5" value="2"><output id="cn-m1o"></output></div>
+<div class="ctl"><label for="cn-u1">speed of A</label><input id="cn-u1" type="range" min="1" max="10" step="1" value="6"><output id="cn-u1o"></output></div>
+<div class="ctl"><label for="cn-m2">mass of B</label><input id="cn-m2" type="range" min="0.5" max="10" step="0.5" value="1"><output id="cn-m2o"></output></div>
+<div class="ctl"><label for="cn-m3">mass of C</label><input id="cn-m3" type="range" min="0.5" max="10" step="0.5" value="3"><output id="cn-m3o"></output></div>
+<svg id="cn-svg" viewBox="0 0 440 180" role="img" aria-label="Three particles A, B and C before and after the first collision"></svg>
+<div id="cn-out" class="outs" aria-live="polite"></div></div>
+<h3>Will there be a second collision?</h3>
+<p>After a collision, two bodies moving in the same direction will collide again only if the <b>rear</b> one is moving <b>faster</b> than the one in front. In Example 2, \(B\) (\(3.67\ \text{m s}^{-1}\)) is ahead of and faster than \(A\) (\(1\ \text{m s}^{-1}\)), so they separate for good. A body that rebounds from a wall or another body may come back: compare the velocities and positions.</p>
+</section>
+
+<section class="csec" id="worked">
+<h2>Worked chain</h2>
+<p>One scenario examined in several parts, in the style of a long final question.</p>
+<div class="ex"><div class="exh">Original problem</div>
+<p>A particle \(P\) of mass \(0.8\) kg moves to the right at \(6\ \text{m s}^{-1}\) along a smooth horizontal surface. A particle \(Q\) of mass \(0.4\) kg moves towards it, to the left, at \(3\ \text{m s}^{-1}\). They collide and coalesce.</p>
+<p><b>(a)</b> Find the speed and direction of the combined particle. Right positive: \(0.8(6)+0.4(-3)=1.2v\), so \(3.6=1.2v\) and \(v=3\ \text{m s}^{-1}\) to the right.</p>
+<p><b>(b)</b> The combined particle moves onto a rough surface and decelerates at \(1.5\ \text{m s}^{-2}\). Find how far it travels and for how long. \(0=3^2-2(1.5)s\), so \(s=3\) m; \(0=3-1.5t\), so \(t=2\) s.</p>
+<p><b>(c)</b> Show that the kinetic energy lost in the collision is \(10.8\) J. Before: \(\tfrac12(0.8)(36)+\tfrac12(0.4)(9)=14.4+1.8=16.2\) J. After: \(\tfrac12(1.2)(9)=5.4\) J. Loss \(=16.2-5.4=10.8\) J.</p>
+<p><b>(d)</b> Instead \(Q\) moves towards \(P\) at \(u\ \text{m s}^{-1}\) and the pair come to rest. Find \(u\). Total momentum after \(=0\): \(0.8(6)+0.4(-u)=0\), so \(u=12\).</p></div>
+</section>
+
+<section class="csec" id="traps">
+<h2>Exam traps</h2>
+<ul>
+<li><b>No positive direction.</b> Write it on the diagram, and give each velocity a sign. This is the single most common source of lost marks.</li>
+<li><b>Using speed where velocity is needed.</b> A particle moving the opposite way has a negative velocity. Check every velocity in the equation.</li>
+<li><b>Forgetting a rebound reverses the velocity.</b> "Rebounds at \(2\)" means \(-2\) if it was moving at \(+6\).</li>
+<li><b>Conserving kinetic energy by mistake.</b> Use momentum for the collision. Kinetic energy is lost when bodies coalesce.</li>
+<li><b>Wrong mass for a coalesced body.</b> The combined mass is \(m_1+m_2\). Convert grams to kilograms first.</li>
+<li><b>Applying conservation to one particle.</b> The <b>total</b> of both particles is conserved, not each one's own momentum.</li>
+<li><b>Conserving momentum across a friction stage.</b> Only the collision conserves it. After the impact use constant-acceleration equations.</li>
+<li><b>Giving a signed answer to a "speed" question.</b> Speed is positive; state the direction in words.</li>
+<li><b>Only one body's kinetic energy.</b> The loss is the system's total before minus total after.</li>
+<li><b>Rounding early.</b> Keep fractions or full calculator values until the final answer, then give 3 s.f.</li>
+<li><b>An impossible collision.</b> Check that after the impact the rear body is not moving faster than the one in front of it.</li>
+</ul>
+<div class="lab" data-tool="detective"><h3>Spot the mistake</h3>
+<p class="sub">Each solution has exactly one slip. Choose what went wrong, then see the corrected working.</p>
+<div id="dk-case" class="note"></div>
+<div id="dk-opts" class="optlist"></div>
+<div class="row"><button class="btn g" id="dk-next" type="button">Next case</button><span id="dk-score" class="tag" role="status"></span></div>
+<div id="dk-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="practice">
+<h2>Practice</h2>
+<h3>Quick checks (multiple choice)</h3>
+<p class="sub">Choose an answer to see whether it is right. Your answers are counted for this chapter on the hub.</p>
+<div id="mcq"></div>
+<div id="mcq-score" class="note" role="status"></div>
+<h3>Structured questions</h3>
+<p class="sub">Original questions in the style of Paper 4. Sketch before and after, write your own working first, then open each part. The M, A and B labels are this site's own convention, not an official mark scheme.</p>
+<div id="sqs"></div>
+</section>
+
+<section class="csec" id="cheat">
+<h2>Cheat sheet</h2>
+<div class="cheat">
+<ul>
+<li>Momentum \(p=mv\), unit \(\text{kg m s}^{-1}\). It is a vector: in one dimension the sign is the direction. Choose and mark a positive direction.</li>
+<li>Conservation (no external horizontal force, smooth surface): \(m_1u_1+m_2u_2=m_1v_1+m_2v_2\). It is the <b>total</b> that is conserved.</li>
+<li>Coalescing: \(m_1u_1+m_2u_2=(m_1+m_2)v\). Recoil from rest: \(0=m_1v_1+m_2v_2\), so the parts move oppositely and the lighter one moves faster.</li>
+<li>Kinetic energy \(\tfrac12mv^2\). The loss is (total before) \(-\) (total after). Momentum is the equation for the unknown speed, never KE.</li>
+<li>Routine: sketch before and after, positive arrow, signs on every velocity, one equation, solve, sense-check.</li>
+<li>Speed is positive; velocity has a sign. A rebound reverses the sign.</li>
+<li>Chain: momentum across the impact only; then constant-acceleration equations for sliding (friction is external).</li>
+<li>A second collision happens only if the rear body ends up faster than the body in front.</li>
+<li>Convert grams to kilograms. \(g=10\). 3 s.f.</li>
+</ul></div>
+<div class="row"><span id="bmslot"></span></div>
+</section>

@@ -243,5 +243,125 @@
 "Out \\(18\\) m and back \\(18\\) m <b>(M1)</b>, total \\(36\\) m <b>(A1)</b>. The displacement is \\(0\\), so the signed-area idea matters: distance \\(\\ne\\) displacement."
 ]
 ]
+},
+{
+"ch": "mo",
+"title": "Two trolleys",
+"q": "Particle \\(A\\) of mass \\(2\\) kg and particle \\(B\\) of mass \\(3\\) kg move in the same direction along a straight line on a smooth horizontal surface. \\(A\\) is behind \\(B\\). Before they collide \\(A\\) has speed \\(5\\) m s\\(^{-1}\\) and \\(B\\) has speed \\(1\\) m s\\(^{-1}\\). After the collision \\(A\\) has speed \\(1\\) m s\\(^{-1}\\) in the same direction.",
+"parts": [
+[
+"Write down the total momentum before the collision, stating the positive direction.",
+2,
+"Taking the direction of motion as positive: \\(2(5)+3(1)\\) <b>(M1)</b> \\(=13\\) kg m s\\(^{-1}\\) <b>(A1)</b>."
+],
+[
+"Find the speed of \\(B\\) after the collision.",
+3,
+"Conservation of momentum: \\(13=2(1)+3v\\) <b>(M1 A1)</b>, so \\(v=\\dfrac{11}{3}=3.67\\) m s\\(^{-1}\\) <b>(A1)</b>. \\(B\\) is now ahead and faster, so there is no second collision."
+],
+[
+"Find the total kinetic energy lost in the collision.",
+3,
+"Before: \\(\\tfrac12(2)(25)+\\tfrac12(3)(1)=26.5\\) J <b>(M1)</b>. After: \\(\\tfrac12(2)(1)+\\tfrac12(3)\\left(\\tfrac{11}{3}\\right)^2=21.17\\) J <b>(A1)</b>. Loss \\(=\\dfrac{16}{3}=5.33\\) J <b>(A1)</b>."
+]
+]
+},
+{
+"ch": "mo",
+"title": "Particles that stick",
+"q": "A particle \\(P\\) of mass \\(0.8\\) kg moves to the right at \\(6\\) m s\\(^{-1}\\) along a smooth horizontal surface. A particle \\(Q\\) of mass \\(0.4\\) kg moves towards it, to the left, at \\(3\\) m s\\(^{-1}\\). The particles collide and coalesce.",
+"parts": [
+[
+"Find the speed of the combined particle after the collision, and state its direction.",
+3,
+"Take right as positive: \\(0.8(6)+0.4(-3)=1.2v\\) <b>(M1 A1)</b>. \\(v=\\dfrac{3.6}{1.2}=3\\) m s\\(^{-1}\\) to the right <b>(A1)</b>."
+],
+[
+"The combined particle now moves onto a rough surface where it decelerates uniformly at \\(1.5\\) m s\\(^{-2}\\). Find the distance it travels before it comes to rest, and the time taken.",
+3,
+"\\(0=3^2-2(1.5)s\\) <b>(M1)</b>, so \\(s=3\\) m <b>(A1)</b>. \\(0=3-1.5t\\) gives \\(t=2\\) s <b>(B1)</b>."
+],
+[
+"Show that the kinetic energy lost in the collision is \\(10.8\\) J.",
+3,
+"Before: \\(\\tfrac12(0.8)(36)+\\tfrac12(0.4)(9)=14.4+1.8=16.2\\) J <b>(M1)</b>. After: \\(\\tfrac12(1.2)(9)=5.4\\) J <b>(A1)</b>. Loss \\(=16.2-5.4=10.8\\) J <b>(A1)</b>."
+],
+[
+"Instead \\(Q\\) moves towards \\(P\\) at \\(u\\) m s\\(^{-1}\\), and the combined particle is brought to rest by the collision. Find \\(u\\).",
+3,
+"Total momentum after \\(=0\\), so \\(0.8(6)+0.4(-u)=0\\) <b>(M1 A1)</b>, giving \\(u=12\\) <b>(A1)</b>."
+]
+]
+},
+{
+"ch": "mo",
+"title": "An unknown mass",
+"q": "A particle \\(A\\) of mass \\(3\\) kg moving at \\(4\\) m s\\(^{-1}\\) collides with a stationary particle \\(B\\) of mass \\(m\\) kg on a smooth horizontal surface. After the collision \\(A\\) moves back along its original path at \\(1\\) m s\\(^{-1}\\) and \\(B\\) moves forwards at \\(2\\) m s\\(^{-1}\\).",
+"parts": [
+[
+"Find \\(m\\).",
+3,
+"Take the original direction of \\(A\\) as positive: \\(3(4)=3(-1)+2m\\) <b>(M1 A1)</b>. \\(15=2m\\), so \\(m=7.5\\) <b>(A1)</b>."
+],
+[
+"Find the kinetic energy lost in the collision.",
+3,
+"Before: \\(\\tfrac12(3)(16)=24\\) J. After: \\(\\tfrac12(3)(1)+\\tfrac12(7.5)(4)=1.5+15=16.5\\) J <b>(M1 A1)</b>. Loss \\(=7.5\\) J <b>(A1)</b>."
+],
+[
+"In a different collision between the same two particles, with \\(A\\) at \\(4\\) m s\\(^{-1}\\) and \\(B\\) at rest, \\(A\\) is brought to rest. Find the speed of \\(B\\).",
+2,
+"\\(3(4)=0+7.5v\\) <b>(M1)</b>, so \\(v=1.6\\) m s\\(^{-1}\\) <b>(A1)</b>."
+]
+]
+},
+{
+"ch": "mo",
+"title": "The recoil of a rifle",
+"q": "A rifle of mass \\(3.2\\) kg is held loosely and fired horizontally. It discharges a bullet of mass \\(0.02\\) kg which leaves the barrel at \\(400\\) m s\\(^{-1}\\).",
+"parts": [
+[
+"Find the speed at which the rifle begins to move backwards, assuming nothing else exerts a horizontal force on it.",
+3,
+"Total momentum before \\(=0\\). Taking the bullet's direction as positive: \\(0.02(400)+3.2V=0\\) <b>(M1 A1)</b>. \\(V=-2.5\\): speed \\(2.5\\) m s\\(^{-1}\\) backwards <b>(A1)</b>."
+],
+[
+"The rifle is brought to rest by a shoulder pad after moving \\(0.04\\) m, with constant deceleration. Find the deceleration.",
+3,
+"\\(0=2.5^2-2a(0.04)\\) <b>(M1 A1)</b>, so \\(a=\\dfrac{6.25}{0.08}=78.1\\) m s\\(^{-2}\\) <b>(A1)</b>."
+],
+[
+"Find the total kinetic energy of the bullet and rifle just after firing, and state where this energy came from.",
+3,
+"\\(\\tfrac12(0.02)(400)^2+\\tfrac12(3.2)(2.5)^2=1600+10\\) <b>(M1)</b> \\(=1610\\) J <b>(A1)</b>. The system started at rest, so it came from the chemical energy stored in the charge (not from the momentum) <b>(B1)</b>."
+]
+]
+},
+{
+"ch": "mo",
+"title": "A chain of collisions",
+"q": "Three particles \\(A\\), \\(B\\) and \\(C\\), of masses \\(2\\) kg, \\(1\\) kg and \\(3\\) kg, lie in that order on a straight line on a smooth horizontal surface, with \\(B\\) and \\(C\\) at rest. \\(A\\) is projected towards \\(B\\) at \\(6\\) m s\\(^{-1}\\). \\(A\\) and \\(B\\) collide and coalesce. The combined particle then collides with \\(C\\) and they all coalesce.",
+"parts": [
+[
+"Find the speed of \\(A\\) and \\(B\\) just after their collision.",
+3,
+"\\(2(6)=3v\\) <b>(M1 A1)</b>, so \\(v=4\\) m s\\(^{-1}\\) <b>(A1)</b>."
+],
+[
+"Find the speed of the three particles together after the second collision.",
+3,
+"\\(3(4)=6v\\) <b>(M1 A1)</b>, \\(v=2\\) m s\\(^{-1}\\) <b>(A1)</b>. This agrees with the one-step calculation \\(2(6)=6v\\)."
+],
+[
+"Find the total kinetic energy lost in the two collisions.",
+3,
+"Initial \\(\\tfrac12(2)(36)=36\\) J. Final \\(\\tfrac12(6)(4)=12\\) J <b>(M1 A1)</b>. Loss \\(=24\\) J <b>(A1)</b>."
+],
+[
+"The combined body of mass \\(6\\) kg now moves onto a rough surface where it decelerates uniformly at \\(1.6\\) m s\\(^{-2}\\). Find how far it moves before stopping.",
+3,
+"\\(0=2^2-2(1.6)s\\) <b>(M1 A1)</b>, so \\(s=1.25\\) m <b>(A1)</b>."
+]
+]
 }
 ]
