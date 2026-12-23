@@ -363,5 +363,135 @@
 "\\(0=2^2-2(1.6)s\\) <b>(M1 A1)</b>, so \\(s=1.25\\) m <b>(A1)</b>."
 ]
 ]
+},
+{
+"ch": "nl",
+"title": "A crate on a rope",
+"q": "A crate of mass \\(5\\) kg rests on rough horizontal ground. The coefficient of friction between the crate and the ground is \\(0.3\\). A rope attached to the crate is pulled with a force of \\(20\\) N at \\(30^\\circ\\) above the horizontal, and the crate begins to move.",
+"parts": [
+[
+"Find the normal reaction of the ground on the crate.",
+3,
+"Resolving vertically: \\(R+20\\sin30^\\circ=5\\times10\\) <b>(M1 A1)</b>, so \\(R=40\\) N <b>(A1)</b>."
+],
+[
+"Find the acceleration of the crate.",
+3,
+"\\(F=0.3\\times40=12\\) N <b>(B1)</b>. Horizontally: \\(20\\cos30^\\circ-12=5a\\) <b>(M1)</b>, so \\(a=1.06\\) m s\\(^{-2}\\) <b>(A1)</b>."
+],
+[
+"Find the speed of the crate and the distance it has travelled after \\(4\\) s.",
+2,
+"\\(v=1.0641\\times4=4.26\\) m s\\(^{-1}\\) <b>(B1)</b>; \\(s=\\tfrac12(1.0641)(16)=8.51\\) m <b>(B1)</b>."
+],
+[
+"After \\(4\\) s the rope is released. Find the further distance the crate slides before stopping.",
+3,
+"Now only friction acts, with \\(R=50\\): \\(0.3\\times50=5a\\), so deceleration \\(=3\\) m s\\(^{-2}\\) <b>(M1 A1)</b>. \\(0=4.2564^2-2(3)s\\), so \\(s=3.02\\) m <b>(A1)</b>. (The acceleration has changed: \\(R\\) is larger once the rope no longer pulls upwards.)"
+]
+]
+},
+{
+"ch": "nl",
+"title": "Up and down a slope",
+"q": "A particle of mass \\(0.5\\) kg is projected up a line of greatest slope of a rough plane at \\(8\\) m s\\(^{-1}\\) from a point \\(O\\). The plane is inclined at angle \\(\\alpha\\) to the horizontal, where \\(\\sin\\alpha=\\tfrac35\\), and the coefficient of friction is \\(0.25\\).",
+"parts": [
+[
+"Show that the deceleration of the particle while it moves up the plane is \\(8\\) m s\\(^{-2}\\).",
+3,
+"\\(R=0.5\\times10\\times\\tfrac45=4\\) N <b>(B1)</b>, so \\(F=0.25\\times4=1\\) N. Along the slope: \\(0.5\\times10\\times\\tfrac35+1=0.5a\\) <b>(M1)</b>, \\(4=0.5a\\), \\(a=8\\) <b>(A1)</b>."
+],
+[
+"Find the distance the particle travels up the plane before it comes to rest.",
+2,
+"\\(0=8^2-2(8)s\\) <b>(M1)</b>, so \\(s=4\\) m <b>(A1)</b>."
+],
+[
+"Show that the particle then slides back down the plane, and find its acceleration down the plane.",
+3,
+"Component of weight down the slope \\(=3\\) N exceeds the maximum friction \\(1\\) N <b>(B1)</b>. \\(3-1=0.5a\\) <b>(M1)</b>, so \\(a=4\\) m s\\(^{-2}\\) <b>(A1)</b>. (Friction now acts up the slope.)"
+],
+[
+"Find the speed of the particle when it returns to \\(O\\).",
+3,
+"\\(v^2=0+2(4)(4)=32\\) <b>(M1 A1)</b>, so \\(v=5.66\\) m s\\(^{-1}\\) <b>(A1)</b>."
+]
+]
+},
+{
+"ch": "nl",
+"title": "A particle on a table and a particle hanging",
+"q": "A particle \\(P\\) of mass \\(4\\) kg rests on a rough horizontal table. The coefficient of friction between \\(P\\) and the table is \\(0.25\\). \\(P\\) is attached to a particle \\(Q\\) of mass \\(2\\) kg by a light inextensible string that passes over a smooth pulley at the edge of the table. \\(Q\\) hangs freely at a height of \\(1.2\\) m above the floor. The system is released from rest with the string taut.",
+"parts": [
+[
+"Find the acceleration of the particles and the tension in the string while \\(Q\\) is moving down.",
+5,
+"\\(P\\): \\(T-0.25(40)=4a\\) <b>(M1 A1)</b>. \\(Q\\): \\(20-T=2a\\) <b>(M1 A1)</b>. Adding: \\(10=6a\\), so \\(a=\\tfrac53=1.67\\) m s\\(^{-2}\\), and \\(T=\\tfrac{50}{3}=16.7\\) N <b>(A1)</b>."
+],
+[
+"Find the speed with which \\(Q\\) reaches the floor.",
+2,
+"\\(v^2=2\\times\\tfrac53\\times1.2=4\\) <b>(M1)</b>, so \\(v=2\\) m s\\(^{-1}\\) <b>(A1)</b>."
+],
+[
+"\\(Q\\) does not rebound. Find the further distance \\(P\\) moves before it comes to rest, assuming it does not reach the pulley.",
+3,
+"The string goes slack, so only friction acts on \\(P\\): deceleration \\(=0.25\\times10=2.5\\) m s\\(^{-2}\\) <b>(M1 A1)</b>. \\(0=4-2(2.5)s\\), so \\(s=0.8\\) m <b>(A1)</b>."
+],
+[
+"Find the total time from the release of the system until \\(P\\) comes to rest.",
+2,
+"Stage 1: \\(2\\div\\tfrac53=1.2\\) s. Stage 2: \\(2\\div2.5=0.8\\) s <b>(M1)</b>. Total \\(2.0\\) s <b>(A1)</b>."
+]
+]
+},
+{
+"ch": "nl",
+"title": "A car and a trailer",
+"q": "A car of mass \\(1000\\) kg pulls a trailer of mass \\(500\\) kg along a straight horizontal road. The car and trailer are connected by a light rigid tow-bar. The resistances to motion are constant, \\(400\\) N on the car and \\(200\\) N on the trailer. The car and trailer are accelerating at \\(0.8\\) m s\\(^{-2}\\).",
+"parts": [
+[
+"Find the driving force of the car.",
+3,
+"Whole system: \\(D-600=1500(0.8)\\) <b>(M1 A1)</b>, so \\(D=1800\\) N <b>(A1)</b>."
+],
+[
+"Find the force in the tow-bar.",
+3,
+"Trailer: \\(T-200=500(0.8)\\) <b>(M1 A1)</b>, so \\(T=600\\) N <b>(A1)</b>."
+],
+[
+"The driving force is removed. Show that the force in the tow-bar is then zero.",
+3,
+"Whole system: \\(-600=1500a\\), so \\(a=-0.4\\) <b>(M1 A1)</b>. Trailer: \\(T-200=500(-0.4)\\), so \\(T=0\\) <b>(A1)</b>."
+]
+]
+},
+{
+"ch": "nl",
+"title": "A lift journey",
+"q": "A lift of mass \\(400\\) kg carries a passenger of mass \\(60\\) kg. The lift starts from rest and moves upwards with constant acceleration \\(1.5\\) m s\\(^{-2}\\) for \\(4\\) s. It then moves at constant speed for \\(5\\) s, and finally decelerates uniformly to rest in \\(3\\) s.",
+"parts": [
+[
+"Find the tension in the lift cable during the first \\(4\\) s.",
+2,
+"System: \\(T-4600=460(1.5)\\) <b>(M1)</b>, so \\(T=5290\\) N <b>(A1)</b>."
+],
+[
+"Find the force exerted by the floor of the lift on the passenger during the first \\(4\\) s.",
+2,
+"Passenger: \\(R-600=60(1.5)\\) <b>(M1)</b>, so \\(R=690\\) N <b>(A1)</b>."
+],
+[
+"Find the total height risen by the lift.",
+3,
+"Speed after \\(4\\) s \\(=6\\) m s\\(^{-1}\\) <b>(B1)</b>. Distances: \\(\\tfrac12(1.5)(16)=12\\), \\(6\\times5=30\\), \\(\\tfrac12(6)(3)=9\\) <b>(M1)</b>. Total \\(51\\) m <b>(A1)</b>."
+],
+[
+"Find the force exerted by the floor on the passenger while the lift is decelerating.",
+3,
+"Deceleration \\(=6\\div3=2\\) m s\\(^{-2}\\) <b>(B1)</b>. \\(600-R=60(2)\\) <b>(M1)</b>, so \\(R=480\\) N <b>(A1)</b>."
+]
+]
 }
 ]

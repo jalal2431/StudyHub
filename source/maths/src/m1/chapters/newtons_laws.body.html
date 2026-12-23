@@ -1,0 +1,239 @@
+<section class="csec" id="intro">
+<h2>Before you start</h2>
+<p>Kinematics (Chapter 2) described motion without asking why. This chapter supplies the why: <b>the resultant force on a body gives it an acceleration</b>, and that acceleration then feeds straight into the constant-acceleration equations you already know. Almost every question in this chapter follows one routine: <b>draw the forces, resolve, write \(F=ma\) for each body, solve for \(a\) (and perhaps a tension), then use that \(a\) for the motion</b>. Marks are lost at two seams: turning the diagram into equations (the normal reaction, the signs, the direction of friction) and moving from one stage of the motion to the next (the acceleration usually changes).</p>
+<div class="note"><b>What the syllabus asks for.</b> Apply Newton's laws of motion to the linear motion of a particle of constant mass under constant forces, which may include friction, tension in an inextensible string and thrust in a rod (4.4.1); use \(W=mg\) (4.4.2); solve problems on a particle moving vertically or on an inclined plane with constant acceleration, including a rough plane (4.4.3); and solve problems on connected particles, such as a light inextensible string over a smooth pulley or a car towing a trailer (4.4.4). Friction (\(F\le\mu R\), limiting equilibrium) and Newton's third law belong to Chapter 1 and are used here. <b>Not in this paper:</b> air resistance unless the question states it, variable mass, vector notation. Check the exact wording against the current syllabus on Cambridge's website.</div>
+<p><b>Modelling words.</b> <i>Particle</i>: the body has mass but no size, so rotation is ignored. <i>Light</i> string or rod: it has no mass, so the tension is the same all along it. <i>Inextensible</i> string: the connected particles have the same speed and the same size of acceleration. <i>Smooth</i> pulley: the tension is the same on both sides. <i>Smooth</i> surface: no friction. <i>Rough</i>: friction acts, with \(F\le\mu R\).</p>
+<p><b>Conventions.</b> Take \(g=10\ \text{m s}^{-2}\). Give non-exact answers to 3 significant figures, and angles to 1 decimal place. The formula list gives only the constant-acceleration equations, so learn \(F=ma\), \(W=mg\) and \(F\le\mu R\). Keep exact values (such as \(\tan\alpha=\tfrac43\)) until the end: early rounding of an angle is a documented source of lost accuracy marks.</p>
+<p class="trap"><b>The routine.</b> (1) Sketch and mark every force. (2) Choose a positive direction for each body. (3) Resolve perpendicular to the motion to find \(R\), then along the motion for \(F=ma\). (4) For connected bodies, write one equation <b>per body</b>. (5) Use the acceleration in the equations of motion.</p>
+</section>
+
+<section class="csec" id="fma">
+<h2>4.4.1 Newton's laws and \(F=ma\)</h2>
+<p><b>First law.</b> A body stays at rest or moves with constant velocity unless a resultant force acts. Forces that balance produce <i>no change in velocity</i>: they do <b>not</b> mean the body is at rest. <b>Second law.</b> The resultant force on a body of mass \(m\) equals \(ma\):</p>
+<p style="text-align:center">\(F_{\text{net}}=ma\)</p>
+<p>\(F_{\text{net}}\) is the <b>resultant</b>: the sum of all the forces along the line of motion, each with its sign. <b>Third law.</b> If body A exerts a force on body B, then B exerts an equal and opposite force on A. The two forces act on <b>different bodies</b>, so they never cancel in the equations of one body. (The weight of a book and the reaction of the table on it are <b>not</b> a third-law pair; they act on the same body.)</p>
+<div class="ex"><div class="exh">Example 1: a driving force and a resistance</div>
+<p>A \(2.5\) kg trolley on a horizontal surface is pulled by a force of \(12\) N against a resistance of \(4\) N. The resultant force is \(12-4=8\) N, so \(a=\dfrac{8}{2.5}=3.2\ \text{m s}^{-2}\). From rest, after \(3\) s: \(v=3.2\times3=9.6\ \text{m s}^{-1}\) and \(s=\tfrac12(3.2)(9)=14.4\) m. Newton's law gave the acceleration; the constant-acceleration equations gave the motion.</p></div>
+<div class="lab" data-tool="fma"><h3>Force, mass and acceleration</h3>
+<p class="sub">Set a mass, a driving force and a resistance. The velocity-time graph has gradient \(F_{net}/m\). Make the two forces equal and see that the graph is flat, not zero.</p>
+<div class="ctl"><label for="fm-m">mass</label><input id="fm-m" type="range" min="0.5" max="10" step="0.5" value="2.5"><output id="fm-mo"></output></div>
+<div class="ctl"><label for="fm-F">driving force</label><input id="fm-F" type="range" min="0" max="40" step="1" value="12"><output id="fm-Fo"></output></div>
+<div class="ctl"><label for="fm-R">resistance</label><input id="fm-R" type="range" min="0" max="20" step="1" value="4"><output id="fm-Ro"></output></div>
+<div class="ctl"><label for="fm-t">time from rest</label><input id="fm-t" type="range" min="0" max="10" step="1" value="3"><output id="fm-to"></output></div>
+<svg id="fm-svg" viewBox="0 0 440 250" role="img" aria-label="A trolley with its driving force and resistance, and the velocity-time graph"></svg>
+<div id="fm-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="weight">
+<h2>4.4.2 Weight, normal reaction and lifts</h2>
+<p><b>Weight</b> is the force of gravity on a body: \(W=mg\), acting vertically downwards, with \(g=10\ \text{m s}^{-2}\). Mass (kg) is how much matter; weight (N) is a force. A body on a surface also feels a <b>normal reaction</b> \(R\), perpendicular to the surface. \(R\) is <b>whatever the surface must provide</b>; it equals the weight only when nothing else pushes or pulls vertically and the body is not accelerating vertically.</p>
+<h3>Vertical motion: lifts</h3>
+<p>Take <b>up</b> as positive. For a passenger of mass \(m\) in a lift with upward acceleration \(a\): \(R-mg=ma\), so</p>
+<p style="text-align:center">\(R=m(g+a)\)</p>
+<p>When \(a>0\) (accelerating upwards) the floor pushes harder than the weight. When \(a&lt;0\) (accelerating downwards) it pushes less; in free fall \(a=-10\) and \(R=0\). Notice that the sign of the <b>acceleration</b> matters, not the direction of motion: a lift moving <b>up</b> and <b>slowing down</b> has \(a&lt;0\).</p>
+<div class="ex"><div class="exh">Example 2: apparent weight</div>
+<p>A \(60\) kg passenger stands in a lift. Accelerating up at \(2\ \text{m s}^{-2}\): \(R=60(10+2)=720\) N. Accelerating down at \(2\): \(R=60(10-2)=480\) N. Constant velocity: \(R=600\) N. In free fall (\(a=-10\)): \(R=0\). To find the <b>cable tension</b> for a \(400\) kg lift with the \(60\) kg passenger accelerating up at \(1.5\): treat lift and passenger together, \(T-4600=460(1.5)\), so \(T=5290\) N. The lift's mass does not appear in the passenger's own equation.</p></div>
+<div class="lab" data-tool="lift"><h3>Lift and apparent weight</h3>
+<p class="sub">Choose a passenger and the lift's acceleration. Tick the box first to predict whether the floor force is more than, equal to or less than the weight.</p>
+<div class="ctl"><label for="lf-m">mass of passenger</label><input id="lf-m" type="range" min="20" max="100" step="5" value="60"><output id="lf-mo"></output></div>
+<div class="ctl"><label for="lf-a">acceleration of the lift</label><input id="lf-a" type="range" min="-10" max="10" step="1" value="2"><output id="lf-ao"></output></div>
+<div class="row"><label><input type="checkbox" id="lf-hide"> hide the answer (predict first)</label></div>
+<svg id="lf-svg" viewBox="0 0 440 250" role="img" aria-label="A passenger in a lift with the floor force and the weight shown as arrows"></svg>
+<div id="lf-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="rough">
+<h2>Rough surfaces and angled pulls</h2>
+<p>Friction (Chapter 1) opposes the motion or the tendency to slide, and obeys \(F\le\mu R\). Two facts decide which formula to use:</p>
+<ul>
+<li><b>Sliding:</b> friction is at its maximum, \(F=\mu R\), acting <b>against the motion</b>.</li>
+<li><b>At rest (or about to move):</b> friction is only as large as it needs to be, up to \(\mu R\). If the body is not accelerating, use equilibrium, not \(F=\mu R\); the value \(\mu R\) is used only when it is sliding or <b>about to slip</b> (limiting equilibrium).</li>
+</ul>
+<h3>A pull at an angle</h3>
+<p>When the pulling force is inclined above the horizontal, its vertical component helps support the weight, so \(R\) is <b>smaller</b> than \(mg\). If it is a push inclined below the horizontal, \(R\) is larger. Always find \(R\) by <b>resolving vertically first</b>.</p>
+<div class="ex"><div class="exh">Example 3: a crate on a rope</div>
+<p>A \(5\) kg crate on rough ground (\(\mu=0.3\)) is pulled by a rope with force \(20\) N at \(30^\circ\) above the horizontal. Vertically: \(R+20\sin30^\circ=50\), so \(R=40\) N, and the maximum friction is \(0.3\times40=12\) N. Horizontally: \(20\cos30^\circ-12=5a\), so \(a=\dfrac{17.32-12}{5}=1.06\ \text{m s}^{-2}\). Had we wrongly used \(R=50\), friction would be \(15\) N and \(a=0.464\).</p></div>
+<div class="lab" data-tool="angled"><h3>Pulling at an angle</h3>
+<p class="sub">Change the angle and force. The normal reaction changes with the angle, so the friction changes with it.</p>
+<div class="ctl"><label for="an-m">mass</label><input id="an-m" type="range" min="1" max="10" step="0.5" value="5"><output id="an-mo"></output></div>
+<div class="ctl"><label for="an-P">pulling force</label><input id="an-P" type="range" min="0" max="60" step="1" value="20"><output id="an-Po"></output></div>
+<div class="ctl"><label for="an-th">angle above horizontal</label><input id="an-th" type="range" min="0" max="60" step="5" value="30"><output id="an-tho"></output></div>
+<div class="ctl"><label for="an-mu">coefficient of friction</label><input id="an-mu" type="range" min="0" max="0.8" step="0.05" value="0.3"><output id="an-muo"></output></div>
+<svg id="an-svg" viewBox="0 0 440 200" role="img" aria-label="A crate pulled at an angle with weight, normal reaction and friction arrows"></svg>
+<div id="an-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="slopes">
+<h2>4.4.3 Inclined planes</h2>
+<p>On a plane inclined at angle \(\theta\) to the horizontal, resolve <b>along</b> the slope and <b>perpendicular</b> to it. The weight \(mg\) has components</p>
+<p style="text-align:center">\(mg\sin\theta\) <b>down</b> the slope, \(\quad mg\cos\theta\) <b>into</b> the slope.</p>
+<p>So \(R=mg\cos\theta\) (when nothing else pushes perpendicular to the slope), and friction \(F\le\mu mg\cos\theta\). Do not write \(R=mg\). Check small angles: on a nearly flat slope \(\sin\theta\) is small (little pull down the slope) and \(\cos\theta\) is near 1.</p>
+<ul>
+<li><b>Smooth slope:</b> \(a=g\sin\theta\) down the slope, independent of mass.</li>
+<li><b>Rough slope, sliding down:</b> \(mg\sin\theta-\mu mg\cos\theta=ma\), so \(a=g(\sin\theta-\mu\cos\theta)\).</li>
+<li><b>Rough slope, moving up:</b> friction acts <b>down</b> the slope: \(a=-g(\sin\theta+\mu\cos\theta)\) (a deceleration).</li>
+<li><b>At rest:</b> it slides only if \(\tan\theta>\mu\). If \(\tan\theta\le\mu\) it stays, and friction is \(mg\sin\theta\), not \(\mu R\).</li>
+</ul>
+<div class="ex"><div class="exh">Example 4: a smooth slope</div>
+<p>On a smooth plane with \(\sin\theta=\tfrac35\): \(mg\sin\theta=ma\), so \(a=10\times\tfrac35=6\ \text{m s}^{-2}\) down the slope.</p></div>
+<div class="ex"><div class="exh">Example 5: up and back on a rough slope</div>
+<p>A \(4\) kg block is projected up a \(30^\circ\) plane at \(6\ \text{m s}^{-1}\), with \(\mu=0.4\). Going up, friction acts down the slope: \(a=-10(\sin30^\circ+0.4\cos30^\circ)=-8.46\ \text{m s}^{-2}\). It stops after \(6\div8.464=0.709\) s having gone \(\dfrac{36}{2(8.464)}=2.13\) m. Since \(\tan30^\circ=0.577>0.4\), it slides back, and now friction acts <b>up</b> the slope: \(a=10(\sin30^\circ-0.4\cos30^\circ)=1.54\ \text{m s}^{-2}\) down. <b>Two stages, two accelerations.</b></p></div>
+<div class="ex"><div class="exh">Example 6: does it slip?</div>
+<p>A \(4\) kg block on a \(30^\circ\) slope with \(\mu=0.7\). \(\tan30^\circ=0.577&lt;0.7\), so it does not slide. Friction balances the weight component: \(F=4\times10\times\sin30^\circ=20\) N, which is less than the maximum \(\mu R=0.7\times34.64=24.2\) N. The friction in use is <b>20 N</b>, not 24.2 N.</p></div>
+<div class="lab" data-tool="regime"><h3>Which friction regime?</h3>
+<p class="sub">Choose a slope and a coefficient, and optionally an applied force up the slope. The bars compare the friction needed with the greatest friction available.</p>
+<div class="ctl"><label for="rg-m">mass</label><input id="rg-m" type="range" min="1" max="10" step="0.5" value="4"><output id="rg-mo"></output></div>
+<div class="ctl"><label for="rg-th">slope angle</label><input id="rg-th" type="range" min="5" max="60" step="5" value="30"><output id="rg-tho"></output></div>
+<div class="ctl"><label for="rg-mu">coefficient of friction</label><input id="rg-mu" type="range" min="0" max="1" step="0.05" value="0.7"><output id="rg-muo"></output></div>
+<div class="ctl"><label for="rg-P">applied force up the slope</label><input id="rg-P" type="range" min="0" max="60" step="1" value="0"><output id="rg-Po"></output></div>
+<svg id="rg-svg" viewBox="0 0 440 175" role="img" aria-label="Bars comparing the friction needed with the greatest friction available"></svg>
+<div id="rg-out" class="outs" aria-live="polite"></div></div>
+<div class="lab" data-tool="launch"><h3>Up the slope, then back</h3>
+<p class="sub">A particle is projected up a rough slope. See the velocity-time graph change gradient at the top, and watch it stay at rest if the slope is not steep enough.</p>
+<div class="ctl"><label for="sl-u">launch speed</label><input id="sl-u" type="range" min="1" max="15" step="1" value="6"><output id="sl-uo"></output></div>
+<div class="ctl"><label for="sl-th">slope angle</label><input id="sl-th" type="range" min="10" max="60" step="5" value="30"><output id="sl-tho"></output></div>
+<div class="ctl"><label for="sl-mu">coefficient of friction</label><input id="sl-mu" type="range" min="0" max="1" step="0.05" value="0.4"><output id="sl-muo"></output></div>
+<svg id="sl-svg" viewBox="0 0 440 225" role="img" aria-label="Velocity-time graph of a particle projected up a rough slope and sliding back"></svg>
+<div id="sl-out" class="outs" aria-live="polite"></div></div>
+<div class="ex"><div class="exh">Example 7: finding the coefficient of friction</div>
+<p>A \(4\) kg block accelerates down a rough \(30^\circ\) slope at \(1.2\ \text{m s}^{-2}\). \(40\sin30^\circ-\mu(40\cos30^\circ)=4(1.2)\), so \(20-34.64\mu=4.8\) and \(\mu=0.439\).</p></div>
+</section>
+
+<section class="csec" id="connected">
+<h2>4.4.4 Connected particles</h2>
+<p>Two particles joined by a light inextensible string have the <b>same acceleration</b> (in size) and the string has the <b>same tension throughout</b> (light string, smooth pulley). Write <b>one equation for each particle</b>, with the same \(T\) and the same \(a\), then solve the two together. You may also write an equation for the whole system, in which the tension is internal and cancels, but never put the tension into that equation.</p>
+<h3>Over a pulley</h3>
+<div class="ex"><div class="exh">Example 8: a table and a hanging particle</div>
+<p>A \(3\) kg particle on a rough table (\(\mu=0.2\)) is joined by a string over a smooth pulley to a \(2\) kg particle hanging freely. Table particle: \(T-0.2(30)=3a\). Hanging: \(20-T=2a\). Adding: \(14=5a\), so \(a=2.8\ \text{m s}^{-2}\), and \(T=20-2(2.8)=14.4\) N. The tension is <b>not</b> \(20\) N: the hanging particle is accelerating, so \(T&lt;mg\).</p></div>
+<div class="ex"><div class="exh">Example 9: two particles hanging</div>
+<p>Particles of \(5\) kg and \(3\) kg hang over a smooth pulley. Heavier: \(50-T=5a\). Lighter: \(T-30=3a\). Adding: \(20=8a\), \(a=2.5\), and \(T=30+3(2.5)=37.5\) N.</p></div>
+<div class="lab" data-tool="pulley"><h3>A table and a hanging particle</h3>
+<p class="sub">Change the masses and the roughness. The tool writes the two equations and solves them. If the hanging weight is too small to overcome friction, nothing moves.</p>
+<div class="ctl"><label for="pu-M">mass on the table</label><input id="pu-M" type="range" min="1" max="10" step="0.5" value="3"><output id="pu-Mo"></output></div>
+<div class="ctl"><label for="pu-m">hanging mass</label><input id="pu-m" type="range" min="0.5" max="10" step="0.5" value="2"><output id="pu-mo"></output></div>
+<div class="ctl"><label for="pu-mu">coefficient of friction</label><input id="pu-mu" type="range" min="0" max="0.8" step="0.05" value="0.2"><output id="pu-muo"></output></div>
+<svg id="pu-svg" viewBox="0 0 440 180" role="img" aria-label="A particle on a table joined over a pulley to a hanging particle"></svg>
+<div id="pu-out" class="outs" aria-live="polite"></div></div>
+<div class="lab" data-tool="tension"><h3>What is the tension?</h3>
+<p class="sub">Two particles hang over a smooth pulley. Tick the box to predict first: is the tension greater than both weights, between them, or less than both?</p>
+<div class="ctl"><label for="tn-m1">left mass</label><input id="tn-m1" type="range" min="1" max="10" step="1" value="5"><output id="tn-m1o"></output></div>
+<div class="ctl"><label for="tn-m2">right mass</label><input id="tn-m2" type="range" min="1" max="10" step="1" value="3"><output id="tn-m2o"></output></div>
+<div class="row"><label><input type="checkbox" id="tn-hide" checked> hide the answer (predict first)</label></div>
+<svg id="tn-svg" viewBox="0 0 440 170" role="img" aria-label="Two particles hanging over a pulley"></svg>
+<div id="tn-out" class="outs" aria-live="polite"></div></div>
+<h3>On two slopes</h3>
+<div class="ex"><div class="exh">Example 10: two smooth slopes</div>
+<p>A \(6\) kg particle on a smooth \(30^\circ\) slope is joined over a smooth pulley at the top to a \(4\) kg particle on a smooth \(60^\circ\) slope. Weight components: \(6g\sin30^\circ=30\) N and \(4g\sin60^\circ=34.64\) N, so the \(4\) kg particle moves down. \(4\) kg: \(34.64-T=4a\). \(6\) kg: \(T-30=6a\). Adding: \(4.64=10a\), \(a=0.464\ \text{m s}^{-2}\), \(T=30+6(0.464)=32.8\) N.</p></div>
+<div class="lab" data-tool="twoslopes"><h3>Two particles on two slopes</h3>
+<p class="sub">Change the masses and angles. The heavier pull along its slope wins; the tool finds the acceleration and tension.</p>
+<div class="ctl"><label for="ts-m1">left mass</label><input id="ts-m1" type="range" min="1" max="10" step="0.5" value="6"><output id="ts-m1o"></output></div>
+<div class="ctl"><label for="ts-t1">left slope</label><input id="ts-t1" type="range" min="10" max="80" step="5" value="30"><output id="ts-t1o"></output></div>
+<div class="ctl"><label for="ts-m2">right mass</label><input id="ts-m2" type="range" min="1" max="10" step="0.5" value="4"><output id="ts-m2o"></output></div>
+<div class="ctl"><label for="ts-t2">right slope</label><input id="ts-t2" type="range" min="10" max="80" step="5" value="60"><output id="ts-t2o"></output></div>
+<svg id="ts-svg" viewBox="0 0 440 180" role="img" aria-label="Two particles on two slopes joined over a pulley"></svg>
+<div id="ts-out" class="outs" aria-live="polite"></div></div>
+<h3>Car and trailer</h3>
+<p>A car towing a trailer by a light tow-bar (or rope) is two bodies with the same acceleration. For the whole system the tow-bar force cancels; for the trailer alone it is the only forward force.</p>
+<div class="ex"><div class="exh">Example 11: finding the tow-bar force</div>
+<p>A \(1200\) kg car with driving force \(3200\) N and resistance \(300\) N tows a \(400\) kg trailer with resistance \(200\) N. System: \(3200-500=1600a\), so \(a=1.6875\). Trailer: \(T-200=400(1.6875)\), so \(T=875\) N. Check with the car: \(3200-300-T=1200(1.6875)=2025\), so \(T=875\). \(\checkmark\)</p></div>
+<div class="lab" data-tool="trailer"><h3>Car and trailer</h3>
+<p class="sub">Change the masses, driving force and resistances. The tool solves for the acceleration and checks the tow-bar force from both sides.</p>
+<div class="ctl"><label for="tr-Mc">mass of car</label><input id="tr-Mc" type="range" min="500" max="2000" step="100" value="1200"><output id="tr-Mco"></output></div>
+<div class="ctl"><label for="tr-Mt">mass of trailer</label><input id="tr-Mt" type="range" min="100" max="1000" step="100" value="400"><output id="tr-Mto"></output></div>
+<div class="ctl"><label for="tr-D">driving force</label><input id="tr-D" type="range" min="500" max="5000" step="100" value="3200"><output id="tr-Do"></output></div>
+<div class="ctl"><label for="tr-rc">resistance on car</label><input id="tr-rc" type="range" min="0" max="1000" step="50" value="300"><output id="tr-rco"></output></div>
+<div class="ctl"><label for="tr-rt">resistance on trailer</label><input id="tr-rt" type="range" min="0" max="600" step="50" value="200"><output id="tr-rto"></output></div>
+<svg id="tr-svg" viewBox="0 0 440 150" role="img" aria-label="A car pulling a trailer with driving force and resistances"></svg>
+<div id="tr-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="chaining">
+<h2>Chaining: when the acceleration changes</h2>
+<p>The longest questions have <b>two or more stages</b>, and the acceleration changes between them. The rule is to treat each stage on its own: new forces, new equation, then the final velocity of one stage becomes the initial velocity of the next. Typical changes of stage are:</p>
+<ul>
+<li>a string goes <b>slack</b> when a hanging particle lands (the tension drops to zero);</li>
+<li>a rope is <b>released</b> or a driving force is removed;</li>
+<li>a particle reaches the top of a slope and turns round (friction reverses);</li>
+<li>a particle moves from a rough onto a smooth section.</li>
+</ul>
+<div class="ex"><div class="exh">Example 12: the string goes slack</div>
+<p>A \(3\) kg particle on a table is joined to a \(2\) kg particle hanging \(0.8\) m above the floor. <b>Smooth table:</b> \(20=5a\), \(a=4\); \(v^2=2(4)(0.8)=6.4\), \(v=2.53\ \text{m s}^{-1}\) when the hanging particle lands. The table particle then has no force on it and moves on at \(2.53\ \text{m s}^{-1}\). <b>Rough table, \(\mu=0.2\):</b> \(a=2.8\), \(v^2=4.48\), \(v=2.12\). Then only friction acts: \(a=-\mu g=-2\), and it travels a further \(\dfrac{4.48}{4}=1.12\) m before stopping.</p></div>
+<div class="lab" data-tool="slack"><h3>The string goes slack</h3>
+<p class="sub">The hanging particle lands and the tension disappears. Compare a smooth and a rough table, and see the acceleration change on the speed-time graph.</p>
+<div class="ctl"><label for="sk-M">table mass</label><input id="sk-M" type="range" min="1" max="10" step="0.5" value="3"><output id="sk-Mo"></output></div>
+<div class="ctl"><label for="sk-m">hanging mass</label><input id="sk-m" type="range" min="0.5" max="10" step="0.5" value="2"><output id="sk-mo"></output></div>
+<div class="ctl"><label for="sk-mu">coefficient of friction</label><input id="sk-mu" type="range" min="0" max="0.8" step="0.05" value="0.2"><output id="sk-muo"></output></div>
+<div class="ctl"><label for="sk-h">height above the floor</label><input id="sk-h" type="range" min="0.2" max="3" step="0.1" value="0.8"><output id="sk-ho"></output></div>
+<svg id="sk-svg" viewBox="0 0 440 225" role="img" aria-label="Speed-time graph of the table particle before and after the string goes slack"></svg>
+<div id="sk-out" class="outs" aria-live="polite"></div></div>
+<h3>Which tool for the next stage?</h3>
+<p>Once Newton's law has given an acceleration for a stage, use the constant-acceleration equations for that stage. If the acceleration is not constant (a speed-dependent force), Newton's law alone is not enough; that does not occur on this paper unless stated. The energy methods of Chapter 5 give another route for some of these questions.</p>
+</section>
+
+<section class="csec" id="worked">
+<h2>Worked chain</h2>
+<p>One system examined in several parts, in the style of a long final question.</p>
+<div class="ex"><div class="exh">Original problem</div>
+<p>A particle \(P\) of mass \(4\) kg rests on a rough horizontal table; the coefficient of friction is \(0.25\). \(P\) is joined to a particle \(Q\) of mass \(2\) kg by a light inextensible string over a smooth pulley at the edge of the table. \(Q\) hangs \(1.2\) m above the floor. The system is released from rest.</p>
+<p><b>(a)</b> Find the acceleration and the tension. \(P\): \(T-0.25(40)=4a\). \(Q\): \(20-T=2a\). Adding: \(10=6a\), so \(a=\tfrac53=1.67\ \text{m s}^{-2}\), and \(T=20-2\times\tfrac53=\tfrac{50}{3}=16.7\) N.</p>
+<p><b>(b)</b> Find the speed of \(Q\) when it reaches the floor. \(v^2=2\times\tfrac53\times1.2=4\), so \(v=2\ \text{m s}^{-1}\).</p>
+<p><b>(c)</b> \(Q\) does not rebound. Find how much further \(P\) moves. The string goes slack, so only friction acts: \(a=-0.25\times10=-2.5\). \(0=4-2(2.5)s\), so \(s=0.8\) m.</p>
+<p><b>(d)</b> Find the total time until \(P\) stops. Stage 1: \(2\div\tfrac53=1.2\) s. Stage 2: \(2\div2.5=0.8\) s. Total \(2.0\) s.</p></div>
+</section>
+
+<section class="csec" id="traps">
+<h2>Exam traps</h2>
+<ul>
+<li><b>Wrong normal reaction.</b> \(R=mg\) only if nothing else acts vertically. With an inclined force, resolve vertically. On a slope \(R=mg\cos\theta\).</li>
+<li><b>Sine and cosine swapped.</b> Along the slope is \(mg\sin\theta\); into the slope is \(mg\cos\theta\). Test with a flat slope (\(\theta\to0\)): no pull along it.</li>
+<li><b>Friction in the wrong direction.</b> It opposes the motion (or the tendency to move). Moving up a slope, friction acts down it. A negative \(\mu\) means a direction slip.</li>
+<li><b>Using \(\mu R\) when the body is not slipping.</b> In equilibrium, friction is only what is needed to balance the other forces.</li>
+<li><b>Tension equals the weight.</b> Only if the hanging particle is not accelerating. Otherwise \(T&lt;mg\) when it moves down.</li>
+<li><b>Tension in a whole-system equation.</b> For connected bodies the tension is internal and cancels. Put it only in the equations of the separate bodies.</li>
+<li><b>Same acceleration, different signs.</b> Pick the direction of motion as positive for each body so that both equations use the same \(a\).</li>
+<li><b>Reusing the first acceleration.</b> When the string goes slack or the rope is released, the acceleration changes: start a new stage.</li>
+<li><b>Lift signs.</b> Up positive: \(R=m(g+a)\). A lift moving up but slowing down has \(a&lt;0\).</li>
+<li><b>Mass or weight.</b> Weight is \(mg\) in newtons; mass is in kilograms. Do not put the mass of the lift into the passenger's equation.</li>
+<li><b>Early rounding.</b> Keep exact trigonometric ratios (such as \(\tan\alpha=\tfrac43\)) until the final answer, and show the substitution in a "show that".</li>
+</ul>
+<div class="lab" data-tool="detective"><h3>Spot the mistake</h3>
+<p class="sub">Each solution has exactly one slip. Choose what went wrong, then see the corrected working.</p>
+<div id="dk-case" class="note"></div>
+<div id="dk-opts" class="optlist"></div>
+<div class="row"><button class="btn g" id="dk-next" type="button">Next case</button><span id="dk-score" class="tag" role="status"></span></div>
+<div id="dk-out" class="outs" aria-live="polite"></div></div>
+<div class="lab" data-tool="eqpick"><h3>Choose the equation</h3>
+<p class="sub">Four situations. Pick the correct equations of motion before you solve anything.</p>
+<div id="eq-case" class="note"></div>
+<div id="eq-opts" class="optlist"></div>
+<div class="row"><button class="btn g" id="eq-next" type="button">Next question</button><span id="eq-score" class="tag" role="status"></span></div>
+<div id="eq-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="practice">
+<h2>Practice</h2>
+<h3>Quick checks (multiple choice)</h3>
+<p class="sub">Choose an answer to see whether it is right. Your answers are counted for this chapter on the hub.</p>
+<div id="mcq"></div>
+<div id="mcq-score" class="note" role="status"></div>
+<h3>Structured questions</h3>
+<p class="sub">Original questions in the style of Paper 4. Draw the forces and write your own working first, then open each part. The M, A and B labels are this site's own convention, not an official mark scheme.</p>
+<div id="sqs"></div>
+</section>
+
+<section class="csec" id="cheat">
+<h2>Cheat sheet</h2>
+<div class="cheat">
+<ul>
+<li>\(F_{\text{net}}=ma\) (resultant along the line); weight \(W=mg\), \(g=10\), downwards; normal reaction \(R\) perpendicular to the surface; friction \(F\le\mu R\), \(F=\mu R\) only when sliding or limiting.</li>
+<li>Routine: forces on a diagram, a positive direction, resolve to find \(R\), write \(F=ma\) per body, solve, then use \(a\) in the suvat equations.</li>
+<li>Slope angle \(\theta\): along the slope \(mg\sin\theta\); into the slope \(mg\cos\theta\); \(R=mg\cos\theta\). Smooth: \(a=g\sin\theta\). Rough, down: \(a=g(\sin\theta-\mu\cos\theta)\); up: \(a=-g(\sin\theta+\mu\cos\theta)\). Slides at rest only if \(\tan\theta>\mu\).</li>
+<li>Angled pull \(P\) above horizontal: \(R=mg-P\sin\theta\), horizontal drive \(P\cos\theta\).</li>
+<li>Lift (up positive): \(R=m(g+a)\); cable tension: use the whole system.</li>
+<li>Connected particles: same \(a\), same \(T\) (light string, smooth pulley), one equation per body. Whole-system equations have no \(T\).</li>
+<li>Hanging particle moving down: \(T&lt;mg\). Table plus hanging: \(a=\dfrac{m_2g-\mu m_1g}{m_1+m_2}\).</li>
+<li>Multi-stage: the acceleration changes when a string goes slack, a force is removed, or friction reverses. Final velocity of one stage is initial velocity of the next.</li>
+<li>Keep exact ratios, 3 s.f., show substitutions, state the positive direction.</li>
+</ul></div>
+<div class="row"><span id="bmslot"></span></div>
+</section>

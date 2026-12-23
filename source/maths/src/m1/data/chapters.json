@@ -244,7 +244,7 @@
   "slug": "newtons_laws",
   "title": "Newton's laws of motion",
   "blurb": "F = ma for a particle: friction, tension, thrust, weight, inclined planes and connected particles.",
-  "built": false,
+  "built": true,
   "los": [
    "4.4.1 Apply Newton's laws to a particle of constant mass under constant forces",
    "4.4.2 Use the relationship between mass and weight",
@@ -252,9 +252,72 @@
    "4.4.4 Solve problems on connected particles"
   ],
   "page": "newtons_laws.html",
-  "secs": [],
-  "labs": [],
-  "lomap": []
+  "secs": [
+   [
+    "intro",
+    "Before you start"
+   ],
+   [
+    "fma",
+    "Newton's laws and F = ma (4.4.1)"
+   ],
+   [
+    "weight",
+    "Weight, reaction and lifts (4.4.2)"
+   ],
+   [
+    "rough",
+    "Rough surfaces and angled pulls"
+   ],
+   [
+    "slopes",
+    "Inclined planes (4.4.3)"
+   ],
+   [
+    "connected",
+    "Connected particles (4.4.4)"
+   ],
+   [
+    "chaining",
+    "When the acceleration changes"
+   ],
+   [
+    "worked",
+    "Worked chain"
+   ],
+   [
+    "traps",
+    "Exam traps"
+   ],
+   [
+    "practice",
+    "Practice"
+   ],
+   [
+    "cheat",
+    "Cheat sheet"
+   ]
+  ],
+  "labs": [
+   "fma",
+   "lift",
+   "angled",
+   "regime",
+   "launch",
+   "trailer",
+   "pulley",
+   "tension",
+   "twoslopes",
+   "slack",
+   "detective",
+   "eqpick"
+  ],
+  "lomap": [
+   "fma",
+   "weight",
+   "slopes",
+   "connected"
+  ]
  },
  {
   "code": "ew",

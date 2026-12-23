@@ -580,5 +580,199 @@
 "w": "The only horizontal forces are the equal and opposite forces between the particles, so the total momentum is unchanged. Energy may be lost, but that does not change the total momentum, and the total is zero only if the two momenta cancel.",
 "t": "4.3"
 }
+],
+"nl": [
+{
+"stem": "What is the weight of a particle of mass \\(4\\) kg? (Use \\(g=10\\).)",
+"o": [
+"\\(40\\) N",
+"\\(4\\) N",
+"\\(0.4\\) N",
+"\\(39.2\\) N"
+],
+"a": 0,
+"w": "\\(W=mg=4\\times10=40\\) N. Weight is a force, in newtons; mass is in kilograms. This paper uses \\(g=10\\), not \\(9.8\\).",
+"t": "4.4"
+},
+{
+"stem": "A \\(3\\) kg particle on a horizontal surface is pulled by a horizontal force of \\(12\\) N against a resistance of \\(4\\) N. What is its acceleration?",
+"o": [
+"\\(4\\) m s\\(^{-2}\\)",
+"\\(5.33\\) m s\\(^{-2}\\)",
+"\\(1.33\\) m s\\(^{-2}\\)",
+"\\(2.67\\) m s\\(^{-2}\\)"
+],
+"a": 3,
+"w": "Net force \\(=12-4=8\\) N, so \\(a=\\dfrac{8}{3}=2.67\\) m s\\(^{-2}\\). Newton's second law needs the <b>net</b> force: \\(\\dfrac{12}{3}=4\\) forgets the resistance.",
+"t": "4.4"
+},
+{
+"stem": "A \\(5\\) kg box rests on horizontal ground. A rope pulls it with a force of \\(20\\) N at \\(30^\\circ\\) <b>above</b> the horizontal. What is the normal reaction of the ground on the box?",
+"o": [
+"\\(50\\) N",
+"\\(60\\) N",
+"\\(40\\) N",
+"\\(32.7\\) N"
+],
+"a": 2,
+"w": "Vertically (no vertical acceleration): \\(R+20\\sin30^\\circ=5\\times10\\), so \\(R=50-10=40\\) N. The upward component of the pull takes some of the weight off the ground.",
+"t": "4.4"
+},
+{
+"stem": "A particle slides down a <b>smooth</b> plane inclined at \\(30^\\circ\\) to the horizontal. What is its acceleration?",
+"o": [
+"\\(10\\) m s\\(^{-2}\\)",
+"\\(5\\) m s\\(^{-2}\\)",
+"\\(8.66\\) m s\\(^{-2}\\)",
+"\\(2.5\\) m s\\(^{-2}\\)"
+],
+"a": 1,
+"w": "Along the slope \\(mg\\sin30^\\circ=ma\\), so \\(a=g\\sin30^\\circ=5\\) m s\\(^{-2}\\). The mass cancels. \\(g\\cos30^\\circ=8.66\\) is the component perpendicular to the slope.",
+"t": "4.4"
+},
+{
+"stem": "A particle slides down a rough plane inclined at angle \\(\\alpha\\) where \\(\\sin\\alpha=\\tfrac35\\) and \\(\\cos\\alpha=\\tfrac45\\). The coefficient of friction is \\(0.25\\). What is its acceleration?",
+"o": [
+"\\(4\\) m s\\(^{-2}\\)",
+"\\(6\\) m s\\(^{-2}\\)",
+"\\(2\\) m s\\(^{-2}\\)",
+"\\(8\\) m s\\(^{-2}\\)"
+],
+"a": 0,
+"w": "\\(R=mg\\cos\\alpha=8m\\), friction \\(=0.25\\times8m=2m\\). Along the slope \\(6m-2m=ma\\), so \\(a=4\\) m s\\(^{-2}\\).",
+"t": "4.4"
+},
+{
+"stem": "A \\(4\\) kg block rests on a rough plane at \\(30^\\circ\\) to the horizontal with \\(\\mu=0.7\\). It does not slip. What is the size of the friction force acting on it?",
+"o": [
+"\\(24.2\\) N",
+"\\(34.6\\) N",
+"\\(28\\) N",
+"\\(20\\) N"
+],
+"a": 3,
+"w": "The block is in equilibrium, so friction balances the component of weight along the slope: \\(4\\times10\\times\\sin30^\\circ=20\\) N. \\(\\mu R=24.2\\) N is only the <b>maximum</b> friction available, not what is in use.",
+"t": "4.4"
+},
+{
+"stem": "Particles of mass \\(5\\) kg and \\(3\\) kg are connected by a light inextensible string passing over a smooth fixed pulley and hang freely. What is the acceleration of each particle?",
+"o": [
+"\\(2\\) m s\\(^{-2}\\)",
+"\\(10\\) m s\\(^{-2}\\)",
+"\\(2.5\\) m s\\(^{-2}\\)",
+"\\(1.25\\) m s\\(^{-2}\\)"
+],
+"a": 2,
+"w": "Heavier particle: \\(50-T=5a\\). Lighter: \\(T-30=3a\\). Adding, \\(20=8a\\), so \\(a=2.5\\) m s\\(^{-2}\\). Using \\(a=2\\) (dividing \\(20\\) by \\(10\\)) forgets that the total mass is \\(8\\).",
+"t": "4.4"
+},
+{
+"stem": "For the particles in the previous question, what is the tension in the string?",
+"o": [
+"\\(50\\) N",
+"\\(37.5\\) N",
+"\\(30\\) N",
+"\\(40\\) N"
+],
+"a": 1,
+"w": "From the lighter particle, \\(T-30=3(2.5)\\), so \\(T=37.5\\) N. This is between the two weights. It is not \\(50\\) N (that would mean no acceleration).",
+"t": "4.4"
+},
+{
+"stem": "A \\(3\\) kg particle on a rough horizontal table (\\(\\mu=0.2\\)) is attached by a light inextensible string over a smooth pulley at the edge of the table to a \\(2\\) kg particle hanging freely. What is the acceleration?",
+"o": [
+"\\(2.8\\) m s\\(^{-2}\\)",
+"\\(4\\) m s\\(^{-2}\\)",
+"\\(2\\) m s\\(^{-2}\\)",
+"\\(3.6\\) m s\\(^{-2}\\)"
+],
+"a": 0,
+"w": "Hanging: \\(20-T=2a\\). On the table: \\(T-0.2(30)=3a\\). Adding, \\(14=5a\\), so \\(a=2.8\\) m s\\(^{-2}\\). Ignoring friction gives \\(4\\).",
+"t": "4.4"
+},
+{
+"stem": "A lift of mass \\(400\\) kg carries a passenger of mass \\(60\\) kg. The lift accelerates upwards at \\(2\\) m s\\(^{-2}\\). What force does the floor exert on the passenger?",
+"o": [
+"\\(600\\) N",
+"\\(480\\) N",
+"\\(5520\\) N",
+"\\(720\\) N"
+],
+"a": 3,
+"w": "For the passenger \\(R-600=60(2)\\), so \\(R=720\\) N. The mass of the lift is not needed for this force.",
+"t": "4.4"
+},
+{
+"stem": "The lift in the previous question is moving <b>upwards</b> but slowing down at \\(2\\) m s\\(^{-2}\\). What force does the floor exert on the passenger?",
+"o": [
+"\\(720\\) N",
+"\\(600\\) N",
+"\\(480\\) N",
+"\\(120\\) N"
+],
+"a": 2,
+"w": "The acceleration is <b>downwards</b> (\\(-2\\)): \\(600-R=60(2)\\), so \\(R=480\\) N. 'Moving up' and 'accelerating down' can happen together.",
+"t": "4.4"
+},
+{
+"stem": "A car of mass \\(1200\\) kg tows a trailer of mass \\(400\\) kg by a light tow-bar. The driving force is \\(3200\\) N, and the resistances are \\(300\\) N on the car and \\(200\\) N on the trailer. What is the force in the tow-bar?",
+"o": [
+"\\(800\\) N",
+"\\(875\\) N",
+"\\(675\\) N",
+"\\(2700\\) N"
+],
+"a": 1,
+"w": "Whole system: \\(3200-500=1600a\\), so \\(a=1.6875\\). Trailer: \\(T-200=400a\\), so \\(T=875\\) N.",
+"t": "4.4"
+},
+{
+"stem": "A \\(3\\) kg particle slides on a rough horizontal table with \\(\\mu=0.2\\) and no other horizontal force acts. What is its deceleration?",
+"o": [
+"\\(2\\) m s\\(^{-2}\\)",
+"\\(0.2\\) m s\\(^{-2}\\)",
+"\\(6\\) m s\\(^{-2}\\)",
+"\\(0.6\\) m s\\(^{-2}\\)"
+],
+"a": 0,
+"w": "\\(R=30\\) N, friction \\(=6\\) N, so \\(a=\\dfrac{6}{3}=2\\) m s\\(^{-2}\\). In general the deceleration is \\(\\mu g\\), independent of the mass.",
+"t": "4.4"
+},
+{
+"stem": "A particle moves in a straight line at a constant velocity. What can be said about the resultant force on it?",
+"o": [
+"It is in the direction of motion",
+"It is equal to its weight",
+"It cannot be found",
+"It is zero"
+],
+"a": 3,
+"w": "Constant velocity means zero acceleration, so \\(F=ma=0\\): the forces balance. A force is needed to <b>change</b> the velocity, not to keep it constant.",
+"t": "4.4"
+},
+{
+"stem": "A particle hangs from a string and is accelerating <b>downwards</b>. Which statement about the tension \\(T\\) and the weight \\(mg\\) is correct?",
+"o": [
+"\\(T=mg\\)",
+"\\(T>mg\\)",
+"\\(T<mg\\)",
+"\\(T=0\\)"
+],
+"a": 2,
+"w": "Taking down as positive, \\(mg-T=ma\\) with \\(a&gt;0\\), so \\(T&lt;mg\\). The tension equals the weight only if the acceleration is zero.",
+"t": "4.4"
+},
+{
+"stem": "A \\(4\\) kg block accelerates down a rough plane inclined at \\(30^\\circ\\) at \\(1.2\\) m s\\(^{-2}\\). What is the coefficient of friction?",
+"o": [
+"0.269",
+"0.439",
+"0.577",
+"0.350"
+],
+"a": 1,
+"w": "\\(40\\sin30^\\circ-\\mu(40\\cos30^\\circ)=4(1.2)\\), so \\(20-34.64\\mu=4.8\\) and \\(\\mu=0.439\\). The mass is not needed (it cancels) but it does no harm to keep it.",
+"t": "4.4"
+}
 ]
 }

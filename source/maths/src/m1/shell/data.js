@@ -26,6 +26,14 @@ const FORMULAS=[
 {"ch": "mo", "name": "Recoil from rest", "eq": "\\(0=m_1v_1+m_2v_2\\)", "sym": "Total momentum zero before and after.", "units": "kg m s⁻¹", "cond": "System initially at rest.", "use": "The parts move in opposite directions with equal momentum.", "mistake": "Forgetting the recoil direction is opposite."},
 {"ch": "mo", "name": "Kinetic energy", "eq": "\\(\\text{KE}=\\tfrac12mv^2\\)", "sym": "m mass, v speed.", "units": "J", "cond": "Used to find energy lost in a collision.", "use": "Loss = total KE before minus total KE after.", "mistake": "Using KE conservation to find unknown speeds."},
 {"ch": "mo", "name": "Kinetic energy lost on coalescing", "eq": "\\(\\dfrac{m_1m_2}{2(m_1+m_2)}(u_1-u_2)^2\\)", "sym": "u₁ and u₂ the velocities before.", "units": "J", "cond": "Two bodies that coalesce.", "use": "A check on the energy-by-energy working.", "mistake": "Quoting only one body's energy loss."},
+{"ch": "nl", "name": "Newton's second law", "eq": "\\(F_{\\text{net}}=ma\\)", "sym": "F_net resultant force along the line, m mass, a acceleration.", "units": "N, kg, m s⁻²", "cond": "Constant mass; forces constant.", "use": "Resolve along the motion, then use a in the suvat equations.", "mistake": "Using one force instead of the resultant."},
+{"ch": "nl", "name": "Weight", "eq": "\\(W=mg\\)", "sym": "m mass, g=10.", "units": "N", "cond": "Near the Earth's surface.", "use": "Gives the weight force in newtons.", "mistake": "Confusing mass (kg) with weight (N)."},
+{"ch": "nl", "name": "Lift reaction", "eq": "\\(R=m(g+a)\\)", "sym": "a upward acceleration (up positive).", "units": "N", "cond": "Passenger in a lift.", "use": "Apparent weight; a negative for downward acceleration.", "mistake": "Using the direction of motion instead of the sign of a."},
+{"ch": "nl", "name": "Angled pull on rough ground", "eq": "\\(R=mg-P\\sin\\theta,\\ F=\\mu R\\)", "sym": "P pulling force at angle θ above horizontal.", "units": "N", "cond": "Body sliding.", "use": "Find R first, then friction, then F=ma horizontally.", "mistake": "Using R=mg."},
+{"ch": "nl", "name": "Smooth slope acceleration", "eq": "\\(a=g\\sin\\theta\\)", "sym": "θ slope angle.", "units": "m s⁻²", "cond": "Smooth plane.", "use": "Independent of mass.", "mistake": "Using cosine."},
+{"ch": "nl", "name": "Rough slope acceleration", "eq": "\\(a=g(\\sin\\theta\\mp\\mu\\cos\\theta)\\)", "sym": "Minus sliding down, plus magnitude of deceleration moving up.", "units": "m s⁻²", "cond": "Sliding on a rough plane.", "use": "Friction opposes the motion.", "mistake": "Reversing the friction direction on the way down."},
+{"ch": "nl", "name": "Connected particles", "eq": "\\(m_1:\\ T-\\mu m_1g=m_1a,\\ m_2:\\ m_2g-T=m_2a\\)", "sym": "T tension, a common acceleration.", "units": "N, m s⁻²", "cond": "Light inextensible string, smooth pulley.", "use": "One equation per body, then add to eliminate T.", "mistake": "Putting T in a whole-system equation."},
+{"ch": "nl", "name": "Car and trailer", "eq": "\\(D-R_c-R_t=(M_c+M_t)a\\)", "sym": "D driving force, R resistances.", "units": "N", "cond": "Tow-bar light and rigid.", "use": "Then trailer alone gives the tow-bar force.", "mistake": "Dropping the trailer's resistance."},
 ];
 const DEFS=[
 {"ch": "fe", "term": "Force", "def": "A push or pull on a body, with size and direction, measured in newtons.", "note": "Always say which body acts on which."},
@@ -57,6 +65,12 @@ const DEFS=[
 {"ch": "mo", "term": "Coalesce", "def": "Two bodies join on impact and move together as one.", "note": "Combined mass is the sum of the two masses."},
 {"ch": "mo", "term": "Recoil", "def": "The backward motion of a body when it fires or ejects another body.", "note": "Total momentum stays zero if it starts at rest."},
 {"ch": "mo", "term": "Smooth surface", "def": "A surface that exerts no friction on the particles.", "note": "The only horizontal forces are those between the particles."},
+{"ch": "nl", "term": "Newton's first law", "def": "A body stays at rest or moves with constant velocity unless a resultant force acts.", "note": "Balanced forces do not mean at rest."},
+{"ch": "nl", "term": "Newton's second law", "def": "The resultant force on a body equals its mass times its acceleration.", "note": "Use the resultant along the line of motion."},
+{"ch": "nl", "term": "Normal reaction", "def": "The force perpendicular to a surface exerted by the surface on a body.", "note": "It equals whatever the surface must provide, not always mg."},
+{"ch": "nl", "term": "Inextensible string", "def": "A string that cannot stretch, so connected particles have the same speed and acceleration size.", "note": "Used with a light string for equal tension."},
+{"ch": "nl", "term": "Limiting friction", "def": "The maximum friction, F=μR, reached when a body is about to slip.", "note": "Below this, friction is only what is needed."},
+{"ch": "nl", "term": "Slack string", "def": "A string with no tension, for example after the hanging particle lands.", "note": "The acceleration changes at that moment."},
 ];
 const SOURCES=[
 ['Notes and worked examples','Written for this site from the Cambridge 9709 Paper 4 syllabus content. Every worked answer is checked by calculation.'],

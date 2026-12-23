@@ -142,7 +142,7 @@ ok(await h.evaluate(()=>QBANK.fe.length===16&&SQ.filter(s=>s.ch==='fe').length==
 ok(await h.evaluate(()=>FSEC.some(r=>r[0]==='fe')&&DSEC.some(r=>r[0]==='fe')),'formula and definition section rules present');
 ok(await h.evaluate(()=>FORMULAS.filter(f=>f.ch==='fe').every(f=>FSEC.filter(r=>r[0]==='fe').some(r=>r[1].test(f.name)))),'every formula name matches a section rule');
 ok(await h.evaluate(()=>DEFS.filter(f=>f.ch==='fe').every(f=>DSEC.filter(r=>r[0]==='fe').some(r=>r[1].test(f.term)))),'every definition matches a section rule');
-ok(await h.locator('#cards .card:not(.soon)').count()===3,'three built chapter cards on the hub (Chapters 1 to 3)');
+ok(await h.locator('#cards .card:not(.soon)').count()===4,'four built chapter cards on the hub (Chapters 1 to 4)');
 // ---------- phone width ----------
 const m=await open('maths/m1/forces.html',{width:390,height:800});
 ok(await m.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth+1),'no horizontal page scroll at 390px');
