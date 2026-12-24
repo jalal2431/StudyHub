@@ -1,0 +1,240 @@
+<section class="csec" id="intro">
+<h2>Before you start</h2>
+<p>Chapter 4 found the motion of a particle from the forces on it: \(F=ma\), then the constant-acceleration equations. This chapter gives a second route that skips the acceleration. When you know a <b>distance</b> and want a <b>speed</b>, or when the path is curved, <b>energy</b> is shorter and safer. The same idea, applied to the rate of working, gives <b>power</b>, which is how engines are described. The master equation of the whole chapter is</p>
+<p style="text-align:center">\(\text{initial KE}+\text{initial PE}+\text{work done by driving forces}=\text{final KE}+\text{final PE}+\text{work done against resistances}\)</p>
+<div class="note"><b>What the syllabus asks for.</b> Calculate the work done by a constant force, including when the force is not parallel to the displacement (4.5.1); use gravitational potential energy and kinetic energy (4.5.2); use the work-energy principle and conservation of energy, including motion on curved paths such as a smooth slide (4.5.3); and use power as the rate of doing work, with \(P=Fv\), including a car on a hill against resistance (4.5.4). Scalar products are not needed. <b>Not in this paper</b> (as far as I can tell): elastic potential energy, variable forces, work by integration, vector notation. Check the exact wording against the current syllabus on Cambridge's website.</div>
+<p><b>Conventions.</b> \(g=10\ \text{m s}^{-2}\). Work, energy: joule (J). Power: watt (W), \(1\ \text{kW}=1000\) W. Give non-exact answers to 3 significant figures and do not round part-way through. The formula list does not give work, energy or power formulae, so learn them: \(W=Fd\cos\theta\), \(\tfrac12mv^2\), \(mgh\), \(P=Fv\).</p>
+<p class="trap"><b>Choosing the method.</b> Distance and speeds involved, and no time or instantaneous acceleration asked for: use <b>energy</b>. Time or acceleration asked for with constant forces: <b>\(F=ma\) then suvat</b>. Power given and an instantaneous acceleration or a steady speed asked for: <b>\(P=Fv\) then \(F=ma\)</b>. With constant power, never use suvat, because the acceleration keeps changing.</p>
+</section>
+
+<section class="csec" id="work">
+<h2>4.5.1 Work done by a force</h2>
+<p>A force does work when its point of application moves. For a constant force \(F\) and a displacement \(d\) in a straight line, with angle \(\theta\) between them,</p>
+<p style="text-align:center">\(W=Fd\cos\theta\)</p>
+<p>Only the component of the force <b>along</b> the displacement does work. If \(\theta=0\) the full force works (\(W=Fd\)). If \(\theta=90^\circ\) the work is <b>zero</b>: the normal reaction on a sliding block, and the tension on a particle moving in a circle, do no work. If \(\theta>90^\circ\) (the force opposes the motion) the work is <b>negative</b>: friction and air resistance do negative work. Work is a scalar: it has a sign but no direction.</p>
+<div class="ex"><div class="exh">Example 1: a force at an angle</div>
+<p>A force of \(50\) N is applied at \(60^\circ\) to the direction of motion of a box that moves \(8\) m. \(W=50\times8\times\cos60^\circ=200\) J. At \(0^\circ\) the work would be \(400\) J; at \(90^\circ\) it would be zero.</p></div>
+<div class="ex"><div class="exh">Example 2: work against friction</div>
+<p>A box slides \(5\) m on rough ground against a friction force of \(12\) N. The work done <b>by</b> friction is \(-12\times5=-60\) J (negative: the force opposes the motion). We usually say the <b>work done against</b> friction is \(60\) J. Take care with the sign: in the energy equation it appears either as \(-60\) on the side of the work done, or as \(+60\) on the "work against" side, never both.</p></div>
+<div class="lab" data-tool="work"><h3>Work at an angle</h3>
+<p class="sub">Change the force, the distance and the angle. The work uses only the part of the force along the motion. Push the angle past \(90^\circ\) to see negative work.</p>
+<div class="ctl"><label for="wk-F">force</label><input id="wk-F" type="range" min="0" max="60" step="1" value="50"><output id="wk-Fo"></output></div>
+<div class="ctl"><label for="wk-d">distance moved</label><input id="wk-d" type="range" min="1" max="20" step="1" value="8"><output id="wk-do"></output></div>
+<div class="ctl"><label for="wk-th">angle between force and motion</label><input id="wk-th" type="range" min="0" max="180" step="5" value="60"><output id="wk-tho"></output></div>
+<svg id="wk-svg" viewBox="0 0 440 170" role="img" aria-label="A box with a force at an angle to its displacement and the work done"></svg>
+<div id="wk-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="kepe">
+<h2>4.5.2 Kinetic and potential energy</h2>
+<p><b>Kinetic energy</b> is the energy of motion: \(\text{KE}=\tfrac12mv^2\). The speed is squared (doubling the speed quadruples the KE) and it never depends on direction. <b>Gravitational potential energy</b> is the energy of height: \(\text{PE}=mgh\), measured from any level you choose. Only <b>changes</b> in PE matter, and the change depends only on the <b>vertical</b> height gained or lost, never on the length of the path. Gravity does work \(-mg\Delta h\) as a particle rises \(\Delta h\) and \(+mg\Delta h\) as it falls.</p>
+<div class="ex"><div class="exh">Example 3: kinetic energy</div>
+<p>A ball of mass \(0.4\) kg moves at \(12\) m s\(^{-1}\). \(\text{KE}=\tfrac12(0.4)(144)=28.8\) J. At \(24\) m s\(^{-1}\) it would be \(115.2\) J, four times as much.</p></div>
+<h3>Falling and throwing</h3>
+<p>With no resistance, KE plus PE stays constant. For a particle starting at speed \(u\) and falling a height \(h\): \(\tfrac12mv^2=\tfrac12mu^2+mgh\), so \(v^2=u^2+2gh\) (the same as suvat, but valid for <b>any</b> path, and the mass cancels).</p>
+<div class="ex"><div class="exh">Example 4: the same speed in every direction</div>
+<p>A stone is dropped from rest from a height of \(20\) m: \(v=\sqrt{2\times10\times20}=20\) m s\(^{-1}\). If it is thrown at \(10\) m s\(^{-1}\) from \(15\) m, then \(v^2=100+2(10)(15)=400\) and \(v=20\) m s\(^{-1}\), whether thrown up, down or sideways. For \(u=6\) and \(h=7\): \(v^2=36+140=176\), so \(v=13.3\) m s\(^{-1}\).</p></div>
+<div class="lab" data-tool="drop"><h3>Drop and throw</h3>
+<p class="sub">Choose a starting speed, a height and a launch angle. The path changes with the angle, but the landing speed does not.</p>
+<div class="ctl"><label for="dr-u">starting speed</label><input id="dr-u" type="range" min="0" max="20" step="1" value="10"><output id="dr-uo"></output></div>
+<div class="ctl"><label for="dr-h">height above the ground</label><input id="dr-h" type="range" min="0" max="30" step="1" value="15"><output id="dr-ho"></output></div>
+<div class="ctl"><label for="dr-th">launch direction</label><input id="dr-th" type="range" min="-60" max="60" step="10" value="30"><output id="dr-tho"></output></div>
+<svg id="dr-svg" viewBox="0 0 440 205" role="img" aria-label="The path of a thrown particle from a height with the landing speed"></svg>
+<div id="dr-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="wep">
+<h2>4.5.3 The work-energy principle</h2>
+<p>The <b>work-energy principle</b>: the total work done on a particle by all the forces equals its change in kinetic energy. Gravity's work is the same thing as the change in PE, so it is usually written as the master equation of this chapter:</p>
+<p style="text-align:center">\(\text{KE}_i+\text{PE}_i+W_{\text{driving}}=\text{KE}_f+\text{PE}_f+W_{\text{against resistance}}\)</p>
+<p>If there are no driving forces and no resistances, KE plus PE is <b>conserved</b> (conservation of energy). Energy is not "used up" by friction: the work done against friction is converted to heat in the surfaces, but in these questions it just leaves the KE-PE account.</p>
+<p><b>Method for every energy question.</b> (1) Choose the start and end positions. (2) Write each energy term on its own line (KE, PE, work by each force). (3) Say what does no work (the normal reaction, tension on a particle moving at right angles). (4) Solve. Write the terms separately: the examiner awards the marks for each correct term even if you slip later.</p>
+<div class="ex"><div class="exh">Example 5: a smooth slope</div>
+<p>A block is released from rest on a smooth plane inclined at \(30^\circ\) and slides \(5\) m. The vertical drop is \(5\sin30^\circ=2.5\) m, so \(\tfrac12v^2=10\times2.5\) and \(v=\sqrt{50}=7.07\) m s\(^{-1}\). If you had used \(5\) m as the height you would get \(10\): that is the standard slip.</p></div>
+<div class="ex"><div class="exh">Example 6: a rough slope</div>
+<p>A \(2\) kg particle slides \(6\) m down a rough plane inclined at \(30^\circ\) from rest. The friction is \(4\) N. PE lost \(=2\times10\times6\sin30^\circ=60\) J. Work against friction \(=4\times6=24\) J. So \(\tfrac12(2)v^2=60-24=36\) and \(v=6\) m s\(^{-1}\). Ignoring friction gives \(7.75\); adding the \(24\) gives \(9.17\).</p></div>
+<div class="lab" data-tool="slide"><h3>Slide: where does the energy go?</h3>
+<p class="sub">Release a block from rest down a slope. The bars show the PE lost, the work against friction, and what is left as KE.</p>
+<div class="ctl"><label for="sd-m">mass</label><input id="sd-m" type="range" min="0.5" max="5" step="0.5" value="2"><output id="sd-mo"></output></div>
+<div class="ctl"><label for="sd-L">distance along the slope</label><input id="sd-L" type="range" min="1" max="10" step="1" value="5"><output id="sd-Lo"></output></div>
+<div class="ctl"><label for="sd-th">slope angle</label><input id="sd-th" type="range" min="10" max="60" step="5" value="30"><output id="sd-tho"></output></div>
+<div class="ctl"><label for="sd-f">friction force</label><input id="sd-f" type="range" min="0" max="15" step="1" value="4"><output id="sd-fo"></output></div>
+<svg id="sd-svg" viewBox="0 0 440 195" role="img" aria-label="A slope with bars for the potential energy lost, the work against friction and the kinetic energy gained"></svg>
+<div id="sd-out" class="outs" aria-live="polite"></div></div>
+<h3>A ledger of the work done by each force</h3>
+<p>When there are several forces, list the work done by <b>each</b> one with its sign. The total equals the change in kinetic energy.</p>
+<div class="ex"><div class="exh">Example 7: all the forces on a slope</div>
+<p>A \(5\) kg box is pulled \(4\) m up a \(30^\circ\) slope from rest by a rope force of \(40\) N along the slope, against friction \(6\) N. Rope: \(+160\) J. Weight: \(-5\times10\times4\sin30^\circ=-100\) J. Friction: \(-24\) J. Normal reaction: \(0\). Net work \(=36\) J \(=\tfrac12(5)v^2\), so \(v^2=14.4\) and \(v=3.79\) m s\(^{-1}\). Check by Newton: \(a=\dfrac{40-25-6}{5}=1.8\) and \(v^2=2(1.8)(4)=14.4\). \(\checkmark\)</p></div>
+<div class="lab" data-tool="ledger"><h3>Work ledger on a slope</h3>
+<p class="sub">Choose the forces. Each bar is the work done by one force; the net work is the kinetic energy gained.</p>
+<div class="ctl"><label for="lg-m">mass</label><input id="lg-m" type="range" min="1" max="10" step="0.5" value="5"><output id="lg-mo"></output></div>
+<div class="ctl"><label for="lg-th">slope angle</label><input id="lg-th" type="range" min="10" max="60" step="5" value="30"><output id="lg-tho"></output></div>
+<div class="ctl"><label for="lg-d">distance up the slope</label><input id="lg-d" type="range" min="1" max="10" step="1" value="4"><output id="lg-do"></output></div>
+<div class="ctl"><label for="lg-F">rope force along the slope</label><input id="lg-F" type="range" min="0" max="80" step="1" value="40"><output id="lg-Fo"></output></div>
+<div class="ctl"><label for="lg-f">friction force</label><input id="lg-f" type="range" min="0" max="20" step="1" value="6"><output id="lg-fo"></output></div>
+<svg id="lg-svg" viewBox="0 0 440 205" role="img" aria-label="Bars showing the work done by each force on a box pulled up a slope"></svg>
+<div id="lg-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="slopes">
+<h2>Slopes, curves and returning</h2>
+<p><b>Curved paths.</b> On a smooth curve the reaction is always perpendicular to the motion and does no work, so only the height matters: \(\tfrac12v^2=gh\) whatever the shape or length (a child on a smooth slide). Suvat cannot be used because the acceleration changes along the curve.</p>
+<div class="ex"><div class="exh">Example 8: a curved slide</div>
+<p>A child slides from rest down a smooth curved slide whose top is \(1.8\) m above the bottom. \(\tfrac12v^2=10\times1.8=18\), so \(v=6\) m s\(^{-1}\). Nothing is needed about its shape.</p></div>
+<p><b>Up a slope and back.</b> Going up, friction and the weight component both oppose the motion; coming back, friction acts up the slope and opposes the weight component, so the speed on return is <b>less</b> than the launch speed.</p>
+<div class="ex"><div class="exh">Example 9: up and back</div>
+<p>A \(2\) kg particle is projected up a rough \(30^\circ\) slope at \(8\) m s\(^{-1}\), with friction \(3\) N while moving. Up: \(\tfrac12(2)(64)=(2\times10\sin30^\circ+3)d=13d\), so \(d=4.92\) m. Back (if it slides): \((10-3)\times4.923=\tfrac12(2)v^2\), so \(v=5.87\) m s\(^{-1}\), less than \(8\).</p></div>
+<div class="lab" data-tool="ramp"><h3>Up the ramp, then back</h3>
+<p class="sub">Project a particle up a rough slope. The tool gives the distance it travels and its speed when it returns.</p>
+<div class="ctl"><label for="rp-m">mass</label><input id="rp-m" type="range" min="0.5" max="5" step="0.5" value="2"><output id="rp-mo"></output></div>
+<div class="ctl"><label for="rp-u">launch speed</label><input id="rp-u" type="range" min="1" max="12" step="1" value="8"><output id="rp-uo"></output></div>
+<div class="ctl"><label for="rp-th">slope angle</label><input id="rp-th" type="range" min="10" max="60" step="5" value="30"><output id="rp-tho"></output></div>
+<div class="ctl"><label for="rp-f">friction force</label><input id="rp-f" type="range" min="0" max="10" step="1" value="3"><output id="rp-fo"></output></div>
+<svg id="rp-svg" viewBox="0 0 440 190" role="img" aria-label="A particle projected up a rough slope with the distance it travels"></svg>
+<div id="rp-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="methods">
+<h2>Energy or Newton? Connected particles</h2>
+<p>Many problems can be done both ways. The energy route avoids finding the acceleration and the tension, so it is usually shorter when the question gives a <b>distance</b> and asks for a <b>speed</b>. Newton's second law is needed for <b>times</b>, <b>accelerations</b> and <b>tensions</b>.</p>
+<div class="lab" data-tool="chooser"><h3>Which method?</h3>
+<p class="sub">Five situations. Choose the first step of the most efficient method. Then use the reason to build your own rule.</p>
+<div id="cz-case" class="note"></div>
+<div id="cz-opts" class="optlist"></div>
+<div class="row"><button class="btn g" id="cz-next" type="button">Next situation</button><span id="cz-score" class="tag" role="status"></span></div>
+<div id="cz-out" class="outs" aria-live="polite"></div></div>
+<h3>Connected particles by energy</h3>
+<p>For two particles joined by a light inextensible string over a smooth pulley, take the <b>whole system</b>. Both have the same speed, and the tension does no net work on the system (it does \(+Td\) on one and \(-Td\) on the other). The energy equation then has no \(T\) in it.</p>
+<div class="ex"><div class="exh">Example 10: a table and a hanging particle</div>
+<p>A \(5\) kg particle on a rough table (\(\mu=0.2\)) is joined over a smooth pulley to a \(3\) kg particle that falls \(2\) m from rest. PE lost \(=3\times10\times2=60\) J. Friction \(=0.2\times50=10\) N, so work against friction \(=20\) J. \(60-20=\tfrac12(5+3)v^2\), so \(v^2=10\) and \(v=3.16\) m s\(^{-1}\). Check: \(a=\dfrac{30-10}{8}=2.5\) and \(v^2=2(2.5)(2)=10\). \(\checkmark\) To find the <b>tension</b>, energy is not enough: use Newton on one particle, \(30-T=3(2.5)\), so \(T=22.5\) N.</p></div>
+<div class="lab" data-tool="pulleyenergy"><h3>Pulley by energy</h3>
+<p class="sub">Release the system from rest. The tool uses energy for the speed and checks it with \(F=ma\).</p>
+<div class="ctl"><label for="pe-M">mass on the table</label><input id="pe-M" type="range" min="1" max="10" step="0.5" value="5"><output id="pe-Mo"></output></div>
+<div class="ctl"><label for="pe-m">hanging mass</label><input id="pe-m" type="range" min="0.5" max="10" step="0.5" value="3"><output id="pe-mo"></output></div>
+<div class="ctl"><label for="pe-mu">coefficient of friction</label><input id="pe-mu" type="range" min="0" max="0.8" step="0.05" value="0.2"><output id="pe-muo"></output></div>
+<div class="ctl"><label for="pe-h">distance fallen</label><input id="pe-h" type="range" min="0.5" max="5" step="0.5" value="2"><output id="pe-ho"></output></div>
+<svg id="pe-svg" viewBox="0 0 440 180" role="img" aria-label="A particle on a table joined over a pulley to a hanging particle"></svg>
+<div id="pe-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="power">
+<h2>4.5.4 Power</h2>
+<p><b>Power</b> is the rate of doing work: average power \(=\dfrac{\text{work done}}{\text{time taken}}\), measured in watts (\(1\) W \(=1\) J s\(^{-1}\)). When a force \(F\) acts in the direction of motion at speed \(v\), the instantaneous power is</p>
+<p style="text-align:center">\(P=Fv\)</p>
+<p>Always use watts in the calculation: \(24\) kW \(=24\,000\) W. In \(P=Fv\), \(F\) is the <b>driving force</b> produced by the engine, not the net force. At a steady speed the driving force equals the total resistance (plus the weight component on a hill).</p>
+<div class="ex"><div class="exh">Example 11: power from force and speed</div>
+<p>An engine produces a driving force of \(2500\) N at a speed of \(24\) m s\(^{-1}\): \(P=2500\times24=60\,000\) W \(=60\) kW. Conversely, a \(45\) kW engine at \(15\) m s\(^{-1}\) exerts \(\dfrac{45\,000}{15}=3000\) N.</p></div>
+<div class="ex"><div class="exh">Example 12: lifting</div>
+<p>A crane lifts a \(200\) kg load at constant speed through \(15\) m in \(20\) s. The work done is \(200\times10\times15=30\,000\) J, so the power is \(\dfrac{30\,000}{20}=1500\) W. (The lifting force is \(2000\) N, the speed is \(0.75\) m s\(^{-1}\), and \(2000\times0.75=1500\) W.)</p></div>
+<div class="lab" data-tool="power"><h3>Power, force and speed</h3>
+<p class="sub">Change the driving force, the speed and a time. See the power in W and kW, and the energy transferred.</p>
+<div class="ctl"><label for="pw-F">driving force</label><input id="pw-F" type="range" min="0" max="5000" step="100" value="2500"><output id="pw-Fo"></output></div>
+<div class="ctl"><label for="pw-v">speed</label><input id="pw-v" type="range" min="0" max="40" step="1" value="24"><output id="pw-vo"></output></div>
+<div class="ctl"><label for="pw-t">time</label><input id="pw-t" type="range" min="0" max="60" step="1" value="10"><output id="pw-to"></output></div>
+<svg id="pw-svg" viewBox="0 0 440 180" role="img" aria-label="Bars for the power and the energy transferred"></svg>
+<div id="pw-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="cars">
+<h2>Cars, hills and greatest speed</h2>
+<p>For a vehicle whose engine works at power \(P\) on a road inclined at \(\theta\) with resistance \(R\): the driving force is \(F=\dfrac{P}{v}\), and Newton's second law along the road is</p>
+<p style="text-align:center">\(\dfrac{P}{v}-R-mg\sin\theta=ma\)</p>
+<p>The greatest (steady) speed has \(a=0\), so \(v_{\max}=\dfrac{P}{R+mg\sin\theta}\). At that speed the <b>net</b> force is zero, but the <b>driving</b> force is not zero. On a downhill, use \(-mg\sin\theta\) (the weight component helps). Because \(F=P/v\) falls as \(v\) rises, the acceleration at constant power falls steadily to zero: <b>constant-acceleration equations never apply here.</b></p>
+<div class="ex"><div class="exh">Example 13: level road and hill</div>
+<p>A car of mass \(1200\) kg has power \(63\) kW and resistance \(1500\) N. On the level: \(v_{\max}=\dfrac{63\,000}{1500}=42\) m s\(^{-1}\). Up a hill with \(\sin\theta=0.05\) (weight component \(600\) N): \(v_{\max}=\dfrac{63\,000}{2100}=30\); down the same hill: \(\dfrac{63\,000}{900}=70\). At \(20\) m s\(^{-1}\) the driving force is \(3150\) N: on the level \(a=\dfrac{3150-1500}{1200}=1.375\); up the hill \(a=\dfrac{3150-2100}{1200}=0.875\) m s\(^{-2}\).</p></div>
+<div class="ex"><div class="exh">Example 14: steady speed up a hill</div>
+<p>A car of mass \(800\) kg with power \(24\) kW climbs a hill (\(\sin\theta=0.1\)) at a steady speed against a resistance of \(400\) N. Driving force \(=400+800\times10\times0.1=1200\) N, so \(v=\dfrac{24\,000}{1200}=20\) m s\(^{-1}\).</p></div>
+<div class="lab" data-tool="car"><h3>Car on a hill</h3>
+<p class="sub">Set the engine, the resistance and the slope. The graph shows the driving force \(P/v\) falling as the speed rises, and the resistance line it meets at the greatest speed.</p>
+<div class="ctl"><label for="cr-m">mass of car</label><input id="cr-m" type="range" min="500" max="2000" step="100" value="1200"><output id="cr-mo"></output></div>
+<div class="ctl"><label for="cr-P">engine power</label><input id="cr-P" type="range" min="10" max="100" step="1" value="63"><output id="cr-Po"></output></div>
+<div class="ctl"><label for="cr-R">resistance</label><input id="cr-R" type="range" min="200" max="3000" step="100" value="1500"><output id="cr-Ro"></output></div>
+<div class="ctl"><label for="cr-s">slope, sin&nbsp;\(\theta\) (negative: downhill)</label><input id="cr-s" type="range" min="-0.1" max="0.1" step="0.01" value="0.05"><output id="cr-so"></output></div>
+<div class="ctl"><label for="cr-v">present speed</label><input id="cr-v" type="range" min="5" max="50" step="1" value="20"><output id="cr-vo"></output></div>
+<svg id="cr-svg" viewBox="0 0 440 225" role="img" aria-label="Driving force against speed at constant power, with the resistance line and the greatest speed"></svg>
+<div id="cr-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="multi">
+<h2>Stages: steady speed, then coasting</h2>
+<p>Long questions change stage, as in Chapter 4. For energy and power the usual stages are: <b>steady speed</b> (a force balance, so \(P\) is found directly), <b>engine off</b> (all the KE goes into work against resistance and PE), and <b>work done by an engine</b> over a time at steady power (\(Pt\)). Do each stage on its own.</p>
+<div class="ex"><div class="exh">Example 15: engine off</div>
+<p>A \(1000\) kg car travels at a steady \(20\) m s\(^{-1}\) on a level road against \(800\) N: \(P=800\times20=16\) kW, and in \(30\) s the engine does \(480\) kJ. At the foot of a hill (\(\sin\theta=0.1\)) the engine is switched off. KE \(=\tfrac12(1000)(400)=200\,000\) J \(=(800+1000)d\), so \(d=111\) m. To keep \(20\) m s\(^{-1}\) up the hill the engine would need \(P=1800\times20=36\) kW.</p></div>
+<div class="lab" data-tool="cruise"><h3>Steady speed, hill and coasting</h3>
+<p class="sub">One car, three stages. The tool finds the power needed on the level and on the hill, and how far the car coasts with the engine off.</p>
+<div class="ctl"><label for="ms-m">mass</label><input id="ms-m" type="range" min="500" max="2000" step="100" value="1000"><output id="ms-mo"></output></div>
+<div class="ctl"><label for="ms-v">speed</label><input id="ms-v" type="range" min="5" max="40" step="1" value="20"><output id="ms-vo"></output></div>
+<div class="ctl"><label for="ms-R">resistance</label><input id="ms-R" type="range" min="200" max="2000" step="100" value="800"><output id="ms-Ro"></output></div>
+<div class="ctl"><label for="ms-s">hill, sin&nbsp;\(\theta\)</label><input id="ms-s" type="range" min="0" max="0.2" step="0.01" value="0.1"><output id="ms-so"></output></div>
+<div class="ctl"><label for="ms-t">time at steady speed</label><input id="ms-t" type="range" min="5" max="120" step="5" value="30"><output id="ms-to"></output></div>
+<svg id="ms-svg" viewBox="0 0 440 185" role="img" aria-label="Power needed on the level and on the hill, and the coasting distance"></svg>
+<div id="ms-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="worked">
+<h2>Worked chain</h2>
+<p>One system examined in several parts, in the style of a long final question.</p>
+<div class="ex"><div class="exh">Original problem</div>
+<p>A particle of mass \(2\) kg is released from rest at a point \(A\), \(3.2\) m above horizontal ground, on a smooth curved surface. It slides down to the ground at \(B\) and then moves along rough horizontal ground with coefficient of friction \(0.5\).</p>
+<p><b>(a)</b> Find the speed at \(B\). The reaction does no work: \(\tfrac12v^2=10\times3.2=32\), so \(v=8\) m s\(^{-1}\).</p>
+<p><b>(b)</b> Find the distance it travels on the rough ground before stopping. Friction \(=0.5\times20=10\) N. \(\tfrac12(2)(64)=10d\), so \(d=6.4\) m.</p>
+<p><b>(c)</b> Find the time taken. Deceleration \(=10\div2=5\), so \(t=8\div5=1.6\) s.</p>
+<p><b>(d)</b> In fact the rough ground is only \(4\) m long, after which the ground is smooth and rises at \(30^\circ\). Find the distance the particle travels up the smooth slope. At the end of the rough part: \(\tfrac12(2)v^2=64-10(4)=24\), so \(v^2=24\). Up the smooth slope: \(24=2\times10\times\sin30^\circ\times s=10s\), so \(s=2.4\) m.</p></div>
+</section>
+
+<section class="csec" id="traps">
+<h2>Exam traps</h2>
+<ul>
+<li><b>Height on a slope.</b> \(h=d\sin\theta\), the vertical drop, not the distance \(d\) along the slope.</li>
+<li><b>Forces in the energy equation.</b> Energy equations contain energies and works (joules), not forces (newtons). Write \(Fd\), not \(F\).</li>
+<li><b>Sign of friction work.</b> Friction removes energy from the KE-PE account. Subtract the work against it from the PE lost, or put it on the right-hand side.</li>
+<li><b>Squared speed.</b> \(\tfrac12mv^2\), with \(v\) squared. Write \((v)^2\) in the calculator and do not use \(\tfrac12m(v-u)^2\) for a change of KE. The change is \(\tfrac12mv^2-\tfrac12mu^2\).</li>
+<li><b>Suvat under constant power.</b> The acceleration changes, so no suvat. Use \(F=P/v\) at the instant you need.</li>
+<li><b>Net force or driving force.</b> In \(P=Fv\), \(F\) is the driving force. At a steady speed the net force is zero, but the driving force is not.</li>
+<li><b>Hill missing.</b> On a slope the force balance has \(mg\sin\theta\) as well as the resistance. Use mass \(\times10\), not mass alone.</li>
+<li><b>kW and W.</b> Convert \(\text{kW}\to\text{W}\) (\(\times1000\)) before using \(P=Fv\).</li>
+<li><b>Early rounding.</b> Keep exact values (like \(v^2=35\)) and round only the final answer. Rounding \(\text{PE}\) early cost marks in past sessions.</li>
+<li><b>Work by the reaction.</b> The normal reaction does no work on a sliding block, so it never appears in the energy equation.</li>
+</ul>
+<div class="lab" data-tool="detective"><h3>Spot the mistake</h3>
+<p class="sub">Each solution has exactly one slip. Choose what went wrong, then see the corrected working.</p>
+<div id="dk-case" class="note"></div>
+<div id="dk-opts" class="optlist"></div>
+<div class="row"><button class="btn g" id="dk-next" type="button">Next case</button><span id="dk-score" class="tag" role="status"></span></div>
+<div id="dk-out" class="outs" aria-live="polite"></div></div>
+<div class="lab" data-tool="predict"><h3>Predict the speed</h3>
+<p class="sub">Four situations. Decide the speed before you calculate, then read the energy argument.</p>
+<div id="pr-case" class="note"></div>
+<div id="pr-opts" class="optlist"></div>
+<div class="row"><button class="btn g" id="pr-next" type="button">Next prediction</button><span id="pr-score" class="tag" role="status"></span></div>
+<div id="pr-out" class="outs" aria-live="polite"></div></div>
+</section>
+
+<section class="csec" id="practice">
+<h2>Practice</h2>
+<h3>Quick checks (multiple choice)</h3>
+<p class="sub">Choose an answer to see whether it is right. Your answers are counted for this chapter on the hub.</p>
+<div id="mcq"></div>
+<div id="mcq-score" class="note" role="status"></div>
+<h3>Structured questions</h3>
+<p class="sub">Original questions in the style of Paper 4. Write your own working first, then open each part. The M, A and B labels are this site's own convention, not an official mark scheme.</p>
+<div id="sqs"></div>
+</section>
+
+<section class="csec" id="cheat">
+<h2>Cheat sheet</h2>
+<div class="cheat">
+<ul>
+<li>Work \(W=Fd\cos\theta\) (J). Zero at \(90^\circ\) (reaction, tension in a circle); negative when the force opposes the motion (friction).</li>
+<li>\(\text{KE}=\tfrac12mv^2\); \(\text{PE}=mgh\) with \(h\) the <b>vertical</b> height (on a slope \(h=d\sin\theta\)); \(g=10\).</li>
+<li>Work-energy: \(\text{KE}_i+\text{PE}_i+W_{\text{driving}}=\text{KE}_f+\text{PE}_f+W_{\text{against resistance}}\). Write each term on its own line. No forces (N) in energy equations.</li>
+<li>Smooth curve or slide: \(\tfrac12v^2=gh\). Falling or thrown: \(v^2=u^2+2gh\), whatever the direction.</li>
+<li>Rough slope down: \(mgd\sin\theta-fd=\tfrac12mv^2\). Up then stop: \(\tfrac12mu^2=(mg\sin\theta+f)d\).</li>
+<li>Pulley, whole system: PE lost by the hanging particle \(-\) friction work \(=\tfrac12(M+m)v^2\) (no \(T\)). Use Newton for \(T\).</li>
+<li>Power \(P=\dfrac{W}{t}\); \(P=Fv\) with \(F\) the <b>driving</b> force; W not kW; \(1\) kW \(=1000\) W.</li>
+<li>Car: \(\dfrac{P}{v}-R-mg\sin\theta=ma\). Greatest speed \(v=\dfrac{P}{R+mg\sin\theta}\) (net force zero, driving force not zero). Downhill: \(-mg\sin\theta\).</li>
+<li>Constant power: acceleration changes, so no suvat. Steady speed: force balance gives \(P\). Engine off: KE \(=(R+mg\sin\theta)d\).</li>
+<li>Choose: distance and speed, curved path: energy. Time or constant-force acceleration: \(F=ma\) and suvat. Instant acceleration at given power: \(P=Fv\) then \(F=ma\).</li>
+</ul></div>
+<div class="row"><span id="bmslot"></span></div>
+</section>

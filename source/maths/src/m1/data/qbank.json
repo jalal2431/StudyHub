@@ -774,5 +774,199 @@
 "w": "\\(40\\sin30^\\circ-\\mu(40\\cos30^\\circ)=4(1.2)\\), so \\(20-34.64\\mu=4.8\\) and \\(\\mu=0.439\\). The mass is not needed (it cancels) but it does no harm to keep it.",
 "t": "4.4"
 }
+],
+"ew": [
+{
+"stem": "A force of \\(30\\) N acts on a particle that moves \\(10\\) m in a straight line. The force is at \\(60^\\circ\\) to the direction of motion. What is the work done by the force?",
+"o": [
+"\\(150\\) J",
+"\\(260\\) J",
+"\\(300\\) J",
+"\\(15\\) J"
+],
+"a": 0,
+"w": "\\(W=Fd\\cos\\theta=30\\times10\\times\\cos60^\\circ=150\\) J. Only the component of the force <b>along</b> the displacement does work. \\(260\\) J uses \\(\\sin60^\\circ\\) (the perpendicular component).",
+"t": "4.5"
+},
+{
+"stem": "A ball of mass \\(0.2\\) kg rises \\(5\\) m vertically. What is the work done by gravity on the ball?",
+"o": [
+"\\(10\\) J",
+"\\(-1\\) J",
+"\\(0\\) J",
+"\\(-10\\) J"
+],
+"a": 3,
+"w": "Gravity acts downwards and the ball moves upwards, so the work is negative: \\(-mgh=-0.2\\times10\\times5=-10\\) J. The ball gains \\(+10\\) J of potential energy as gravity does \\(-10\\) J of work.",
+"t": "4.5"
+},
+{
+"stem": "What is the kinetic energy of a car of mass \\(1500\\) kg travelling at \\(20\\) m s\\(^{-1}\\)?",
+"o": [
+"\\(600\\,000\\) J",
+"\\(15\\,000\\) J",
+"\\(300\\,000\\) J",
+"\\(30\\,000\\) J"
+],
+"a": 2,
+"w": "\\(\\tfrac12mv^2=\\tfrac12\\times1500\\times400=300\\,000\\) J. \\(600\\,000\\) forgets the \\(\\tfrac12\\); \\(15\\,000\\) forgets to square the speed.",
+"t": "4.5"
+},
+{
+"stem": "A \\(0.5\\) kg ball is raised \\(12\\) m above the ground. What is its gain in gravitational potential energy? (Use \\(g=10\\).)",
+"o": [
+"\\(58.8\\) J",
+"\\(60\\) J",
+"\\(6\\) J",
+"\\(120\\) J"
+],
+"a": 1,
+"w": "\\(mgh=0.5\\times10\\times12=60\\) J. This paper uses \\(g=10\\), not \\(9.8\\). \\(6\\) J forgets \\(g\\).",
+"t": "4.5"
+},
+{
+"stem": "A stone is dropped from rest from a height of \\(20\\) m. Ignoring air resistance, what is its speed just before it hits the ground?",
+"o": [
+"\\(20\\) m s\\(^{-1}\\)",
+"\\(400\\) m s\\(^{-1}\\)",
+"\\(14.1\\) m s\\(^{-1}\\)",
+"\\(10\\) m s\\(^{-1}\\)"
+],
+"a": 0,
+"w": "\\(\\tfrac12mv^2=mgh\\), so \\(v=\\sqrt{2gh}=\\sqrt{400}=20\\). \\(14.1=\\sqrt{gh}\\) forgets the \\(2\\).",
+"t": "4.5"
+},
+{
+"stem": "A block is released from rest on a <b>smooth</b> plane inclined at \\(30^\\circ\\) and slides \\(5\\) m down the plane. What is its speed?",
+"o": [
+"\\(10\\) m s\\(^{-1}\\)",
+"\\(3.54\\) m s\\(^{-1}\\)",
+"\\(5\\) m s\\(^{-1}\\)",
+"\\(7.07\\) m s\\(^{-1}\\)"
+],
+"a": 3,
+"w": "The vertical drop is \\(5\\sin30^\\circ=2.5\\) m, so \\(\\tfrac12v^2=10\\times2.5\\) and \\(v=\\sqrt{50}=7.07\\). \\(10\\) would come from using the distance \\(5\\) m as the height.",
+"t": "4.5"
+},
+{
+"stem": "A particle of mass \\(2\\) kg is released from rest and slides \\(6\\) m down a rough plane inclined at \\(30^\\circ\\) to the horizontal. The frictional force is \\(4\\) N. What is its speed after the \\(6\\) m?",
+"o": [
+"\\(7.75\\) m s\\(^{-1}\\)",
+"\\(9.17\\) m s\\(^{-1}\\)",
+"\\(6\\) m s\\(^{-1}\\)",
+"\\(4.24\\) m s\\(^{-1}\\)"
+],
+"a": 2,
+"w": "Loss of PE \\(=2\\times10\\times6\\sin30^\\circ=60\\) J; work done against friction \\(=4\\times6=24\\) J. \\(\\tfrac12(2)v^2=60-24=36\\), so \\(v=6\\). \\(7.75\\) ignores friction; \\(9.17\\) adds the friction work instead of subtracting it.",
+"t": "4.5"
+},
+{
+"stem": "A car travels at a constant speed of \\(15\\) m s\\(^{-1}\\) on a level road against a total resistance of \\(800\\) N. What power is the engine producing?",
+"o": [
+"\\(53.3\\) kW",
+"\\(12\\) kW",
+"\\(120\\) kW",
+"\\(12\\) W"
+],
+"a": 1,
+"w": "At constant speed the driving force equals the resistance, \\(800\\) N, so \\(P=Fv=800\\times15=12\\,000\\) W \\(=12\\) kW. \\(53.3\\) comes from dividing instead of multiplying.",
+"t": "4.5"
+},
+{
+"stem": "A car's engine produces a driving force of \\(3000\\) N while the car travels at \\(24\\) m s\\(^{-1}\\). What is the power of the engine?",
+"o": [
+"\\(72\\) kW",
+"\\(125\\) kW",
+"\\(72\\) W",
+"\\(7.2\\) kW"
+],
+"a": 0,
+"w": "\\(P=Fv=3000\\times24=72\\,000\\) W \\(=72\\) kW. Check the units: watts divided by \\(1000\\) gives kilowatts.",
+"t": "4.5"
+},
+{
+"stem": "A crane raises a load of mass \\(200\\) kg at constant speed through \\(15\\) m in \\(20\\) s. What is the power developed by the crane?",
+"o": [
+"\\(30\\,000\\) W",
+"\\(2000\\) W",
+"\\(150\\) W",
+"\\(1500\\) W"
+],
+"a": 3,
+"w": "Work done \\(=200\\times10\\times15=30\\,000\\) J, and power is work divided by time: \\(30\\,000\\div20=1500\\) W. \\(30\\,000\\) is the work in joules, not the power.",
+"t": "4.5"
+},
+{
+"stem": "A car has an engine of power \\(48\\) kW. On a level road the resistance to motion is a constant \\(1600\\) N. What is the greatest speed of the car?",
+"o": [
+"\\(33.3\\) m s\\(^{-1}\\)",
+"\\(76\\,800\\) m s\\(^{-1}\\)",
+"\\(30\\) m s\\(^{-1}\\)",
+"\\(15\\) m s\\(^{-1}\\)"
+],
+"a": 2,
+"w": "At the greatest speed the acceleration is zero, so the driving force equals the resistance: \\(\\dfrac{P}{v}=1600\\), giving \\(v=\\dfrac{48\\,000}{1600}=30\\). Remember to convert \\(48\\) kW to \\(48\\,000\\) W.",
+"t": "4.5"
+},
+{
+"stem": "A car of mass \\(1000\\) kg has an engine of power \\(30\\) kW. On a level road the resistance is \\(1200\\) N. What is the acceleration when the car is travelling at \\(15\\) m s\\(^{-1}\\)?",
+"o": [
+"\\(2\\) m s\\(^{-2}\\)",
+"\\(0.8\\) m s\\(^{-2}\\)",
+"\\(1.2\\) m s\\(^{-2}\\)",
+"\\(3.2\\) m s\\(^{-2}\\)"
+],
+"a": 1,
+"w": "Driving force \\(=\\dfrac{30\\,000}{15}=2000\\) N. Net force \\(=2000-1200=800\\) N, so \\(a=\\dfrac{800}{1000}=0.8\\). \\(2\\) forgets the resistance.",
+"t": "4.5"
+},
+{
+"stem": "A car of mass \\(800\\) kg has an engine of power \\(24\\) kW. It climbs a straight road inclined at \\(\\theta\\) to the horizontal, where \\(\\sin\\theta=0.1\\), at a steady speed. The resistance to motion is \\(400\\) N. What is the speed?",
+"o": [
+"\\(20\\) m s\\(^{-1}\\)",
+"\\(60\\) m s\\(^{-1}\\)",
+"\\(30\\) m s\\(^{-1}\\)",
+"\\(15\\) m s\\(^{-1}\\)"
+],
+"a": 0,
+"w": "Steady speed: driving force \\(=400+800\\times10\\times0.1=1200\\) N, so \\(v=\\dfrac{24\\,000}{1200}=20\\). \\(60\\) forgets the weight component; \\(30\\) forgets the resistance.",
+"t": "4.5"
+},
+{
+"stem": "A block slides down a smooth slope. What is the work done on the block by the normal reaction of the slope?",
+"o": [
+"Positive, because the reaction acts upwards",
+"Negative, because the reaction opposes the weight",
+"Equal to the reaction multiplied by the distance moved",
+"Zero, because the reaction is perpendicular to the displacement"
+],
+"a": 3,
+"w": "Work is \\(Fd\\cos\\theta\\) and the angle between the reaction and the displacement is \\(90^\\circ\\), so \\(W=0\\). The slope does no work on the block.",
+"t": "4.5"
+},
+{
+"stem": "A child slides from rest down a smooth curved slide. The top of the slide is \\(1.8\\) m above the bottom. What is the speed at the bottom?",
+"o": [
+"\\(36\\) m s\\(^{-1}\\)",
+"\\(4.24\\) m s\\(^{-1}\\)",
+"\\(6\\) m s\\(^{-1}\\)",
+"\\(3\\) m s\\(^{-1}\\)"
+],
+"a": 2,
+"w": "The reaction does no work, so \\(\\tfrac12v^2=gh=18\\), \\(v=6\\). Only the <b>vertical height</b> matters, not the shape or length of the slide. \\(36\\) is \\(v^2\\).",
+"t": "4.5"
+},
+{
+"stem": "A car travels along a level road with its engine working at a constant power. As the car speeds up (and is below its greatest speed), what happens to the driving force?",
+"o": [
+"It stays constant",
+"It decreases",
+"It increases",
+"It is zero"
+],
+"a": 1,
+"w": "\\(F=\\dfrac{P}{v}\\): with \\(P\\) constant, a larger \\(v\\) means a smaller \\(F\\). So the acceleration \\(\\dfrac{F-R}{m}\\) also falls, and the constant-acceleration equations <b>cannot</b> be used.",
+"t": "4.5"
+}
 ]
 }

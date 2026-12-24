@@ -325,7 +325,7 @@
   "slug": "energy",
   "title": "Energy, work and power",
   "blurb": "Work done by a force, kinetic and potential energy, conservation of energy and power.",
-  "built": false,
+  "built": true,
   "los": [
    "4.5.1 Calculate the work done by a constant force, including when the displacement is not parallel to the force",
    "4.5.2 Use gravitational potential energy and kinetic energy",
@@ -333,8 +333,79 @@
    "4.5.4 Use power as the rate of working, P = Fv"
   ],
   "page": "energy.html",
-  "secs": [],
-  "labs": [],
-  "lomap": []
+  "secs": [
+   [
+    "intro",
+    "Before you start"
+   ],
+   [
+    "work",
+    "Work done by a force (4.5.1)"
+   ],
+   [
+    "kepe",
+    "Kinetic and potential energy (4.5.2)"
+   ],
+   [
+    "wep",
+    "The work-energy principle (4.5.3)"
+   ],
+   [
+    "slopes",
+    "Slopes, curves and returning"
+   ],
+   [
+    "methods",
+    "Energy or Newton? Connected particles"
+   ],
+   [
+    "power",
+    "Power (4.5.4)"
+   ],
+   [
+    "cars",
+    "Cars, hills and greatest speed"
+   ],
+   [
+    "multi",
+    "Stages: steady speed, then coasting"
+   ],
+   [
+    "worked",
+    "Worked chain"
+   ],
+   [
+    "traps",
+    "Exam traps"
+   ],
+   [
+    "practice",
+    "Practice"
+   ],
+   [
+    "cheat",
+    "Cheat sheet"
+   ]
+  ],
+  "labs": [
+   "work",
+   "drop",
+   "ledger",
+   "slide",
+   "ramp",
+   "chooser",
+   "pulleyenergy",
+   "power",
+   "car",
+   "cruise",
+   "detective",
+   "predict"
+  ],
+  "lomap": [
+   "work",
+   "kepe",
+   "wep",
+   "power"
+  ]
  }
 ]

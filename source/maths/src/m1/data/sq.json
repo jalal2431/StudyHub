@@ -493,5 +493,135 @@
 "Deceleration \\(=6\\div3=2\\) m s\\(^{-2}\\) <b>(B1)</b>. \\(600-R=60(2)\\) <b>(M1)</b>, so \\(R=480\\) N <b>(A1)</b>."
 ]
 ]
+},
+{
+"ch": "ew",
+"title": "A box pulled up a rough slope",
+"q": "A box of mass \\(4\\) kg is pulled from rest up a line of greatest slope of a rough plane inclined at \\(30^\\circ\\) to the horizontal. The pulling force is \\(40\\) N, parallel to the slope, and the frictional force on the box is \\(6\\) N. The box moves \\(5\\) m up the slope.",
+"parts": [
+[
+"Find the work done by the pulling force.",
+1,
+"\\(40\\times5=200\\) J <b>(B1)</b>."
+],
+[
+"Find the gain in the potential energy of the box.",
+2,
+"Height gained \\(=5\\sin30^\\circ=2.5\\) m <b>(B1)</b>. \\(PE=4\\times10\\times2.5=100\\) J <b>(B1)</b>."
+],
+[
+"Use an energy method to find the speed of the box after it has moved \\(5\\) m.",
+4,
+"Work against friction \\(=6\\times5=30\\) J <b>(B1)</b>. \\(200-100-30=\\tfrac12(4)v^2\\) <b>(M1)</b>, so \\(v^2=35\\) <b>(A1)</b>, \\(v=5.92\\) m s\\(^{-1}\\) <b>(A1)</b>."
+],
+[
+"The pulling force is now removed. Find the further distance the box moves up the slope before it stops.",
+4,
+"KE \\(=70\\) J <b>(B1)</b>. Work against weight component and friction: \\((4\\times10\\times\\sin30^\\circ+6)s=(20+6)s\\) <b>(B1)</b>. \\(70=26s\\) <b>(M1)</b>, so \\(s=2.69\\) m <b>(A1)</b>."
+]
+]
+},
+{
+"ch": "ew",
+"title": "A smooth curve and a rough floor",
+"q": "A particle \\(P\\) of mass \\(0.5\\) kg is released from rest at a point \\(A\\) on a smooth curved surface. \\(A\\) is \\(1.8\\) m above the horizontal ground. \\(P\\) slides down the curve to a point \\(B\\) at the bottom, and then moves along rough horizontal ground. The coefficient of friction between \\(P\\) and the ground is \\(0.4\\).",
+"parts": [
+[
+"Find the speed of \\(P\\) at \\(B\\).",
+3,
+"The reaction does no work <b>(B1)</b>. \\(\\tfrac12(0.5)v^2=0.5\\times10\\times1.8\\) <b>(M1)</b>, so \\(v=6\\) m s\\(^{-1}\\) <b>(A1)</b>."
+],
+[
+"Use an energy method to find the distance \\(P\\) travels along the ground before it comes to rest.",
+4,
+"Friction \\(=0.4\\times0.5\\times10=2\\) N <b>(B1)</b>. Work done by friction \\(=2d\\) and KE lost \\(=\\tfrac12(0.5)(36)=9\\) J <b>(B1)</b>. \\(2d=9\\) <b>(M1)</b>, so \\(d=4.5\\) m <b>(A1)</b>."
+],
+[
+"Find the time \\(P\\) takes to come to rest on the ground.",
+2,
+"Deceleration \\(=2\\div0.5=4\\) m s\\(^{-2}\\) <b>(M1)</b>; \\(t=6\\div4=1.5\\) s <b>(A1)</b>."
+],
+[
+"In fact the rough ground ends \\(3\\) m from \\(B\\), and beyond that the ground is smooth. Find the speed with which \\(P\\) leaves the rough ground.",
+3,
+"\\(\\tfrac12(0.5)v^2=9-2(3)\\) <b>(M1 A1)</b>, so \\(v^2=12\\) and \\(v=3.46\\) m s\\(^{-1}\\) <b>(A1)</b>."
+]
+]
+},
+{
+"ch": "ew",
+"title": "A car on a level road and on a hill",
+"q": "A car of mass \\(1200\\) kg has an engine of power \\(36\\) kW. The resistance to motion is a constant \\(900\\) N on both the level road and the hill described in part (c).",
+"parts": [
+[
+"Find the greatest speed of the car on a level road.",
+2,
+"At the greatest speed the driving force equals the resistance: \\(\\dfrac{36\\,000}{v}=900\\) <b>(M1)</b>, so \\(v=40\\) m s\\(^{-1}\\) <b>(A1)</b>."
+],
+[
+"Find the acceleration of the car on the level road when its speed is \\(25\\) m s\\(^{-1}\\).",
+3,
+"Driving force \\(=\\dfrac{36\\,000}{25}=1440\\) N <b>(B1)</b>. \\(1440-900=1200a\\) <b>(M1)</b>, so \\(a=0.45\\) m s\\(^{-2}\\) <b>(A1)</b>."
+],
+[
+"The car now climbs a straight road inclined at an angle \\(\\theta\\) to the horizontal, where \\(\\sin\\theta=\\tfrac1{20}\\). Find the steady speed at which the car can climb the hill.",
+3,
+"Weight component \\(=1200\\times10\\times\\tfrac1{20}=600\\) N <b>(B1)</b>. Driving force \\(=900+600=1500\\) N, so \\(v=\\dfrac{36\\,000}{1500}\\) <b>(M1)</b> \\(=24\\) m s\\(^{-1}\\) <b>(A1)</b>."
+],
+[
+"Find the acceleration of the car on the hill when its speed is \\(20\\) m s\\(^{-1}\\).",
+3,
+"Driving force \\(=\\dfrac{36\\,000}{20}=1800\\) N <b>(B1)</b>. \\(1800-900-600=1200a\\) <b>(M1)</b>, so \\(a=0.25\\) m s\\(^{-2}\\) <b>(A1)</b>."
+]
+]
+},
+{
+"ch": "ew",
+"title": "The engine is switched off",
+"q": "A car of mass \\(1000\\) kg travels at a constant speed of \\(20\\) m s\\(^{-1}\\) along a straight level road. The resistance to motion is a constant \\(800\\) N.",
+"parts": [
+[
+"Find the power of the car's engine.",
+2,
+"Driving force \\(=800\\) N <b>(B1)</b>; \\(P=800\\times20=16\\,000\\) W \\(=16\\) kW <b>(B1)</b>."
+],
+[
+"Find the work done by the engine in \\(30\\) s.",
+2,
+"\\(16\\,000\\times30\\) <b>(M1)</b> \\(=480\\,000\\) J \\(=480\\) kJ <b>(A1)</b>."
+],
+[
+"The car reaches the bottom of a straight hill inclined at angle \\(\\theta\\) to the horizontal, where \\(\\sin\\theta=0.1\\). The driver switches off the engine. The resistance is still \\(800\\) N. Use an energy method to find how far up the hill the car travels before it stops.",
+4,
+"KE lost \\(=\\tfrac12(1000)(400)=200\\,000\\) J <b>(B1)</b>. Resisting forces: \\(800+1000\\times10\\times0.1=1800\\) N <b>(B1)</b>. \\(200\\,000=1800d\\) <b>(M1)</b>, so \\(d=111\\) m <b>(A1)</b>."
+],
+[
+"Instead, the driver keeps the speed at \\(20\\) m s\\(^{-1}\\) up the hill. Find the power needed.",
+3,
+"Driving force \\(=800+1000\\) N \\(=1800\\) N <b>(M1 A1)</b>. \\(P=1800\\times20=36\\,000\\) W \\(=36\\) kW <b>(A1)</b>."
+]
+]
+},
+{
+"ch": "ew",
+"title": "Connected particles and energy",
+"q": "A particle \\(P\\) of mass \\(5\\) kg lies on a rough horizontal table. The coefficient of friction is \\(0.2\\). \\(P\\) is attached to a particle \\(Q\\) of mass \\(3\\) kg by a light inextensible string that passes over a smooth pulley at the edge of the table. \\(Q\\) hangs freely, \\(2\\) m above the floor, and the system is released from rest with the string taut.",
+"parts": [
+[
+"Use an energy method to find the speed of \\(Q\\) when it reaches the floor.",
+5,
+"Loss of PE of \\(Q\\) \\(=3\\times10\\times2=60\\) J <b>(B1)</b>. Friction \\(=0.2\\times50=10\\) N, so work against friction \\(=10\\times2=20\\) J <b>(B1)</b>. \\(60-20=\\tfrac12(5+3)v^2\\) <b>(M1 A1)</b> (both particles have the same speed). \\(v^2=10\\), \\(v=3.16\\) m s\\(^{-1}\\) <b>(A1)</b>."
+],
+[
+"Find the tension in the string while \\(Q\\) is moving.",
+3,
+"\\(a=\\dfrac{v^2}{2s}=\\dfrac{10}{4}=2.5\\) <b>(B1)</b>. \\(Q\\): \\(30-T=3(2.5)\\) <b>(M1)</b>, so \\(T=22.5\\) N <b>(A1)</b>."
+],
+[
+"\\(Q\\) does not rebound. Find the further distance \\(P\\) moves before it comes to rest, assuming it does not reach the pulley.",
+3,
+"The string is slack, so only friction acts: \\(10\\) N on \\(5\\) kg, deceleration \\(2\\) <b>(B1)</b>. \\(\\tfrac12(5)(10)=10d\\) <b>(M1)</b>, so \\(d=2.5\\) m <b>(A1)</b>."
+]
+]
 }
 ]

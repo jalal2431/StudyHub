@@ -34,6 +34,13 @@ const FORMULAS=[
 {"ch": "nl", "name": "Rough slope acceleration", "eq": "\\(a=g(\\sin\\theta\\mp\\mu\\cos\\theta)\\)", "sym": "Minus sliding down, plus magnitude of deceleration moving up.", "units": "m s⁻²", "cond": "Sliding on a rough plane.", "use": "Friction opposes the motion.", "mistake": "Reversing the friction direction on the way down."},
 {"ch": "nl", "name": "Connected particles", "eq": "\\(m_1:\\ T-\\mu m_1g=m_1a,\\ m_2:\\ m_2g-T=m_2a\\)", "sym": "T tension, a common acceleration.", "units": "N, m s⁻²", "cond": "Light inextensible string, smooth pulley.", "use": "One equation per body, then add to eliminate T.", "mistake": "Putting T in a whole-system equation."},
 {"ch": "nl", "name": "Car and trailer", "eq": "\\(D-R_c-R_t=(M_c+M_t)a\\)", "sym": "D driving force, R resistances.", "units": "N", "cond": "Tow-bar light and rigid.", "use": "Then trailer alone gives the tow-bar force.", "mistake": "Dropping the trailer's resistance."},
+{"ch": "ew", "name": "Work done by a constant force", "eq": "\\(W=Fd\\cos\\theta\\)", "sym": "F force, d displacement, θ angle between them.", "units": "J", "cond": "Constant force, straight-line motion.", "use": "Only the component along the motion does work.", "mistake": "Using sin instead of cos."},
+{"ch": "ew", "name": "Kinetic energy", "eq": "\\(\\text{KE}=\\tfrac12mv^2\\)", "sym": "m mass, v speed.", "units": "J", "cond": "Particle.", "use": "Energy of motion.", "mistake": "Forgetting to square v or the half."},
+{"ch": "ew", "name": "Gravitational potential energy", "eq": "\\(\\text{PE}=mgh\\)", "sym": "h vertical height.", "units": "J", "cond": "Near the Earth, g=10.", "use": "Only the change in height matters.", "mistake": "Using the distance along a slope as h."},
+{"ch": "ew", "name": "Work-energy principle", "eq": "\\(\\text{KE}_i+\\text{PE}_i+W_{\\text{driving}}=\\text{KE}_f+\\text{PE}_f+W_{\\text{resist}}\\)", "sym": "W_driving work by driving forces; W_resist work against resistances.", "units": "J", "cond": "Constant forces; reaction does no work.", "use": "Speed or distance without time.", "mistake": "Putting forces in the equation, or the wrong sign of friction work."},
+{"ch": "ew", "name": "Power", "eq": "\\(P=\\dfrac{W}{t}\\)", "sym": "W work done, t time.", "units": "W (J s⁻¹)", "cond": "Average power.", "use": "Rate of working.", "mistake": "Using kW without converting to W."},
+{"ch": "ew", "name": "Power, force and speed", "eq": "\\(P=Fv\\)", "sym": "F driving force, v speed.", "units": "W, N, m s⁻¹", "cond": "Force along the velocity.", "use": "Find driving force or power.", "mistake": "Using the net force instead of the driving force."},
+{"ch": "ew", "name": "Greatest speed", "eq": "\\(v_{\\max}=\\dfrac{P}{R+mg\\sin\\theta}\\)", "sym": "R resistance, θ slope.", "units": "m s⁻¹", "cond": "Steady speed, acceleration zero.", "use": "Force balance at steady speed.", "mistake": "Forgetting the weight component."},
 ];
 const DEFS=[
 {"ch": "fe", "term": "Force", "def": "A push or pull on a body, with size and direction, measured in newtons.", "note": "Always say which body acts on which."},
@@ -71,6 +78,12 @@ const DEFS=[
 {"ch": "nl", "term": "Inextensible string", "def": "A string that cannot stretch, so connected particles have the same speed and acceleration size.", "note": "Used with a light string for equal tension."},
 {"ch": "nl", "term": "Limiting friction", "def": "The maximum friction, F=μR, reached when a body is about to slip.", "note": "Below this, friction is only what is needed."},
 {"ch": "nl", "term": "Slack string", "def": "A string with no tension, for example after the hanging particle lands.", "note": "The acceleration changes at that moment."},
+{"ch": "ew", "term": "Work", "def": "The energy transferred by a force moving its point of application; force times the displacement in the direction of the force.", "note": "Negative if the force opposes the motion."},
+{"ch": "ew", "term": "Kinetic energy", "def": "The energy a body has because of its motion.", "note": "Depends on speed squared."},
+{"ch": "ew", "term": "Gravitational potential energy", "def": "The energy a body has because of its height above a chosen level.", "note": "Only changes in height matter."},
+{"ch": "ew", "term": "Conservation of energy", "def": "With no driving forces and no resistances, KE plus PE stays constant.", "note": "Otherwise use the work-energy principle."},
+{"ch": "ew", "term": "Power", "def": "The rate of doing work.", "note": "One watt is one joule per second."},
+{"ch": "ew", "term": "Driving force", "def": "The forward force produced by an engine.", "note": "It is the force in P = Fv, not the net force."},
 ];
 const SOURCES=[
 ['Notes and worked examples','Written for this site from the Cambridge 9709 Paper 4 syllabus content. Every worked answer is checked by calculation.'],
